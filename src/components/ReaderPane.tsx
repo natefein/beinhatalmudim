@@ -2,6 +2,7 @@
 
 import { type ReactNode, useEffect, useRef } from 'react';
 
+import { hebrewSectionTitle, sectionShort, useI18n } from '../app/i18n';
 import type { DisplayMode } from '../app/preferences';
 import type { LineRange } from '../app/urlState';
 import type { MarginSpan } from '../core/parallelService';
@@ -28,15 +29,17 @@ interface ReaderPaneProps {
 }
 
 function SectionNav({ section, onNavigate, position }: { section: Section; onNavigate: (id: string) => void; position: 'top' | 'bottom' }) {
+  const { t, lang } = useI18n();
+  const label = (id: string) => sectionShort(section.talmud, id, lang);
   const btn =
     'inline-flex min-h-10 items-center gap-1 rounded-md px-3 text-sm text-ink-soft transition-colors hover:bg-chrome disabled:cursor-default disabled:opacity-30 disabled:hover:bg-transparent';
   return (
-    <nav aria-label={`Section navigation (${position})`} className="flex items-center justify-between">
+    <nav aria-label={t.sectionNavigation(position)} className="flex items-center justify-between">
       <button type="button" className={btn} disabled={!section.prevSectionId} onClick={() => section.prevSectionId && onNavigate(section.prevSectionId)}>
-        <span aria-hidden>←</span> {section.prevSectionId ? `Previous · ${section.prevSectionId}` : 'Previous'}
+        <span aria-hidden>←</span> <span dir="auto">{section.prevSectionId ? `${t.previous} · ${label(section.prevSectionId)}` : t.previous}</span>
       </button>
       <button type="button" className={btn} disabled={!section.nextSectionId} onClick={() => section.nextSectionId && onNavigate(section.nextSectionId)}>
-        {section.nextSectionId ? `Next · ${section.nextSectionId}` : 'Next'} <span aria-hidden>→</span>
+        <span dir="auto">{section.nextSectionId ? `${t.next} · ${label(section.nextSectionId)}` : t.next}</span> <span aria-hidden>→</span>
       </button>
     </nav>
   );
@@ -57,21 +60,29 @@ export function ReaderPane(props: ReaderPaneProps) {
   }, [highlightKey]);
 
   const inHighlight = (i: number) => !!highlight && i >= highlight.range[0] && i <= highlight.range[1];
-  const talmudName = section.talmud === 'bavli' ? 'Talmud Bavli' : 'Talmud Yerushalmi';
+  const { t, lang } = useI18n();
 
   return (
     <div className="mx-auto w-full max-w-[50rem] px-3 pb-10 pt-6 sm:px-6">
       <header className="mb-4 border-b border-rule pb-4">
         <SectionNav section={section} onNavigate={onNavigateSection} position="top" />
-        <div className="mt-3 flex items-end justify-between gap-4 px-3">
-          <div>
-            <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">{talmudName} · Berakhot</p>
-            <h1 className="mt-1 text-2xl font-semibold tracking-tight text-ink">{section.displayTitle}</h1>
+        {lang === 'he' ? (
+          // Hebrew interface: one right-aligned Hebrew title (the English title would only repeat it).
+          <div dir="rtl" className="mt-3 px-3">
+            <p className="text-xs font-medium text-muted">{t.corpusKicker[section.talmud]}</p>
+            <h1 className="mt-1 font-hebrew text-[1.75rem] font-semibold text-ink">{hebrewSectionTitle(section.talmud, section.sectionId)}</h1>
           </div>
-          <p dir="rtl" lang="he" className="font-hebrew text-2xl text-ink-soft">
-            {section.hebrewTitle}
-          </p>
-        </div>
+        ) : (
+          <div className="mt-3 flex items-end justify-between gap-4 px-3">
+            <div>
+              <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">{t.corpusKicker[section.talmud]}</p>
+              <h1 className="mt-1 text-2xl font-semibold tracking-tight text-ink">{section.displayTitle}</h1>
+            </div>
+            <p dir="rtl" lang="he" className="font-hebrew text-2xl text-ink-soft">
+              {section.hebrewTitle}
+            </p>
+          </div>
+        )}
         <div className="px-3">
           <SectionNotes
             talmud={section.talmud}

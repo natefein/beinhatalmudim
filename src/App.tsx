@@ -4,8 +4,9 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 
 import { CATEGORY_META } from './app/categories';
 import { useManifest, useMarginSpans, useSection } from './app/DataProvider';
+import { MESSAGES, type UiLang, UiLangContext } from './app/i18n';
 import { useParallelDiff } from './app/parallelDiff';
-import { type DisplayMode, useDisplayMode, useHiddenCategories } from './app/preferences';
+import { type DisplayMode, useDisplayMode, useHiddenCategories, useUiLang } from './app/preferences';
 import { type ScrollAnchor, captureAnchor, restoreAnchor } from './app/scrollAnchor';
 import { DESKTOP_QUERY, useMediaQuery } from './app/useMediaQuery';
 import { DEFAULT_LOCATION, type ReaderLocation, openedCompanionHere, useReaderLocation } from './app/urlState';
@@ -35,6 +36,8 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
   const desktop = useMediaQuery(DESKTOP_QUERY);
   const [mode, setMode] = useDisplayMode();
   const [hidden, toggleHidden] = useHiddenCategories();
+  const [uiLang, setUiLang] = useUiLang();
+  const t = MESSAGES[uiLang];
   const manifest = useManifest();
   const section = useSection(loc.talmud, loc.sectionId);
   const spans = useMarginSpans(loc.talmud, loc.sectionId);
@@ -139,13 +142,25 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
     },
     [mode, setMode],
   );
+  // Switching the interface language (D-022) re-wraps chrome text, so it keeps the reading position too.
+  const changeUiLang = useCallback(
+    (l: UiLang) => {
+      if (l === uiLang) return;
+      pendingAnchors.current = { primary: captureAnchor(primaryRef.current), companion: captureAnchor(companionRef.current) };
+      setUiLang(l);
+    },
+    [uiLang, setUiLang],
+  );
+  useEffect(() => {
+    document.documentElement.lang = uiLang;
+  }, [uiLang]);
   useLayoutEffect(() => {
     const p = pendingAnchors.current;
     if (!p) return;
     pendingAnchors.current = null;
     restoreAnchor(primaryRef.current, p.primary);
     restoreAnchor(companionRef.current, p.companion);
-  }, [mode]);
+  }, [mode, uiLang]);
 
   // ---- new section starts at the top (unless arriving at highlighted lines)
   useEffect(() => {
@@ -178,7 +193,8 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
   const notFound = section.data === null && !section.loading;
 
   return (
-    <div className="flex h-full flex-col bg-page">
+    <UiLangContext.Provider value={uiLang}>
+    <div className="flex h-full flex-col bg-page" dir="ltr" lang={uiLang}>
       <TopBar
         manifest={manifest.data}
         talmud={loc.talmud}
@@ -191,19 +207,20 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
         onToggleCategory={toggleHidden}
         onSetMode={changeMode}
         onOpenAbout={openAbout}
+        onSetUiLang={changeUiLang}
       />
       <div className="relative flex min-h-0 flex-1">
-        <main ref={primaryRef} className="min-h-0 min-w-0 flex-1 overflow-y-auto" aria-label="Primary text">
+        <main ref={primaryRef} className="min-h-0 min-w-0 flex-1 overflow-y-auto" aria-label={t.primaryText}>
           {notFound && (
             <div className="mx-auto max-w-xl px-6 py-16 text-center">
-              <p className="text-ink">That section isn’t in Berakhot.</p>
+              <p className="text-ink">{t.notInBerakhot}</p>
               <button type="button" className="mt-3 text-sm underline" onClick={() => navigate(DEFAULT_LOCATION)}>
-                Go to Berakhot 2a
+                {t.goToStart}
               </button>
             </div>
           )}
-          {section.error && <p className="px-6 py-16 text-center text-sm text-muted">Couldn’t load this section. Please try again.</p>}
-          {section.loading && !section.data && <p className="px-6 py-16 text-center text-sm text-muted">Loading…</p>}
+          {section.error && <p className="px-6 py-16 text-center text-sm text-muted">{t.loadError}</p>}
+          {section.loading && !section.data && <p className="px-6 py-16 text-center text-sm text-muted">{t.loading}</p>}
           {section.data && (
             <ReaderPane
               section={section.data}
@@ -268,5 +285,6 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
       )}
       <AboutDialog open={aboutOpen} onClose={closeAbout} manifest={manifest.data} />
     </div>
+    </UiLangContext.Provider>
   );
 }

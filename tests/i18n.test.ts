@@ -1,0 +1,101 @@
+// Interface language (D-022): dictionary completeness, no English leaking into Hebrew strings,
+// Hebrew numerals and location labels, and Sefaria Hebrew citations on every Tosefta/Midrash target.
+
+import { describe, expect, it } from 'vitest';
+
+import { MESSAGES, citationLabel, hebrewSectionTitle, sectionPickerLabel, talmudRefLabel } from '../src/app/i18n';
+import { hebrewNumeral } from '../src/core/hebrewNumerals';
+import type { ParallelEntry } from '../src/core/types';
+import { builtFiles } from './helpers/inMemoryData';
+
+/** Sample arguments for each message function (placeholders are "X" / numbers). */
+const SAMPLES: Record<string, unknown[][]> = {
+  filterToggle: [[true, 'X'], [false, 'X']],
+  sectionNavigation: [['top'], ['bottom']],
+  railIcon: [['X', 1, 'X'], ['X', 3, 'X']],
+  noParallels: [['amud'], ['halakha']],
+  wholeSectionTitle: [['X', 'amud'], ['X', 'halakha']],
+  allFiltered: [['amud'], ['halakha']],
+  fromSource: [['X', 'X']],
+  allParallels: [[3, 'X']],
+  parallelsFor: [['X']],
+  passageCount: [[1], [4]],
+  showingFirst: [[5, 9]],
+  companionEditions: [[7]],
+  snapshotExported: [['2026']],
+};
+
+/** Every leaf string of a message bundle, calling functions with their sample arguments. */
+function leaves(value: unknown, path = ''): [string, string][] {
+  if (typeof value === 'string') return [[path, value]];
+  if (typeof value === 'function') {
+    const samples = SAMPLES[path];
+    if (!samples) throw new Error(`No sample arguments for message function ${path}`);
+    return samples.map((a, i) => [`${path}(${i})`, String((value as (...x: unknown[]) => unknown)(...a))]);
+  }
+  if (value && typeof value === 'object') return Object.entries(value).flatMap(([k, v]) => leaves(v, path ? `${path}.${k}` : k));
+  return [];
+}
+
+describe('UI dictionary', () => {
+  it('has a Hebrew string for every English key', () => {
+    const en = leaves(MESSAGES.en).map(([k]) => k);
+    const he = leaves(MESSAGES.he).map(([k]) => k);
+    expect(he).toEqual(en);
+  });
+
+  it('Hebrew strings contain no English (except the Sefaria name and sample placeholders)', () => {
+    const leaks = leaves(MESSAGES.he)
+      .map(([k, v]) => [k, v.replace(/\(Sefaria\)/g, '').replace(/X/g, '')] as const)
+      .filter(([, v]) => /[A-Za-z]/.test(v));
+    expect(leaks).toEqual([]);
+  });
+
+  it('translates the filter pills and category names', () => {
+    expect(MESSAGES.he.categoryShort).toEqual({ 'shared-mishnah': 'משנה', 'direct-talmud': 'תלמוד', tosefta: 'תוספתא', midrash: 'מדרש', 'yefeh-einayim': 'יפה עיניים' });
+    expect(MESSAGES.he.lowOverlap).toBe('חפיפה מילולית נמוכה — מקבילה רעיונית בעיקר');
+    expect(MESSAGES.he.diff).toBe('השוואה');
+  });
+});
+
+describe('Hebrew numerals and locations', () => {
+  it('writes numerals in Sefaria style', () => {
+    expect([1, 9, 10, 11, 15, 16, 20, 32, 64, 100, 102, 115].map(hebrewNumeral)).toEqual([
+      'א׳', 'ט׳', 'י׳', 'י״א', 'ט״ו', 'ט״ז', 'כ׳', 'ל״ב', 'ס״ד', 'ק׳', 'ק״ב', 'קט״ו',
+    ]);
+  });
+
+  it('labels sections and spans in both languages', () => {
+    expect(sectionPickerLabel('bavli', '2a', 'he')).toBe('דף ב׳ ע״א');
+    expect(sectionPickerLabel('bavli', '15b', 'en')).toBe('Daf 15b');
+    expect(sectionPickerLabel('yerushalmi', '1:1', 'he')).toBe('פרק א׳ · הלכה א׳');
+    expect(sectionPickerLabel('yerushalmi', '9:5', 'en')).toBe('Ch. 9 · Hal. 5');
+    expect(hebrewSectionTitle('bavli', '64a')).toBe('ברכות דף ס״ד ע״א');
+    expect(talmudRefLabel('bavli', '2a', [1, 5], 'he')).toBe('ברכות ב׳ ע״א:א׳–ה׳');
+    expect(talmudRefLabel('yerushalmi', '1:1', [3, 3], 'he')).toBe('ירושלמי ברכות א׳:א׳:ג׳');
+    expect(talmudRefLabel('bavli', '2a', [1, 5], 'en')).toBe('Berakhot 2a:1-5');
+  });
+});
+
+describe('Hebrew citations in the built data', () => {
+  const entries: ParallelEntry[] = [...builtFiles()]
+    .filter(([p]) => p.startsWith('parallels/'))
+    .flatMap(([, text]) => JSON.parse(text) as ParallelEntry[]);
+
+  it('every Tosefta and Midrash target carries Sefaria’s Hebrew reference', () => {
+    const companion = entries.filter((e) => e.targetRef.corpus === 'tosefta' || e.targetRef.corpus === 'midrash');
+    expect(companion.length).toBeGreaterThan(800);
+    const missing = companion.filter((e) => !e.targetRef.heRef || !/^[א-ת]/.test(e.targetRef.heRef));
+    expect(missing.map((e) => e.id)).toEqual([]);
+    expect(companion.every((e) => !/[A-Za-z]/.test(e.targetRef.heRef!))).toBe(true);
+  });
+
+  it('formats Talmud citations in Hebrew and falls back to English only when nothing Hebrew exists', () => {
+    const jt = entries.find((e) => e.id === 'p-b-2a.1_5--y-1.1.1')!;
+    expect(citationLabel(jt, 'he')).toBe('ירושלמי ברכות א׳:א׳:א׳');
+    expect(citationLabel(jt, 'en')).toBe('Yerushalmi Berakhot 1:1:1');
+    const sifra = entries.find((e) => e.id === 'p-b-2a.13--sifra-emor-chapter-4-8')!;
+    expect(citationLabel(sifra, 'he')).toMatch(/^ספרא, אמור/);
+    expect(citationLabel({ ...sifra, targetRef: { ...sifra.targetRef, heRef: undefined } }, 'he')).toBe(sifra.targetRef.canonicalRef);
+  });
+});

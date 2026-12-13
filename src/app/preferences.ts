@@ -1,9 +1,10 @@
-// Per-viewer preferences in localStorage (D-018): display mode and hidden categories.
+// Per-viewer preferences in localStorage (D-018, D-022): display mode, hidden categories, interface language.
 // Storage can be unavailable (private mode, blocked site data), so every access is guarded.
 
 import { useCallback, useEffect, useState } from 'react';
 
 import type { ParallelCategory } from '../core/types';
+import { type UiLang, isUiLang } from './i18n';
 
 export type DisplayMode = 'bilingual' | 'hebrew';
 
@@ -36,7 +37,7 @@ function useStoredState<T>(key: string, fallback: T, isValid: (v: unknown) => v 
 const isMode = (v: unknown): v is DisplayMode => v === 'bilingual' || v === 'hebrew';
 const isCategoryList = (v: unknown): v is ParallelCategory[] => Array.isArray(v) && v.every((x) => typeof x === 'string');
 
-export const STORAGE_KEYS = { displayMode: 'ye:displayMode', hidden: 'ye:hiddenCategories' } as const;
+export const STORAGE_KEYS = { displayMode: 'ye:displayMode', hidden: 'ye:hiddenCategories', uiLang: 'ye:uiLang' } as const;
 
 export function useDisplayMode() {
   return useStoredState<DisplayMode>(STORAGE_KEYS.displayMode, 'bilingual', isMode);
@@ -49,4 +50,9 @@ export function useHiddenCategories() {
     [setHidden],
   );
   return [hidden, toggle] as const;
+}
+
+/** Interface language (D-022): English by default; separate from the text display mode. */
+export function useUiLang() {
+  return useStoredState<UiLang>(STORAGE_KEYS.uiLang, 'en', isUiLang);
 }

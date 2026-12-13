@@ -1,11 +1,10 @@
-// Visual identity of each parallel category (D-006): Hebrew letter badge + distinct shape + colour + label.
+// Visual identity of each parallel category (D-006): Hebrew letter badge + distinct shape + colour.
 
 import type { ParallelCategory, ParallelEntry } from '../core/types';
 
 export type BadgeShape = 'circle' | 'square' | 'diamond' | 'hexagon' | 'shield';
 
 export interface CategoryMeta {
-  label: string;
   shape: BadgeShape;
   /** CSS custom properties defined in index.css */
   color: string;
@@ -13,11 +12,11 @@ export interface CategoryMeta {
 }
 
 export const CATEGORY_META: Record<ParallelCategory, CategoryMeta> = {
-  'shared-mishnah': { label: 'Shared Mishnah', shape: 'circle', color: 'var(--color-mishnah)', tint: 'var(--color-mishnah-tint)' },
-  'direct-talmud': { label: 'Direct Talmud parallel', shape: 'square', color: 'var(--color-talmud)', tint: 'var(--color-talmud-tint)' },
-  tosefta: { label: 'Tosefta', shape: 'diamond', color: 'var(--color-tosefta)', tint: 'var(--color-tosefta-tint)' },
-  midrash: { label: 'Midrash', shape: 'hexagon', color: 'var(--color-midrash)', tint: 'var(--color-midrash-tint)' },
-  'yefeh-einayim': { label: 'Yefeh Einayim', shape: 'shield', color: 'var(--color-yefeh)', tint: 'var(--color-yefeh-tint)' },
+  'shared-mishnah': { shape: 'circle', color: 'var(--color-mishnah)', tint: 'var(--color-mishnah-tint)' },
+  'direct-talmud': { shape: 'square', color: 'var(--color-talmud)', tint: 'var(--color-talmud-tint)' },
+  tosefta: { shape: 'diamond', color: 'var(--color-tosefta)', tint: 'var(--color-tosefta-tint)' },
+  midrash: { shape: 'hexagon', color: 'var(--color-midrash)', tint: 'var(--color-midrash-tint)' },
+  'yefeh-einayim': { shape: 'shield', color: 'var(--color-yefeh)', tint: 'var(--color-yefeh-tint)' },
 };
 
 /** Categories with filter pills in the top bar (Yefeh Einayim arrives in Phase 2). */
@@ -39,13 +38,4 @@ export function glyphFor(category: ParallelCategory, entries: ParallelEntry[] = 
   }
 }
 
-/** Short English hint for tooltips, e.g. "Direct parallel in the Yerushalmi". */
-export function hintFor(category: ParallelCategory, entries: ParallelEntry[] = []): string {
-  if (category === 'direct-talmud') {
-    return entries[0]?.targetRef.corpus === 'bavli' ? 'Direct parallel in the Bavli' : 'Direct parallel in the Yerushalmi';
-  }
-  if (category === 'shared-mishnah') {
-    return entries[0]?.targetRef.corpus === 'bavli' ? 'Same Mishnah in the Bavli' : 'Same Mishnah in the Yerushalmi';
-  }
-  return CATEGORY_META[category].label;
-}
+// Category names and tooltip hints in both interface languages live in i18n.ts (D-022).

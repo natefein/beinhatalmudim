@@ -1,0 +1,356 @@
+// Interface language (D-022): every user-facing UI string in English and Hebrew, plus Hebrew
+// formatting of Talmud locations. The interface language is independent of the text display mode
+// (Bilingual / Hebrew-only). The outer frame stays LTR in both languages; Hebrew chrome is marked
+// lang="he" (inherited from the reader root) and multi-word Hebrew blocks get dir="rtl".
+//
+// Long-form About prose lives in AboutDialog.tsx (one block per language) because it carries inline
+// emphasis; its headings and every short string are here.
+
+import { createContext, useContext } from 'react';
+
+import { hebrewNumeral } from '../core/hebrewNumerals';
+import type { ParallelCategory, ParallelEntry, Talmud } from '../core/types';
+
+export type UiLang = 'en' | 'he';
+type Unit = 'amud' | 'halakha';
+
+export interface Messages {
+  // top bar
+  back: string;
+  brand: string;
+  brandSubtitle: string;
+  talmudGroup: string;
+  talmudName: Record<Talmud, string>;
+  previousSection: string;
+  nextSection: string;
+  location: string;
+  showParallels: string;
+  filterToggle: (on: boolean, label: string) => string;
+  about: string;
+  aboutTitle: string;
+  displayMode: string;
+  bilingual: string;
+  hebrewOnly: string;
+  uiLanguage: string;
+  english: string;
+  hebrew: string;
+  // categories
+  categoryLabel: Record<ParallelCategory, string>;
+  categoryShort: Record<ParallelCategory, string>;
+  directParallelIn: Record<Talmud, string>;
+  sameMishnahIn: Record<Talmud, string>;
+  // reader
+  primaryText: string;
+  sectionNavigation: (position: 'top' | 'bottom') => string;
+  previous: string;
+  next: string;
+  corpusKicker: Record<Talmud, string>;
+  notInBerakhot: string;
+  goToStart: string;
+  loadError: string;
+  loading: string;
+  mishnah: string;
+  endOfChapter: string;
+  translationUnavailable: string;
+  railIcon: (hint: string, count: number, lines: string) => string;
+  noParallels: (unit: Unit) => string;
+  wholeSectionParallel: string;
+  wholeSectionTitle: (label: string, unit: Unit) => string;
+  allFiltered: (unit: Unit) => string;
+  // companion pane
+  parallelPassage: string;
+  expandPanel: string;
+  collapsePanel: string;
+  closeParallel: string;
+  diff: string;
+  diffTitle: string;
+  lowOverlap: string;
+  fromSource: (label: string, source: string) => string;
+  allParallels: (n: number, source: string) => string;
+  parallelUnavailable: string;
+  parallelsFor: (source: string) => string;
+  passageCount: (n: number) => string;
+  openAsPrimary: string;
+  viewOnSefaria: string;
+  continueOnSefaria: string;
+  showingFirst: (shown: number, total: number) => string;
+  hebrewEdition: string;
+  englishEdition: string;
+  passageUnavailable: string;
+  // footer
+  sourcesAndLicenses: string;
+  courtesyOf: string;
+  sefaria: string;
+  nonCommercial: string;
+  companionEditions: (n: number) => string;
+  snapshotExported: (date: string) => string;
+  aboutLink: string;
+  // About dialog
+  closeAbout: string;
+  aboutSubtitle: string;
+  aboutBuilt: string;
+  aboutWhy: string;
+  aboutLeft: string;
+  contactTitle: string;
+  /** Text before the email address (the address itself is CONTACT_EMAIL, always LTR). */
+  contactLead: string;
+}
+
+const en: Messages = {
+  back: 'Back',
+  brand: 'Bein haTalmudim',
+  brandSubtitle: 'Berakhot Parallels',
+  talmudGroup: 'Talmud',
+  talmudName: { bavli: 'Bavli', yerushalmi: 'Yerushalmi' },
+  previousSection: 'Previous section',
+  nextSection: 'Next section',
+  location: 'Location',
+  showParallels: 'Show parallels',
+  filterToggle: (on, label) => `${on ? 'Hide' : 'Show'} ${label}`,
+  about: 'About',
+  aboutTitle: 'About Bein haTalmudim',
+  displayMode: 'Display mode',
+  bilingual: 'Bilingual',
+  hebrewOnly: 'עברית',
+  uiLanguage: 'Interface language',
+  english: 'English',
+  hebrew: 'Hebrew',
+  categoryLabel: {
+    'shared-mishnah': 'Shared Mishnah',
+    'direct-talmud': 'Direct Talmud parallel',
+    tosefta: 'Tosefta',
+    midrash: 'Midrash',
+    'yefeh-einayim': 'Yefeh Einayim',
+  },
+  categoryShort: { 'shared-mishnah': 'Mishnah', 'direct-talmud': 'Talmud', tosefta: 'Tosefta', midrash: 'Midrash', 'yefeh-einayim': 'Yefeh Einayim' },
+  directParallelIn: { bavli: 'Direct parallel in the Bavli', yerushalmi: 'Direct parallel in the Yerushalmi' },
+  sameMishnahIn: { bavli: 'Same Mishnah in the Bavli', yerushalmi: 'Same Mishnah in the Yerushalmi' },
+  primaryText: 'Primary text',
+  sectionNavigation: (p) => `Section navigation (${p})`,
+  previous: 'Previous',
+  next: 'Next',
+  corpusKicker: { bavli: 'Talmud Bavli · Berakhot', yerushalmi: 'Talmud Yerushalmi · Berakhot' },
+  notInBerakhot: 'That section isn’t in Berakhot.',
+  goToStart: 'Go to Berakhot 2a',
+  loadError: 'Couldn’t load this section. Please try again.',
+  loading: 'Loading…',
+  mishnah: 'Mishnah',
+  endOfChapter: 'End of chapter',
+  translationUnavailable: 'Translation unavailable for this segment',
+  railIcon: (hint, count, lines) => `${hint}${count > 1 ? ` (${count} passages)` : ''} for ${lines}`,
+  noParallels: (u) => `No mapped parallels on this ${u}`,
+  wholeSectionParallel: 'Whole-section parallel',
+  wholeSectionTitle: (label, u) => `${label} for the whole ${u}`,
+  allFiltered: (u) => `All parallels on this ${u} are hidden by your filters`,
+  parallelPassage: 'Parallel passage',
+  expandPanel: 'Expand panel',
+  collapsePanel: 'Collapse panel',
+  closeParallel: 'Close parallel',
+  diff: 'Diff',
+  diffTitle: 'Highlight words that differ between the two Hebrew/Aramaic passages',
+  lowOverlap: 'Low verbal overlap, mostly thematic parallel',
+  fromSource: (label, source) => `${label} · from ${source}`,
+  allParallels: (n, source) => `← All ${n} parallels for ${source}`,
+  parallelUnavailable: 'This parallel is not available.',
+  parallelsFor: (source) => `Parallels · ${source}`,
+  passageCount: (n) => `${n} passage${n === 1 ? '' : 's'}`,
+  openAsPrimary: 'Open as Primary',
+  viewOnSefaria: 'View on Sefaria',
+  continueOnSefaria: 'Continue on Sefaria',
+  showingFirst: (shown, total) => `Showing the first ${shown} of ${total} lines.`,
+  hebrewEdition: 'Hebrew',
+  englishEdition: 'English',
+  passageUnavailable: 'This passage could not be loaded.',
+  sourcesAndLicenses: 'Sources and licenses',
+  courtesyOf: 'Texts and links courtesy of',
+  sefaria: 'Sefaria',
+  nonCommercial: 'Non-commercial use only.',
+  companionEditions: (n) => `Tosefta & Midrash editions (${n})`,
+  snapshotExported: (d) => `Snapshot exported ${d}.`,
+  aboutLink: 'About Bein haTalmudim',
+  closeAbout: 'Close About',
+  aboutSubtitle: 'Berakhot parallels between the Bavli and the Yerushalmi',
+  aboutBuilt: 'What we have built so far',
+  aboutWhy: 'Why we built it this way',
+  aboutLeft: 'What is still left to do',
+  contactTitle: 'Contact',
+  contactLead: 'Questions, feedback, or corrections? Email',
+};
+
+const heUnit = (u: Unit) => (u === 'amud' ? 'בעמוד זה' : 'בהלכה זו');
+
+const he: Messages = {
+  back: 'חזרה',
+  brand: 'בין התלמודים',
+  brandSubtitle: 'מקבילות במסכת ברכות',
+  talmudGroup: 'תלמוד',
+  talmudName: { bavli: 'בבלי', yerushalmi: 'ירושלמי' },
+  previousSection: 'הקטע הקודם',
+  nextSection: 'הקטע הבא',
+  location: 'מיקום',
+  showParallels: 'הצגת מקבילות',
+  filterToggle: (on, label) => `${on ? 'הסתרת' : 'הצגת'} ${label}`,
+  about: 'אודות',
+  aboutTitle: 'אודות בין התלמודים',
+  displayMode: 'מצב תצוגה',
+  bilingual: 'דו-לשוני',
+  hebrewOnly: 'עברית בלבד',
+  uiLanguage: 'שפת הממשק',
+  english: 'אנגלית',
+  hebrew: 'עברית',
+  categoryLabel: {
+    'shared-mishnah': 'משנה משותפת',
+    'direct-talmud': 'מקבילה תלמודית',
+    tosefta: 'תוספתא',
+    midrash: 'מדרש',
+    'yefeh-einayim': 'יפה עיניים',
+  },
+  categoryShort: { 'shared-mishnah': 'משנה', 'direct-talmud': 'תלמוד', tosefta: 'תוספתא', midrash: 'מדרש', 'yefeh-einayim': 'יפה עיניים' },
+  directParallelIn: { bavli: 'מקבילה ישירה בבבלי', yerushalmi: 'מקבילה ישירה בירושלמי' },
+  sameMishnahIn: { bavli: 'אותה משנה בבבלי', yerushalmi: 'אותה משנה בירושלמי' },
+  primaryText: 'הטקסט הראשי',
+  sectionNavigation: (p) => `ניווט בין קטעים (${p === 'top' ? 'למעלה' : 'למטה'})`,
+  previous: 'הקודם',
+  next: 'הבא',
+  corpusKicker: { bavli: 'תלמוד בבלי · מסכת ברכות', yerushalmi: 'תלמוד ירושלמי · מסכת ברכות' },
+  notInBerakhot: 'קטע זה אינו במסכת ברכות.',
+  goToStart: 'מעבר לברכות דף ב׳ ע״א',
+  loadError: 'לא הצלחנו לטעון את הקטע. נסו שוב.',
+  loading: 'טוען…',
+  mishnah: 'משנה',
+  endOfChapter: 'סוף הפרק',
+  translationUnavailable: 'אין תרגום לקטע זה',
+  railIcon: (hint, count, lines) => `${hint}${count > 1 ? ` (${count} קטעים)` : ''} ל־${lines}`,
+  noParallels: (u) => `אין מקבילות ממופות ${heUnit(u)}`,
+  wholeSectionParallel: 'מקבילה לכל הקטע',
+  wholeSectionTitle: (label, u) => `${label} ${u === 'amud' ? 'לכל העמוד' : 'לכל ההלכה'}`,
+  allFiltered: (u) => `כל המקבילות ${heUnit(u)} מוסתרות על ידי המסננים`,
+  parallelPassage: 'קטע מקביל',
+  expandPanel: 'הרחבת החלונית',
+  collapsePanel: 'כיווץ החלונית',
+  closeParallel: 'סגירת המקבילה',
+  diff: 'השוואה',
+  diffTitle: 'הדגשת המילים השונות בין שני הקטעים בעברית ובארמית',
+  lowOverlap: 'חפיפה מילולית נמוכה — מקבילה רעיונית בעיקר',
+  fromSource: (label, source) => `${label} · מתוך ${source}`,
+  // In right-to-left text "back" points right.
+  allParallels: (n, source) => `→ כל ${n} המקבילות ל${source}`,
+  parallelUnavailable: 'מקבילה זו אינה זמינה.',
+  parallelsFor: (source) => `מקבילות · ${source}`,
+  passageCount: (n) => (n === 1 ? 'קטע אחד' : `${n} קטעים`),
+  openAsPrimary: 'פתח כטקסט ראשי',
+  viewOnSefaria: 'צפייה בספריא',
+  continueOnSefaria: 'המשך בספריא',
+  showingFirst: (shown, total) => `מוצגות ${shown} השורות הראשונות מתוך ${total}.`,
+  hebrewEdition: 'עברית',
+  englishEdition: 'אנגלית',
+  passageUnavailable: 'לא ניתן לטעון קטע זה.',
+  sourcesAndLicenses: 'מקורות ורישיונות',
+  courtesyOf: 'הטקסטים והקישורים באדיבות',
+  sefaria: 'ספריא (Sefaria)',
+  nonCommercial: 'לשימוש לא מסחרי בלבד.',
+  companionEditions: (n) => `מהדורות התוספתא והמדרש (${n})`,
+  snapshotExported: (d) => `הנתונים נלקחו מספריא בתאריך ${d}.`,
+  aboutLink: 'אודות בין התלמודים',
+  closeAbout: 'סגירת חלון האודות',
+  aboutSubtitle: 'מקבילות במסכת ברכות בין הבבלי לירושלמי',
+  aboutBuilt: 'מה בנינו עד כה',
+  aboutWhy: 'למה בנינו זאת כך',
+  aboutLeft: 'מה עוד נשאר לעשות',
+  contactTitle: 'יצירת קשר',
+  contactLead: 'שאלות, הערות או תיקונים? כתבו ל־',
+};
+
+/** Contact address shown in the About dialog (D-021). */
+export const CONTACT_EMAIL = 'natefein@gmail.com';
+
+export const MESSAGES: Record<UiLang, Messages> = { en, he };
+
+export const isUiLang = (v: unknown): v is UiLang => v === 'en' || v === 'he';
+
+/** Provided once by the reader root; components default to English when rendered on their own. */
+export const UiLangContext = createContext<UiLang>('en');
+
+export function useI18n() {
+  const lang = useContext(UiLangContext);
+  return { lang, t: MESSAGES[lang], dir: (lang === 'he' ? 'rtl' : 'ltr') as 'rtl' | 'ltr' };
+}
+
+/** "he" when a string contains Hebrew letters (used to mark data-derived labels such as citations). */
+export const langOf = (s: string): UiLang => (/[א-ת]/.test(s) ? 'he' : 'en');
+
+export const formatNumber = (n: number, lang: UiLang) => n.toLocaleString(lang === 'he' ? 'he-IL' : 'en-US');
+
+// ---------------------------------------------------------------- Talmud locations
+
+/** "2a" → "ב׳ ע״א"; "1:2" → "א׳:ב׳". */
+export function hebrewSectionShort(talmud: Talmud, sectionId: string): string {
+  if (talmud === 'bavli') {
+    const m = sectionId.match(/^(\d+)([ab])$/);
+    return m ? `${hebrewNumeral(Number(m[1]))} ${m[2] === 'a' ? 'ע״א' : 'ע״ב'}` : sectionId;
+  }
+  return sectionId
+    .split(':')
+    .map((x) => hebrewNumeral(Number(x)))
+    .join(':');
+}
+
+/** Short label for Previous/Next buttons: "2b" / "ב׳ ע״ב". */
+export function sectionShort(talmud: Talmud, sectionId: string, lang: UiLang): string {
+  return lang === 'he' ? hebrewSectionShort(talmud, sectionId) : sectionId;
+}
+
+/** Option text in the location picker: "Daf 2a" / "דף ב׳ ע״א", "Ch. 1 · Hal. 1" / "פרק א׳ · הלכה א׳". */
+export function sectionPickerLabel(talmud: Talmud, sectionId: string, lang: UiLang): string {
+  if (talmud === 'bavli') return lang === 'he' ? `דף ${hebrewSectionShort(talmud, sectionId)}` : `Daf ${sectionId}`;
+  const [ch, hal] = sectionId.split(':').map(Number);
+  return lang === 'he' ? `פרק ${hebrewNumeral(ch!)} · הלכה ${hebrewNumeral(hal!)}` : `Ch. ${ch} · Hal. ${hal}`;
+}
+
+/** Hebrew page title: "ברכות דף ב׳ ע״א" / "ירושלמי ברכות פרק א׳ הלכה א׳". */
+export function hebrewSectionTitle(talmud: Talmud, sectionId: string): string {
+  if (talmud === 'bavli') return `ברכות דף ${hebrewSectionShort(talmud, sectionId)}`;
+  const [ch, hal] = sectionId.split(':').map(Number);
+  return `ירושלמי ברכות פרק ${hebrewNumeral(ch!)} הלכה ${hebrewNumeral(hal!)}`;
+}
+
+/** A Talmud location with optional line span: "Berakhot 2a:1-5" / "ברכות ב׳ ע״א:א׳–ה׳". */
+export function talmudRefLabel(talmud: Talmud, sectionId: string, span: readonly [number, number] | null, lang: UiLang): string {
+  if (lang === 'en') {
+    const book = talmud === 'bavli' ? 'Berakhot' : 'Yerushalmi Berakhot';
+    if (!span) return `${book} ${sectionId}`;
+    return `${book} ${sectionId}:${span[0]}${span[1] !== span[0] ? `-${span[1]}` : ''}`;
+  }
+  const book = talmud === 'bavli' ? 'ברכות' : 'ירושלמי ברכות';
+  const where = `${book} ${hebrewSectionShort(talmud, sectionId)}`;
+  if (!span) return where;
+  return `${where}:${hebrewNumeral(span[0])}${span[1] !== span[0] ? `–${hebrewNumeral(span[1])}` : ''}`;
+}
+
+/** Lines label for margin-rail tooltips, from a span's canonical source ref. */
+export function spanLinesLabel(entry: ParallelEntry | undefined, fallback: string, lang: UiLang): string {
+  const s = entry?.sourceRef;
+  if (lang === 'en' || !s || (s.corpus !== 'bavli' && s.corpus !== 'yerushalmi')) return fallback;
+  const span = s.startSegment ? ([s.startSegment, s.endSegment ?? s.startSegment] as const) : null;
+  return talmudRefLabel(s.corpus, s.sectionId, span, lang);
+}
+
+/** Citation of a parallel's target. Hebrew uses Talmud formatting or Sefaria's heRef (D-022). */
+export function citationLabel(entry: ParallelEntry, lang: UiLang): string {
+  const t = entry.targetRef;
+  if (t.corpus === 'bavli' || t.corpus === 'yerushalmi') {
+    if (lang === 'en') return t.corpus === 'yerushalmi' ? t.canonicalRef.replace('Jerusalem Talmud', 'Yerushalmi') : t.canonicalRef;
+    const span = t.startSegment ? ([t.startSegment, t.endSegment ?? t.startSegment] as const) : null;
+    return talmudRefLabel(t.corpus, t.sectionId, span, 'he');
+  }
+  return lang === 'he' && t.heRef ? t.heRef : t.canonicalRef;
+}
+
+/** Short hint for badge tooltips, e.g. "Direct parallel in the Yerushalmi". */
+export function categoryHint(category: ParallelCategory, entries: ParallelEntry[], lang: UiLang): string {
+  const t = MESSAGES[lang];
+  const corpus: Talmud = entries[0]?.targetRef.corpus === 'bavli' ? 'bavli' : 'yerushalmi';
+  if (category === 'direct-talmud') return t.directParallelIn[corpus];
+  if (category === 'shared-mishnah') return t.sameMishnahIn[corpus];
+  return t.categoryLabel[category];
+}

@@ -13,6 +13,7 @@ import type {
 } from '../../src/core/types';
 import { cleanText, isBlank } from '../cleanText';
 import { type RawTextResponse, pickVersion } from '../rawStore';
+import { hebrewNumeral } from '../../src/core/hebrewNumerals';
 import { parallelId, parseTalmudRef, sefariaUrl, splitIntoPieces } from '../refs';
 import type { BuildContext, StrategyOutput } from './strategy.interface';
 
@@ -175,6 +176,8 @@ export class CompanionResolver {
       sectionId: resp.ref,
       ...(whole ? {} : { startSegment: n, endSegment: e }),
       canonicalRef: snippetId,
+      // Hebrew citation for the Hebrew interface (D-022): Sefaria's own section heRef + Hebrew line numbers.
+      ...(resp.heRef ? { heRef: whole ? resp.heRef : `${resp.heRef}:${hebrewNumeral(n)}${n === e ? '' : `-${hebrewNumeral(e)}`}` } : {}),
     };
     const snippet: ExternalSnippet = {
       snippetId,

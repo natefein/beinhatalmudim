@@ -3,6 +3,7 @@
 //   - "No mapped parallels on this amud/halakha" when a section genuinely has none
 
 import { CATEGORY_META, glyphFor } from '../app/categories';
+import { useI18n } from '../app/i18n';
 import type { MarginSpan } from '../core/parallelService';
 import type { ParallelCategory, Talmud } from '../core/types';
 import { CategoryBadge } from './CategoryBadge';
@@ -20,11 +21,16 @@ interface SectionNotesProps {
 
 export function SectionNotes({ talmud, wholeSpans, empty, allFiltered, activeKey, onOpen }: SectionNotesProps) {
   const unit = talmud === 'bavli' ? 'amud' : 'halakha';
+  const { t, dir } = useI18n();
   if (empty) {
-    return <p className="mt-3 text-sm text-muted">No mapped parallels on this {unit}</p>;
+    return (
+      <p dir={dir} className="mt-3 text-sm text-muted">
+        {t.noParallels(unit)}
+      </p>
+    );
   }
   return (
-    <div className="mt-3 flex flex-wrap items-center gap-2">
+    <div dir={dir} className="mt-3 flex flex-wrap items-center gap-2">
       {wholeSpans.flatMap((span) =>
         span.icons.map((icon) => {
           const entries = span.entries.filter((e) => e.category === icon.category);
@@ -35,19 +41,19 @@ export function SectionNotes({ talmud, wholeSpans, empty, allFiltered, activeKey
               type="button"
               onClick={() => onOpen(span, icon.category)}
               aria-pressed={active}
-              title={`${CATEGORY_META[icon.category].label} for the whole ${unit}`}
+              title={t.wholeSectionTitle(t.categoryLabel[icon.category], unit)}
               className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-rule bg-white py-1 pl-1.5 pr-3 text-xs text-ink-soft transition-colors hover:bg-chrome aria-pressed:border-current"
               style={active ? { color: CATEGORY_META[icon.category].color } : undefined}
             >
               <CategoryBadge category={icon.category} glyph={glyphFor(icon.category, entries)} size={20} />
-              <span>Whole-section parallel</span>
-              <span className="text-muted">· {CATEGORY_META[icon.category].label}</span>
+              <span>{t.wholeSectionParallel}</span>
+              <span className="text-muted">· {t.categoryLabel[icon.category]}</span>
               {icon.count > 1 && <span className="font-semibold">{icon.count}</span>}
             </button>
           );
         }),
       )}
-      {allFiltered && <p className="text-sm text-muted">All parallels on this {unit} are hidden by your filters</p>}
+      {allFiltered && <p className="text-sm text-muted">{t.allFiltered(unit)}</p>}
     </div>
   );
 }

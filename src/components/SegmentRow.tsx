@@ -3,11 +3,13 @@
 
 import type { Ref } from 'react';
 
+import { MESSAGES, useI18n } from '../app/i18n';
 import type { DisplayMode } from '../app/preferences';
 import type { Segment } from '../core/types';
 import { SafeDiffHtml, SafeHtml } from './SafeHtml';
 
-export const TRANSLATION_UNAVAILABLE = 'Translation unavailable for this segment';
+/** English label (the Hebrew interface uses MESSAGES.he.translationUnavailable). */
+export const TRANSLATION_UNAVAILABLE = MESSAGES.en.translationUnavailable;
 
 interface SegmentRowProps {
   segment: Segment;
@@ -24,6 +26,7 @@ interface SegmentRowProps {
 }
 
 export function SegmentRow({ segment, mode, tint, mishnahStart, muted, rowRef, heUnique }: SegmentRowProps) {
+  const { t, lang, dir } = useI18n();
   if (segment.kind === 'hadran') {
     return (
       <div
@@ -33,14 +36,18 @@ export function SegmentRow({ segment, mode, tint, mishnahStart, muted, rowRef, h
         data-kind="hadran"
         className="my-8 flex flex-col items-center gap-1 px-3"
         role="separator"
-        aria-label="End of chapter"
+        aria-label={t.endOfChapter}
       >
         <div className="flex w-full items-center gap-4">
           <span className="h-px flex-1 bg-rule" />
           <SafeHtml as="span" dir="rtl" lang="he" className="font-hebrew text-lg text-muted" html={segment.he} />
           <span className="h-px flex-1 bg-rule" />
         </div>
-        {mode === 'bilingual' && <span className="text-[11px] uppercase tracking-[0.18em] text-muted">End of chapter</span>}
+        {mode === 'bilingual' && (
+          <span dir={dir} className={lang === 'he' ? 'text-xs text-muted' : 'text-[11px] uppercase tracking-[0.18em] text-muted'}>
+            {t.endOfChapter}
+          </span>
+        )}
       </div>
     );
   }
@@ -57,7 +64,7 @@ export function SegmentRow({ segment, mode, tint, mishnahStart, muted, rowRef, h
     >
       {mishnahStart && (
         <div className="mb-0.5 flex items-center justify-end gap-2 text-[11px] font-medium tracking-wide text-mishnah">
-          <span>Mishnah</span>
+          {lang === 'en' && <span>Mishnah</span>}
           <span lang="he" dir="rtl" className="font-hebrew text-sm">
             משנה
           </span>
@@ -72,8 +79,8 @@ export function SegmentRow({ segment, mode, tint, mishnahStart, muted, rowRef, h
         (segment.en ? (
           <SafeHtml dir="ltr" lang="en" className="en-text mt-1" html={segment.en} />
         ) : (
-          <p dir="ltr" className="en-text mt-1 italic text-muted">
-            {TRANSLATION_UNAVAILABLE}
+          <p dir={dir} className="en-text mt-1 italic text-muted">
+            {t.translationUnavailable}
           </p>
         ))}
     </div>

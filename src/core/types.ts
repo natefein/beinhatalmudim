@@ -44,6 +44,9 @@ export interface RefRange {
   endSegment?: number;
   /** e.g. "Berakhot 2a:1-5" or "Jerusalem Talmud Berakhot 1:1:1" */
   canonicalRef: string;
+  /** Tosefta & Midrash targets: Hebrew citation from Sefaria's heRef, e.g. "בראשית רבה מ״ו:ג׳" (D-022).
+   *  Talmud refs are formatted in Hebrew by the UI instead. */
+  heRef?: string;
 }
 
 export interface Edition {

@@ -13,8 +13,9 @@ import type { ReaderLocation } from '../app/urlState';
 import type { ParallelGroup, ResolvedParallel } from '../core/parallelService';
 import { CATEGORY_ORDER, type ParallelCategory, type ParallelEntry } from '../core/types';
 import { CategoryBadge } from './CategoryBadge';
-import { ParallelCard, PassageView, citationOf } from './ParallelCard';
+import { ParallelCard, PassageView } from './ParallelCard';
 import { glyphFor } from '../app/categories';
+import { citationLabel, langOf, talmudRefLabel, useI18n } from '../app/i18n';
 
 interface CompanionPaneProps {
   loc: ReaderLocation;
@@ -34,11 +35,7 @@ interface CompanionPaneProps {
   diff: ParallelDiff | null;
 }
 
-const sourceLabel = (loc: ReaderLocation) => {
-  const book = loc.talmud === 'bavli' ? 'Berakhot' : 'Yerushalmi Berakhot';
-  if (!loc.span) return `${book} ${loc.sectionId}`;
-  return `${book} ${loc.sectionId}:${loc.span[0]}${loc.span[1] !== loc.span[0] ? `-${loc.span[1]}` : ''}`;
-};
+const sourceLabel = (loc: ReaderLocation, lang: 'en' | 'he') => talmudRefLabel(loc.talmud, loc.sectionId, loc.span, lang);
 
 /** Parallels for exactly the open span (falls back to anything overlapping it). */
 function useSpanGroups(loc: ReaderLocation) {
@@ -78,6 +75,7 @@ function Frame({ variant, accent, title, subtitle, onClose, scrollRef, actions, 
   const panelRef = useRef<HTMLDivElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const drag = useRef<{ y: number } | null>(null);
+  const { t, dir } = useI18n();
 
   useEffect(() => {
     headingRef.current?.focus({ preventScroll: true });
@@ -110,7 +108,7 @@ function Frame({ variant, accent, title, subtitle, onClose, scrollRef, actions, 
       {variant === 'drawer' && (
         <button
           type="button"
-          aria-label={expanded ? 'Collapse panel' : 'Expand panel'}
+          aria-label={expanded ? t.collapsePanel : t.expandPanel}
           className="mx-auto flex h-6 w-full touch-none items-center justify-center"
           onClick={() => setExpanded((x) => !x)}
           onPointerDown={(e) => {
@@ -134,17 +132,19 @@ function Frame({ variant, accent, title, subtitle, onClose, scrollRef, actions, 
       )}
       <div className="flex items-start gap-3 px-4 py-2.5">
         <div className="min-w-0 flex-1">
-          <h2 ref={headingRef} tabIndex={-1} className="truncate text-sm font-semibold text-ink outline-none">
+          <h2 ref={headingRef} tabIndex={-1} dir={dir} className="truncate text-sm font-semibold text-ink outline-none">
             {title}
           </h2>
-          <p className="truncate text-xs text-muted">{subtitle}</p>
+          <p dir={dir} className="truncate text-xs text-muted">
+            {subtitle}
+          </p>
           {notice}
         </div>
         {actions}
         <button
           type="button"
           onClick={onClose}
-          aria-label="Close parallel"
+          aria-label={t.closeParallel}
           className={`grid ${variant === 'drawer' ? 'min-h-11 min-w-11' : 'min-h-9 min-w-9'} place-items-center rounded-md text-lg text-ink-soft transition-colors hover:bg-chrome`}
         >
           ×
@@ -161,7 +161,7 @@ function Frame({ variant, accent, title, subtitle, onClose, scrollRef, actions, 
 
   if (variant === 'split') {
     return (
-      <section aria-label="Parallel passage" className="flex h-full flex-col bg-white">
+      <section aria-label={t.parallelPassage} className="flex h-full flex-col bg-white">
         {header}
         {body}
       </section>
@@ -172,7 +172,7 @@ function Frame({ variant, accent, title, subtitle, onClose, scrollRef, actions, 
       ref={panelRef}
       role="dialog"
       aria-modal="false"
-      aria-label="Parallel passage"
+      aria-label={t.parallelPassage}
       className="fixed inset-x-0 bottom-0 z-30 flex flex-col rounded-t-2xl border-t border-rule bg-white shadow-[0_-12px_40px_rgba(0,0,0,0.12)] transition-[height] duration-300"
       style={{ height: expanded ? '92dvh' : '50dvh' }}
     >
@@ -188,6 +188,8 @@ export function CompanionPane(props: CompanionPaneProps) {
   const entry = selected.data ?? null;
   const canDiff = Boolean(resolved.data?.passage && loc.span);
   const total = groups.data?.reduce((n, g) => n + g.entries.length, 0) ?? 0;
+  const { t, lang, dir } = useI18n();
+  const source = sourceLabel(loc, lang);
 
   // Reset the companion scroll position whenever its content changes.
   useEffect(() => {
@@ -208,19 +210,19 @@ export function CompanionPane(props: CompanionPaneProps) {
               type="button"
               onClick={onToggleDiff}
               aria-pressed={diffOn}
-              title="Highlight words that differ between the two Hebrew/Aramaic passages"
+              title={t.diffTitle}
               className={`mt-0.5 inline-flex ${variant === 'drawer' ? 'min-h-11' : 'min-h-8'} shrink-0 items-center gap-1.5 rounded-full border border-rule px-3 text-xs font-medium text-ink-soft transition-colors hover:bg-chrome aria-pressed:border-[var(--color-diff-line)] aria-pressed:bg-[var(--color-diff)] aria-pressed:text-ink`}
             >
               <span aria-hidden className="inline-block h-2 w-2 rounded-full border border-[var(--color-diff-line)]" style={{ background: diffOn ? 'var(--color-diff-line)' : 'transparent' }} />
-              Diff
+              {t.diff}
             </button>
           )
         }
         notice={
           diffOn &&
           diff?.lowOverlap && (
-            <p role="note" aria-live="polite" className="mt-1 text-xs italic text-ink-soft">
-              Low verbal overlap, mostly thematic parallel
+            <p role="note" aria-live="polite" dir={dir} className={`mt-1 text-xs text-ink-soft ${lang === 'he' ? '' : 'italic'}`}>
+              {t.lowOverlap}
             </p>
           )
         }
@@ -228,22 +230,22 @@ export function CompanionPane(props: CompanionPaneProps) {
           entry ? (
             <span className="inline-flex items-center gap-2">
               <CategoryBadge category={entry.category} glyph={glyphFor(entry.category, [entry])} size={18} />
-              {citationOf(entry)}
+              <span lang={langOf(citationLabel(entry, lang))}>{citationLabel(entry, lang)}</span>
             </span>
           ) : (
-            'Loading…'
+            t.loading
           )
         }
-        subtitle={entry ? `${CATEGORY_META[entry.category].label} · from ${sourceLabel(loc)}` : ''}
+        subtitle={entry ? t.fromSource(t.categoryLabel[entry.category], source) : ''}
       >
         {total > 1 && (
-          <button type="button" onClick={onShowList} className="mb-3 ml-3 text-sm text-ink-soft underline decoration-rule underline-offset-4 hover:text-ink">
-            ← All {total} parallels for {sourceLabel(loc)}
+          <button type="button" onClick={onShowList} dir={dir} className="mb-3 mx-3 block text-sm text-ink-soft underline decoration-rule underline-offset-4 hover:text-ink">
+            {t.allParallels(total, source)}
           </button>
         )}
-        {selected.data === null && !selected.loading && <p className="px-3 text-sm text-muted">This parallel is not available.</p>}
+        {selected.data === null && !selected.loading && <p dir={dir} className="px-3 text-sm text-muted">{t.parallelUnavailable}</p>}
         {resolved.data && <PassageView resolved={resolved.data} mode={mode} onPivot={onPivot} marks={diffOn && diff && !diff.lowOverlap ? diff.companion : null} />}
-        {resolved.loading && <p className="px-3 text-sm text-muted">Loading…</p>}
+        {resolved.loading && <p dir={dir} className="px-3 text-sm text-muted">{t.loading}</p>}
       </Frame>
     );
   }
@@ -254,17 +256,18 @@ export function CompanionPane(props: CompanionPaneProps) {
       accent={loc.cat ? CATEGORY_META[loc.cat].color : 'var(--color-ink-soft)'}
       scrollRef={scrollRef}
       onClose={onClose}
-      title={`Parallels · ${sourceLabel(loc)}`}
-      subtitle={groups.data ? `${total} passage${total === 1 ? '' : 's'}` : 'Loading…'}
+      title={t.parallelsFor(source)}
+      subtitle={groups.data ? t.passageCount(total) : t.loading}
     >
       <div className="space-y-6 px-1">
         {groups.data?.map((g) => (
-          <section key={g.category} aria-label={CATEGORY_META[g.category].label} data-group={g.category}>
+          <section key={g.category} aria-label={t.categoryLabel[g.category]} data-group={g.category}>
             <h3
-              className="mb-2 flex items-center gap-2 px-1 text-xs font-semibold uppercase tracking-[0.12em]"
+              dir={dir}
+              className={`mb-2 flex items-center gap-2 px-1 font-semibold ${lang === 'he' ? 'text-sm' : 'text-xs uppercase tracking-[0.12em]'}`}
               style={{ color: CATEGORY_META[g.category].color }}
             >
-              {CATEGORY_META[g.category].label}
+              {t.categoryLabel[g.category]}
               <span className="font-normal text-muted">{g.entries.length}</span>
             </h3>
             <div className="space-y-2">

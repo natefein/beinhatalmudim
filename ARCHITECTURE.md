@@ -8,7 +8,7 @@ System architecture, build-time strategy pipeline, range-aware data schemas, and
 
 - **Frontend Framework:** React 19 + TypeScript (bundled with Vite)
 
-- **Routing / State:** URL-driven navigation via a small History API wrapper (`src/app/urlState.ts`) as the single source of truth for active Talmud, section, segment, and open parallel panel state; per-viewer display preferences in localStorage (D-018)
+- **Routing / State:** URL-driven navigation via a small History API wrapper (`src/app/urlState.ts`) as the single source of truth for active Talmud, section, segment, and open parallel panel state; per-viewer display preferences (display mode, filters, interface language) in localStorage (D-018, D-022)
 
 - **Styling:** Tailwind CSS 4 via `@tailwindcss/vite`, design tokens in `src/index.css`; SBL Hebrew (public/fonts, with Frank Ruhl Libre / Noto Serif Hebrew fallbacks) for Hebrew, Source Serif 4 for English translation and Plus Jakarta Sans for UI chrome, all self-hosted (D-019) (explicit LTR outer frame, explicit dir="rtl" lang="he" on Hebrew blocks)
 
@@ -57,6 +57,7 @@ yefeh-einayim/
 │   │   ├── paths.ts                     # public/data/ file-naming rules shared by pipeline and repository
 │   │   ├── refRange.ts                  # parseRef() + rangesOverlap() for URLs and golden-set matching
 │   │   ├── hebrewDiff.ts                # Pure Hebrew-aware word LCS diff + phrase-overlap guard (D-020)
+│   │   ├── hebrewNumerals.ts            # Gematria in Sefaria style (א׳, י״א, ט״ו), shared by pipeline and UI (D-022)
 │   │   ├── repositories/
 │   │   │   ├── repository.interface.ts  # Async data-access contract
 │   │   │   └── staticJsonRepository.ts  # MVP implementation fetching per-section JSON from public/data/
@@ -64,8 +65,9 @@ yefeh-einayim/
 │   ├── app/                             # UI wiring (no rendering of text)
 │   │   ├── DataProvider.tsx             # Creates the repository + ParallelService; useSection/useMarginSpans hooks
 │   │   ├── urlState.ts                  # parse/format URL <-> ReaderLocation, history push/replace
-│   │   ├── preferences.ts               # localStorage display mode + hidden categories (D-018)
-│   │   ├── categories.ts                # Badge labels, shapes, colours, Hebrew glyphs
+│   │   ├── preferences.ts               # localStorage display mode, hidden categories, interface language (D-018, D-022)
+│   │   ├── i18n.ts                      # English/Hebrew UI dictionary, useI18n(), Hebrew location + citation labels (D-022)
+│   │   ├── categories.ts                # Badge shapes, colours, Hebrew glyphs (names live in i18n.ts)
 │   │   ├── scrollAnchor.ts              # Keeps the visible line in place on Bilingual/Hebrew toggle
 │   │   ├── parallelDiff.ts              # Primary span vs open parallel -> per-line diff marks (D-020)
 │   │   └── useMediaQuery.ts             # Desktop split vs mobile drawer (768px)
@@ -73,7 +75,7 @@ yefeh-einayim/
 │   │   ├── SafeHtml.tsx                 # The only HTML renderer (dompurify: b, i, em, strong, br); SafeDiffHtml for diff marks
 │   │   ├── CategoryBadge.tsx            # Shape + Hebrew letter badge
 │   │   ├── SectionNotes.tsx             # Whole-section pills / "No mapped parallels" note
-│   │   ├── TopBar.tsx                   # Talmud switcher, dynamic location picker, Prev/Next, icon filters, display toggle
+│   │   ├── TopBar.tsx                   # Talmud switcher, dynamic location picker, Prev/Next, icon filters, display toggle, ע / E language switch
 │   │   ├── ReaderPane.tsx               # Primary reading column with Mesoret HaShas margin rail
 │   │   ├── MarginRail.tsx               # Source icons + vertical span brackets (44px mobile tap targets)
 │   │   ├── SegmentRow.tsx               # Stacked RTL Hebrew above LTR English with highlight state
@@ -91,6 +93,7 @@ yefeh-einayim/
     ├── goldenSet.test.ts                # Validates the 15 golden entries through repository + service
     ├── dataLayer.test.ts                # StaticJsonRepository + ParallelService contract tests
     ├── hebrewDiff.test.ts               # Diff normalization, Berakhot reference pairs, low-overlap guard
+    ├── i18n.test.ts                     # Dictionary completeness, no English in Hebrew strings, numerals, Hebrew citations
     ├── ui.test.tsx                      # Reader behaviour in jsdom (RTL, rail, pills, pivot, drawer, prefs, footer)
     ├── uiBoundary.test.ts               # Components never fetch / reach Sefaria / bypass SafeHtml
     ├── setup.ts
@@ -162,6 +165,7 @@ export interface RefRange {
   startSegment?: number;   // Omit if pointing to an entire section/halakha
   endSegment?: number;     // Equals startSegment for a single line
   canonicalRef: string;    // e.g. "Berakhot 2a:1-5" or "Jerusalem Talmud Berakhot 1:1:1"
+  heRef?: string;          // Tosefta/Midrash targets only: Sefaria's Hebrew citation, e.g. "בראשית רבה מ״ו:ג׳" (D-022)
 }
 ```
 

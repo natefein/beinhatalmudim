@@ -447,3 +447,145 @@ describe('About dialog', () => {
     expect(screen.getByRole('complementary')).toBeTruthy();
   });
 });
+
+// ---------------------------------------------------------------- interface language ע / E (D-022)
+describe('Interface language (ע / E)', () => {
+  const toHebrew = () => fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
+  const toEnglish = () => fireEvent.click(screen.getByRole('button', { name: 'English interface' }));
+  const bar = () => document.querySelector('header')!;
+  const primaryHe = () => screen.getByRole('main', { name: 'הטקסט הראשי' });
+
+  it('defaults to English, switches every top-bar control to Hebrew, persists across reload, and switches back', async () => {
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    expect(screen.getByRole('button', { name: 'English interface' }).getAttribute('aria-pressed')).toBe('true');
+    expect(window.localStorage.getItem(STORAGE_KEYS.uiLang)).toBe('"en"');
+
+    toHebrew();
+    await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
+    const b = within(bar());
+    for (const name of ['בבלי', 'ירושלמי', 'דו-לשוני', 'עברית בלבד', 'הקטע הקודם', 'הקטע הבא', 'חזרה', 'אודות בין התלמודים'])
+      expect(b.getByRole('button', { name })).toBeTruthy();
+    for (const pill of ['משנה', 'תלמוד', 'תוספתא', 'מדרש']) expect(b.getByRole('button', { name: pill })).toBeTruthy();
+    expect(b.getByRole('button', { name: 'תוספתא' }).getAttribute('title')).toBe('הסתרת תוספתא');
+    expect((b.getByRole('combobox') as HTMLSelectElement).selectedOptions[0]!.textContent).toBe('דף ב׳ ע״א');
+    expect(b.getByText('בין התלמודים')).toBeTruthy();
+    expect(bar().textContent).not.toMatch(/Bavli|Yerushalmi|Bilingual|About|Mishnah|Midrash/);
+
+    // Hebrew chrome is marked lang="he"; the frame stays LTR (primary left, companion right).
+    const root = bar().parentElement!;
+    expect(root.getAttribute('lang')).toBe('he');
+    expect(root.getAttribute('dir')).toBe('ltr');
+    expect(document.documentElement.lang).toBe('he');
+    expect(primaryHe().closest('[dir="rtl"]')).toBeNull();
+    // Reader chrome
+    expect(screen.getByRole('main', { name: 'הטקסט הראשי' })).toBeTruthy();
+    expect(screen.getAllByRole('button', { name: /הבא · ב׳ ע״ב/ }).length).toBe(2);
+    expect(window.localStorage.getItem(STORAGE_KEYS.uiLang)).toBe('"he"');
+
+    // Reload: the preference survives.
+    cleanup();
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
+    expect(screen.getByRole('button', { name: 'ממשק בעברית' }).getAttribute('aria-pressed')).toBe('true');
+
+    toEnglish();
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    expect(within(bar()).getByRole('button', { name: 'Bilingual' })).toBeTruthy();
+    expect(within(bar()).getByText('Bein haTalmudim')).toBeTruthy();
+    expect(document.documentElement.lang).toBe('en');
+    expect(window.localStorage.getItem(STORAGE_KEYS.uiLang)).toBe('"en"');
+  });
+
+  it('keeps the text display mode separate: Hebrew interface can still show the English translation', async () => {
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
+    expect(primaryHe().querySelector('.en-text')).toBeTruthy(); // bilingual is still the default
+    fireEvent.click(screen.getByRole('button', { name: 'עברית בלבד' }));
+    await waitFor(() => expect(primaryHe().querySelector('.en-text')).toBeNull());
+    expect(screen.getByRole('button', { name: 'ממשק בעברית' }).getAttribute('aria-pressed')).toBe('true');
+    fireEvent.click(screen.getByRole('button', { name: 'דו-לשוני' }));
+    await waitFor(() => expect(primaryHe().querySelector('.en-text')).toBeTruthy());
+  });
+
+  it('translates the companion pane: citation, subtitle, Diff toggle, thematic note, close button', async () => {
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/bavli/3b?span=1-32&parallel=p-b-3b.1_32--y-3.1.25&cat=direct-talmud');
+    const header = (await waitFor(() => document.querySelector<HTMLElement>('[data-companion-header]')))!;
+    await waitFor(() => expect(header.textContent).toContain('ירושלמי ברכות ג׳:א׳:כ״ה'));
+    expect(header.textContent).toContain('מקבילה תלמודית · מתוך ברכות ג׳ ע״ב:א׳–ל״ב');
+    expect(within(header).getByRole('button', { name: 'סגירת המקבילה' })).toBeTruthy();
+    const diff = await within(header).findByRole('button', { name: /השוואה/ });
+    expect(diff.getAttribute('title')).toBe('הדגשת המילים השונות בין שני הקטעים בעברית ובארמית');
+    fireEvent.click(diff);
+    const note = await within(header).findByRole('note');
+    expect(note.textContent).toBe('חפיפה מילולית נמוכה — מקבילה רעיונית בעיקר');
+    expect(note.getAttribute('dir')).toBe('rtl');
+    expect(screen.getByRole('button', { name: 'פתח כטקסט ראשי' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: /צפייה בספריא/ })).toBeTruthy();
+    expect(header.textContent).not.toMatch(/[A-Za-z]/);
+  });
+
+  it('uses Sefaria’s Hebrew citation for Midrash and translates the list view and Sefaria link', async () => {
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/bavli/2a?span=13-13&cat=midrash');
+    const header = (await waitFor(() => document.querySelector<HTMLElement>('[data-companion-header]')))!;
+    await waitFor(() => expect(header.textContent).toContain('מקבילות · ברכות ב׳ ע״א:י״ג'));
+    const card = await screen.findByRole('button', { name: /ספרא, אמור/ });
+    fireEvent.click(card);
+    await waitFor(() => expect(header.textContent).toContain('ספרא, אמור'));
+    expect(header.textContent).toContain('מדרש · מתוך ברכות ב׳ ע״א:י״ג');
+    expect(await screen.findByRole('link', { name: /המשך בספריא/ })).toBeTruthy();
+  });
+
+  it('translates the About dialog (RTL Hebrew prose, live counts) and the footer credits', async () => {
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
+
+    const footer = screen.getByRole('contentinfo', { name: 'מקורות ורישיונות' });
+    expect(footer.getAttribute('dir')).toBe('rtl');
+    expect(footer.getAttribute('lang')).toBe('he');
+    expect(footer.textContent).toContain('הטקסטים והקישורים באדיבות');
+    expect(footer.textContent).toContain('לשימוש לא מסחרי בלבד');
+    // Official edition and license identifiers stay exact, isolated as LTR English.
+    const ids = [...footer.querySelectorAll('bdi[lang="en"][dir="ltr"]')].map((e) => e.textContent).join(' ');
+    expect(ids).toContain('William Davidson');
+    expect(ids).toContain('CC-BY-NC');
+    expect(ids).toContain('Guggenheimer');
+    expect(ids).toContain('(CC-BY)');
+
+    fireEvent.click(within(footer).getByRole('button', { name: 'אודות בין התלמודים' }));
+    const d = await screen.findByRole('dialog', { name: 'אודות בין התלמודים' });
+    expect(d.getAttribute('dir')).toBe('rtl');
+    expect(d.getAttribute('lang')).toBe('he');
+    for (const h of ['מה בנינו עד כה', 'למה בנינו זאת כך', 'מה עוד נשאר לעשות']) expect(within(d).getByRole('heading', { name: h })).toBeTruthy();
+    expect(d.textContent).toContain('125 עמודים בבבלי (2,749 שורות)');
+    expect(d.textContent).toContain('58 הלכות בירושלמי (655 שורות)');
+    expect(d.textContent).toContain('יפה עיניים');
+    fireEvent.click(within(d).getByRole('button', { name: 'סגירת חלון האודות' }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+  });
+});
+
+describe('About dialog contact link', () => {
+  for (const [lang, title, heading] of [
+    ['en', 'About Bein haTalmudim', 'Contact'],
+    ['he', 'אודות בין התלמודים', 'יצירת קשר'],
+  ] as const) {
+    it(`shows a mailto link to natefein@gmail.com in ${lang === 'en' ? 'English' : 'Hebrew'} mode`, async () => {
+      window.localStorage.setItem(STORAGE_KEYS.uiLang, JSON.stringify(lang));
+      renderAt('/bavli/2a');
+      fireEvent.click((await screen.findAllByRole('button', { name: title }))[0]!);
+      const d = await screen.findByRole('dialog', { name: title });
+      expect(within(d).getByRole('heading', { name: heading })).toBeTruthy();
+      const link = within(d).getByRole('link', { name: 'natefein@gmail.com' });
+      expect(link.getAttribute('href')).toBe('mailto:natefein@gmail.com');
+      // The address is an isolated LTR run, so it never reverses inside Hebrew text.
+      expect(link.getAttribute('dir')).toBe('ltr');
+      expect(link.getAttribute('lang')).toBe('en');
+      expect(link.parentElement!.textContent).toContain(lang === 'en' ? 'Questions, feedback, or corrections? Email' : 'שאלות, הערות או תיקונים? כתבו ל־');
+    });
+  }
+});

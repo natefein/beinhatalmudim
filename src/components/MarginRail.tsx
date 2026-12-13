@@ -7,7 +7,8 @@
 
 import { type RefObject, useCallback, useEffect, useLayoutEffect, useState } from 'react';
 
-import { CATEGORY_META, glyphFor, hintFor } from '../app/categories';
+import { CATEGORY_META, glyphFor } from '../app/categories';
+import { categoryHint, spanLinesLabel, useI18n } from '../app/i18n';
 import type { MarginSpan } from '../core/parallelService';
 import type { ParallelCategory } from '../core/types';
 import { CategoryBadge } from './CategoryBadge';
@@ -52,6 +53,7 @@ function assignLanes(spans: MarginSpan[]): Map<string, number> {
 
 export function MarginRail({ spans, rowEls, columnRef, layoutKey, activeKey, compact, onOpen }: MarginRailProps) {
   const [placed, setPlaced] = useState<Placed[]>([]);
+  const { t, lang } = useI18n();
   const iconBox = compact ? 44 : 34;
 
   const measure = useCallback(() => {
@@ -141,8 +143,8 @@ export function MarginRail({ spans, rowEls, columnRef, layoutKey, activeKey, com
         <div key={`c|${line}`} className="absolute left-0 flex flex-col" style={{ top, gap: ICON_GAP }}>
           {items.map(({ span, category, count }) => {
             const entries = span.entries.filter((e) => e.category === category);
-            const hint = hintFor(category, entries);
-            const label = `${hint}${count > 1 ? ` (${count} passages)` : ''} for ${span.key}`;
+            const hint = categoryHint(category, entries, lang);
+            const label = t.railIcon(hint, count, spanLinesLabel(entries[0], span.key, lang));
             const active = activeKey === span.key;
             return (
               <button
