@@ -270,3 +270,17 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - **Layout:** the filter pills now sit on their own second row below **1400px** (was 1180px). At 1180–1280px the extra select made one control drop onto a row of its own; now the bar is one row from 1400px, two even rows from 1024 to 1399px, and wraps as before on tablets and phones. No horizontal scrolling at any width, in either language.
   - **Back arrow:** the top-bar back button is now a drawn chevron instead of the "‹" character, which a Hebrew fallback font drew mirrored in Hebrew mode.
 - **Reason:** Readers can see where the project is heading and jump to any amud or halakha in one step, without the app pretending to cover tractates it doesn't have yet.
+
+#### D-025: Calmer, Grouped Top Bar
+
+- **Date:** 2026-12-13
+- **Decision:** the top bar is regrouped into a clear visual hierarchy, so fewer controls compete with the text:
+  - **One solid control:** only the Bavli / Yerushalmi switch keeps the filled black segment, because it is the primary navigation.
+  - **Location cluster:** tractate (D-024), ← , the daf / halakha picker and → now sit in one bordered box with hairline dividers, instead of three loose controls with gaps. The dividers are physical left borders, because Tailwind's `divide-x` is logical and drew them on the wrong side of the right-to-left selects in Hebrew mode. A disabled arrow dims only its glyph, not its divider. On phones each part is 44px tall.
+  - **Filter pills:** neutral outlines (rule-grey border, ink-soft label). The small category badge is the only colour, and it matches the margin-rail icons. A filter that is off shows a dashed outline, a muted label and a greyscale, faded badge. The four saturated coloured borders are gone.
+  - **Two right-hand switches, two different looks:**
+    - **Text display mode** (Bilingual / עברית): a soft grey track with a white chip for the active option. It affects the reading surface, so it stays visible but quiet.
+    - **Interface language** (ע · E): two plain text letters; the active one is darker, semibold and underlined. It sits after a hairline divider, next to About, as a utility.
+  - **Brand:** a little more breathing room (12px gaps, tighter title-to-subtitle leading, 20px left padding from 640px), and a hairline divider between the brand and the controls. The back chevron is optically aligned to the edge.
+- **Unchanged:** every control keeps its role, accessible name and `aria-pressed` state, so all 206 tests pass without edits. Breakpoints are the same as D-024: one row from 1400px, two rows from 1024 to 1399px, wrapping on tablets and phones, and no horizontal scrolling in either language.
+- **Reason:** The header should feel like one calm instrument panel above the Gemara, not a row of equally loud buttons.
