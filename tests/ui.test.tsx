@@ -1,0 +1,373 @@
+// @vitest-environment jsdom
+// Milestone 3 UI tests, written against SPEC.md requirements (rendered with the real data layer
+// over an in-memory build of raw/, so they never depend on public/data on disk).
+
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+
+import { App } from '../src/App';
+import { DataProvider } from '../src/app/DataProvider';
+import { STORAGE_KEYS } from '../src/app/preferences';
+import { captureAnchor, restoreAnchor } from '../src/app/scrollAnchor';
+import { DEFAULT_LOCATION, formatLocation, parseLocation } from '../src/app/urlState';
+import { AttributionFooter } from '../src/components/AttributionFooter';
+import { SafeDiffHtml, SafeHtml, plainTextOf, sanitize } from '../src/components/SafeHtml';
+import { SegmentRow, TRANSLATION_UNAVAILABLE } from '../src/components/SegmentRow';
+import { StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
+import type { DataManifest, Segment } from '../src/core/types';
+import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
+
+const manifest = (): DataManifest => JSON.parse(builtFiles().get('manifest.json')!);
+
+function renderAt(url: string) {
+  window.history.replaceState(null, '', url);
+  const repo = new StaticJsonRepository(inMemoryLoader());
+  return render(
+    <DataProvider repo={repo}>
+      <App />
+    </DataProvider>,
+  );
+}
+
+const path = () => window.location.pathname + window.location.search;
+const primary = () => screen.getByRole('main', { name: 'Primary text' });
+
+beforeEach(() => {
+  window.localStorage.clear();
+  (globalThis as { __desktop?: boolean }).__desktop = true;
+});
+afterEach(() => cleanup());
+
+// ---------------------------------------------------------------- sanitizing (CLAUDE.md §5)
+describe('SafeHtml', () => {
+  it('keeps only b, i, em, strong, br and strips every attribute', () => {
+    const out = sanitize('<b onclick="x()">a</b><i>b</i><em>c</em><strong>d</strong><br><span style="color:red">e</span><script>alert(1)</script><a href="javascript:x">f</a><img src=x onerror=y>');
+    expect(out).toBe('<b>a</b><i>b</i><em>c</em><strong>d</strong><br>ef');
+  });
+
+  it('never renders a script or link element', () => {
+    const { container } = render(<SafeHtml html={'<sup class="footnote">1</sup><script>x</script><a href="https://x">y</a>'} />);
+    expect(container.querySelector('script, a, sup, [class]')).toBeNull();
+  });
+});
+
+// ---------------------------------------------------------------- segment rows (D-002, D-015)
+describe('SegmentRow', () => {
+  const text: Segment = { index: 3, id: 'Berakhot 2a:3', he: 'מֵאֵימָתַי', en: 'From when', kind: 'text', isMishnah: false } as Segment;
+
+  it('marks Hebrew with dir="rtl" lang="he" and stacks English below in bilingual mode', () => {
+    const { container } = render(<SegmentRow segment={text} mode="bilingual" />);
+    const he = container.querySelector('[lang="he"]')!;
+    expect(he.getAttribute('dir')).toBe('rtl');
+    expect(he.textContent).toBe('מֵאֵימָתַי');
+    expect(screen.getByText('From when')).toBeTruthy();
+    expect(he.compareDocumentPosition(screen.getByText('From when')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
+  it('hides English in Hebrew-only mode', () => {
+    render(<SegmentRow segment={text} mode="hebrew" />);
+    expect(screen.queryByText('From when')).toBeNull();
+  });
+
+  it('labels a genuinely missing translation, but renders the hadran as a quiet divider', () => {
+    const missing = { ...text, en: '' } as Segment;
+    const { unmount } = render(<SegmentRow segment={missing} mode="bilingual" />);
+    expect(screen.getByText(TRANSLATION_UNAVAILABLE)).toBeTruthy();
+    unmount();
+
+    const hadran = { ...text, en: '', kind: 'hadran', he: 'הדרן עלך מאימתי' } as Segment;
+    render(<SegmentRow segment={hadran} mode="bilingual" />);
+    expect(screen.getByRole('separator', { name: 'End of chapter' })).toBeTruthy();
+    expect(screen.queryByText(TRANSLATION_UNAVAILABLE)).toBeNull();
+  });
+});
+
+// ---------------------------------------------------------------- URL state (D-009)
+describe('URL state', () => {
+  it('round-trips every reader parameter', () => {
+    const loc = parseLocation('/yerushalmi/1:1', '?span=1-5&parallel=p-y-1.1.1--b-2a.1_5&cat=shared-mishnah&highlight=3')!;
+    expect(loc).toEqual({
+      talmud: 'yerushalmi',
+      sectionId: '1:1',
+      span: [1, 5],
+      parallel: 'p-y-1.1.1--b-2a.1_5',
+      cat: 'shared-mishnah',
+      highlight: [3, 3],
+    });
+    expect(formatLocation(loc)).toBe('/yerushalmi/1:1?span=1-5&parallel=p-y-1.1.1--b-2a.1_5&cat=shared-mishnah&highlight=3');
+    expect(formatLocation(DEFAULT_LOCATION)).toBe('/bavli/2a');
+  });
+
+  it('rejects malformed paths and ignores malformed parameters', () => {
+    expect(parseLocation('/bavli/1:1', '')).toBeNull();
+    expect(parseLocation('/yerushalmi/2a', '')).toBeNull();
+    expect(parseLocation('/mishnah/1:1', '')).toBeNull();
+    const loc = parseLocation('/bavli/2a', '?span=5-2&cat=commentary&highlight=x')!;
+    expect(loc.span).toBeNull();
+    expect(loc.cat).toBeNull();
+    expect(loc.highlight).toBeNull();
+  });
+});
+
+// ---------------------------------------------------------------- scroll anchoring (SPEC §6)
+describe('scroll anchor', () => {
+  it('puts the first visible line back at the same offset after a reflow', () => {
+    const box = document.createElement('div');
+    box.innerHTML = '<div data-anchor="a"></div><div data-anchor="b"></div>';
+    document.body.appendChild(box);
+    const [a, b] = Array.from(box.children) as HTMLElement[];
+    let bTop = 40;
+    const rect = (top: number, h: number) => ({ top, bottom: top + h, left: 0, right: 0, width: 0, height: h, x: 0, y: top, toJSON() {} });
+    box.getBoundingClientRect = () => rect(0, 500);
+    a!.getBoundingClientRect = () => rect(bTop - 100 - box.scrollTop, 100);
+    b!.getBoundingClientRect = () => rect(bTop - box.scrollTop, 100);
+
+    const anchor = captureAnchor(box);
+    expect(anchor).toEqual({ id: 'a', offset: -60 });
+    bTop = 240; // English lines removed/added above: everything shifts down 200px
+    restoreAnchor(box, anchor);
+    expect(box.scrollTop).toBe(200);
+    box.remove();
+  });
+});
+
+// ---------------------------------------------------------------- attribution (D-010, D-018)
+describe('AttributionFooter', () => {
+  it('credits Sefaria, the pinned Talmud editions with licenses, and only used companion editions', () => {
+    const m = manifest();
+    render(<AttributionFooter manifest={m} />);
+    const footer = screen.getByRole('contentinfo', { name: 'Sources and licenses' });
+    expect(within(footer).getByRole('link', { name: 'Sefaria' }).getAttribute('href')).toBe('https://www.sefaria.org');
+    expect(footer.textContent).toContain('William Davidson');
+    expect(footer.textContent).toContain('CC-BY-NC');
+    expect(footer.textContent).toContain('Guggenheimer');
+    expect(footer.textContent).toContain('(CC-BY)');
+    expect(footer.textContent).not.toMatch(/unknown/i);
+    expect(footer.textContent).not.toMatch(/Otzar Midrashim/);
+    const items = within(footer).getAllByRole('listitem');
+    expect(items).toHaveLength(Object.keys(m.usedCompanionEditions).length);
+    expect(items.length).toBeGreaterThan(0);
+  });
+});
+
+// ---------------------------------------------------------------- the reader (SPEC §4–6)
+describe('Reader', () => {
+  it('redirects / to Berakhot 2a and renders Hebrew blocks with explicit RTL inside an LTR frame', async () => {
+    renderAt('/');
+    await waitFor(() => expect(path()).toBe('/bavli/2a'));
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    const blocks = primary().querySelectorAll('[data-kind="text"] [lang="he"]');
+    expect(blocks.length).toBeGreaterThan(5);
+    blocks.forEach((b) => expect(b.getAttribute('dir')).toBe('rtl'));
+    expect(primary().closest('[dir="rtl"]')).toBeNull();
+  });
+
+  it('shows margin icons with a count for multi-target spans; only the icons are clickable', async () => {
+    renderAt('/bavli/2b');
+    const icons = await waitFor(() => {
+      const found = primary().querySelectorAll<HTMLButtonElement>('button[data-category]');
+      expect(found.length).toBeGreaterThan(0);
+      return found;
+    });
+    const multi = Array.from(icons).find((b) => b.querySelector('sup'));
+    expect(multi).toBeTruthy();
+    expect(multi!.getAttribute('aria-label')).toMatch(/\(\d+ passages\)/);
+    // Text rows are not interactive: clicking a line opens nothing.
+    fireEvent.click(primary().querySelector('[data-kind="text"]')!);
+    expect(path()).toBe('/bavli/2b');
+  });
+
+  it('opens a shared-mishnah parallel, pivots to the Yerushalmi with the reverse link, and Back returns', async () => {
+    renderAt('/bavli/2a');
+    const icon = await waitFor(() => {
+      const b = primary().querySelector<HTMLButtonElement>('button[data-category="shared-mishnah"]');
+      expect(b).toBeTruthy();
+      return b!;
+    });
+    fireEvent.click(icon);
+    await waitFor(() => expect(path()).toBe('/bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah'));
+    const companion = await screen.findByRole('complementary');
+    expect(within(companion).getByText('Yerushalmi Berakhot 1:1:1')).toBeTruthy();
+
+    fireEvent.click(await within(companion).findByRole('button', { name: /Open as Primary/ }));
+    await waitFor(() =>
+      expect(path()).toBe('/yerushalmi/1:1?span=1&parallel=p-y-1.1.1--b-2a.1_5&cat=shared-mishnah&highlight=1'),
+    );
+    await screen.findByRole('heading', { name: 'Yerushalmi Berakhot 1:1' });
+
+    act(() => window.history.back());
+    await waitFor(() => expect(path()).toBe('/bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah'));
+  });
+
+  it('closes the companion with X back to the clean section URL', async () => {
+    renderAt('/bavli/2b');
+    const icon = await waitFor(() => {
+      const b = primary().querySelector<HTMLButtonElement>('button[data-category="tosefta"]');
+      expect(b).toBeTruthy();
+      return b!;
+    });
+    fireEvent.click(icon);
+    await waitFor(() => expect(window.location.search).toContain('cat=tosefta'));
+    fireEvent.click(within(await screen.findByRole('complementary')).getByRole('button', { name: /close/i }));
+    await waitFor(() => expect(path()).toBe('/bavli/2b'));
+  });
+
+  it('shows a quiet whole-section pill instead of a full-page bracket (34b)', async () => {
+    renderAt('/bavli/34b');
+    const pill = await screen.findByRole('button', { name: /Whole-section parallel/ });
+    expect(pill.textContent).toContain('Direct Talmud');
+    // No margin bracket covers every line of the amud.
+    const rows = primary().querySelectorAll('[data-kind]').length;
+    primary().querySelectorAll<HTMLButtonElement>('button[data-span]').forEach((b) => {
+      const m = b.dataset.span!.match(/:(\d+)(?:-(\d+))?$/);
+      if (m) expect(Number(m[2] ?? m[1]) - Number(m[1]) + 1).toBeLessThan(rows);
+    });
+    // and the chapter ends with the hadran divider
+    expect(screen.getByRole('separator', { name: 'End of chapter' })).toBeTruthy();
+  });
+
+  it('states plainly when an amud has no mapped parallels (3a)', async () => {
+    renderAt('/bavli/3a');
+    expect(await screen.findByText('No mapped parallels on this amud')).toBeTruthy();
+    expect(primary().querySelector('button[data-category]')).toBeNull();
+  });
+
+  it('remembers Hebrew-only mode and hidden categories in localStorage, not the URL', async () => {
+    renderAt('/bavli/2b');
+    await screen.findByRole('heading', { name: 'Berakhot 2b' });
+    fireEvent.click(screen.getByRole('button', { name: 'עברית' }));
+    await waitFor(() => expect(primary().querySelector('.en-text')).toBeNull());
+    fireEvent.click(screen.getByRole('button', { name: /Tosefta/, pressed: true }));
+    await waitFor(() => expect(primary().querySelector('button[data-category="tosefta"]')).toBeNull());
+    expect(window.localStorage.getItem(STORAGE_KEYS.displayMode)).toBe('"hebrew"');
+    expect(JSON.parse(window.localStorage.getItem(STORAGE_KEYS.hidden)!)).toEqual(['tosefta']);
+    expect(path()).toBe('/bavli/2b');
+
+    cleanup();
+    renderAt('/bavli/2b');
+    await screen.findByRole('heading', { name: 'Berakhot 2b' });
+    expect(primary().querySelector('.en-text')).toBeNull();
+    expect(screen.getByRole('button', { name: /Tosefta/, pressed: false })).toBeTruthy();
+  });
+
+  it('uses a bottom drawer on mobile that closes with the back gesture', async () => {
+    (globalThis as { __desktop?: boolean }).__desktop = false;
+    renderAt('/bavli/2b');
+    const icon = await waitFor(() => {
+      const b = primary().querySelector<HTMLButtonElement>('button[data-category="direct-talmud"]');
+      expect(b).toBeTruthy();
+      return b!;
+    });
+    fireEvent.click(icon);
+    const drawer = await screen.findByRole('dialog');
+    expect(drawer).toBeTruthy();
+    act(() => window.history.back());
+    await waitFor(() => expect(path()).toBe('/bavli/2b'));
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+  });
+});
+
+// ---------------------------------------------------------------- highlight differences (D-020)
+describe('SafeDiffHtml', () => {
+  it('wraps unique words while keeping b/i/br and stripping everything else', () => {
+    const html = '<b>מֵאֵימָתַי</b> קוֹרִין<br>אֶת <i>שְׁמַע</i><script>alert(1)</script><span style="x">!</span>';
+    expect(plainTextOf(html)).toBe('מֵאֵימָתַי קוֹרִין\nאֶת שְׁמַע!');
+    const { container } = render(<SafeDiffHtml html={html} unique={[true, false, false, true]} />);
+    const marks = Array.from(container.querySelectorAll('.diff-word')).map((m) => m.textContent);
+    // "שְׁמַע!" is one word whose "!" sits outside the <i>: both fragments are marked
+    expect(marks).toEqual(['מֵאֵימָתַי', 'שְׁמַע', '!']);
+    expect(container.querySelector('b .diff-word')).toBeTruthy();
+    expect(container.querySelector('i .diff-word')).toBeTruthy();
+    expect(container.querySelectorAll('br')).toHaveLength(1);
+    expect(container.querySelector('script, span[style], [onclick]')).toBeNull();
+    expect(container.textContent).toBe('מֵאֵימָתַי קוֹרִיןאֶת שְׁמַע!');
+  });
+
+  it('marks a word split across tags in every fragment, and joins adjacent marked words', () => {
+    const { container } = render(<SafeDiffHtml html={'<b>שְׁ</b>מַע יִשְׂרָאֵל &amp; עוֹד'} unique={[true, true, false, false]} />);
+    const marks = Array.from(container.querySelectorAll('.diff-word')).map((m) => m.textContent);
+    expect(marks).toEqual(['שְׁ', 'מַע יִשְׂרָאֵל']); // the space between two marked words is one run
+    expect(container.textContent).toBe('שְׁמַע יִשְׂרָאֵל & עוֹד');
+  });
+});
+
+describe('Highlight differences toggle', () => {
+  const MISHNAH = '/bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah';
+  const diffButton = () => screen.queryByRole('button', { name: 'Diff' });
+  const companion = () => screen.getByRole('complementary');
+  const openReady = async (url: string) => {
+    renderAt(url);
+    await waitFor(() => expect(within(companion()).queryAllByText(/./, { selector: '.he-text' }).length).toBeGreaterThan(0));
+    await waitFor(() => expect(diffButton()).toBeTruthy());
+  };
+
+  it('is hidden in the grouped list view', async () => {
+    renderAt('/bavli/2b?span=8&cat=tosefta');
+    await waitFor(() => expect(within(companion()).getAllByRole('button').length).toBeGreaterThan(2));
+    expect(diffButton()).toBeNull();
+  });
+
+  it('is off by default, highlights only the Hebrew of the open span and target, and stays out of the URL', async () => {
+    await openReady(MISHNAH);
+    expect(diffButton()!.getAttribute('aria-pressed')).toBe('false');
+    expect(document.querySelector('.diff-word')).toBeNull();
+
+    fireEvent.click(diffButton()!);
+    expect(diffButton()!.getAttribute('aria-pressed')).toBe('true');
+    await waitFor(() => expect(primary().querySelector('.diff-word')).toBeTruthy());
+    expect(companion().querySelector('.diff-word')).toBeTruthy();
+    // primary marks only inside the open span (lines 1-5)
+    primary().querySelectorAll('.diff-word').forEach((m) => {
+      const row = m.closest<HTMLElement>('[data-segment]')!;
+      expect(Number(row.dataset.segment)).toBeGreaterThanOrEqual(1);
+      expect(Number(row.dataset.segment)).toBeLessThanOrEqual(5);
+    });
+    // never in English, never in muted context lines
+    expect(document.querySelector('.en-text .diff-word')).toBeNull();
+    expect(document.querySelector('.opacity-55 .diff-word')).toBeNull();
+    expect(path()).toBe(MISHNAH);
+
+    fireEvent.click(diffButton()!);
+    await waitFor(() => expect(document.querySelector('.diff-word')).toBeNull());
+    expect(path()).toBe(MISHNAH);
+  });
+
+  it('pins the low-overlap note in the companion title bar, not the scrolling body', async () => {
+    await openReady('/bavli/3b?span=1-32&parallel=p-b-3b.1_32--y-3.1.25&cat=direct-talmud');
+    expect(within(companion()).queryByRole('note')).toBeNull();
+    fireEvent.click(diffButton()!);
+    const note = await within(companion()).findByRole('note');
+    expect(note.textContent).toBe('Low verbal overlap, mostly thematic parallel');
+    // inside the fixed header with the citation, outside the scrollable body
+    const header = note.closest('[data-companion-header]')!;
+    expect(header).toBeTruthy();
+    expect(within(header as HTMLElement).getByRole('heading', { level: 2 })).toBeTruthy();
+    expect(note.closest('.overflow-y-auto')).toBeNull();
+    expect(document.querySelector('.diff-word')).toBeNull();
+    fireEvent.click(diffButton()!);
+    await waitFor(() => expect(within(companion()).queryByRole('note')).toBeNull());
+  });
+
+  it('does not move the margin-rail badges when turned on and off', async () => {
+    // Give every line a real position so the rail has something to measure.
+    const rect = (top: number, h: number) => ({ top, bottom: top + h, left: 0, right: 600, width: 600, height: h, x: 0, y: top, toJSON() {} });
+    const spy = vi.spyOn(Element.prototype, 'getBoundingClientRect').mockImplementation(function (this: Element) {
+      const seg = (this as HTMLElement).dataset?.segment;
+      return seg ? rect(Number(seg) * 120, 110) : rect(0, 0);
+    });
+    try {
+      await openReady('/bavli/2a?span=13&parallel=p-b-2a.13--sifra-emor-chapter-4-8&cat=midrash');
+      const tops = () => Array.from(primary().querySelectorAll<HTMLElement>('button[data-category]')).map((b) => `${b.dataset.span}@${b.parentElement!.style.top}`);
+      await waitFor(() => expect(new Set(tops().map((t) => t.split('@')[1])).size).toBeGreaterThan(1));
+      const before = tops();
+      fireEvent.click(diffButton()!);
+      await waitFor(() => expect(primary().querySelector('.diff-word')).toBeTruthy());
+      expect(tops()).toEqual(before);
+      fireEvent.click(diffButton()!);
+      await waitFor(() => expect(document.querySelector('.diff-word')).toBeNull());
+      expect(tops()).toEqual(before);
+    } finally {
+      spy.mockRestore();
+    }
+  });
+});

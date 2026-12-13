@@ -1,0 +1,205 @@
+// Milestone 2 contract tests for StaticJsonRepository and ParallelService (SPEC Flows A–C, D-005/D-006).
+
+import { beforeAll, describe, expect, it, vi } from 'vitest';
+
+import { ParallelService } from '../src/core/parallelService';
+import { parseRef, rangesOverlap } from '../src/core/refRange';
+import { type DataLoader, StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
+import { CATEGORY_ORDER, type DataManifest, type ParallelEntry } from '../src/core/types';
+import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
+
+let repo: StaticJsonRepository;
+let service: ParallelService;
+let manifest: DataManifest;
+
+beforeAll(async () => {
+  repo = new StaticJsonRepository(inMemoryLoader());
+  service = new ParallelService(repo);
+  manifest = await repo.getManifest();
+});
+
+describe('StaticJsonRepository', () => {
+  it('loads the manifest, a section, its parallels, and a snippet', async () => {
+    expect(manifest.sections.bavli[0]!.sectionId).toBe('2a');
+    const section = await repo.getSection('bavli', '2a');
+    expect(section!.segments[0]!.id).toBe('Berakhot 2a:1');
+    expect((await repo.getParallelsForSection('bavli', '2a')).length).toBeGreaterThan(0);
+    const snippet = await repo.getSnippet('Tosefta Berakhot 1:3');
+    expect(snippet!.collection).toBe('Tosefta Berakhot');
+  });
+
+  it('returns null / [] for unknown sections and snippets instead of throwing', async () => {
+    expect(await repo.getSection('bavli', '99a')).toBeNull();
+    expect(await repo.getSection('yerushalmi', '../manifest')).toBeNull();
+    expect(await repo.getParallelsForSection('yerushalmi', '12:1')).toEqual([]);
+    expect(await repo.getSnippet('Tosefta Nonexistent 1:1')).toBeNull();
+  });
+
+  it('only requests files for section ids listed in the manifest', async () => {
+    const loader = vi.fn(inMemoryLoader());
+    const r = new StaticJsonRepository(loader);
+    await r.getSection('bavli', '2a; rm -rf');
+    expect(loader.mock.calls.map((c) => c[0])).toEqual(['manifest.json']);
+  });
+
+  it('requests each file at most once (cache)', async () => {
+    const loader = vi.fn(inMemoryLoader());
+    const r = new StaticJsonRepository(loader);
+    await Promise.all([r.getSection('bavli', '2a'), r.getSection('bavli', '2a'), r.getParallelsForSection('bavli', '2a')]);
+    await r.getSection('bavli', '2a');
+    const counts = loader.mock.calls.reduce<Record<string, number>>((acc, [p]) => ({ ...acc, [p]: (acc[p] ?? 0) + 1 }), {});
+    expect(counts).toEqual({ 'manifest.json': 1, 'bavli/2a.json': 1, 'parallels/bavli-2a.json': 1 });
+  });
+
+  it('does not cache failures: a failed load is retried on the next call', async () => {
+    const good = inMemoryLoader();
+    let failNext = true;
+    const flaky: DataLoader = async (p) => {
+      if (p === 'bavli/2b.json' && failNext) {
+        failNext = false;
+        throw new Error('network down');
+      }
+      return good(p);
+    };
+    const r = new StaticJsonRepository(flaky);
+    await expect(r.getSection('bavli', '2b')).rejects.toThrow('network down');
+    expect((await r.getSection('bavli', '2b'))!.sectionId).toBe('2b');
+  });
+
+  it('rejects with a clear message when the manifest is missing', async () => {
+    const r = new StaticJsonRepository(async () => null);
+    await expect(r.getManifest()).rejects.toThrow(/build:data/);
+  });
+});
+
+describe('ParallelService — margin rail', () => {
+  it('builds one span per source range, in reading order, with icons in display order', async () => {
+    const spans = await service.getMarginSpans('bavli', '2a');
+    expect(spans.length).toBeGreaterThan(0);
+    for (let i = 1; i < spans.length; i++) {
+      expect(spans[i]!.sourceRef.startSegment!).toBeGreaterThanOrEqual(spans[i - 1]!.sourceRef.startSegment!);
+    }
+    for (const span of spans) {
+      const order = span.icons.map((i) => CATEGORY_ORDER.indexOf(i.category));
+      expect(order).toEqual([...order].sort((a, b) => a - b));
+      for (const icon of span.icons) {
+        const distinct = new Set(span.entries.filter((e) => e.category === icon.category).map((e) => e.targetRef.canonicalRef));
+        expect(icon.count).toBe(distinct.size);
+      }
+    }
+  });
+
+  it('shows the opening Mishnah span 2a:1-5 with a Shared Mishnah icon', async () => {
+    const span = (await service.getMarginSpans('bavli', '2a')).find((s) => s.key === 'Berakhot 2a:1-5');
+    expect(span?.icons.map((i) => i.category)).toContain('shared-mishnah');
+  });
+
+  it('never anchors parallels on Hadran lines', async () => {
+    for (const s of manifest.sections.bavli) {
+      const section = (await repo.getSection('bavli', s.sectionId))!;
+      const hadran = section.segments.filter((g) => g.kind === 'hadran').map((g) => g.index);
+      for (const span of await service.getMarginSpans('bavli', s.sectionId)) {
+        const covered = (i: number) => i >= span.sourceRef.startSegment! && i <= span.sourceRef.endSegment!;
+        const lines = Array.from({ length: span.sourceRef.endSegment! - span.sourceRef.startSegment! + 1 }, (_, k) => span.sourceRef.startSegment! + k);
+        expect(lines.every((i) => hadran.includes(i)), `${span.key} is only Hadran`).toBe(false);
+        expect(hadran.filter(covered).length === lines.length).toBe(false);
+      }
+    }
+  });
+});
+
+describe('ParallelService — companion pane', () => {
+  it('groups the parallels for a line in display order', async () => {
+    const groups = await service.getGroupedParallels('bavli', '2b', 8);
+    const order = groups.map((g) => CATEGORY_ORDER.indexOf(g.category));
+    expect(order).toEqual([...order].sort((a, b) => a - b));
+    expect(groups.map((g) => g.category)).toEqual(expect.arrayContaining(['direct-talmud', 'tosefta']));
+  });
+
+  it('hydrates a Talmud target with one muted context line on each side, inside the section', async () => {
+    const entry = (await service.getParallelsCovering('bavli', '2b', 8)).find((e) => e.targetRef.canonicalRef === 'Jerusalem Talmud Berakhot 1:1:5')!;
+    const { passage } = await service.resolve(entry);
+    expect(passage?.kind).toBe('talmud');
+    if (passage?.kind !== 'talmud') return;
+    expect(passage.segments.map((s) => s.id)).toEqual(['Jerusalem Talmud Berakhot 1:1:5']);
+    expect(passage.prevContext?.id).toBe('Jerusalem Talmud Berakhot 1:1:4');
+    expect(passage.nextContext?.id).toBe('Jerusalem Talmud Berakhot 1:1:6');
+  });
+
+  it('returns no previous context at a section edge (no cross-section fetch in v1)', async () => {
+    const entry = (await service.getParallelsCovering('bavli', '2a', 1)).find((e) => e.targetRef.canonicalRef === 'Jerusalem Talmud Berakhot 1:1:1')!;
+    const { passage } = await service.resolve(entry);
+    expect(passage?.kind === 'talmud' && passage.prevContext).toBeNull();
+  });
+
+  it('hydrates a Tosefta/Midrash target as a companion snippet', async () => {
+    const entry = (await service.getParallelsCovering('bavli', '3b', 11)).find((e) => e.category === 'tosefta')!;
+    const { passage } = await service.resolve(entry);
+    expect(passage?.kind).toBe('companion');
+    if (passage?.kind === 'companion') expect(passage.snippet.snippetId).toBe(entry.snippetId);
+  });
+
+  it('resolves every target in a sample of sections without failures', async () => {
+    const sample = ['2a', '10b', '34b', '64a'];
+    for (const id of sample) {
+      for (const e of await repo.getParallelsForSection('bavli', id)) {
+        expect((await service.resolve(e)).passage, e.id).not.toBeNull();
+      }
+    }
+  });
+});
+
+describe('ParallelService — pivot', () => {
+  it('finds an entry by id within its source section (URL ?parallel=)', async () => {
+    const e = await service.getEntry('bavli', '2a', 'p-b-2a.1_5--y-1.1.1');
+    expect(e?.targetRef.canonicalRef).toBe('Jerusalem Talmud Berakhot 1:1:1');
+    expect(await service.getEntry('bavli', '2a', 'nope')).toBeNull();
+  });
+
+  it('returns the reverse entry pointing back to where the reader came from', async () => {
+    const forward = (await service.getEntry('bavli', '2a', 'p-b-2a.1_5--y-1.1.1')) as ParallelEntry;
+    const reverse = await service.getReverse(forward);
+    expect(reverse?.sourceRef.canonicalRef).toBe('Jerusalem Talmud Berakhot 1:1:1');
+    expect(rangesOverlap(reverse!.targetRef, parseRef('Berakhot 2a:1-5')!)).toBe(true);
+  });
+
+  it('every Talmud entry in the build has a reverse entry the service can load', async () => {
+    let checked = 0;
+    for (const t of ['bavli', 'yerushalmi'] as const) {
+      for (const s of manifest.sections[t]) {
+        for (const e of await repo.getParallelsForSection(t, s.sectionId)) {
+          if (e.category !== 'direct-talmud' && e.category !== 'shared-mishnah') continue;
+          expect(await service.getReverse(e), e.id).not.toBeNull();
+          checked++;
+        }
+      }
+    }
+    expect(checked).toBeGreaterThan(900);
+  });
+
+  it('has no reverse for Tosefta/Midrash entries', async () => {
+    const e = (await service.getParallelsCovering('bavli', '3b', 11)).find((x) => x.category === 'tosefta')!;
+    expect(await service.getReverse(e)).toBeNull();
+  });
+});
+
+describe('refRange helpers', () => {
+  it('parses Talmud, Tosefta and Midrash refs', () => {
+    expect(parseRef('Berakhot 2a:1-5')).toEqual({ corpus: 'bavli', sectionId: '2a', startSegment: 1, endSegment: 5 });
+    expect(parseRef('Jerusalem Talmud Berakhot 1:1')).toEqual({ corpus: 'yerushalmi', sectionId: '1:1' });
+    expect(parseRef('Tosefta Shabbat (Lieberman) 12:12')).toEqual({ corpus: 'tosefta', sectionId: 'Tosefta Shabbat (Lieberman) 12', startSegment: 12, endSegment: 12 });
+    expect(parseRef('Sifra, Emor, Chapter 4 8')).toEqual({ corpus: 'midrash', sectionId: 'Sifra, Emor, Chapter 4 8' });
+    expect(parseRef('Berakhot 2a:x')).toBeNull();
+  });
+
+  it('treats a whole section as overlapping every line in it, and different sections as disjoint', () => {
+    expect(rangesOverlap(parseRef('Jerusalem Talmud Berakhot 1:1')!, parseRef('Jerusalem Talmud Berakhot 1:1:33')!)).toBe(true);
+    expect(rangesOverlap(parseRef('Berakhot 2a:1-5')!, parseRef('Berakhot 2a:5')!)).toBe(true);
+    expect(rangesOverlap(parseRef('Berakhot 2a:1-5')!, parseRef('Berakhot 2a:6')!)).toBe(false);
+    expect(rangesOverlap(parseRef('Berakhot 2a:1')!, parseRef('Berakhot 2b:1')!)).toBe(false);
+  });
+
+  it('serves every built file through the in-memory loader (sanity)', () => {
+    expect(builtFiles().size).toBe(1021);
+  });
+});

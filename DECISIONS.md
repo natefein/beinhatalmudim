@@ -1,0 +1,226 @@
+# DECISIONS.md - Project Decision Log
+
+Use this file to record finalized product choices, architectural trade-offs, and data edge cases. Append new entries at the bottom.
+
+#### D-001: Strict Berakhot Scope for Primary Talmuds (MVP)
+
+- **Date:** 2026-12-11 (Updated 2026-12-12)
+
+- **Decision:** Limit v1 primary browsable Talmuds strictly to Bavli Berakhot and Yerushalmi Berakhot, and require **both ends** of any Talmud-to-Talmud link to be in Berakhot. Cross-tractate Talmud parallels and other tractates wait for Phase 2.
+
+- **Reason:** Keeps the core dataset small, fast to inspect, and easy to verify before scaling.
+
+#### D-002: Stacked Bilingual Display Required in v1
+
+- **Date:** 2026-12-11 (Updated 2026-12-12)
+
+- **Decision:** Both Hebrew/Aramaic (RTL) and Sefaria English translation (LTR) are required in v1, stacked vertically (Hebrew above English) in both panes, with a global toggle for Hebrew-Only mode. Missing English segments render a quiet fallback label.
+
+- **Reason:** Essential for learner accessibility from day one; stacking avoids four cramped columns on laptop screens.
+
+#### D-003: Four Parallel Categories in MVP + Phase 2 Yefeh Einayim Slot
+
+- **Date:** 2026-12-11 (Updated 2026-12-12)
+
+- **Decision:** MVP surfaces four distinct parallel categories: Shared Mishnah, Direct Talmud (Bavli <-> Yerushalmi), Tosefta, and Midrash, while reserving a dedicated labeled slot for Yefeh Einayim in Phase 2. Tosefta and Midrash open as companion passages (with 1 segment of context before/after + a "Continue on Sefaria" link) rather than full browsable books.
+
+- **Reason:** Makes the study experience immediately rich across the Chazal library even where Sefaria's direct Bavli-Yerushalmi links are sparse, without over-scoping into building full readers for dozens of Midrash collections.
+
+#### D-004: Chapter:Halakha Format for Yerushalmi Navigation
+
+- **Date:** 2026-12-11
+
+- **Decision:** Display and navigate Yerushalmi Berakhot strictly by Chapter:Halakha (e.g., 1:1), read dynamically from the data, omitting traditional Vilna/Venice page numbers in MVP.
+
+- **Reason:** Matches Sefaria's native structure cleanly and avoids folio-mapping complexity in v1.
+
+#### D-005: Per-Section Static JSON & Precomputed Parallel Indexes
+
+- **Date:** 2026-12-11 (Updated 2026-12-12)
+
+- **Decision:** Serve pre-built text and parallel files one section at a time from public/data/ behind an async TextRepository interface. Move parallel-finding strategies into the build pipeline, and keep parallel indexes precomputed even in Phase 2 (only primary text loading may move to the live Sefaria API later).
+
+- **Reason:** Keeps initial page load tiny, makes margin-icon rendering instantaneous, avoids dozens of live API round trips per amud, and keeps the future live-API promise honest.
+
+#### D-006: Modern Mesoret HaShas Margin Rail (Replaces Generic Count Badges)
+
+- **Date:** 2026-12-12
+
+- **Decision:** Replace generic numeric badges with a quiet margin rail displaying distinct source icons (Shared Mishnah, Direct Talmud, Tosefta, Midrash) anchored to the first line of a linked span, with a faint vertical bracket for multi-line ranges. The icon itself is the tap target (minimum 44px on mobile), and quiet top-bar pills let learners filter which icons are shown.
+
+- **Reason:** Eliminates blind clicking, mirrors the familiar Mesoret HaShas mental model, avoids noise on multi-line ranges, and prevents accidental triggers when selecting body text.
+
+#### D-007: Double-Window Split Layout (Primary Left, Companion Right)
+
+- **Date:** 2026-12-12
+
+- **Decision:** Start in a calm, centered single-column view. Clicking a margin icon opens a 50/50 double-window split on desktop (primary text on the left, companion parallel on the right, inspired by Sefaria's double-window view) with slim title bars, color-coded top accent lines, close (X) buttons, and matching soft highlights on both spans. On mobile, open a half-height bottom drawer. Keep the outer app frame LTR with explicit dir="rtl" lang="he" on Hebrew blocks.
+
+- **Reason:** Delivers a clean, spacious side-by-side comparison experience without global RTL layout quirks.
+
+#### D-008: Range-Aware Reference Schema (RefRange) & Phase 2 Anchor Support
+
+- **Date:** 2026-12-12
+
+- **Decision:** Use RefRange (supporting a single line, a multi-line span, or a whole section) for both sourceRef and targetRef, and include an optional sourceAnchor field for Phase 2 Yefeh Einayim dibbur hamatchil pointers.
+
+- **Reason:** Sefaria links frequently span multiple lines (e.g., Berakhot 2a:1-5), and Yefeh Einayim typically points to whole Yerushalmi halakhot.
+
+#### D-009: URL as Single Source of Truth for Navigation & Back Gestures
+
+- **Date:** 2026-12-12
+
+- **Decision:** Store active Talmud, section, highlighted span, and open parallel state in the URL rather than an in-memory history stack.
+
+- **Reason:** Enables shareable links, preserves position on refresh, and makes browser and mobile swipe-back gestures close drawers and undo pivots naturally without fighting a custom stack.
+
+#### D-010: Pinned Sefaria Editions & Licensing Attribution
+
+- **Date:** 2026-12-12
+
+- **Decision:** Pin the four primary editions and include a required attribution footer in the UI:
+
+  - Bavli Hebrew: *William Davidson Edition - Vocalized Aramaic* (CC-BY-NC)
+
+  - Bavli English: *William Davidson Edition - English* (CC-BY-NC)
+
+  - Yerushalmi Hebrew: *The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015* (CC-BY)
+
+  - Yerushalmi English: *The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015* (CC-BY)
+
+- **Reason:** Matching Hebrew/English editions align segment-for-segment, and CC-BY-NC / CC-BY terms require clear attribution (and non-commercial usage for the Bavli text).
+
+#### D-011: Mishnah Pairing via Sefaria Links (Multiple Link Types)
+
+- **Date:** 2026-12-12
+
+- **Decision:** Infer isMishnah and build SharedMishnahStrategy strictly from Sefaria's Mishnah-to-Talmud links without filtering to a single link type, because Sefaria tags Bavli Mishnah links as mishnah in talmud (often multi-line ranges like Berakhot 2a:1-5) and Yerushalmi Mishnah links as related passage (e.g., Jerusalem Talmud Berakhot 1:1:1). Never pair by chapter/halakha numbers.
+
+- **Reason:** Sample inspection revealed that filtering only on mishnah in talmud silently drops all Yerushalmi Mishnah links, and Yerushalmi halakha numbering does not reliably match Mishnah numbering.
+
+#### D-012: Dual-Layer Text Cleaning (Strip Footnotes With Inner Text)
+
+- **Date:** 2026-12-12
+
+- **Decision:** Clean both Hebrew and English texts in scripts/cleanText.ts at build time—explicitly deleting footnote elements together with their contents—while keeping dompurify in the UI with a strict whitelist (['b', 'i', 'em', 'strong', 'br']).
+
+- **Reason:** DOMPurify unwraps disallowed tags by default, which would leak footnote text directly into the middle of translations, and Hebrew text also contains raw markup.
+
+#### D-013: Milestone 0 Data Audit Pending Full Run
+
+- **Date:** 2026-12-12
+
+- **Decision:** Run scripts/check-berakhot.mjs locally on Mac to capture the raw/ snapshot and log exact direct-link counts, 57-Mishnah coverage, Guggenheimer English gaps (vs. Sefaria Community Translation CC0), and Hebrew/English line-count parity before starting Milestone 1.
+
+- **Reason:** Ensures Milestone 1 is built against verified numbers rather than assumptions.
+
+#### D-014: Milestone 0 Audit Results & Pipeline Cleanup Rules
+
+- **Date:** 2026-12-13
+
+- **Audit results:** From *scripts/check-berakhot.mjs* v0.2.0, run 2026-12-13 05:43 UTC (910 API requests). The raw snapshot is saved in *raw/*.
+
+  - Direct Talmud: 393 unique Bavli Berakhot ↔ Yerushalmi Berakhot link pairs, many with a blank link type. Another 44 links from Bavli Berakhot to other Yerushalmi tractates are reserved for Phase 2.
+
+  - Shared Mishnah: all 57 mishnayot are linked on both the Bavli and Yerushalmi sides. 37 mishnayot have more than one anchor, and 6 chapter-level Mishnah refs were found.
+
+  - Tosefta: 421 links → 260 unique passages (from Bavli: 255 links / 188 passages; from Yerushalmi: 166 / 124; 52 passages linked from both). Yerushalmi-side Tosefta Berakhot links point almost entirely to the Lieberman edition (123 of 124), which has English on only 2 of 93 targeted lines.
+
+  - Midrash: 675 links → 544 unique passages (from Bavli: 335 / 289; from Yerushalmi: 340 / 283; 28 linked from both). 153 targets point to a whole section rather than specific lines.
+
+  - Texts: Bavli has 125 amudim and 2,749 lines. Yerushalmi has 58 halakhot and 655 lines, with 0 lines missing Guggenheimer English (so the Community Translation fallback is not needed) and 0 Hebrew/English line-count mismatches. All 9 Bavli lines without English, and all 3 Bavli line-count mismatches (34b, 53b, 64a), are the Hebrew-only chapter-ending Hadran lines. The rule for aligning them is still pending and will be logged separately.
+
+  - Data issues: 5 target lines resolve to empty Hebrew (Tosefta Zavim 1:12, 1:13; Tosefta Menachot 6:24, 6:25; Sifrei Devarim 41:27). 2 Midrash ranges cross a section boundary (Sifrei Bamidbar 72:1-73:1; Bamidbar Rabbah 8:9-9:1).
+
+- **Decision:** The Milestone 1 pipeline applies these cleanup rules:
+
+  - Direct Talmud: keep all 393 direct Bavli–Yerushalmi Berakhot links, regardless of a blank or nonstandard link type.
+
+  - Midrash filtering: replace the "X on Y" title filter with an explicit blocklist of non-Chazal collections: *Learning to Read Midrash*, *Ein Yaakov*, *Ein Yaakov (Glick Edition)*, *Midrash Lekach Tov*, *Midrash Sekhel Tov*. Valid Chazal Midrashim such as Yalkut Shimoni and Midrash Tannaim are kept.
+
+  - Tosefta deduplication: when *Tosefta X* and *Tosefta X (Lieberman)* are both linked from the same source segment at the same chapter:halakha, prefer the standard edition. Keep Lieberman when it is the only Tosefta link on that segment. Ignore the *Google Translate* English version on Tosefta Sanhedrin.
+
+  - Mishnah: drop chapter-level Mishnah refs. For *isMishnah* and SharedMishnahStrategy, prioritize the primary Mishnah anchors: *mishnah in talmud* on the Bavli side and *related passage* on the Yerushalmi side.
+
+  - Targets: drop any target that resolves to empty Hebrew (the 5 flagged lines above). Cap the 2 cross-section Midrash ranges at the end of their first section.
+
+  - Editions: copy every received edition name and license from *raw/snapshot-manifest.json* into *public/data/manifest.json*.
+
+- **Reason:** Builds Milestone 1 on verified Milestone 0 numbers instead of assumptions. It keeps every valid Chazal parallel, removes non-Chazal anthologies and duplicate Tosefta editions, and prevents empty or malformed targets from reaching the UI.
+
+#### D-015: Hadran Lines — Alignment and Strict Parity Check
+
+- **Date:** 2026-12-13
+- **Decision:** The 9 Hebrew-only chapter-ending Hadran lines (e.g. `Berakhot 34b:32`, `53b:33`, `64a:15`) keep their Sefaria segment ids and are tagged `kind: "hadran"` with `en: null`. The build adds an empty English slot where the Davidson English array stops one line early (34b, 53b, 64a). The UI renders them as a quiet end-of-chapter divider (never the "Translation unavailable" label) and never attaches margin icons to them. The build fails on any Hebrew/English line-count difference that is not explained by trailing Hadran lines.
+- **Reason:** Milestone 0 showed that all 9 Bavli "missing English" lines and all 3 line-count mismatches are Hadran lines; outside them the editions align exactly. Keeping the ids preserves Sefaria numbering, and the strict check catches any real misalignment if the editions change.
+
+#### D-016: Milestone 1 Pipeline Refinements
+
+- **Date:** 2026-12-13
+- **Decision:**
+  - **Lieberman dedup (refines D-014):** Tosefta duplicates are matched on the same source line + same Tosefta tractate (names normalized, so *Ta'anit* = *Taanit*) + same chapter, because Lieberman numbers halakhot differently (e.g. Berakhot 8b:18 → standard 1:2 vs. Lieberman 1:1). The standard edition wins; Lieberman is kept when it is the only Tosefta link for that line and chapter. Result: 83 Lieberman duplicates dropped, 338 of 421 Tosefta links kept.
+  - **Midrash blocklist (refines D-014):** `Otzar Midrashim` is added to the non-Chazal blocklist for MVP (145 links excluded in total). Collections titled "X on Y" are no longer filtered by pattern; the build flags any new one for review, and `Yalkut Shimoni on Torah/Nach` and `Midrash Tannaim on Deuteronomy` are accepted as Chazal.
+  - **Yerushalmi Mishnah anchors (refines D-011/D-014):** a primary `related passage` anchor counts as the Mishnah only when it falls inside the halakha's "משנה:" block (the first line of each halakha in Guggenheimer's text). The other 19 `related passage` anchors are Gemara lines quoting the Mishnah (e.g. JT 1:2:9) and are excluded from `isMishnah` and Shared Mishnah pairing. Result: 57/57 mishnayot covered on both sides; exactly one Mishnah line per halakha.
+  - **Cross-section ranges:** a link's *source* range that crosses an amud/halakha boundary is split into one margin entry per section. A link's *target* is capped at the end of its first section (the full ref stays in the Sefaria link).
+  - **Whole-daf refs:** refs like `Berakhot 30` mean 30a + 30b (4 of the 393 direct pairs use them).
+  - **Long whole-section snippets:** a Tosefta/Midrash target longer than 5 lines shows its first 3 lines, is marked `truncated: true`, and relies on "Continue on Sefaria" (24 Midrash snippets).
+  - **Out-of-range Sefaria links:** links pointing past the end of a section are dropped and reported (1 Midrash link anchored at `Berakhot 32a:73`; 32a has 33 lines).
+  - **Snapshot gap:** the v0.2 audit discarded "X on Y" links before saving `raw/`, so the 4 Yalkut Shimoni / Midrash Tannaim links are not yet in the snapshot. `scripts/check-berakhot.mjs` v0.3 keeps them; re-run the audit, then `npm run build:data`, to include them.
+- **Reason:** These are the data edge cases resolved while implementing Milestone 1 against the real snapshot. Each is covered by `tests/pipeline.test.ts`.
+
+#### D-017: Golden-Set Matching Rules and Milestone 2 Data Layer
+
+- **Date:** 2026-12-13
+- **Decision:**
+  - **Golden-set matching:** an entry matches when its expected source lies inside a parallel's source range, its expected target overlaps that parallel's target (a whole section overlaps every line in it), and the expected category is among the parallel's `sources`. Shared Mishnah and Direct Talmud entries must also match in reverse, both independently (a parallel from the target lines back to the source lines) and through the pivot (`reverseId`).
+  - **Expected gaps:** an `expected-gap` entry must be absent today. The test fails, with a message to update the status, if Sefaria adds the link. To keep that check meaningful, the gap's source and target lines must exist in the data, and the same matcher must find a known-present golden entry. A mutation check confirmed both directions fail as intended.
+  - **Golden file guards:** exactly 15 entries, unique `gs-NN` ids, valid categories and statuses, a `gapReason` for every gap, and refs that point at real Talmud lines.
+  - **Data layer:** `StaticJsonRepository` takes an injected loader (`fetch` in the browser, an in-memory build in tests), requests each file at most once, never caches failures, returns `null` or `[]` for unknown sections or snippets, and only requests section ids listed in the manifest. `ParallelService` provides margin spans, grouped companion lists, hydrated targets (Talmud lines plus one context line each side within the section, or a snippet) and the pivot's reverse entry.
+  - **Hadran-anchored links (enforces D-015):** a parallel whose source or Talmud target is made only of Hadran lines is dropped. The single case is a Sefaria link anchored on `Berakhot 13a:15` (the chapter 1 Hadran) to JT 1:6:11, dropped in both directions.
+- **Reason:** Makes the golden set a true regression guard for both what must exist and what is known to be missing, and gives the UI one tested path to every parallel.
+
+#### D-018: Milestone 3 Reader UI Choices
+
+- **Date:** 2026-12-13
+- **Decision:**
+  - **Margin rail side:** icons sit in the right-hand gutter of the primary column (where Hebrew lines start; between the panes in split view). Up to 3 bracket lanes; icons for spans starting on the same line stack and push down instead of overlapping. Only the icon is clickable (34px desktop, 44px mobile); text lines are never interactive.
+  - **Icon glyphs:** each category has a Hebrew letter badge and its own shape and colour, with a tooltip/aria-label: Shared Mishnah מ (circle, teal), Direct Talmud ב or י by target Talmud (square, blue), Tosefta ת (diamond, amber), Midrash מד (hexagon, wine). A superscript count appears when a span has 2+ distinct targets.
+  - **Whole-section parallels:** only spans covering exactly every line of a section (99 spans / 279 entries) become a quiet "Whole-section parallel" pill under the header instead of a full-page bracket. Sections with no parallels show "No mapped parallels on this amud/halakha" (6 Bavli amudim: 3a, 36b, 41b, 49a, 56a, 56b).
+  - **Preferences:** Bilingual/Hebrew-only mode and hidden filter categories are per-viewer settings in `localStorage` (`ye:displayMode`, `ye:hiddenCategories`), not URL parameters, so shared links always open with the reader's own preferences. Storage failures fall back silently to defaults.
+  - **History:** the first companion open pushes a history entry, so X, Escape and the phone back gesture close it with `history.back()`; switching parallels while open replaces the entry. "Open as Primary" pushes a new entry (desktop opens the reverse parallel beside it; mobile closes the drawer and highlights the arrival lines).
+  - **Footer editions:** the build writes `manifest.usedCompanionEditions` — only the Tosefta/Midrash editions used by kept snippets (70 collections; blocklisted works never appear). Editions Sefaria reports with an `unknown` license show their title only, with no warning text.
+  - **Rail measurement:** icon positions are measured after layout and re-measured on column resize and when web fonts finish loading, so icons stay aligned with their lines when the split opens or fonts swap.
+- **Editions to verify before public release** (Sefaria license `unknown`, currently shown by title only):
+  - Midrash Tehillim — "Sefaria Community Translation" (English)
+  - Sifra — "Venice 1545" (Hebrew)
+  - Tanna DeBei Eliyahu Zuta — "Rabbi Mike Feuer, Jerusalem Anthology" (English)
+  - Tosefta Berakhot — "Tosefta Online" (Hebrew)
+  - Tosefta Megillah (Lieberman) — "Sefaria Community Translation" (English)
+- **Reason:** These were the five open UI questions confirmed by the product owner for Milestone 3, plus one layout bug fixed during browser checks. Covered by `tests/ui.test.tsx`, `tests/uiBoundary.test.ts`, and the pipeline test for D-018.
+
+#### D-019: Typography
+
+- **Date:** 2026-12-13
+- **Decision:**
+  - **Hebrew/Aramaic → SBL Hebrew.** A `@font-face` named `SBL Hebrew` tries an installed copy first (`local('SBL Hebrew')`, `local('SBLHebrew')`), then `/fonts/SBL_Hbrw.ttf` (the file goes in `public/fonts/`), then falls back to Frank Ruhl Libre and Noto Serif Hebrew. It is limited to Hebrew code points (U+0590–05FF, U+FB1D–FB4F, plus RTL/LTR marks and U+25CC), so digits and Latin punctuation inside Hebrew blocks come from the fallback. Checked against the real SBL Hebrew 1.56a file in Chromium, single and split view: nikud, dagesh and holam position correctly through the font's own mark positioning. Hebrew text blocks are set to **23px (1.4375rem) with line-height 1.9**, which balances 17px Source Serif 4 (22px read slightly small) and keeps dense Yerushalmi nikud clear between lines. SBL Hebrew has one regular weight, and the browser's synthetic bold looked too heavy and filled in dagesh, so bold Hebrew (e.g. the Mishnah's opening word, "הלכה:") is drawn as weight 400 with a thin outline (`-webkit-text-stroke: 0.026em`, about 0.6px). Companion preview-card Hebrew goes from 16px to 18px. Applies to every Hebrew block, including the brand, Mishnah labels and badge letters.
+  - **English translation → Source Serif 4** (`@fontsource/source-serif-4`, 400/600 with italics) in the primary pane, the companion pane and the companion preview cards: 1.0625rem, line-height 1.65, ink `#27272a`; `<b>`/`<strong>` are semibold 600.
+  - **UI chrome → Plus Jakarta Sans** (`@fontsource/plus-jakarta-sans`, 400–700) for the top bar, buttons, filter pills, citations, footer and labels. Inter is removed.
+  - **Rail re-measure:** besides the column ResizeObserver and `document.fonts.ready`, the margin rail re-measures on every `document.fonts` `loadingdone` event. That covers fonts that swap in late without changing the column's size. Browser check: badges stay 6px from their line before and after the split opens.
+- **SBL Hebrew licence (read from the font's embedded EULA):** free for non-commercial use, embedding in non-commercial web pages allowed (clause 5), redistribution allowed only unmodified and accompanied by the licence (clause 3). So the TTF is served byte-for-byte as supplied (no subsetting or WOFF2 conversion), and `public/fonts/SBL_Hebrew_LICENSE.txt` ships beside it. This fits the app's non-commercial status (the Davidson CC-BY-NC text already requires it); a commercial release would need a licence from SBL/Tiro.
+- **Reason:** A warmer, book-like reading feel: a scholarly Hebrew face with reliable nikud, a serif for translations, and a friendlier sans for controls.
+
+#### D-020: Highlight Differences (Hebrew Word Diff)
+
+- **Date:** 2026-12-13
+- **Decision:**
+  - **Toggle:** a compact **Diff** button in the companion title bar, next to ×, shown only while one parallel is open (hidden in the grouped list). Off by default; React state only (not in the URL, not in localStorage). In the mobile drawer the Diff and × buttons are 44px tall.
+  - **What is compared:** only the Hebrew/Aramaic of the open primary span (`?span=`) against the open parallel's target lines: Talmud target segments, or the snippet lines for Tosefta/Midrash. Muted context lines, Hadran lines and English are never compared or marked.
+  - **Algorithm (`src/core/hebrewDiff.ts`, pure):** words are split on whitespace and maqaf. Each word is compared in a normalized form: nikud/cantillation `[֑-ׇ]` removed, punctuation, quotation and dash marks (including geresh/gershayim) removed, final letters folded, and standalone bracketed markers such as `[ח]` ignored. Matching is a word-level LCS across all lines of each side. Results map back to the original characters, so nikud and punctuation display unchanged. Shared words stay clean; words in neither side's LCS get a soft amber tint with a faint inset underline (`.diff-word`). Adjacent marked words join into one run.
+  - **Low-overlap guard (measured on the data):** "verbal overlap" counts only matched words inside **shared phrases**, meaning runs of 2+ words adjacent on both sides, divided by the shorter passage's word count. Below **15%**, the pair shows "Low verbal overlap, mostly thematic parallel" and no highlights. Plain LCS overlap was rejected: shuffling one passage's word order (pure chance) still scores 16–28% at the median, because common words like את/אמר/רבי line up. On the phrase measure, shuffled pairs stay under ~15% (99th percentile 16% for similar-length pairs, 8–9% otherwise). Before spelling folding (see refinements below), 864 of the 1,781 Berakhot parallels fell below 15%, and the Shared Mishnah median was 81%. Reference cases: Berakhot 2a:1-5 ↔ JT 1:1:1 is 89%; 2a:13 ↔ Sifra, Emor 4:8 is 100% (Sifra is quoted in full).
+  - **Rendering stays behind the SafeHtml boundary:** `SafeDiffHtml` (in `SafeHtml.tsx`) sanitizes with the same DOMPurify allowlist, parses the five allowed bare tags and rebuilds them as React elements, wrapping word fragments (including words split across `<b>`/`<i>`). There is no new `dangerouslySetInnerHTML`, and DOMPurify is still imported only in `SafeHtml.tsx`. `tests/uiBoundary.test.ts` now also checks that every parse of stored HTML goes through `sanitize()`.
+  - **Layout safety:** highlights add no padding, margins or borders (an inset box-shadow draws the underline), so line boxes and margin-rail badges do not move. Verified in Chromium: badge positions and row heights are identical with the toggle off, on and off again.
+- **Refinements (same day):**
+  - **Low-overlap note pinned:** the note now sits in the companion title bar under the citation subtitle, not in the scrolling body, so clicking Diff gives immediate feedback even when the pane is scrolled down (checked on desktop and in the mobile drawer).
+  - **Ktiv malei / chaser folded:** when comparing (never on screen), doubled internal וו/יי collapse to one letter, and on words of 4+ letters every internal ו/י (not the first or last letter) is dropped. So הָאַשְׁמֹרֶת = האשמורת and קוֹרִין = קרין, while short words (לו/לא), a prefix ו- (אמר/ואמר) and a suffix -ו/-י (דבריו/דברי) still differ. Known trade-off: rare pairs that differ only by an internal ו/י (e.g. בנים/בנם) now count as the same word.
+  - **Effect on the numbers:** the chance baseline is unchanged (shuffled pairs: 99th percentile 9–16%), and 841 of 1,781 parallels are now below 15% (was 864); Shared Mishnah median 86%, 2a:1-5 ↔ JT 1:1:1 at 90%. **Berakhot 3b:11 ↔ JT 1:1:27 moves from 9% to 22%**: the Yerushalmi spells the shared verse ראש האשמורת התיכונה (Judges 7:19) plene, against the Bavli's defective הָאַשְׁמֹרֶת, and with spelling folded the verse plus טַעְמֵיהּ דְּרַבִּי count as real shared phrases, so the pair is no longer flagged as thematic. The reference thematic case in the tests is now Berakhot 3b:1-32 ↔ JT 3:1:25 (raw word overlap 22%, phrase overlap 3%). Berakhot 3b:11 ↔ Tosefta Berakhot 1:3 (39%) shares both the verse and אֵין תִּיכוֹנָה אֶלָּא שֶׁיֵּשׁ לְפָנֶיהָ וּלְאַחֲרֶיהָ.
+- **Reason:** Lets a reader see exactly where two versions of a passage diverge, without flooding thematic parallels with meaningless word matches.

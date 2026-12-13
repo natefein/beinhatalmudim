@@ -1,0 +1,43 @@
+{
+  "name": "yefeh-einayim",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bavli-Yerushalmi & Chazal parallel reader (Berakhot MVP)",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "audit": "node scripts/check-berakhot.mjs",
+    "build:data": "tsx scripts/build-berakhot-data.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "jsdom": "^25.0.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  },
+  "dependencies": {
+    "@fontsource/frank-ruhl-libre": "^5.3.1",
+    "@fontsource/noto-serif-hebrew": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "dompurify": "^3.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

@@ -1,0 +1,119 @@
+// Primary reading column: section header + notes, stacked bilingual lines, margin rail, Prev/Next, footer.
+
+import { type ReactNode, useEffect, useRef } from 'react';
+
+import type { DisplayMode } from '../app/preferences';
+import type { LineRange } from '../app/urlState';
+import type { MarginSpan } from '../core/parallelService';
+import type { ParallelCategory, Section } from '../core/types';
+import { MarginRail, railWidth } from './MarginRail';
+import { SectionNotes } from './SectionNotes';
+import { SegmentRow } from './SegmentRow';
+
+interface ReaderPaneProps {
+  section: Section;
+  railSpans: MarginSpan[];
+  wholeSpans: MarginSpan[];
+  hasParallels: boolean;
+  allFiltered: boolean;
+  mode: DisplayMode;
+  highlight: { range: LineRange; tint: string; scroll: boolean } | null;
+  activeSpanKey: string | null;
+  compact: boolean;
+  onOpen: (span: MarginSpan, category: ParallelCategory) => void;
+  onNavigateSection: (sectionId: string) => void;
+  footer: ReactNode;
+  /** Diff marks for primary lines inside the open span (D-020). */
+  heMarks?: Map<number, boolean[]> | null;
+}
+
+function SectionNav({ section, onNavigate, position }: { section: Section; onNavigate: (id: string) => void; position: 'top' | 'bottom' }) {
+  const btn =
+    'inline-flex min-h-10 items-center gap-1 rounded-md px-3 text-sm text-ink-soft transition-colors hover:bg-chrome disabled:cursor-default disabled:opacity-30 disabled:hover:bg-transparent';
+  return (
+    <nav aria-label={`Section navigation (${position})`} className="flex items-center justify-between">
+      <button type="button" className={btn} disabled={!section.prevSectionId} onClick={() => section.prevSectionId && onNavigate(section.prevSectionId)}>
+        <span aria-hidden>←</span> {section.prevSectionId ? `Previous · ${section.prevSectionId}` : 'Previous'}
+      </button>
+      <button type="button" className={btn} disabled={!section.nextSectionId} onClick={() => section.nextSectionId && onNavigate(section.nextSectionId)}>
+        {section.nextSectionId ? `Next · ${section.nextSectionId}` : 'Next'} <span aria-hidden>→</span>
+      </button>
+    </nav>
+  );
+}
+
+export function ReaderPane(props: ReaderPaneProps) {
+  const { section, railSpans, wholeSpans, mode, highlight, activeSpanKey, compact, onOpen, onNavigateSection, footer } = props;
+  const rowEls = useRef(new Map<number, HTMLElement>());
+  const columnRef = useRef<HTMLDivElement>(null);
+  const gutter = railWidth(compact);
+
+  // Bring the arrival lines into view after a pivot / deep link.
+  const highlightKey = highlight?.scroll ? `${section.sectionId}|${highlight.range.join('-')}` : null;
+  useEffect(() => {
+    if (!highlightKey || !highlight) return;
+    rowEls.current.get(highlight.range[0])?.scrollIntoView({ block: 'center' });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [highlightKey]);
+
+  const inHighlight = (i: number) => !!highlight && i >= highlight.range[0] && i <= highlight.range[1];
+  const talmudName = section.talmud === 'bavli' ? 'Talmud Bavli' : 'Talmud Yerushalmi';
+
+  return (
+    <div className="mx-auto w-full max-w-[50rem] px-3 pb-10 pt-6 sm:px-6">
+      <header className="mb-4 border-b border-rule pb-4">
+        <SectionNav section={section} onNavigate={onNavigateSection} position="top" />
+        <div className="mt-3 flex items-end justify-between gap-4 px-3">
+          <div>
+            <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">{talmudName} · Berakhot</p>
+            <h1 className="mt-1 text-2xl font-semibold tracking-tight text-ink">{section.displayTitle}</h1>
+          </div>
+          <p dir="rtl" lang="he" className="font-hebrew text-2xl text-ink-soft">
+            {section.hebrewTitle}
+          </p>
+        </div>
+        <div className="px-3">
+          <SectionNotes
+            talmud={section.talmud}
+            wholeSpans={wholeSpans}
+            empty={!props.hasParallels}
+            allFiltered={props.allFiltered}
+            activeKey={activeSpanKey}
+            onOpen={onOpen}
+          />
+        </div>
+      </header>
+
+      <div ref={columnRef} className="relative" style={{ paddingRight: gutter }}>
+        {section.segments.map((seg, i) => (
+          <SegmentRow
+            key={seg.id}
+            segment={seg}
+            mode={mode}
+            tint={inHighlight(seg.index) ? highlight!.tint : null}
+            mishnahStart={seg.isMishnah && !section.segments[i - 1]?.isMishnah}
+            heUnique={props.heMarks?.get(seg.index)}
+            rowRef={(el) => {
+              if (el) rowEls.current.set(seg.index, el);
+              else rowEls.current.delete(seg.index);
+            }}
+          />
+        ))}
+        <MarginRail
+          spans={railSpans}
+          rowEls={rowEls}
+          columnRef={columnRef}
+          layoutKey={`${section.talmud}|${section.sectionId}|${mode}`}
+          activeKey={activeSpanKey}
+          compact={compact}
+          onOpen={onOpen}
+        />
+      </div>
+
+      <div className="mt-8 border-t border-rule pt-4">
+        <SectionNav section={section} onNavigate={onNavigateSection} position="bottom" />
+      </div>
+      {footer}
+    </div>
+  );
+}

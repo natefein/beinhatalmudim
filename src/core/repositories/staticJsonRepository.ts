@@ -1,0 +1,64 @@
+// MVP TextRepository: loads one pre-built JSON file at a time from public/data/ (D-005).
+// The loader is injected so the same code runs in the browser (fetch) and in tests (in-memory files).
+
+import { MANIFEST_FILE, parallelsFile, sectionFile, snippetFile } from '../paths';
+import type { DataManifest, ExternalSnippet, ParallelEntry, Section, Talmud } from '../types';
+import type { TextRepository } from './repository.interface';
+
+/** Returns the parsed JSON at a path relative to public/data/, or null when the file does not exist. */
+export type DataLoader = (path: string) => Promise<unknown | null>;
+
+/** Browser loader: GET `${baseUrl}/${path}`; 404 -> null, other HTTP errors reject. */
+export function fetchLoader(baseUrl = '/data'): DataLoader {
+  return async (path) => {
+    const res = await fetch(`${baseUrl.replace(/\/$/, '')}/${path}`);
+    if (res.status === 404) return null;
+    if (!res.ok) throw new Error(`Failed to load ${path}: HTTP ${res.status}`);
+    return res.json();
+  };
+}
+
+export class StaticJsonRepository implements TextRepository {
+  /** One in-flight or settled promise per file, so each file is requested at most once. */
+  private readonly cache = new Map<string, Promise<unknown | null>>();
+
+  constructor(private readonly loader: DataLoader) {}
+
+  private load<T>(path: string): Promise<T | null> {
+    let p = this.cache.get(path);
+    if (!p) {
+      p = this.loader(path).catch((err: unknown) => {
+        this.cache.delete(path); // never cache a failure — the next call retries
+        throw err;
+      });
+      this.cache.set(path, p);
+    }
+    return p as Promise<T | null>;
+  }
+
+  async getManifest(): Promise<DataManifest> {
+    const m = await this.load<DataManifest>(MANIFEST_FILE);
+    if (!m) throw new Error('Data manifest not found — run "npm run build:data"');
+    return m;
+  }
+
+  /** Only section ids listed in the manifest are ever requested (no arbitrary paths). */
+  private async knownSection(talmud: Talmud, sectionId: string): Promise<boolean> {
+    const m = await this.getManifest();
+    return m.sections[talmud]?.some((s) => s.sectionId === sectionId) ?? false;
+  }
+
+  async getSection(talmud: Talmud, sectionId: string): Promise<Section | null> {
+    if (!(await this.knownSection(talmud, sectionId))) return null;
+    return this.load<Section>(sectionFile(talmud, sectionId));
+  }
+
+  async getParallelsForSection(talmud: Talmud, sectionId: string): Promise<ParallelEntry[]> {
+    if (!(await this.knownSection(talmud, sectionId))) return [];
+    return (await this.load<ParallelEntry[]>(parallelsFile(talmud, sectionId))) ?? [];
+  }
+
+  async getSnippet(snippetId: string): Promise<ExternalSnippet | null> {
+    return this.load<ExternalSnippet>(snippetFile(snippetId));
+  }
+}

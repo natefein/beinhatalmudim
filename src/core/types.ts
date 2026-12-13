@@ -1,0 +1,165 @@
+// Shared data contracts between the build pipeline (scripts/) and the app (src/).
+// Every file in public/data/ conforms to one of these shapes.
+
+export type Talmud = 'bavli' | 'yerushalmi';
+export type CompanionCorpus = 'tosefta' | 'midrash';
+export type Corpus = Talmud | CompanionCorpus;
+
+export type ParallelCategory =
+  | 'shared-mishnah'
+  | 'direct-talmud'
+  | 'tosefta'
+  | 'midrash'
+  | 'yefeh-einayim';
+
+/** Display order of the companion-pane groups (D-003). */
+export const CATEGORY_ORDER: readonly ParallelCategory[] = [
+  'yefeh-einayim',
+  'direct-talmud',
+  'shared-mishnah',
+  'tosefta',
+  'midrash',
+];
+
+/**
+ * When two strategies point the same source span at the exact same target,
+ * the merged card is placed in the highest-priority group (ARCHITECTURE §3C).
+ */
+export const MERGE_PRIORITY: readonly ParallelCategory[] = [
+  'yefeh-einayim',
+  'direct-talmud',
+  'shared-mishnah',
+];
+
+/** A single line, a multi-line span, or a whole section (D-008). */
+export interface RefRange {
+  corpus: Corpus;
+  /** e.g. "Berakhot", "Jerusalem Talmud Berakhot", "Tosefta Berakhot", "Bereshit Rabbah" */
+  book: string;
+  /** Talmud: "2a" / "1:1". Tosefta & Midrash: the full Sefaria section ref, e.g. "Bereshit Rabbah 10". */
+  sectionId: string;
+  /** Omitted when pointing to an entire section. */
+  startSegment?: number;
+  /** Equals startSegment for a single line. */
+  endSegment?: number;
+  /** e.g. "Berakhot 2a:1-5" or "Jerusalem Talmud Berakhot 1:1:1" */
+  canonicalRef: string;
+}
+
+export interface Edition {
+  versionTitle: string;
+  license: string;
+}
+
+/** 'hadran' marks the Hebrew-only chapter-closing formula (D-015). */
+export type SegmentKind = 'text' | 'hadran';
+
+export interface Segment {
+  /** Sefaria segment ref, e.g. "Berakhot 2a:1" */
+  id: string;
+  /** 1-based position within the section (matches Sefaria numbering). */
+  index: number;
+  isMishnah: boolean;
+  kind: SegmentKind;
+  /** Cleaned HTML (only b, i, em, strong, br). */
+  he: string;
+  /** Cleaned HTML, or null when no translation exists (UI shows the fallback label). */
+  en: string | null;
+}
+
+export interface Section {
+  talmud: Talmud;
+  tractate: 'Berakhot';
+  sectionId: string;
+  displayTitle: string;
+  hebrewTitle: string;
+  prevSectionId: string | null;
+  nextSectionId: string | null;
+  editions: { he: Edition; en: Edition };
+  segments: Segment[];
+}
+
+export interface ParallelEntry {
+  /** Deterministic id derived from source + target canonical refs (used in URLs). */
+  id: string;
+  sourceRef: RefRange;
+  targetRef: RefRange;
+  /** Display group (highest-priority source when merged). */
+  category: ParallelCategory;
+  /** Every strategy that produced this exact source/target pair. */
+  sources: ParallelCategory[];
+  /** Sefaria link types seen for this pair (informational). */
+  linkTypes: string[];
+  /** e.g. "Mishnah Berakhot 1:1" for shared-Mishnah pairs. */
+  note: string | null;
+  /** Phase 2: Yefeh Einayim dibbur hamatchil. */
+  sourceAnchor: string | null;
+  sefariaUrl: string;
+  /** Talmud targets only: id of the entry pointing back from the target (pivot flow). */
+  reverseId: string | null;
+  /** Tosefta & Midrash targets only: key for TextRepository.getSnippet(). */
+  snippetId: string | null;
+}
+
+export interface SnippetSegment {
+  index: number;
+  /** Sefaria ref of this line, e.g. "Kohelet Rabbah 1:4:5" */
+  ref: string;
+  he: string;
+  en: string | null;
+}
+
+export interface ExternalSnippet {
+  snippetId: string;
+  displayTitle: string;
+  corpus: CompanionCorpus;
+  collection: string;
+  sefariaUrl: string;
+  prevContext: SnippetSegment | null;
+  segments: SnippetSegment[];
+  nextContext: SnippetSegment | null;
+  /** True when a long whole-section target was shortened (D-016). */
+  truncated: boolean;
+  /** Number of lines in the full target before any truncation. */
+  totalSegments: number;
+  editions: { he: Edition | null; en: Edition | null };
+}
+
+export interface SectionSummary {
+  sectionId: string;
+  displayTitle: string;
+  hebrewTitle: string;
+  segmentCount: number;
+}
+
+export interface CompanionEditionInfo {
+  kind: CompanionCorpus;
+  hebrewEditions: Edition[];
+  englishEditions: Edition[];
+}
+
+export interface DataManifest {
+  schemaVersion: 1;
+  tractate: 'Berakhot';
+  snapshot: {
+    auditScriptVersion: string;
+    exportedAt: string;
+    api: string;
+  };
+  editions: {
+    bavli: { he: Edition; en: Edition };
+    yerushalmi: { he: Edition; en: Edition };
+  };
+  /** Every Tosefta/Midrash edition received in the snapshot, copied from raw/snapshot-manifest.json (D-014). */
+  companionEditions: Record<string, CompanionEditionInfo>;
+  /** Only the editions actually used by kept snippets — what the attribution footer shows (D-018). */
+  usedCompanionEditions: Record<string, CompanionEditionInfo>;
+  sections: { bavli: SectionSummary[]; yerushalmi: SectionSummary[] };
+  rules: {
+    midrashBlocklist: string[];
+    ignoredEnglishVersions: string[];
+    snippetMaxSegments: number;
+    snippetTruncateTo: number;
+  };
+  counts: Record<string, number>;
+}

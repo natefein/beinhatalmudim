@@ -1,0 +1,264 @@
+// URL-driven layout (D-009) with the double-window companion (D-007).
+
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+
+import { CATEGORY_META } from './app/categories';
+import { useManifest, useMarginSpans, useSection } from './app/DataProvider';
+import { useParallelDiff } from './app/parallelDiff';
+import { type DisplayMode, useDisplayMode, useHiddenCategories } from './app/preferences';
+import { type ScrollAnchor, captureAnchor, restoreAnchor } from './app/scrollAnchor';
+import { DESKTOP_QUERY, useMediaQuery } from './app/useMediaQuery';
+import { DEFAULT_LOCATION, type ReaderLocation, openedCompanionHere, useReaderLocation } from './app/urlState';
+import { AttributionFooter } from './components/AttributionFooter';
+import { CompanionPane, useSelectedEntry } from './components/CompanionPane';
+import { useResolved } from './components/ParallelCard';
+import { ReaderPane } from './components/ReaderPane';
+import { TopBar } from './components/TopBar';
+import type { MarginSpan } from './core/parallelService';
+import type { ParallelCategory, ParallelEntry, Talmud } from './core/types';
+
+const cleared = (loc: ReaderLocation): ReaderLocation => ({ ...loc, span: null, parallel: null, cat: null, highlight: null });
+
+export function App() {
+  const { loc, navigate } = useReaderLocation();
+
+  useEffect(() => {
+    if (!loc) navigate(DEFAULT_LOCATION, { replace: true });
+  }, [loc, navigate]);
+
+  if (!loc) return null;
+  return <Reader loc={loc} navigate={navigate} />;
+}
+
+function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<typeof useReaderLocation>['navigate'] }) {
+  const desktop = useMediaQuery(DESKTOP_QUERY);
+  const [mode, setMode] = useDisplayMode();
+  const [hidden, toggleHidden] = useHiddenCategories();
+  const manifest = useManifest();
+  const section = useSection(loc.talmud, loc.sectionId);
+  const spans = useMarginSpans(loc.talmud, loc.sectionId);
+  const primaryRef = useRef<HTMLElement>(null);
+  const companionRef = useRef<HTMLDivElement>(null);
+  const pendingAnchors = useRef<{ primary: ScrollAnchor | null; companion: ScrollAnchor | null } | null>(null);
+  const companionOpen = Boolean(loc.span || loc.parallel);
+
+  // ---- open parallel + "Highlight differences" (D-020): toggle is local state, off by default.
+  const selected = useSelectedEntry(loc);
+  const resolved = useResolved(loc.parallel ? (selected.data ?? null) : null);
+  const [diffOn, setDiffOn] = useState(false);
+  const diff = useParallelDiff(diffOn && Boolean(loc.parallel), section.data, loc.span, resolved.data);
+  const toggleDiff = useCallback(() => setDiffOn((d) => !d), []);
+
+  // ---- spans: split whole-section spans into pills, apply category filters
+  const { railSpans, wholeSpans, hasParallels, allFiltered } = useMemo(() => {
+    const all = spans.data ?? [];
+    const len = section.data?.segments.length ?? 0;
+    const visible = (s: MarginSpan): MarginSpan | null => {
+      const icons = s.icons.filter((i) => !hidden.includes(i.category));
+      return icons.length ? { ...s, icons } : null;
+    };
+    const whole = all.filter((s) => s.sourceRef.startSegment === 1 && s.sourceRef.endSegment === len);
+    const rest = all.filter((s) => !whole.includes(s));
+    const railSpans = rest.map(visible).filter((s): s is MarginSpan => !!s);
+    const wholeSpans = whole.map(visible).filter((s): s is MarginSpan => !!s);
+    return {
+      railSpans,
+      wholeSpans,
+      hasParallels: all.length > 0 || spans.loading,
+      allFiltered: all.length > 0 && railSpans.length + wholeSpans.length === 0,
+    };
+  }, [spans.data, spans.loading, section.data, hidden]);
+
+  // ---- navigation actions
+  const navigateSection = useCallback(
+    (sectionId: string, talmud: Talmud = loc.talmud) => navigate({ ...cleared(loc), talmud, sectionId }),
+    [loc, navigate],
+  );
+
+  const openSpan = useCallback(
+    (span: MarginSpan, category: ParallelCategory) => {
+      const inCategory = span.entries.filter((e) => e.category === category);
+      const targets = new Set(inCategory.map((e) => e.targetRef.canonicalRef));
+      const single = span.entries.length === 1 || targets.size === 1 ? inCategory[0]! : null;
+      navigate(
+        {
+          ...loc,
+          span: [span.sourceRef.startSegment!, span.sourceRef.endSegment!],
+          parallel: single?.id ?? null,
+          cat: category,
+          highlight: null,
+        },
+        // First open pushes a history entry (so Back closes it); switching spans while open replaces.
+        companionOpen ? { replace: true, companion: openedCompanionHere() } : { companion: true },
+      );
+    },
+    [loc, navigate, companionOpen],
+  );
+
+  const selectEntry = useCallback(
+    (e: ParallelEntry) => navigate({ ...loc, parallel: e.id, cat: e.category }, { replace: true, companion: openedCompanionHere() }),
+    [loc, navigate],
+  );
+  const showList = useCallback(() => navigate({ ...loc, parallel: null }, { replace: true, companion: openedCompanionHere() }), [loc, navigate]);
+
+  const close = useCallback(() => {
+    if (openedCompanionHere()) window.history.back();
+    else navigate({ ...loc, span: null, parallel: null, cat: null }, { replace: true });
+  }, [loc, navigate]);
+
+  const pivot = useCallback(
+    (entry: ParallelEntry) => {
+      const t = entry.targetRef;
+      if (t.corpus !== 'bavli' && t.corpus !== 'yerushalmi') return;
+      const range: [number, number] = [t.startSegment ?? 1, t.endSegment ?? t.startSegment ?? 1];
+      navigate({
+        talmud: t.corpus,
+        sectionId: t.sectionId,
+        highlight: range,
+        // Desktop: the companion shows the reverse parallel back to where the reader came from.
+        span: desktop && entry.reverseId ? range : null,
+        parallel: desktop ? entry.reverseId : null,
+        cat: desktop && entry.reverseId ? entry.category : null,
+      });
+    },
+    [navigate, desktop],
+  );
+
+  // ---- display toggle keeps the visible line anchored in both panes
+  const changeMode = useCallback(
+    (m: DisplayMode) => {
+      if (m === mode) return;
+      pendingAnchors.current = { primary: captureAnchor(primaryRef.current), companion: captureAnchor(companionRef.current) };
+      setMode(m);
+    },
+    [mode, setMode],
+  );
+  useLayoutEffect(() => {
+    const p = pendingAnchors.current;
+    if (!p) return;
+    pendingAnchors.current = null;
+    restoreAnchor(primaryRef.current, p.primary);
+    restoreAnchor(companionRef.current, p.companion);
+  }, [mode]);
+
+  // ---- new section starts at the top (unless arriving at highlighted lines)
+  useEffect(() => {
+    if (!loc.highlight && primaryRef.current) primaryRef.current.scrollTop = 0;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [loc.talmud, loc.sectionId]);
+
+  // ---- mobile: keep the source span visible above the half-height drawer
+  useEffect(() => {
+    if (desktop || !loc.span || !primaryRef.current) return;
+    const row = primaryRef.current.querySelector<HTMLElement>(`[data-segment="${loc.span[0]}"]`);
+    if (row) primaryRef.current.scrollTo({ top: Math.max(row.offsetTop - 12, 0), behavior: 'smooth' });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [desktop, loc.span?.[0], section.data]);
+
+  // ---- highlight: the open source span, or arrival lines after a pivot
+  const activeSpanKey = useMemo(() => {
+    if (!loc.span) return null;
+    const all = spans.data ?? [];
+    return all.find((s) => s.sourceRef.startSegment === loc.span![0] && s.sourceRef.endSegment === loc.span![1])?.key ?? null;
+  }, [loc.span, spans.data]);
+  const highlight = loc.span
+    ? { range: loc.span, tint: loc.cat ? CATEGORY_META[loc.cat].tint : 'var(--color-talmud-tint)', scroll: false }
+    : loc.highlight
+      ? { range: loc.highlight, tint: 'var(--color-talmud-tint)', scroll: true }
+      : null;
+  // A pivot arrival keeps its highlight even when the reverse parallel is open beside it.
+  const effectiveHighlight = loc.highlight && loc.span ? { ...highlight!, scroll: true } : highlight;
+
+  const notFound = section.data === null && !section.loading;
+
+  return (
+    <div className="flex h-full flex-col bg-page">
+      <TopBar
+        manifest={manifest.data}
+        talmud={loc.talmud}
+        section={section.data}
+        sectionId={loc.sectionId}
+        mode={mode}
+        hidden={hidden}
+        onSwitchTalmud={(t) => navigateSection(manifest.data?.sections[t][0]?.sectionId ?? (t === 'bavli' ? '2a' : '1:1'), t)}
+        onNavigateSection={(id) => navigateSection(id)}
+        onToggleCategory={toggleHidden}
+        onSetMode={changeMode}
+      />
+      <div className="relative flex min-h-0 flex-1">
+        <main ref={primaryRef} className="min-h-0 min-w-0 flex-1 overflow-y-auto" aria-label="Primary text">
+          {notFound && (
+            <div className="mx-auto max-w-xl px-6 py-16 text-center">
+              <p className="text-ink">That section isn’t in Berakhot.</p>
+              <button type="button" className="mt-3 text-sm underline" onClick={() => navigate(DEFAULT_LOCATION)}>
+                Go to Berakhot 2a
+              </button>
+            </div>
+          )}
+          {section.error && <p className="px-6 py-16 text-center text-sm text-muted">Couldn’t load this section. Please try again.</p>}
+          {section.loading && !section.data && <p className="px-6 py-16 text-center text-sm text-muted">Loading…</p>}
+          {section.data && (
+            <ReaderPane
+              section={section.data}
+              railSpans={railSpans}
+              wholeSpans={wholeSpans}
+              hasParallels={hasParallels}
+              allFiltered={allFiltered}
+              mode={mode}
+              highlight={effectiveHighlight}
+              activeSpanKey={activeSpanKey}
+              compact={!desktop}
+              onOpen={openSpan}
+              onNavigateSection={(id) => navigateSection(id)}
+              footer={<AttributionFooter manifest={manifest.data} />}
+              heMarks={diff && !diff.lowOverlap ? diff.primary : null}
+            />
+          )}
+          {!desktop && companionOpen && <div aria-hidden className="h-[50dvh]" />}
+        </main>
+        {desktop && (
+          <aside
+            aria-hidden={!companionOpen}
+            className="min-h-0 overflow-hidden border-l border-rule transition-[flex-basis,opacity] duration-300 ease-out"
+            style={{ flexBasis: companionOpen ? '50%' : '0%', opacity: companionOpen ? 1 : 0, flexShrink: 0 }}
+          >
+            {companionOpen && (
+              <CompanionPane
+                loc={loc}
+                variant="split"
+                mode={mode}
+                scrollRef={companionRef}
+                onClose={close}
+                onSelect={selectEntry}
+                onShowList={showList}
+                onPivot={pivot}
+                selected={selected}
+                resolved={resolved}
+                diffOn={diffOn}
+                onToggleDiff={toggleDiff}
+                diff={diff}
+              />
+            )}
+          </aside>
+        )}
+      </div>
+      {!desktop && companionOpen && (
+        <CompanionPane
+          loc={loc}
+          variant="drawer"
+          mode={mode}
+          scrollRef={companionRef}
+          onClose={close}
+          onSelect={selectEntry}
+          onShowList={showList}
+          onPivot={pivot}
+          selected={selected}
+          resolved={resolved}
+          diffOn={diffOn}
+          onToggleDiff={toggleDiff}
+          diff={diff}
+        />
+      )}
+    </div>
+  );
+}

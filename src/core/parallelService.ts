@@ -1,0 +1,150 @@
+// ParallelService: everything the reader UI needs about parallels, built on TextRepository.
+//   - margin rail spans (one icon per category, count when a category has 2+ distinct targets) — D-006
+//   - grouped parallel lists for the companion pane, in display order — D-003
+//   - hydrated target passages: Talmud lines + 1 muted context line each side (same section), or a
+//     Tosefta/Midrash snippet — SPEC Flow B
+//   - the reverse entry for the pivot flow — SPEC Flow C
+
+import type { TextRepository } from './repositories/repository.interface';
+import { type ParsedRef, rangesOverlap } from './refRange';
+import {
+  CATEGORY_ORDER,
+  type ExternalSnippet,
+  type ParallelCategory,
+  type ParallelEntry,
+  type RefRange,
+  type Segment,
+  type Talmud,
+} from './types';
+
+export interface MarginIcon {
+  category: ParallelCategory;
+  /** Number of distinct target passages in this category for the span (UI shows a superscript when >= 2). */
+  count: number;
+}
+
+export interface MarginSpan {
+  /** Stable key for the span (its canonical source ref). */
+  key: string;
+  sourceRef: RefRange;
+  icons: MarginIcon[];
+  entries: ParallelEntry[];
+}
+
+export interface ParallelGroup {
+  category: ParallelCategory;
+  entries: ParallelEntry[];
+}
+
+export interface TalmudPassage {
+  kind: 'talmud';
+  talmud: Talmud;
+  sectionId: string;
+  displayTitle: string;
+  hebrewTitle: string;
+  segments: Segment[];
+  /** Muted context lines; null at a section edge (no cross-section fetch in v1). */
+  prevContext: Segment | null;
+  nextContext: Segment | null;
+}
+
+export interface CompanionPassage {
+  kind: 'companion';
+  snippet: ExternalSnippet;
+}
+
+export interface ResolvedParallel {
+  entry: ParallelEntry;
+  /** null if the target could not be loaded (should not happen with validated data). */
+  passage: TalmudPassage | CompanionPassage | null;
+}
+
+const isTalmud = (c: RefRange['corpus']): c is Talmud => c === 'bavli' || c === 'yerushalmi';
+const byCategory = (a: ParallelCategory, b: ParallelCategory) => CATEGORY_ORDER.indexOf(a) - CATEGORY_ORDER.indexOf(b);
+
+export class ParallelService {
+  constructor(private readonly repo: TextRepository) {}
+
+  /** Spans with parallels in a section, in reading order, for the margin rail. */
+  async getMarginSpans(talmud: Talmud, sectionId: string): Promise<MarginSpan[]> {
+    const entries = await this.repo.getParallelsForSection(talmud, sectionId);
+    const spans = new Map<string, MarginSpan>();
+    for (const e of entries) {
+      const key = e.sourceRef.canonicalRef;
+      let span = spans.get(key);
+      if (!span) spans.set(key, (span = { key, sourceRef: e.sourceRef, icons: [], entries: [] }));
+      span.entries.push(e);
+    }
+    for (const span of spans.values()) {
+      const targets = new Map<ParallelCategory, Set<string>>();
+      for (const e of span.entries) {
+        const set = targets.get(e.category) ?? new Set<string>();
+        set.add(e.targetRef.canonicalRef);
+        targets.set(e.category, set);
+      }
+      span.icons = [...targets.entries()]
+        .map(([category, set]) => ({ category, count: set.size }))
+        .sort((a, b) => byCategory(a.category, b.category));
+    }
+    return [...spans.values()].sort(
+      (a, b) =>
+        (a.sourceRef.startSegment ?? 0) - (b.sourceRef.startSegment ?? 0) ||
+        (a.sourceRef.endSegment ?? 0) - (b.sourceRef.endSegment ?? 0),
+    );
+  }
+
+  /** Every parallel whose source range overlaps the given lines of a section. */
+  async getParallelsCovering(talmud: Talmud, sectionId: string, startSegment?: number, endSegment?: number): Promise<ParallelEntry[]> {
+    const entries = await this.repo.getParallelsForSection(talmud, sectionId);
+    const probe: ParsedRef = { corpus: talmud, sectionId, startSegment, endSegment: endSegment ?? startSegment };
+    return entries.filter((e) => rangesOverlap(e.sourceRef, probe));
+  }
+
+  /** Parallels for one span (or lines), grouped in companion-pane display order. */
+  async getGroupedParallels(talmud: Talmud, sectionId: string, startSegment?: number, endSegment?: number): Promise<ParallelGroup[]> {
+    const entries = await this.getParallelsCovering(talmud, sectionId, startSegment, endSegment);
+    const groups = new Map<ParallelCategory, ParallelEntry[]>();
+    for (const e of entries) groups.set(e.category, [...(groups.get(e.category) ?? []), e]);
+    return [...groups.entries()]
+      .sort(([a], [b]) => byCategory(a, b))
+      .map(([category, list]) => ({ category, entries: list }));
+  }
+
+  /** Looks up an entry by id within its source section (the section is known from the URL). */
+  async getEntry(talmud: Talmud, sectionId: string, id: string): Promise<ParallelEntry | null> {
+    return (await this.repo.getParallelsForSection(talmud, sectionId)).find((e) => e.id === id) ?? null;
+  }
+
+  /** Loads the target passage for display in the companion pane. */
+  async resolve(entry: ParallelEntry): Promise<ResolvedParallel> {
+    const t = entry.targetRef;
+    if (isTalmud(t.corpus)) {
+      const section = await this.repo.getSection(t.corpus, t.sectionId);
+      if (!section) return { entry, passage: null };
+      const start = t.startSegment ?? 1;
+      const end = t.endSegment ?? section.segments.length;
+      return {
+        entry,
+        passage: {
+          kind: 'talmud',
+          talmud: t.corpus,
+          sectionId: section.sectionId,
+          displayTitle: section.displayTitle,
+          hebrewTitle: section.hebrewTitle,
+          segments: section.segments.slice(start - 1, end),
+          prevContext: section.segments[start - 2] ?? null,
+          nextContext: section.segments[end] ?? null,
+        },
+      };
+    }
+    const snippet = entry.snippetId ? await this.repo.getSnippet(entry.snippetId) : null;
+    return { entry, passage: snippet ? { kind: 'companion', snippet } : null };
+  }
+
+  /** The entry pointing back from a Talmud target to where the reader came from (pivot flow). */
+  async getReverse(entry: ParallelEntry): Promise<ParallelEntry | null> {
+    const t = entry.targetRef;
+    if (!entry.reverseId || !isTalmud(t.corpus)) return null;
+    return this.getEntry(t.corpus, t.sectionId, entry.reverseId);
+  }
+}

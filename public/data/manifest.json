@@ -1,0 +1,3351 @@
+{
+  "schemaVersion": 1,
+  "tractate": "Berakhot",
+  "snapshot": {
+    "auditScriptVersion": "0.2.0",
+    "exportedAt": "2026-12-13T05:43:28.800Z",
+    "api": "https://www.sefaria.org/api"
+  },
+  "editions": {
+    "bavli": {
+      "he": {
+        "versionTitle": "William Davidson Edition - Vocalized Aramaic",
+        "license": "CC-BY-NC"
+      },
+      "en": {
+        "versionTitle": "William Davidson Edition - English",
+        "license": "CC-BY-NC"
+      }
+    },
+    "yerushalmi": {
+      "he": {
+        "versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+        "license": "CC-BY"
+      },
+      "en": {
+        "versionTitle": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+        "license": "CC-BY"
+      }
+    }
+  },
+  "companionEditions": {
+    "Aggadat Bereshit": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Krakow, 1903",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Bamidbar Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Bereshit Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Devarim Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Eikhah Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Ein Yaakov": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Daat",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "S.H. Glick. En Jacob: Agada of the Babylonian Talmud. New York, 1916-1921",
+          "license": "Public Domain"
+        },
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Ein Yaakov (Glick Edition)": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "En Jacob, translated by SH Glick, 1916",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "En Jacob, translated by SH Glick, 1916",
+          "license": "Public Domain"
+        }
+      ]
+    },
+    "Esther Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Kohelet Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Learning to Read Midrash": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Learning to Read Midrash, by Simi Peters, Urim 2004 Hebrew Paragraphs",
+          "license": "Copyright: Urim"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Mekhilta DeRabbi Shimon Ben Yochai": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        },
+        {
+          "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Mekhilta DeRabbi Yishmael": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Beeri Edition, Koren, Jerusalem, 2019",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Mechilta, translated by Rabbi Shraga Silverstein",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Midrash Aggadah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Aggadah, ed. Buber, Vienna, 1894.",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Midrash Lekach Tov": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Lekach Tov on Torah, Vilna 1884",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Midrash Sekhel Tov": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Sechel Tob, Berlin 1900-1901",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Midrash Tanchuma": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Tanchuma -- Torat Emet",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Townsend 1989 translation of Midrash Tanhuma, S. Buber Recension, edited and supplemented by R. Francis Nataf",
+          "license": "CC-BY"
+        },
+        {
+          "versionTitle": "Midrash Tanhuma-Yelammedenu, trans. Samuel A. Berman",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Midrash Tanchuma Buber": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Tanhuma haKadum veHaYashan, S. Buber, 1885",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Midrash Tanhuma, S. Buber Recension; trans. by John T. Townsend, 1989.",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Midrash Tehillim": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "OYW",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+          "license": "CC-BY"
+        },
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "unknown"
+        }
+      ]
+    },
+    "Mishnat Rabbi Eliezer": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "New York, 1934",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Otzar Midrashim": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Otzar Midrashim, New York, 1915",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Pesikta DeRav Kahana": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Pesikta Rabbati": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "OYW",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        },
+        {
+          "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Pirkei DeRabbi Eliezer": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Pirke DeRabbi Eliezer, Sefaria Vocalized Edition",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Pirke de Rabbi Eliezer, trans. Rabbi Gerald Friedlander, London, 1916",
+          "license": "Public Domain"
+        }
+      ]
+    },
+    "Ruth Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Seder Olam Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Seder Olam, Warsaw 1904",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Shemot Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Shir HaShirim Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Sifra": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Venice 1545",
+          "license": "unknown"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sifra by Rabbi Shraga Silverstein",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Sifrei Bamidbar": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Wikisource",
+          "license": "CC-BY-SA"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sifrei by Rabbi Shraga Silverstein",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Sifrei Devarim": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Sefaria Vocalized Edition",
+          "license": "CC0"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Trans. by Marty Jaffee, 2015",
+          "license": "CC-BY-NC"
+        }
+      ]
+    },
+    "Sifrei Zuta; Midrashah shel Lod": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "New York, 1968",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tanna DeBei Eliyahu Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "OYW (segmentation according to Warsaw 1880)",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tanna DeBei Eliyahu Zuta": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tanna deBei Eliyahu Zuta",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        },
+        {
+          "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+          "license": "unknown"
+        }
+      ]
+    },
+    "Tosefta Avodah Zarah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Avodah Zarah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Bava Metzia": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Bava Metziah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Beitzah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Beitzah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Bekhorot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Bekhorot - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Berakhot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta B'rachot",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        },
+        {
+          "versionTitle": "Tosefta Online",
+          "license": "unknown"
+        }
+      ]
+    },
+    "Tosefta Berakhot (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Bikkurim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Bikkurim",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Chagigah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Chagigah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Chagigah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Chullin": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Chullin - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Demai": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Dem'ai",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Demai (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Eduyot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Eduyot - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Kelim Batra": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Keilim Batra - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Ketubot (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Kiddushin (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Kilayim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Kilayim",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Kilayim (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Megillah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Megillah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Megillah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "unknown"
+        }
+      ]
+    },
+    "Tosefta Menachot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Menahot - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Negaim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Negaim - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Niddah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Niddah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Oholot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Ohalot - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Orlah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Orlah",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Orlah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Peah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Pei'ah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Pesachim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Pesachim",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Pesachim (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Rosh Hashanah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Sanhedrin": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Sanhedrin - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        },
+        {
+          "versionTitle": "Google Translate",
+          "license": "unknown"
+        }
+      ]
+    },
+    "Tosefta Shabbat": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Shabbat",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Shabbat (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Sheviit": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Shvi'it",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Sotah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Sota - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Sotah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Sukkah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Ta'anit": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Ta'anit -- Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Taanit (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Tahorot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Tohorot - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Terumot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Terumot",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Terumot (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Yadayim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Yadayim -  Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Yevamot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Yevamot -- Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Yevamot (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Yoma (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Zavim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Zavim - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Vayikra Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    }
+  },
+  "usedCompanionEditions": {
+    "Aggadat Bereshit": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Krakow, 1903",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Bamidbar Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Bereshit Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Devarim Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Eikhah Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Esther Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Kohelet Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Mekhilta DeRabbi Shimon Ben Yochai": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+          "license": "CC-BY"
+        },
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Mekhilta DeRabbi Yishmael": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Beeri Edition, Koren, Jerusalem, 2019",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Mechilta, translated by Rabbi Shraga Silverstein",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Midrash Aggadah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Aggadah, ed. Buber, Vienna, 1894.",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Midrash Tanchuma": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Tanchuma -- Torat Emet",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Midrash Tanhuma-Yelammedenu, trans. Samuel A. Berman",
+          "license": "CC-BY"
+        },
+        {
+          "versionTitle": "Townsend 1989 translation of Midrash Tanhuma, S. Buber Recension, edited and supplemented by R. Francis Nataf",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Midrash Tanchuma Buber": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Tanhuma haKadum veHaYashan, S. Buber, 1885",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Midrash Tanhuma, S. Buber Recension; trans. by John T. Townsend, 1989.",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Midrash Tehillim": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "OYW",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+          "license": "CC-BY"
+        },
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "unknown"
+        }
+      ]
+    },
+    "Mishnat Rabbi Eliezer": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "New York, 1934",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Pesikta DeRav Kahana": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Pesikta Rabbati": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "OYW",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+          "license": "CC-BY"
+        },
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Pirkei DeRabbi Eliezer": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Pirke DeRabbi Eliezer, Sefaria Vocalized Edition",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Pirke de Rabbi Eliezer, trans. Rabbi Gerald Friedlander, London, 1916",
+          "license": "Public Domain"
+        }
+      ]
+    },
+    "Ruth Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Seder Olam Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Seder Olam, Warsaw 1904",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Shemot Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Shir HaShirim Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Sifra": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Venice 1545",
+          "license": "unknown"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sifra by Rabbi Shraga Silverstein",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Sifrei Bamidbar": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Wikisource",
+          "license": "CC-BY-SA"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sifrei by Rabbi Shraga Silverstein",
+          "license": "CC-BY"
+        }
+      ]
+    },
+    "Sifrei Devarim": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Sefaria Vocalized Edition",
+          "license": "CC0"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Trans. by Marty Jaffee, 2015",
+          "license": "CC-BY-NC"
+        }
+      ]
+    },
+    "Sifrei Zuta; Midrashah shel Lod": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "New York, 1968",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tanna DeBei Eliyahu Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "OYW (segmentation according to Warsaw 1880)",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tanna DeBei Eliyahu Zuta": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tanna deBei Eliyahu Zuta",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Rabbi Mike Feuer, Jerusalem Anthology",
+          "license": "unknown"
+        },
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Avodah Zarah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Avodah Zarah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Bava Metzia": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Bava Metziah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Beitzah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Beitzah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Bekhorot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Bekhorot - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Berakhot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta B'rachot",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        },
+        {
+          "versionTitle": "Tosefta Online",
+          "license": "unknown"
+        }
+      ]
+    },
+    "Tosefta Berakhot (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Bikkurim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Bikkurim",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Chagigah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Chagigah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Chullin": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Chullin - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Demai": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Dem'ai",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Eduyot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Eduyot - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Kelim Batra": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Keilim Batra - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Ketubot (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Kiddushin (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Kilayim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Kilayim",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Megillah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Megillah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Megillah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "unknown"
+        }
+      ]
+    },
+    "Tosefta Negaim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Negaim - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Niddah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Niddah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Oholot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Ohalot - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Orlah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Orlah",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Peah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Pei'ah - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Pesachim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Pesachim",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Pesachim (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Rosh Hashanah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Sanhedrin": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Sanhedrin - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Shabbat": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Shabbat",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Shabbat (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Sheviit": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Shvi'it",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Sotah": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Sota - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Sotah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Sukkah (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Ta'anit": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Ta'anit -- Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Taanit (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Tahorot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Tohorot - Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Terumot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Terumot",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Terumot (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Yadayim": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Yadayim -  Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Yevamot": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Tosefta Yevamot -- Machon Mamre",
+          "license": "Public Domain"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "Sefaria Community Translation",
+          "license": "CC0"
+        }
+      ]
+    },
+    "Tosefta Yevamot (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Tosefta Yoma (Lieberman)": {
+      "kind": "tosefta",
+      "hebrewEditions": [
+        {
+          "versionTitle": "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001",
+          "license": "CC-BY"
+        }
+      ],
+      "englishEditions": []
+    },
+    "Vayikra Rabbah": {
+      "kind": "midrash",
+      "hebrewEditions": [
+        {
+          "versionTitle": "Midrash Rabbah -- TE",
+          "license": "CC-BY-NC"
+        }
+      ],
+      "englishEditions": [
+        {
+          "versionTitle": "The Sefaria Midrash Rabbah, 2022",
+          "license": "CC-BY"
+        }
+      ]
+    }
+  },
+  "sections": {
+    "bavli": [
+      {
+        "sectionId": "2a",
+        "displayTitle": "Berakhot 2a",
+        "hebrewTitle": "ברכות ב׳ א",
+        "segmentCount": 14
+      },
+      {
+        "sectionId": "2b",
+        "displayTitle": "Berakhot 2b",
+        "hebrewTitle": "ברכות ב׳ ב",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "3a",
+        "displayTitle": "Berakhot 3a",
+        "hebrewTitle": "ברכות ג׳ א",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "3b",
+        "displayTitle": "Berakhot 3b",
+        "hebrewTitle": "ברכות ג׳ ב",
+        "segmentCount": 32
+      },
+      {
+        "sectionId": "4a",
+        "displayTitle": "Berakhot 4a",
+        "hebrewTitle": "ברכות ד׳ א",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "4b",
+        "displayTitle": "Berakhot 4b",
+        "hebrewTitle": "ברכות ד׳ ב",
+        "segmentCount": 28
+      },
+      {
+        "sectionId": "5a",
+        "displayTitle": "Berakhot 5a",
+        "hebrewTitle": "ברכות ה׳ א",
+        "segmentCount": 24
+      },
+      {
+        "sectionId": "5b",
+        "displayTitle": "Berakhot 5b",
+        "hebrewTitle": "ברכות ה׳ ב",
+        "segmentCount": 27
+      },
+      {
+        "sectionId": "6a",
+        "displayTitle": "Berakhot 6a",
+        "hebrewTitle": "ברכות ו׳ א",
+        "segmentCount": 25
+      },
+      {
+        "sectionId": "6b",
+        "displayTitle": "Berakhot 6b",
+        "hebrewTitle": "ברכות ו׳ ב",
+        "segmentCount": 37
+      },
+      {
+        "sectionId": "7a",
+        "displayTitle": "Berakhot 7a",
+        "hebrewTitle": "ברכות ז׳ א",
+        "segmentCount": 36
+      },
+      {
+        "sectionId": "7b",
+        "displayTitle": "Berakhot 7b",
+        "hebrewTitle": "ברכות ז׳ ב",
+        "segmentCount": 28
+      },
+      {
+        "sectionId": "8a",
+        "displayTitle": "Berakhot 8a",
+        "hebrewTitle": "ברכות ח׳ א",
+        "segmentCount": 30
+      },
+      {
+        "sectionId": "8b",
+        "displayTitle": "Berakhot 8b",
+        "hebrewTitle": "ברכות ח׳ ב",
+        "segmentCount": 23
+      },
+      {
+        "sectionId": "9a",
+        "displayTitle": "Berakhot 9a",
+        "hebrewTitle": "ברכות ט׳ א",
+        "segmentCount": 29
+      },
+      {
+        "sectionId": "9b",
+        "displayTitle": "Berakhot 9b",
+        "hebrewTitle": "ברכות ט׳ ב",
+        "segmentCount": 31
+      },
+      {
+        "sectionId": "10a",
+        "displayTitle": "Berakhot 10a",
+        "hebrewTitle": "ברכות י׳ א",
+        "segmentCount": 32
+      },
+      {
+        "sectionId": "10b",
+        "displayTitle": "Berakhot 10b",
+        "hebrewTitle": "ברכות י׳ ב",
+        "segmentCount": 41
+      },
+      {
+        "sectionId": "11a",
+        "displayTitle": "Berakhot 11a",
+        "hebrewTitle": "ברכות י״א א",
+        "segmentCount": 27
+      },
+      {
+        "sectionId": "11b",
+        "displayTitle": "Berakhot 11b",
+        "hebrewTitle": "ברכות י״א ב",
+        "segmentCount": 23
+      },
+      {
+        "sectionId": "12a",
+        "displayTitle": "Berakhot 12a",
+        "hebrewTitle": "ברכות י״ב א",
+        "segmentCount": 28
+      },
+      {
+        "sectionId": "12b",
+        "displayTitle": "Berakhot 12b",
+        "hebrewTitle": "ברכות י״ב ב",
+        "segmentCount": 28
+      },
+      {
+        "sectionId": "13a",
+        "displayTitle": "Berakhot 13a",
+        "hebrewTitle": "ברכות י״ג א",
+        "segmentCount": 37
+      },
+      {
+        "sectionId": "13b",
+        "displayTitle": "Berakhot 13b",
+        "hebrewTitle": "ברכות י״ג ב",
+        "segmentCount": 29
+      },
+      {
+        "sectionId": "14a",
+        "displayTitle": "Berakhot 14a",
+        "hebrewTitle": "ברכות י״ד א",
+        "segmentCount": 21
+      },
+      {
+        "sectionId": "14b",
+        "displayTitle": "Berakhot 14b",
+        "hebrewTitle": "ברכות י״ד ב",
+        "segmentCount": 25
+      },
+      {
+        "sectionId": "15a",
+        "displayTitle": "Berakhot 15a",
+        "hebrewTitle": "ברכות ט״ו א",
+        "segmentCount": 26
+      },
+      {
+        "sectionId": "15b",
+        "displayTitle": "Berakhot 15b",
+        "hebrewTitle": "ברכות ט״ו ב",
+        "segmentCount": 30
+      },
+      {
+        "sectionId": "16a",
+        "displayTitle": "Berakhot 16a",
+        "hebrewTitle": "ברכות ט״ז א",
+        "segmentCount": 23
+      },
+      {
+        "sectionId": "16b",
+        "displayTitle": "Berakhot 16b",
+        "hebrewTitle": "ברכות ט״ז ב",
+        "segmentCount": 25
+      },
+      {
+        "sectionId": "17a",
+        "displayTitle": "Berakhot 17a",
+        "hebrewTitle": "ברכות י״ז א",
+        "segmentCount": 17
+      },
+      {
+        "sectionId": "17b",
+        "displayTitle": "Berakhot 17b",
+        "hebrewTitle": "ברכות י״ז ב",
+        "segmentCount": 17
+      },
+      {
+        "sectionId": "18a",
+        "displayTitle": "Berakhot 18a",
+        "hebrewTitle": "ברכות י״ח א",
+        "segmentCount": 14
+      },
+      {
+        "sectionId": "18b",
+        "displayTitle": "Berakhot 18b",
+        "hebrewTitle": "ברכות י״ח ב",
+        "segmentCount": 17
+      },
+      {
+        "sectionId": "19a",
+        "displayTitle": "Berakhot 19a",
+        "hebrewTitle": "ברכות י״ט א",
+        "segmentCount": 23
+      },
+      {
+        "sectionId": "19b",
+        "displayTitle": "Berakhot 19b",
+        "hebrewTitle": "ברכות י״ט ב",
+        "segmentCount": 17
+      },
+      {
+        "sectionId": "20a",
+        "displayTitle": "Berakhot 20a",
+        "hebrewTitle": "ברכות כ׳ א",
+        "segmentCount": 10
+      },
+      {
+        "sectionId": "20b",
+        "displayTitle": "Berakhot 20b",
+        "hebrewTitle": "ברכות כ׳ ב",
+        "segmentCount": 22
+      },
+      {
+        "sectionId": "21a",
+        "displayTitle": "Berakhot 21a",
+        "hebrewTitle": "ברכות כ״א א",
+        "segmentCount": 17
+      },
+      {
+        "sectionId": "21b",
+        "displayTitle": "Berakhot 21b",
+        "hebrewTitle": "ברכות כ״א ב",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "22a",
+        "displayTitle": "Berakhot 22a",
+        "hebrewTitle": "ברכות כ״ב א",
+        "segmentCount": 25
+      },
+      {
+        "sectionId": "22b",
+        "displayTitle": "Berakhot 22b",
+        "hebrewTitle": "ברכות כ״ב ב",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "23a",
+        "displayTitle": "Berakhot 23a",
+        "hebrewTitle": "ברכות כ״ג א",
+        "segmentCount": 21
+      },
+      {
+        "sectionId": "23b",
+        "displayTitle": "Berakhot 23b",
+        "hebrewTitle": "ברכות כ״ג ב",
+        "segmentCount": 23
+      },
+      {
+        "sectionId": "24a",
+        "displayTitle": "Berakhot 24a",
+        "hebrewTitle": "ברכות כ״ד א",
+        "segmentCount": 23
+      },
+      {
+        "sectionId": "24b",
+        "displayTitle": "Berakhot 24b",
+        "hebrewTitle": "ברכות כ״ד ב",
+        "segmentCount": 22
+      },
+      {
+        "sectionId": "25a",
+        "displayTitle": "Berakhot 25a",
+        "hebrewTitle": "ברכות כ״ה א",
+        "segmentCount": 27
+      },
+      {
+        "sectionId": "25b",
+        "displayTitle": "Berakhot 25b",
+        "hebrewTitle": "ברכות כ״ה ב",
+        "segmentCount": 25
+      },
+      {
+        "sectionId": "26a",
+        "displayTitle": "Berakhot 26a",
+        "hebrewTitle": "ברכות כ״ו א",
+        "segmentCount": 21
+      },
+      {
+        "sectionId": "26b",
+        "displayTitle": "Berakhot 26b",
+        "hebrewTitle": "ברכות כ״ו ב",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "27a",
+        "displayTitle": "Berakhot 27a",
+        "hebrewTitle": "ברכות כ״ז א",
+        "segmentCount": 17
+      },
+      {
+        "sectionId": "27b",
+        "displayTitle": "Berakhot 27b",
+        "hebrewTitle": "ברכות כ״ז ב",
+        "segmentCount": 22
+      },
+      {
+        "sectionId": "28a",
+        "displayTitle": "Berakhot 28a",
+        "hebrewTitle": "ברכות כ״ח א",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "28b",
+        "displayTitle": "Berakhot 28b",
+        "hebrewTitle": "ברכות כ״ח ב",
+        "segmentCount": 24
+      },
+      {
+        "sectionId": "29a",
+        "displayTitle": "Berakhot 29a",
+        "hebrewTitle": "ברכות כ״ט א",
+        "segmentCount": 27
+      },
+      {
+        "sectionId": "29b",
+        "displayTitle": "Berakhot 29b",
+        "hebrewTitle": "ברכות כ״ט ב",
+        "segmentCount": 18
+      },
+      {
+        "sectionId": "30a",
+        "displayTitle": "Berakhot 30a",
+        "hebrewTitle": "ברכות ל׳ א",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "30b",
+        "displayTitle": "Berakhot 30b",
+        "hebrewTitle": "ברכות ל׳ ב",
+        "segmentCount": 25
+      },
+      {
+        "sectionId": "31a",
+        "displayTitle": "Berakhot 31a",
+        "hebrewTitle": "ברכות ל״א א",
+        "segmentCount": 28
+      },
+      {
+        "sectionId": "31b",
+        "displayTitle": "Berakhot 31b",
+        "hebrewTitle": "ברכות ל״א ב",
+        "segmentCount": 27
+      },
+      {
+        "sectionId": "32a",
+        "displayTitle": "Berakhot 32a",
+        "hebrewTitle": "ברכות ל״ב א",
+        "segmentCount": 33
+      },
+      {
+        "sectionId": "32b",
+        "displayTitle": "Berakhot 32b",
+        "hebrewTitle": "ברכות ל״ב ב",
+        "segmentCount": 31
+      },
+      {
+        "sectionId": "33a",
+        "displayTitle": "Berakhot 33a",
+        "hebrewTitle": "ברכות ל״ג א",
+        "segmentCount": 37
+      },
+      {
+        "sectionId": "33b",
+        "displayTitle": "Berakhot 33b",
+        "hebrewTitle": "ברכות ל״ג ב",
+        "segmentCount": 31
+      },
+      {
+        "sectionId": "34a",
+        "displayTitle": "Berakhot 34a",
+        "hebrewTitle": "ברכות ל״ד א",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "34b",
+        "displayTitle": "Berakhot 34b",
+        "hebrewTitle": "ברכות ל״ד ב",
+        "segmentCount": 32
+      },
+      {
+        "sectionId": "35a",
+        "displayTitle": "Berakhot 35a",
+        "hebrewTitle": "ברכות ל״ה א",
+        "segmentCount": 21
+      },
+      {
+        "sectionId": "35b",
+        "displayTitle": "Berakhot 35b",
+        "hebrewTitle": "ברכות ל״ה ב",
+        "segmentCount": 23
+      },
+      {
+        "sectionId": "36a",
+        "displayTitle": "Berakhot 36a",
+        "hebrewTitle": "ברכות ל״ו א",
+        "segmentCount": 24
+      },
+      {
+        "sectionId": "36b",
+        "displayTitle": "Berakhot 36b",
+        "hebrewTitle": "ברכות ל״ו ב",
+        "segmentCount": 20
+      },
+      {
+        "sectionId": "37a",
+        "displayTitle": "Berakhot 37a",
+        "hebrewTitle": "ברכות ל״ז א",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "37b",
+        "displayTitle": "Berakhot 37b",
+        "hebrewTitle": "ברכות ל״ז ב",
+        "segmentCount": 13
+      },
+      {
+        "sectionId": "38a",
+        "displayTitle": "Berakhot 38a",
+        "hebrewTitle": "ברכות ל״ח א",
+        "segmentCount": 16
+      },
+      {
+        "sectionId": "38b",
+        "displayTitle": "Berakhot 38b",
+        "hebrewTitle": "ברכות ל״ח ב",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "39a",
+        "displayTitle": "Berakhot 39a",
+        "hebrewTitle": "ברכות ל״ט א",
+        "segmentCount": 14
+      },
+      {
+        "sectionId": "39b",
+        "displayTitle": "Berakhot 39b",
+        "hebrewTitle": "ברכות ל״ט ב",
+        "segmentCount": 11
+      },
+      {
+        "sectionId": "40a",
+        "displayTitle": "Berakhot 40a",
+        "hebrewTitle": "ברכות מ׳ א",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "40b",
+        "displayTitle": "Berakhot 40b",
+        "hebrewTitle": "ברכות מ׳ ב",
+        "segmentCount": 25
+      },
+      {
+        "sectionId": "41a",
+        "displayTitle": "Berakhot 41a",
+        "hebrewTitle": "ברכות מ״א א",
+        "segmentCount": 12
+      },
+      {
+        "sectionId": "41b",
+        "displayTitle": "Berakhot 41b",
+        "hebrewTitle": "ברכות מ״א ב",
+        "segmentCount": 8
+      },
+      {
+        "sectionId": "42a",
+        "displayTitle": "Berakhot 42a",
+        "hebrewTitle": "ברכות מ״ב א",
+        "segmentCount": 10
+      },
+      {
+        "sectionId": "42b",
+        "displayTitle": "Berakhot 42b",
+        "hebrewTitle": "ברכות מ״ב ב",
+        "segmentCount": 14
+      },
+      {
+        "sectionId": "43a",
+        "displayTitle": "Berakhot 43a",
+        "hebrewTitle": "ברכות מ״ג א",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "43b",
+        "displayTitle": "Berakhot 43b",
+        "hebrewTitle": "ברכות מ״ג ב",
+        "segmentCount": 20
+      },
+      {
+        "sectionId": "44a",
+        "displayTitle": "Berakhot 44a",
+        "hebrewTitle": "ברכות מ״ד א",
+        "segmentCount": 17
+      },
+      {
+        "sectionId": "44b",
+        "displayTitle": "Berakhot 44b",
+        "hebrewTitle": "ברכות מ״ד ב",
+        "segmentCount": 25
+      },
+      {
+        "sectionId": "45a",
+        "displayTitle": "Berakhot 45a",
+        "hebrewTitle": "ברכות מ״ה א",
+        "segmentCount": 16
+      },
+      {
+        "sectionId": "45b",
+        "displayTitle": "Berakhot 45b",
+        "hebrewTitle": "ברכות מ״ה ב",
+        "segmentCount": 24
+      },
+      {
+        "sectionId": "46a",
+        "displayTitle": "Berakhot 46a",
+        "hebrewTitle": "ברכות מ״ו א",
+        "segmentCount": 14
+      },
+      {
+        "sectionId": "46b",
+        "displayTitle": "Berakhot 46b",
+        "hebrewTitle": "ברכות מ״ו ב",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "47a",
+        "displayTitle": "Berakhot 47a",
+        "hebrewTitle": "ברכות מ״ז א",
+        "segmentCount": 16
+      },
+      {
+        "sectionId": "47b",
+        "displayTitle": "Berakhot 47b",
+        "hebrewTitle": "ברכות מ״ז ב",
+        "segmentCount": 21
+      },
+      {
+        "sectionId": "48a",
+        "displayTitle": "Berakhot 48a",
+        "hebrewTitle": "ברכות מ״ח א",
+        "segmentCount": 10
+      },
+      {
+        "sectionId": "48b",
+        "displayTitle": "Berakhot 48b",
+        "hebrewTitle": "ברכות מ״ח ב",
+        "segmentCount": 13
+      },
+      {
+        "sectionId": "49a",
+        "displayTitle": "Berakhot 49a",
+        "hebrewTitle": "ברכות מ״ט א",
+        "segmentCount": 22
+      },
+      {
+        "sectionId": "49b",
+        "displayTitle": "Berakhot 49b",
+        "hebrewTitle": "ברכות מ״ט ב",
+        "segmentCount": 18
+      },
+      {
+        "sectionId": "50a",
+        "displayTitle": "Berakhot 50a",
+        "hebrewTitle": "ברכות נ׳ א",
+        "segmentCount": 24
+      },
+      {
+        "sectionId": "50b",
+        "displayTitle": "Berakhot 50b",
+        "hebrewTitle": "ברכות נ׳ ב",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "51a",
+        "displayTitle": "Berakhot 51a",
+        "hebrewTitle": "ברכות נ״א א",
+        "segmentCount": 22
+      },
+      {
+        "sectionId": "51b",
+        "displayTitle": "Berakhot 51b",
+        "hebrewTitle": "ברכות נ״א ב",
+        "segmentCount": 25
+      },
+      {
+        "sectionId": "52a",
+        "displayTitle": "Berakhot 52a",
+        "hebrewTitle": "ברכות נ״ב א",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "52b",
+        "displayTitle": "Berakhot 52b",
+        "hebrewTitle": "ברכות נ״ב ב",
+        "segmentCount": 34
+      },
+      {
+        "sectionId": "53a",
+        "displayTitle": "Berakhot 53a",
+        "hebrewTitle": "ברכות נ״ג א",
+        "segmentCount": 34
+      },
+      {
+        "sectionId": "53b",
+        "displayTitle": "Berakhot 53b",
+        "hebrewTitle": "ברכות נ״ג ב",
+        "segmentCount": 33
+      },
+      {
+        "sectionId": "54a",
+        "displayTitle": "Berakhot 54a",
+        "hebrewTitle": "ברכות נ״ד א",
+        "segmentCount": 16
+      },
+      {
+        "sectionId": "54b",
+        "displayTitle": "Berakhot 54b",
+        "hebrewTitle": "ברכות נ״ד ב",
+        "segmentCount": 23
+      },
+      {
+        "sectionId": "55a",
+        "displayTitle": "Berakhot 55a",
+        "hebrewTitle": "ברכות נ״ה א",
+        "segmentCount": 17
+      },
+      {
+        "sectionId": "55b",
+        "displayTitle": "Berakhot 55b",
+        "hebrewTitle": "ברכות נ״ה ב",
+        "segmentCount": 21
+      },
+      {
+        "sectionId": "56a",
+        "displayTitle": "Berakhot 56a",
+        "hebrewTitle": "ברכות נ״ו א",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "56b",
+        "displayTitle": "Berakhot 56b",
+        "hebrewTitle": "ברכות נ״ו ב",
+        "segmentCount": 21
+      },
+      {
+        "sectionId": "57a",
+        "displayTitle": "Berakhot 57a",
+        "hebrewTitle": "ברכות נ״ז א",
+        "segmentCount": 22
+      },
+      {
+        "sectionId": "57b",
+        "displayTitle": "Berakhot 57b",
+        "hebrewTitle": "ברכות נ״ז ב",
+        "segmentCount": 22
+      },
+      {
+        "sectionId": "58a",
+        "displayTitle": "Berakhot 58a",
+        "hebrewTitle": "ברכות נ״ח א",
+        "segmentCount": 17
+      },
+      {
+        "sectionId": "58b",
+        "displayTitle": "Berakhot 58b",
+        "hebrewTitle": "ברכות נ״ח ב",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "59a",
+        "displayTitle": "Berakhot 59a",
+        "hebrewTitle": "ברכות נ״ט א",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "59b",
+        "displayTitle": "Berakhot 59b",
+        "hebrewTitle": "ברכות נ״ט ב",
+        "segmentCount": 17
+      },
+      {
+        "sectionId": "60a",
+        "displayTitle": "Berakhot 60a",
+        "hebrewTitle": "ברכות ס׳ א",
+        "segmentCount": 30
+      },
+      {
+        "sectionId": "60b",
+        "displayTitle": "Berakhot 60b",
+        "hebrewTitle": "ברכות ס׳ ב",
+        "segmentCount": 13
+      },
+      {
+        "sectionId": "61a",
+        "displayTitle": "Berakhot 61a",
+        "hebrewTitle": "ברכות ס״א א",
+        "segmentCount": 29
+      },
+      {
+        "sectionId": "61b",
+        "displayTitle": "Berakhot 61b",
+        "hebrewTitle": "ברכות ס״א ב",
+        "segmentCount": 16
+      },
+      {
+        "sectionId": "62a",
+        "displayTitle": "Berakhot 62a",
+        "hebrewTitle": "ברכות ס״ב א",
+        "segmentCount": 22
+      },
+      {
+        "sectionId": "62b",
+        "displayTitle": "Berakhot 62b",
+        "hebrewTitle": "ברכות ס״ב ב",
+        "segmentCount": 25
+      },
+      {
+        "sectionId": "63a",
+        "displayTitle": "Berakhot 63a",
+        "hebrewTitle": "ברכות ס״ג א",
+        "segmentCount": 27
+      },
+      {
+        "sectionId": "63b",
+        "displayTitle": "Berakhot 63b",
+        "hebrewTitle": "ברכות ס״ג ב",
+        "segmentCount": 24
+      },
+      {
+        "sectionId": "64a",
+        "displayTitle": "Berakhot 64a",
+        "hebrewTitle": "ברכות ס״ד א",
+        "segmentCount": 15
+      }
+    ],
+    "yerushalmi": [
+      {
+        "sectionId": "1:1",
+        "displayTitle": "Yerushalmi Berakhot 1:1",
+        "hebrewTitle": "ירושלמי ברכות א׳:א׳",
+        "segmentCount": 38
+      },
+      {
+        "sectionId": "1:2",
+        "displayTitle": "Yerushalmi Berakhot 1:2",
+        "hebrewTitle": "ירושלמי ברכות א׳:ב׳",
+        "segmentCount": 9
+      },
+      {
+        "sectionId": "1:3",
+        "displayTitle": "Yerushalmi Berakhot 1:3",
+        "hebrewTitle": "ירושלמי ברכות א׳:ג׳",
+        "segmentCount": 3
+      },
+      {
+        "sectionId": "1:4",
+        "displayTitle": "Yerushalmi Berakhot 1:4",
+        "hebrewTitle": "ירושלמי ברכות א׳:ד׳",
+        "segmentCount": 4
+      },
+      {
+        "sectionId": "1:5",
+        "displayTitle": "Yerushalmi Berakhot 1:5",
+        "hebrewTitle": "ירושלמי ברכות א׳:ה׳",
+        "segmentCount": 23
+      },
+      {
+        "sectionId": "1:6",
+        "displayTitle": "Yerushalmi Berakhot 1:6",
+        "hebrewTitle": "ירושלמי ברכות א׳:ו׳",
+        "segmentCount": 11
+      },
+      {
+        "sectionId": "2:1",
+        "displayTitle": "Yerushalmi Berakhot 2:1",
+        "hebrewTitle": "ירושלמי ברכות ב׳:א׳",
+        "segmentCount": 20
+      },
+      {
+        "sectionId": "2:2",
+        "displayTitle": "Yerushalmi Berakhot 2:2",
+        "hebrewTitle": "ירושלמי ברכות ב׳:ב׳",
+        "segmentCount": 2
+      },
+      {
+        "sectionId": "2:3",
+        "displayTitle": "Yerushalmi Berakhot 2:3",
+        "hebrewTitle": "ירושלמי ברכות ב׳:ג׳",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "2:4",
+        "displayTitle": "Yerushalmi Berakhot 2:4",
+        "hebrewTitle": "ירושלמי ברכות ב׳:ד׳",
+        "segmentCount": 16
+      },
+      {
+        "sectionId": "2:5",
+        "displayTitle": "Yerushalmi Berakhot 2:5",
+        "hebrewTitle": "ירושלמי ברכות ב׳:ה׳",
+        "segmentCount": 9
+      },
+      {
+        "sectionId": "2:6",
+        "displayTitle": "Yerushalmi Berakhot 2:6",
+        "hebrewTitle": "ירושלמי ברכות ב׳:ו׳",
+        "segmentCount": 5
+      },
+      {
+        "sectionId": "2:7",
+        "displayTitle": "Yerushalmi Berakhot 2:7",
+        "hebrewTitle": "ירושלמי ברכות ב׳:ז׳",
+        "segmentCount": 8
+      },
+      {
+        "sectionId": "2:8",
+        "displayTitle": "Yerushalmi Berakhot 2:8",
+        "hebrewTitle": "ירושלמי ברכות ב׳:ח׳",
+        "segmentCount": 11
+      },
+      {
+        "sectionId": "2:9",
+        "displayTitle": "Yerushalmi Berakhot 2:9",
+        "hebrewTitle": "ירושלמי ברכות ב׳:ט׳",
+        "segmentCount": 4
+      },
+      {
+        "sectionId": "3:1",
+        "displayTitle": "Yerushalmi Berakhot 3:1",
+        "hebrewTitle": "ירושלמי ברכות ג׳:א׳",
+        "segmentCount": 27
+      },
+      {
+        "sectionId": "3:2",
+        "displayTitle": "Yerushalmi Berakhot 3:2",
+        "hebrewTitle": "ירושלמי ברכות ג׳:ב׳",
+        "segmentCount": 5
+      },
+      {
+        "sectionId": "3:3",
+        "displayTitle": "Yerushalmi Berakhot 3:3",
+        "hebrewTitle": "ירושלמי ברכות ג׳:ג׳",
+        "segmentCount": 11
+      },
+      {
+        "sectionId": "3:4",
+        "displayTitle": "Yerushalmi Berakhot 3:4",
+        "hebrewTitle": "ירושלמי ברכות ג׳:ד׳",
+        "segmentCount": 16
+      },
+      {
+        "sectionId": "3:5",
+        "displayTitle": "Yerushalmi Berakhot 3:5",
+        "hebrewTitle": "ירושלמי ברכות ג׳:ה׳",
+        "segmentCount": 19
+      },
+      {
+        "sectionId": "3:6",
+        "displayTitle": "Yerushalmi Berakhot 3:6",
+        "hebrewTitle": "ירושלמי ברכות ג׳:ו׳",
+        "segmentCount": 4
+      },
+      {
+        "sectionId": "4:1",
+        "displayTitle": "Yerushalmi Berakhot 4:1",
+        "hebrewTitle": "ירושלמי ברכות ד׳:א׳",
+        "segmentCount": 33
+      },
+      {
+        "sectionId": "4:2",
+        "displayTitle": "Yerushalmi Berakhot 4:2",
+        "hebrewTitle": "ירושלמי ברכות ד׳:ב׳",
+        "segmentCount": 8
+      },
+      {
+        "sectionId": "4:3",
+        "displayTitle": "Yerushalmi Berakhot 4:3",
+        "hebrewTitle": "ירושלמי ברכות ד׳:ג׳",
+        "segmentCount": 15
+      },
+      {
+        "sectionId": "4:4",
+        "displayTitle": "Yerushalmi Berakhot 4:4",
+        "hebrewTitle": "ירושלמי ברכות ד׳:ד׳",
+        "segmentCount": 11
+      },
+      {
+        "sectionId": "4:5",
+        "displayTitle": "Yerushalmi Berakhot 4:5",
+        "hebrewTitle": "ירושלמי ברכות ד׳:ה׳",
+        "segmentCount": 9
+      },
+      {
+        "sectionId": "4:6",
+        "displayTitle": "Yerushalmi Berakhot 4:6",
+        "hebrewTitle": "ירושלמי ברכות ד׳:ו׳",
+        "segmentCount": 7
+      },
+      {
+        "sectionId": "5:1",
+        "displayTitle": "Yerushalmi Berakhot 5:1",
+        "hebrewTitle": "ירושלמי ברכות ה׳:א׳",
+        "segmentCount": 22
+      },
+      {
+        "sectionId": "5:2",
+        "displayTitle": "Yerushalmi Berakhot 5:2",
+        "hebrewTitle": "ירושלמי ברכות ה׳:ב׳",
+        "segmentCount": 16
+      },
+      {
+        "sectionId": "5:3",
+        "displayTitle": "Yerushalmi Berakhot 5:3",
+        "hebrewTitle": "ירושלמי ברכות ה׳:ג׳",
+        "segmentCount": 11
+      },
+      {
+        "sectionId": "5:4",
+        "displayTitle": "Yerushalmi Berakhot 5:4",
+        "hebrewTitle": "ירושלמי ברכות ה׳:ד׳",
+        "segmentCount": 8
+      },
+      {
+        "sectionId": "5:5",
+        "displayTitle": "Yerushalmi Berakhot 5:5",
+        "hebrewTitle": "ירושלמי ברכות ה׳:ה׳",
+        "segmentCount": 3
+      },
+      {
+        "sectionId": "6:1",
+        "displayTitle": "Yerushalmi Berakhot 6:1",
+        "hebrewTitle": "ירושלמי ברכות ו׳:א׳",
+        "segmentCount": 26
+      },
+      {
+        "sectionId": "6:2",
+        "displayTitle": "Yerushalmi Berakhot 6:2",
+        "hebrewTitle": "ירושלמי ברכות ו׳:ב׳",
+        "segmentCount": 4
+      },
+      {
+        "sectionId": "6:3",
+        "displayTitle": "Yerushalmi Berakhot 6:3",
+        "hebrewTitle": "ירושלמי ברכות ו׳:ג׳",
+        "segmentCount": 2
+      },
+      {
+        "sectionId": "6:4",
+        "displayTitle": "Yerushalmi Berakhot 6:4",
+        "hebrewTitle": "ירושלמי ברכות ו׳:ד׳",
+        "segmentCount": 5
+      },
+      {
+        "sectionId": "6:5",
+        "displayTitle": "Yerushalmi Berakhot 6:5",
+        "hebrewTitle": "ירושלמי ברכות ו׳:ה׳",
+        "segmentCount": 5
+      },
+      {
+        "sectionId": "6:6",
+        "displayTitle": "Yerushalmi Berakhot 6:6",
+        "hebrewTitle": "ירושלמי ברכות ו׳:ו׳",
+        "segmentCount": 6
+      },
+      {
+        "sectionId": "6:7",
+        "displayTitle": "Yerushalmi Berakhot 6:7",
+        "hebrewTitle": "ירושלמי ברכות ו׳:ז׳",
+        "segmentCount": 2
+      },
+      {
+        "sectionId": "6:8",
+        "displayTitle": "Yerushalmi Berakhot 6:8",
+        "hebrewTitle": "ירושלמי ברכות ו׳:ח׳",
+        "segmentCount": 3
+      },
+      {
+        "sectionId": "7:1",
+        "displayTitle": "Yerushalmi Berakhot 7:1",
+        "hebrewTitle": "ירושלמי ברכות ז׳:א׳",
+        "segmentCount": 8
+      },
+      {
+        "sectionId": "7:2",
+        "displayTitle": "Yerushalmi Berakhot 7:2",
+        "hebrewTitle": "ירושלמי ברכות ז׳:ב׳",
+        "segmentCount": 7
+      },
+      {
+        "sectionId": "7:3",
+        "displayTitle": "Yerushalmi Berakhot 7:3",
+        "hebrewTitle": "ירושלמי ברכות ז׳:ג׳",
+        "segmentCount": 9
+      },
+      {
+        "sectionId": "7:4",
+        "displayTitle": "Yerushalmi Berakhot 7:4",
+        "hebrewTitle": "ירושלמי ברכות ז׳:ד׳",
+        "segmentCount": 5
+      },
+      {
+        "sectionId": "7:5",
+        "displayTitle": "Yerushalmi Berakhot 7:5",
+        "hebrewTitle": "ירושלמי ברכות ז׳:ה׳",
+        "segmentCount": 11
+      },
+      {
+        "sectionId": "8:1",
+        "displayTitle": "Yerushalmi Berakhot 8:1",
+        "hebrewTitle": "ירושלמי ברכות ח׳:א׳",
+        "segmentCount": 10
+      },
+      {
+        "sectionId": "8:2",
+        "displayTitle": "Yerushalmi Berakhot 8:2",
+        "hebrewTitle": "ירושלמי ברכות ח׳:ב׳",
+        "segmentCount": 13
+      },
+      {
+        "sectionId": "8:3",
+        "displayTitle": "Yerushalmi Berakhot 8:3",
+        "hebrewTitle": "ירושלמי ברכות ח׳:ג׳",
+        "segmentCount": 5
+      },
+      {
+        "sectionId": "8:4",
+        "displayTitle": "Yerushalmi Berakhot 8:4",
+        "hebrewTitle": "ירושלמי ברכות ח׳:ד׳",
+        "segmentCount": 2
+      },
+      {
+        "sectionId": "8:5",
+        "displayTitle": "Yerushalmi Berakhot 8:5",
+        "hebrewTitle": "ירושלמי ברכות ח׳:ה׳",
+        "segmentCount": 9
+      },
+      {
+        "sectionId": "8:6",
+        "displayTitle": "Yerushalmi Berakhot 8:6",
+        "hebrewTitle": "ירושלמי ברכות ח׳:ו׳",
+        "segmentCount": 12
+      },
+      {
+        "sectionId": "8:7",
+        "displayTitle": "Yerushalmi Berakhot 8:7",
+        "hebrewTitle": "ירושלמי ברכות ח׳:ז׳",
+        "segmentCount": 3
+      },
+      {
+        "sectionId": "8:8",
+        "displayTitle": "Yerushalmi Berakhot 8:8",
+        "hebrewTitle": "ירושלמי ברכות ח׳:ח׳",
+        "segmentCount": 7
+      },
+      {
+        "sectionId": "9:1",
+        "displayTitle": "Yerushalmi Berakhot 9:1",
+        "hebrewTitle": "ירושלמי ברכות ט׳:א׳",
+        "segmentCount": 33
+      },
+      {
+        "sectionId": "9:2",
+        "displayTitle": "Yerushalmi Berakhot 9:2",
+        "hebrewTitle": "ירושלמי ברכות ט׳:ב׳",
+        "segmentCount": 26
+      },
+      {
+        "sectionId": "9:3",
+        "displayTitle": "Yerushalmi Berakhot 9:3",
+        "hebrewTitle": "ירושלמי ברכות ט׳:ג׳",
+        "segmentCount": 9
+      },
+      {
+        "sectionId": "9:4",
+        "displayTitle": "Yerushalmi Berakhot 9:4",
+        "hebrewTitle": "ירושלמי ברכות ט׳:ד׳",
+        "segmentCount": 4
+      },
+      {
+        "sectionId": "9:5",
+        "displayTitle": "Yerushalmi Berakhot 9:5",
+        "hebrewTitle": "ירושלמי ברכות ט׳:ה׳",
+        "segmentCount": 22
+      }
+    ]
+  },
+  "rules": {
+    "midrashBlocklist": [
+      "Learning to Read Midrash",
+      "Ein Yaakov",
+      "Ein Yaakov (Glick Edition)",
+      "Midrash Lekach Tov",
+      "Midrash Sekhel Tov",
+      "Otzar Midrashim"
+    ],
+    "ignoredEnglishVersions": [
+      "Google Translate"
+    ],
+    "snippetMaxSegments": 5,
+    "snippetTruncateTo": 3
+  },
+  "counts": {
+    "bavli.hadranLines": 9,
+    "bavli.hadranPaddedSections": 3,
+    "direct.pairs": 393,
+    "editions.usedCompanionCollections": 70,
+    "entries.direct-talmud": 796,
+    "entries.droppedHadranAnchored": 2,
+    "entries.mergedAcrossStrategies": 2,
+    "entries.midrash": 528,
+    "entries.shared-mishnah": 121,
+    "entries.tosefta": 336,
+    "entries.total": 1781,
+    "entries.yefeh-einayim": 0,
+    "isMishnah.bavli": 93,
+    "isMishnah.lines": 151,
+    "isMishnah.yerushalmi": 58,
+    "midrash.cappedCrossSectionTargets": 2,
+    "midrash.dropped.empty-hebrew": 1,
+    "midrash.droppedBlocklist": 145,
+    "midrash.droppedEmptyHebrewTargets": 1,
+    "midrash.linksIn": 675,
+    "midrash.linksKept": 530,
+    "midrash.snippets": 415,
+    "midrash.truncatedSnippets": 24,
+    "midrash.unparsedSourceAnchors": 1,
+    "sharedMishnah.droppedChapterLevelLinks": 16,
+    "sharedMishnah.droppedChapterLevelRefs": 6,
+    "sharedMishnah.mishnayot": 57,
+    "sharedMishnah.nonPrimaryIgnored.bavli": 36,
+    "sharedMishnah.nonPrimaryIgnored.yerushalmi": 8,
+    "sharedMishnah.pairs": 60,
+    "sharedMishnah.withBavli": 57,
+    "sharedMishnah.withBoth": 57,
+    "sharedMishnah.withYerushalmi": 57,
+    "sharedMishnah.yerushalmiQuotationAnchorsExcluded": 19,
+    "snippets.total": 654,
+    "tosefta.cappedCrossSectionTargets": 0,
+    "tosefta.dropped.empty-hebrew": 2,
+    "tosefta.droppedEmptyHebrewTargets": 2,
+    "tosefta.droppedLiebermanDuplicates": 83,
+    "tosefta.ignoredEnglishVersions": 1,
+    "tosefta.linksIn": 421,
+    "tosefta.linksKept": 338,
+    "tosefta.snippets": 239,
+    "tosefta.truncatedSnippets": 0,
+    "uniqueTargets.direct-talmud": 522,
+    "uniqueTargets.midrash": 415,
+    "uniqueTargets.shared-mishnah": 106,
+    "uniqueTargets.tosefta": 239,
+    "uniqueTargets.yefeh-einayim": 0
+  }
+}

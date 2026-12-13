@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "author": "Product owner (domain expert)",
+  "matching": "Overlap: the expected source lies inside a parallel's source range, and the expected target overlaps the parallel's target, with the expected category among the parallel's sources. Talmud-to-Talmud entries must also match in the reverse direction. expected-gap entries must be absent today; the test fails if Sefaria adds them, so the status can be updated.",
+  "entries": [
+    {
+      "id": "gs-01",
+      "source": "Berakhot 2a:1-5",
+      "target": "Jerusalem Talmud Berakhot 1:1:1",
+      "category": "shared-mishnah",
+      "status": "present",
+      "note": "Opening Mishnah (multi-line Bavli range to single Yerushalmi line)"
+    },
+    {
+      "id": "gs-02",
+      "source": "Berakhot 2b:8",
+      "target": "Jerusalem Talmud Berakhot 1:1:5",
+      "category": "direct-talmud",
+      "status": "present",
+      "note": "Chapter 1 direct parallel"
+    },
+    {
+      "id": "gs-03",
+      "source": "Berakhot 3b:11",
+      "target": "Jerusalem Talmud Berakhot 1:1:27",
+      "category": "direct-talmud",
+      "status": "present",
+      "note": "Chapter 1 direct parallel"
+    },
+    {
+      "id": "gs-04",
+      "source": "Berakhot 4b:27",
+      "target": "Jerusalem Talmud Berakhot 1:1:29",
+      "category": "direct-talmud",
+      "status": "present",
+      "note": "Chapter 1 direct parallel"
+    },
+    {
+      "id": "gs-05",
+      "source": "Berakhot 5b:21",
+      "target": "Jerusalem Talmud Berakhot 4:4:11",
+      "category": "direct-talmud",
+      "status": "present",
+      "note": "Cross-chapter Berakhot parallel (Ch. 1 Bavli to Ch. 4 Yerushalmi)"
+    },
+    {
+      "id": "gs-06",
+      "source": "Berakhot 6a:8",
+      "target": "Jerusalem Talmud Berakhot 5:1:12",
+      "category": "direct-talmud",
+      "status": "present",
+      "note": "Cross-chapter Berakhot parallel (Ch. 1 Bavli to Ch. 5 Yerushalmi)"
+    },
+    {
+      "id": "gs-07",
+      "source": "Berakhot 9b:12-13",
+      "target": "Jerusalem Talmud Berakhot 1:2:4",
+      "category": "direct-talmud",
+      "status": "present",
+      "note": "Multi-line range link (mesorat hashas type)"
+    },
+    {
+      "id": "gs-08",
+      "source": "Berakhot 11a:4",
+      "target": "Jerusalem Talmud Berakhot 1:3:2",
+      "category": "direct-talmud",
+      "status": "present",
+      "note": "Later chapter 1 direct parallel"
+    },
+    {
+      "id": "gs-09",
+      "source": "Berakhot 2b:8",
+      "target": "Tosefta Berakhot 1:1",
+      "category": "tosefta",
+      "status": "present",
+      "note": "Standard Tosefta kept over Lieberman duplicate"
+    },
+    {
+      "id": "gs-10",
+      "source": "Berakhot 3b:11",
+      "target": "Tosefta Berakhot 1:3",
+      "category": "tosefta",
+      "status": "present",
+      "note": "Standard Tosefta companion snippet"
+    },
+    {
+      "id": "gs-11",
+      "source": "Berakhot 8b:18",
+      "target": "Tosefta Berakhot 1:2",
+      "category": "tosefta",
+      "status": "present",
+      "note": "Same-chapter Lieberman dedup (1:2 kept over Lieberman 1:1)"
+    },
+    {
+      "id": "gs-12",
+      "source": "Jerusalem Talmud Berakhot 1:1:33",
+      "target": "Tosefta Shabbat (Lieberman) 12:12",
+      "category": "tosefta",
+      "status": "present",
+      "note": "Yerushalmi-origin link where Lieberman is retained as sole Tosefta source"
+    },
+    {
+      "id": "gs-13",
+      "source": "Berakhot 2a:13",
+      "target": "Sifra, Emor, Chapter 4 8",
+      "category": "midrash",
+      "status": "present",
+      "note": "Halakhic Midrash with multi-part Sefaria reference"
+    },
+    {
+      "id": "gs-14",
+      "source": "Jerusalem Talmud Berakhot 1:1:18",
+      "target": "Ruth Rabbah 1:1",
+      "category": "midrash",
+      "status": "present",
+      "note": "Yerushalmi-origin Aggadic Midrash"
+    },
+    {
+      "id": "gs-15",
+      "source": "Berakhot 3a:12",
+      "target": "Jerusalem Talmud Berakhot 1:1",
+      "category": "direct-talmud",
+      "status": "expected-gap",
+      "gapReason": "Famous parallel on the three watches of the night / David's harp is absent from Sefaria's direct link graph (Phase 2 Yefeh Einayim candidate)"
+    }
+  ]
+}

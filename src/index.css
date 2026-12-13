@@ -1,0 +1,130 @@
+@import 'tailwindcss';
+
+/* Typography (D-019). All fonts are self-hosted; the app makes no outside font requests.
+   - Hebrew/Aramaic: SBL Hebrew (installed copy first, else public/fonts/SBL_Hbrw.ttf), then Frank Ruhl Libre.
+   - English translation: Source Serif 4.
+   - UI chrome: Plus Jakarta Sans. */
+@import '@fontsource/frank-ruhl-libre/400.css';
+@import '@fontsource/frank-ruhl-libre/700.css';
+@import '@fontsource/noto-serif-hebrew/400.css';
+@import '@fontsource/source-serif-4/400.css';
+@import '@fontsource/source-serif-4/400-italic.css';
+@import '@fontsource/source-serif-4/600.css';
+@import '@fontsource/source-serif-4/600-italic.css';
+@import '@fontsource/plus-jakarta-sans/400.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+
+/* SBL Hebrew ships one regular weight. Limited to Hebrew code points so Latin punctuation and digits
+   inside Hebrew blocks still come from the fallback. If the file is absent, Frank Ruhl Libre is used. */
+@font-face {
+  font-family: 'SBL Hebrew';
+  src:
+    local('SBL Hebrew'),
+    local('SBLHebrew'),
+    url('/fonts/SBL_Hbrw.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0590-05FF, U+FB1D-FB4F, U+200C-200F, U+25CC;
+}
+
+@theme {
+  --font-hebrew: 'SBL Hebrew', 'Frank Ruhl Libre', 'Noto Serif Hebrew', 'Times New Roman', serif;
+  --font-serif: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Crisp white reading surface. */
+  --color-page: #ffffff;
+  --color-ink: #1b1b1b;
+  --color-ink-soft: #4a4a4a;
+  /* Soft charcoal for English translation text (never pure black). */
+  --color-translation: #27272a;
+  --color-muted: #8a8a8a;
+  --color-rule: #e7e5e0;
+  --color-chrome: #fbfaf8;
+
+  /* Category accents (D-006): never the only cue — each also has its own glyph and shape. */
+  --color-mishnah: #0f766e;
+  --color-mishnah-tint: #e9f6f4;
+  --color-talmud: #1e4fa8;
+  --color-talmud-tint: #ebf1fb;
+  --color-tosefta: #a85a0b;
+  --color-tosefta-tint: #fbf1e5;
+  --color-midrash: #96224f;
+  --color-midrash-tint: #f9ecf1;
+  --color-yefeh: #5b3aa8;
+  --color-yefeh-tint: #f1ecfa;
+
+  /* "Highlight differences" (D-020): translucent amber so it sits calmly over any pane tint. */
+  --color-diff: rgb(245 176 66 / 0.26);
+  --color-diff-line: rgb(180 108 12 / 0.6);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    background: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-talmud);
+    outline-offset: 2px;
+  }
+}
+
+/* Hebrew text blocks (D-019). SBL Hebrew at 23px balances Source Serif 4 at 17px; 1.9 leading keeps
+   stacked nikud clear between lines. SBL has one weight, and the browser's synthetic bold fills in
+   dagesh and vowel marks, so bold is drawn as a thin outline instead (~0.6px at 23px). */
+.he-text {
+  font-family: var(--font-hebrew);
+  font-size: 1.4375rem;
+  line-height: 1.9;
+  text-align: right;
+  font-feature-settings: 'kern', 'mark', 'mkmk';
+}
+.he-text strong,
+.he-text b {
+  font-weight: 400;
+  -webkit-text-stroke: 0.026em currentColor;
+}
+
+/* Words unique to one side of a diff. No padding/margins/borders, so line boxes and the margin
+   rail never move; the underline is an inset shadow drawn under the base letters. */
+.diff-word {
+  background-color: var(--color-diff);
+  box-shadow: inset 0 -1.5px 0 var(--color-diff-line);
+  border-radius: 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* English translation (primary and companion panes): warm, book-like serif. */
+.en-text {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--color-translation);
+  font-optical-sizing: auto;
+}
+.en-text b,
+.en-text strong {
+  color: var(--color-translation);
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
