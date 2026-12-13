@@ -371,3 +371,79 @@ describe('Highlight differences toggle', () => {
     }
   });
 });
+
+// ---------------------------------------------------------------- Bein haTalmudim branding + About (D-021)
+describe('Bein haTalmudim branding', () => {
+  it('names the app Bein haTalmudim in the page title and the top bar', async () => {
+    const { readFileSync } = await import('node:fs');
+    const { resolve } = await import('node:path');
+    const html = readFileSync(resolve(__dirname, '..', 'index.html'), 'utf8');
+    expect(html).toMatch(/<title>Bein haTalmudim[^<]*<\/title>/);
+    expect(html).not.toMatch(/Yefeh Einayim/);
+
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    const bar = document.querySelector('header')!;
+    expect(within(bar).getByText('Bein haTalmudim')).toBeTruthy();
+    const he = within(bar).getByText('בין התלמודים');
+    expect(he.getAttribute('dir')).toBe('rtl');
+    expect(he.getAttribute('lang')).toBe('he');
+    expect(bar.textContent).not.toMatch(/יפה עינים/);
+  });
+});
+
+describe('About dialog', () => {
+  const aboutButtons = () => screen.getAllByRole('button', { name: 'About Bein haTalmudim' });
+  const dialog = () => screen.queryByRole('dialog', { name: 'About Bein haTalmudim' });
+
+  it('opens from the top bar, shows the three sections with live counts, and closes with ×', async () => {
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    expect(dialog()).toBeNull();
+    fireEvent.click(aboutButtons()[0]!);
+    const d = (await waitFor(() => dialog()))!;
+    expect(d.getAttribute('aria-modal')).toBe('true');
+    for (const h of ['What we have built so far', 'Why we built it this way', 'What is still left to do'])
+      expect(within(d).getByRole('heading', { name: h })).toBeTruthy();
+    expect(d.textContent).toContain('125 Bavli amudim (2,749 lines)');
+    expect(d.textContent).toContain('58 Yerushalmi halakhot (655 lines)');
+    expect(d.textContent).toMatch(/Yefeh Einayim/); // the upcoming layer keeps its name
+    within(d).getAllByText('בין התלמודים').forEach((el) => {
+      expect(el.getAttribute('dir')).toBe('rtl');
+      expect(el.getAttribute('lang')).toBe('he');
+    });
+    expect(d.closest('[dir="rtl"]')).toBeNull(); // LTR frame
+    fireEvent.click(within(d).getByRole('button', { name: 'Close About' }));
+    await waitFor(() => expect(dialog()).toBeNull());
+    expect(path()).toBe('/bavli/2a'); // not in the URL
+  });
+
+  it('opens from the footer and closes with Escape or a backdrop click', async () => {
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    const footerLink = within(screen.getByRole('contentinfo', { name: 'Sources and licenses' })).getByRole('button', { name: 'About Bein haTalmudim' });
+    fireEvent.click(footerLink);
+    await waitFor(() => expect(dialog()).toBeTruthy());
+    fireEvent.keyDown(window, { key: 'Escape' });
+    await waitFor(() => expect(dialog()).toBeNull());
+
+    fireEvent.click(aboutButtons()[0]!);
+    await waitFor(() => expect(dialog()).toBeTruthy());
+    fireEvent.mouseDown(dialog()!); // clicks inside the panel do not close it
+    expect(dialog()).toBeTruthy();
+    fireEvent.mouseDown(screen.getByTestId('about-backdrop'));
+    await waitFor(() => expect(dialog()).toBeNull());
+  });
+
+  it('Escape closes only About when a parallel is open underneath', async () => {
+    const url = '/bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah';
+    renderAt(url);
+    await screen.findByRole('complementary');
+    fireEvent.click(aboutButtons()[0]!);
+    await waitFor(() => expect(dialog()).toBeTruthy());
+    fireEvent.keyDown(window, { key: 'Escape' });
+    await waitFor(() => expect(dialog()).toBeNull());
+    expect(path()).toBe(url);
+    expect(screen.getByRole('complementary')).toBeTruthy();
+  });
+});

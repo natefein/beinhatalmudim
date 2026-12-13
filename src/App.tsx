@@ -9,6 +9,7 @@ import { type DisplayMode, useDisplayMode, useHiddenCategories } from './app/pre
 import { type ScrollAnchor, captureAnchor, restoreAnchor } from './app/scrollAnchor';
 import { DESKTOP_QUERY, useMediaQuery } from './app/useMediaQuery';
 import { DEFAULT_LOCATION, type ReaderLocation, openedCompanionHere, useReaderLocation } from './app/urlState';
+import { AboutDialog } from './components/AboutDialog';
 import { AttributionFooter } from './components/AttributionFooter';
 import { CompanionPane, useSelectedEntry } from './components/CompanionPane';
 import { useResolved } from './components/ParallelCard';
@@ -48,6 +49,11 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
   const [diffOn, setDiffOn] = useState(false);
   const diff = useParallelDiff(diffOn && Boolean(loc.parallel), section.data, loc.span, resolved.data);
   const toggleDiff = useCallback(() => setDiffOn((d) => !d), []);
+
+  // ---- About (D-021): local state, not in the URL
+  const [aboutOpen, setAboutOpen] = useState(false);
+  const openAbout = useCallback(() => setAboutOpen(true), []);
+  const closeAbout = useCallback(() => setAboutOpen(false), []);
 
   // ---- spans: split whole-section spans into pills, apply category filters
   const { railSpans, wholeSpans, hasParallels, allFiltered } = useMemo(() => {
@@ -184,6 +190,7 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
         onNavigateSection={(id) => navigateSection(id)}
         onToggleCategory={toggleHidden}
         onSetMode={changeMode}
+        onOpenAbout={openAbout}
       />
       <div className="relative flex min-h-0 flex-1">
         <main ref={primaryRef} className="min-h-0 min-w-0 flex-1 overflow-y-auto" aria-label="Primary text">
@@ -210,7 +217,7 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
               compact={!desktop}
               onOpen={openSpan}
               onNavigateSection={(id) => navigateSection(id)}
-              footer={<AttributionFooter manifest={manifest.data} />}
+              footer={<AttributionFooter manifest={manifest.data} onOpenAbout={openAbout} />}
               heMarks={diff && !diff.lowOverlap ? diff.primary : null}
             />
           )}
@@ -259,6 +266,7 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
           diff={diff}
         />
       )}
+      <AboutDialog open={aboutOpen} onClose={closeAbout} manifest={manifest.data} />
     </div>
   );
 }

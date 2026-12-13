@@ -19,6 +19,7 @@ interface TopBarProps {
   onNavigateSection: (sectionId: string) => void;
   onToggleCategory: (c: ParallelCategory) => void;
   onSetMode: (m: DisplayMode) => void;
+  onOpenAbout: () => void;
 }
 
 const segBtn = 'min-h-9 px-3 text-sm transition-colors aria-pressed:bg-ink aria-pressed:text-white hover:bg-chrome aria-pressed:hover:bg-ink';
@@ -34,9 +35,15 @@ export function TopBar(props: TopBarProps) {
         <button type="button" className={iconBtn} onClick={() => window.history.back()} aria-label="Back" title="Back">
           <span aria-hidden>‹</span>
         </button>
-        <span className="hidden font-hebrew text-lg font-semibold text-ink sm:inline" lang="he" dir="rtl">
-          יפה עינים
-        </span>
+        <div className="hidden flex-col leading-tight sm:flex">
+          <span className="text-[15px] font-semibold tracking-tight text-ink">Bein haTalmudim</span>
+          <span className="hidden text-[11px] text-muted xl:block">
+            <span dir="rtl" lang="he" className="font-hebrew text-[13px]">
+              בין התלמודים
+            </span>{' '}
+            · Berakhot Parallels
+          </span>
+        </div>
       </div>
 
       <div role="group" aria-label="Talmud" className="flex overflow-hidden rounded-md border border-rule">
@@ -83,7 +90,7 @@ export function TopBar(props: TopBarProps) {
         </button>
       </div>
 
-      <div role="group" aria-label="Show parallels" className="order-last flex w-full gap-1.5 overflow-x-auto pb-0.5 md:order-none md:w-auto">
+      <div role="group" aria-label="Show parallels" className="order-last flex w-full gap-1.5 overflow-x-auto pb-0.5 min-[1180px]:order-none min-[1180px]:w-auto">
         {FILTERABLE.map((c) => {
           const on = !hidden.includes(c);
           return (
@@ -103,7 +110,20 @@ export function TopBar(props: TopBarProps) {
         })}
       </div>
 
-      <div role="group" aria-label="Display mode" className="ml-auto flex overflow-hidden rounded-md border border-rule">
+      <button
+        type="button"
+        onClick={props.onOpenAbout}
+        aria-label="About Bein haTalmudim"
+        title="About Bein haTalmudim"
+        className="ml-auto grid min-h-9 min-w-9 place-items-center rounded-md px-2 text-sm text-ink-soft transition-colors hover:bg-chrome hover:text-ink"
+      >
+        <span className="hidden min-[1180px]:inline">About</span>
+        <span aria-hidden className="grid h-5 w-5 place-items-center rounded-full border border-current text-[11px] font-semibold min-[1180px]:hidden">
+          i
+        </span>
+      </button>
+
+      <div role="group" aria-label="Display mode" className="flex overflow-hidden rounded-md border border-rule">
         <button type="button" className={segBtn} aria-pressed={mode === 'bilingual'} onClick={() => props.onSetMode('bilingual')}>
           Bilingual
         </button>

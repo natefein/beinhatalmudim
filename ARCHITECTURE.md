@@ -1,4 +1,6 @@
-# ARCHITECTURE.md - Bavli-Yerushalmi & Chazal Parallel Reader (MVP)
+# ARCHITECTURE.md - Bein haTalmudim: Bavli-Yerushalmi & Chazal Parallel Reader (MVP)
+
+Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name, and the `yefeh-einayim` category is reserved for the Phase 2 Yefeh Einayim layer.
 
 System architecture, build-time strategy pipeline, range-aware data schemas, and runtime boundaries for the Berakhot MVP.
 
@@ -77,7 +79,8 @@ yefeh-einayim/
 │   │   ├── SegmentRow.tsx               # Stacked RTL Hebrew above LTR English with highlight state
 │   │   ├── CompanionPane.tsx            # Right-hand 50/50 split window (desktop) / half-height bottom drawer (mobile)
 │   │   ├── ParallelCard.tsx             # Preview card or expanded passage with muted 1-line context + Sefaria link
-│   │   └── AttributionFooter.tsx        # Sefaria, William Davidson (CC-BY-NC), and Guggenheimer (CC-BY) credits
+│   │   ├── AboutDialog.tsx              # About Bein haTalmudim modal (D-021)
+│   │   └── AttributionFooter.tsx        # Sefaria, William Davidson (CC-BY-NC), Guggenheimer (CC-BY) + used companion editions; About link
 │   ├── App.tsx                          # URL-driven layout and double-window state
 │   ├── index.css                        # Tailwind import, fonts, colour tokens
 │   └── main.tsx

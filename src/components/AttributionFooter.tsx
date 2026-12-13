@@ -6,7 +6,7 @@ import type { DataManifest, Edition } from '../core/types';
 
 const withLicense = (e: Edition) => (e.license && e.license !== 'unknown' ? `${e.versionTitle} (${e.license})` : e.versionTitle);
 
-export function AttributionFooter({ manifest }: { manifest: DataManifest | undefined }) {
+export function AttributionFooter({ manifest, onOpenAbout }: { manifest: DataManifest | undefined; onOpenAbout?: () => void }) {
   if (!manifest) return null;
   const { bavli, yerushalmi } = manifest.editions;
   const companions = Object.entries(manifest.usedCompanionEditions ?? {});
@@ -38,7 +38,18 @@ export function AttributionFooter({ manifest }: { manifest: DataManifest | undef
           </ul>
         </details>
       )}
-      <p className="mt-3">Snapshot exported {manifest.snapshot.exportedAt.slice(0, 10)}.</p>
+      <p className="mt-3">
+        Snapshot exported {manifest.snapshot.exportedAt.slice(0, 10)}.
+        {onOpenAbout && (
+          <>
+            {' '}
+            ·{' '}
+            <button type="button" onClick={onOpenAbout} className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
+              About Bein haTalmudim
+            </button>
+          </>
+        )}
+      </p>
     </footer>
   );
 }
