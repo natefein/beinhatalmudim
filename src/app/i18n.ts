@@ -105,7 +105,7 @@ export interface Messages {
 const en: Messages = {
   back: 'Back',
   brand: 'Bein haTalmudim',
-  brandSubtitle: 'Berakhot Parallels',
+  brandSubtitle: 'Bavli · Yerushalmi Parallels',
   talmudGroup: 'Talmud',
   talmudName: { bavli: 'Bavli', yerushalmi: 'Yerushalmi' },
   previousSection: 'Previous section',
@@ -201,7 +201,7 @@ const heUnit = (u: Unit) => (u === 'amud' ? 'בעמוד זה' : 'בהלכה זו
 const he: Messages = {
   back: 'חזרה',
   brand: 'בין התלמודים',
-  brandSubtitle: 'מקבילות במסכת ברכות',
+  brandSubtitle: 'מקבילות בבלי · ירושלמי',
   talmudGroup: 'תלמוד',
   talmudName: { bavli: 'בבלי', yerushalmi: 'ירושלמי' },
   previousSection: 'הקטע הקודם',

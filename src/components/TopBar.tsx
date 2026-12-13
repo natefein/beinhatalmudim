@@ -66,22 +66,14 @@ export function TopBar(props: TopBarProps) {
               <span dir="rtl" className="font-hebrew text-[17px] font-semibold leading-none text-ink">
                 {t.brand}
               </span>
-              <span className="hidden text-[11px] leading-none text-muted xl:block">
-                <span lang="en">Bein haTalmudim</span> ·{' '}
-                <span dir="rtl" className="font-hebrew text-[13px]">
-                  {t.brandSubtitle}
-                </span>
+              <span dir="rtl" className="hidden font-hebrew text-[13px] leading-none text-muted xl:block">
+                {t.brandSubtitle}
               </span>
             </>
           ) : (
             <>
               <span className="text-[15px] font-semibold leading-none tracking-tight text-ink">Bein haTalmudim</span>
-              <span className="hidden text-[11px] leading-none text-muted xl:block">
-                <span dir="rtl" lang="he" className="font-hebrew text-[13px]">
-                  בין התלמודים
-                </span>{' '}
-                · Berakhot Parallels
-              </span>
+              <span className="hidden text-[11px] leading-none text-muted xl:block">{t.brandSubtitle}</span>
             </>
           )}
         </div>

@@ -385,10 +385,21 @@ describe('Bein haTalmudim branding', () => {
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     const bar = document.querySelector('header')!;
     expect(within(bar).getByText('Bein haTalmudim')).toBeTruthy();
-    const he = within(bar).getByText('בין התלמודים');
-    expect(he.getAttribute('dir')).toBe('rtl');
-    expect(he.getAttribute('lang')).toBe('he');
-    expect(bar.textContent).not.toMatch(/יפה עינים/);
+    expect(within(bar).getByText('Bavli · Yerushalmi Parallels')).toBeTruthy();
+    expect(bar.textContent).not.toMatch(/Berakhot Parallels|יפה עינים/);
+    expect(html).toMatch(/<title>[^<]*בין התלמודים[^<]*<\/title>/);
+  });
+
+  it('shows the Hebrew name and subtitle in Hebrew mode', async () => {
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
+    const bar = within(document.querySelector('header')!);
+    const name = bar.getByText('בין התלמודים');
+    expect(name.closest('[lang="he"]')).toBeTruthy();
+    expect(name.getAttribute('dir')).toBe('rtl');
+    const sub = bar.getByText('מקבילות בבלי · ירושלמי');
+    expect(sub.getAttribute('dir')).toBe('rtl');
   });
 });
 

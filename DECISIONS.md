@@ -281,6 +281,7 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - **Two right-hand switches, two different looks:**
     - **Text display mode** (Bilingual / עברית): a soft grey track with a white chip for the active option. It affects the reading surface, so it stays visible but quiet.
     - **Interface language** (ע · E): two plain text letters; the active one is darker, semibold and underlined. It sits after a hairline divider, next to About, as a utility.
+  - **Brand subtitle (follow-up):** now "Bavli · Yerushalmi Parallels" / "מקבילות בבלי · ירושלמי" (was "בין התלמודים · Berakhot Parallels" / "Bein haTalmudim · מקבילות במסכת ברכות"). The tractate selector already shows Berakhot, and the subtitle should stay true when more tractates arrive. Shown from 1280px, as before.
   - **Brand:** a little more breathing room (12px gaps, tighter title-to-subtitle leading, 20px left padding from 640px), and a hairline divider between the brand and the controls. The back chevron is optically aligned to the edge.
 - **Unchanged:** every control keeps its role, accessible name and `aria-pressed` state, so all 206 tests pass without edits. Breakpoints are the same as D-024: one row from 1400px, two rows from 1024 to 1399px, wrapping on tablets and phones, and no horizontal scrolling in either language.
 - **Reason:** The header should feel like one calm instrument panel above the Gemara, not a row of equally loud buttons.
