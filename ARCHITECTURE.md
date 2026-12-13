@@ -68,6 +68,7 @@ yefeh-einayim/
 │   │   ├── urlState.ts                  # parse/format URL <-> ReaderLocation, history push/replace
 │   │   ├── preferences.ts               # localStorage display mode, hidden categories, interface language (D-018, D-022)
 │   │   ├── i18n.ts                      # English/Hebrew UI dictionary, useI18n(), Hebrew location + citation labels (D-022)
+│   │   ├── tractates.ts                 # Tractate picker list; Berakhot is the only available tractate (D-024)
 │   │   ├── categories.ts                # Badge shapes, colours, Hebrew glyphs (names live in i18n.ts)
 │   │   ├── scrollAnchor.ts              # Keeps the visible line in place on Bilingual/Hebrew toggle
 │   │   ├── parallelDiff.ts              # Primary span vs open parallel -> per-line diff marks (D-020)
@@ -76,7 +77,7 @@ yefeh-einayim/
 │   │   ├── SafeHtml.tsx                 # The only HTML renderer (dompurify: b, i, em, strong, br); SafeDiffHtml for diff marks
 │   │   ├── CategoryBadge.tsx            # Shape + Hebrew letter badge
 │   │   ├── SectionNotes.tsx             # Whole-section pills / "No mapped parallels" note
-│   │   ├── TopBar.tsx                   # Talmud switcher, dynamic location picker, Prev/Next, icon filters, display toggle, ע / E language switch
+│   │   ├── TopBar.tsx                   # Talmud switcher, dynamic location picker, Prev/Next, icon filters, display toggle, ע / E language switch, tractate picker (D-024)
 │   │   ├── ReaderPane.tsx               # Primary reading column with Mesoret HaShas margin rail
 │   │   ├── MarginRail.tsx               # Source icons + vertical span brackets (44px mobile tap targets)
 │   │   ├── SegmentRow.tsx               # Stacked RTL Hebrew above LTR English with highlight state

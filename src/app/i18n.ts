@@ -10,6 +10,7 @@ import { createContext, useContext } from 'react';
 
 import { hebrewNumeral } from '../core/hebrewNumerals';
 import type { ParallelCategory, ParallelEntry, Talmud } from '../core/types';
+import type { TractateId } from './tractates';
 
 export type UiLang = 'en' | 'he';
 type Unit = 'amud' | 'halakha';
@@ -24,6 +25,11 @@ export interface Messages {
   previousSection: string;
   nextSection: string;
   location: string;
+  tractate: string;
+  tractateName: Record<TractateId, string>;
+  comingSoon: (name: string) => string;
+  /** Accessible name / tooltip of the section picker: amud (Bavli) or halakha (Yerushalmi). */
+  sectionPicker: Record<Talmud, string>;
   showParallels: string;
   filterToggle: (on: boolean, label: string) => string;
   about: string;
@@ -105,6 +111,19 @@ const en: Messages = {
   previousSection: 'Previous section',
   nextSection: 'Next section',
   location: 'Location',
+  tractate: 'Tractate',
+  tractateName: {
+    berakhot: 'Berakhot',
+    shabbat: 'Shabbat',
+    eruvin: 'Eruvin',
+    pesachim: 'Pesachim',
+    yoma: 'Yoma',
+    sukkah: 'Sukkah',
+    megillah: 'Megillah',
+    taanit: "Ta'anit",
+  },
+  comingSoon: (name) => `${name} (Coming soon)`,
+  sectionPicker: { bavli: 'Go to daf and amud', yerushalmi: 'Go to chapter and halakha' },
   showParallels: 'Show parallels',
   filterToggle: (on, label) => `${on ? 'Hide' : 'Show'} ${label}`,
   about: 'About',
@@ -188,6 +207,19 @@ const he: Messages = {
   previousSection: 'הקטע הקודם',
   nextSection: 'הקטע הבא',
   location: 'מיקום',
+  tractate: 'מסכת',
+  tractateName: {
+    berakhot: 'ברכות',
+    shabbat: 'שבת',
+    eruvin: 'עירובין',
+    pesachim: 'פסחים',
+    yoma: 'יומא',
+    sukkah: 'סוכה',
+    megillah: 'מגילה',
+    taanit: 'תענית',
+  },
+  comingSoon: (name) => `${name} (בקרוב)`,
+  sectionPicker: { bavli: 'מעבר לדף ולעמוד', yerushalmi: 'מעבר לפרק ולהלכה' },
   showParallels: 'הצגת מקבילות',
   filterToggle: (on, label) => `${on ? 'הסתרת' : 'הצגת'} ${label}`,
   about: 'אודות',

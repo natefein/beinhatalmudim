@@ -3,6 +3,7 @@
 
 import { CATEGORY_META, FILTERABLE } from '../app/categories';
 import { type UiLang, sectionPickerLabel, useI18n } from '../app/i18n';
+import { ACTIVE_TRACTATE, TRACTATES, isAvailableTractate } from '../app/tractates';
 import type { DisplayMode } from '../app/preferences';
 import type { DataManifest, ParallelCategory, Section, Talmud } from '../core/types';
 import { CategoryBadge } from './CategoryBadge';
@@ -26,7 +27,8 @@ interface TopBarProps {
 
 const segBtn = 'min-h-9 px-3 text-sm transition-colors aria-pressed:bg-ink aria-pressed:text-white hover:bg-chrome aria-pressed:hover:bg-ink';
 const langBtn = 'grid min-h-9 min-w-8 place-items-center px-2 text-sm font-semibold transition-colors aria-pressed:bg-ink aria-pressed:text-white hover:bg-chrome aria-pressed:hover:bg-ink';
-const iconBtn = 'grid min-h-9 min-w-9 place-items-center rounded-md text-ink-soft transition-colors hover:bg-chrome disabled:opacity-30 disabled:hover:bg-transparent';
+const selectCls = 'min-h-11 rounded-md border border-rule bg-white px-2 text-sm text-ink sm:min-h-9';
+const iconBtn = 'grid min-h-11 min-w-11 sm:min-h-9 sm:min-w-9 place-items-center rounded-md text-ink-soft transition-colors hover:bg-chrome disabled:opacity-30 disabled:hover:bg-transparent';
 
 export function TopBar(props: TopBarProps) {
   const { manifest, talmud, section, sectionId, mode, hidden } = props;
@@ -37,7 +39,10 @@ export function TopBar(props: TopBarProps) {
     <header className="z-20 flex shrink-0 flex-wrap items-center gap-x-3 gap-y-2 border-b border-rule bg-white/95 px-3 py-2 backdrop-blur sm:px-4">
       <div className="flex items-center gap-2">
         <button type="button" className={iconBtn} onClick={() => window.history.back()} aria-label={t.back} title={t.back}>
-          <span aria-hidden>‹</span>
+          {/* Drawn, not a "‹" glyph: in Hebrew mode the fallback font can draw that character mirrored. */}
+          <svg aria-hidden width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M8.5 3 4.5 7l4 4" />
+          </svg>
         </button>
         <div className="hidden flex-col leading-tight sm:flex">
           {lang === 'he' ? (
@@ -74,6 +79,22 @@ export function TopBar(props: TopBarProps) {
         ))}
       </div>
 
+      {/* Tractate (D-024): Berakhot only; upcoming tractates are listed but disabled. */}
+      <select
+        aria-label={t.tractate}
+        title={t.tractate}
+        value={ACTIVE_TRACTATE}
+        onChange={() => undefined}
+        dir={lang === 'he' ? 'rtl' : undefined}
+        className={`${selectCls} max-w-[9.5rem] font-medium`}
+      >
+        {TRACTATES.map((id) => (
+          <option key={id} value={id} disabled={!isAvailableTractate(id)}>
+            {isAvailableTractate(id) ? t.tractateName[id] : t.comingSoon(t.tractateName[id])}
+          </option>
+        ))}
+      </select>
+
       <div className="flex items-center gap-1">
         <button
           type="button"
@@ -85,14 +106,15 @@ export function TopBar(props: TopBarProps) {
           ←
         </button>
         <label className="sr-only" htmlFor="location-picker">
-          {t.location}
+          {t.sectionPicker[talmud]}
         </label>
         <select
           id="location-picker"
           value={sectionId}
+          title={t.sectionPicker[talmud]}
           onChange={(e) => props.onNavigateSection(e.target.value)}
           dir={lang === 'he' ? 'rtl' : undefined}
-          className="min-h-9 rounded-md border border-rule bg-white px-2 text-sm text-ink"
+          className={selectCls}
         >
           {sections.map((s) => (
             <option key={s.sectionId} value={s.sectionId}>
@@ -111,7 +133,7 @@ export function TopBar(props: TopBarProps) {
         </button>
       </div>
 
-      <div role="group" aria-label={t.showParallels} className="order-last flex w-full gap-1.5 overflow-x-auto pb-0.5 min-[1180px]:order-none min-[1180px]:w-auto">
+      <div role="group" aria-label={t.showParallels} className="order-last flex w-full gap-1.5 overflow-x-auto pb-0.5 min-[1400px]:order-none min-[1400px]:w-auto">
         {FILTERABLE.map((c) => {
           const on = !hidden.includes(c);
           return (

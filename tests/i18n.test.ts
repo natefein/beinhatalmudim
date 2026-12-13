@@ -4,6 +4,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { MESSAGES, citationLabel, hebrewSectionTitle, sectionPickerLabel, talmudRefLabel } from '../src/app/i18n';
+import { ACTIVE_TRACTATE, TRACTATES, isAvailableTractate } from '../src/app/tractates';
 import { hebrewNumeral } from '../src/core/hebrewNumerals';
 import type { ParallelEntry } from '../src/core/types';
 import { builtFiles } from './helpers/inMemoryData';
@@ -23,6 +24,7 @@ const SAMPLES: Record<string, unknown[][]> = {
   showingFirst: [[5, 9]],
   companionEditions: [[7]],
   snapshotExported: [['2026']],
+  comingSoon: [['X']],
 };
 
 /** Every leaf string of a message bundle, calling functions with their sample arguments. */
@@ -97,5 +99,24 @@ describe('Hebrew citations in the built data', () => {
     const sifra = entries.find((e) => e.id === 'p-b-2a.13--sifra-emor-chapter-4-8')!;
     expect(citationLabel(sifra, 'he')).toMatch(/^ספרא, אמור/);
     expect(citationLabel({ ...sifra, targetRef: { ...sifra.targetRef, heRef: undefined } }, 'he')).toBe(sifra.targetRef.canonicalRef);
+  });
+});
+
+describe('Tractate picker (D-024)', () => {
+  it('has Berakhot as the only available tractate and names every tractate in both languages', () => {
+    expect(ACTIVE_TRACTATE).toBe('berakhot');
+    expect(TRACTATES.filter(isAvailableTractate)).toEqual(['berakhot']);
+    expect(TRACTATES).toEqual(['berakhot', 'shabbat', 'eruvin', 'pesachim', 'yoma', 'sukkah', 'megillah', 'taanit']);
+    expect(Object.keys(MESSAGES.en.tractateName)).toEqual([...TRACTATES]);
+    expect(Object.keys(MESSAGES.he.tractateName)).toEqual([...TRACTATES]);
+    expect(Object.values(MESSAGES.he.tractateName)).toEqual(['ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'מגילה', 'תענית']);
+  });
+
+  it('labels upcoming tractates and the section pickers', () => {
+    expect(MESSAGES.en.comingSoon(MESSAGES.en.tractateName.shabbat)).toBe('Shabbat (Coming soon)');
+    expect(MESSAGES.he.comingSoon(MESSAGES.he.tractateName.taanit)).toBe('תענית (בקרוב)');
+    expect(MESSAGES.en.tractate).toBe('Tractate');
+    expect(MESSAGES.he.tractate).toBe('מסכת');
+    expect(MESSAGES.he.sectionPicker).toEqual({ bavli: 'מעבר לדף ולעמוד', yerushalmi: 'מעבר לפרק ולהלכה' });
   });
 });

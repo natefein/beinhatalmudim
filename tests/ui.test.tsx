@@ -468,7 +468,7 @@ describe('Interface language (ע / E)', () => {
       expect(b.getByRole('button', { name })).toBeTruthy();
     for (const pill of ['משנה', 'תלמוד', 'תוספתא', 'מדרש']) expect(b.getByRole('button', { name: pill })).toBeTruthy();
     expect(b.getByRole('button', { name: 'תוספתא' }).getAttribute('title')).toBe('הסתרת תוספתא');
-    expect((b.getByRole('combobox') as HTMLSelectElement).selectedOptions[0]!.textContent).toBe('דף ב׳ ע״א');
+    expect((b.getByRole('combobox', { name: 'מעבר לדף ולעמוד' }) as HTMLSelectElement).selectedOptions[0]!.textContent).toBe('דף ב׳ ע״א');
     expect(b.getByText('בין התלמודים')).toBeTruthy();
     expect(bar().textContent).not.toMatch(/Bavli|Yerushalmi|Bilingual|About|Mishnah|Midrash/);
 
@@ -588,4 +588,80 @@ describe('About dialog contact link', () => {
       expect(link.parentElement!.textContent).toContain(lang === 'en' ? 'Questions, feedback, or corrections? Email' : 'שאלות, הערות או תיקונים? כתבו ל־');
     });
   }
+});
+
+// ---------------------------------------------------------------- tractate + daf/halakha pickers (D-024)
+describe('Tractate and daf / halakha pickers', () => {
+  const UPCOMING_EN = ['Shabbat', 'Eruvin', 'Pesachim', 'Yoma', 'Sukkah', 'Megillah', "Ta'anit"];
+  const UPCOMING_HE = ['שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'מגילה', 'תענית'];
+  const bar = () => within(document.querySelector('header')!);
+  const select = (name: string) => bar().getByRole('combobox', { name }) as HTMLSelectElement;
+  const optionTexts = (s: HTMLSelectElement) => [...s.options].map((o) => o.textContent);
+
+  it('English: Berakhot is the active tractate; upcoming tractates are listed but disabled', async () => {
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    const t = select('Tractate');
+    expect(t.value).toBe('berakhot');
+    expect(t.selectedOptions[0]!.textContent).toBe('Berakhot');
+    expect(t.selectedOptions[0]!.disabled).toBe(false);
+    const upcoming = [...t.options].slice(1);
+    expect(upcoming.map((o) => o.textContent)).toEqual(UPCOMING_EN.map((n) => `${n} (Coming soon)`));
+    upcoming.forEach((o) => expect(o.disabled).toBe(true));
+    expect([...t.options].filter((o) => !o.disabled)).toHaveLength(1);
+  });
+
+  it('Hebrew: ברכות is active and the upcoming tractates read "(בקרוב)" and are disabled', async () => {
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
+    const t = select('מסכת');
+    expect(t.value).toBe('berakhot');
+    expect(t.selectedOptions[0]!.textContent).toBe('ברכות');
+    expect(t.getAttribute('dir')).toBe('rtl');
+    const upcoming = [...t.options].slice(1);
+    expect(upcoming.map((o) => o.textContent)).toEqual(UPCOMING_HE.map((n) => `${n} (בקרוב)`));
+    upcoming.forEach((o) => expect(o.disabled).toBe(true));
+  });
+
+  it('English: jumps straight to any amud and any halakha, updating the URL and loading the section', async () => {
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    const daf = select('Go to daf and amud');
+    expect(daf.options).toHaveLength(125);
+    expect([optionTexts(daf)[0], optionTexts(daf).at(-1)]).toEqual(['Daf 2a', 'Daf 64a']);
+    fireEvent.change(daf, { target: { value: '34b' } });
+    await screen.findByRole('heading', { name: 'Berakhot 34b' });
+    expect(path()).toBe('/bavli/34b');
+    expect(select('Go to daf and amud').value).toBe('34b');
+
+    fireEvent.click(bar().getByRole('button', { name: 'Yerushalmi' }));
+    await screen.findByRole('heading', { name: 'Yerushalmi Berakhot 1:1' });
+    const hal = select('Go to chapter and halakha');
+    expect(hal.options).toHaveLength(58);
+    expect([optionTexts(hal)[0], optionTexts(hal).at(-1)]).toEqual(['Ch. 1 · Hal. 1', 'Ch. 9 · Hal. 5']);
+    fireEvent.change(hal, { target: { value: '9:5' } });
+    await screen.findByRole('heading', { name: 'Yerushalmi Berakhot 9:5' });
+    expect(path()).toBe('/yerushalmi/9:5');
+    expect(select('Tractate').value).toBe('berakhot'); // stays on Berakhot throughout
+  });
+
+  it('Hebrew: the same one-step jump works with Hebrew labels', async () => {
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
+    const daf = select('מעבר לדף ולעמוד');
+    expect([optionTexts(daf)[0], optionTexts(daf).at(-1)]).toEqual(['דף ב׳ ע״א', 'דף ס״ד ע״א']);
+    fireEvent.change(daf, { target: { value: '64a' } });
+    await screen.findByRole('heading', { name: 'ברכות דף ס״ד ע״א' });
+    expect(path()).toBe('/bavli/64a');
+
+    fireEvent.click(bar().getByRole('button', { name: 'ירושלמי' }));
+    await screen.findByRole('heading', { name: 'ירושלמי ברכות פרק א׳ הלכה א׳' });
+    const hal = select('מעבר לפרק ולהלכה');
+    expect([optionTexts(hal)[0], optionTexts(hal).at(-1)]).toEqual(['פרק א׳ · הלכה א׳', 'פרק ט׳ · הלכה ה׳']);
+    fireEvent.change(hal, { target: { value: '3:2' } });
+    await screen.findByRole('heading', { name: 'ירושלמי ברכות פרק ג׳ הלכה ב׳' });
+    expect(path()).toBe('/yerushalmi/3:2');
+  });
 });
