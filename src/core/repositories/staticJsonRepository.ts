@@ -8,12 +8,15 @@ import type { TextRepository } from './repository.interface';
 /** Returns the parsed JSON at a path relative to public/data/, or null when the file does not exist. */
 export type DataLoader = (path: string) => Promise<unknown | null>;
 
-/** Browser loader: GET `${baseUrl}/${path}`; 404 -> null, other HTTP errors reject. */
+/** Browser loader: GET `${baseUrl}/${path}`; 404 -> null, other HTTP errors reject.
+ *  Static hosts with SPA fallback (vercel.json, public/_redirects, D-023) can answer a missing file
+ *  with index.html and status 200; an HTML response therefore also counts as "not found". */
 export function fetchLoader(baseUrl = '/data'): DataLoader {
   return async (path) => {
     const res = await fetch(`${baseUrl.replace(/\/$/, '')}/${path}`);
     if (res.status === 404) return null;
     if (!res.ok) throw new Error(`Failed to load ${path}: HTTP ${res.status}`);
+    if ((res.headers.get('content-type') ?? '').includes('text/html')) return null;
     return res.json();
   };
 }

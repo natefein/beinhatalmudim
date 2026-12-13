@@ -4,7 +4,7 @@ import { beforeAll, describe, expect, it, vi } from 'vitest';
 
 import { ParallelService } from '../src/core/parallelService';
 import { parseRef, rangesOverlap } from '../src/core/refRange';
-import { type DataLoader, StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
+import { type DataLoader, StaticJsonRepository, fetchLoader } from '../src/core/repositories/staticJsonRepository';
 import { CATEGORY_ORDER, type DataManifest, type ParallelEntry } from '../src/core/types';
 import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
 
@@ -201,5 +201,25 @@ describe('refRange helpers', () => {
 
   it('serves every built file through the in-memory loader (sanity)', () => {
     expect(builtFiles().size).toBe(1021);
+  });
+});
+
+// Static hosting with SPA fallback (D-023): a missing data file must still read as "not found".
+describe('fetchLoader on a static host', () => {
+  const respond = (body: string, status: number, type: string) =>
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue(new Response(body, { status, headers: { 'content-type': type } }));
+
+  it('parses JSON, maps 404 to null, and treats an index.html fallback (200 text/html) as missing', async () => {
+    const load = fetchLoader('/data/');
+    const spy = respond('{"ok":true}', 200, 'application/json');
+    expect(await load('manifest.json')).toEqual({ ok: true });
+    expect(spy).toHaveBeenCalledWith('/data/manifest.json');
+    respond('Not found', 404, 'text/plain');
+    expect(await load('bavli/99z.json')).toBeNull();
+    respond('<!doctype html><div id="root"></div>', 200, 'text/html; charset=utf-8');
+    expect(await load('bavli/99z.json')).toBeNull();
+    respond('oops', 500, 'text/plain');
+    await expect(load('bavli/2a.json')).rejects.toThrow(/HTTP 500/);
+    vi.restoreAllMocks();
   });
 });

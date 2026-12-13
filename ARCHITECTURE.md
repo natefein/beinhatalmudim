@@ -45,6 +45,7 @@ yefeh-einayim/
 │       └── midrashStrategy.ts           # Extracts linked Midrash passages + 1-line context
 ├── public/
 │   ├── fonts/SBL_Hbrw.ttf               # SBL Hebrew, unmodified (D-019) + SBL_Hebrew_LICENSE.txt
+│   ├── _redirects                       # Netlify / Cloudflare Pages SPA fallback: /* /index.html 200 (D-023)
 │   └── data/
 │       ├── manifest.json                # Section lists, edition metadata, licenses, export date
 │       ├── bavli/                       # One JSON file per amud (2a.json, 2b.json, ...)
@@ -88,6 +89,7 @@ yefeh-einayim/
 │   └── main.tsx
 ├── index.html
 ├── vite.config.ts                       # React + Tailwind plugins; Vitest config
+├── vercel.json                          # SPA fallback: rewrite every path to /index.html (D-023)
 └── tests/
     ├── goldenSet.json                   # 15 domain-expert verified parallels + expected lanes / expected-gap status
     ├── goldenSet.test.ts                # Validates the 15 golden entries through repository + service
@@ -262,7 +264,7 @@ Snippet files are named by `snippetFile()` in `src/core/paths.ts` (e.g. `snippet
 
 ### E. Runtime Data Layer (src/core/)
 
-- **`StaticJsonRepository(loader)`** implements `TextRepository`. `fetchLoader('/data')` in the browser; tests inject an in-memory build. Each file is requested at most once; failures are never cached; unknown section ids (not in the manifest) return `null` / `[]` without any request.
+- **`StaticJsonRepository(loader)`** implements `TextRepository`. `fetchLoader('/data')` in the browser; tests inject an in-memory build. Each file is requested at most once; failures are never cached; unknown section ids (not in the manifest) return `null` / `[]` without any request. An HTML response (a static host's SPA fallback page) also counts as missing (D-023).
 - **`ParallelService(repo)`**:
   - `getMarginSpans(talmud, sectionId)` → `MarginSpan[]` (one per source range, reading order; `icons: { category, count }[]` in display order, `count` = distinct targets).
   - `getParallelsCovering(talmud, sectionId, start?, end?)` and `getGroupedParallels(...)` → `ParallelGroup[]` for the companion pane.
