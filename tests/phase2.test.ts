@@ -139,7 +139,7 @@ describe('Yefeh Einayim approved 2a–5b batch (D-026)', () => {
   });
 });
 
-describe('provenance and the temporary visibility gate (D-026)', () => {
+describe('provenance and visibility (D-026, D-027)', () => {
   it('keeps the four categories; existing Sefaria entries carry no provenance field', () => {
     expect(new Set(result.entries.map((e) => e.category))).toEqual(new Set(['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash']));
     const provenances = new Set(result.entries.map((e) => e.provenance));
@@ -149,24 +149,24 @@ describe('provenance and the temporary visibility gate (D-026)', () => {
     expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(12);
   });
 
-  it('hides Mesoret HaShas and Yefeh Einayim entries from the reader by default', async () => {
-    expect(HIDDEN_PROVENANCE).toEqual(['mesorat-hashas', 'yefeh-einayim']);
+  it('shows every Mesoret HaShas and Yefeh Einayim entry in the reader (D-027), with the switch-off still working', async () => {
+    expect(HIDDEN_PROVENANCE).toEqual([]);
     const repo = new StaticJsonRepository(inMemoryLoader());
     const service = new ParallelService(repo);
-    const all = new ParallelService(repo, { hiddenProvenance: [] });
+    const off = new ParallelService(repo, { hiddenProvenance: ['mesorat-hashas', 'yefeh-einayim'] });
     let curated = 0;
     for (const t of ['bavli', 'yerushalmi'] as const) {
       for (const s of (await repo.getManifest()).sections[t]) {
-        const shown = (await service.getMarginSpans(t, s.sectionId)).flatMap((x) => x.entries);
-        expect(shown.filter((e) => e.provenance), `${t} ${s.sectionId}`).toEqual([]);
         const raw = await repo.getParallelsForSection(t, s.sectionId);
-        expect(shown).toHaveLength(raw.filter((e) => !e.provenance).length);
-        curated += (await all.getMarginSpans(t, s.sectionId)).flatMap((x) => x.entries).filter((e) => e.provenance).length;
+        const shown = (await service.getMarginSpans(t, s.sectionId)).flatMap((x) => x.entries);
+        expect(shown, `${t} ${s.sectionId}`).toHaveLength(raw.length);
+        curated += shown.filter((e) => e.provenance).length;
+        const hidden = (await off.getMarginSpans(t, s.sectionId)).flatMap((x) => x.entries);
+        expect(hidden.filter((e) => e.provenance)).toEqual([]);
       }
     }
     expect(curated).toBe(190 + 14);
-    // The Yefeh Einayim pivot target is invisible from the Yerushalmi side too.
     const yer = await service.getParallelsCovering('yerushalmi', '2:8', 6, 7);
-    expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(false);
+    expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(true);
   });
 });

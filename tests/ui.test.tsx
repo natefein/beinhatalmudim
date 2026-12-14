@@ -525,7 +525,8 @@ describe('Interface language (ע / E)', () => {
     renderAt('/bavli/3b?span=1-32&parallel=p-b-3b.1_32--y-3.1.25&cat=direct-talmud');
     const header = (await waitFor(() => document.querySelector<HTMLElement>('[data-companion-header]')))!;
     await waitFor(() => expect(header.textContent).toContain('ירושלמי ברכות ג׳:א׳:כ״ה'));
-    expect(header.textContent).toContain('מקבילה תלמודית · מתוך ברכות ג׳ ע״ב:א׳–ל״ב');
+    // Target-aware label (D-027): a Yerushalmi target reads "parallel in the Yerushalmi".
+    expect(header.textContent).toContain('מקבילה בירושלמי · מתוך ברכות ג׳ ע״ב:א׳–ל״ב');
     expect(within(header).getByRole('button', { name: 'סגירת המקבילה' })).toBeTruthy();
     const diff = await within(header).findByRole('button', { name: /השוואה/ });
     expect(diff.getAttribute('title')).toBe('הדגשת המילים השונות בין שני הקטעים בעברית ובארמית');
@@ -674,5 +675,112 @@ describe('Tractate and daf / halakha pickers', () => {
     fireEvent.change(hal, { target: { value: '3:2' } });
     await screen.findByRole('heading', { name: 'ירושלמי ברכות פרק ג׳ הלכה ב׳' });
     expect(path()).toBe('/yerushalmi/3:2');
+  });
+});
+
+// ---------------------------------------------------------------- Phase 2 sources in the reader (D-026, D-027)
+describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
+  const companion = () => screen.getByRole('complementary');
+  const header = async () => (await waitFor(() => document.querySelector<HTMLElement>('[data-companion-header]')))!;
+  const railIcon = async (span: string) =>
+    waitFor(() => {
+      const b = primary().querySelector<HTMLButtonElement>(`button[data-category="direct-talmud"][data-span="${span}"]`);
+      expect(b).toBeTruthy();
+      return b!;
+    });
+
+  it('picks the direct-talmud badge letter from the target: ב for the Bavli, י for the Yerushalmi, י for a mixed icon', async () => {
+    renderAt('/bavli/11a');
+    const bavli = await railIcon('Berakhot 11a:4-7'); // -> Berakhot 16a:20-23 (Mesoret HaShas)
+    expect(bavli.querySelector('text')!.textContent).toBe('ב');
+    expect(bavli.getAttribute('aria-label')).toMatch(/^Direct parallel in the Bavli/);
+    cleanup();
+
+    renderAt('/bavli/2b');
+    expect((await railIcon('Berakhot 2b:8')).querySelector('text')!.textContent).toBe('י'); // Yerushalmi only
+    expect((await railIcon('Berakhot 2b:8-10')).querySelector('text')!.textContent).toBe('ב'); // -> Megillah 20b
+    cleanup();
+
+    renderAt('/bavli/17b');
+    const mixed = await railIcon('Berakhot 17b:17');
+    expect(mixed.querySelector('text')!.textContent).toBe('י');
+    expect(mixed.getAttribute('aria-label')).toMatch(/^Direct parallels in the Yerushalmi and the Bavli/);
+  });
+
+  it('opens a within-Berakhot Bavli parallel with a ב header, a Mesoret HaShas credit, and pivots to it', async () => {
+    renderAt('/bavli/11a?span=4-7&parallel=p-b-11a.4_7--b-16a.20_23&cat=direct-talmud');
+    const h = await header();
+    await waitFor(() => expect(h.textContent).toContain('Berakhot 16a:20-23'));
+    expect(h.querySelector('h2 text')!.textContent).toBe('ב');
+    expect(h.textContent).toContain('Bavli parallel · from Berakhot 11a:4-7');
+    expect(h.querySelector('[data-provenance="mesorat-hashas"]')!.textContent).toBe('· via Mesoret HaShas');
+    expect(within(h).getByRole('button', { name: 'Diff' })).toBeTruthy();
+
+    fireEvent.click(await within(companion()).findByRole('button', { name: /Open as Primary/ }));
+    await waitFor(() =>
+      expect(path()).toBe('/bavli/16a?span=20-23&parallel=p-b-16a.20_23--b-11a.4_7&cat=direct-talmud&highlight=20-23'),
+    );
+    await screen.findByRole('heading', { name: 'Berakhot 16a' });
+    await waitFor(() => expect((document.querySelector('[data-companion-header]') as HTMLElement).textContent).toContain('Berakhot 11a:4-7'));
+  });
+
+  it('shows another tractate as a snippet with context, Sefaria link and a working Diff, and no pivot', async () => {
+    renderAt('/bavli/2b?span=8-10&parallel=p-b-2b.8_10--megillah-20b.4_5&cat=direct-talmud');
+    const h = await header();
+    await waitFor(() => expect(h.textContent).toContain('Megillah 20b:4-5'));
+    expect(h.querySelector('h2 text')!.textContent).toBe('ב');
+    expect(h.textContent).toContain('Bavli parallel · from Berakhot 2b:8-10');
+    expect(h.querySelector('[data-provenance="mesorat-hashas"]')).toBeTruthy();
+    const link = await within(companion()).findByRole('link', { name: /Continue on Sefaria/ });
+    expect(link.getAttribute('href')).toBe('https://www.sefaria.org/Megillah.20b.4-5');
+    // target lines plus one muted context line on each side
+    await waitFor(() => expect(companion().querySelectorAll('.opacity-55').length).toBe(2));
+    expect(within(companion()).queryByRole('button', { name: /Open as Primary/ })).toBeNull();
+
+    const diff = within(h).getByRole('button', { name: 'Diff' });
+    fireEvent.click(diff);
+    expect(diff.getAttribute('aria-pressed')).toBe('true');
+    await waitFor(() => expect(companion().querySelector('.diff-word') ?? within(h).queryByRole('note')).toBeTruthy());
+  });
+
+  it('credits Yefeh Einayim and shows its dibbur hamatchil and note below the title bar (English and Hebrew)', async () => {
+    const url = '/bavli/3b?span=29&parallel=p-b-3b.29--ruth-rabbah-6.1&cat=midrash';
+    renderAt(url);
+    let h = await header();
+    await waitFor(() => expect(h.textContent).toContain('Ruth Rabbah 6:1'));
+    expect(h.textContent).toContain('Midrash · from Berakhot 3b:29');
+    expect(h.querySelector('[data-provenance="yefeh-einayim"]')!.textContent).toBe('· via Yefeh Einayim');
+    let note = await waitFor(() => companion().querySelector<HTMLElement>('[data-curated-note]')!);
+    expect(note.closest('[data-companion-header]')).toBeNull(); // in the scrolling body, not the sticky bar
+    expect(note.textContent).toContain('s.v. דא"ר אחא');
+    expect(note.textContent).toContain("David's harp at midnight");
+    expect(note.querySelector('[lang="he"]')!.getAttribute('dir')).toBe('rtl');
+    cleanup();
+
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt(url);
+    h = await header();
+    await waitFor(() => expect(h.textContent).toContain('רות רבה'));
+    expect(h.querySelector('[data-provenance="yefeh-einayim"]')!.textContent).toBe('· עפ״י יפה עיניים');
+    note = await waitFor(() => companion().querySelector<HTMLElement>('[data-curated-note]')!);
+    expect(note.textContent).toContain('ד״ה דא"ר אחא');
+    expect(note.getAttribute('dir')).toBe('rtl');
+  });
+
+  it('credits Mesoret HaShas in Hebrew, and leaves Sefaria-graph parallels unadorned', async () => {
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/bavli/2b?span=8-10&parallel=p-b-2b.8_10--megillah-20b.4_5&cat=direct-talmud');
+    const h = await header();
+    await waitFor(() => expect(h.querySelector('[data-provenance]')).toBeTruthy());
+    expect(h.querySelector('[data-provenance]')!.textContent).toBe('· עפ״י מסורת הש״ס');
+    expect(h.textContent).toContain('מקבילה בבבלי · מתוך ברכות ב׳ ע״ב:ח׳–י׳');
+    cleanup();
+
+    window.localStorage.clear();
+    renderAt('/bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah');
+    const plain = await header();
+    await waitFor(() => expect(plain.textContent).toContain('Yerushalmi Berakhot 1:1:1'));
+    expect(plain.querySelector('[data-provenance]')).toBeNull();
+    expect(document.querySelector('[data-curated-note]')).toBeNull();
   });
 });

@@ -4,7 +4,7 @@
 //   - hydrated target passages: Talmud lines + 1 muted context line each side (same section), or a
 //     Tosefta/Midrash snippet — SPEC Flow B
 //   - the reverse entry for the pivot flow — SPEC Flow C
-//   - a temporary visibility gate for curated sources whose UI has not shipped yet — D-026
+//   - a provenance switch-off (empty since D-027: every source is shown) — D-026
 
 import type { TextRepository } from './repositories/repository.interface';
 import { type ParsedRef, rangesOverlap } from './refRange';
@@ -65,13 +65,13 @@ const isTalmud = (c: RefRange['corpus']): c is Talmud => c === 'bavli' || c === 
 const byCategory = (a: ParallelCategory, b: ParallelCategory) => CATEGORY_ORDER.indexOf(a) - CATEGORY_ORDER.indexOf(b);
 
 /**
- * Curated sources present in public/data/ but not yet shown in the reader (D-026): Mesoret HaShas and
- * Yefeh Einayim entries wait for their UI step. Delete an entry here to switch that source on.
+ * Sources kept out of the reader. Empty since D-027: Mesoret HaShas and Yefeh Einayim entries are live.
+ * Adding a provenance here hides all of its entries again (a quick switch-off, D-026).
  */
-export const HIDDEN_PROVENANCE: readonly Provenance[] = ['mesorat-hashas', 'yefeh-einayim'];
+export const HIDDEN_PROVENANCE: readonly Provenance[] = [];
 
 export interface ParallelServiceOptions {
-  /** Defaults to HIDDEN_PROVENANCE; tests pass [] to see everything. */
+  /** Defaults to HIDDEN_PROVENANCE; pass a list to hide those sources. */
   hiddenProvenance?: readonly Provenance[];
 }
 

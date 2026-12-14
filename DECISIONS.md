@@ -344,3 +344,32 @@ Use this file to record finalized product choices, architectural trade-offs, and
     - The data-layer reverse test now also checks curated Berakhot pairs.
     - Built-file count 1021 → 1185 (+154 Mesoret HaShas, +10 new Yefeh Einayim snippets). Golden-set tests are unchanged.
 - **Reason:** where a link came from is a different question from what kind of text it points to. Keeping the four reader categories means curated sources enrich the existing groups (and can later get a small "found by" mark) without adding pills or reflowing the top bar.
+
+#### D-027: Phase 2 Sources Live in the Reader — Target-Aware Talmud Badge and Quiet Provenance Credit
+
+- **Date:** 2026-12-14
+- **Decision:** the 190 Mesoret HaShas and 14 Yefeh Einayim entries (D-026) are now visible: `HIDDEN_PROVENANCE` is empty. The list stays as a quick switch-off. The top bar still has four filter pills, and D-024/D-025's breakpoints are unchanged. Checked at 1440, 1400, 1399, 1280, 1024, 768 and 390px in both interface languages: one row from 1400px, two from 1024 to 1399px, wrapping below, and no horizontal scroll.
+  - **Target-aware Talmud badge:** a `direct-talmud` parallel names the Talmud it points into. Other Bavli tractates (`bavli-other`) count as Bavli.
+    - **Badge:** ב for Bavli targets, י for Yerushalmi.
+    - **Tooltip:** "Direct parallel in the Bavli / Yerushalmi".
+    - **Companion subtitle:** "Bavli parallel" / "מקבילה בבבלי", or "Yerushalmi parallel" / "מקבילה בירושלמי". This replaces the generic "Direct Talmud parallel" / "מקבילה תלמודית" in the subtitle; list-view group headings keep the generic name.
+    - **Mixed icons:** 8 Bavli spans have direct-talmud targets in both Talmuds. Their one icon shows י (the cross-Talmud parallel), with the usual count, and the tooltip reads "Direct parallels in the Yerushalmi and the Bavli". Each card in the list keeps its own letter.
+  - **Passages and pivots:**
+    - Within-Berakhot Bavli ↔ Bavli pairs open as full Talmud passages with "Open as Primary", which pivots to the other amud with the reverse parallel beside it.
+    - Other-tractate parallels open as snippets: target lines, one muted context line each side, "Continue on Sefaria" and the Diff toggle, with no pivot button.
+  - **Provenance credit:** curated entries get a muted credit after the companion subtitle: "· via Mesoret HaShas" / "· עפ״י מסורת הש״ס" and "· via Yefeh Einayim" / "· עפ״י יפה עיניים". It follows the ע · E switch and is italic only in English. It wraps onto its own line only when the pane is too narrow (phone drawer), so the citation is never cut short. Sefaria-graph entries show nothing extra.
+  - **Dibbur hamatchil and note:** for curated entries these sit at the top of the scrolling body, below the sticky title bar, so the bar and the Diff toggle keep their height. The dibbur hamatchil is shown as "s.v." / "ד״ה" plus the Hebrew phrase (an RTL island); the note follows as an English LTR island in both interface languages. They are set off by a thin start-side rule.
+  - **Clean-up:**
+    - The unused Yefeh Einayim purple (`--color-yefeh`, `--color-yefeh-tint`) is removed.
+    - The About dialog (EN + HE) now lists the curated parallels as built, and "still left" now says to continue the Yefeh Einayim past 2a–5b batch by batch.
+  - **Tests:**
+    - The visibility test now expects everything shown, and checks that the switch-off still works.
+    - The Hebrew companion-subtitle test expects "מקבילה בירושלמי".
+    - Five new UI tests cover:
+      - ב / י / mixed badge selection.
+      - The within-Berakhot pivot.
+      - An other-tractate snippet (context, Sefaria link, Diff, no pivot).
+      - The Yefeh Einayim credit, dibbur hamatchil and note in both languages.
+      - The Mesoret HaShas credit in Hebrew, with Sefaria entries left unadorned.
+    - 222 tests pass.
+- **Reason:** curated parallels should feel native to the existing four groups: the badge tells the reader which Talmud they're about to open, and the source is credited without adding a pill or crowding the title bar.

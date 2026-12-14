@@ -120,7 +120,7 @@ Rather than running heavy link-discovery logic in the browser, all parallel sour
 
   - MidrashStrategy: Extracts Berakhot-linked Midrash passages and writes each target passage plus 1 line of context before and after into public/data/snippets/.
 
-- **Phase 2 Strategies (D-026; data built, hidden in the reader until their UI ships):**
+- **Phase 2 Strategies (D-026; live in the reader since D-027):**
 
   - Phase 2 strategies emit into the four existing categories and tag each entry with `provenance` (how the link was found); Sefaria-graph entries omit it.
 

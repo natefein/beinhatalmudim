@@ -1,6 +1,6 @@
 // Visual identity of each parallel category (D-006): Hebrew letter badge + distinct shape + colour.
 
-import type { ParallelCategory, ParallelEntry } from '../core/types';
+import type { ParallelCategory, ParallelEntry, Talmud } from '../core/types';
 
 export type BadgeShape = 'circle' | 'square' | 'diamond' | 'hexagon' | 'shield';
 
@@ -21,13 +21,20 @@ export const CATEGORY_META: Record<ParallelCategory, CategoryMeta> = {
 /** Categories with filter pills in the top bar. Curated sources (Mesoret HaShas, Yefeh Einayim) are provenance within these, not pills of their own (D-026). */
 export const FILTERABLE: ParallelCategory[] = ['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash'];
 
-/** Badge letter: מ Mishnah, י/ב the other Talmud, ת Tosefta, מד Midrash. */
+/** Which Talmud a Talmud-category parallel points into: other Bavli tractates count as Bavli (D-027). */
+export const targetTalmud = (e: ParallelEntry): Talmud => (e.targetRef.corpus === 'yerushalmi' ? 'yerushalmi' : 'bavli');
+
+/**
+ * Badge letter: מ Mishnah, ב/י by the target's Talmud, ת Tosefta, מד Midrash.
+ * A direct-talmud icon whose targets mix both Talmuds (8 Bavli spans) shows י, the cross-Talmud parallel;
+ * its tooltip names both and the list shows each card with its own letter (D-027).
+ */
 export function glyphFor(category: ParallelCategory, entries: ParallelEntry[] = []): string {
   switch (category) {
     case 'shared-mishnah':
       return 'מ';
     case 'direct-talmud':
-      return entries[0]?.targetRef.corpus === 'bavli' ? 'ב' : 'י';
+      return entries.length > 0 && entries.every((e) => targetTalmud(e) === 'bavli') ? 'ב' : 'י';
     case 'tosefta':
       return 'ת';
     case 'midrash':

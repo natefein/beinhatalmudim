@@ -9,10 +9,12 @@
 import { createContext, useContext } from 'react';
 
 import { hebrewNumeral } from '../core/hebrewNumerals';
-import type { ParallelCategory, ParallelEntry, Talmud } from '../core/types';
+import type { ParallelCategory, ParallelEntry, Provenance, Talmud } from '../core/types';
+import { targetTalmud } from './categories';
 import type { TractateId } from './tractates';
 
 export type UiLang = 'en' | 'he';
+export type CuratedProvenance = Exclude<Provenance, 'sefaria'>;
 type Unit = 'amud' | 'halakha';
 
 export interface Messages {
@@ -44,6 +46,14 @@ export interface Messages {
   categoryLabel: Record<ParallelCategory, string>;
   categoryShort: Record<ParallelCategory, string>;
   directParallelIn: Record<Talmud, string>;
+  /** Tooltip for one direct-talmud icon covering targets in both Talmuds. */
+  directParallelInBoth: string;
+  /** Companion subtitle label for a direct-talmud parallel, by the target's Talmud (D-027). */
+  talmudParallel: Record<Talmud, string>;
+  /** Quiet credit for curated sources (D-026, D-027). */
+  viaSource: Record<CuratedProvenance, string>;
+  /** "s.v." before a Yefeh Einayim dibbur hamatchil. */
+  dibburHamatchil: string;
   sameMishnahIn: Record<Talmud, string>;
   // reader
   primaryText: string;
@@ -142,6 +152,10 @@ const en: Messages = {
   },
   categoryShort: { 'shared-mishnah': 'Mishnah', 'direct-talmud': 'Talmud', tosefta: 'Tosefta', midrash: 'Midrash' },
   directParallelIn: { bavli: 'Direct parallel in the Bavli', yerushalmi: 'Direct parallel in the Yerushalmi' },
+  directParallelInBoth: 'Direct parallels in the Yerushalmi and the Bavli',
+  talmudParallel: { bavli: 'Bavli parallel', yerushalmi: 'Yerushalmi parallel' },
+  viaSource: { 'mesorat-hashas': 'via Mesoret HaShas', 'yefeh-einayim': 'via Yefeh Einayim' },
+  dibburHamatchil: 's.v.',
   sameMishnahIn: { bavli: 'Same Mishnah in the Bavli', yerushalmi: 'Same Mishnah in the Yerushalmi' },
   primaryText: 'Primary text',
   sectionNavigation: (p) => `Section navigation (${p})`,
@@ -237,6 +251,10 @@ const he: Messages = {
   },
   categoryShort: { 'shared-mishnah': 'משנה', 'direct-talmud': 'תלמוד', tosefta: 'תוספתא', midrash: 'מדרש' },
   directParallelIn: { bavli: 'מקבילה ישירה בבבלי', yerushalmi: 'מקבילה ישירה בירושלמי' },
+  directParallelInBoth: 'מקבילות ישירות בירושלמי ובבבלי',
+  talmudParallel: { bavli: 'מקבילה בבבלי', yerushalmi: 'מקבילה בירושלמי' },
+  viaSource: { 'mesorat-hashas': 'עפ״י מסורת הש״ס', 'yefeh-einayim': 'עפ״י יפה עיניים' },
+  dibburHamatchil: 'ד״ה',
   sameMishnahIn: { bavli: 'אותה משנה בבבלי', yerushalmi: 'אותה משנה בירושלמי' },
   primaryText: 'הטקסט הראשי',
   sectionNavigation: (p) => `ניווט בין קטעים (${p === 'top' ? 'למעלה' : 'למטה'})`,
@@ -379,8 +397,19 @@ export function citationLabel(entry: ParallelEntry, lang: UiLang): string {
 /** Short hint for badge tooltips, e.g. "Direct parallel in the Yerushalmi". */
 export function categoryHint(category: ParallelCategory, entries: ParallelEntry[], lang: UiLang): string {
   const t = MESSAGES[lang];
-  const corpus: Talmud = entries[0]?.targetRef.corpus === 'bavli' ? 'bavli' : 'yerushalmi';
-  if (category === 'direct-talmud') return t.directParallelIn[corpus];
+  const sides = new Set(entries.map(targetTalmud));
+  const corpus: Talmud = sides.size === 1 && sides.has('bavli') ? 'bavli' : 'yerushalmi';
+  if (category === 'direct-talmud') return sides.size > 1 ? t.directParallelInBoth : t.directParallelIn[corpus];
   if (category === 'shared-mishnah') return t.sameMishnahIn[corpus];
   return t.categoryLabel[category];
 }
+
+/** Group label of one parallel, naming the target's Talmud for direct-talmud ("Bavli parallel", D-027). */
+export function parallelLabel(entry: ParallelEntry, lang: UiLang): string {
+  const t = MESSAGES[lang];
+  return entry.category === 'direct-talmud' ? t.talmudParallel[targetTalmud(entry)] : t.categoryLabel[entry.category];
+}
+
+/** The curated source to credit, or null for entries from Sefaria's link graph. */
+export const curatedProvenance = (entry: ParallelEntry): CuratedProvenance | null =>
+  entry.provenance && entry.provenance !== 'sefaria' ? entry.provenance : null;

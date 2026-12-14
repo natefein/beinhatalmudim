@@ -15,7 +15,7 @@ import { CATEGORY_ORDER, type ParallelCategory, type ParallelEntry } from '../co
 import { CategoryBadge } from './CategoryBadge';
 import { ParallelCard, PassageView } from './ParallelCard';
 import { glyphFor } from '../app/categories';
-import { citationLabel, langOf, talmudRefLabel, useI18n } from '../app/i18n';
+import { citationLabel, curatedProvenance, langOf, parallelLabel, talmudRefLabel, useI18n } from '../app/i18n';
 
 interface CompanionPaneProps {
   loc: ReaderLocation;
@@ -59,9 +59,39 @@ export function useSelectedEntry(loc: ReaderLocation) {
   );
 }
 
-function Frame({ variant, accent, title, subtitle, onClose, scrollRef, actions, notice, children }: {
+/**
+ * Dibbur hamatchil and note of a curated parallel (D-027): quiet lines at the top of the scrolling body,
+ * so the sticky title bar and the Diff toggle keep their height.
+ */
+function CuratedNote({ entry }: { entry: ParallelEntry }) {
+  const { t, dir } = useI18n();
+  if (!curatedProvenance(entry) || (!entry.sourceAnchor && !entry.note)) return null;
+  return (
+    <div data-curated-note dir={dir} className="mx-3 mb-4 space-y-1 border-s-2 border-rule ps-3 text-sm text-ink-soft">
+      {entry.sourceAnchor && (
+        <p>
+          <span className="text-muted">{t.dibburHamatchil}</span>{' '}
+          <bdi dir="rtl" lang="he" className="font-hebrew text-base text-ink">
+            {entry.sourceAnchor}
+          </bdi>
+        </p>
+      )}
+      {entry.note && (
+        <p>
+          <bdi dir="ltr" lang="en">
+            {entry.note}
+          </bdi>
+        </p>
+      )}
+    </div>
+  );
+}
+
+function Frame({ variant, accent, title, subtitle, credit, onClose, scrollRef, actions, notice, children }: {
   variant: 'split' | 'drawer';
   actions?: ReactNode;
+  /** Quiet "via …" source credit after the subtitle; it never truncates away (D-027). */
+  credit?: ReactNode;
   /** Quiet status line pinned in the title bar, under the subtitle (never scrolls away). */
   notice?: ReactNode;
   accent: string;
@@ -135,8 +165,10 @@ function Frame({ variant, accent, title, subtitle, onClose, scrollRef, actions, 
           <h2 ref={headingRef} tabIndex={-1} dir={dir} className="truncate text-sm font-semibold text-ink outline-none">
             {title}
           </h2>
-          <p dir={dir} className="truncate text-xs text-muted">
-            {subtitle}
+          {/* The credit wraps onto its own line only when the pane is too narrow for both (phone drawer). */}
+          <p dir={dir} className="flex min-w-0 flex-wrap items-baseline gap-x-1.5 text-xs text-muted">
+            <span className="min-w-0 max-w-full truncate">{subtitle}</span>
+            {credit}
           </p>
           {notice}
         </div>
@@ -236,7 +268,15 @@ export function CompanionPane(props: CompanionPaneProps) {
             t.loading
           )
         }
-        subtitle={entry ? t.fromSource(t.categoryLabel[entry.category], source) : ''}
+        subtitle={entry ? t.fromSource(parallelLabel(entry, lang), source) : ''}
+        credit={
+          entry &&
+          curatedProvenance(entry) && (
+            <span data-provenance={curatedProvenance(entry)} className={`shrink-0 whitespace-nowrap ${lang === 'he' ? '' : 'italic'}`}>
+              · {t.viaSource[curatedProvenance(entry)!]}
+            </span>
+          )
+        }
       >
         {total > 1 && (
           <button type="button" onClick={onShowList} dir={dir} className="mb-3 mx-3 block text-sm text-ink-soft underline decoration-rule underline-offset-4 hover:text-ink">
@@ -244,6 +284,7 @@ export function CompanionPane(props: CompanionPaneProps) {
           </button>
         )}
         {selected.data === null && !selected.loading && <p dir={dir} className="px-3 text-sm text-muted">{t.parallelUnavailable}</p>}
+        {entry && <CuratedNote entry={entry} />}
         {resolved.data && <PassageView resolved={resolved.data} mode={mode} onPivot={onPivot} marks={diffOn && diff && !diff.lowOverlap ? diff.companion : null} />}
         {resolved.loading && <p dir={dir} className="px-3 text-sm text-muted">{t.loading}</p>}
       </Frame>

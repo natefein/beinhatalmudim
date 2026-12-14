@@ -160,6 +160,11 @@ function AboutEn({ t, counts: c }: { t: Messages; counts: Counts }) {
           and Midrash parallels.
         </li>
         <li>
+          Curated parallels alongside Sefaria’s links: <em>Mesoret HaShas</em> parallel sugyot elsewhere in the Bavli (strict multi-line matches
+          only), shown as Direct Talmud parallels with a ב badge, and the first <em>Yefeh Einayim</em> batch (<em>Berakhot</em> 2a–5b), with
+          its <em>dibbur hamatchil</em>. Each is quietly credited in the companion pane.
+        </li>
+        <li>
           Hebrew/Aramaic set right-to-left above the English translation, a Hebrew-only toggle that keeps your place, and quiet end-of-chapter{' '}
           <em>hadran</em> dividers.
         </li>
@@ -196,7 +201,7 @@ function AboutEn({ t, counts: c }: { t: Messages; counts: Counts }) {
 
       <Section title={t.aboutLeft}>
         <li>
-          Phase 2: extract and resolve <em>Yefeh Einayim</em> on <em>Berakhot</em> into its own dedicated layer of parallels.
+          Phase 2: continue the <em>Yefeh Einayim</em> on <em>Berakhot</em> past 2a–5b, one reviewed batch at a time.
         </li>
         <li>Optionally review and add the higher-confidence two-hop links (a Bavli and a Yerushalmi line sharing the same Tosefta or Midrash).</li>
         <li>Publish as a static website so it works on phones and can be shared.</li>
@@ -225,6 +230,11 @@ function AboutHe({ t, counts: c }: { t: Messages; counts: Counts }) {
         <li>
           פס שוליים בסגנון <strong>מסורת הש״ס</strong>, עם סוגריים אנכיים שמסמנים את היקף כל מקבילה, וכפתורי סינון למשנה משותפת, למקבילות
           תלמודיות ישירות, לתוספתא ולמדרש.
+        </li>
+        <li>
+          מקבילות מובחרות לצד הקישורים של ספריא: סוגיות מקבילות בשאר הבבלי לפי <strong>מסורת הש״ס</strong> (רק התאמות מדויקות של כמה
+          שורות), המוצגות כמקבילות תלמודיות עם הסמל ב, והמנה הראשונה מתוך ״יפה עיניים״ (ברכות ב׳ ע״א–ה׳ ע״ב) עם הדיבור המתחיל. לכל אחת
+          מצוין המקור בשקט בחלון המקבילה.
         </li>
         <li>
           הטקסט העברי והארמי מימין לשמאל מעל התרגום האנגלי, מצב ״עברית בלבד״ ששומר על מקום הקריאה, וקווי ״הדרן״ שקטים בסוף כל פרק.
@@ -259,7 +269,7 @@ function AboutHe({ t, counts: c }: { t: Messages; counts: Counts }) {
       </Section>
 
       <Section title={t.aboutLeft} hebrew>
-        <li>שלב ב׳: חילוץ פירוש ״יפה עיניים״ על מסכת ברכות ופענוח ההפניות שבו לשכבת מקבילות נפרדת משלו.</li>
+        <li>שלב ב׳: המשך ״יפה עיניים״ על מסכת ברכות מעבר לב׳ ע״א–ה׳ ע״ב, מנה אחר מנה, כל אחת אחרי בדיקה.</li>
         <li>
           בדיקה, ואם נרצה גם הוספה, של הקישורים העקיפים ברמת הביטחון הגבוהה (שורה בבבלי ושורה בירושלמי שמצביעות על אותה תוספתא או אותו
           מדרש).
