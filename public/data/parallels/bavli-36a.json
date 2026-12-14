@@ -96,6 +96,38 @@
     "snippetId": "Tosefta Terumot 9:11"
   },
   {
+    "id": "p-b-36a.13_14--b-38b.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "36a",
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Berakhot 36a:13-14"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "38b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Berakhot 38b:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.38b.4",
+    "reverseId": "p-b-38b.4--b-36a.13_14",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-b-36a.15--y-6.1.26",
     "sourceRef": {
       "corpus": "bavli",
@@ -157,6 +189,39 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Kilayim.3.14",
     "reverseId": null,
     "snippetId": "Tosefta Kilayim 3:14"
+  },
+  {
+    "id": "p-b-36a.24--kiddushin-38b.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "36a",
+      "startSegment": 24,
+      "endSegment": 24,
+      "canonicalRef": "Berakhot 36a:24"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Kiddushin",
+      "sectionId": "Kiddushin 38b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Kiddushin 38b:9",
+      "heRef": "קידושין ל״ח ב:ט׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.38b.9",
+    "reverseId": null,
+    "snippetId": "Kiddushin 38b:9",
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-b-36a.24--tosefta-orlah-1.8",

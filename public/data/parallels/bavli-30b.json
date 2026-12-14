@@ -124,6 +124,38 @@
     "snippetId": null
   },
   {
+    "id": "p-b-30b.2--b-15b.13_14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "30b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Berakhot 30b:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "15b",
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Berakhot 15b:13-14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.15b.13-14",
+    "reverseId": "p-b-15b.13_14--b-30b.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-b-30b.14--y-5.1.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -218,5 +250,38 @@
     "sefariaUrl": "https://www.sefaria.org/Shemot_Rabbah.9.3",
     "reverseId": null,
     "snippetId": "Shemot Rabbah 9:3"
+  },
+  {
+    "id": "p-b-30b.19_20--yoma-4b.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "30b",
+      "startSegment": 19,
+      "endSegment": 20,
+      "canonicalRef": "Berakhot 30b:19-20"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Yoma",
+      "sectionId": "Yoma 4b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Yoma 4b:2",
+      "heRef": "יומא ד׳ ב:ב׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.4b.2",
+    "reverseId": null,
+    "snippetId": "Yoma 4b:2",
+    "provenance": "mesorat-hashas"
   }
 ]

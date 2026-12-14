@@ -219,6 +219,38 @@
     "snippetId": "Midrash Tanchuma, Vayetzei 8:3"
   },
   {
+    "id": "p-b-60a.16--b-63a.8_9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "60a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Berakhot 60a:16"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "63a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Berakhot 63a:8-9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.63a.8-9",
+    "reverseId": "p-b-63a.8_9--b-60a.16",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-b-60a.16--y-9.3.9",
     "sourceRef": {
       "corpus": "bavli",
@@ -376,5 +408,70 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.6.22",
     "reverseId": null,
     "snippetId": "Tosefta Berakhot 6:22"
+  },
+  {
+    "id": "p-b-60a.24_25--b-19a.20_21",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "60a",
+      "startSegment": 24,
+      "endSegment": 25,
+      "canonicalRef": "Berakhot 60a:24-25"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "19a",
+      "startSegment": 20,
+      "endSegment": 21,
+      "canonicalRef": "Berakhot 19a:20-21"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.19a.20-21",
+    "reverseId": "p-b-19a.20_21--b-60a.24_25",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-60a.24_25--ketubot-8b.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "60a",
+      "startSegment": 24,
+      "endSegment": 25,
+      "canonicalRef": "Berakhot 60a:24-25"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Ketubot",
+      "sectionId": "Ketubot 8b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Ketubot 8b:9",
+      "heRef": "כתובות ח׳ ב:ט׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.8b.9",
+    "reverseId": null,
+    "snippetId": "Ketubot 8b:9",
+    "provenance": "mesorat-hashas"
   }
 ]

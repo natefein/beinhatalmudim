@@ -37,8 +37,9 @@ beforeAll(() => {
 afterAll(() => vi.unstubAllGlobals());
 
 const allSections = (): Section[] => [...result.sections.bavli, ...result.sections.yerushalmi];
+/** Bavli <-> Yerushalmi entries. Mesoret HaShas (Bavli <-> Bavli, D-026) has its own boundary tests in phase2.test.ts. */
 const talmudEntries = (): ParallelEntry[] =>
-  result.entries.filter((e) => e.category === 'direct-talmud' || e.category === 'shared-mishnah');
+  result.entries.filter((e) => (e.category === 'direct-talmud' || e.category === 'shared-mishnah') && e.provenance !== 'mesorat-hashas');
 
 // ---------------------------------------------------------------- text cleaning (D-012)
 
@@ -195,7 +196,7 @@ describe('per-section texts', () => {
     }
   });
 
-  it('leaks no footnote text from the raw Yerushalmi or Midrash English into any output', () => {
+  it('leaks no footnote text from any raw English source (Yerushalmi, Midrash, other tractates) into any output', () => {
     // Collect the opening words of every footnote body in the raw snapshot …
     // Independent of cleanText: remove footnote bodies with a simple <i>-depth scan.
     const withoutFootnotes = (t: string): string => {
@@ -229,9 +230,13 @@ describe('per-section texts', () => {
         if (words.length >= 30) notes.add(words.slice(0, 30));
       }
     };
-    for (const kind of ['yerushalmi', 'midrash'] as const) {
-      for (const f of raw.list(`texts/${kind}`)) {
-        for (const v of raw.json<{ versions: { language: string; text: unknown }[] }>(`texts/${kind}/${f}`).versions) {
+    // Every English source the output draws on: the snapshot, plus the Phase 2 caches (D-026) — Midrash sections
+    // fetched for Yefeh Einayim and the William Davidson English of other tractates. Their body text belongs in
+    // the "main text" pool (e.g. Niddah 66a's body uses the same words as a Vayikra Rabbah footnote).
+    for (const dir of ['texts/yerushalmi', 'texts/midrash', 'ye-cache/texts', 'mh-cache']) {
+      for (const f of raw.list(dir)) {
+        if (f.endsWith('.error.json')) continue;
+        for (const v of raw.json<{ versions: { language: string; text: unknown }[] }>(`${dir}/${f}`).versions) {
           if (v.language === 'en') collect(v.text);
         }
       }
@@ -439,7 +444,8 @@ describe('Tosefta and Midrash companions', () => {
   });
 
   it('truncates long whole-section targets to 3 lines and flags them (D-016)', () => {
-    const long = result.snippets.filter((s) => s.totalSegments > 5);
+    // Other-tractate Bavli spans (D-026) are a few lines by construction and always shown whole.
+    const long = result.snippets.filter((s) => s.totalSegments > 5 && s.corpus !== 'bavli-other');
     expect(long.length).toBeGreaterThan(0);
     for (const s of long) {
       expect(s.truncated).toBe(true);
@@ -474,9 +480,11 @@ describe('manifest and reproducibility', () => {
   it('lists only editions actually used by kept snippets for the footer (D-018)', () => {
     const manifest = result.files.get(MANIFEST_FILE) as DataManifest;
     const used = manifest.usedCompanionEditions;
-    expect(Object.keys(used).sort()).toEqual([...new Set(result.snippets.map((s) => s.collection))].sort());
-    for (const blocked of ['Otzar Midrashim', 'Ein Yaakov', 'Midrash Lekach Tov']) expect(used[blocked]).toBeUndefined();
-    for (const s of result.snippets) {
+    // Other Bavli tractates use the William Davidson editions the footer already credits for Berakhot (D-026).
+    const companions = result.snippets.filter((s) => s.corpus !== 'bavli-other');
+    expect(Object.keys(used).sort()).toEqual([...new Set(companions.map((s) => s.collection))].sort());
+    for (const blocked of ['Otzar Midrashim', 'Ein Yaakov', 'Midrash Lekach Tov', 'Shabbat', 'Pesachim']) expect(used[blocked]).toBeUndefined();
+    for (const s of companions) {
       if (s.editions.he) expect(used[s.collection]!.hebrewEditions.map((e) => e.versionTitle)).toContain(s.editions.he.versionTitle);
       if (s.editions.en) expect(used[s.collection]!.englishEditions.map((e) => e.versionTitle)).toContain(s.editions.en.versionTitle);
     }

@@ -93,6 +93,72 @@
     "snippetId": null
   },
   {
+    "id": "p-b-25b.8--kiddushin-54a.2_5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "25b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Berakhot 25b:8"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Kiddushin",
+      "sectionId": "Kiddushin 54a",
+      "startSegment": 2,
+      "endSegment": 5,
+      "canonicalRef": "Kiddushin 54a:2-5",
+      "heRef": "קידושין נ״ד א:ב׳-ה׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "reference"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.54a.2-5",
+    "reverseId": null,
+    "snippetId": "Kiddushin 54a:2-5",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-25b.11--shabbat-150a.8_9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "25b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Berakhot 25b:11"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Shabbat",
+      "sectionId": "Shabbat 150a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 150a:8-9",
+      "heRef": "שבת ק״נ א:ח׳-ט׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.150a.8-9",
+    "reverseId": null,
+    "snippetId": "Shabbat 150a:8-9",
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-b-25b.16--y-3.5.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -154,5 +220,38 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.2.18",
     "reverseId": null,
     "snippetId": "Tosefta Berakhot 2:18"
+  },
+  {
+    "id": "p-b-25b.21_22--pesachim-47b.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "25b",
+      "startSegment": 21,
+      "endSegment": 22,
+      "canonicalRef": "Berakhot 25b:21-22"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Pesachim",
+      "sectionId": "Pesachim 47b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Pesachim 47b:11",
+      "heRef": "פסחים מ״ז ב:י״א"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.47b.11",
+    "reverseId": null,
+    "snippetId": "Pesachim 47b:11",
+    "provenance": "mesorat-hashas"
   }
 ]

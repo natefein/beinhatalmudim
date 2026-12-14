@@ -42,7 +42,7 @@ A distraction-free, bilingual web application (inspired by the Yefeh Einayim and
 
 - AI-generated summaries, custom AI translations, or semantic search (Phase 2).
 
-- Manual Yefeh Einayim digitization (Phase 2; architecture leaves a dedicated labeled slot and range/dibbur-hamatchil anchor support for it).
+- Manual Yefeh Einayim digitization (Phase 2). Curated sources such as the Yefeh Einayim and Mesoret HaShas are recorded as *provenance* (how a link was found) within the four existing categories, not as separate categories or filter pills, with range and dibbur-hamatchil anchor support (D-026).
 
 ## 3. Core User Flows
 

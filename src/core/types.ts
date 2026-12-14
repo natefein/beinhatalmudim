@@ -2,19 +2,24 @@
 // Every file in public/data/ conforms to one of these shapes.
 
 export type Talmud = 'bavli' | 'yerushalmi';
-export type CompanionCorpus = 'tosefta' | 'midrash';
+/** 'bavli-other': a passage in another Bavli tractate, shown as a companion snippet (Mesoret HaShas, D-026). */
+export type CompanionCorpus = 'tosefta' | 'midrash' | 'bavli-other';
 export type Corpus = Talmud | CompanionCorpus;
 
 export type ParallelCategory =
   | 'shared-mishnah'
   | 'direct-talmud'
   | 'tosefta'
-  | 'midrash'
-  | 'yefeh-einayim';
+  | 'midrash';
+
+/**
+ * How a parallel was found (D-026) — tracked separately from its category, so curated sources slot into
+ * the four existing groups instead of adding new ones. Omitted on an entry = 'sefaria' (Sefaria's link graph).
+ */
+export type Provenance = 'sefaria' | 'mesorat-hashas' | 'yefeh-einayim';
 
 /** Display order of the companion-pane groups (D-003). */
 export const CATEGORY_ORDER: readonly ParallelCategory[] = [
-  'yefeh-einayim',
   'direct-talmud',
   'shared-mishnah',
   'tosefta',
@@ -26,7 +31,6 @@ export const CATEGORY_ORDER: readonly ParallelCategory[] = [
  * the merged card is placed in the highest-priority group (ARCHITECTURE §3C).
  */
 export const MERGE_PRIORITY: readonly ParallelCategory[] = [
-  'yefeh-einayim',
   'direct-talmud',
   'shared-mishnah',
 ];
@@ -95,12 +99,14 @@ export interface ParallelEntry {
   linkTypes: string[];
   /** e.g. "Mishnah Berakhot 1:1" for shared-Mishnah pairs. */
   note: string | null;
-  /** Phase 2: Yefeh Einayim dibbur hamatchil. */
+  /** Yefeh Einayim dibbur hamatchil, on the entry anchored in the Bavli line it quotes (D-026). */
   sourceAnchor: string | null;
+  /** How the link was found (D-026). Omitted = 'sefaria'; set only for curated sources. */
+  provenance?: Provenance;
   sefariaUrl: string;
-  /** Talmud targets only: id of the entry pointing back from the target (pivot flow). */
+  /** Berakhot Talmud targets only: id of the entry pointing back from the target (pivot flow). */
   reverseId: string | null;
-  /** Tosefta & Midrash targets only: key for TextRepository.getSnippet(). */
+  /** Companion targets only (Tosefta, Midrash, other Bavli tractates): key for TextRepository.getSnippet(). */
   snippetId: string | null;
 }
 

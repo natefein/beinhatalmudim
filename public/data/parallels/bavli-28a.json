@@ -62,6 +62,39 @@
     "snippetId": null
   },
   {
+    "id": "p-b-28a.5_6--sotah-9a.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "28a",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Berakhot 28a:5-6"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sotah",
+      "sectionId": "Sotah 9a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Sotah 9a:9",
+      "heRef": "סוטה ט׳ א:ט׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.9a.9",
+    "reverseId": null,
+    "snippetId": "Sotah 9a:9",
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-b-28a.5_6--tosefta-yadayim-2.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -156,5 +189,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah.7.6",
     "reverseId": null,
     "snippetId": "Tosefta Sotah 7:6"
+  },
+  {
+    "id": "p-b-28a.14_15--b-27a.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "28a",
+      "startSegment": 14,
+      "endSegment": 15,
+      "canonicalRef": "Berakhot 28a:14-15"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "27a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Berakhot 27a:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.27a.2",
+    "reverseId": "p-b-27a.2--b-28a.14_15",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

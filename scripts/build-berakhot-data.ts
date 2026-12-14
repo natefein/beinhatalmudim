@@ -27,10 +27,12 @@ import { type RawTextResponse, RawStore, pickVersion } from './rawStore';
 import { type TalmudCorpus, amudSortKey, segmentRefs, yerushalmiHebrewTitle } from './refs';
 import { IGNORED_ENGLISH_VERSIONS, SNIPPET_MAX_SEGMENTS, SNIPPET_TRUNCATE_TO } from './strategies/companionCommon';
 import { DirectTalmudStrategy } from './strategies/directTalmudStrategy';
+import { MesoratHashasStrategy } from './strategies/mesoratHashasStrategy';
 import { MIDRASH_BLOCKLIST, MidrashStrategy } from './strategies/midrashStrategy';
 import { SharedMishnahStrategy } from './strategies/sharedMishnahStrategy';
 import type { BuildContext, BuildNotes, BuildStrategy } from './strategies/strategy.interface';
 import { ToseftaStrategy } from './strategies/toseftaStrategy';
+import { YefehEinayimStrategy } from './strategies/yefehEinayimStrategy';
 
 /** Pinned primary editions (D-010). */
 export const PINNED_EDITIONS: DataManifest['editions'] = {
@@ -49,6 +51,8 @@ export const STRATEGIES: BuildStrategy[] = [
   new DirectTalmudStrategy(),
   new ToseftaStrategy(),
   new MidrashStrategy(),
+  new MesoratHashasStrategy(),
+  new YefehEinayimStrategy(),
 ];
 
 export class BuildError extends Error {}
@@ -232,6 +236,14 @@ function mergeEntries(entries: ParallelEntry[], notes: Notes): ParallelEntry[] {
       prev.note = [...new Set([...(prev.note ? prev.note.split('; ') : []), e.note])].join('; ');
     }
     prev.reverseId ??= e.reverseId;
+    prev.sourceAnchor ??= e.sourceAnchor;
+    // Provenance (D-026): a pair already in Sefaria's link graph stays 'sefaria' (field omitted), so a
+    // curated source citing it never hides it behind the temporary gate; its anchor and note are still kept.
+    if ((prev.provenance ?? 'sefaria') !== (e.provenance ?? 'sefaria')) {
+      notes.count('entries.mergedAcrossProvenance');
+      notes.flag(`Curated and Sefaria sources found the same pair: ${key} (${prev.provenance ?? 'sefaria'} + ${e.provenance ?? 'sefaria'})`);
+      if (!prev.provenance || !e.provenance) delete prev.provenance;
+    }
   }
   return [...merged.values()];
 }
@@ -358,6 +370,12 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     notes.count(`entries.${cat}`, list.length);
     notes.count(`uniqueTargets.${cat}`, new Set(list.map((e) => e.targetRef.canonicalRef)).size);
   }
+  for (const p of ['mesorat-hashas', 'yefeh-einayim'] as const) {
+    for (const cat of CATEGORY_ORDER) {
+      const n = entries.filter((e) => e.provenance === p && e.category === cat).length;
+      if (n) notes.count(`provenance.${p}.${cat}`, n);
+    }
+  }
   notes.count('entries.total', entries.length);
   notes.count('snippets.total', snippets.length);
 
@@ -387,8 +405,9 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     companionEditions[name] = { kind: e.kind, hebrewEditions: pick(e.hebrewEditions), englishEditions: pick(e.englishEditions) };
   }
   // Editions actually used by kept snippets (footer attribution; blocklisted works never appear).
+  // Other Bavli tractates use the William Davidson editions already credited for Berakhot (D-026).
   const usedCompanionEditions: DataManifest['usedCompanionEditions'] = {};
-  for (const s of [...snippets].sort((a, b) => a.collection.localeCompare(b.collection, 'en'))) {
+  for (const s of [...snippets].filter((x) => x.corpus !== 'bavli-other').sort((a, b) => a.collection.localeCompare(b.collection, 'en'))) {
     const info = (usedCompanionEditions[s.collection] ??= { kind: s.corpus, hebrewEditions: [], englishEditions: [] });
     const add = (list: Edition[], e: Edition | null) => {
       if (e && !list.some((x) => x.versionTitle === e.versionTitle)) list.push({ ...e });
@@ -459,6 +478,10 @@ function printSummary(r: BuildResult, outDir: string): void {
     ['Midrash links in / kept / blocklisted', `${n('midrash.linksIn')} / ${n('midrash.linksKept')} / ${n('midrash.droppedBlocklist')}`],
     ['Margin entries: shared-mishnah / direct / tosefta / midrash', `${n('entries.shared-mishnah')} / ${n('entries.direct-talmud')} / ${n('entries.tosefta')} / ${n('entries.midrash')}`],
     ['Snippets (tosefta / midrash)', `${n('tosefta.snippets')} / ${n('midrash.snippets')}`],
+    ['Mesoret HaShas: Option 1 clusters / within pairs / cross entries', `${n('mesorat.option1Clusters')} / ${n('mesorat.withinPairs')} / ${n('mesorat.crossEntries')}`],
+    ['Mesoret HaShas snippets / without English', `${n('mesorat.snippets')} / ${n('mesorat.snippetsWithoutEnglish')}`],
+    ['Yefeh Einayim approved / midrash entries / Yerushalmi pairs', `${n('yefehEinayim.approvedIn')} / ${n('yefehEinayim.midrashEntries')} / ${n('yefehEinayim.talmudPairs')}`],
+    ['Curated entries (hidden in UI): Mesoret HaShas direct-talmud / Yefeh Einayim direct-talmud + midrash', `${n('provenance.mesorat-hashas.direct-talmud')} / ${n('provenance.yefeh-einayim.direct-talmud')} + ${n('provenance.yefeh-einayim.midrash')}`],
     ['Files written', String(r.files.size)],
   ];
   const w = Math.max(...rows.map(([k]) => k.length));

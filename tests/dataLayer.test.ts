@@ -164,12 +164,15 @@ describe('ParallelService — pivot', () => {
   });
 
   it('every Talmud entry in the build has a reverse entry the service can load', async () => {
+    // Ungated, so curated Berakhot pairs (D-026) are checked too; other-tractate snippets have no reverse.
+    const ungated = new ParallelService(repo, { hiddenProvenance: [] });
     let checked = 0;
     for (const t of ['bavli', 'yerushalmi'] as const) {
       for (const s of manifest.sections[t]) {
         for (const e of await repo.getParallelsForSection(t, s.sectionId)) {
           if (e.category !== 'direct-talmud' && e.category !== 'shared-mishnah') continue;
-          expect(await service.getReverse(e), e.id).not.toBeNull();
+          if (e.targetRef.corpus === 'bavli-other') continue;
+          expect(await ungated.getReverse(e), e.id).not.toBeNull();
           checked++;
         }
       }
@@ -200,7 +203,10 @@ describe('refRange helpers', () => {
   });
 
   it('serves every built file through the in-memory loader (sanity)', () => {
-    expect(builtFiles().size).toBe(1021);
+    // 1021 before Phase 2, + 154 Mesoret HaShas snippets + 10 new Yefeh Einayim Midrash snippets (D-026;
+    // the 11th, Midrash Tehillim 4:11, was already a Midrash snippet).
+    // Needs the texts from scripts/fetch-phase2-texts.ts in raw/.
+    expect(builtFiles().size).toBe(1185);
   });
 });
 

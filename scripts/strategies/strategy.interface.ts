@@ -2,7 +2,7 @@
 // the raw snapshot and emits ParallelEntry records (+ snippets for Tosefta/Midrash). The build script
 // merges, validates, and writes them. Phase 2's YefehEinayimStrategy plugs in here unchanged.
 
-import type { ExternalSnippet, ParallelCategory, ParallelEntry } from '../../src/core/types';
+import type { ExternalSnippet, ParallelEntry } from '../../src/core/types';
 import type { RawSnapshotManifest, RawStore } from '../rawStore';
 import type { TalmudCorpus } from '../refs';
 
@@ -31,7 +31,8 @@ export interface StrategyOutput {
 }
 
 export interface BuildStrategy {
-  readonly id: ParallelCategory;
+  /** Strategy name for logs. Not a category: Phase 2 strategies emit into the four categories (D-026). */
+  readonly id: string;
   run(ctx: BuildContext): StrategyOutput;
 }
 

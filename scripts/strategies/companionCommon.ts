@@ -79,12 +79,23 @@ function flatten(he: unknown, en: unknown, ref: string): RawLine[] {
 
 const lastNumber = (ref: string) => Number(ref.match(/(\d+)$/)?.[1] ?? 0);
 
+export interface ResolverOptions {
+  /** Shorten long targets to SNIPPET_TRUNCATE_TO lines (D-016). Default true. */
+  truncate?: boolean;
+  /** Pinned editions by versionTitle, for corpora the snapshot manifest does not list (other Bavli tractates). */
+  editions?: readonly Edition[];
+  /** Only these version titles may be shown (other Bavli tractates: the William Davidson pair). */
+  heTitle?: string;
+  enTitle?: string;
+}
+
 export class CompanionResolver {
   private readonly cache = new Map<string, Resolved>();
 
   constructor(
     private readonly ctx: BuildContext,
     private readonly kind: CompanionCorpus,
+    private readonly opts: ResolverOptions = {},
   ) {}
 
   resolve(ref: string, collection: string): Resolved {
@@ -96,6 +107,8 @@ export class CompanionResolver {
 
   private edition(collection: string, lang: 'hebrewEditions' | 'englishEditions', title: string | null): Edition | null {
     if (!title) return null;
+    const pinned = this.opts.editions?.find((e) => e.versionTitle === title);
+    if (pinned) return { ...pinned };
     const license = this.ctx.companionEditions[collection]?.[lang]?.find((e) => e.versionTitle === title)?.license;
     return { versionTitle: title, license: license || 'unknown' };
   }
@@ -107,15 +120,16 @@ export class CompanionResolver {
     const end = rm[2] ?? null;
 
     // Same section-finding rule check-berakhot.mjs used when saving the snapshot.
-    const segMatch = start.match(/^(.*\d):(\d+)$/);
+    // A Bavli amud ("Shabbat 30b:5") ends in a letter; Tosefta/Midrash sections end in a digit.
+    const segMatch = start.match(/^(.*\d[ab]?):(\d+)$/);
     const candidates = segMatch ? [segMatch[1]!, start] : [start];
     let resp: RawTextResponse | null = null;
     for (const c of candidates) if ((resp = this.ctx.raw.textByRef(this.kind, c))) break;
     if (!resp) return { ok: false, reason: 'missing-section' };
 
-    const heV = pickVersion(resp, 'he');
+    const heV = pickVersion(resp, 'he', { title: this.opts.heTitle });
     const enAny = pickVersion(resp, 'en');
-    const enV = pickVersion(resp, 'en', { ignore: IGNORED_ENGLISH_VERSIONS });
+    const enV = pickVersion(resp, 'en', { title: this.opts.enTitle, ignore: IGNORED_ENGLISH_VERSIONS });
     if (enAny && !enV) this.ctx.notes.count(`${this.kind}.ignoredEnglishVersions`);
     const heText = heV?.text;
     const enText = enV?.text;
@@ -166,7 +180,7 @@ export class CompanionResolver {
     const nextSeg = next ? toSeg(next) : null;
 
     const totalSegments = segments.length;
-    const truncated = totalSegments > SNIPPET_MAX_SEGMENTS;
+    const truncated = this.opts.truncate !== false && totalSegments > SNIPPET_MAX_SEGMENTS;
     if (truncated) segments = segments.slice(0, SNIPPET_TRUNCATE_TO);
 
     const snippetId = whole ? resp.ref : n === e ? `${resp.ref}:${n}` : `${resp.ref}:${n}-${e}`;
@@ -202,7 +216,7 @@ export class CompanionResolver {
 /** Turns filtered companion links into entries + snippets. */
 export function buildCompanionOutput(
   ctx: BuildContext,
-  kind: CompanionCorpus,
+  kind: 'tosefta' | 'midrash',
   links: CompanionLink[],
   out: StrategyOutput,
 ): void {

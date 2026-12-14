@@ -4,6 +4,14 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+import type { CompanionCorpus } from '../src/core/types';
+
+/** Phase 2 caches (D-026), written by scripts/fetch-phase2-texts.ts and read here exactly like the snapshot. */
+export const MH_CACHE_DIR = 'mh-cache';
+export const YE_TEXTS_DIR = 'ye-cache/texts';
+/** "Avodah Zarah", "5a" -> "Avodah_Zarah-5a" (Hebrew in <stem>.json, English in <stem>.en.json). */
+export const mhCacheStem = (tractate: string, amud: string): string => `${tractate.replace(/ /g, '_')}-${amud}`;
+
 /** A link object exactly as saved by check-berakhot.mjs (Sefaria /api/links). */
 export interface RawLink {
   anchorRef: string;
@@ -96,21 +104,37 @@ export class RawStore {
 
   /**
    * Finds a saved text response by the ref Sefaria echoed back (e.g. "Kohelet Rabbah 1:4").
-   * Used for Tosefta/Midrash, whose file names are lossy.
+   * Tosefta/Midrash file names are lossy, so they are indexed by that ref. Midrash sections fetched for
+   * Yefeh Einayim live in raw/ye-cache/texts/ (the Milestone 0 snapshot wins if both have one).
+   * 'bavli-other' amudim ("Shabbat 30b") come from raw/mh-cache/, Hebrew and English merged (D-026).
    */
-  textByRef(kind: 'tosefta' | 'midrash', ref: string): RawTextResponse | null {
+  textByRef(kind: CompanionCorpus, ref: string): RawTextResponse | null {
+    if (kind === 'bavli-other') return this.otherBavliAmud(ref);
     if (!this.refIndex) this.refIndex = new Map();
     let index = this.refIndex.get(kind);
     if (!index) {
       index = new Map();
-      for (const f of this.list(`texts/${kind}`)) {
-        const data = this.json<RawTextResponse>(`texts/${kind}/${f}`);
-        index.set(data.ref, `texts/${kind}/${f}`);
+      const dirs = kind === 'midrash' ? [`texts/${kind}`, YE_TEXTS_DIR] : [`texts/${kind}`];
+      for (const dir of dirs) {
+        for (const f of this.list(dir)) {
+          const data = this.json<RawTextResponse>(`${dir}/${f}`);
+          if (!index.has(data.ref)) index.set(data.ref, `${dir}/${f}`);
+        }
       }
       this.refIndex.set(kind, index);
     }
     const path = index.get(ref);
     return path ? this.json<RawTextResponse>(path) : null;
+  }
+
+  private otherBavliAmud(ref: string): RawTextResponse | null {
+    const m = ref.match(/^(.+) (\d+[ab])$/);
+    if (!m) return null;
+    const stem = `${MH_CACHE_DIR}/${mhCacheStem(m[1]!, m[2]!)}`;
+    if (!existsSync(join(this.rawDir, `${stem}.json`))) return null;
+    const he = this.json<RawTextResponse>(`${stem}.json`);
+    const en = existsSync(join(this.rawDir, `${stem}.en.json`)) ? this.json<RawTextResponse>(`${stem}.en.json`) : null;
+    return { ...he, versions: [...he.versions, ...(en?.versions ?? [])] };
   }
 }
 

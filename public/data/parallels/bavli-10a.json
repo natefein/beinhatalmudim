@@ -1,5 +1,38 @@
 [
   {
+    "id": "p-b-10a.3_4--chullin-59b.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "10a",
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Berakhot 10a:3-4"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Chullin",
+      "sectionId": "Chullin 59b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chullin 59b:10",
+      "heRef": "חולין נ״ט ב:י׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.59b.10",
+    "reverseId": null,
+    "snippetId": "Chullin 59b:10",
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-b-10a.12--bereshit-rabbah-75.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -190,6 +223,40 @@
     "sefariaUrl": "https://www.sefaria.org/Midrash_Tehillim.18.26",
     "reverseId": null,
     "snippetId": "Midrash Tehillim 18:26"
+  },
+  {
+    "id": "p-b-10a.22_24--megillah-14a.19_20",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "10a",
+      "startSegment": 22,
+      "endSegment": 24,
+      "canonicalRef": "Berakhot 10a:22-24"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Megillah",
+      "sectionId": "Megillah 14a",
+      "startSegment": 19,
+      "endSegment": 20,
+      "canonicalRef": "Megillah 14a:19-20",
+      "heRef": "מגילה י״ד א:י״ט-כ׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas",
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Megillah.14a.19-20",
+    "reverseId": null,
+    "snippetId": "Megillah 14a:19-20",
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-b-10a.23--kohelet-rabbah-8.3.1",

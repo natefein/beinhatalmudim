@@ -2,7 +2,7 @@
 // entries in both directions, splitting cross-section sources into per-section pieces and capping
 // targets to their first section (D-016), with reverse ids for the pivot flow.
 
-import type { ParallelCategory, ParallelEntry, RefRange } from '../../src/core/types';
+import type { ParallelCategory, ParallelEntry, Provenance, RefRange } from '../../src/core/types';
 import { parallelId, sefariaUrl } from '../refs';
 
 export interface TalmudAnchor {
@@ -16,7 +16,7 @@ export function pairEntries(
   category: ParallelCategory,
   bavli: TalmudAnchor,
   yerushalmi: TalmudAnchor,
-  opts: { linkTypes: string[]; note: string | null },
+  opts: { linkTypes: string[]; note: string | null; provenance?: Provenance },
 ): ParallelEntry[] {
   const make = (source: RefRange, target: RefRange, reverseSource: RefRange, reverseTarget: RefRange): ParallelEntry => ({
     id: parallelId(source, target),
@@ -30,6 +30,7 @@ export function pairEntries(
     sefariaUrl: sefariaUrl(target.canonicalRef),
     reverseId: parallelId(reverseSource, reverseTarget),
     snippetId: null,
+    ...(opts.provenance ? { provenance: opts.provenance } : {}),
   });
   return [
     ...bavli.pieces.map((p) => make(p, yerushalmi.cap, yerushalmi.cap, bavli.cap)),

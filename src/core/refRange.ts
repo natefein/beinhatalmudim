@@ -44,14 +44,16 @@ function withRange(corpus: Corpus, sectionId: string, start?: string, end?: stri
   return { corpus, sectionId, startSegment: s, endSegment: end === undefined ? s : Number(end) };
 }
 
+const isTalmudCorpus = (c: Corpus) => c === 'bavli' || c === 'yerushalmi';
+
 type Rangeish = Pick<RefRange, 'sectionId' | 'startSegment' | 'endSegment'> & { corpus: Corpus };
 
 /** True when both refs are in the same section and their line ranges intersect (a whole section overlaps everything in it). */
 export function rangesOverlap(a: Rangeish, b: Rangeish): boolean {
   const sameCorpus =
     a.corpus === b.corpus ||
-    // Tosefta/Midrash are matched by section ref alone (the corpus label is inferred from the title).
-    ((a.corpus === 'tosefta' || a.corpus === 'midrash') && (b.corpus === 'tosefta' || b.corpus === 'midrash'));
+    // Companion corpora are matched by section ref alone (the corpus label is inferred from the title).
+    (!isTalmudCorpus(a.corpus) && !isTalmudCorpus(b.corpus));
   if (!sameCorpus || a.sectionId !== b.sectionId) return false;
   if (a.startSegment === undefined || b.startSegment === undefined) return true;
   const aEnd = a.endSegment ?? a.startSegment;

@@ -22,7 +22,7 @@ Use this file to record finalized product choices, architectural trade-offs, and
 
 - **Date:** 2026-12-11 (Updated 2026-12-12)
 
-- **Decision:** MVP surfaces four distinct parallel categories: Shared Mishnah, Direct Talmud (Bavli <-> Yerushalmi), Tosefta, and Midrash, while reserving a dedicated labeled slot for Yefeh Einayim in Phase 2. Tosefta and Midrash open as companion passages (with 1 segment of context before/after + a "Continue on Sefaria" link) rather than full browsable books.
+- **Decision:** MVP surfaces four distinct parallel categories: Shared Mishnah, Direct Talmud (Bavli <-> Yerushalmi), Tosefta, and Midrash, while reserving a dedicated labeled slot for Yefeh Einayim in Phase 2 *(slot superseded by D-026: Yefeh Einayim and Mesoret HaShas are provenance within these four categories)*. Tosefta and Midrash open as companion passages (with 1 segment of context before/after + a "Continue on Sefaria" link) rather than full browsable books.
 
 - **Reason:** Makes the study experience immediately rich across the Chazal library even where Sefaria's direct Bavli-Yerushalmi links are sparse, without over-scoping into building full readers for dozens of Midrash collections.
 
@@ -285,3 +285,62 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - **Brand:** a little more breathing room (12px gaps, tighter title-to-subtitle leading, 20px left padding from 640px), and a hairline divider between the brand and the controls. The back chevron is optically aligned to the edge.
 - **Unchanged:** every control keeps its role, accessible name and `aria-pressed` state, so all 206 tests pass without edits. Breakpoints are the same as D-024: one row from 1400px, two rows from 1024 to 1399px, wrapping on tablets and phones, and no horizontal scrolling in either language.
 - **Reason:** The header should feel like one calm instrument panel above the Gemara, not a row of equally loud buttons.
+
+#### D-026: Phase 2 Data — Mesoret HaShas (Option 1) and the Approved Yefeh Einayim Batch, as Provenance
+
+- **Date:** 2026-12-14
+- **Supersedes:** the reserved Yefeh Einayim category slot in D-003 (and the "Yefeh Einayim > Direct Talmud" merge priority in ARCHITECTURE §3C).
+- **Decision:**
+  - **Sources are provenance, not categories.** The four categories stay exactly as they are: `shared-mishnah`, `direct-talmud`, `tosefta` and `midrash`. So the top bar keeps four filter pills, and D-025's breakpoints never change.
+    - `ParallelEntry` gains an optional `provenance?: 'sefaria' | 'mesorat-hashas' | 'yefeh-einayim'` field recording how a link was found. It is omitted on every Sefaria-graph entry (meaning `'sefaria'`), so all existing files are byte-identical to before.
+    - The existing `note` field (`string | null`) carries curated notes.
+    - A curated entry is filed under the category of what it points to.
+    - The `yefeh-einayim` category, its badge, glyph and labels are removed.
+  - **Mesoret HaShas → `direct-talmud`, provenance `mesorat-hashas`, Option 1 (strict):**
+    - **Source:** Sefaria's Bavli-to-Bavli Talmud links from Berakhot in the `raw/links/bavli/` snapshot, grouped by `scripts/lib/mesoratClusters.ts`. That is the same clustering the read-only audit uses (`scripts/audit-mesorat-hashas.ts`, whose report is unchanged).
+    - **Clustering rules:**
+      - Links from nearby Berakhot lines (gap ≤ 2) to nearby lines of one target amud (gap ≤ 3) form a cluster (single linkage).
+      - Within-Berakhot links are read once, from their earlier, non-broad end.
+    - **Option 1 keeps a cluster only if all three hold:**
+      - It spans ≥ 2 lines on either side.
+      - Every source line links to fewer than 5 Bavli tractates (fan-out < 5).
+      - It is not a broad cross-reference (a whole daf, or more than 2 amudim).
+    - **Counts:**
+      - 684 clusters, of which 185 pass Option 1.
+      - 12 of the 185 are dropped: one Berakhot line pointing at a *whole* amud elsewhere (e.g. `16a:1 → Shabbat 63b`). They counted as "multi-line" only because a whole-amud ref is a range. They have no lines to show and are counted as `mesorat.droppedWholeAmudClusters`.
+      - **173 ship (190 entries):**
+        - **17 within Berakhot** become pivotable pairs (both directions, `reverseId`): 34 entries.
+        - **156 cross-tractate clusters** become companion snippets, like Tosefta and Midrash (D-003). There are 154 distinct snippets because two clusters share a target.
+    - **Cross-tractate snippets:**
+      - Target corpus `bavli-other`; `collection` is the tractate name.
+      - The target lines are shown whole (never truncated; the longest is 6 lines), with one line of context on each side inside the same amud, plus "Continue on Sefaria".
+      - Text is the William Davidson Hebrew and English (CC-BY-NC, D-010), the same editions as Berakhot. They are therefore not listed again in `usedCompanionEditions`; the footer already credits them.
+    - **Boundary:** this extends CLAUDE.md §5's "both ends in Berakhot" rule for Talmud links only for provenance `mesorat-hashas` and only through the companion pattern, as the product owner asked. The source end is always Bavli Berakhot, and another tractate is never a reader page or a pivot target. The original both-ends test still covers every Bavli ↔ Yerushalmi entry; `tests/phase2.test.ts` covers the Mesoret HaShas boundary.
+  - **Yefeh Einayim → provenance `yefeh-einayim`:**
+    - **Source:** human-approved batch files `raw/berakhot-*.approved.json` (status must be `approved`; schema in `scripts/strategies/yefehEinayimStrategy.ts`). The first batch is 2a–5b: 13 entries.
+    - Every entry keeps its `sourceAnchor` (dibbur hamatchil) and `note`.
+    - **12 Midrash targets → `midrash`:** companion snippets via the normal Midrash resolver (target + one line of context, "Continue on Sefaria", Hebrew and English). This gives 11 snippets, one of which (Midrash Tehillim 4:11) is shared with an existing Midrash parallel.
+    - **The Yerushalmi target → `direct-talmud`** (`Berakhot 5b:14 → Jerusalem Talmud Berakhot 2:8:6-7`): a pivotable pair. The dibbur hamatchil sits only on the Bavli-anchored direction, because it quotes the Bavli line; the note is on both directions.
+    - The two rejected auto-resolve candidates are not in the file and never ship.
+  - **Merging:** identical source/target pairs still merge into one entry (ARCHITECTURE §3C). If a curated source finds a pair that Sefaria's graph already has, the merged entry stays `'sefaria'` (field omitted), so it is never hidden. Its anchor and note are kept, and the merge is counted (`entries.mergedAcrossProvenance`) and flagged. The 2a–5b batch has no such overlaps.
+  - **Texts not in the Milestone 0 snapshot:** `scripts/fetch-phase2-texts.ts` is the only Phase 2 step that uses the network.
+    - **What it fetches:**
+      - William Davidson English for the 141 other-tractate amudim, into `raw/mh-cache/<Tractate>-<amud>.en.json`. The Hebrew was already cached by the scorer; any missing Hebrew is fetched too.
+      - Hebrew and English (`version=primary&version=english`, like `check-berakhot.mjs`) for the 6 Midrash sections the snapshot lacks, into `raw/ye-cache/texts/`: Midrash Tanchuma, Beha'alotcha 10; Kohelet Rabbah 1:10 and 5:8; Midrash Tanchuma, Shemot 1; Midrash Tehillim 94; Shir HaShirim Rabbah 2:16.
+    - **How it fetches:** requests are ≥ 300 ms apart, with back-off retries on 429/5xx. Failures are cached as `.error.json` (`--refetch-errors` retries them), and `--offline` only reports what's missing. With a warm cache, a re-run makes zero network calls.
+    - **Footnotes:** text is saved exactly as Sefaria sends it. `cleanText` strips footnotes and markup at build time (D-012).
+    - **Reproducibility:** the build still reads only `raw/`. `raw/mh-cache/` and `raw/ye-cache/texts/` are part of the snapshot and should be committed with it.
+  - **Temporary gate:** `HIDDEN_PROVENANCE = ['mesorat-hashas', 'yefeh-einayim']` in `src/core/parallelService.ts` hides curated entries from every ParallelService method. That covers margin icons, companion groups, entry lookup and pivots, in Bavli and Yerushalmi alike. The reader therefore looks exactly as before until the UI step. Tests pass `{ hiddenProvenance: [] }` to see everything, and removing a name from the list switches that source on.
+  - **Tests:**
+    - `tests/phase2.test.ts` covers:
+      - Option 1 counts.
+      - Category and provenance of every new entry.
+      - Reverse pairs.
+      - Whole, untruncated other-tractate snippets with context, WD editions and full English.
+      - All 13 approved entries, with anchors and notes.
+      - The Yerushalmi pivot.
+      - Rejected candidates being absent.
+      - The gate, section by section.
+    - The data-layer reverse test now also checks curated Berakhot pairs.
+    - Built-file count 1021 → 1185 (+154 Mesoret HaShas, +10 new Yefeh Einayim snippets). Golden-set tests are unchanged.
+- **Reason:** where a link came from is a different question from what kind of text it points to. Keeping the four reader categories means curated sources enrich the existing groups (and can later get a small "found by" mark) without adding pills or reflowing the top bar.

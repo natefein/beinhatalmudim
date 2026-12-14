@@ -16,10 +16,9 @@ export const CATEGORY_META: Record<ParallelCategory, CategoryMeta> = {
   'direct-talmud': { shape: 'square', color: 'var(--color-talmud)', tint: 'var(--color-talmud-tint)' },
   tosefta: { shape: 'diamond', color: 'var(--color-tosefta)', tint: 'var(--color-tosefta-tint)' },
   midrash: { shape: 'hexagon', color: 'var(--color-midrash)', tint: 'var(--color-midrash-tint)' },
-  'yefeh-einayim': { shape: 'shield', color: 'var(--color-yefeh)', tint: 'var(--color-yefeh-tint)' },
 };
 
-/** Categories with filter pills in the top bar (Yefeh Einayim arrives in Phase 2). */
+/** Categories with filter pills in the top bar. Curated sources (Mesoret HaShas, Yefeh Einayim) are provenance within these, not pills of their own (D-026). */
 export const FILTERABLE: ParallelCategory[] = ['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash'];
 
 /** Badge letter: מ Mishnah, י/ב the other Talmud, ת Tosefta, מד Midrash. */
@@ -33,8 +32,6 @@ export function glyphFor(category: ParallelCategory, entries: ParallelEntry[] = 
       return 'ת';
     case 'midrash':
       return 'מד';
-    case 'yefeh-einayim':
-      return 'יע';
   }
 }
 

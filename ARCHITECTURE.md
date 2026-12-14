@@ -1,6 +1,6 @@
 # ARCHITECTURE.md - Bein haTalmudim: Bavli-Yerushalmi & Chazal Parallel Reader (MVP)
 
-Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name, and the `yefeh-einayim` category is reserved for the Phase 2 Yefeh Einayim layer.
+Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
 System architecture, build-time strategy pipeline, range-aware data schemas, and runtime boundaries for the Berakhot MVP.
 
@@ -120,9 +120,15 @@ Rather than running heavy link-discovery logic in the browser, all parallel sour
 
   - MidrashStrategy: Extracts Berakhot-linked Midrash passages and writes each target passage plus 1 line of context before and after into public/data/snippets/.
 
-- **Phase 2 Plug-in Slot:**
+- **Phase 2 Strategies (D-026; data built, hidden in the reader until their UI ships):**
 
-  - YefehEinayimStrategy: Drops into scripts/strategies/, supports sourceAnchor (dibbur hamatchil) and whole-halakha targetRef pointers, and computes reverse Yerushalmi -> Bavli links automatically at build time.
+  - Phase 2 strategies emit into the four existing categories and tag each entry with `provenance` (how the link was found); Sefaria-graph entries omit it.
+
+  - MesoratHashasStrategy (`direct-talmud`, provenance `mesorat-hashas`): Bavli-to-Bavli parallel sugyot (Option 1 clusters from scripts/lib/mesoratClusters.ts). Within-Berakhot clusters become pivotable pairs; other tractates become `bavli-other` companion snippets (target lines whole + 1 line of context, William Davidson Hebrew/English from raw/mh-cache/).
+
+  - YefehEinayimStrategy (provenance `yefeh-einayim`): Reads human-approved raw/berakhot-*.approved.json batches, keeps sourceAnchor (dibbur hamatchil) and note, files Midrash targets under `midrash` as companion snippets and Yerushalmi targets under `direct-talmud` as pivotable pairs (reverse Yerushalmi -> Bavli links computed at build time).
+
+  - scripts/fetch-phase2-texts.ts fills raw/mh-cache/ and raw/ye-cache/texts/ once (rate-limited, cached); the build itself stays offline.
 
 **Phase 2 Live-API Honesty Rule:** Precomputed parallel indexes stay precomputed even in Phase 2. Only primary text loading may optionally swap to the live Sefaria API via a SefariaApiRepository, keeping badge/icon rendering instant and avoiding dozens of live network round trips per amud.
 
@@ -143,7 +149,7 @@ export interface TextRepository {
 
 - **Canonical Target Identity:** Two matches are considered duplicates only if they share the exact same targetRef (same book, section, and segment range).
 
-- **Grouping Precedence:** Parallels are grouped into distinct display categories: Shared Mishnah, Direct Talmud, Tosefta, Midrash (and later Yefeh Einayim). If two strategies (e.g., Direct Talmud and Phase 2 Yefeh Einayim) point to the exact same targetRef, merge them into a single card placed in the highest-priority group (Yefeh Einayim > Direct Talmud > Shared Mishnah) while displaying all source badges on that card.
+- **Grouping Precedence:** Parallels are grouped into four display categories: Shared Mishnah, Direct Talmud, Tosefta, Midrash. Curated sources (Mesoret HaShas, Yefeh Einayim) are provenance within these, not extra groups (D-026). If two strategies point to the exact same targetRef, merge them into a single card placed in the highest-priority group (Direct Talmud > Shared Mishnah) while displaying all source badges on that card; a pair Sefaria's graph already has keeps provenance 'sefaria'.
 
 - **Margin Icon Display:** The margin rail displays one icon per active category present on a span (with a subtle superscript count only if that category has 2+ distinct target passages on that span), anchored to the first segment of sourceRef with a faint vertical bracket down to sourceRef.endSegment.
 
