@@ -1,0 +1,715 @@
+{
+  "schemaVersion": "1.0",
+  "source": "Yefeh Einayim on Berakhot (R. Aryeh Leib Yellin)",
+  "sourcePages": "6a-10b",
+  "approvedDate": "2026-12-15",
+  "status": "approved",
+  "notes": [
+    "24 net-new parallels from Yefeh Einayim (Berakhot 6a-10b) approved from raw/berakhot-6a-10b.review.md (21 high, 3 medium confidence); the other 34 candidates are listed in rejectedFromAutoResolve.",
+    "Built from the clean re-transcription of scan page 1 (raw/yefeh-einayim/transcription-6a-41a.txt).",
+    "All Bavli sourceRef lines are pinned to exact public/data/bavli segment indices; ye-ber-7a-mid-04 (7a:31-32) and ye-ber-8a-mid-10 (8a:21) were pinned by hand because their dibbur hamatchil matched the whole amud.",
+    "note is null: these entries carry the dibbur hamatchil only, no editorial summary."
+  ],
+  "entries": [
+    {
+      "id": "ye-ber-6a-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "6a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Berakhot 6a:8"
+      },
+      "sourceAnchor": "מנין שהקב\"ה מצוי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 48:7",
+        "work": "Bereshit Rabbah",
+        "section": "48",
+        "startSegment": 7,
+        "endSegment": 7
+      },
+      "rawCitation": "ב\"ר פמ\"ח",
+      "note": null
+    },
+    {
+      "id": "ye-ber-6b-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "6b",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Berakhot 6b:8"
+      },
+      "sourceAnchor": "ואין עמידה אלא תפלה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 2:1",
+        "work": "Bamidbar Rabbah",
+        "section": "2",
+        "startSegment": 1,
+        "endSegment": 1
+      },
+      "rawCitation": "במד\"ר פ\"ב",
+      "note": null
+    },
+    {
+      "id": "ye-ber-6b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "6b",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Berakhot 6b:8"
+      },
+      "sourceAnchor": "ואין עמידה אלא תפלה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1:8",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "startSegment": 8,
+        "endSegment": 8
+      },
+      "rawCitation": "ובירושלמי פ\"ד ה\"א",
+      "note": null
+    },
+    {
+      "id": "ye-ber-7a-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "7a",
+        "startSegment": 30,
+        "endSegment": 30,
+        "canonicalRef": "Berakhot 7a:30"
+      },
+      "sourceAnchor": "שמיה דריב\"ק כך א\"ל",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 45:4-5",
+        "work": "Shemot Rabbah",
+        "section": "45",
+        "startSegment": 4,
+        "endSegment": 5
+      },
+      "rawCitation": "שמות רבה פרשה מ\"ה",
+      "note": null
+    },
+    {
+      "id": "ye-ber-7a-mid-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "7a",
+        "startSegment": 31,
+        "endSegment": 32,
+        "canonicalRef": "Berakhot 7a:31-32"
+      },
+      "sourceAnchor": "דא\"ר נחמני א\"ר יונתן בשכר שלש",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Bereshit 1:11",
+        "work": "Midrash Tanchuma",
+        "section": "Bereshit 1",
+        "startSegment": 11,
+        "endSegment": 11
+      },
+      "rawCitation": "תנחומא בראשית סי' א'",
+      "note": null
+    },
+    {
+      "id": "ye-ber-8a-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "8a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Berakhot 8a:1"
+      },
+      "sourceAnchor": "אימתי עת רצון",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Miketz 9:3",
+        "work": "Midrash Tanchuma",
+        "section": "Miketz 9",
+        "startSegment": 3,
+        "endSegment": 3
+      },
+      "rawCitation": "תנחומא מקץ סי' ט'",
+      "note": null
+    },
+    {
+      "id": "ye-ber-8a-mid-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "8a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Berakhot 8a:1"
+      },
+      "sourceAnchor": "אימתי עת רצון",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Eikhah Rabbah 3:15",
+        "work": "Eikhah Rabbah",
+        "section": "3",
+        "startSegment": 15,
+        "endSegment": 15
+      },
+      "rawCitation": "איכ\"ר פ\"ג",
+      "note": null
+    },
+    {
+      "id": "ye-ber-8a-mid-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "8a",
+        "startSegment": 12,
+        "endSegment": 12,
+        "canonicalRef": "Berakhot 8a:12"
+      },
+      "sourceAnchor": "זו מיתה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Miketz 10:2",
+        "work": "Midrash Tanchuma",
+        "section": "Miketz 10",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "תנחומא מקץ י'",
+      "note": null
+    },
+    {
+      "id": "ye-ber-8a-mid-10",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "8a",
+        "startSegment": 21,
+        "endSegment": 21,
+        "canonicalRef": "Berakhot 8a:21"
+      },
+      "sourceAnchor": "ואר\"ח בר אמי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 128:1",
+        "work": "Midrash Tehillim",
+        "section": "128",
+        "startSegment": 1,
+        "endSegment": 1
+      },
+      "rawCitation": "בשוח\"ט קכח",
+      "note": null
+    },
+    {
+      "id": "ye-ber-8b-mid-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "8b",
+        "startSegment": 13,
+        "endSegment": 13,
+        "canonicalRef": "Berakhot 8b:13"
+      },
+      "sourceAnchor": "אר\"ע בשלשה דברים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 74:2",
+        "work": "Bereshit Rabbah",
+        "section": "74",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "וב\"ר פע\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-ber-9b-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "9b",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Berakhot 9b:1"
+      },
+      "sourceAnchor": "אותו צדיק",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 3:11",
+        "work": "Shemot Rabbah",
+        "section": "3",
+        "startSegment": 11,
+        "endSegment": 11
+      },
+      "rawCitation": "שמ\"ר פ\"ג",
+      "note": null
+    },
+    {
+      "id": "ye-ber-9b-mid-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "9b",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Berakhot 9b:9"
+      },
+      "sourceAnchor": "שכן דרכן",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Pischa 13:10",
+        "work": "Mekhilta DeRabbi Yishmael",
+        "section": "Tractate Pischa 13",
+        "startSegment": 10,
+        "endSegment": 10
+      },
+      "rawCitation": "ובמכילתא בא פי\"ג",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10a-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10a",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Berakhot 10a:2"
+      },
+      "sourceAnchor": "הנהו בריוני",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 104:22",
+        "work": "Midrash Tehillim",
+        "section": "104",
+        "startSegment": 22,
+        "endSegment": 22
+      },
+      "rawCitation": "שוח\"ט סי' ק\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10a-mid-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10a",
+        "startSegment": 11,
+        "endSegment": 11,
+        "canonicalRef": "Berakhot 10a:11"
+      },
+      "sourceAnchor": "למה נסמכה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 3:2",
+        "work": "Midrash Tehillim",
+        "section": "3",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "שוח\"ט סי' ג'",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10a-mid-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10a",
+        "startSegment": 12,
+        "endSegment": 12,
+        "canonicalRef": "Berakhot 10a:12"
+      },
+      "sourceAnchor": "שדר בחמשה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 103:2",
+        "work": "Midrash Tehillim",
+        "section": "103",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "שוח\"ט סי' ק\"ג",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10a-mid-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10a",
+        "startSegment": 13,
+        "endSegment": 13,
+        "canonicalRef": "Berakhot 10a:13"
+      },
+      "sourceAnchor": "דר במעי אמו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 4:7",
+        "work": "Vayikra Rabbah",
+        "section": "4",
+        "startSegment": 7,
+        "endSegment": 7
+      },
+      "rawCitation": "ויק\"ר פ\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10a-mid-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10a",
+        "startSegment": 18,
+        "endSegment": 18,
+        "canonicalRef": "Berakhot 10a:18"
+      },
+      "sourceAnchor": "ראה במפלתן",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 104:22",
+        "work": "Midrash Tehillim",
+        "section": "104",
+        "startSegment": 22,
+        "endSegment": 22
+      },
+      "rawCitation": "שוח\"ט סי' ק\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10a-mid-12",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10a",
+        "startSegment": 25,
+        "endSegment": 25,
+        "canonicalRef": "Berakhot 10a:25"
+      },
+      "sourceAnchor": "מה הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 103:3",
+        "work": "Midrash Tehillim",
+        "section": "103",
+        "startSegment": 3,
+        "endSegment": 3
+      },
+      "rawCitation": "שוח\"ט סי' ק\"ג",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10a-mid-13",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10a",
+        "startSegment": 25,
+        "endSegment": 25,
+        "canonicalRef": "Berakhot 10a:25"
+      },
+      "sourceAnchor": "מה הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Pirkei DeRabbi Eliezer 34:12-13",
+        "work": "Pirkei DeRabbi Eliezer",
+        "section": "34",
+        "startSegment": 12,
+        "endSegment": 13
+      },
+      "rawCitation": "פדר\"א פל\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10b-mid-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10b",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Berakhot 10b:9"
+      },
+      "sourceAnchor": "זה ניסן",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Pischa 2:1",
+        "work": "Mekhilta DeRabbi Yishmael",
+        "section": "Tractate Pischa 2",
+        "startSegment": 1,
+        "endSegment": 1
+      },
+      "rawCitation": "מכילתא פ' בא פ\"ב",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10b-mid-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10b",
+        "startSegment": 24,
+        "endSegment": 24,
+        "canonicalRef": "Berakhot 10b:24"
+      },
+      "sourceAnchor": "אריב\"ח הוא קדוש",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 24:6",
+        "work": "Vayikra Rabbah",
+        "section": "24",
+        "startSegment": 6,
+        "endSegment": 6
+      },
+      "rawCitation": "ויק\"ר פכ\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10b-mid-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10b",
+        "startSegment": 26,
+        "endSegment": 26,
+        "canonicalRef": "Berakhot 10b:26"
+      },
+      "sourceAnchor": "אל יעמוד",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 130:1",
+        "work": "Midrash Tehillim",
+        "section": "130",
+        "startSegment": 1,
+        "endSegment": 1
+      },
+      "rawCitation": "ושוח\"ט סי' ק\"ל",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10b-mid-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10b",
+        "startSegment": 26,
+        "endSegment": 26,
+        "canonicalRef": "Berakhot 10b:26"
+      },
+      "sourceAnchor": "אל יעמוד",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Kohelet Rabbah 4:17:1",
+        "work": "Kohelet Rabbah",
+        "section": "4:17",
+        "startSegment": 1,
+        "endSegment": 1
+      },
+      "rawCitation": "וקה\"ר פ\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-ber-10b-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "10b",
+        "startSegment": 28,
+        "endSegment": 28,
+        "canonicalRef": "Berakhot 10b:28"
+      },
+      "sourceAnchor": "ואריב\"ח כו' המתפלל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 1:1:18",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "1:1",
+        "startSegment": 18,
+        "endSegment": 18
+      },
+      "rawCitation": "וירושלמי פ\"א ה\"ח",
+      "note": null
+    }
+  ],
+  "rejectedFromAutoResolve": [
+    {
+      "id": "ye-ber-6a-mid-02",
+      "candidateRef": "Bamidbar Rabbah 11:1-2",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-6a-mid-03",
+      "candidateRef": "Shir HaShirim Rabbah 3:6:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-6a-mid-04",
+      "candidateRef": "Midrash Tehillim 23:5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-6a-mid-05",
+      "candidateRef": "Mekhilta d'Rabbi Yishmael",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-6b-yt-01",
+      "candidateRef": "Jerusalem Talmud Berakhot 4:5:5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-7a-mid-05",
+      "candidateRef": "Bamidbar Rabbah 15:10",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-8a-mid-02",
+      "candidateRef": "Midrash Tehillim 5:10-11",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-8a-mid-04",
+      "candidateRef": "Sifrei Bamidbar 155:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-8a-mid-05",
+      "candidateRef": "Devarim Rabbah 7:2-3",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-8a-mid-07",
+      "candidateRef": "Vayikra Rabbah 4:1-2",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-8a-mid-08",
+      "candidateRef": "Kohelet Rabbah 7:14:3",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-8a-mid-09",
+      "candidateRef": "Midrash Tanchuma, Miketz 10:2",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-8b-mid-01",
+      "candidateRef": "Bamidbar Rabbah 4:20",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-8b-mid-02",
+      "candidateRef": "Midrash Tanchuma, Vayakhel 10:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-8b-mid-03",
+      "candidateRef": "Bamidbar Rabbah 19:3",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-8b-mid-05",
+      "candidateRef": "Kohelet Rabbah 7:20:1-7:23:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-9a-mid-02",
+      "candidateRef": "Mekhilta d'Rabbi Yishmael",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-9b-mid-02",
+      "candidateRef": "Shemot Rabbah 3:11",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-9b-mid-03",
+      "candidateRef": "Midrash Tehillim 22:6",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-9b-mid-05",
+      "candidateRef": "Bamidbar Rabbah 15:16-17",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-9b-mid-06",
+      "candidateRef": "Bereshit Rabbah 32:3-4",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-9b-mid-07",
+      "candidateRef": "Midrash Tanchuma, Miketz 10:13",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-9b-yt-10",
+      "candidateRef": "Jerusalem Talmud Berakhot 2:1:15-16",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-9b-yt-11",
+      "candidateRef": "Jerusalem Talmud Berakhot 9:1:24",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-9b-mid-08",
+      "candidateRef": "Midrash Tehillim 121:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-9b-yt-12",
+      "candidateRef": "Jerusalem Talmud Berakhot 4:3:6",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-10a-mid-02",
+      "candidateRef": "Shir HaShirim Rabbah 1:5:3",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-10a-mid-06",
+      "candidateRef": "Bamidbar Rabbah 4:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-10a-mid-08",
+      "candidateRef": "Pirkei DeRabbi Eliezer 9:8",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-10a-mid-09",
+      "candidateRef": "Bereshit Rabbah 14:8-9",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-10a-mid-10",
+      "candidateRef": "Vayikra Rabbah 4:4",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-10a-mid-14",
+      "candidateRef": "Kohelet Rabbah 5:10:2-5:11:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-10b-mid-01",
+      "candidateRef": "Devarim Rabbah 5:13",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-10b-mid-05",
+      "candidateRef": "Pirkei DeRabbi Eliezer 33:7",
+      "reason": "Not approved in review (2026-12-15)."
+    }
+  ]
+}

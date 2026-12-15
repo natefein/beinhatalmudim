@@ -1,12 +1,14 @@
-// Read-only audit: Yefeh Einayim (manual extraction, Berakhot 2a-5b) vs. the app data and Sefaria snapshot.
+// Read-only audit: a Yefeh Einayim extraction batch (raw/berakhot-<range>.yefeh-einayim.json) vs. the app data and
+// the Sefaria snapshot.
 //
-//   npx tsx scripts/audit-yefeh-einayim.ts [--json out.json] [--verbose]
+//   npx tsx scripts/audit-yefeh-einayim.ts [--range 2a-5b] [--json out.json] [--verbose]
 //
 // 1. Resolves each entry's dibbur-hamatchil `sourceAnchor` to Bavli line number(s) in public/data/bavli/*.json
 //    (nikud and punctuation stripped; rabbinic abbreviations such as א"ר, בנ"א, מ"ט matched letter-by-letter
 //    against the fully spelled-out Sefaria text; "כו'" = gap). Flags anchors that don't match cleanly.
-// 2. Compares the 109 entries with public/data/parallels/bavli-*.json and with raw/links (Sefaria's graph as
-//    snapshotted), by targetCategory.
+// 2. Compares the batch's entries with public/data/parallels/bavli-*.json and with raw/links (Sefaria's graph as
+//    snapshotted), by targetCategory. Anchors not found on their amud are also searched on the amud before and after
+//    (also outside the range), which catches misprinted daf headers.
 // 3. Prints a summary: already present, net-new, and refs that need manual resolution.
 //
 // Reads only; writes nothing unless --json is given. Zero network calls.
@@ -25,7 +27,35 @@ const JSON_OUT = args.includes("--json")
   ? args[args.indexOf("--json") + 1]
   : null;
 
-const AMUDIM = ["2a", "2b", "3a", "3b", "4a", "4b", "5a", "5b"];
+/** The batch, e.g. "11a-20b" (default: the first batch, 2a-5b). */
+export const RANGE = args.includes("--range")
+  ? args[args.indexOf("--range") + 1]!
+  : "2a-5b";
+const amudList = (from: string, to: string) => {
+  const ord = (a: string) => {
+    const m = a.match(/^(\d+)([ab])$/);
+    if (!m) throw new Error(`bad amud "${a}" in --range ${RANGE}`);
+    return Number(m[1]) * 2 + (m[2] === "b" ? 1 : 0);
+  };
+  const out: string[] = [];
+  for (let o = ord(from); o <= ord(to); o++)
+    out.push(`${Math.floor(o / 2)}${o % 2 ? "b" : "a"}`);
+  return out;
+};
+const [RANGE_FROM, RANGE_TO] = RANGE.split("-") as [string, string];
+/** Amudim of the batch. */
+export const BATCH_AMUDIM = amudList(RANGE_FROM, RANGE_TO);
+/** Batch amudim plus one on each side (Berakhot runs 2a-64a), for the neighbour-amud anchor search. */
+const AMUDIM = amudList(RANGE_FROM, RANGE_TO).flatMap((a, i, xs) => {
+  const all = amudList("2a", "64a");
+  const k = all.indexOf(a);
+  return [
+    ...(i === 0 && k > 0 ? [all[k - 1]!] : []),
+    a,
+    ...(i === xs.length - 1 && k < all.length - 1 ? [all[k + 1]!] : []),
+  ];
+});
+export const SEED_FILE = `raw/berakhot-${RANGE}.yefeh-einayim.json`;
 export const CATS = [
   "direct-talmud",
   "tosefta",
@@ -42,6 +72,8 @@ interface YeRef {
 }
 export interface YeEntry {
   id: string;
+  transcriptionLine?: number;
+  headerNote?: string;
   sourceRef: { work: string; section: string; lines: unknown };
   sourceAnchor: string;
   targetCategory: Cat;
@@ -64,7 +96,8 @@ export const ye = readJson<{
   entries: YeEntry[];
   phase2CrossTractate?: unknown[];
   outOfScopeCommentaryAnchors?: unknown[];
-}>("raw/berakhot-2a-5b.yefeh-einayim.json");
+  parseIssues?: { amud: string; sourceAnchor: string; text: string; problem: string; line: number }[];
+}>(SEED_FILE);
 
 // ---------------------------------------------------------------- Hebrew text
 const FINALS: Record<string, string> = {
@@ -597,7 +630,7 @@ function main() {
   const out: string[] = [];
   const p = (s = "") => out.push(s);
 
-  p("YEFEH EINAYIM AUDIT — Berakhot 2a–5b (read-only)");
+  p(`YEFEH EINAYIM AUDIT — Berakhot ${RANGE.replace("-", "–")} (read-only)`);
   p(
     `Entries: ${ye.entries.length} · phase-2 cross-tractate: ${n(ye.phase2CrossTractate)} · out-of-scope commentary anchors: ${n(ye.outOfScopeCommentaryAnchors)}`,
   );
@@ -672,7 +705,7 @@ function main() {
     p(`     ${r.id.padEnd(18)} ${r.target}`);
   p();
   p(
-    "4. REVERSE: app parallels on 2a–5b with no Yefeh Einayim entry for the same target (by category)",
+    `4. REVERSE: app parallels on ${RANGE.replace("-", "–")} with no Yefeh Einayim entry for the same target (by category)`,
   );
   {
     const yeKeys = ye.entries.map((e) => ({
@@ -684,7 +717,7 @@ function main() {
       string,
       { total: number; uncovered: number; examples: string[] }
     > = {};
-    for (const a of AMUDIM)
+    for (const a of BATCH_AMUDIM)
       for (const pe of appEntries.get(a) ?? []) {
         const c = (counts[pe.category] ??= {
           total: 0,

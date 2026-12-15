@@ -1,14 +1,19 @@
-// Read-only resolver: proposes exact Sefaria segment refs for the net-new Yefeh Einayim entries on Berakhot 2a-5b
-// (Tosefta + Midrash, plus the one net-new Yerushalmi entry). Nothing in public/data/ or the UI is touched.
+// Read-only resolver: proposes exact Sefaria segment refs for the net-new Yefeh Einayim entries of one batch
+// (Yerushalmi Berakhot, Tosefta, Midrash; Yalkut is recorded but not resolved). Nothing in public/data/ or the UI
+// is touched.
 //
-//   npx tsx scripts/resolve-yefeh-einayim.ts [--md raw/berakhot-2a-5b.review.md] [--offline]
+//   npx tsx scripts/resolve-yefeh-einayim.ts [--range 2a-5b] [--md raw/berakhot-<range>.review.md] [--offline]
 //
-// Inputs:  raw/berakhot-2a-5b.yefeh-einayim.json (via scripts/audit-yefeh-einayim.ts for anchors and status)
+// Inputs:  raw/berakhot-<range>.yefeh-einayim.json (via scripts/audit-yefeh-einayim.ts for anchors and status)
 // Cache:   raw/ye-cache/<slug>.json, one Sefaria v3 response per chapter/section. Lookup order:
 //          cache → existing snapshot (raw/texts/{midrash,tosefta}, copied into the cache) → network (300 ms apart).
 //          Sefaria errors (404 / unknown title) are cached too, as <slug>.error.json, so a warm cache means zero
 //          network calls; --refetch-errors retries them, and --offline never touches the network.
-// Output:  raw/berakhot-2a-5b.resolved-candidates.json (status "pending" for review) and a terminal summary.
+// Output:  raw/berakhot-<range>.resolved-candidates.json (status "pending" for review), a terminal summary and, with
+//          --md, a review file that opens with "Check these first" (low confidence, anchor problems, Yerushalmi
+//          halakha-numbering mismatches, transcription flags, unreadable refs) before the full candidate list.
+// Yerushalmi entries are ranked within the cited halakha as before, and also against the whole chapter: if the
+// chapter's best match lies in another halakha (Vilna vs. Guggenheimer numbering, D-004), that is flagged.
 //
 // Scoring per candidate (each segment and each 2-segment window of the chapter), against a ~40-word Bavli window
 // that starts at the matched sourceAnchor (5 words before it through 35 after, within that line and the next), so
@@ -29,7 +34,7 @@ import { fileURLToPath } from 'node:url';
 
 import { diffHebrewLines, tokenizeWords } from '../src/core/hebrewDiff';
 import type { Section } from '../src/core/types';
-import { type Row, type YeEntry, auditRows, matchAnchor, plain, sections, stream, ye } from './audit-yefeh-einayim';
+import { RANGE, type Row, SEED_FILE, type YeEntry, auditRows, matchAnchor, plain, sections, stream, ye } from './audit-yefeh-einayim';
 import { contentPhraseOverlap, contentSequence, contentWords, snippet } from './lib/hebrewScoring';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -40,10 +45,10 @@ const REFETCH_ERRORS = args.includes('--refetch-errors');
 const API = process.env.SEFARIA_API ?? 'https://www.sefaria.org/api'; // override only for testing
 const DELAY_MS = 300;
 const CACHE = join(ROOT, 'raw', 'ye-cache');
-const OUT_JSON = join(ROOT, 'raw', 'berakhot-2a-5b.resolved-candidates.json');
+const OUT_JSON = join(ROOT, 'raw', `berakhot-${RANGE}.resolved-candidates.json`);
 
 // ---------------------------------------------------------------- scope
-/** Reviewed anchor resolutions for the three anchors the audit flagged (amud|anchor → Bavli lines). */
+/** Reviewed anchor resolutions (amud|anchor → Bavli lines). 2a-5b: the three anchors that audit flagged. */
 const ANCHOR_OVERRIDES: Record<string, [number, number]> = {
   [`3b|ור' נתן מ"ט`]: [11, 11],
   ['3b|ארבע משמרות']: [10, 14],
@@ -304,6 +309,97 @@ interface Result {
   cues?: string[];
   bavliSnippet: string;
   candidates: Omit<Candidate, 'score' | 'segIdx'>[];
+  /** Transcription / parser flags carried from the seed (verificationFlag). */
+  flags?: string[];
+  /** Where the anchor was found when not on the stated amud (misprinted daf header?). */
+  anchorAmud?: string;
+  /** Yerushalmi only: best match in the whole chapter, when it is in a different halakha than the one cited. */
+  chapterBest?: Omit<Candidate, 'score' | 'segIdx'> & { halakha: string };
+  transcriptionLine?: number;
+}
+
+/** Every Yerushalmi Berakhot halakha file of a chapter in the app data, in order. */
+function chapterHalakhot(ch: string): { sectionId: string; segs: Seg[] }[] {
+  const out: { sectionId: string; segs: Seg[] }[] = [];
+  for (let h = 1; h < 30; h++) {
+    const f = join(ROOT, 'public', 'data', 'yerushalmi', `${ch}-${h}.json`);
+    if (!existsSync(f)) break;
+    const jt = JSON.parse(readFileSync(f, 'utf8')) as Section;
+    out.push({ sectionId: `${ch}:${h}`, segs: jt.segments.map((s) => ({ ref: s.id, he: s.he })) });
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------- "Check these first"
+/** Seed flags that mean "the transcription or the parser may be wrong here", with a plain-language reason. */
+const FLAG_REASONS: [RegExp, string][] = [
+  [/^low-quality-scan-page/, 'scan page transcribed badly (garbled OCR): re-check the reference against the page image'],
+  [/^uncertain-daf-header/, 'daf header on the scan is uncertain or misprinted'],
+  [/^unrecognized-word-before-chapter/, 'an unrecognized word stands before the chapter number (another tractate?)'],
+  [/^דב"ר-read-as-Devarim-Rabbah/, 'דב"ר read as Devarim Rabbah: could also be ד׳ + ב"ר (Bereshit Rabbah)'],
+  [/^work-inferred/, 'no work named: read as the Yerushalmi from context'],
+  [/^anchor-is-chapter-heading/, 'anchored on a chapter heading, not a Gemara phrase'],
+  [/^ibid-previous-dibbur/, '"שם" with nothing else: copied from the previous dibbur hamatchil'],
+  [/^impossible-chapter/, 'chapter number does not exist in Berakhot'],
+];
+function checkFirst(results: Result[], auditRowsIn: Row[]): string[] {
+  const rowById = new Map(auditRowsIn.map((r) => [r.id, r]));
+  type Item = { x: Result; why: string[] };
+  const fix: Item[] = [];
+  const low: Item[] = [];
+  const manual: Item[] = [];
+  const waiting: Item[] = [];
+  for (const x of results) {
+    const why: string[] = [];
+    for (const f of x.flags ?? []) {
+      const reason = FLAG_REASONS.find(([re]) => re.test(f));
+      if (reason) why.push(reason[1]);
+    }
+    const ar = rowById.get(x.id);
+    if (x.anchorAmud) why.push(`dibbur hamatchil found on ${x.anchorAmud}`);
+    else if (ar && ar.anchorStatus !== 'exact' && ar.anchorStatus !== 'loose') why.push(`dibbur hamatchil ${ar.anchorStatus}${x.anchorSource === 'whole-amud' ? ': compared against the whole amud' : ''}`);
+    if (x.chapterBest) why.push(`Yerushalmi numbering: best match is in halakha ${x.chapterBest.halakha} (${x.chapterBest.sefariaRef}, phrase ${x.chapterBest.phraseOverlap.toFixed(2)}), not the cited ${x.targetRef.replace(/^Jerusalem Talmud Berakhot /, '')}`);
+    if (x.titleNote) why.push(x.titleNote);
+    if (why.length) fix.push({ x, why });
+    if (x.confidence === 'low' || (x.confidence === 'medium' && x.confidenceBasis === 'shared words only'))
+      low.push({ x, why: [`${x.confidence}${x.confidenceBasis ? ` (${x.confidenceBasis})` : ''}`] });
+    if (x.confidence === 'needs-manual-ref') manual.push({ x, why: [x.hint ?? x.error ?? ''] });
+    if (x.confidence === 'fetch-error') waiting.push({ x, why: [x.error ?? ''] });
+  }
+  const esc = (t: string) => t.replace(/\|/g, '\\|');
+  const table = (items: Item[]) => [
+    '| Entry | Bavli | Dibbur hamatchil | Target | #1 candidate | Why | Line |',
+    '|---|---|---|---|---|---|---|',
+    ...items.map(({ x, why }) => `| ${x.id} | ${x.bavliRef} | ${esc(x.sourceAnchor)} | ${esc(x.targetRef)} | ${x.candidates[0] ? `${x.candidates[0].sefariaRef} (${x.candidates[0].phraseOverlap.toFixed(2)})` : '—'} | ${esc(why.join('; '))} | ${x.transcriptionLine ?? ''} |`),
+  ];
+  const presentCount = ye.entries.length;
+  const audited = auditRows();
+  const present = audited.filter((r) => r.status.startsWith('present') || r.status === 'same-work-only').length;
+  const yalkut = audited.filter((r) => r.cat === 'yalkut-shimoni').length;
+  const issues = ye.parseIssues ?? [];
+  const out: string[] = [
+    '## Check these first',
+    '',
+    `This batch has ${presentCount} extracted references: ${results.length} net-new ones resolved below, ${present} already in the app, ${yalkut} Yalkut Shimoni (recorded, not resolved). Set aside, not candidates: ${ye.phase2CrossTractate?.length ?? 0} other-tractate Yerushalmi refs and ${ye.outOfScopeCommentaryAnchors?.length ?? 0} Rashi/Tosafot anchors.`,
+    '',
+    `- **Possible transcription, reference or anchor problems:** ${fix.length}`,
+    `- **Low-confidence matches:** ${low.length}`,
+    `- **Need a manual reference** (the citation doesn't give a numbered Sefaria section): ${manual.length}`,
+    `- **Waiting for Sefaria text** (run the resolver without --offline): ${waiting.length}`,
+    `- **References the parser couldn't read** (not candidates): ${issues.length}`,
+    '',
+  ];
+  if (fix.length) out.push('### Possible transcription, reference or anchor problems', '', ...table(fix), '');
+  if (low.length) out.push('### Low-confidence matches', '', 'The best passage found shares few words or phrases with the Bavli. Approve only if the #1 candidate is right.', '', ...table(low), '');
+  if (manual.length) out.push('### Need a manual reference', '', ...table(manual), '');
+  if (waiting.length) out.push('### Waiting for Sefaria text', '', ...table(waiting), '');
+  if (issues.length) {
+    out.push('### References the parser couldn\'t read', '', '| Amud | Dibbur hamatchil | Problem | Line |', '|---|---|---|---|');
+    for (const i of issues) out.push(`| ${i.amud} | ${esc(i.sourceAnchor)} | ${esc(i.problem)} | ${i.line} |`);
+    out.push('');
+  }
+  out.push('---', '');
+  return out;
 }
 
 async function main() {
@@ -311,9 +407,12 @@ async function main() {
   const chapterCache = new Map<string, Awaited<ReturnType<typeof getChapter>>>();
   for (const r of rows) {
     const e = entryById.get(r.id)!;
-    const amud = r.amud;
+    // An anchor found only on the amud before/after (and only there, once) is used there, and flagged.
+    const ma = matchAnchor(e.sourceAnchor, r.amud);
+    const elsewhere = !r.spans.length && ma.scope === 'neighbour' && ma.matches.length === 1 ? ma.matches[0]! : null;
+    const amud = elsewhere?.amud ?? r.amud;
     const override = ANCHOR_OVERRIDES[`${amud}|${e.sourceAnchor}`];
-    const span: [number, number] | null = override ?? (r.spans.length === 1 ? r.spans[0]! : null);
+    const span: [number, number] | null = override ?? (elsewhere ? [elsewhere.startLine, elsewhere.endLine] : r.spans.length === 1 ? r.spans[0]! : null);
     const sect = sections.get(amud)!;
     const anchorSource: Result['anchorSource'] = override ? 'override' : span ? 'audit' : 'whole-amud';
     const [lo, hi] = span ?? [1, sect.segments.length];
@@ -336,6 +435,9 @@ async function main() {
       status: 'pending',
       anchorSource,
       bavliSnippet: '',
+      ...(e.verificationFlag ? { flags: e.verificationFlag.split(', ') } : {}),
+      ...(elsewhere ? { anchorAmud: `${elsewhere.amud} (stated ${r.amud})` } : {}),
+      ...(e.transcriptionLine ? { transcriptionLine: e.transcriptionLine } : {}),
     };
     const plan = planFor(e, r);
     if (plan.kind === 'manual') {
@@ -343,11 +445,25 @@ async function main() {
       continue;
     }
     let segs: Seg[] = [];
+    let chapter: { sectionId: string; segs: Seg[] }[] = [];
     if (plan.kind === 'local-yerushalmi') {
-      const jt = JSON.parse(readFileSync(join(ROOT, 'public', 'data', 'yerushalmi', `${plan.sectionId.replace(':', '-')}.json`), 'utf8')) as Section;
-      segs = jt.segments.map((s) => ({ ref: s.id, he: s.he }));
+      const ch = plan.sectionId.split(':')[0]!;
+      chapter = chapterHalakhot(ch);
+      const file = join(ROOT, 'public', 'data', 'yerushalmi', `${plan.sectionId.replace(':', '-')}.json`);
       base.textSource = 'local';
-      base.fetchedRef = `Jerusalem Talmud Berakhot ${plan.sectionId} (app data, pinned Guggenheimer edition)`;
+      if (plan.sectionId.includes(':') && existsSync(file)) {
+        const jt = JSON.parse(readFileSync(file, 'utf8')) as Section;
+        segs = jt.segments.map((s) => ({ ref: s.id, he: s.he }));
+        base.fetchedRef = `Jerusalem Talmud Berakhot ${plan.sectionId} (app data, pinned Guggenheimer edition)`;
+      } else {
+        // Chapter-only ref, or a halakha number the Guggenheimer edition doesn't have: search the whole chapter.
+        segs = chapter.flatMap((h) => h.segs);
+        base.fetchedRef = `Jerusalem Talmud Berakhot chapter ${ch} (whole chapter: ${plan.sectionId.includes(':') ? `no halakha ${plan.sectionId} in the Guggenheimer edition` : 'no halakha cited'})`;
+      }
+      if (!segs.length) {
+        results.push({ ...base, confidence: 'fetch-error', resolutionStatus: 'fetch-error', error: `no Yerushalmi Berakhot chapter ${ch} in the app data`, candidates: [] });
+        continue;
+      }
     } else {
       if (!chapterCache.has(plan.ref)) chapterCache.set(plan.ref, await getChapter(plan.ref));
       const got = chapterCache.get(plan.ref)!;
@@ -375,8 +491,22 @@ async function main() {
       const bLines = segs.slice(best.segIdx[0], best.segIdx[1] + 1).map((s) => plain(s.he));
       base.bavliSnippet = snippet(diffHebrewLines(bavliLines, bLines).a);
     }
+    // Yerushalmi: is the chapter's best match in another halakha than the one cited?
+    let chapterBest: Result['chapterBest'];
+    if (plan.kind === 'local-yerushalmi' && best && chapter.length > 1) {
+      const all = chapter.flatMap((h) => h.segs);
+      const top2 = rank(bavliLines, all, cues)[0];
+      const owner = top2 && chapter.find((h) => h.segs.some((sg) => sg.ref === all[top2.segIdx[0]]!.ref));
+      const bestScore = (c: Candidate) => c.phraseOverlap + 0.5 * c.wordCosine + (c.cue ? 0.1 : 0);
+      // Flag only a real match elsewhere: phrase overlap ≥ 0.15 and ≥ 0.10 better than the cited halakha's best.
+      if (top2 && owner && owner.sectionId !== plan.sectionId && top2.phraseOverlap >= 0.15 && top2.phraseOverlap >= best.phraseOverlap + 0.1 && bestScore(top2) > bestScore(best)) {
+        const { score: _s, segIdx: _i, ...c } = top2;
+        chapterBest = { ...c, halakha: owner.sectionId };
+      }
+    }
     results.push({
       ...base,
+      ...(chapterBest ? { chapterBest } : {}),
       cues: cues.length ? cues : undefined,
       confidence: tierOf(best),
       confidenceBasis: basisOf(best),
@@ -386,12 +516,13 @@ async function main() {
   }
 
   // ---------------------------------------------------------------- outputs
-  writeFileSync(OUT_JSON, JSON.stringify({ generated: new Date().toISOString(), source: 'raw/berakhot-2a-5b.yefeh-einayim.json', anchorOverrides: ANCHOR_OVERRIDES, results }, null, 2));
+  writeFileSync(OUT_JSON, JSON.stringify({ generated: new Date().toISOString(), source: SEED_FILE, anchorOverrides: ANCHOR_OVERRIDES, results }, null, 2));
 
   const TIERS: Tier[] = ['high', 'medium', 'low', 'needs-manual-ref', 'fetch-error'];
   const count = (t: Tier) => results.filter((x) => x.confidence === t).length;
   const out: string[] = [];
-  const md: string[] = ['# Yefeh Einayim resolution candidates: Berakhot 2a–5b', '', `Generated ${new Date().toISOString().slice(0, 16)} · status: pending review`, ''];
+  const md: string[] = [`# Yefeh Einayim resolution candidates: Berakhot ${RANGE.replace('-', '–')}`, '', `Generated ${new Date().toISOString().slice(0, 16)} · status: pending review`, ''];
+  md.push(...checkFirst(results, rows));
   out.push(`YEFEH EINAYIM RESOLUTION — ${results.length} net-new entries (Tosefta ${results.filter((x) => x.targetCategory === 'tosefta').length}, Midrash ${results.filter((x) => x.targetCategory === 'midrash').length}, Yerushalmi ${results.filter((x) => x.targetCategory === 'direct-talmud').length})`);
   const wordOnly = results.filter((x) => x.confidence === 'medium' && x.confidenceBasis === 'shared words only').length;
   out.push(`   high ${count('high')} · medium ${count('medium')} (${wordOnly} on shared-word count alone) · low ${count('low')} · needs-manual-ref ${count('needs-manual-ref')} · fetch errors ${count('fetch-error')}`);
@@ -409,7 +540,13 @@ async function main() {
     for (const x of rs) {
       const c = x.candidates[0];
       out.push(`${x.id}  ${x.bavliRef}  "${x.sourceAnchor}"  →  ${x.targetRef}`);
-      md.push(`### ${x.id} · ${x.bavliRef} → ${x.targetRef}`, '', `Anchor: **${x.sourceAnchor}** · citation: ${x.rawCitation}${x.anchorSource === 'override' ? ' · anchor override' : ''}`, '');
+      md.push(`### ${x.id} · ${x.bavliRef} → ${x.targetRef}`, '', `Anchor: **${x.sourceAnchor}** · citation: ${x.rawCitation}${x.anchorSource === 'override' ? ' · anchor override' : ''}${x.transcriptionLine ? ` · transcription line ${x.transcriptionLine}` : ''}`, '');
+      const extra = [
+        x.flags?.length ? `Flags: ${x.flags.join(', ')}` : '',
+        x.anchorAmud ? `Dibbur hamatchil found on ${x.anchorAmud}` : '',
+        x.chapterBest ? `Chapter check: best match in the chapter is ${x.chapterBest.sefariaRef} (halakha ${x.chapterBest.halakha}, phrase ${x.chapterBest.phraseOverlap.toFixed(2)}, shared ${x.chapterBest.sharedWords}): ${x.chapterBest.heSnippet}` : '',
+      ].filter(Boolean);
+      if (extra.length) md.push(...extra.map((l) => `> ${l}`), '');
       if (c) {
         out.push(`   #1 ${c.sefariaRef}  phrase ${c.phraseOverlap.toFixed(2)} (raw ${c.phraseOverlapRaw.toFixed(2)}) · shared ${c.sharedWords} · cos ${c.wordCosine.toFixed(2)}${c.cue ? ` · cue "${c.cue}"` : ''}  [${x.confidenceBasis}]`);
         out.push(`      Bavli: ${x.bavliSnippet}`);

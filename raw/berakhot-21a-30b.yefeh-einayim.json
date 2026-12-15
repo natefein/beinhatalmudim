@@ -1,0 +1,4862 @@
+{
+  "schemaVersion": "1.0",
+  "source": "Yefeh Einayim on Berakhot (R. Aryeh Leib Yellin)",
+  "sourcePages": "21a-30b",
+  "extractedDate": "2026-12-15",
+  "extractedBy": "scripts/parse-yefeh-einayim-transcription.ts from raw/yefeh-einayim/transcription-6a-41a.txt",
+  "scopeNotes": [
+    "Generated from the page-scan transcription; every entry keeps its transcription line (transcriptionLine) and the citation words that produced it (rawCitation).",
+    "sourceRef.lines is null: the audit resolves each dibbur hamatchil (sourceAnchor) to Bavli lines.",
+    "Yerushalmi refs are as printed (Vilna/Krotoshin halakha numbers); the resolver searches the whole chapter in the Guggenheimer edition (D-004) and flags numbering mismatches.",
+    "Yalkut Shimoni refs are recorded (targetCategory \"yalkut-shimoni\") but not resolved, as for 2a-5b.",
+    "Cross-tractate Yerushalmi refs are in phase2CrossTractate; Rashi/Tosafot anchors in outOfScopeCommentaryAnchors.",
+    "Not entries (counted only): 0 Bavli cross-references, 3 references to the author's own notes."
+  ],
+  "entries": [
+    {
+      "id": "ye-ber-21a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "מנין לבהמ\"ז",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 7:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "7:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ז ה\"א",
+      "note": "עי' ירושלמי פ\"ז ה\"א ובפ\"ו ה\"א מגילה פ\"ד ה\"א איתא הני זו דדריש הכא ר' יוחנן ע\"ש ר' יוחנן בשם ר' ישמעאל וכ\"ה במכילתא בא פט\"ז וקשה לפי דמסיק הכא במיוחמא לומר דר' ישמעאל ס\"ל כר' יהודה דמברך לפניו ולאחריו ויש לישב וכמכ\"א",
+      "transcriptionLine": 386
+    },
+    {
+      "id": "ye-ber-21a-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "מנין לבהמ\"ז",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 6:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "6:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ז ה\"א ובפ\"ו ה\"א",
+      "note": "עי' ירושלמי פ\"ז ה\"א ובפ\"ו ה\"א מגילה פ\"ד ה\"א איתא הני זו דדריש הכא ר' יוחנן ע\"ש ר' יוחנן בשם ר' ישמעאל וכ\"ה במכילתא בא פט\"ז וקשה לפי דמסיק הכא במיוחמא לומר דר' ישמעאל ס\"ל כר' יהודה דמברך לפניו ולאחריו ויש לישב וכמכ\"א",
+      "transcriptionLine": 386
+    },
+    {
+      "id": "ye-ber-21a-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "מנין לבהמ\"ז",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Pischa 16",
+        "work": "Mekhilta DeRabbi Yishmael",
+        "section": "Pischa 16",
+        "lines": null
+      },
+      "rawCitation": "במכילתא בא פט\"ז",
+      "note": "עי' ירושלמי פ\"ז ה\"א ובפ\"ו ה\"א מגילה פ\"ד ה\"א איתא הני זו דדריש הכא ר' יוחנן ע\"ש ר' יוחנן בשם ר' ישמעאל וכ\"ה במכילתא בא פט\"ז וקשה לפי דמסיק הכא במיוחמא לומר דר' ישמעאל ס\"ל כר' יהודה דמברך לפניו ולאחריו ויש לישב וכמכ\"א",
+      "transcriptionLine": 386
+    },
+    {
+      "id": "ye-ber-21a-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "ספק קרא ק\"ש",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ריש פ\"א",
+      "note": "בירושלמי ריש פ\"א מוכיח לה מדתני הקורא קודם לכן [לכה\"כ] לא יצא וקודם לכן לאו ספק הוא ע\"ש ובפנ\"מ",
+      "transcriptionLine": 387,
+      "verificationFlag": "chapter-only"
+    },
+    {
+      "id": "ye-ber-21a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "ספק התפלל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ריש פ\"א",
+      "note": "ע\"ש בירושלמי ריש פ\"א ובפ\"ד ה\"ד",
+      "transcriptionLine": 388,
+      "verificationFlag": "chapter-only"
+    },
+    {
+      "id": "ye-ber-21a-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "ספק התפלל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ריש פ\"א ובפ\"ד ה\"ד",
+      "note": "ע\"ש בירושלמי ריש פ\"א ובפ\"ד ה\"ד",
+      "transcriptionLine": 388
+    },
+    {
+      "id": "ye-ber-21a-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "ור' יוחנן אמר ולואי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Miketz 9",
+        "work": "Midrash Tanchuma",
+        "section": "Miketz 9",
+        "lines": null
+      },
+      "rawCitation": "תנחומא מקץ ט'",
+      "note": "תנחומא מקץ ט' מס' סופרים פי\"י ירושלמי פ\"א ה\"א והל' ג פ\"ד ה\"ד שבת פ\"א ה\"ב אמר דלטעמיה ס\"ל דיש להפסיק מתורה לתפלה",
+      "transcriptionLine": 389
+    },
+    {
+      "id": "ye-ber-21a-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "ור' יוחנן אמר ולואי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 1:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "1:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"א",
+      "note": "תנחומא מקץ ט' מס' סופרים פי\"י ירושלמי פ\"א ה\"א והל' ג פ\"ד ה\"ד שבת פ\"א ה\"ב אמר דלטעמיה ס\"ל דיש להפסיק מתורה לתפלה",
+      "transcriptionLine": 389
+    },
+    {
+      "id": "ye-ber-21a-yt-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "ור' יוחנן אמר ולואי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:4",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"א והל' ג פ\"ד ה\"ד",
+      "note": "תנחומא מקץ ט' מס' סופרים פי\"י ירושלמי פ\"א ה\"א והל' ג פ\"ד ה\"ד שבת פ\"א ה\"ב אמר דלטעמיה ס\"ל דיש להפסיק מתורה לתפלה",
+      "transcriptionLine": 389
+    },
+    {
+      "id": "ye-ber-21a-yt-08",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "ונזכר שהתפלל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ד",
+      "note": "בירושלמי פ\"ד ה\"ד רב אמר חותך ושמואל אמר אינו חותך",
+      "transcriptionLine": 390
+    },
+    {
+      "id": "ye-ber-21a-yt-09",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "ואמר לך גוברין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם פליגי כרנ\"י ור\"א מ\"א חותך ומ\"א גומר כל אותה הברכה ושם הכל מודים בחונן הדעת שגומר אותה",
+      "transcriptionLine": 391,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-21a-yt-10",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "אם יכול לחדש בה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:6",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:6",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ו",
+      "note": "בירושלמי פ\"ד ה\"ו איתא בשם מתפלל עמהם וי\"א לחדש בה ורב בעצמו ס\"ל התם תחלה דבעי חידוש דבר ועי' רש\"ב שם ופנ\"מ",
+      "transcriptionLine": 392
+    },
+    {
+      "id": "ye-ber-21b-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "משום דלא אתחיל בה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ד",
+      "note": "סברת חילוק זה נזכר גם בירושלמי פ\"ד ה\"ד למ\"ש בפנ\"מ שם",
+      "transcriptionLine": 396
+    },
+    {
+      "id": "ye-ber-21b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "עד שלא יגיע",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:2",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי והוא בפ\"ג ה\"ב",
+      "note": "עתוס' בשם ירושלמי והוא בפ\"ג ה\"ב ופ\"ד ה\"ו ומ\"ש בתוס' בא ומצאן מתפללים על סמוך בפ\"ג ה\"ב איתא שם מוסיף רק בפ\"ד ה\"ו וגם שם מוחקו הרא\"ש ע\"ש ובפנ\"מ",
+      "transcriptionLine": 397
+    },
+    {
+      "id": "ye-ber-21b-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "עד שלא יגיע",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:6",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:6",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי והוא בפ\"ג ה\"ב ופ\"ד ה\"ו",
+      "note": "עתוס' בשם ירושלמי והוא בפ\"ג ה\"ב ופ\"ד ה\"ו ומ\"ש בתוס' בא ומצאן מתפללים על סמוך בפ\"ג ה\"ב איתא שם מוסיף רק בפ\"ד ה\"ו וגם שם מוחקו הרא\"ש ע\"ש ובפנ\"מ",
+      "transcriptionLine": 397
+    },
+    {
+      "id": "ye-ber-21b-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "אתי תוך תוך",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 148",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "148",
+        "lines": null
+      },
+      "rawCitation": "ילקוט מקץ קמח",
+      "note": "ילקוט מקץ קמח. ובב\"ר פל\"ח ובירושלמי פ\"ז ה\"ג וסנהדרין פ\"א ה\"ד יליף מהאי מתוך שכברא ורמז צ\"ז בתוך הבלים ומסיק דבני ישראל בני ישראל דריש ג\"ש ובסנהדרין פ\"א ה\"א איתא ג\"ש עדה עדה ובשביעית פ\"ד ה\"ג מייתי ג\"ש מתוך ולא זיכר שם מחי…",
+      "transcriptionLine": 398
+    },
+    {
+      "id": "ye-ber-21b-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "אתי תוך תוך",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 38",
+        "work": "Bereshit Rabbah",
+        "section": "38",
+        "lines": null
+      },
+      "rawCitation": "ובב\"ר פל\"ח",
+      "note": "ילקוט מקץ קמח. ובב\"ר פל\"ח ובירושלמי פ\"ז ה\"ג וסנהדרין פ\"א ה\"ד יליף מהאי מתוך שכברא ורמז צ\"ז בתוך הבלים ומסיק דבני ישראל בני ישראל דריש ג\"ש ובסנהדרין פ\"א ה\"א איתא ג\"ש עדה עדה ובשביעית פ\"ד ה\"ג מייתי ג\"ש מתוך ולא זיכר שם מחי…",
+      "transcriptionLine": 398
+    },
+    {
+      "id": "ye-ber-21b-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "אתי תוך תוך",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 7:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "7:3",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ז ה\"ג",
+      "note": "ילקוט מקץ קמח. ובב\"ר פל\"ח ובירושלמי פ\"ז ה\"ג וסנהדרין פ\"א ה\"ד יליף מהאי מתוך שכברא ורמז צ\"ז בתוך הבלים ומסיק דבני ישראל בני ישראל דריש ג\"ש ובסנהדרין פ\"א ה\"א איתא ג\"ש עדה עדה ובשביעית פ\"ד ה\"ג מייתי ג\"ש מתוך ולא זיכר שם מחי…",
+      "transcriptionLine": 398
+    },
+    {
+      "id": "ye-ber-21b-yal-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "והאריב\"ל מנין",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 883",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "883",
+        "lines": null
+      },
+      "rawCitation": "ילקוט ואתחנן תתפג",
+      "note": "ילקוט ואתחנן תתפג ובירושלמי פ\"ג ה\"ד דקאמר דאפי' ממחן תורה דגם לשמוע אסור ג\"כ ע\"כ על האי דרשא סמיך",
+      "transcriptionLine": 399
+    },
+    {
+      "id": "ye-ber-21b-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "והאריב\"ל מנין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ג ה\"ד",
+      "note": "ילקוט ואתחנן תתפג ובירושלמי פ\"ג ה\"ד דקאמר דאפי' ממחן תורה דגם לשמוע אסור ג\"כ ע\"כ על האי דרשא סמיך",
+      "transcriptionLine": 399
+    },
+    {
+      "id": "ye-ber-21b-yal-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "בן עזאי",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 347",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "347",
+        "lines": null
+      },
+      "rawCitation": "ילקוט משפטים שמז",
+      "note": "ילקוט משפטים שמז ובירושלמי סנהדרין פ\"ז הי\"ג ע\"ש ר' יהודה וע\"ש הוא דהכא מהכא הוא מקור סברא דר' יהודה דלא דריש סמוכין ובמכילתא משפטים פי\"ז ע\"ש ריה\"ג וגבי שס הגר\"א כן עולי",
+      "transcriptionLine": 400
+    },
+    {
+      "id": "ye-ber-21b-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "בן עזאי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta d'Rabbi Yishmael",
+        "work": "Mekhilta d'Rabbi Yishmael",
+        "section": "Mishpatim parsha 17",
+        "lines": null
+      },
+      "rawCitation": "ובמכילתא משפטים פי\"ז",
+      "note": "ילקוט משפטים שמז ובירושלמי סנהדרין פ\"ז הי\"ג ע\"ש ר' יהודה וע\"ש הוא דהכא מהכא הוא מקור סברא דר' יהודה דלא דריש סמוכין ובמכילתא משפטים פי\"ז ע\"ש ריה\"ג וגבי שס הגר\"א כן עולי",
+      "transcriptionLine": 400,
+      "verificationFlag": "unnumbered"
+    },
+    {
+      "id": "ye-ber-21b-mid-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "אוב וידעוני",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta d'Rabbi Yishmael",
+        "work": "Mekhilta d'Rabbi Yishmael",
+        "section": "Mishpatim parsha 17",
+        "lines": null
+      },
+      "rawCitation": "מכילתא משפטים שם",
+      "note": "מכילתא משפטים שם ילקוט שם וקדושים תרז ומרבו",
+      "transcriptionLine": 401,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-21b-yal-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "ר' יהודה אומר",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 973",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "973",
+        "lines": null
+      },
+      "rawCitation": "ילקוט ראה תתקעג",
+      "note": "ילקוט ראה תתקעג ועי' ירושלמי יבמות פ\"א ה\"א ופי\"א ה\"א ושם ר\"י מודה במקום היינו שאין לוקין עליו...",
+      "transcriptionLine": 402
+    },
+    {
+      "id": "ye-ber-21b-yal-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "כל המלמד",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 885",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "885",
+        "lines": null
+      },
+      "rawCitation": "ילקוט ואתחנן תתפה",
+      "note": "ילקוט ואתחנן תתפה ועי' קדושין ל. דהאי דהכא ארישא והיא העובדא שבירושל' שבת פ\"א ה\"ב וקדושין פ\"א ה\"ז הנזכר בבית המדרש וטלית מנר הוא ע\"ש",
+      "transcriptionLine": 403
+    },
+    {
+      "id": "ye-ber-21b-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "תנן זב",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "הירושלמי בפרקין ה\"ד",
+      "note": "לפי הירושלמי בפרקין ה\"ד וה\"ה דר' יהודה רק באין מים מחיר לא קשיא כלל דאיכא לאוקמי שם בדאיכא מים",
+      "transcriptionLine": 404,
+      "verificationFlag": "chapter-from-פרקין"
+    },
+    {
+      "id": "ye-ber-21b-yt-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "תנן זב",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "הירושלמי בפרקין ה\"ד וה\"ה",
+      "note": "לפי הירושלמי בפרקין ה\"ד וה\"ה דר' יהודה רק באין מים מחיר לא קשיא כלל דאיכא לאוקמי שם בדאיכא מים",
+      "transcriptionLine": 404,
+      "verificationFlag": "halakha-continues-chapter"
+    },
+    {
+      "id": "ye-ber-21b-yt-08",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "דמעיקרא לאו בר טבילה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ג ה\"ה",
+      "note": "עי' ירושלמי פ\"ג ה\"ה ובפנ\"מ שם",
+      "transcriptionLine": 405
+    },
+    {
+      "id": "ye-ber-22a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "הזבים והמצורעים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ד",
+      "note": "בירושלמי פ\"ג ה\"ד איתא וזכין וחבות נדות ויולדות. מוכח מזה דלא כהמנהג שבש\"ע סי' קפ\"ח דנדה אסורה להזכיר השם ועמ\"א שם",
+      "transcriptionLine": 410
+    },
+    {
+      "id": "ye-ber-22a-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "ר' יוסי אומר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ד",
+      "note": "בירושלמי פ\"ג ה\"ד ובשבת פ\"א ה\"ב ג\"כ ע\"ש ר' יוסי",
+      "transcriptionLine": 411
+    },
+    {
+      "id": "ye-ber-22a-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "תני ר' יהודה בן בתירה",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 306",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "306",
+        "lines": null
+      },
+      "rawCitation": "ילקוט ירמיה שו",
+      "note": "ילקוט ירמיה שו",
+      "transcriptionLine": 413
+    },
+    {
+      "id": "ye-ber-22a-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "מעשה בתלמיד",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ד",
+      "note": "בירושלמי פ\"ג ה\"ד איתא שהתחיל לקרות בתורה וכיון שהגיע לאזכרה התחיל למגמם",
+      "transcriptionLine": 414
+    },
+    {
+      "id": "ye-ber-22a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "נהוג עלמא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם איתא נתיגין תמן היינו בבבל",
+      "transcriptionLine": 415,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-22a-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "בטלה לטבילותיה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי דפרקין",
+      "note": "לפי הפ\"מ בירושלמי דפרקין היינו דעת ר' חנינא ובבלי קאמר ר\"ח לקמן דגדול גדול כו' ועי' הרא\"ש שם ופנ\"מ",
+      "transcriptionLine": 417,
+      "verificationFlag": "chapter-from-פרקין, chapter-only"
+    },
+    {
+      "id": "ye-ber-22a-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "בע\"ק שנתנו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם בע\"ק חולה וכ\"ה במתני' דמקואות פ\"ג מ\"ד ובתוספתא כאן פ\"ב וכן יש לגרוס הכא ומ\"ש דקאמר לחייב ר\"ש הלא חולה לאנוסין",
+      "transcriptionLine": 418,
+      "verificationFlag": "chapter-from-פרקין, chapter-only, ibid"
+    },
+    {
+      "id": "ye-ber-22a-tos-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "בע\"ק שנתנו",
+      "category": "yefeh-einayim",
+      "targetCategory": "tosefta",
+      "targetRef": {
+        "sefariaRef": "Tosefta Berakhot 2",
+        "work": "Tosefta Berakhot",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "ובתוספתא כאן פ\"ב",
+      "note": "בירושלמי שם בע\"ק חולה וכ\"ה במתני' דמקואות פ\"ג מ\"ד ובתוספתא כאן פ\"ב וכן יש לגרוס הכא ומ\"ש דקאמר לחייב ר\"ש הלא חולה לאנוסין",
+      "transcriptionLine": 418
+    },
+    {
+      "id": "ye-ber-22a-yt-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "משום ביטול פ\"ו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ד",
+      "note": "בירושלמי פ\"ג ה\"ד מפני נשי גליל ע\"ש ומ\"ש כאן משום ביטול תורה התם לדרשה טעם ביטול תורה לתיקון הטבילה ע\"ש",
+      "transcriptionLine": 419
+    },
+    {
+      "id": "ye-ber-22a-yt-08",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "מה טיבן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם ע\"ש ר\"ח מה טובלי שחרית עושין פס",
+      "transcriptionLine": 421,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-22a-yt-09",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "אר\"ח גדר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם הוא ע\"ש ריב\"ל",
+      "transcriptionLine": 422,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-22a-yt-10",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "אלא לחולה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ג ה\"ה",
+      "note": "עמש\"ל ד\"ה בע\"ק ובירושלמי פ\"ג ה\"ה איתא ג\"כ חילוק זה",
+      "transcriptionLine": 424
+    },
+    {
+      "id": "ye-ber-22b-tos-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22b",
+        "lines": null
+      },
+      "sourceAnchor": "אמר רבא הלכתא",
+      "category": "yefeh-einayim",
+      "targetCategory": "tosefta",
+      "targetRef": {
+        "sefariaRef": "Tosefta Berakhot 2",
+        "work": "Tosefta Berakhot",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "ותוספתא פ\"ב",
+      "note": "קשה כיון דלחולה ט' קבין לא משכחת לה איך מתוקמא מתני' דמקואות פ\"ג מ\"ד ותוספתא פ\"ב ועפנ\"מ היטבתי ושם והרשב\"א גי' אחרת כאן ע\"ש",
+      "transcriptionLine": 429
+    },
+    {
+      "id": "ye-ber-22b-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22b",
+        "lines": null
+      },
+      "sourceAnchor": "בע\"ק שנתנו עליו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ד",
+      "note": "בירושלמי פ\"ג ה\"ד איתא שם בע\"ק חולה",
+      "transcriptionLine": 430
+    },
+    {
+      "id": "ye-ber-23a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "אם שהה כדי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ב",
+      "note": "בירושלמי פ\"ג ה\"ב ומגילה פ\"ב ה\"ב איתא הכי ר' חונא אמר משום ר' יהודה שאמר משום ריה\"ג אם הפסיק בה כדי לקרות את כולה לא יצא י\"ח",
+      "transcriptionLine": 436
+    },
+    {
+      "id": "ye-ber-23a-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "הנצרך לנקביו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ג ה\"ג",
+      "note": "ירושלמי פ\"ג ה\"ג מגילה פ\"א ה\"ט ושם איתא בדקים אבל בגסים אם יכול לסבול יסבול",
+      "transcriptionLine": 437
+    },
+    {
+      "id": "ye-ber-23a-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "הנצרך כו' משום שנאמר",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 84",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "84",
+        "lines": null
+      },
+      "rawCitation": "ילקוט קהלת פ\"ד",
+      "note": "ילקוט קהלת קס\"ר פ\"ד ע\"ש ר' ובירושלמי פ\"ג ה\"ג מגילה פ\"א ה\"ט ע\"ש ר' אידי בר' שמעון א\"ר יוחנן ילקוט עמוס תתקמ",
+      "transcriptionLine": 438
+    },
+    {
+      "id": "ye-ber-23a-yal-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "הנצרך כו' משום שנאמר",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 200",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "200",
+        "lines": null
+      },
+      "rawCitation": "ילקוט קהלת ר'",
+      "note": "ילקוט קהלת קס\"ר פ\"ד ע\"ש ר' ובירושלמי פ\"ג ה\"ג מגילה פ\"א ה\"ט ע\"ש ר' אידי בר' שמעון א\"ר יוחנן ילקוט עמוס תתקמ",
+      "transcriptionLine": 438
+    },
+    {
+      "id": "ye-ber-23a-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "הנצרך כו' משום שנאמר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ג ה\"ג",
+      "note": "ילקוט קהלת קס\"ר פ\"ד ע\"ש ר' ובירושלמי פ\"ג ה\"ג מגילה פ\"א ה\"ט ע\"ש ר' אידי בר' שמעון א\"ר יוחנן ילקוט עמוס תתקמ",
+      "transcriptionLine": 438
+    },
+    {
+      "id": "ye-ber-23a-yal-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "הנצרך כו' משום שנאמר",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 940",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "940",
+        "lines": null
+      },
+      "rawCitation": "ילקוט עמוס תתקמ",
+      "note": "ילקוט קהלת קס\"ר פ\"ד ע\"ש ר' ובירושלמי פ\"ג ה\"ג מגילה פ\"א ה\"ט ע\"ש ר' אידי בר' שמעון א\"ר יוחנן ילקוט עמוס תתקמ",
+      "transcriptionLine": 438
+    },
+    {
+      "id": "ye-ber-23a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "שמור נקביך",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ג ה\"ג",
+      "note": "בקה\"ר שם ובירושלמי פ\"ג ה\"ג מגילה פ\"א ה\"ט ע\"ש ר' אלכסנדרי וכן בילקוט קהלת",
+      "transcriptionLine": 439
+    },
+    {
+      "id": "ye-ber-23a-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "בראשונה היו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ג ה\"ג",
+      "note": "ירושלמי פ\"ג ה\"ג בשינוי דשם איתא בראשונה היו נותנין לתכריכן ונוטלין אותן ועוכרין התקינו שיהו מניחים בחורין וכשארע אותו מעשה כו'",
+      "transcriptionLine": 440
+    },
+    {
+      "id": "ye-ber-23a-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "ל\"ש אלא שיש שהות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם הוא ג\"כ ע\"ש ר\"י בר אחא א\"ר זעירא (דהיינו ר' זירא דהכא)",
+      "transcriptionLine": 441,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-23a-yt-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "דר' יוחנן כי הוה בעי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ג",
+      "note": "כן איתא בירושלמי פ\"ג ה\"ג רק דשם משמע דקאי לבית המים והכא מיירי בבהכ\"ס ועמ\"ש בע\"ב לקמן",
+      "transcriptionLine": 442
+    },
+    {
+      "id": "ye-ber-23b-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23b",
+        "lines": null
+      },
+      "sourceAnchor": "ולא ישן בהם",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ג",
+      "note": "בירושלמי פ\"ג ה\"ג איתא ישן בהם שינת עראי כו' אך התם מיירי בנטוש בהם והכא מיירי בדנקט להו בידיה דכה\"ג גרע כדאיתא בסוכה כו ב... וע\"כ לומר ככת\"מ פ\"ד מהל' תפילין הט\"ו והכא מיירי כל הברייתא בידו ובירושלמי בלבוש כנ\"ל",
+      "transcriptionLine": 446
+    },
+    {
+      "id": "ye-ber-23b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23b",
+        "lines": null
+      },
+      "sourceAnchor": "אמר שמואל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "לענין מעות איתא בירושלמי פ\"ג ה\"ה א\"ר שמואל בר רב יצחק אמר חונא לא יעמוד אדם ויתפלל ומין מעתו בידו",
+      "transcriptionLine": 447
+    },
+    {
+      "id": "ye-ber-23b-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23b",
+        "lines": null
+      },
+      "sourceAnchor": "בהכ\"ס עראי דאיכא ניצוצות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ג",
+      "note": "בירושלמי פ\"ג ה\"ג מוכח דס\"ל דגם להשתין מותר בתפילין בידו ע\"ש ובפנ\"מ",
+      "transcriptionLine": 448
+    },
+    {
+      "id": "ye-ber-23b-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23b",
+        "lines": null
+      },
+      "sourceAnchor": "א\"ר יצחק הנכנס",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 2:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "2:3",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי כאן פ\"ב ה\"ג",
+      "note": "ואכילת עראי אוכל כאן כדאיתא בבלי סוכה ובירושלמי כאן פ\"ב ה\"ג וע\"ש אי מברך אח\"כ עליהן",
+      "transcriptionLine": 449
+    },
+    {
+      "id": "ye-ber-23b-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23b",
+        "lines": null
+      },
+      "sourceAnchor": "תחת מראשותיו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה איתא חולץ תפיליו מרשות המטה ולא למרגלות המטה ועי' מס' סופרים פ\"ג ה\"י",
+      "transcriptionLine": 450
+    },
+    {
+      "id": "ye-ber-24a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24a",
+        "lines": null
+      },
+      "sourceAnchor": "האשה יושבת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 8:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "8:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ברכות פ\"ח ה\"ג",
+      "note": "לפי גי' הספרים הוא בירושלמי ברכות פ\"ח ה\"ג ובחלה פ\"ב ה\"א אך הגר\"א מוחקה משם ומגיה משנה אחרת במקומה ע\"ש",
+      "transcriptionLine": 457
+    },
+    {
+      "id": "ye-ber-24a-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24a",
+        "lines": null
+      },
+      "sourceAnchor": "א\"ר חנינא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ה",
+      "note": "בירושלמי פ\"ד ה\"ה ואיתא שם אבל לא רוקק והכא איתא ורק. ואפשר כדמסיק דהיא מבליע בהפסקותו דהבבלי קרי ליה רק ובירושלמי קרי ליה לא רק שלא היה רוקק לארץ",
+      "transcriptionLine": 461
+    },
+    {
+      "id": "ye-ber-24b-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24b",
+        "lines": null
+      },
+      "sourceAnchor": "המגביה קולו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "מירושלמי פ\"ד ה\"א",
+      "note": "לקמן לח ב' ילפי מקראי דחנה דאסור להגביה קולו. והכא מיירי בקול גדול כנביאי השקר והתם שלא להשמיע קולו כלל כמוכח מירושלמי פ\"ד ה\"א ממ\"ש לקמן בר בא פליגא ע\"ש",
+      "transcriptionLine": 465
+    },
+    {
+      "id": "ye-ber-24b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24b",
+        "lines": null
+      },
+      "sourceAnchor": "המתעטש",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה ע\"ש תני ר' חלפתא בן שאול",
+      "transcriptionLine": 466
+    },
+    {
+      "id": "ye-ber-24b-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24b",
+        "lines": null
+      },
+      "sourceAnchor": "מבליעו באפרקסותו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בגי' הראב\"ד בירושלמי פ\"ג ה\"ה אם באה לפתוח מותר היינו הך דהכא",
+      "transcriptionLine": 467
+    },
+    {
+      "id": "ye-ber-24b-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24b",
+        "lines": null
+      },
+      "sourceAnchor": "לא שנו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "מהירושלמי פ\"ד ה\"א",
+      "note": "מהירושלמי פ\"ד ה\"א משמע דלא ס\"ל זה החילוק מדמוכיח מרב שהגבי' קולו לפליג ע\"ז ואמת לא היה יכול לכוין בלחש",
+      "transcriptionLine": 468
+    },
+    {
+      "id": "ye-ber-24b-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24b",
+        "lines": null
+      },
+      "sourceAnchor": "ומבית הכסא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ד",
+      "note": "בירושלמי פ\"ג ה\"ד איכא פלוגתא חזקיה אמר מותר ר' יסא אמר אסור ע\"ש",
+      "transcriptionLine": 469
+    },
+    {
+      "id": "ye-ber-24b-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24b",
+        "lines": null
+      },
+      "sourceAnchor": "ר' אבהו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:6",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:6",
+        "lines": null
+      },
+      "rawCitation": "הירושלמי פ\"ג ה\"ו",
+      "note": "הכא קאמר לידי לא ס\"ל וכתב התוספות משום תרתי מילי חדא דסבירא לי מ\"א אברא. לשיטת הירושלמי פ\"ג ה\"ו ומגילה פ\"ב ה\"ג ס\"ל גם לר' יוחנן מותר לגרם...",
+      "transcriptionLine": 470
+    },
+    {
+      "id": "ye-ber-24b-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24b",
+        "lines": null
+      },
+      "sourceAnchor": "היה מהלך במבואות",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 367",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "367",
+        "lines": null
+      },
+      "rawCitation": "ילקוט יחזקאל שסז",
+      "note": "ילקוט יחזקאל שסז",
+      "transcriptionLine": 471
+    },
+    {
+      "id": "ye-ber-25a-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "אתמר צואה",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 823",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "823",
+        "lines": null
+      },
+      "rawCitation": "ילקוט תהלים תתכג",
+      "note": "ילקוט תהלים תתכג ובירושלמי חלה פ\"ב סוף ה\"א איתא שם דר\"ה ס\"ל נוגע בבשרו אסור ובבבלי איתא דר\"ה ס\"ל מותר ועפ\"מ שם",
+      "transcriptionLine": 476
+    },
+    {
+      "id": "ye-ber-25a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "ממקום שפסק",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה ע\"ש ר' אמי",
+      "transcriptionLine": 477
+    },
+    {
+      "id": "ye-ber-25a-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "ולא צואת תרנגולין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה ובלבד בתרנגולת אדום. עוד בתוס' ובלבד של חמור בירושלמי שם איתא עוד וכלבים ועי' רשב\"א",
+      "transcriptionLine": 479
+    },
+    {
+      "id": "ye-ber-25a-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "לא יקרא אדם",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם חשיב ג\"כ צואת נמיס",
+      "transcriptionLine": 480,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-25a-yal-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "החמא עומד",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 553",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "553",
+        "lines": null
+      },
+      "rawCitation": "ילקוט מצורע תקנג",
+      "note": "ילקוט מצורע תקנג ת\"כ תזריע פרשה ה' סוף פי\"ג",
+      "transcriptionLine": 481
+    },
+    {
+      "id": "ye-ber-25a-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "החמא עומד",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Tazria",
+        "work": "Sifra",
+        "section": "תזריע פרשה ה'",
+        "lines": null
+      },
+      "rawCitation": "ת\"כ תזריע פרשה ה'",
+      "note": "ילקוט מצורע תקנג ת\"כ תזריע פרשה ה' סוף פי\"ג",
+      "transcriptionLine": 481,
+      "verificationFlag": "unnumbered"
+    },
+    {
+      "id": "ye-ber-25a-yal-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "דר' יוחנן רמי",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 934",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "934",
+        "lines": null
+      },
+      "rawCitation": "ילקוט תצא תתקלד",
+      "note": "ילקוט תצא תתקלד",
+      "transcriptionLine": 482
+    },
+    {
+      "id": "ye-ber-25a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "פי חזיר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ג",
+      "note": "בירושלמי פ\"ג ה\"ג ע\"ש מר עוקבא",
+      "transcriptionLine": 483
+    },
+    {
+      "id": "ye-ber-25a-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "כ\"ז שמטפיחין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה הוא ע\"ש ר' אבא אמר רב ועליה קאי גיהנם התם דהיינו בשם רב כדאיתא הכא ופליגי אליבא דרב",
+      "transcriptionLine": 484
+    },
+    {
+      "id": "ye-ber-25a-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "שרא ליה מארי לגניבא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "לירושלמי פ\"ג ה\"ה",
+      "note": "לפי באורי בפנ\"מ לירושלמי פ\"ג ה\"ה איתא הך קושי' על גניבא ותירוץ בירושלמי שם עיין שם",
+      "transcriptionLine": 485
+    },
+    {
+      "id": "ye-ber-25b-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "דא\"ר יוחנן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ג",
+      "note": "בירושלמי פ\"ג ה\"ג ע\"ש מר עוקבא ועי' פ\"ד ה\"ב",
+      "transcriptionLine": 489
+    },
+    {
+      "id": "ye-ber-25b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "דא\"ר יוחנן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:2",
+        "lines": null
+      },
+      "rawCitation": "פ\"ד ה\"ב",
+      "note": "בירושלמי פ\"ג ה\"ג ע\"ש מר עוקבא ועי' פ\"ד ה\"ב",
+      "transcriptionLine": 489,
+      "verificationFlag": "work-inferred"
+    },
+    {
+      "id": "ye-ber-25b-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "במים עכורים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם קאמר הכי סתמא דירושלמי ועפ\"מ פ\"ג ה\"ג דמוכיח מזה דס\"ל להירושלמי לנו רואה את הערוה אסור...",
+      "transcriptionLine": 490,
+      "verificationFlag": "work-inferred, ibid"
+    },
+    {
+      "id": "ye-ber-25b-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "במים עכורים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "דירושלמי ועפ\"מ פ\"ג ה\"ג",
+      "note": "בירושלמי שם קאמר הכי סתמא דירושלמי ועפ\"מ פ\"ג ה\"ג דמוכיח מזה דס\"ל להירושלמי לנו רואה את הערוה אסור...",
+      "transcriptionLine": 490,
+      "verificationFlag": "unrecognized-word-before-chapter \"ועפ\"מ\" (another tractate?)"
+    },
+    {
+      "id": "ye-ber-25b-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "צואה מכוסה",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 934",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "934",
+        "lines": null
+      },
+      "rawCitation": "ילקוט תצא תתקלד",
+      "note": "ילקוט תצא תתקלד",
+      "transcriptionLine": 491
+    },
+    {
+      "id": "ye-ber-25b-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "צואה כ\"ש",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה על שם ר' בנימין בר יפת משמיה דר' יוחנן",
+      "transcriptionLine": 492
+    },
+    {
+      "id": "ye-ber-25b-yal-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "א\"ר יהודה כותי ערום",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 49",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "49",
+        "lines": null
+      },
+      "rawCitation": "ילקוט נח מט",
+      "note": "ילקוט נח מט תצא תתקלד יחזקאל שסב",
+      "transcriptionLine": 494
+    },
+    {
+      "id": "ye-ber-25b-yal-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "א\"ר יהודה כותי ערום",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 934",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "934",
+        "lines": null
+      },
+      "rawCitation": "ילקוט תצא תתקלד",
+      "note": "ילקוט נח מט תצא תתקלד יחזקאל שסב",
+      "transcriptionLine": 494
+    },
+    {
+      "id": "ye-ber-25b-yal-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "א\"ר יהודה כותי ערום",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 362",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "362",
+        "lines": null
+      },
+      "rawCitation": "ילקוט יחזקאל שסב",
+      "note": "ילקוט נח מט תצא תתקלד יחזקאל שסב",
+      "transcriptionLine": 494
+    },
+    {
+      "id": "ye-ber-25b-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "כמה כו' רביעית",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה ומסיק דל' לכלי קטן וחסד לכלי גדול",
+      "transcriptionLine": 495
+    },
+    {
+      "id": "ye-ber-25b-yt-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "גרף של רעי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם הברייתא בשינוי קצת והגר\"א מגיה גי' הברייתא שם כהבבלי",
+      "transcriptionLine": 496,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-25b-yt-08",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "ר\"ש בן אלעזר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה איתא אפי' טרקלין עשרה על עשרה כו'",
+      "transcriptionLine": 497
+    },
+    {
+      "id": "ye-ber-25b-yt-09",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "הלכה כרשב\"א",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה ע\"ש ר' יעקב בר אחא בשם ר' חייא בר ווא תורי ר' חנינא תרמיה כהדא דרשב\"א",
+      "transcriptionLine": 498
+    },
+    {
+      "id": "ye-ber-25b-yt-10",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "בית שיש בו ס\"ת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה ע\"ש ר' חונא",
+      "transcriptionLine": 499
+    },
+    {
+      "id": "ye-ber-25b-yt-11",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "לא שנו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ה",
+      "note": "בירושלמי פ\"ג ה\"ה הוא ע\"ש סתמא דירושלמי ועי' סנהדרין פ\"י ה\"ב",
+      "transcriptionLine": 500
+    },
+    {
+      "id": "ye-ber-26a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26a",
+        "lines": null
+      },
+      "sourceAnchor": "אריב\"ל ס\"ת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ברכות פ\"ג ה\"ה",
+      "note": "בירושלמי ברכות פ\"ג ה\"ה ואם היה נתון בחלון שיש בו עשרה טפחים מותר להטיל רשות לעצמו",
+      "transcriptionLine": 506
+    },
+    {
+      "id": "ye-ber-26a-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26a",
+        "lines": null
+      },
+      "sourceAnchor": "בהכ\"ס שאמרו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ג",
+      "note": "בירושלמי פ\"ג ה\"ג הוא דברי ר' זירא",
+      "transcriptionLine": 507
+    },
+    {
+      "id": "ye-ber-26a-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26a",
+        "lines": null
+      },
+      "sourceAnchor": "פרק ד תפלת השחר",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Devarim Rabbah 8",
+        "work": "Devarim Rabbah",
+        "section": "8",
+        "lines": null
+      },
+      "rawCitation": "דב\"ר פ\"ח",
+      "note": "דב\"ר (פ\"ח תנחומא תשא) תוספתא פ\"ג",
+      "transcriptionLine": 510,
+      "verificationFlag": "דב\"ר-read-as-Devarim-Rabbah, anchor-is-chapter-heading"
+    },
+    {
+      "id": "ye-ber-26a-tos-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26a",
+        "lines": null
+      },
+      "sourceAnchor": "פרק ד תפלת השחר",
+      "category": "yefeh-einayim",
+      "targetCategory": "tosefta",
+      "targetRef": {
+        "sefariaRef": "Tosefta Berakhot 3",
+        "work": "Tosefta Berakhot",
+        "section": "3",
+        "lines": null
+      },
+      "rawCitation": "תוספתא פ\"ג",
+      "note": "דב\"ר (פ\"ח תנחומא תשא) תוספתא פ\"ג",
+      "transcriptionLine": 510,
+      "verificationFlag": "anchor-is-chapter-heading"
+    },
+    {
+      "id": "ye-ber-26a-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26a",
+        "lines": null
+      },
+      "sourceAnchor": "ותיקין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 1:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "1:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"א ה\"ב",
+      "note": "בירושלמי פ\"א ה\"ב ע\"ש מר עוקבא ועי' פ\"ד ה\"א ילקוט תהלים תתמ",
+      "transcriptionLine": 511
+    },
+    {
+      "id": "ye-ber-26a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26a",
+        "lines": null
+      },
+      "sourceAnchor": "ותיקין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "פ\"ד ה\"א",
+      "note": "בירושלמי פ\"א ה\"ב ע\"ש מר עוקבא ועי' פ\"ד ה\"א ילקוט תהלים תתמ",
+      "transcriptionLine": 511,
+      "verificationFlag": "work-inferred"
+    },
+    {
+      "id": "ye-ber-26a-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26a",
+        "lines": null
+      },
+      "sourceAnchor": "ותיקין",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 840",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "840",
+        "lines": null
+      },
+      "rawCitation": "ילקוט תהלים תתמ",
+      "note": "בירושלמי פ\"א ה\"ב ע\"ש מר עוקבא ועי' פ\"ד ה\"א ילקוט תהלים תתמ",
+      "transcriptionLine": 511
+    },
+    {
+      "id": "ye-ber-26a-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26a",
+        "lines": null
+      },
+      "sourceAnchor": "מעוות לא יוכל לתקן",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Kohelet Rabbah 2",
+        "work": "Kohelet Rabbah",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "קה\"ר פ\"ב",
+      "note": "קה\"ר פ\"ב ילקוט שם",
+      "transcriptionLine": 512
+    },
+    {
+      "id": "ye-ber-26b-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "טעה ולא הזכיר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 5:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "5:3",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ה ה\"ג",
+      "note": "ירושלמי פ\"ה ה\"ג תענית פ\"א ה\"א ושם אמר עלה ר\"ז בשם רב הונא מחזירין אותו כטועה תפלה. ובתוס' כ\"ט ב' ד\"ה הא",
+      "transcriptionLine": 516
+    },
+    {
+      "id": "ye-ber-26b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "תפלות אבות תקנום",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א",
+      "note": "ירושלמי פ\"ד ה\"א ופסחים פ\"ה ה\"א ב\"ר פס\"ח ופ\"ס במד\"ר פ\"ב תנחומא חיי ומקץ שוח\"ט סי' נ\"ה ילקוט ויצא פו תהלים תתעז ע\"ש ריב\"ל",
+      "transcriptionLine": 517
+    },
+    {
+      "id": "ye-ber-26b-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "תפלות אבות תקנום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 68",
+        "work": "Bereshit Rabbah",
+        "section": "68",
+        "lines": null
+      },
+      "rawCitation": "ב\"ר פס\"ח",
+      "note": "ירושלמי פ\"ד ה\"א ופסחים פ\"ה ה\"א ב\"ר פס\"ח ופ\"ס במד\"ר פ\"ב תנחומא חיי ומקץ שוח\"ט סי' נ\"ה ילקוט ויצא פו תהלים תתעז ע\"ש ריב\"ל",
+      "transcriptionLine": 517
+    },
+    {
+      "id": "ye-ber-26b-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "תפלות אבות תקנום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 60",
+        "work": "Bereshit Rabbah",
+        "section": "60",
+        "lines": null
+      },
+      "rawCitation": "ופ\"ס",
+      "note": "ירושלמי פ\"ד ה\"א ופסחים פ\"ה ה\"א ב\"ר פס\"ח ופ\"ס במד\"ר פ\"ב תנחומא חיי ומקץ שוח\"ט סי' נ\"ה ילקוט ויצא פו תהלים תתעז ע\"ש ריב\"ל",
+      "transcriptionLine": 517
+    },
+    {
+      "id": "ye-ber-26b-mid-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "תפלות אבות תקנום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 2",
+        "work": "Bamidbar Rabbah",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "במד\"ר פ\"ב",
+      "note": "ירושלמי פ\"ד ה\"א ופסחים פ\"ה ה\"א ב\"ר פס\"ח ופ\"ס במד\"ר פ\"ב תנחומא חיי ומקץ שוח\"ט סי' נ\"ה ילקוט ויצא פו תהלים תתעז ע\"ש ריב\"ל",
+      "transcriptionLine": 517
+    },
+    {
+      "id": "ye-ber-26b-mid-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "תפלות אבות תקנום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Chayei Sara",
+        "work": "Midrash Tanchuma",
+        "section": "Chayei Sara",
+        "lines": null
+      },
+      "rawCitation": "תנחומא חיי",
+      "note": "ירושלמי פ\"ד ה\"א ופסחים פ\"ה ה\"א ב\"ר פס\"ח ופ\"ס במד\"ר פ\"ב תנחומא חיי ומקץ שוח\"ט סי' נ\"ה ילקוט ויצא פו תהלים תתעז ע\"ש ריב\"ל",
+      "transcriptionLine": 517,
+      "verificationFlag": "no-siman"
+    },
+    {
+      "id": "ye-ber-26b-mid-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "תפלות אבות תקנום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 55",
+        "work": "Midrash Tehillim",
+        "section": "55",
+        "lines": null
+      },
+      "rawCitation": "שוח\"ט סי' נ\"ה",
+      "note": "ירושלמי פ\"ד ה\"א ופסחים פ\"ה ה\"א ב\"ר פס\"ח ופ\"ס במד\"ר פ\"ב תנחומא חיי ומקץ שוח\"ט סי' נ\"ה ילקוט ויצא פו תהלים תתעז ע\"ש ריב\"ל",
+      "transcriptionLine": 517
+    },
+    {
+      "id": "ye-ber-26b-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "תפלות אבות תקנום",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 86",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "86",
+        "lines": null
+      },
+      "rawCitation": "ילקוט ויצא פו",
+      "note": "ירושלמי פ\"ד ה\"א ופסחים פ\"ה ה\"א ב\"ר פס\"ח ופ\"ס במד\"ר פ\"ב תנחומא חיי ומקץ שוח\"ט סי' נ\"ה ילקוט ויצא פו תהלים תתעז ע\"ש ריב\"ל",
+      "transcriptionLine": 517
+    },
+    {
+      "id": "ye-ber-26b-yal-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "תפלות אבות תקנום",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 877",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "877",
+        "lines": null
+      },
+      "rawCitation": "ילקוט תהלים תתעז",
+      "note": "ירושלמי פ\"ד ה\"א ופסחים פ\"ה ה\"א ב\"ר פס\"ח ופ\"ס במד\"ר פ\"ב תנחומא חיי ומקץ שוח\"ט סי' נ\"ה ילקוט ויצא פו תהלים תתעז ע\"ש ריב\"ל",
+      "transcriptionLine": 517
+    },
+    {
+      "id": "ye-ber-26b-mid-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "ואין פגיעה אלא תפלה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta d'Rabbi Yishmael",
+        "work": "Mekhilta d'Rabbi Yishmael",
+        "section": "Beshalach parsha 2",
+        "lines": null
+      },
+      "rawCitation": "ובמכילתא בשלח פ\"ב",
+      "note": "תנחומא בשלח ירושלמי שם ומייתי מקרא ויפגעו בו בה' צבאות. ובמכילתא בשלח פ\"ב מייתי לתרוייהו קראי",
+      "transcriptionLine": 518,
+      "verificationFlag": "unnumbered"
+    },
+    {
+      "id": "ye-ber-26b-yal-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "מפ\"מ אמרו תפלות",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 877",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "877",
+        "lines": null
+      },
+      "rawCitation": "ילקוט תהלים תתעז",
+      "note": "ילקוט תהלים תתעז ע\"ש ריב\"ל ותמוה קצת דנקט מקודם גי' המדרש והירושלמי דריב\"ל ס\"ל כנגד אבות ואח\"כ קאמר בשם ריב\"ל כנגד תמידין כבבבלי",
+      "transcriptionLine": 519
+    },
+    {
+      "id": "ye-ber-26b-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "פלג מנחה אחרונה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"א",
+      "note": "כ\"ה ג\"כ בירושלמי פ\"ד ה\"א ומקשה שם הא תמיד נשחט בשמונה ומחצה ואיך אמרי' דזמן מנחה קטנה בט' ומחצה ומשני לה ע\"ש",
+      "transcriptionLine": 520
+    },
+    {
+      "id": "ye-ber-27a-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "היו לפניו ב'",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Devarim Rabbah 8",
+        "work": "Devarim Rabbah",
+        "section": "8",
+        "lines": null
+      },
+      "rawCitation": "דב\"ר פ\"ח",
+      "note": "דב\"ר פ\"ח עמ\"ח סי' רפ\"ו דבאין שהות לשניהם לכ\"ע מוסף קודמת משום דזה אין תשלומין ולמנחה יש תשלומין ובירושלמי מפורש דאדרבה בעי למימר דוקא באין שהות מיירי ועפנ\"מ",
+      "transcriptionLine": 524,
+      "verificationFlag": "דב\"ר-read-as-Devarim-Rabbah"
+    },
+    {
+      "id": "ye-ber-27a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "על תמיד של שחר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א",
+      "note": "ירושלמי פ\"ד ה\"א תענית פ\"ד ה\"ה. ונראה דהא דמשמע לר' יהודה דלא יותר מד' שעות הוא עפמ\"ש בירושלמי שם דהיה מעשה נסים כמשמעות הלשון האיר הקב\"ה עיניהם. ואין גם מעשה כ\"א לצורך שאין עת להמתין ועי' ויק\"ר פי\"ב",
+      "transcriptionLine": 527
+    },
+    {
+      "id": "ye-ber-27a-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "על תמיד של שחר",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 12",
+        "work": "Vayikra Rabbah",
+        "section": "12",
+        "lines": null
+      },
+      "rawCitation": "ויק\"ר פי\"ב",
+      "note": "ירושלמי פ\"ד ה\"א תענית פ\"ד ה\"ה. ונראה דהא דמשמע לר' יהודה דלא יותר מד' שעות הוא עפמ\"ש בירושלמי שם דהיה מעשה נסים כמשמעות הלשון האיר הקב\"ה עיניהם. ואין גם מעשה כ\"א לצורך שאין עת להמתין ועי' ויק\"ר פי\"ב",
+      "transcriptionLine": 527
+    },
+    {
+      "id": "ye-ber-27a-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "וחם השמש",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"א",
+      "note": "בירושלמי פ\"ד ה\"א משמע דרק ר' יהודה ס\"ל וחם השמש היינו בד' ולא דריש כחום בבקר רק הוא הוי בקר וזהו ראיה לר' יהודה",
+      "transcriptionLine": 528
+    },
+    {
+      "id": "ye-ber-27a-mid-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "בד' שעות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 48",
+        "work": "Bereshit Rabbah",
+        "section": "48",
+        "lines": null
+      },
+      "rawCitation": "ב\"ר פמ\"ח",
+      "note": "ב\"ר פמ\"ח ובירושלמי פ\"ד ה\"א פסחים פ\"ה ה\"א מכילתא בשלח ע\"ש ר' ישמעאל ילקוט בשלח רסא",
+      "transcriptionLine": 529
+    },
+    {
+      "id": "ye-ber-27a-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "בד' שעות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ד ה\"א",
+      "note": "ב\"ר פמ\"ח ובירושלמי פ\"ד ה\"א פסחים פ\"ה ה\"א מכילתא בשלח ע\"ש ר' ישמעאל ילקוט בשלח רסא",
+      "transcriptionLine": 529
+    },
+    {
+      "id": "ye-ber-27a-mid-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "בד' שעות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta d'Rabbi Yishmael",
+        "work": "Mekhilta d'Rabbi Yishmael",
+        "section": "Beshalach (no parsha given)",
+        "lines": null
+      },
+      "rawCitation": "מכילתא בשלח",
+      "note": "ב\"ר פמ\"ח ובירושלמי פ\"ד ה\"א פסחים פ\"ה ה\"א מכילתא בשלח ע\"ש ר' ישמעאל ילקוט בשלח רסא",
+      "transcriptionLine": 529,
+      "verificationFlag": "unnumbered"
+    },
+    {
+      "id": "ye-ber-27a-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "בד' שעות",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 261",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "261",
+        "lines": null
+      },
+      "rawCitation": "ילקוט בשלח רסא",
+      "note": "ב\"ר פמ\"ח ובירושלמי פ\"ד ה\"א פסחים פ\"ה ה\"א מכילתא בשלח ע\"ש ר' ישמעאל ילקוט בשלח רסא",
+      "transcriptionLine": 529
+    },
+    {
+      "id": "ye-ber-27a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "מדרב",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"א",
+      "note": "גם בירושלמי פ\"ד ה\"א איתא רב כר' יהודה ס\"ל רק דהתם על מנחה קאי כדמוכח התם",
+      "transcriptionLine": 530
+    },
+    {
+      "id": "ye-ber-27b-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "והנותן שלום לרבו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 2:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "2:1",
+        "lines": null
+      },
+      "rawCitation": "ובירושל' פ\"ב ה\"א",
+      "note": "עתוס' ורא\"ש ובירושל' פ\"ב ה\"א. ובהקדמה לפמ\"ג ועפנ\"מ",
+      "transcriptionLine": 535
+    },
+    {
+      "id": "ye-ber-27b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "התפלל ר' של שבת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"א",
+      "note": "בירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א ר' מפקד לרבנן כו' דגלי דרמשא על יומא קאים משמע שבכל יום עשה כן",
+      "transcriptionLine": 536
+    },
+    {
+      "id": "ye-ber-27b-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "בצד עמוד זה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 10",
+        "work": "Bereshit Rabbah",
+        "section": "10",
+        "lines": null
+      },
+      "rawCitation": "בב\"ר פ\"י",
+      "note": "בב\"ר פ\"י ובירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א איתא כאן משכני ר' ישמעאל בר' יוסי כו' כאן נתפלל אבא כו' ח\"כ על ר' יוסי אביו דר' ישמעאל קאי",
+      "transcriptionLine": 537
+    },
+    {
+      "id": "ye-ber-27b-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "בצד עמוד זה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ד ה\"א",
+      "note": "בב\"ר פ\"י ובירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א איתא כאן משכני ר' ישמעאל בר' יוסי כו' כאן נתפלל אבא כו' ח\"כ על ר' יוסי אביו דר' ישמעאל קאי",
+      "transcriptionLine": 537
+    },
+    {
+      "id": "ye-ber-27b-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "מאי אין לה קבע",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 68",
+        "work": "Bereshit Rabbah",
+        "section": "68",
+        "lines": null
+      },
+      "rawCitation": "בב\"ר פס\"ח",
+      "note": "בב\"ר פס\"ח ובמד\"ר פ\"ב ובירושלמי פ\"ד ה\"א מפרש אין לה קבע שלא באו בקרבנות בדם הקבוע למזבח כמו נגד שאר תפלות ואח\"כ אמרו אף זו מצאו לה כנגד אברים ופדרים ע\"ש",
+      "transcriptionLine": 539
+    },
+    {
+      "id": "ye-ber-27b-mid-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "מאי אין לה קבע",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 2",
+        "work": "Bamidbar Rabbah",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "ובמד\"ר פ\"ב",
+      "note": "בב\"ר פס\"ח ובמד\"ר פ\"ב ובירושלמי פ\"ד ה\"א מפרש אין לה קבע שלא באו בקרבנות בדם הקבוע למזבח כמו נגד שאר תפלות ואח\"כ אמרו אף זו מצאו לה כנגד אברים ופדרים ע\"ש",
+      "transcriptionLine": 539
+    },
+    {
+      "id": "ye-ber-27b-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "מאי אין לה קבע",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ד ה\"א",
+      "note": "בב\"ר פס\"ח ובמד\"ר פ\"ב ובירושלמי פ\"ד ה\"א מפרש אין לה קבע שלא באו בקרבנות בדם הקבוע למזבח כמו נגד שאר תפלות ואח\"כ אמרו אף זו מצאו לה כנגד אברים ופדרים ע\"ש",
+      "transcriptionLine": 539
+    },
+    {
+      "id": "ye-ber-27b-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "מעשה בתלמיד א'",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א",
+      "note": "ירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א שם איזו שינויים",
+      "transcriptionLine": 540
+    },
+    {
+      "id": "ye-ber-28a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "בר תמני סרי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"א",
+      "note": "בירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א כבן שש עשרה שנה",
+      "transcriptionLine": 547
+    },
+    {
+      "id": "ye-ber-28a-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "דקאמר ראב\"ע כבן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 1:6",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "1:6",
+        "lines": null
+      },
+      "rawCitation": "מהירושלמי פ\"א ה\"ו",
+      "note": "מהירושלמי פ\"א ה\"ו משמע שאינו מפרש שאמר כן בעת שנתמנה שהיה בן כשנים אלא לעת זקנתו וכהן הוא משום שהיה סמוך לשבעים שנה וכ\"מ במכילתא בא פט\"ז",
+      "transcriptionLine": 548
+    },
+    {
+      "id": "ye-ber-28a-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "דקאמר ראב\"ע כבן",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Pischa 16",
+        "work": "Mekhilta DeRabbi Yishmael",
+        "section": "Pischa 16",
+        "lines": null
+      },
+      "rawCitation": "במכילתא בא פט\"ז",
+      "note": "מהירושלמי פ\"א ה\"ו משמע שאינו מפרש שאמר כן בעת שנתמנה שהיה בן כשנים אלא לעת זקנתו וכהן הוא משום שהיה סמוך לשבעים שנה וכ\"מ במכילתא בא פט\"ז",
+      "transcriptionLine": 548
+    },
+    {
+      "id": "ye-ber-28a-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "בא יהודה גר העמוני",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 284",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "284",
+        "lines": null
+      },
+      "rawCitation": "ילקוט ישעיה רפד",
+      "note": "ילקוט ישעיה רפד",
+      "transcriptionLine": 550
+    },
+    {
+      "id": "ye-ber-28a-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "אמר להו ר\"ע",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"א",
+      "note": "בירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א איתא דאית דאמרי דלא כונה הוא בגוייהו כ\"א ר\"ע הוא ואמר להו מזה כו'",
+      "transcriptionLine": 551
+    },
+    {
+      "id": "ye-ber-28a-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "שבת של מי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Pischa 15",
+        "work": "Mekhilta DeRabbi Yishmael",
+        "section": "Pischa 15",
+        "lines": null
+      },
+      "rawCitation": "במכילתא בא פט\"ו",
+      "note": "במכילתא בא פט\"ו במד\"ר פי\"ד ירושלמי חגיגה פ\"א ה\"א סוטה פ\"ג ה\"ד בלשון מי שבת שם",
+      "transcriptionLine": 553
+    },
+    {
+      "id": "ye-ber-28a-mid-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "שבת של מי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 14",
+        "work": "Bamidbar Rabbah",
+        "section": "14",
+        "lines": null
+      },
+      "rawCitation": "במד\"ר פי\"ד",
+      "note": "במכילתא בא פט\"ו במד\"ר פי\"ד ירושלמי חגיגה פ\"א ה\"א סוטה פ\"ג ה\"ד בלשון מי שבת שם",
+      "transcriptionLine": 553
+    },
+    {
+      "id": "ye-ber-28a-mid-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "היו לפניו שתי תפלות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Devarim Rabbah 8",
+        "work": "Devarim Rabbah",
+        "section": "8",
+        "lines": null
+      },
+      "rawCitation": "דב\"ר פ\"ח",
+      "note": "דב\"ר פ\"ח ובירושלמי פ\"ד ה\"א ע\"ש ר' יוחנן ועמש\"ל כ\"ז",
+      "transcriptionLine": 554,
+      "verificationFlag": "דב\"ר-read-as-Devarim-Rabbah"
+    },
+    {
+      "id": "ye-ber-28a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "היו לפניו שתי תפלות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ד ה\"א",
+      "note": "דב\"ר פ\"ח ובירושלמי פ\"ד ה\"א ע\"ש ר' יוחנן ועמש\"ל כ\"ז",
+      "transcriptionLine": 554
+    },
+    {
+      "id": "ye-ber-28b-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "דאריב\"ל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"א",
+      "note": "בירושלמי פ\"ד ה\"א איתא כה\"ג בריב\"ל דמפקד לי הוה אכון אריסטון כו' תהון מצלון דמנחתא. ואריסטון היינו סעודה ממש והכא לפי' טעימה משמע דאסר",
+      "transcriptionLine": 560
+    },
+    {
+      "id": "ye-ber-28b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "ת\"ר בכניסתו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ב",
+      "note": "בירושלמי פ\"ד ה\"ב ושם ביה\"ר שלא אקפיד על חברי ושלא יקפידו חברי עלי",
+      "transcriptionLine": 561
+    },
+    {
+      "id": "ye-ber-28b-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "הני י\"ח כנגד מי",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 836",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "836",
+        "lines": null
+      },
+      "rawCitation": "ילקוט ואתחנן תתלו",
+      "note": "ילקוט ואתחנן תתלו ובירושלמי פ\"ד ה\"ג לריב\"ל כנגד י\"ח מזמורים שבראש תהלים ע\"ש",
+      "transcriptionLine": 563
+    },
+    {
+      "id": "ye-ber-28b-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "הני י\"ח כנגד מי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:3",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ד ה\"ג",
+      "note": "ילקוט ואתחנן תתלו ובירושלמי פ\"ד ה\"ג לריב\"ל כנגד י\"ח מזמורים שבראש תהלים ע\"ש",
+      "transcriptionLine": 563
+    },
+    {
+      "id": "ye-ber-28b-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "כנגד י\"ח אזכרות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 49",
+        "work": "Bereshit Rabbah",
+        "section": "49",
+        "lines": null
+      },
+      "rawCitation": "ב\"ר פמ\"ט",
+      "note": "ב\"ר פמ\"ט ויק\"ר פ\"א במד\"ר פ\"ב תנחומא וירא ירושלמי פ\"ד ה\"ג ע\"ש ר' לוי ועוד יש שם מה שלא נזכר בבבלי כנגד י\"ח פעמים שמוזכר אבות בתורה וכנגד י\"ח צוויים שכתוב בפרשת משכן ע\"ש",
+      "transcriptionLine": 564
+    },
+    {
+      "id": "ye-ber-28b-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "כנגד י\"ח אזכרות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 1",
+        "work": "Vayikra Rabbah",
+        "section": "1",
+        "lines": null
+      },
+      "rawCitation": "ויק\"ר פ\"א",
+      "note": "ב\"ר פמ\"ט ויק\"ר פ\"א במד\"ר פ\"ב תנחומא וירא ירושלמי פ\"ד ה\"ג ע\"ש ר' לוי ועוד יש שם מה שלא נזכר בבבלי כנגד י\"ח פעמים שמוזכר אבות בתורה וכנגד י\"ח צוויים שכתוב בפרשת משכן ע\"ש",
+      "transcriptionLine": 564
+    },
+    {
+      "id": "ye-ber-28b-mid-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "כנגד י\"ח אזכרות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 2",
+        "work": "Bamidbar Rabbah",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "במד\"ר פ\"ב",
+      "note": "ב\"ר פמ\"ט ויק\"ר פ\"א במד\"ר פ\"ב תנחומא וירא ירושלמי פ\"ד ה\"ג ע\"ש ר' לוי ועוד יש שם מה שלא נזכר בבבלי כנגד י\"ח פעמים שמוזכר אבות בתורה וכנגד י\"ח צוויים שכתוב בפרשת משכן ע\"ש",
+      "transcriptionLine": 564
+    },
+    {
+      "id": "ye-ber-28b-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "כנגד י\"ח אזכרות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:3",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"ג",
+      "note": "ב\"ר פמ\"ט ויק\"ר פ\"א במד\"ר פ\"ב תנחומא וירא ירושלמי פ\"ד ה\"ג ע\"ש ר' לוי ועוד יש שם מה שלא נזכר בבבלי כנגד י\"ח פעמים שמוזכר אבות בתורה וכנגד י\"ח צוויים שכתוב בפרשת משכן ע\"ש",
+      "transcriptionLine": 564
+    },
+    {
+      "id": "ye-ber-28b-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "א\"ר תנחום אריב\"ל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:3",
+        "lines": null
+      },
+      "rawCitation": "וירושלמי שם",
+      "note": "במדרש וירושלמי שם ע\"ש ר' סימון",
+      "transcriptionLine": 565,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-29a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "והשקיף בה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 5:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "5:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ה ה\"ג",
+      "note": "בירושלמי פ\"ה ה\"ג והרי משקיף עליהן ואיתא שם שמים ושלש שעות ועי' הרא\"ש ופ\"מ ופנ\"מ שם",
+      "transcriptionLine": 569
+    },
+    {
+      "id": "ye-ber-29a-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "טעה בכל הברכות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Vayikra",
+        "work": "Midrash Tanchuma",
+        "section": "Vayikra",
+        "lines": null
+      },
+      "rawCitation": "ובתנחומא ויקרא",
+      "note": "בירושלמי פפ\"ה חשיב ג' ברכות שמסלקין אותו כשטעה תחית המתים. ולמלשינים. ובונה ירושלים ובתנחומא ויקרא איתא שני ברכות ברכת המינים ובונה ירושלים",
+      "transcriptionLine": 570,
+      "verificationFlag": "no-siman"
+    },
+    {
+      "id": "ye-ber-29a-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "הני שבע דשבתא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ברכות פ\"ד ה\"ג",
+      "note": "בירושלמי ברכות פ\"ד ה\"ג ותענית פ\"ב ה\"ב ע\"ש ר' יצחק",
+      "transcriptionLine": 572
+    },
+    {
+      "id": "ye-ber-29a-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "א\"ר חלבו כנגד כ\"ד",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ג",
+      "note": "בירושלמי פ\"ד ה\"ג ותענית פ\"ב ה\"ב ר' חלבו ור\"ש בר רב נחמן כנגד כו' ועפנ\"מ מש\"ם",
+      "transcriptionLine": 575
+    },
+    {
+      "id": "ye-ber-29a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "מאי מעין י\"ח",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ג",
+      "note": "בירושלמי פ\"ד ה\"ג ותענית פ\"ב ה\"ה לרב הו\"ל י\"ח מעין י\"ח ולשמואל ברכה א' מעין י\"ח",
+      "transcriptionLine": 576
+    },
+    {
+      "id": "ye-ber-29a-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "בכל יום מתפלל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א",
+      "note": "עי' ירושלמי פ\"ד ה\"א וה\"ג תענית פ\"ב ה\"ב ופ\"ד ה\"א ושם הגירסא משונה והרא\"ש מגי' שם כבכאן ועי' פנ\"מ",
+      "transcriptionLine": 577
+    },
+    {
+      "id": "ye-ber-29a-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "בכל יום מתפלל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:3",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א וה\"ג",
+      "note": "עי' ירושלמי פ\"ד ה\"א וה\"ג תענית פ\"ב ה\"ב ופ\"ד ה\"א ושם הגירסא משונה והרא\"ש מגי' שם כבכאן ועי' פנ\"מ",
+      "transcriptionLine": 577,
+      "verificationFlag": "halakha-continues-chapter"
+    },
+    {
+      "id": "ye-ber-29a-yt-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "שאלה בברכת השנים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 5:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "5:2",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ה ה\"ב",
+      "note": "ירושלמי פ\"ה ה\"ב תענית פ\"א ה\"א ומוקי שם בשלא הזכיר טל ועתוס' לקמן ע\"ב ד\"ה הא",
+      "transcriptionLine": 578
+    },
+    {
+      "id": "ye-ber-29b-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29b",
+        "lines": null
+      },
+      "sourceAnchor": "הא דאדכר בתר ש\"ת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 5:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "5:2",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ה ה\"ב",
+      "note": "ירושלמי פ\"ה ה\"ב תענית פ\"א ה\"א ר\"ז בשם ר\"ח אם לא שאל בברכת השנים אומרה בש\"ת",
+      "transcriptionLine": 582
+    },
+    {
+      "id": "ye-ber-29b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29b",
+        "lines": null
+      },
+      "sourceAnchor": "איכא דאמרי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ג",
+      "note": "עפנ\"מ בירושלמי פ\"ד ה\"ג שבארהי דהירושלמי מספקא ליה אי כר\"ק דרבנ\"י אי כר\"נ",
+      "transcriptionLine": 585
+    },
+    {
+      "id": "ye-ber-29b-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מי שאינו אומרה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ד",
+      "note": "בירושלמי פ\"ד ה\"ד שלא יהא כקורא באגרת",
+      "transcriptionLine": 586
+    },
+    {
+      "id": "ye-ber-29b-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29b",
+        "lines": null
+      },
+      "sourceAnchor": "כל שאינו יכול לחדש",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם ע\"ש ר' אחא בשם ר' יוסי",
+      "transcriptionLine": 587,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-29b-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29b",
+        "lines": null
+      },
+      "sourceAnchor": "מצוה להתפלל עם דמדומי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א",
+      "note": "ירושלמי פ\"ד ה\"א ע\"ש ר' יוסי בר' חנינא ודריש ליה מקרא אעת מנוח תילון של יום ועב\"ר פל\"ב תנחומא מקץ סימן י' ירושלמי פסחים פ\"ה ה\"א",
+      "transcriptionLine": 588
+    },
+    {
+      "id": "ye-ber-29b-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29b",
+        "lines": null
+      },
+      "sourceAnchor": "מצוה להתפלל עם דמדומי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Miketz 10",
+        "work": "Midrash Tanchuma",
+        "section": "Miketz 10",
+        "lines": null
+      },
+      "rawCitation": "תנחומא מקץ סימן י'",
+      "note": "ירושלמי פ\"ד ה\"א ע\"ש ר' יוסי בר' חנינא ודריש ליה מקרא אעת מנוח תילון של יום ועב\"ר פל\"ב תנחומא מקץ סימן י' ירושלמי פסחים פ\"ה ה\"א",
+      "transcriptionLine": 588
+    },
+    {
+      "id": "ye-ber-29b-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29b",
+        "lines": null
+      },
+      "sourceAnchor": "ר' יהושע אומר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:4",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"ד",
+      "note": "עי' שדה יהושע ירושלמי פ\"ד ה\"ד שמוכיח דברי ר' יהושע מהברייתא משום דבמתני' כבר נאמרו דברי ר' יהושע בנוסח אחר וגם אין חילוק בין דברי רבי יהושע דברייתא לדרבי\"ל כ\"א מטבעת לשבת ואין שייך בזה פלוגתא ע\"כ מוסקו ע\"ש",
+      "transcriptionLine": 590
+    },
+    {
+      "id": "ye-ber-29b-yt-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29b",
+        "lines": null
+      },
+      "sourceAnchor": "אחרים אומרים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ד",
+      "note": "בירושלמי פ\"ד ה\"ד מסיים בנוסח דאחרים ברוך ה' כי שמע קול תחנוני בח\"י שומע תפלה",
+      "transcriptionLine": 591
+    },
+    {
+      "id": "ye-ber-30a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30a",
+        "lines": null
+      },
+      "sourceAnchor": "בתפלה קצרה לא בעי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ד",
+      "note": "בירושלמי פ\"ד ה\"ד ס\"ל לרב חסדא דגם בתפלה קצרה בעי ג' ראשונות ואחרונות ע\"ש ובפ\"מ פ\"ד ה\"ג ד\"ה מיהו",
+      "transcriptionLine": 595
+    },
+    {
+      "id": "ye-ber-30a-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30a",
+        "lines": null
+      },
+      "sourceAnchor": "היה רוכב",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:5",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"ה",
+      "note": "ירושלמי פ\"ד ה\"ה ואמר שם ר' יהודה בן פזי בשם ריב\"ל הלכה כר' והכא איתא אק' אמר רבא ואיתימא ריב\"ל",
+      "transcriptionLine": 596
+    },
+    {
+      "id": "ye-ber-30a-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30a",
+        "lines": null
+      },
+      "sourceAnchor": "סומא ומי",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 184",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "184",
+        "lines": null
+      },
+      "rawCitation": "ילקוט מ\"א קפד",
+      "note": "ילקוט מ\"א קפד ירושלמי פ\"ד ה\"ה בשינוי שיבור",
+      "transcriptionLine": 597
+    },
+    {
+      "id": "ye-ber-30a-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30a",
+        "lines": null
+      },
+      "sourceAnchor": "סומא ומי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:5",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"ה",
+      "note": "ילקוט מ\"א קפד ירושלמי פ\"ד ה\"ה בשינוי שיבור",
+      "transcriptionLine": 597
+    },
+    {
+      "id": "ye-ber-30a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30a",
+        "lines": null
+      },
+      "sourceAnchor": "נמצאו כל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם",
+      "note": "בירושלמי שם מסיים הה\"ד כי ביתי כו' לכל העמים",
+      "transcriptionLine": 598,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-30a-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30a",
+        "lines": null
+      },
+      "sourceAnchor": "נמצאו כל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:9",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:9",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם מסיים הה\"ד",
+      "note": "בירושלמי שם מסיים הה\"ד כי ביתי כו' לכל העמים",
+      "transcriptionLine": 598,
+      "verificationFlag": "halakha-continues-chapter"
+    },
+    {
+      "id": "ye-ber-30a-yal-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30a",
+        "lines": null
+      },
+      "sourceAnchor": "א\"ר אבין",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 184",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "184",
+        "lines": null
+      },
+      "rawCitation": "ילקוט מ\"א קפד",
+      "note": "בהש\"ר פ\"ד ילקוט מ\"א קפד שס\"ש ע\"פ כמגדל ירושלמי פ\"ד ה\"ה על תורכנו כמשמעות לשון תל ובבנינו מייתי ע\"ש ריב\"ל הפסוק הוא ההיכל לפני לפנים שכל פנים פונים לו",
+      "transcriptionLine": 599
+    },
+    {
+      "id": "ye-ber-30a-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30a",
+        "lines": null
+      },
+      "sourceAnchor": "א\"ר אבין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:5",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"ה",
+      "note": "בהש\"ר פ\"ד ילקוט מ\"א קפד שס\"ש ע\"פ כמגדל ירושלמי פ\"ד ה\"ה על תורכנו כמשמעות לשון תל ובבנינו מייתי ע\"ש ריב\"ל הפסוק הוא ההיכל לפני לפנים שכל פנים פונים לו",
+      "transcriptionLine": 599
+    },
+    {
+      "id": "ye-ber-30a-yt-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30a",
+        "lines": null
+      },
+      "sourceAnchor": "הלכה כר' יהודה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:6",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:6",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ו",
+      "note": "בירושלמי פ\"ד ה\"ו ע\"ש ר' ביבי בשם ר' חנה",
+      "transcriptionLine": 600
+    },
+    {
+      "id": "ye-ber-30b-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "אני ראיתי את ר' ינאי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:6",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:6",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"ו",
+      "note": "ירושלמי פ\"ד ה\"ו ושם קאמר דמתפלל של מוסף בשוק של צפורין",
+      "transcriptionLine": 604
+    },
+    {
+      "id": "ye-ber-30b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "אם יכול לכוין את לבו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 1:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "1:2",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"ב",
+      "note": "עי' ירושלמי פ\"א ה\"ב פ\"ד ה\"א שבת פ\"א ה\"ב דתפלה צריכה כונה",
+      "transcriptionLine": 605
+    },
+    {
+      "id": "ye-ber-30b-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "אם יכול לכוין את לבו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"ב פ\"ד ה\"א",
+      "note": "עי' ירושלמי פ\"א ה\"ב פ\"ד ה\"א שבת פ\"א ה\"ב דתפלה צריכה כונה",
+      "transcriptionLine": 605
+    },
+    {
+      "id": "ye-ber-30b-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "כמה ישהה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:6",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:6",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ו",
+      "note": "בירושלמי פ\"ד ה\"ו שיעור הילוך ד' אמות",
+      "transcriptionLine": 606
+    },
+    {
+      "id": "ye-ber-30b-yal-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "פרק ה אין עומדין",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 78",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "78",
+        "lines": null
+      },
+      "rawCitation": "ילקוט שמואל עח",
+      "note": "ילקוט שמואל עח",
+      "transcriptionLine": 607,
+      "verificationFlag": "anchor-is-chapter-heading"
+    },
+    {
+      "id": "ye-ber-30b-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "אפילו המלך",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 9",
+        "work": "Shemot Rabbah",
+        "section": "9",
+        "lines": null
+      },
+      "rawCitation": "שמ\"ר פ\"ט",
+      "note": "שמ\"ר פ\"ט תנחומא וירא",
+      "transcriptionLine": 608
+    },
+    {
+      "id": "ye-ber-30b-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "אריב\"ל מהכא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 5:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "5:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ה ה\"א",
+      "note": "ירושלמי פ\"ה ה\"א ג\"כ ע\"ש ריב\"ל",
+      "transcriptionLine": 610
+    },
+    {
+      "id": "ye-ber-30b-yal-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "במקום גילה",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 622",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "622",
+        "lines": null
+      },
+      "rawCitation": "ילקוט תהלים תרכב",
+      "note": "ילקוט תהלים תרכב ובירושלמי שם א\"ר אחא כשיחול יום רעדה תגילו",
+      "transcriptionLine": 611
+    },
+    {
+      "id": "ye-ber-30b-yt-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "במקום גילה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 5:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "5:1",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי שם",
+      "note": "ילקוט תהלים תרכב ובירושלמי שם א\"ר אחא כשיחול יום רעדה תגילו",
+      "transcriptionLine": 611,
+      "verificationFlag": "ibid"
+    },
+    {
+      "id": "ye-ber-30b-yal-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "ר' ירמיה",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 953",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "953",
+        "lines": null
+      },
+      "rawCitation": "ילקוט משלי תתקנ\"ג",
+      "note": "ילקוט משלי תתקנ\"ג",
+      "transcriptionLine": 612
+    }
+  ],
+  "phase2CrossTractate": [
+    {
+      "id": "ye-ber-21a-p2-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "מנין לבהמ\"ז",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Megillah 4:1",
+        "work": "Jerusalem Talmud Megillah",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ז ה\"א ובפ\"ו ה\"א מגילה פ\"ד ה\"א"
+    },
+    {
+      "id": "ye-ber-21a-p2-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21a",
+        "lines": null
+      },
+      "sourceAnchor": "ור' יוחנן אמר ולואי",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:2",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"א והל' ג פ\"ד ה\"ד שבת פ\"א ה\"ב"
+    },
+    {
+      "id": "ye-ber-21b-p2-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "אתי תוך תוך",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sanhedrin 1:4",
+        "work": "Jerusalem Talmud Sanhedrin",
+        "section": "1:4",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ז ה\"ג וסנהדרין פ\"א ה\"ד"
+    },
+    {
+      "id": "ye-ber-21b-p2-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "אתי תוך תוך",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sanhedrin 1:1",
+        "work": "Jerusalem Talmud Sanhedrin",
+        "section": "1:1",
+        "lines": null
+      },
+      "rawCitation": "ובסנהדרין פ\"א ה\"א"
+    },
+    {
+      "id": "ye-ber-21b-p2-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "אתי תוך תוך",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sheviit 4:3",
+        "work": "Jerusalem Talmud Sheviit",
+        "section": "4:3",
+        "lines": null
+      },
+      "rawCitation": "ובשביעית פ\"ד ה\"ג"
+    },
+    {
+      "id": "ye-ber-21b-p2-06",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "בן עזאי",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sanhedrin 7:13",
+        "work": "Jerusalem Talmud Sanhedrin",
+        "section": "7:13",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי סנהדרין פ\"ז הי\"ג"
+    },
+    {
+      "id": "ye-ber-21b-p2-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "ר' יהודה אומר",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Yevamot 1:1",
+        "work": "Jerusalem Talmud Yevamot",
+        "section": "1:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי יבמות פ\"א ה\"א"
+    },
+    {
+      "id": "ye-ber-21b-p2-08",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "ר' יהודה אומר",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Yevamot 11:1",
+        "work": "Jerusalem Talmud Yevamot",
+        "section": "11:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי יבמות פ\"א ה\"א ופי\"א ה\"א"
+    },
+    {
+      "id": "ye-ber-21b-p2-09",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "כל המלמד",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:2",
+        "lines": null
+      },
+      "rawCitation": "שבירושל' שבת פ\"א ה\"ב"
+    },
+    {
+      "id": "ye-ber-21b-p2-10",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "21b",
+        "lines": null
+      },
+      "sourceAnchor": "כל המלמד",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Kiddushin 1:7",
+        "work": "Jerusalem Talmud Kiddushin",
+        "section": "1:7",
+        "lines": null
+      },
+      "rawCitation": "שבירושל' שבת פ\"א ה\"ב וקדושין פ\"א ה\"ז"
+    },
+    {
+      "id": "ye-ber-22a-p2-11",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "ר' יוסי אומר",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ד ובשבת פ\"א ה\"ב"
+    },
+    {
+      "id": "ye-ber-22a-p2-12",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22a",
+        "lines": null
+      },
+      "sourceAnchor": "ובלבד שלא יזכיר אזכרות",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם"
+    },
+    {
+      "id": "ye-ber-22b-p2-13",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22b",
+        "lines": null
+      },
+      "sourceAnchor": "עזרא תיקן",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Megillah 4:1",
+        "work": "Jerusalem Talmud Megillah",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי מגילה פ\"ד ה\"א"
+    },
+    {
+      "id": "ye-ber-22b-p2-14",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "22b",
+        "lines": null
+      },
+      "sourceAnchor": "וכמה ירחיק",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Eruvin 4:1",
+        "work": "Jerusalem Talmud Eruvin",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי ערובין פ\"ד ה\"א"
+    },
+    {
+      "id": "ye-ber-23a-p2-15",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "אם שהה כדי",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Megillah 2:2",
+        "work": "Jerusalem Talmud Megillah",
+        "section": "2:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ב ומגילה פ\"ב ה\"ב"
+    },
+    {
+      "id": "ye-ber-23a-p2-16",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "הנצרך לנקביו",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Megillah 1:9",
+        "work": "Jerusalem Talmud Megillah",
+        "section": "1:9",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ג ה\"ג מגילה פ\"א ה\"ט"
+    },
+    {
+      "id": "ye-ber-23a-p2-17",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "הנצרך כו' משום שנאמר",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Megillah 1:9",
+        "work": "Jerusalem Talmud Megillah",
+        "section": "1:9",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ג ה\"ג מגילה פ\"א ה\"ט"
+    },
+    {
+      "id": "ye-ber-23a-p2-18",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "23a",
+        "lines": null
+      },
+      "sourceAnchor": "שמור נקביך",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Megillah 1:9",
+        "work": "Jerusalem Talmud Megillah",
+        "section": "1:9",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ג ה\"ג מגילה פ\"א ה\"ט"
+    },
+    {
+      "id": "ye-ber-24a-p2-19",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24a",
+        "lines": null
+      },
+      "sourceAnchor": "אשתו בגופו",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Kiddushin 4:12",
+        "work": "Jerusalem Talmud Kiddushin",
+        "section": "4:12",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי קדושין פ\"ד הי\"ב"
+    },
+    {
+      "id": "ye-ber-24a-p2-20",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24a",
+        "lines": null
+      },
+      "sourceAnchor": "דאר\"ה עגבות",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Challah 2:3",
+        "work": "Jerusalem Talmud Challah",
+        "section": "2:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי חלה פ\"ב ה\"ג"
+    },
+    {
+      "id": "ye-ber-24a-p2-21",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24a",
+        "lines": null
+      },
+      "sourceAnchor": "האשה יושבת",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Challah 2:1",
+        "work": "Jerusalem Talmud Challah",
+        "section": "2:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ברכות פ\"ח ה\"ג ובחלה פ\"ב ה\"א"
+    },
+    {
+      "id": "ye-ber-24a-p2-22",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24a",
+        "lines": null
+      },
+      "sourceAnchor": "כל המסתכל",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Challah 2:3",
+        "work": "Jerusalem Talmud Challah",
+        "section": "2:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי חלה פ\"ב ה\"ג"
+    },
+    {
+      "id": "ye-ber-24a-p2-23",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24a",
+        "lines": null
+      },
+      "sourceAnchor": "אמר שמואל קול",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Challah 2:3",
+        "work": "Jerusalem Talmud Challah",
+        "section": "2:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם"
+    },
+    {
+      "id": "ye-ber-24b-p2-24",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24b",
+        "lines": null
+      },
+      "sourceAnchor": "ר' אבהו",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Megillah 2:3",
+        "work": "Jerusalem Talmud Megillah",
+        "section": "2:3",
+        "lines": null
+      },
+      "rawCitation": "הירושלמי פ\"ג ה\"ו ומגילה פ\"ב ה\"ג"
+    },
+    {
+      "id": "ye-ber-24b-p2-25",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "24b",
+        "lines": null
+      },
+      "sourceAnchor": "רב אדא בר אהבה אמר מהכא",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sanhedrin 10:1",
+        "work": "Jerusalem Talmud Sanhedrin",
+        "section": "10:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי סנהדרין פ\"י ה\"א"
+    },
+    {
+      "id": "ye-ber-25a-p2-26",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "אתמר צואה",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Challah 2",
+        "work": "Jerusalem Talmud Challah",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי חלה פ\"ב"
+    },
+    {
+      "id": "ye-ber-25a-p2-27",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25a",
+        "lines": null
+      },
+      "sourceAnchor": "אתמר צואה",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Challah 2:1",
+        "work": "Jerusalem Talmud Challah",
+        "section": "2:1",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי חלה פ\"ב סוף ה\"א"
+    },
+    {
+      "id": "ye-ber-25b-p2-28",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "צואה בגומא",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Challah 2",
+        "work": "Jerusalem Talmud Challah",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי חלה פ\"ב"
+    },
+    {
+      "id": "ye-ber-25b-p2-29",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "צואה בגומא",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Challah 2:1",
+        "work": "Jerusalem Talmud Challah",
+        "section": "2:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי חלה פ\"ב סוף ה\"א"
+    },
+    {
+      "id": "ye-ber-25b-p2-30",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "25b",
+        "lines": null
+      },
+      "sourceAnchor": "לא שנו",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sanhedrin 10:2",
+        "work": "Jerusalem Talmud Sanhedrin",
+        "section": "10:2",
+        "lines": null
+      },
+      "rawCitation": "דירושלמי ועי' סנהדרין פ\"י ה\"ב"
+    },
+    {
+      "id": "ye-ber-26a-p2-31",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26a",
+        "lines": null
+      },
+      "sourceAnchor": "והמשמשת",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Yoma 3:3",
+        "work": "Jerusalem Talmud Yoma",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי יומא פ\"ג ה\"ג"
+    },
+    {
+      "id": "ye-ber-26a-p2-32",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26a",
+        "lines": null
+      },
+      "sourceAnchor": "איבעיא להו",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Yoma 3:3",
+        "work": "Jerusalem Talmud Yoma",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "וביומא פ\"ג ה\"ג"
+    },
+    {
+      "id": "ye-ber-26b-p2-33",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "טעה ולא הזכיר",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 1:1",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "1:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ה ה\"ג תענית פ\"א ה\"א"
+    },
+    {
+      "id": "ye-ber-26b-p2-34",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "תפלות אבות תקנום",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Pesachim 5:1",
+        "work": "Jerusalem Talmud Pesachim",
+        "section": "5:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א ופסחים פ\"ה ה\"א"
+    },
+    {
+      "id": "ye-ber-26b-p2-35",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "26b",
+        "lines": null
+      },
+      "sourceAnchor": "ואין פגיעה אלא תפלה",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Pesachim 5:1",
+        "work": "Jerusalem Talmud Pesachim",
+        "section": "5:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי שם"
+    },
+    {
+      "id": "ye-ber-27a-p2-36",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "שממאנין את הקטנה",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Yevamot 13:1",
+        "work": "Jerusalem Talmud Yevamot",
+        "section": "13:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי יבמות פי\"ג ה\"א"
+    },
+    {
+      "id": "ye-ber-27a-p2-37",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "תרנגול שנסקל",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Eruvin 10:1",
+        "work": "Jerusalem Talmud Eruvin",
+        "section": "10:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי ערובין פ\"י ה\"א"
+    },
+    {
+      "id": "ye-ber-27a-p2-38",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "על תמיד של שחר",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 4:5",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "4:5",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א תענית פ\"ד ה\"ה"
+    },
+    {
+      "id": "ye-ber-27a-p2-39",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "בד' שעות",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Pesachim 5:1",
+        "work": "Jerusalem Talmud Pesachim",
+        "section": "5:1",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ד ה\"א פסחים פ\"ה ה\"א"
+    },
+    {
+      "id": "ye-ber-27a-p2-40",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "והוה מצלי",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Rosh Hashanah 2:5",
+        "work": "Jerusalem Talmud Rosh Hashanah",
+        "section": "2:5",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי ר\"ה פ\"ב ה\"ה"
+    },
+    {
+      "id": "ye-ber-27a-p2-41",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27a",
+        "lines": null
+      },
+      "sourceAnchor": "והוה מצלי",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sanhedrin 1:2",
+        "work": "Jerusalem Talmud Sanhedrin",
+        "section": "1:2",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי ר\"ה פ\"ב ה\"ה סנהדרין פ\"א ה\"ב"
+    },
+    {
+      "id": "ye-ber-27b-p2-42",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "התפלל ר' של שבת",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 4:1",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א"
+    },
+    {
+      "id": "ye-ber-27b-p2-43",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "בצד עמוד זה",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 4:1",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א"
+    },
+    {
+      "id": "ye-ber-27b-p2-44",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "מעשה בתלמיד א'",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 4:1",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א"
+    },
+    {
+      "id": "ye-ber-27b-p2-45",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "27b",
+        "lines": null
+      },
+      "sourceAnchor": "והוא עשירי לעזרא",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Yevamot 1:6",
+        "work": "Jerusalem Talmud Yevamot",
+        "section": "1:6",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי יבמות פ\"א ה\"ו"
+    },
+    {
+      "id": "ye-ber-28a-p2-46",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "בר תמני סרי",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 4:1",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א"
+    },
+    {
+      "id": "ye-ber-28a-p2-47",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "אמר להו ר\"ע",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 4:1",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"א ותענית פ\"ד ה\"א"
+    },
+    {
+      "id": "ye-ber-28a-p2-48",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "גמירי מעלין",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bikkurim 3:3",
+        "work": "Jerusalem Talmud Bikkurim",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "בכורים פ\"ג ה\"ג"
+    },
+    {
+      "id": "ye-ber-28a-p2-49",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "גמירי מעלין",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Yoma 3:1",
+        "work": "Jerusalem Talmud Yoma",
+        "section": "3:1",
+        "lines": null
+      },
+      "rawCitation": "בכורים פ\"ג ה\"ג יומא פ\"ג ה\"א"
+    },
+    {
+      "id": "ye-ber-28a-p2-50",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "גמירי מעלין",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Megillah 4:13",
+        "work": "Jerusalem Talmud Megillah",
+        "section": "4:13",
+        "lines": null
+      },
+      "rawCitation": "בכורים פ\"ג ה\"ג יומא פ\"ג ה\"א מגילה פ\"ד הי\"ג"
+    },
+    {
+      "id": "ye-ber-28a-p2-51",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "גמירי מעלין",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shevuot 1:1",
+        "work": "Jerusalem Talmud Shevuot",
+        "section": "1:1",
+        "lines": null
+      },
+      "rawCitation": "בכורים פ\"ג ה\"ג יומא פ\"ג ה\"א מגילה פ\"ד הי\"ג שבועות פ\"א ה\"א"
+    },
+    {
+      "id": "ye-ber-28a-p2-52",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "שבת של מי",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Chagigah 1:1",
+        "work": "Jerusalem Talmud Chagigah",
+        "section": "1:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי חגיגה פ\"א ה\"א"
+    },
+    {
+      "id": "ye-ber-28a-p2-53",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "שבת של מי",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sotah 3:4",
+        "work": "Jerusalem Talmud Sotah",
+        "section": "3:4",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי חגיגה פ\"א ה\"א סוטה פ\"ג ה\"ד"
+    },
+    {
+      "id": "ye-ber-28a-p2-54",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28a",
+        "lines": null
+      },
+      "sourceAnchor": "ר' זירא כי הוה חליש",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bikkurim 3:3",
+        "work": "Jerusalem Talmud Bikkurim",
+        "section": "3:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי בכורים פ\"ג ה\"ג"
+    },
+    {
+      "id": "ye-ber-28b-p2-55",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "דאר\"ה",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sukkah 2:5",
+        "work": "Jerusalem Talmud Sukkah",
+        "section": "2:5",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי סוכה פ\"ב ה\"ה"
+    },
+    {
+      "id": "ye-ber-28b-p2-56",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "28b",
+        "lines": null
+      },
+      "sourceAnchor": "בשעת פטירתו",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Avodah Zarah 3:1",
+        "work": "Jerusalem Talmud Avodah Zarah",
+        "section": "3:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי סוף סוטה ובע\"ז פ\"ג ה\"א"
+    },
+    {
+      "id": "ye-ber-29a-p2-57",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "אל תאמין",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:3",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:3",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי שבת פ\"א ה\"ג"
+    },
+    {
+      "id": "ye-ber-29a-p2-58",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "הני שבע דשבתא",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 2:2",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "2:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ברכות פ\"ד ה\"ג ותענית פ\"ב ה\"ב"
+    },
+    {
+      "id": "ye-ber-29a-p2-59",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "כנגד תשעה אזכרות",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 2:2",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "2:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם"
+    },
+    {
+      "id": "ye-ber-29a-p2-60",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "בר\"ה נפקדה",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Rosh Hashanah 1:2",
+        "work": "Jerusalem Talmud Rosh Hashanah",
+        "section": "1:2",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי ר\"ה פ\"א ה\"ב"
+    },
+    {
+      "id": "ye-ber-29a-p2-61",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "א\"ר חלבו כנגד כ\"ד",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 2:2",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "2:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ג ותענית פ\"ב ה\"ב"
+    },
+    {
+      "id": "ye-ber-29a-p2-62",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "מאי מעין י\"ח",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 2:5",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "2:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ד ה\"ג ותענית פ\"ב ה\"ה"
+    },
+    {
+      "id": "ye-ber-29a-p2-63",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "בכל יום מתפלל",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 2:2",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "2:2",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א וה\"ג תענית פ\"ב ה\"ב"
+    },
+    {
+      "id": "ye-ber-29a-p2-64",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "בכל יום מתפלל",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 4:1",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "4:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ד ה\"א וה\"ג תענית פ\"ב ה\"ב ופ\"ד ה\"א"
+    },
+    {
+      "id": "ye-ber-29a-p2-65",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29a",
+        "lines": null
+      },
+      "sourceAnchor": "שאלה בברכת השנים",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 1:1",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "1:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ה ה\"ב תענית פ\"א ה\"א"
+    },
+    {
+      "id": "ye-ber-29b-p2-66",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29b",
+        "lines": null
+      },
+      "sourceAnchor": "הא דאדכר בתר ש\"ת",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 1:1",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "1:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"ה ה\"ב תענית פ\"א ה\"א"
+    },
+    {
+      "id": "ye-ber-29b-p2-67",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "29b",
+        "lines": null
+      },
+      "sourceAnchor": "מצוה להתפלל עם דמדומי",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Pesachim 5:1",
+        "work": "Jerusalem Talmud Pesachim",
+        "section": "5:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פסחים פ\"ה ה\"א"
+    },
+    {
+      "id": "ye-ber-30b-p2-68",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "30b",
+        "lines": null
+      },
+      "sourceAnchor": "אם יכול לכוין את לבו",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:2",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"ב פ\"ד ה\"א שבת פ\"א ה\"ב"
+    }
+  ],
+  "outOfScopeCommentaryAnchors": [
+    {
+      "id": "ye-ber-29b-comm-01",
+      "bavliSection": "29b",
+      "sourceAnchor": "תוס' וכן משמע בירושלמי",
+      "linkedTargets": [
+        {
+          "sefariaRef": "Jerusalem Talmud Taanit 1:1"
+        }
+      ],
+      "rawCitation": "פ\"ה ה\"ב תענית פ\"א ה\"א",
+      "transcriptionLine": 583
+    }
+  ],
+  "parseIssues": [
+    {
+      "amud": "22a",
+      "sourceAnchor": "בא' בתשעה",
+      "text": "התם בירושלמי איתא עוד מעשה שטבע שפמתו של ר' כו' אם אין בגרמי תועלת כו'",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"בירושלמי איתא עוד מעשה שטבע\"",
+      "line": 423
+    },
+    {
+      "amud": "22b",
+      "sourceAnchor": "מ\"מ לאתויי מאי",
+      "text": "עפנ\"מ שבירושלמי משמע דר' יהודה בא להחמיר דאפילו חולה ועצמו ג\"כ בעי מ' סאה...",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"שבירושלמי משמע דר' יהודה בא\"",
+      "line": 431
+    },
+    {
+      "amud": "24a",
+      "sourceAnchor": "א\"ר חנינא",
+      "text": "בירושלמי פ\"ד ה\"ה ואיתא שם אבל לא רוקק והכא איתא ורק. ואפשר כדמסיק דהיא מבליע בהפסקותו דהבבלי קרי ליה רק ובירושלמי קרי ליה לא רק שלא היה רוקק לארץ",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"ובירושלמי קרי ליה לא רק\"",
+      "line": 461
+    },
+    {
+      "amud": "25a",
+      "sourceAnchor": "לא יקרא אדם",
+      "text": "בירושלמי מוכח דרק אצואת כלבים התנה ושעתה שנתן כו' אבל צואת חזירים תני לה בהדיא ברייתא שם צואת תרנגולין לאסור בכל גווני כמ\"ש התוס'...",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"בירושלמי מוכח דרק אצואת כלבים\"",
+      "line": 478
+    },
+    {
+      "amud": "25b",
+      "sourceAnchor": "במים עכורים",
+      "text": "בירושלמי שם קאמר הכי סתמא דירושלמי ועפ\"מ פ\"ג ה\"ג דמוכיח מזה דס\"ל להירושלמי לנו רואה את הערוה אסור...",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"להירושלמי לנו רואה את הערוה\"",
+      "line": 490
+    },
+    {
+      "amud": "26b",
+      "sourceAnchor": "מפ\"מ אמרו תפלות",
+      "text": "ילקוט תהלים תתעז ע\"ש ריב\"ל ותמוה קצת דנקט מקודם גי' המדרש והירושלמי דריב\"ל ס\"ל כנגד אבות ואח\"כ קאמר בשם ריב\"ל כנגד תמידין כבבבלי",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"והירושלמי דריב\"ל ס\"ל כנגד אבות\"",
+      "line": 519
+    },
+    {
+      "amud": "27a",
+      "sourceAnchor": "היו לפניו ב'",
+      "text": "דב\"ר פ\"ח עמ\"ח סי' רפ\"ו דבאין שהות לשניהם לכ\"ע מוסף קודמת משום דזה אין תשלומין ולמנחה יש תשלומין ובירושלמי מפורש דאדרבה בעי למימר דוקא באין שהות מיירי ועפנ\"מ",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"ובירושלמי מפורש דאדרבה בעי למימר\"",
+      "line": 524
+    },
+    {
+      "amud": "28a",
+      "sourceAnchor": "גמירי מעלין",
+      "text": "בבבלי מנחות צ\"ט ע\"א מייתי לה מקרא והתם הגרי\"ב על לשון גמירי. ובירושלמי בכ\"מ שנמצא מעולין כו' בכורים פ\"ג ה\"ג יומא פ\"ג ה\"א מגילה פ\"ד הי\"ג שבועות פ\"א ה\"א לא נזכר ש",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"ובירושלמי בכ\"מ שנמצא מעולין כו'\"",
+      "line": 552
+    },
+    {
+      "amud": "28b",
+      "sourceAnchor": "דאר\"ה",
+      "text": "עי' ירושלמי סוכה פ\"ב ה\"ה דמספקא ליה להירושלמי בר\"י אם הא דלא טעים פ\"א בסעודת ברית מילה הוא משום דלא התפלל עדיין מוסף ע\"ש",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"להירושלמי בר\"י אם הא דלא\"",
+      "line": 559
+    },
+    {
+      "amud": "29a",
+      "sourceAnchor": "טעה בכל הברכות",
+      "text": "בירושלמי פפ\"ה חשיב ג' ברכות שמסלקין אותו כשטעה תחית המתים. ולמלשינים. ובונה ירושלים ובתנחומא ויקרא איתא שני ברכות ברכת המינים ובונה ירושלים",
+      "problem": "not a Berakhot chapter (85): \"בירושלמי פפ\"ה\"",
+      "line": 570
+    },
+    {
+      "amud": "29b",
+      "sourceAnchor": "איכא דאמרי",
+      "text": "עפנ\"מ בירושלמי פ\"ד ה\"ג שבארהי דהירושלמי מספקא ליה אי כר\"ק דרבנ\"י אי כר\"נ",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"דהירושלמי מספקא ליה אי כר\"ק\"",
+      "line": 585
+    },
+    {
+      "amud": "29b",
+      "sourceAnchor": "מאי פרשת העבור",
+      "text": "בירושלמי מפרש העבור היינו הט\"ז העוברים לפני התיבה בכל מקום כל מה שהם מפרשים בבקשתם עבור ישראל ימלא ה'",
+      "problem": "Yerushalmi mentioned without chapter/halakha: \"בירושלמי מפרש העבור היינו הט\"ז\"",
+      "line": 589
+    }
+  ]
+}
