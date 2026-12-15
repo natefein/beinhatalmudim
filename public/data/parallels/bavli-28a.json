@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-b-28a.1--y-1.6.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "28a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Berakhot 28a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:6",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:6:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "דקאמר ראב\"ע כבן",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.6.1",
+    "reverseId": "p-y-1.6.1--b-28a.1",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-b-28a.1_19--y-4.1.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -189,6 +219,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah.7.6",
     "reverseId": null,
     "snippetId": "Tosefta Sotah 7:6"
+  },
+  {
+    "id": "p-b-28a.13--bamidbar-rabbah-14.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "28a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Berakhot 28a:13"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 14",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Bamidbar Rabbah 14:4",
+      "heRef": "במדבר רבה י״ד:ד׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "שבת של מי",
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.14.4",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 14:4",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-b-28a.14_15--b-27a.2",

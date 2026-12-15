@@ -1,4 +1,4 @@
-// Phase 2 data sources (D-026): Mesoret HaShas (Option 1) and the approved Yefeh Einayim batches (2a–5b, 6a–10b).
+// Phase 2 data sources (D-026): Mesoret HaShas (Option 1) and the approved Yefeh Einayim batches (2a–41a).
 // Built from the real raw/ snapshot plus the caches written by scripts/fetch-phase2-texts.ts.
 
 import { readFileSync, readdirSync } from 'node:fs';
@@ -101,20 +101,22 @@ describe('Mesoret HaShas, Option 1 (D-026)', () => {
 
 describe('Yefeh Einayim approved batches (D-026)', () => {
   it('reads every approved batch file', () => {
-    expect(batches.map((b) => b.sourcePages)).toEqual(['2a-5b', '6a-10b']);
-    expect(batches.map((b) => b.entries.length)).toEqual([13, 24]);
+    expect(batches.map((b) => b.sourcePages)).toEqual(['11a-20b', '21a-30b', '2a-5b', '31a-41a', '6a-10b']);
+    expect(batches.map((b) => b.entries.length)).toEqual([21, 13, 13, 17, 24]);
   });
 
-  it('builds all 37 approved parallels, keeping the dibbur hamatchil and note', () => {
-    expect(result.counts['yefehEinayim.approvedIn']).toBe(37);
-    expect(result.counts['yefehEinayim.midrashEntries']).toBe(12 + 22);
-    expect(result.counts['yefehEinayim.talmudPairs']).toBe(1 + 2);
+  it('builds all 88 approved parallels, keeping the dibbur hamatchil and note', () => {
+    expect(result.counts['yefehEinayim.approvedIn']).toBe(88);
+    // 2a-5b + 6a-10b + 11a-20b + 21a-30b + 31a-41a
+    expect(result.counts['yefehEinayim.midrashEntries']).toBe(12 + 22 + 18 + 7 + 11);
+    expect(result.counts['yefehEinayim.talmudPairs']).toBe(1 + 2 + 3 + 6 + 6);
     expect(result.counts['yefehEinayim.dropped.missing-section']).toBeUndefined();
     const ye = fromSource('yefeh-einayim');
-    // 34 Midrash + 2 Yerushalmi pairs (4 entries). The third pair, Berakhot 10b:28 <-> JT 1:1:18, is already in
-    // Sefaria's graph: it merges and stays a Sefaria entry, keeping the dibbur hamatchil (D-026).
-    expect(ye).toHaveLength(34 + 4);
-    expect(result.counts['entries.mergedAcrossProvenance']).toBe(2);
+    // Three approved pairs are already in Sefaria's graph and merge as Sefaria entries, keeping the dibbur
+    // hamatchil (D-026): Berakhot 10b:28 <-> JT 1:1:18, Berakhot 21a:13 <-> JT 1:1:4 (both directions) and
+    // Berakhot 38a:14 -> Bereshit Rabbah 15:7. So 69 of 70 Midrash entries and 16 of 18 Yerushalmi pairs stay curated.
+    expect(ye).toHaveLength(69 + 32);
+    expect(result.counts['entries.mergedAcrossProvenance']).toBe(5);
     for (const a of approvedEntries) {
       const e =
         ye.find((x) => x.sourceRef.canonicalRef === a.sourceRef.canonicalRef && x.targetRef.canonicalRef === a.targetRef.sefariaRef) ??
@@ -160,8 +162,8 @@ describe('provenance and visibility (D-026, D-027)', () => {
     const provenances = new Set(result.entries.map((e) => e.provenance));
     expect(provenances).toEqual(new Set([undefined, 'mesorat-hashas', 'yefeh-einayim']));
     expect(result.counts['provenance.mesorat-hashas.direct-talmud']).toBe(190);
-    expect(result.counts['provenance.yefeh-einayim.direct-talmud']).toBe(4);
-    expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(34);
+    expect(result.counts['provenance.yefeh-einayim.direct-talmud']).toBe(32);
+    expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(69);
   });
 
   it('shows every Mesoret HaShas and Yefeh Einayim entry in the reader (D-027), with the switch-off still working', async () => {
@@ -180,7 +182,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
         expect(hidden.filter((e) => e.provenance)).toEqual([]);
       }
     }
-    expect(curated).toBe(190 + 38);
+    expect(curated).toBe(190 + 101);
     const yer = await service.getParallelsCovering('yerushalmi', '2:8', 6, 7);
     expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(true);
   });

@@ -1,17 +1,17 @@
 # TASKS.md — Current State & Active Queue
 
 Living status file. Check here first for where things stand and what's next; `DECISIONS.md` holds the reasoning.
-Update this file whenever a task starts, finishes or changes. Last updated: 2026-12-15 (Yefeh Einayim 6a–10b live; 11a–41a in review).
+Update this file whenever a task starts, finishes or changes. Last updated: 2026-12-15 (Yefeh Einayim 2a–41a live).
 
 ## Current State
 
 **Bein haTalmudim v1 + Phase 2 Steps 1–2 are live on `main`** (deployed by Vercel on push).
 
-- 223/223 tests passing; 1,202 static data files in `public/data/`.
+- 223/223 tests passing; 1,226 static data files in `public/data/`.
 - **Texts:** Bavli Berakhot (125 amudim / 2,749 lines) and Yerushalmi Berakhot (58 halakhot / 655 lines), William Davidson / Guggenheimer editions.
 - **Sefaria-graph parallels:** Shared Mishnah, Direct Talmud, Tosefta, Midrash.
 - **Mesoret HaShas, Option 1** (provenance `mesorat-hashas`, category `direct-talmud`): 17 within-Berakhot pivotable pairs plus 156 cross-tractate `bavli-other` snippets.
-- **Yefeh Einayim batches `2a–5b` and `6a–10b`** (provenance `yefeh-einayim`): 37 approved entries (34 Midrash, 3 Yerushalmi; one of these is already a Sefaria link and shows as a Sefaria entry), with dibbur hamatchil and notes.
+- **Yefeh Einayim `2a–41a`** (provenance `yefeh-einayim`, five approved batches): 88 approved entries (70 Midrash, 18 Yerushalmi); three are already Sefaria links and show as Sefaria entries, so 101 reader entries carry the Yefeh Einayim credit. Dibbur hamatchil kept on every entry.
 - Reader: 4 filter pills, target-aware ב/י badge, quiet "via …" credit, bilingual interface (ע · E).
 
 ## Completed Milestones (details in `DECISIONS.md`)
@@ -23,13 +23,14 @@ Update this file whenever a task starts, finishes or changes. Last updated: 2026
 
 ## Up Next (Active Queue)
 
-- [ ] **Yefeh Einayim `6a–41a` (in review):** transcription saved in `raw/yefeh-einayim/transcription-6a-41a.txt` (7 scan pages), parsed into four batches: `6a-10b`, `11a-20b`, `21a-30b`, `31a-41a`. Seeds, `resolved-candidates.json` and `review.md` are written for each.
+- [x] **Yefeh Einayim `6a–41a` (live):** transcription saved in `raw/yefeh-einayim/transcription-6a-41a.txt` (7 scan pages), parsed into four batches: `6a-10b`, `11a-20b`, `21a-30b`, `31a-41a`. Seeds, `resolved-candidates.json` and `review.md` are written for each.
   - [x] Helper scripts take `--range` (2a–5b output unchanged); new `scripts/parse-yefeh-einayim-transcription.ts`.
   - [x] Page 1 (`5b end–10b`) re-transcribed cleanly and swapped into the transcription (the garbled first OCR is gone).
   - [x] Resolver run online on the Mac (all candidates resolved).
   - [x] **`6a-10b` approved:** 24 of 58 candidates in `raw/berakhot-6a-10b.approved.json` (21 high, 3 medium; 7a-mid-04 pinned to 7a:31-32, 8a-mid-10 to 8a:21). One, 10b:28 → JT 1:1:18, is already a Sefaria link and merges as a Sefaria entry. Tests updated for it (1,202 data files).
   - [x] **`6a-10b` built and live:** fetch (8 new Midrash sections) → `build:data` (1,202 files) → `npm test` (223 passing).
-  - [ ] Review and approve `11a-20b`, `21a-30b`, `31a-41a` the same way (write the approved file, update counts in `tests/phase2.test.ts` and `tests/dataLayer.test.ts`).
+  - [x] **`11a-20b`, `21a-30b`, `31a-41a` approved:** 21 + 13 + 17 entries (`raw/berakhot-<range>.approved.json`); whole-amud anchors pinned by hand (15a-yt-01 → 15a:5, 21a-yt-03 → 21a:7, 26b-mid-04/05 → 26b:4-7); 36b-yt-06 and 37b-mid-01/02 sit on 37a/38a, where the scan's daf header is uncertain. 21a:13 → JT 1:1:4 and 38a:14 → Bereshit Rabbah 15:7 are already Sefaria links and merge as Sefaria entries. Tests updated (88 approved entries, 1,226 data files).
+  - [x] **`11a-41a` built and live:** fetch (7 new Midrash sections) → `build:data` (1,226 files) → `npm test` (223 passing). Yerushalmi targets kept as cited by the Yefeh Einayim even where the chapter check found a stronger match in another halakha (15a-yt-01, 29b-yt-01, 35b-yt-04, 40b-yt-05).
   - Tosefta candidates are shown but the build only takes Midrash and Yerushalmi from approved files: approving Tosefta needs a small `YefehEinayimStrategy` addition first.
 - [ ] **Yefeh Einayim, remaining batches** (`41b–64a`), same workflow.
 - [ ] **Deferred maintenance:** upgrade the dev-only Vitest 3 packages to clear the `tinypool` / `@vitest/mocker` advisories (D-023), when convenient. Production dependencies are clean.

@@ -206,8 +206,9 @@ describe('refRange helpers', () => {
     // 1021 before Phase 2, + 154 Mesoret HaShas snippets + 10 new Yefeh Einayim Midrash snippets (D-026;
     // the 11th, Midrash Tehillim 4:11, was already a Midrash snippet).
     // Needs the texts from scripts/fetch-phase2-texts.ts in raw/.
-    // + 17 new Midrash snippet files for the approved Yefeh Einayim 6a–10b batch.
-    expect(builtFiles().size).toBe(1202);
+    // + 17 new Midrash snippet files for the approved Yefeh Einayim 6a–10b batch,
+    // + 24 for 11a–20b, 21a–30b and 31a–41a.
+    expect(builtFiles().size).toBe(1226);
   });
 });
 

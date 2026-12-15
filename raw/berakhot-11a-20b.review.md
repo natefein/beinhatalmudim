@@ -1,6 +1,6 @@
 # Yefeh Einayim resolution candidates: Berakhot 11a–20b
 
-Generated 2026-12-15T13:55 · status: pending review
+Generated 2026-12-15T14:19 · status: pending review
 
 ## Check these first
 
