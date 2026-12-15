@@ -2,6 +2,8 @@
 
 ## 1. Source of Truth
 
+**Check TASKS.md first** for the current state, the active queue and the Yefeh Einayim batch workflow; keep it updated as tasks start and finish.
+
 Before proposing plans or writing code, always read:
 
 - SPEC.md (product scope, double-window Mesoret HaShas UX, acceptance criteria)
