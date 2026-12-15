@@ -46,7 +46,7 @@ Never silently change scope or violate a logged decision. If you hit a constrain
 
 - **Async Per-Section Loading:** Load one section JSON file at a time from public/data/ via async repository methods. Keep parallel indexes precomputed (never compute them via live Sefaria API calls).
 
-- **Strict Berakhot Boundary:** For Talmud-to-Talmud links, **both ends** must be in Berakhot (Berakhot and Jerusalem Talmud Berakhot). For Tosefta and Midrash links, the source end must be in Bavli Berakhot or Yerushalmi Berakhot. Zero commentaries or halakhic codes may leak through.
+- **Strict Berakhot Boundary:** For Talmud-to-Talmud links, **both ends** must be in Berakhot (Berakhot and Jerusalem Talmud Berakhot). For Tosefta and Midrash links, the source end must be in Bavli Berakhot or Yerushalmi Berakhot. Zero commentaries or halakhic codes may leak through. **One exception (D-026):** Mesoret HaShas Option 1 entries (provenance `mesorat-hashas`) may point from Bavli Berakhot to another Bavli tractate, but only as a `bavli-other` companion snippet; the source end is always Bavli Berakhot, and another tractate is never a reader page or a pivot target.
 
 - **Mishnah Pairing:** Resolve Shared Mishnah links and isMishnah strictly via Sefaria's Mishnah-to-Talmud links (handling both mishnah in talmud and related passage), never by matching chapter/halakha numbers.
 
