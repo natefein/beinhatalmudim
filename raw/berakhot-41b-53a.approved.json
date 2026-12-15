@@ -1,0 +1,672 @@
+{
+  "schemaVersion": "1.0",
+  "source": "Yefeh Einayim on Berakhot (R. Aryeh Leib Yellin)",
+  "sourcePages": "41b-53a",
+  "approvedDate": "2026-12-15",
+  "status": "approved",
+  "notes": [
+    "17 net-new parallels from Yefeh Einayim (Berakhot 41b-53a) approved from raw/berakhot-41b-53a.review.md (15 high, 2 medium confidence); the other 56 candidates are listed in rejectedFromAutoResolve.",
+    "All Bavli sourceRef lines are pinned to exact public/data/bavli segment indices.",
+    "Pinned by hand because their dibbur hamatchil matched the whole amud: ye-ber-52b-yt-04/05 (52b:25, \"אבל רבי יהודה אומר לא נחלקו\").",
+    "Found on a neighbouring amud, where the scan's daf header is uncertain: ye-ber-45b-mid-03 (Berakhot 45a:8), ye-ber-46a-yt-01 (Berakhot 45b:9), ye-ber-46b-yt-02 (Berakhot 46a:8), ye-ber-48a-mid-05 (Berakhot 48b:2), ye-ber-48a-yt-07 (Berakhot 48b:2), ye-ber-48a-yt-08 (Berakhot 48b:5), ye-ber-48a-yt-09 (Berakhot 48b:7).",
+    "note is null: these entries carry the dibbur hamatchil only, no editorial summary."
+  ],
+  "entries": [
+    {
+      "id": "ye-ber-42a-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "42a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Berakhot 42a:7"
+      },
+      "sourceAnchor": "שלש תכיפות הן",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 4:11",
+        "work": "Midrash Tehillim",
+        "section": "4",
+        "startSegment": 11,
+        "endSegment": 11
+      },
+      "rawCitation": "שוח\"ט סי' ד'",
+      "note": null
+    },
+    {
+      "id": "ye-ber-44a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "44a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Berakhot 44a:1"
+      },
+      "sourceAnchor": "מברך על העיקר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 6:4:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "6:4",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "בירושלמי פ\"ו ה\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-ber-44a-yt-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "44a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Berakhot 44a:8"
+      },
+      "sourceAnchor": "אכל ענבים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 6:1:21-22",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "6:1",
+        "startSegment": 21,
+        "endSegment": 22
+      },
+      "rawCitation": "ובירושלמי פ\"ו ה\"א",
+      "note": null
+    },
+    {
+      "id": "ye-ber-45b-mid-03",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "45a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Berakhot 45a:8"
+      },
+      "sourceAnchor": "בקולו של משה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 14:3-4",
+        "work": "Bamidbar Rabbah",
+        "section": "14",
+        "startSegment": 3,
+        "endSegment": 4
+      },
+      "rawCitation": "ופי\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-ber-46a-yt-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "45b",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Berakhot 45b:9"
+      },
+      "sourceAnchor": "שמע ולא ענה יצא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 8:8:4",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "8:8",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "בירושלמי פ\"ח ה\"ח",
+      "note": null
+    },
+    {
+      "id": "ye-ber-46b-yt-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "46a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Berakhot 46a:8"
+      },
+      "sourceAnchor": "רב נחמן אמר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 7:1:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "7:1",
+        "startSegment": 5,
+        "endSegment": 5
+      },
+      "rawCitation": "בירושלמי פ\"ז ה\"א",
+      "note": null
+    },
+    {
+      "id": "ye-ber-48a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "48a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Berakhot 48a:7"
+      },
+      "sourceAnchor": "לעולם אינו מוציא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:3:9-10",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:3",
+        "startSegment": 9,
+        "endSegment": 10
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ג",
+      "note": null
+    },
+    {
+      "id": "ye-ber-48a-mid-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "48b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Berakhot 48b:2"
+      },
+      "sourceAnchor": "אותו היום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 23:7",
+        "work": "Bamidbar Rabbah",
+        "section": "23",
+        "startSegment": 7,
+        "endSegment": 7
+      },
+      "rawCitation": "במד\"ר פכ\"ג",
+      "note": null
+    },
+    {
+      "id": "ye-ber-48a-yt-07",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "48b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Berakhot 48b:2"
+      },
+      "sourceAnchor": "אותו היום",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 7:1:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "7:1",
+        "startSegment": 5,
+        "endSegment": 5
+      },
+      "rawCitation": "ירושלמי פ\"ח ה\"ה פ\"ז ה\"א",
+      "note": null
+    },
+    {
+      "id": "ye-ber-48a-yt-08",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "48b",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Berakhot 48b:5"
+      },
+      "sourceAnchor": "מנין לבהמ\"ז",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 7:1:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "7:1",
+        "startSegment": 5,
+        "endSegment": 5
+      },
+      "rawCitation": "ירושלמי פ\"ז ה\"א",
+      "note": null
+    },
+    {
+      "id": "ye-ber-48a-yt-09",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "48b",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Berakhot 48b:7"
+      },
+      "sourceAnchor": "ר' יצחק",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 7:1:6",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "7:1",
+        "startSegment": 6,
+        "endSegment": 6
+      },
+      "rawCitation": "ובירושלמי פ\"ז ה\"א",
+      "note": null
+    },
+    {
+      "id": "ye-ber-48b-mid-01",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "48b",
+        "startSegment": 10,
+        "endSegment": 10,
+        "canonicalRef": "Berakhot 48b:10"
+      },
+      "sourceAnchor": "א\"ר ישמעאל",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Shmuel 13:9",
+        "work": "Midrash Shmuel",
+        "section": "13",
+        "startSegment": 9,
+        "endSegment": 9
+      },
+      "rawCitation": "מדרש שמואל פי\"ג",
+      "note": null
+    },
+    {
+      "id": "ye-ber-49a-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "49a",
+        "startSegment": 19,
+        "endSegment": 19,
+        "canonicalRef": "Berakhot 49a:19"
+      },
+      "sourceAnchor": "טעה ולא הזכיר של שבת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 7:4:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "7:4",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "בירושלמי פ\"ז ה\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-ber-50a-yt-10",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "50a",
+        "startSegment": 20,
+        "endSegment": 20,
+        "canonicalRef": "Berakhot 50a:20"
+      },
+      "sourceAnchor": "תנינא חדא זימנא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 7:4:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "7:4",
+        "startSegment": 1,
+        "endSegment": 1
+      },
+      "rawCitation": "הירושלמי שבתוס' ריש פרקין",
+      "note": null
+    },
+    {
+      "id": "ye-ber-51b-mid-02",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "51b",
+        "startSegment": 17,
+        "endSegment": 17,
+        "canonicalRef": "Berakhot 51b:17"
+      },
+      "sourceAnchor": "ולא על כו' של ע\"ז",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 3:6",
+        "work": "Bereshit Rabbah",
+        "section": "3",
+        "startSegment": 6,
+        "endSegment": 6
+      },
+      "rawCitation": "עב\"ר פ\"ג",
+      "note": null
+    },
+    {
+      "id": "ye-ber-52b-yt-04",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "52b",
+        "startSegment": 25,
+        "endSegment": 25,
+        "canonicalRef": "Berakhot 52b:25"
+      },
+      "sourceAnchor": "ר' יהודה אומר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 8:5:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "8:5",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "ירושלמי פ\"ח ה\"ה",
+      "note": null
+    },
+    {
+      "id": "ye-ber-52b-yt-05",
+      "sourceRef": {
+        "work": "Berakhot",
+        "section": "52b",
+        "startSegment": 25,
+        "endSegment": 25,
+        "canonicalRef": "Berakhot 52b:25"
+      },
+      "sourceAnchor": "ר' יהודה אומר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 8:1:1",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "8:1",
+        "startSegment": 1,
+        "endSegment": 1
+      },
+      "rawCitation": "ירושלמי פ\"ח ה\"ה וה\"א",
+      "note": null
+    }
+  ],
+  "rejectedFromAutoResolve": [
+    {
+      "id": "ye-ber-41b-yt-01",
+      "candidateRef": "Jerusalem Talmud Berakhot 6:4:4-5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-41b-yt-02",
+      "candidateRef": "Jerusalem Talmud Berakhot 6:5:4-5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-42a-yt-01",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:2:10",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-42a-yt-02",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:3:4-5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-42a-mid-03",
+      "candidateRef": "Bereshit Rabbah 73:7-8",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-42b-yt-01",
+      "candidateRef": "Jerusalem Talmud Berakhot 6:1:15",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-42b-yt-02",
+      "candidateRef": "Jerusalem Talmud Berakhot 6:1:12",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-43a-yt-03",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:2:12",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-43b-yt-02",
+      "candidateRef": "Jerusalem Talmud Berakhot 9:3:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-44a-yt-04",
+      "candidateRef": "Jerusalem Talmud Berakhot 6:1:14",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-45b-mid-01",
+      "candidateRef": "Sifrei Devarim 306:20",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-45b-mid-02",
+      "candidateRef": "Bamidbar Rabbah 4:9",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46a-yt-02",
+      "candidateRef": "Jerusalem Talmud Berakhot 7:2:3",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46a-mid-01",
+      "candidateRef": "Bereshit Rabbah 32:7-8",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46a-yt-03",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:8:3",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46a-yt-04",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:4:2",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46a-yt-05",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:7:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46a-yt-06",
+      "candidateRef": "Jerusalem Talmud Berakhot 7:1:5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46a-yt-07",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:5:8-9",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46a-yt-08",
+      "candidateRef": "Jerusalem Talmud Berakhot 7:1:5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46b-yt-03",
+      "candidateRef": "Jerusalem Talmud Berakhot 2:5:6",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46b-yt-04",
+      "candidateRef": "Jerusalem Talmud Berakhot 6:1:11",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46b-yt-05",
+      "candidateRef": "Jerusalem Talmud Berakhot 7:1:5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46b-yt-06",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:5:7",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-46b-yt-07",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:5:7",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-47a-yt-01",
+      "candidateRef": "Jerusalem Talmud Berakhot 7:5:10",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-47a-yt-02",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:2:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-47b-yt-01",
+      "candidateRef": "Jerusalem Talmud Berakhot 6:6:3-4",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-47b-yt-02",
+      "candidateRef": "Jerusalem Talmud Berakhot 6:1:5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-47b-yt-03",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:8:2-3",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-47b-yt-04",
+      "candidateRef": "Jerusalem Talmud Berakhot 7:2:1-2",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-47b-mid-01",
+      "candidateRef": "Bereshit Rabbah 38:3",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-48a-mid-01",
+      "candidateRef": "Bereshit Rabbah 82:4",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-48a-mid-02",
+      "candidateRef": "Bereshit Rabbah 82:4-5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-48a-mid-03",
+      "candidateRef": "Bereshit Rabbah 82:14-15",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-48a-mid-04",
+      "candidateRef": "Bereshit Rabbah 38:9-10",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-48a-yt-06",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:5:9",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-48a-mid-06",
+      "candidateRef": "Bereshit Rabbah 18:3-4",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-48a-mid-07",
+      "candidateRef": "Midrash Shmuel 13:6-7",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-48a-mid-08",
+      "candidateRef": "Shir HaShirim Rabbah 7:1:2",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-49a-yt-01",
+      "candidateRef": "Jerusalem Talmud Berakhot 9:3:2",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-49a-yt-02",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:7:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-49a-yt-03",
+      "candidateRef": "Jerusalem Talmud Berakhot 7:5:2-3",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-50a-mid-01",
+      "candidateRef": "Mekhilta d'Rabbi Yishmael",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-50b-yt-01",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:8:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-50b-yt-04",
+      "candidateRef": "Jerusalem Talmud Berakhot 7:1:5",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-51a-yt-01",
+      "candidateRef": "Jerusalem Talmud Berakhot 9:3:4",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-51b-yt-02",
+      "candidateRef": "Jerusalem Talmud Berakhot 5:3:10",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-51b-mid-01",
+      "candidateRef": "Bereshit Rabbah 11:3-4",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-51b-mid-03",
+      "candidateRef": "Bereshit Rabbah 66:5-6",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-52a-yt-04",
+      "candidateRef": "Jerusalem Talmud Berakhot 3:3:7",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-52a-yt-05",
+      "candidateRef": "Jerusalem Talmud Berakhot 7:1:6-7",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-52a-yt-09",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:3:2",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-52b-yt-03",
+      "candidateRef": "Jerusalem Talmud Berakhot 7:1:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-52b-yt-06",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:5:1",
+      "reason": "Not approved in review (2026-12-15)."
+    },
+    {
+      "id": "ye-ber-52b-yt-07",
+      "candidateRef": "Jerusalem Talmud Berakhot 8:6:2",
+      "reason": "Not approved in review (2026-12-15)."
+    }
+  ]
+}

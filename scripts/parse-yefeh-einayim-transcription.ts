@@ -141,7 +141,8 @@ interface Dibbur {
 }
 
 // ---------------------------------------------------------------- tokenizer + reference reader
-const PREFIX = /^[ובדלהשמ]/;
+// ע = "see" (עי׳), as in "עב"ר" for "see Bereshit Rabbah".
+const PREFIX = /^[ובדלהשמע]/;
 const clean = (t: string) => t.replace(/^[(\[]+/, '').replace(/[.,;:)\]]+$/, '');
 /** All ways to read a token after removing 0–3 one-letter prefixes (ו, ב, ד, ל, ה, ש), shortest strip first. */
 function stems(tok: string): string[] {
@@ -155,8 +156,10 @@ function stems(tok: string): string[] {
 }
 const isChapterSpec = (t: string) => /^(?:ס|ר)?פ(?:["״][א-ת]|[א-ת]["״][א-ת])$/.test(t) || /^פ[א-ת]{1,2}["״][א-ת]$/.test(t);
 /** "פ"ה" → 5, "פי"א" → 11, "ספ"ה" → 5 (end), "פ"כ" → 20. */
+/** Stems for numbers: the "see" prefix ע is only stripped from work names, never before a chapter/halakha. */
+const numberStems = (tok: string) => stems(tok).filter((s) => !tok.slice(0, tok.length - s.length).includes('ע'));
 function chapterNum(tok: string): { n: number; pos?: 'end' | 'start' } | null {
-  for (const s of stems(tok)) {
+  for (const s of numberStems(tok)) {
     const c = chapterNum1(s);
     if (c) return c;
   }
@@ -180,7 +183,7 @@ function chapterNum1(t: string): { n: number; pos?: 'end' | 'start' } | null {
   return n ? { n, pos } : null;
 }
 const halakhaNum = (tok: string) => {
-  for (const t of stems(tok)) if (/^ה(?:["״][א-ת]|[א-ת]["״][א-ת])$/.test(t)) return gematria(t.slice(1));
+  for (const t of numberStems(tok)) if (/^ה(?:["״][א-ת]|[א-ת]["״][א-ת])$/.test(t)) return gematria(t.slice(1));
   return null;
 };
 const isSham = (t: string) => t === 'שם' || t === 'ושם' || t === 'בשם' && false;

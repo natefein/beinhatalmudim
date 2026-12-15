@@ -1,0 +1,3131 @@
+{
+  "generated": "2026-12-15T20:28:26.630Z",
+  "source": "raw/berakhot-41b-53a.yefeh-einayim.json",
+  "anchorOverrides": {
+    "3b|ור' נתן מ\"ט": [
+      11,
+      11
+    ],
+    "3b|ארבע משמרות": [
+      10,
+      14
+    ],
+    "4a|שמא יגרום החטא": [
+      15,
+      16
+    ]
+  },
+  "results": [
+    {
+      "id": "ye-ber-41b-yt-01",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 41b:5",
+      "bavliWindow": "Berakhot 41b:5-6 (37 words from the anchor)",
+      "sourceAnchor": "זה שני לארץ",
+      "rawCitation": "בירושלמי פ\"ו ה\"ד",
+      "targetRef": "Jerusalem Talmud Berakhot 6:4",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "אֲמַר לֵיהּ: זֶה שֵׁנִי לְ״אֶרֶץ״, וְזֶה חֲמִישִׁי לְ״אֶרֶץ״. אֲמַר לֵיהּ: מַאן יָהֵיב לַן נִגְרֵי דְפַרְזְלָא וּנְשַׁמְּעִינָּךְ. אִיתְּמַר: הֵבִיאוּ לִפְנֵיהֶם תְּאֵנִים וַעֲנָבִים בְּתוֹךְ הַסְּעוּדָה, אָמַר …",
+      "transcriptionLine": 8,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 6:4 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ה ג",
+        "ו ה"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:4:4-5",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.072,
+          "heSnippet": "עַד כְּדוֹן בְּשֶׁיֵּשׁ בְּדַעְתּוֹ לֶאֱכֹל פַּת. לֹא הָיָה בְּדַעְתּוֹ לֶאֱכֹל פַּת לָא בְּדָה. רַבָּן גַּמְלִיאֵל זוּגָה סְלַק גַבֵּי אִילֵּין דְּבֵית רִבִּי יַנַּאי חַמַתְּהוּן נָסְבִין …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:4:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 0,
+          "wordCosine": 0,
+          "heSnippet": "משנה: הָיוּ לְפָנָיו מִינִין הַרְבֶּה רִבִּי יְהוּדָה אוֹמֵר אִם יֵשׁ בֵּינֵיהֶן מִמִּין שִׁבְעָה עָלָיו הוּא מְבָרֵךְ. וַחֲכָמִים אוֹמְרִים עַל אֵי זֶה מֵהֶן שֶׁיִּרְצֶה."
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-41b-yt-02",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 41b:6",
+      "bavliWindow": "Berakhot 41b:6-7 (40 words from the anchor)",
+      "sourceAnchor": "ופליגא דר' חייא",
+      "rawCitation": "בירושלמי פ\"ו ה\"ה",
+      "targetRef": "Jerusalem Talmud Berakhot 6:5",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "אֶלָּא פַּת הַבָּאָה בְּכִסָנִין בִּלְבַד. וּפְלִיגָא דְּרַבִּי חִיָּיא דְּאָמַר רַבִּי חִיָּיא: פַּת פּוֹטֶרֶת כׇּל מִינֵי מַאֲכָל, וְיַיִן פּוֹטֵר כׇּל מִינֵי מַשְׁקִים. אָמַר רַב פָּפָּא: …",
+      "transcriptionLine": 9,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 6:5 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ו ה",
+        "חייא רובה פת הבא בכיסנין לאחר המזון טעונין ברכה לפניהן ולאחריהן. ומשמע ממ",
+        "דהכל כר",
+        "ד פת כלל והא ליתא ג"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "phrase ≥ 0.08",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:5:4-5",
+          "phraseOverlap": 0.088,
+          "phraseOverlapRaw": 0.075,
+          "sharedWords": 8,
+          "wordCosine": 0.133,
+          "heSnippet": "אָמַר רִבִּי חֲנִינָא בַּר סִיסַיי הֲוּן אִילֵּין דִּנְשִׂיָיא מְשַׁלְּחִין לֵיהּ נִיקָלַוְוסִין וַהֲוָה שְׁבַק לוֹן בָּתָר מְזוֹנֵיהּ וּמְבָרֵךְ עֲלֵיהֶן תְּחִילָּה וְסוֹף. רַב חוּנָה אָכַל תְּמָרִין …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:5:2-3",
+          "phraseOverlap": 0.059,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 6,
+          "wordCosine": 0.149,
+          "heSnippet": "הלכה: אָמַר רַב חִסְדָּא לֹא תַנִּינָן אֶלָּא בֵּירַךְ עַל הַיַּיִן שֶׁלִּפְנֵי הַמָּזוֹן פָּטַר אֶת הַיַּיִן שֶׁלְּאַחַר הַמָּזוֹן. אֲבָל אִם בֵּירַךְ עַל הַיַּיִן שֶׁבְּתוֹךְ הַמָּזוֹן …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-42a-mid-02",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 42a:7",
+      "bavliWindow": "Berakhot 42a:7-8 (40 words from the anchor)",
+      "sourceAnchor": "שלש תכיפות הן",
+      "rawCitation": "שוח\"ט סי' ד'",
+      "targetRef": "Midrash Tehillim 4",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "חִיָּיא בַּר אָשֵׁי אָמַר רַב: שָׁלֹשׁ תְּכִיפוֹת הֵן: תֵּכֶף לִסְמִיכָה שְׁחִיטָה, תֵּכֶף לִגְאוּלָּה תְּפִלָּה, תֵּכֶף לִנְטִילַת יָדַיִם בְּרָכָה. אָמַר אַבָּיֵי, אַף אָנוּ נֹאמַר: תֵּכֶף …",
+      "transcriptionLine": 11,
+      "textSource": "cache",
+      "fetchedRef": "Midrash Tehillim 4",
+      "cues": [
+        "ר פ",
+        "ט סי",
+        "ד ילקוט ויקרא תלח תהלים תרעט ותתפח וירא קג. ושם איתא בנט",
+        "ח ה",
+        "ש ר"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Midrash Tehillim 4:11",
+          "phraseOverlap": 0.265,
+          "phraseOverlapRaw": 0.25,
+          "sharedWords": 13,
+          "wordCosine": 0.215,
+          "heSnippet": "… דשחרית. דאמר ר' זעירא בר אבא שלש תכיפות הן. תכף לסמיכה שחיטה שנאמר (ויקרא א ד ה) וסמך ושחט. תכף לנטילת ידים ברכה. תכף …"
+        },
+        {
+          "sefariaRef": "Midrash Tehillim 4:15-16",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 7,
+          "wordCosine": 0.081,
+          "cue": "ח ה",
+          "heSnippet": "בשלום יחדו. אמרו ישראל כל הנביאים יחדו בשלומי. א\"ר כל הנביאים פותחין בחובות וחותמין בנחמות. ר' אליעזר אומר כל הנביאים פותחין בתוכחות וחותמין בנחמות …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-42a-yt-01",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 42a:7",
+      "bavliWindow": "Berakhot 42a:7-8 (40 words from the anchor)",
+      "sourceAnchor": "שלש תכיפות הן",
+      "rawCitation": "וירושלמי פ\"ח ה\"ב",
+      "targetRef": "Jerusalem Talmud Berakhot 8:2",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "חִיָּיא בַּר אָשֵׁי אָמַר רַב: שָׁלֹשׁ תְּכִיפוֹת הֵן: תֵּכֶף לִסְמִיכָה שְׁחִיטָה, תֵּכֶף לִגְאוּלָּה תְּפִלָּה, תֵּכֶף לִנְטִילַת יָדַיִם בְּרָכָה. אָמַר אַבָּיֵי, אַף אָנוּ נֹאמַר: תֵּכֶף …",
+      "transcriptionLine": 11,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:2 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ר פ",
+        "ט סי",
+        "ד ילקוט ויקרא תלח תהלים תרעט ותתפח וירא קג. ושם איתא בנט",
+        "ח ה",
+        "ש ר"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:2:10",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0.05,
+          "sharedWords": 3,
+          "wordCosine": 0.102,
+          "heSnippet": "רִבִּי יוֹסֵה בְשֵׁם רִבִּי חִיָיא בַּר אַבָּא וְרִבִּי יוֹנָה וְרַב חִיָיא בַּר אַשִּׁי בְשֵׁם רַב נְטִילַת יָדַיִם לִתְרוּמָה עַד הַפֶּרֶק. וּלְחוּלִין עַד קִישְׁרֵי אֶצְבְּעוֹתָיו. …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:2:5",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.077,
+          "heSnippet": "רִבִּי יוֹסֵי בְשֵׁם רִבִּי שַׁבָּתַי וְרִבִּי חִיָיא בְשֵׁם רִבִּי שִׁמְעוֹן בֶּן לָקִישׁ לְחַלָּה וְלִנְטִילַת יָדַיִם אָדָם מְהַלֵּךְ אַרְבַע [מִיל]. רִבִּי אַבָּהוּ בְשֵׁם רִבִּי יוֹסֵי …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-42a-yt-02",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 42a:7",
+      "bavliWindow": "Berakhot 42a:7-8 (33 words from the anchor)",
+      "sourceAnchor": "תיכף לנט\"י",
+      "rawCitation": "בירושלמי פ\"ח ה\"ג",
+      "targetRef": "Jerusalem Talmud Berakhot 8:3",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "לִסְמִיכָה שְׁחִיטָה, תֵּכֶף לִגְאוּלָּה תְּפִלָּה, תֵּכֶף לִנְטִילַת יָדַיִם בְּרָכָה. אָמַר אַבָּיֵי, אַף אָנוּ נֹאמַר: תֵּכֶף לְתַלְמִידֵי חֲכָמִים בְּרָכָה. שֶׁנֶּאֱמַר: ״וַיְבָרְכֵנִי ה׳ בִּגְלָלֶךָ״. אִיבָּעֵית אֵימָא …",
+      "transcriptionLine": 13,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:3 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ח ה"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:3:4-5",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.074,
+          "heSnippet": "וּכְבֵית שַׁמַּאי יֵשׁ יָדַיִם לחוּלִּין. תִּיפְתָּר אוֹ כְּרִבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹ כְּרִבִּי אֶלְעָזָר בֵּי רִבִּי צָדוֹק. כְּרִבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר דְּתַנִּי רִבִּי שִׁמְעוֹן …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:3:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.058,
+          "heSnippet": "משנה: בֵּית שַׁמַּאי אוֹמְרִים מְקַנֵּחַ יָדָיו בְּמַפָּה וּמֵנִיחָהּ עַל הַשּׁוּלְחָן. וּבֵית הִלֵּל אוֹמְרִים עַל הַכֶּסֶת."
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-42a-mid-03",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 42a:8",
+      "bavliWindow": "Berakhot 42a:8-9 (40 words from the anchor)",
+      "sourceAnchor": "תיכף לת\"ח ברכה",
+      "rawCitation": "ב\"ר פע\"ג",
+      "targetRef": "Bereshit Rabbah 73",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "אָמַר אַבָּיֵי, אַף אָנוּ נֹאמַר: תֵּכֶף לְתַלְמִידֵי חֲכָמִים בְּרָכָה. שֶׁנֶּאֱמַר: ״וַיְבָרְכֵנִי ה׳ בִּגְלָלֶךָ״. אִיבָּעֵית אֵימָא מֵהָכָא, שֶׁנֶּאֱמַר: ״וַיְבָרֶךְ ה׳ אֶת בֵּית הַמִּצְרִי בִּגְלַל יוֹסֵף״. …",
+      "transcriptionLine": 14,
+      "textSource": "network",
+      "fetchedRef": "Bereshit Rabbah 73",
+      "cues": [
+        "ר פע"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 73:7-8",
+          "phraseOverlap": 0.205,
+          "phraseOverlapRaw": 0.125,
+          "sharedWords": 10,
+          "wordCosine": 0.173,
+          "heSnippet": "וַיְהִי כַּאֲשֶׁר יָלְדָה רָחֵל אֶת יוֹסֵף (בראשית ל, כה), כֵּיוָן שֶׁנּוֹלַד יוֹסֵף נוֹלַד שִׂטְנוֹ שֶׁל עֵשָׂו, שֶׁנֶּאֱמַר (בראשית ל, כה): וַיֹּאמֶר יַעֲקֹב אֶל לָבָן …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 73:4-5",
+          "phraseOverlap": 0.051,
+          "phraseOverlapRaw": 0.05,
+          "sharedWords": 5,
+          "wordCosine": 0.065,
+          "heSnippet": "וַיִּזְכֹּר אֱלֹהִים אֶת רָחֵל (בראשית ל, כב), מַה זְּכִירָה זָכַר לָהּ, שְׁתִיקָתָהּ לַאֲחוֹתָהּ, בְּשָׁעָה שֶׁהָיוּ נוֹתְנִין לוֹ אֶת לֵאָה הָיְתָה יוֹדַעַת וְשׁוֹתֶקֶת. וַיִּזְכֹּר אֱלֹהִים …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-42b-yt-01",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 42b:3",
+      "bavliWindow": "Berakhot 42b:3-4 (40 words from the anchor)",
+      "sourceAnchor": "שאדם יוצא",
+      "rawCitation": "בירושלמי פ\"ו ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 6:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "אֶלָּא בְּשַׁבָּתוֹת וְיָמִים טוֹבִים, וּבְשָׁעָה שֶׁאָדָם יוֹצֵא מִבֵּית הַמֶּרְחָץ, וּבִשְׁעַת הַקָּזַת דָּם, הוֹאִיל וְאָדָם קוֹבֵעַ סְעוּדָּתוֹ עַל הַיַּיִן. אֲבָל בִּשְׁאָר יְמוֹת הַשָּׁנָה מְבָרֵךְ עַל …",
+      "transcriptionLine": 16,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 6:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ע מוקי לה בירושלמי פ",
+        "א ועי"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:15",
+          "phraseOverlap": 0.056,
+          "phraseOverlapRaw": 0.05,
+          "sharedWords": 2,
+          "wordCosine": 0.062,
+          "heSnippet": "רַב הוּנָא אָמַר הֲרֵי שֶׁנָּתַן לְתוֹךְ פִּיו וְשָׁכַח וְלֹא בֵּירַךְ אִם הָיוּ מַשְׁקִין פּוֹלְטָן. אִם הָיוּ אוֹכְלִין מְסַלְּקָן לִצְדָדִין. רִבִּי יִצְחָק בַּר מַרִי קוֹמוֹי …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:19",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.071,
+          "heSnippet": "רִבִּי אַבָּא בַּר יַעֲקֹב בְּשֵׁם רִבִּי יִצְחָק רוּבָּא רִבִּי כְּשֶׁהָיָה אוֹכֵל בָּשָׂר אוֹ בֵיצָה הָיָה אוֹמֵר אֲשֶׁר בָּרָא נְפָשׁוֹת רַבּוֹת לְהַחֲיוֹת בָּהֶן נֶפֶשׁ כָּל …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-42b-yt-02",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 42b:1-14",
+      "bavliWindow": "Berakhot 42b:1-15 (lines ±1, no anchor position)",
+      "sourceAnchor": "בא להם יין בתוך המזון",
+      "rawCitation": "בירושלמי פ\"ו ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 6:1",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "… לָא סָבַר לַהּ מָר לְהָא דְּרַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי?! אֲמַר לֵיהּ: נִמְלָךְ אֲנָא. אִיבַּעְיָא לְהוּ: בָּא לָהֶם יַיִן בְּתוֹךְ הַמָּזוֹן מַהוּ שֶׁיִּפְטוֹר אֶת הַיַּיִן …",
+      "transcriptionLine": 17,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 6:1 (app data, pinned Guggenheimer edition)",
+      "chapterBest": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 6:5:1",
+        "phraseOverlap": 0.805,
+        "phraseOverlapRaw": 0.805,
+        "sharedWords": 14,
+        "wordCosine": 0.264,
+        "heSnippet": "משנה: בֵּירַךְ עַל הַיַּיִן שֶׁלִּפְנֵי הַמָּזוֹן פָּטַר אֶת הַיַּיִן שֶׁלְּאַחַר הַמָּזוֹן. בֵּירַךְ עַל הַפַּרְפֶּרֶת שֶׁלִּפְנֵי הַמָּזוֹן פָּטַר אֶת הַפַּרְפֶּרֶת שֶׁלְּאַחַר הַמָּזוֹן. בֵּירַךְ עַל הַפַּת …",
+        "halakha": "6:5"
+      },
+      "cues": [
+        "ו ה"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.15 + 5 words",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:12",
+          "phraseOverlap": 0.176,
+          "phraseOverlapRaw": 0.238,
+          "sharedWords": 7,
+          "wordCosine": 0.1,
+          "heSnippet": "… לִטְעוֹם כְּלוּם עַד שֶׁיִּטְעוֹם הַמְבָרֵךְ. רִבִּי יְהוֹשֻׁעַ בֶּן לֵוִי אָמַר שׁוֹתִין אַף עַל פִּי שֶׁלֹּא שָׁתָה. מַה פְּלִיג. מַה דָּמַר רַב כְּשֶׁהָיוּ כּוּלָּם זְקוּקִין …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:6",
+          "phraseOverlap": 0.067,
+          "phraseOverlapRaw": 0.091,
+          "sharedWords": 6,
+          "wordCosine": 0.074,
+          "heSnippet": "רִבִּי יַעֲקֹב בַּר זַבְדִּי בְּשֵׁם רִבִּי אַבָּהוּ שֶׁמֶן זַיִת אוֹמֵר עָלָיו בּוֹרֵא פְּרִי הָעֵץ. אָמַר רִבִּי חִיָיא בַּר פַּפָּא קוֹמֵי רִבִּי זְעִירָא וּמַתְנִיתָא אָ‍מְרָה …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-43a-yt-03",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 43a:1-19",
+      "bavliWindow": "Berakhot 43a:1-20 (lines ±1, no anchor position)",
+      "sourceAnchor": "העונה אמן",
+      "rawCitation": "בירושלמי פ\"ח ה\"ב",
+      "targetRef": "Jerusalem Talmud Berakhot 8:2",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "אַהְדַּר קִרְעֵיהּ לַאֲחוֹרֵיהּ, וּקְרַע קְרִיעָה אַחֲרִינָא. אֲמַר: נָח נַפְשֵׁיהּ דְּרַב, וּבִרְכַּת מְזוֹנָא לָא גָּמְרִינַן. עַד דַּאֲתָא הָהוּא סָבָא, רְמָא לְהוּ מַתְנִיתִין אַבָּרַיְיתָא, וְשַׁנִּי לְהוּ: …",
+      "transcriptionLine": 23,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:2 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ע בירושלמי פ",
+        "ב איתא דאמר המזון מתחמין מן המברך. לך לגי",
+        "מ ע"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "phrase ≥ 0.08",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:2:12",
+          "phraseOverlap": 0.083,
+          "phraseOverlapRaw": 0.08,
+          "sharedWords": 4,
+          "wordCosine": 0.062,
+          "heSnippet": "רַב אָמַר נָטַל יָדָיו בְּשַׁחֲרִית אֵין מַטְרִיחִין עָלָיו בֵּין הָעַרְבָּיִם. רִבִּי אֲבִינָא מְפַקֵּד לְחַמָרַיָּה הֵן דְּאַתּוּן מַשְׁכְּחִין מִיסְתְּהוֹן [מַיָא] נַסְבִּין יְדֵיכוּן וּמַתְנֵי עַל כָּל …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:2:13",
+          "phraseOverlap": 0.022,
+          "phraseOverlapRaw": 0.04,
+          "sharedWords": 14,
+          "wordCosine": 0.121,
+          "heSnippet": "רִבִּי זְעִירָא סְלִיק גַּבֵּיהּ רִבִּי אַבָּהוּ לְקֵיסַרִין אַשְׁכְּחֵיהּ אָמַר אֲזַל לְמֵיכוּל יְהַב לֵיהּ עֲגוּלָה דְּקַצֵּי. אֲמַר לֵיהּ סָב בְּרִיךְ אֲמַר לֵיהּ בַּעַל הַבַּיִת יוֹדֵעַ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-43b-yt-02",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 43b:3",
+      "bavliWindow": "Berakhot 43b:3 (40 words from the anchor)",
+      "sourceAnchor": "וחזי אילני",
+      "rawCitation": "ירושלמי פ\"ט ה\"ג",
+      "targetRef": "Jerusalem Talmud Berakhot 9:3",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "הַאי מַאן דְּנָפֵיק בְּיוֹמֵי נִיסָן וְחָזֵי אִילָנֵי דְּקָא מְלַבְלְבִי, אוֹמֵר: ״בָּרוּךְ שֶׁלֹּא חִיסֵּר בְּעוֹלָמוֹ כְּלוּם וּבָרָא בּוֹ בְּרִיּוֹת טוֹבוֹת וְאִילָנוֹת טוֹבוֹת לְהִתְנָאוֹת בָּהֶן בְּנֵי …",
+      "transcriptionLine": 30,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 9:3 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ירושלמי פ",
+        "ג הרואה אילנות נאים כו"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 9:3:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.082,
+          "heSnippet": "משנה: בָּנָה בַּיִת חָדָשׁ וְקָנָה כֵּלִים חֲדָשִׁים אוֹמֵר בָּרוּךְ שֶׁהִגִּיעָנוּ לַזְּמַן הַזֶּה. מְבָרֵךְ עַל הָרָעָה מֵעֵין הַטּוֹבָה וְעַל הַטּוֹבָה מֵעֵין הָרָעָה. וְהַזּוֹעֵק לְשֶׁעָבַר הֲרֵי …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 9:3:2",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.056,
+          "heSnippet": "הלכה: בָּנָה בַּיִת חָדָשׁ וְקָנָה כֵּלִים חֲדָשִׁים כו׳. אָמַר רִבִּי חִיָיא בַּר בָּא לֹא סוֹף דָּבָר חֲדָשִׁים אֶלָּא אֲפִילוּ שְׁחָקִים כְּאִילּוּ הֵם חֲדָשִׁים לוֹ. …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-44a-yt-01",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 44a:1",
+      "bavliWindow": "Berakhot 44a:1-2 (33 words from the anchor)",
+      "sourceAnchor": "מברך על העיקר",
+      "rawCitation": "בירושלמי פ\"ו ה\"ד",
+      "targetRef": "Jerusalem Talmud Berakhot 6:4",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "כׇּל שֶׁהוּא עִיקָּר וְעִמּוֹ טְפֵלָה מְבָרֵךְ עַל הָעִיקָּר וּפוֹטֵר אֶת הַטְּפֵלָה. גְּמָ׳ וּמִי אִיכָּא מִידֵּי דְּהָוֵי מָלִיחַ עִיקָּר וּפַת טְפֵלָה? אָמַר רַב אַחָא בְּרֵיהּ …",
+      "transcriptionLine": 38,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 6:4 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ו ה"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:4:2",
+          "phraseOverlap": 0.4,
+          "phraseOverlapRaw": 0.303,
+          "sharedWords": 9,
+          "wordCosine": 0.283,
+          "heSnippet": "… בֵּירַךְ נַעֲשָׂה טְפֵילָה. דְּתַנִּינָן תַּמָּן כָּל שֶׁהוּא עִיקָּר וְעִמּוֹ טְפֵילָה מְבָרֵךְ עַל הָעִיקָּר וּפוֹטֵר אֶת הַטְּפֵילָה."
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:4:3",
+          "phraseOverlap": 0.133,
+          "phraseOverlapRaw": 0.095,
+          "sharedWords": 1,
+          "wordCosine": 0.063,
+          "heSnippet": "הֲדָא גָרִיזְמָתָה רִבִּי יִרְמְיָה בְּשֵׁם רִבִּי אַמִּי מְבָרֵךְ עַל תּוּרְמוּסָה. אָמַר רִבִּי לֵוִי עַל שֵׁם אַל תִּגְזוֹל דָּל כִּי דַל הוּא."
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-44a-yt-03",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 44a:8",
+      "bavliWindow": "Berakhot 44a:8 (36 words from the anchor)",
+      "sourceAnchor": "אכל ענבים",
+      "rawCitation": "ובירושלמי פ\"ו ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 6:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "… אָכַל עֲנָבִים וּתְאֵנִים וְרִמּוֹנִים מְבָרֵךְ אַחֲרֵיהֶם שָׁלֹשׁ בְּרָכוֹת, דִּבְרֵי רַבָּן גַּמְלִיאֵל. וַחֲכָמִים אוֹמְרִים: בְּרָכָה אַחַת מֵעֵין שָׁלֹשׁ. רַבִּי עֲקִיבָא אוֹמֵר: אֲפִילּוּ אָכַל שֶׁלֶק וְהוּא …",
+      "transcriptionLine": 43,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 6:1 (app data, pinned Guggenheimer edition)",
+      "chapterBest": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 6:8:1",
+        "phraseOverlap": 0.818,
+        "phraseOverlapRaw": 0.833,
+        "sharedWords": 24,
+        "wordCosine": 0.79,
+        "heSnippet": "משנה: אָכַל תְּאֵנִים וַעֲנָבִים וְרִימּוֹנִים מְבָרֵךְ עֲלֵיהֶן שָׁלֹשׁ בְּרָכוֹת דִּבְרֵי רַבָּן גַּמְלִיאֵל. וַחֲכָמִים אוֹמְרִים בְּרָכָה אַחַת מֵעֵין שָׁלֹשׁ. רִבִּי עֲקִיבָא אוֹמֵר אֲפִילוּ אָכַל שֶׁלֶק …",
+        "halakha": "6:8"
+      },
+      "cues": [
+        "ו ה"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:21-22",
+          "phraseOverlap": 0.242,
+          "phraseOverlapRaw": 0.333,
+          "sharedWords": 14,
+          "wordCosine": 0.284,
+          "heSnippet": "… פַּת רַבָּן גַּמְלִיאֵל אוֹמֵר מְבָרֵךְ לְאַחֲרָיו שָׁלֹשׁ בְּרָכוֹת. וַחֲכָמִים אוֹמְרִים בְּרָכָה אַחַת. וְכָל שֶׁאֵינוֹ מִמִּין שִׁבְעָה וְלֹא מִמִּין דָּגָן רַבָּן גַּמְלִיאֵל אוֹמֵר מְבָרֵךְ לְפָנָיו …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:16-17",
+          "phraseOverlap": 0.242,
+          "phraseOverlapRaw": 0.222,
+          "sharedWords": 8,
+          "wordCosine": 0.176,
+          "heSnippet": "… הַמּוֹצִיא לֶחֶם מִן הָאָרֶץ וּמְבָרֵךְ לְאַחֲרָיו שָׁלֹשׁ בְּרָכוֹת. אִם אֵין הַפְּרוּסוֹת קַיָימוֹת אוֹמֵר עֲלֵיהֶן בּוֹרֵא מִינֵי מְזוֹנוֹת וּמְבָרֵךְ אַחֲרָיו בְּרָכָה אַחַת מֵעֵין שָׁלֹשׁ. עַד …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-44a-yt-04",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 44a:1-17",
+      "bavliWindow": "Berakhot 44a:1-18 (lines ±1, no anchor position)",
+      "sourceAnchor": "כל שהוא",
+      "rawCitation": "ובירושלמי פ\"ו ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 6:1",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "… בְּרָכוֹת. הַשּׁוֹתֶה מַיִם לִצְמָאוֹ — מְבָרֵךְ ״שֶׁהַכֹּל נִהְיָה בִּדְבָרוֹ״. רַבִּי טַרְפוֹן אוֹמֵר: ״בּוֹרֵא נְפָשׁוֹת רַבּוֹת וְחֶסְרוֹנָן״. גְּמָ׳ מַאי טַעְמָא דְּרַבָּן גַּמְלִיאֵל? דִּכְתִיב: ״אֶרֶץ חִטָּה …",
+      "transcriptionLine": 46,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 6:1 (app data, pinned Guggenheimer edition)",
+      "chapterBest": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 6:7:1",
+        "phraseOverlap": 0.964,
+        "phraseOverlapRaw": 0.964,
+        "sharedWords": 18,
+        "wordCosine": 0.239,
+        "heSnippet": "משנה: הֶבִיאוּ לְפָנָיו מְלִיחַ וּפַת עִמּוֹ מְבָרֵךְ עַל הַמְּלִיחַ וּפוֹטֵר אֶת הַפַּת שֶׁהַפַּת טְפֵילָה לוֹ. זֶה הַכְּלָל כָּל שֶׁהוּא עִיקָּר וְעִמּוֹ טְפֵילָה מְבָרֵךְ עַל …",
+        "halakha": "6:7"
+      },
+      "cues": [
+        "ש רב ושמואל והכא לא סיימו ובכוף כו",
+        "ו ה",
+        "יעקב בר אידי מייתי מתניתא דר"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:14",
+          "phraseOverlap": 0.333,
+          "phraseOverlapRaw": 0.231,
+          "sharedWords": 4,
+          "wordCosine": 0.073,
+          "heSnippet": "… אָמַר הֲדָא שְׁתִיתָא וַהֲדָא מוֹרֶתָּא שְׁחִיקְתָּא אוֹמֵר עָלָיו שֶׁהַכֹּל נִהְיֶה בִדְבָרוֹ."
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:21",
+          "phraseOverlap": 0.208,
+          "phraseOverlapRaw": 0.133,
+          "sharedWords": 19,
+          "wordCosine": 0.178,
+          "heSnippet": "אַתְיָא דְרִבִּי שִׁמְעוֹן חֲסִידָא כְּרִבִּי וְדִבְרֵי שְׁנֵיהֶן כְּרַבָּן גַּמְלִיאֵל. דְּתַנִּי זֶה הַכְּלָל שֶׁהָיָה רִבִּי יְהוּדָה אוֹמֵר מִשּׁוּם רַבָּן גַּמְלִיאֵל כָּל שֶׁהוּא מִמִּין שִׁבְעָה וְאֵינוֹ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-45b-mid-01",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 45b:18",
+      "bavliWindow": "Berakhot 45b:18-19 (34 words from the anchor)",
+      "sourceAnchor": "מהכא",
+      "rawCitation": "ספרי האזינו שו",
+      "targetRef": "Sifrei Devarim 306",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "הֵיכָא דְּאִיכָּא אָדָם גָּדוֹל, אֲבָל הֵיכָא דְּכִי הֲדָדֵי נִינְהוּ חִלּוּק בְּרָכוֹת עָדִיף. בָּרֵיךְ אִינִישׁ לְנַפְשֵׁיהּ. אֲתוֹ לְקַמֵּיהּ דְּמָרִימָר. אָמַר לְהוּ: יְדֵי בְּרָכָה יְצָאתֶם, יְדֵי …",
+      "transcriptionLine": 62,
+      "textSource": "network",
+      "fetchedRef": "Sifrei Devarim 306",
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Sifrei Devarim 306:20",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.057,
+          "heSnippet": "דָּבָר אַחֵר יַעֲרֹף כַּמָּטָר לִקְחִי הָיָה רַבִּי נְחֶמְיָה אוֹמֵר: לְעוֹלָם הֱוֵי כּוֹנֵס דִּבְרֵי תוֹרָה כְּלָלִים. יָכוֹל כְּדֶרֶךְ שֶׁאַתָּה כּוֹנְסָם כְּלָלִים תְּהֵא מוֹצִיאָם כְּלָלִים, תַּלְמוּד …"
+        },
+        {
+          "sefariaRef": "Sifrei Devarim 306:2",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.055,
+          "heSnippet": "עֲתִידָה כְּנֶסֶת יִשְׂרָאֵל שֶׁתֹּאמַר לִפְנֵי הַקָּדוֹשׁ בָּרוּךְ הוּא: רִבּוֹנוֹ שֶׁל עוֹלָם, הֲרֵי עֵדַי קַיָּמִים, שֶׁנֶּאֱמַר: ״הַעִידֹתִי בָכֶם הַיּוֹם אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ״. אוֹמֵר לָהּ: …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-45b-mid-02",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 45a:8",
+      "bavliWindow": "Berakhot 45a:8-9 (31 words from the anchor)",
+      "sourceAnchor": "בקולו של משה",
+      "rawCitation": "במד\"ר רפ\"ד",
+      "targetRef": "Bamidbar Rabbah 4",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "״בְקוֹל״, וּמָה תַּלְמוּד לוֹמַר ״בְקוֹל״ בְּקוֹלוֹ שֶׁל מֹשֶׁה. תַּנְיָא נָמֵי הָכִי: אֵין הַמְתַרְגֵּם רַשַּׁאי לְהַגְבִּיהַּ קוֹלוֹ יוֹתֵר מִן הַקּוֹרֵא. וְאִם אִי אֶפְשָׁר לַמְתַרְגֵּם לְהַגְבִּיהַּ …",
+      "anchorAmud": "45a (stated 45b)",
+      "transcriptionLine": 64,
+      "textSource": "cache",
+      "fetchedRef": "Bamidbar Rabbah 4",
+      "cues": [
+        "ר רפ"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bamidbar Rabbah 4:9",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 6,
+          "wordCosine": 0.099,
+          "heSnippet": "וְאֵת פְּדוּיֵי הַשְּׁלשָׁה וגו' (במדבר ג, מו), אָמְרוּ רַבּוֹתֵינוּ וְכִי הַבְּכוֹרוֹת הָיוּ עוֹדְפִין עַל הַלְוִיִּם, שֶׁהוּא אוֹמֵר: הָעֹדְפִים עַל הַלְוִיִּם, וַהֲרֵי מִן הַחֶשְׁבּוֹן הַלְוִיִּם …"
+        },
+        {
+          "sefariaRef": "Bamidbar Rabbah 4:20",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 11,
+          "wordCosine": 0.063,
+          "heSnippet": "וּפְקֻדַּת אֶלְעָזָר בֶּן אַהֲרֹן הַכֹּהֵן וגו' (במדבר ד, טז), הֲדָא הוּא דִּכְתִיב (משלי כה, ו): אַל תִּתְהַדַּר לִפְנֵי מֶלֶךְ וּבִמְקוֹם גְּדֹלִים אַל תַּעֲמֹד, אִם …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-45b-mid-03",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 45a:8",
+      "bavliWindow": "Berakhot 45a:8-9 (31 words from the anchor)",
+      "sourceAnchor": "בקולו של משה",
+      "rawCitation": "ופי\"ד",
+      "targetRef": "Bamidbar Rabbah 14",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "״בְקוֹל״, וּמָה תַּלְמוּד לוֹמַר ״בְקוֹל״ בְּקוֹלוֹ שֶׁל מֹשֶׁה. תַּנְיָא נָמֵי הָכִי: אֵין הַמְתַרְגֵּם רַשַּׁאי לְהַגְבִּיהַּ קוֹלוֹ יוֹתֵר מִן הַקּוֹרֵא. וְאִם אִי אֶפְשָׁר לַמְתַרְגֵּם לְהַגְבִּיהַּ …",
+      "anchorAmud": "45a (stated 45b)",
+      "transcriptionLine": 64,
+      "textSource": "cache",
+      "fetchedRef": "Bamidbar Rabbah 14",
+      "cues": [
+        "ר רפ"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.15 + 5 words",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bamidbar Rabbah 14:3-4",
+          "phraseOverlap": 0.167,
+          "phraseOverlapRaw": 0.161,
+          "sharedWords": 13,
+          "wordCosine": 0.085,
+          "heSnippet": "… אֶלָּא: משֶׁה יְדַבֵּר וְהָאֱלֹהִים יַעֲנֶנּוּ בְקוֹל, בְּקוֹלוֹ שֶׁל משֶׁה הָיָה מְדַבֵּר עִמּוֹ. רַבִּי בֶּרֶכְיָה בְּשֵׁם רַבִּי סִימוֹן אָמַר (בראשית לט, א): וְיוֹסֵף הוּרַד מִצְרָיְמָה, …"
+        },
+        {
+          "sefariaRef": "Bamidbar Rabbah 14:19",
+          "phraseOverlap": 0.067,
+          "phraseOverlapRaw": 0.065,
+          "sharedWords": 8,
+          "wordCosine": 0.12,
+          "heSnippet": "וּבְבֹא משֶׁה אֶל אֹהֶל מוֹעֵד לְדַבֵּר אִתּוֹ וגו' (במדבר ז, פט), כָּתוּב אֶחָד אוֹמֵר: וּבְבֹא משֶׁה אֶל אֹהֶל מוֹעֵד לְדַבֵּר אִתּוֹ וגו', וְכָתוּב אֶחָד …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46a-yt-01",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 45b:9",
+      "bavliWindow": "Berakhot 45b:9-10 (40 words from the anchor)",
+      "sourceAnchor": "שמע ולא ענה יצא",
+      "rawCitation": "בירושלמי פ\"ח ה\"ח",
+      "targetRef": "Jerusalem Talmud Berakhot 8:8",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "מַאי קָא מַשְׁמַע לַן, תְּנֵינָא: שָׁמַע וְלֹא עָנָה יָצָא! וְאָמַר רַבִּי זֵירָא לוֹמַר שֶׁאֵין בִּרְכַּת הַזִּימּוּן בֵּינֵיהֶם. תִּסְתַּיֵּים. אֲמַר לֵיהּ רָבָא בַּר רַב הוּנָא …",
+      "anchorAmud": "45b (stated 46a)",
+      "transcriptionLine": 69,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:8 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ח ה",
+        "ג ה",
+        "א ה",
+        "י ואפשר משום דבירושלמי אמר רב עלה והוא שענה ראשי פרקים ע",
+        "ל ר"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "phrase ≥ 0.08",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:8:4",
+          "phraseOverlap": 0.114,
+          "phraseOverlapRaw": 0.1,
+          "sharedWords": 6,
+          "wordCosine": 0.149,
+          "heSnippet": "הָכָא מַתְנִיתָא תַנִּי שָׁמַע וְלֹא עָנָה יָצָא. עָנָה וְלֹא שָׁמַע לֹא יָצָא. רַב בְּשֵׁם אַבָּא בַּר חָנָה וְאִית דְּאָמְרֵי לָהּ אַבָּא בַּר חָנָה בְּשֵׁם …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:8:3",
+          "phraseOverlap": 0.103,
+          "phraseOverlapRaw": 0.1,
+          "sharedWords": 4,
+          "wordCosine": 0.152,
+          "heSnippet": "הָא אַחַר יִשְׂרָאֵל עוֹנִין אָמֵן אַף עַל פִּי שֶׁלֹּא שָׁמַע. לֹא כֵן תַּנִּי שָׁמַע וְלֹא עָנָה יָצָא. עָנָה וְלֹא שָׁמַע לֹא יָצָא. חִיָיה בְּרֵיהּ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46a-yt-02",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 45b:14",
+      "bavliWindow": "Berakhot 45b:14-15 (40 words from the anchor)",
+      "sourceAnchor": "כיון דבעי",
+      "rawCitation": "בירושלמי פ\"ז ה\"ב",
+      "targetRef": "Jerusalem Talmud Berakhot 7:2",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "וְהִלְכְתָא כְּמָר זוּטְרָא. מַאי טַעְמָא? כֵּיוָן דְּבָעֵי לְאַדְכּוֹרֵי שֵׁם שָׁמַיִם בְּצִיר מֵעֲשָׂרָה לָאו אוֹרַח אַרְעָא. אָמַר אַבָּיֵי: נְקִיטִינַן שְׁנַיִם שֶׁאָכְלוּ כְּאַחַת מִצְוָה לֵיחָלֵק. תַּנְיָא …",
+      "anchorAmud": "45b (stated 46a)",
+      "transcriptionLine": 70,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:2 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ג איתא בירושלמי פ",
+        "ב לענין קטן עושין אותו סניף וכ",
+        "ר פל",
+        "א לענין הברכה ש",
+        "כ גבי דבעי לחדש חיוב זימון וכן פי",
+        "כ וגם כאן י"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:2:3",
+          "phraseOverlap": 0.079,
+          "phraseOverlapRaw": 0.075,
+          "sharedWords": 3,
+          "wordCosine": 0.088,
+          "heSnippet": "רִבִּי בְּרֶכְיָה אָמַר רִבִּי יַעֲקֹב בַּר זַבְדִּי בְּעָא קוֹמֵי רִבִּי יוֹסֵי בְּמַה דְּבָרִים אֲמוּרִים תַּמָּן קָטָן עוֹשִׂין אוֹתוֹ סְנִיפִין לַעֲשָׂרָה. וָמוֹר אַף הָכָא עוֹשִׂין …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:2:6",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.031,
+          "heSnippet": "שְׁמוּאֵל בַּר שִׁילַת בְּעָא קוֹמֵי רַב. וְאִית דְּאָמְרִין בְּעוּן קוֹמֵי רִבִּי שְׁמוּאֵל בַּר שִׁילַת. תִּשְׁעָה פַת וְאֶחָד יֶרֶק. אָמַר לוֹן מְזַמְּנִין. שְׁמֹנֶה פַת וּשְׁנַיִם …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46a-mid-01",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 45b:14",
+      "bavliWindow": "Berakhot 45b:14-15 (40 words from the anchor)",
+      "sourceAnchor": "כיון דבעי",
+      "rawCitation": "בב\"ר פל\"ב",
+      "targetRef": "Bereshit Rabbah 32",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "וְהִלְכְתָא כְּמָר זוּטְרָא. מַאי טַעְמָא? כֵּיוָן דְּבָעֵי לְאַדְכּוֹרֵי שֵׁם שָׁמַיִם בְּצִיר מֵעֲשָׂרָה לָאו אוֹרַח אַרְעָא. אָמַר אַבָּיֵי: נְקִיטִינַן שְׁנַיִם שֶׁאָכְלוּ כְּאַחַת מִצְוָה לֵיחָלֵק. תַּנְיָא …",
+      "anchorAmud": "45b (stated 46a)",
+      "transcriptionLine": 70,
+      "textSource": "cache",
+      "fetchedRef": "Bereshit Rabbah 32",
+      "cues": [
+        "ג איתא בירושלמי פ",
+        "ב לענין קטן עושין אותו סניף וכ",
+        "ר פל",
+        "א לענין הברכה ש",
+        "כ גבי דבעי לחדש חיוב זימון וכן פי",
+        "כ וגם כאן י"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 32:7-8",
+          "phraseOverlap": 0.053,
+          "phraseOverlapRaw": 0.05,
+          "sharedWords": 5,
+          "wordCosine": 0.056,
+          "heSnippet": "וַיְהִי לְשִׁבְעַת הַיָּמִים וּמֵי הַמַּבּוּל (בראשית ז, י), מְלַמֵּד שֶׁתָּלָה לָהֶם הַקָּדוֹשׁ בָּרוּךְ הוּא שִׁבְעַת יְמֵי אֲבֵלוּת שֶׁל מְתוּשֶׁלַח הַצַּדִּיק, כְּדֵי שֶׁיַּעֲשׂוּ תְּשׁוּבָה וְלֹא …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 32:11",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.039,
+          "heSnippet": "חֲמֵשׁ עֶשְׂרֵה אַמָּה וגו' (בראשית ז, כ), רַבִּי יְהוּדָה וְרַבִּי נְחֶמְיָה, רַבִּי יְהוּדָה אוֹמֵר חֲמֵשׁ עֶשְׂרֵה אַמָּה בָּהָר וַחֲמֵשׁ עֶשְׂרֵה בַּבִּקְעָה. רַבִּי נְחֶמְיָה אָמַר …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46a-yt-03",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 45b:20",
+      "bavliWindow": "Berakhot 45b:20-21 (35 words from the anchor)",
+      "sourceAnchor": "בא ומצאן",
+      "rawCitation": "בירושלמי פ\"ח ה\"ח",
+      "targetRef": "Jerusalem Talmud Berakhot 8:8",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "בָּא וּמְצָאָן כְּשֶׁהֵן מְבָרְכִים, מַהוּ אוֹמֵר אַחֲרֵיהֶם? רַב זְבִיד אָמַר: ״בָּרוּךְ וּמְבוֹרָךְ״. רַב פָּפָּא אָמַר: עוֹנֶה ״אָמֵן״. וְלָא פְּלִיגִי, הָא דְּאַשְׁכְּחִינְהוּ דְּקָא אָמְרִי ״נְבָרֵךְ״, …",
+      "anchorAmud": "45b (stated 46a)",
+      "transcriptionLine": 71,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:8 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ח ה",
+        "א ה",
+        "ג ה",
+        "נ] שאכלנו משלו אא"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:8:3",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 4,
+          "wordCosine": 0.19,
+          "heSnippet": "הָא אַחַר יִשְׂרָאֵל עוֹנִין אָמֵן אַף עַל פִּי שֶׁלֹּא שָׁמַע. לֹא כֵן תַּנִּי שָׁמַע וְלֹא עָנָה יָצָא. עָנָה וְלֹא שָׁמַע לֹא יָצָא. חִיָיה בְּרֵיהּ …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:8:5",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.182,
+          "heSnippet": "תַּנָּא רִבִּי אוֹשַׁעְיָא עוֹנֶה הוּא אָדָם אָמֵן אֲפִילוּ לֹא אָכַל. וְאֵינוֹ אוֹמֵר נְבָרֵךְ שֶׁאָכַלְנוּ מִשֶּׁלּוֹ אֶלָּא אִם כֵּן אָכַל."
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46a-yt-04",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 45b:22",
+      "bavliWindow": "Berakhot 45b:22-23 (22 words from the anchor)",
+      "sourceAnchor": "העונה אמן",
+      "rawCitation": "בירושלמי פ\"ח ה\"ד",
+      "targetRef": "Jerusalem Talmud Berakhot 8:4",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "תָּנֵי חֲדָא: הָעוֹנֶה ״אָמֵן״ אַחַר בִּרְכוֹתָיו הֲרֵי זֶה מְשׁוּבָּח. וְתַנְיָא אִידַּךְ: הֲרֵי זֶה מְגוּנֶּה. לָא קַשְׁיָא, הָא בְּ״בוֹנֶה יְרוּשָׁלַיִם״. הָא בִּשְׁאָר בְּרָכוֹת.",
+      "anchorAmud": "45b (stated 46a)",
+      "transcriptionLine": 72,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:4 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ע איתא בירושלמי פ",
+        "ד וקאמר שם בסוף ה",
+        "א מפיק ידי מזמני נאמן ועי",
+        "מ ופנ"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "phrase ≥ 0.08",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:4:2",
+          "phraseOverlap": 0.091,
+          "phraseOverlapRaw": 0.091,
+          "sharedWords": 1,
+          "wordCosine": 0.051,
+          "heSnippet": "הלכה: מַה טַעַמְהוֹן דְּבֵית שַׁמַּאי מִפְּנֵי אוֹבְדָּן אוֹכְלִין. וּמַה טַעַמוֹן דְּבֵית הִלֵּל אִם הַשַּׁמָּשׁ פִּיקֵּחַ הֲרֵי זֶה מַעֲבִיר פֵּירוּרִין פָּחוֹת מִכְּזַיִת וְנוֹטְלִין לְיָדַיִם וְאַחַר …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:4:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 0,
+          "wordCosine": 0,
+          "heSnippet": "משנה: בֵּית שַׁמַּאי אוֹמְרִים מְכַבְּדִין אֶת הַבַּיִת וְאַחַר כַּךְ נוֹטְלִין לְיָדַיִם. וּבֵית הִלֵּל אוֹמְרִים נוֹטְלִין לְיָדַיִם וְאַחַר כַּךְ מְכַבְּדִין אֶת הַבַּיִת."
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46a-yt-05",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 45b:22",
+      "bavliWindow": "Berakhot 45b:22-23 (22 words from the anchor)",
+      "sourceAnchor": "העונה אמן",
+      "rawCitation": "בירושלמי פ\"ח ה\"ד וקאמר שם בסוף ה\"ז",
+      "targetRef": "Jerusalem Talmud Berakhot 8:7",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "תָּנֵי חֲדָא: הָעוֹנֶה ״אָמֵן״ אַחַר בִּרְכוֹתָיו הֲרֵי זֶה מְשׁוּבָּח. וְתַנְיָא אִידַּךְ: הֲרֵי זֶה מְגוּנֶּה. לָא קַשְׁיָא, הָא בְּ״בוֹנֶה יְרוּשָׁלַיִם״. הָא בִּשְׁאָר בְּרָכוֹת.",
+      "flags": [
+        "halakha-continues-chapter"
+      ],
+      "anchorAmud": "45b (stated 46a)",
+      "transcriptionLine": 72,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:7 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ע איתא בירושלמי פ",
+        "ד וקאמר שם בסוף ה",
+        "א מפיק ידי מזמני נאמן ועי",
+        "מ ופנ"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:7:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 0,
+          "wordCosine": 0,
+          "heSnippet": "משנה: מִי שֶׁאָכַל וְשָׁכַח וְלֹא בֵּירַךְ. בֵּית שַׁמַּאי אוֹמְרִים יַחְזוֹר לִמְקוֹמוֹ וִיבָרֵךְ. וּבֵית הִלֵּל אוֹמְרִים יְבָרֵךְ בְּמָקוֹם שֶׁנִּזְכָּר. וְעַד מָתַי מְבָרֵךְ עַד כְּדֵי שֶׁיִּתְאַכֵּל …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:7:2",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 0,
+          "wordCosine": 0,
+          "heSnippet": "הלכה: רִבִּי יוּסְטָא בַּר שׁוּנֶם אֲמַר תְּרֵין אֲמוֹרָיִן חַד אֲמַר טַעֲמוֹן דְּבֵית שַׁמַּאי וְחַד אֲמַר טַעֲמוֹן דְּבֵית הִלֵּל. מַאן דָּמַר טַעֲמוֹן דְּבֵית שַׁמַּאי אִילּוּ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46a-yt-06",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 45b:22",
+      "bavliWindow": "Berakhot 45b:22-23 (22 words from the anchor)",
+      "sourceAnchor": "העונה אמן",
+      "rawCitation": "בירושלמי פ\"ח ה\"ד וקאמר שם בסוף ה\"ז מזומן ועי' פ\"ז ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 7:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "תָּנֵי חֲדָא: הָעוֹנֶה ״אָמֵן״ אַחַר בִּרְכוֹתָיו הֲרֵי זֶה מְשׁוּבָּח. וְתַנְיָא אִידַּךְ: הֲרֵי זֶה מְגוּנֶּה. לָא קַשְׁיָא, הָא בְּ״בוֹנֶה יְרוּשָׁלַיִם״. הָא בִּשְׁאָר בְּרָכוֹת.",
+      "anchorAmud": "45b (stated 46a)",
+      "transcriptionLine": 72,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ע איתא בירושלמי פ",
+        "ד וקאמר שם בסוף ה",
+        "א מפיק ידי מזמני נאמן ועי",
+        "מ ופנ"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:5",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 5,
+          "wordCosine": 0.134,
+          "heSnippet": "שְׁלֹשָׁה שֶׁאָכְלוּ כְּאַחַת וּבִיקֵּשׁ אֶחָד מֵהֶן לֵילֵךְ לוֹ דְּבֵית רַב אָמַרֵי יְבָרֵךְ בְּרָכָה רִאשׁוֹנָה וְיֵלֶךְ לוֹ. אֵי זוּ הִיא בְּרָכָה רִאשׁוֹנָה. דְּבֵית רַב אָמְרֵי …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:4",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.057,
+          "heSnippet": "רַב חוּנָא אָמַר שְׁלֹשָׁה שֶׁאָכְלוּ זֶה בִּפְנֵי עַצְמוֹ וְזֶה בִּפְנֵי עַצְמוֹ וְזֶה בִּפְנֵי עַצְמוֹ וְנִתְעָרְבוּ מְזַמְּנִין. רַב חִסְדָּא אָמַר וְהֵן שֶׁבָּאוּ מִשָּׁלֹשׁ חֲבוּרוֹת. עַל …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46a-yt-07",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 46a:1-14",
+      "bavliWindow": "Berakhot 46a:1-15 (lines ±1, no anchor position)",
+      "sourceAnchor": "דהתוה\"מ לאו דאורייתא",
+      "rawCitation": "ירושלמי פ\"ח ה\"ה",
+      "targetRef": "Jerusalem Talmud Berakhot 8:5",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "רַבִּי זֵירָא חֲלַשׁ, עָל לְגַבֵּיהּ רַבִּי אֲבָהוּ, קַבֵּיל עֲלֵיהּ: אִי מִתְּפַח קַטִּינָא חֲרִיךְ שָׁקֵי — עָבֵידְנָא יוֹמָא טָבָא לְרַבָּנַן. אִתְּפַח, עֲבַד סְעוֹדְתָּא לְכוּלְּהוּ רַבָּנַן. …",
+      "transcriptionLine": 73,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:5 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ירושלמי פ",
+        "ה פ",
+        "א תענית פ",
+        "ה ע"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:8-9",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 13,
+          "wordCosine": 0.096,
+          "heSnippet": "הָאֵשׁ. רִבִּי לֵוִי בְשֵׁם רִבִּי נָזִּירָה שְׁלֹשִׁים וְשֵׁשׁ שָׁעוֹת שִׁימְּשָׁה אוֹתָהּ הָאוֹרָה שֶׁנִּבְרָאת בַּיּוֹם הָרִאשׁוֹן. שְׁתֵּים עֶשְׂרֵה בְּעֶרֶב שַׁבָּת וּשְׁתֵּים עֶשְׂרֵה בְלֵילֵי שַׁבָּת וּשְׁתֵּים …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:7",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 5,
+          "wordCosine": 0.057,
+          "heSnippet": "מַה עָשָׂה צִבְעוֹן וַעֲנָה. זִימֵּן חֲמוֹרָה וְהֶעֱלָה עָלֶיהָ סוּס זָכָר וְיָצָא מֵהֶן פִּרְדָּה. אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא לָהֶם. אַתֶּם הֵבֵאתֶם לְעוֹלָם דָּבָר שֶׁהוּא מַזִּיקָן …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46a-yt-08",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 46a:1-14",
+      "bavliWindow": "Berakhot 46a:1-15 (lines ±1, no anchor position)",
+      "sourceAnchor": "דהתוה\"מ לאו דאורייתא",
+      "rawCitation": "ירושלמי פ\"ח ה\"ה פ\"ז ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 7:1",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "רַבִּי זֵירָא חֲלַשׁ, עָל לְגַבֵּיהּ רַבִּי אֲבָהוּ, קַבֵּיל עֲלֵיהּ: אִי מִתְּפַח קַטִּינָא חֲרִיךְ שָׁקֵי — עָבֵידְנָא יוֹמָא טָבָא לְרַבָּנַן. אִתְּפַח, עֲבַד סְעוֹדְתָּא לְכוּלְּהוּ רַבָּנַן. …",
+      "transcriptionLine": 73,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ירושלמי פ",
+        "ה פ",
+        "א תענית פ",
+        "ה ע"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:5",
+          "phraseOverlap": 0.03,
+          "phraseOverlapRaw": 0.039,
+          "sharedWords": 23,
+          "wordCosine": 0.188,
+          "heSnippet": "שְׁלֹשָׁה שֶׁאָכְלוּ כְּאַחַת וּבִיקֵּשׁ אֶחָד מֵהֶן לֵילֵךְ לוֹ דְּבֵית רַב אָמַרֵי יְבָרֵךְ בְּרָכָה רִאשׁוֹנָה וְיֵלֶךְ לוֹ. אֵי זוּ הִיא בְּרָכָה רִאשׁוֹנָה. דְּבֵית רַב אָמְרֵי …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:6-7",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 19,
+          "wordCosine": 0.124,
+          "heSnippet": "כָּתוּב בַּתּוֹרָה בְּרָכָה לְפָנֶיהָ וְאֵין כָּתוּב בַּתּוֹרָה בְּרָכָה לְאַחֲרֶיהָ. מַה כָּתוּב בָּהּ לְפָנֶיהָ כִּי שֵׁם יי אֶקְרָא הָבוּ גּוֹדֶל לֶאלֹהֵינוּ. כְּתִיב בְּמָזוֹן בְּרָכָה לְאַחֲרֶיהָ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46b-yt-02",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 46a:8",
+      "bavliWindow": "Berakhot 46a:8-9 (35 words from the anchor)",
+      "sourceAnchor": "רב נחמן אמר",
+      "rawCitation": "בירושלמי פ\"ז ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 7:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "רַב נַחְמָן אָמַר עַד ״נְבָרֵךְ״, וְרַב שֵׁשֶׁת אָמַר, עַד ״הַזָּן״. נֵימָא כְּתַנָּאֵי, דְּתָנֵי חֲדָא: בִּרְכַּת הַמָּזוֹן שְׁנַיִם וּשְׁלֹשָׁה, וְתַנְיָא אִידַּךְ: שְׁלֹשָׁה וְאַרְבָּעָה. סַבְרוּהָ, דְּכוּלֵּי …",
+      "anchorAmud": "46a (stated 46b)",
+      "transcriptionLine": 77,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ז ה"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:5",
+          "phraseOverlap": 0.069,
+          "phraseOverlapRaw": 0.057,
+          "sharedWords": 8,
+          "wordCosine": 0.161,
+          "heSnippet": "שְׁלֹשָׁה שֶׁאָכְלוּ כְּאַחַת וּבִיקֵּשׁ אֶחָד מֵהֶן לֵילֵךְ לוֹ דְּבֵית רַב אָמַרֵי יְבָרֵךְ בְּרָכָה רִאשׁוֹנָה וְיֵלֶךְ לוֹ. אֵי זוּ הִיא בְּרָכָה רִאשׁוֹנָה. דְּבֵית רַב אָמְרֵי …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:7-8",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 4,
+          "wordCosine": 0.077,
+          "heSnippet": "רִבִּי זְעוּרָא בְּעִי אִילֵּין שְׁלֹשָׁה קְרוּיוֹת מַה אַתְּ עֲבִיד לוֹן. כִּשְׁלֹשָׁה שֶׁאָכְלוּ כְּאַחַת. אוֹ כִשְׁלֹשָׁה שֶׁאָכְלוּ זֶה בִּפְנֵי עַצְמוֹ וְזֶה בִּפְנֵי עַצְמוֹ וְזֶה בִּפְנֵי …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46b-yt-03",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 46a:11",
+      "bavliWindow": "Berakhot 46a:11-12 (39 words from the anchor)",
+      "sourceAnchor": "בברכת פועלים",
+      "rawCitation": "ירושלמי פ\"ב ה\"ה",
+      "targetRef": "Jerusalem Talmud Berakhot 2:5",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "שְׁתַּיִם וְשָׁלֹשׁ אָמַר לָךְ הָכָא בְּבִרְכַּת פּוֹעֲלִים עָסְקִינַן, דְּאָמַר מָר, פּוֹתֵחַ בְּ״הַזָּן״ וְכוֹלֵל ״בּוֹנֵה יְרוּשָׁלַיִם״ בְּבִרְכַּת הָאָרֶץ. רַב שֵׁשֶׁת מְתָרֵץ לְטַעְמֵיהּ, דְּכוּלֵּי עָלְמָא עַד …",
+      "anchorAmud": "46a (stated 46b)",
+      "transcriptionLine": 79,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 2:5 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ירושלמי פ",
+        "ה פ"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 2:5:6",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.028,
+          "heSnippet": "תַּנִּי הַפּוֹעֲלִין שֶׁהָיוּ עוֹשִׂין מְלָאכָה אֵצֶל בַּעַל הַבַּיִת הֲרֵי אֵילּוּ מְבָרְכִין בְּרָכָה רִאשׁוֹנָה וְכוֹלְלִין שֶׁל יְרוּשָׁלַיִם וְשֶׁל אָרֶץ וְחוֹתְמִין בְּשֶׁל אָרֶץ. אֲבָל אִם הָיוּ …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 2:5:4",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.027,
+          "heSnippet": "תַּנִּי הַכַּתָּף אַף עַל פִּי שֶׁמַּשָּׂאוֹ עַל כְּתֵיפוֹ הֲרֵי זֶה קוֹרֵא אֶת שְׁמַע אֲבָל לֹא יַתְחִיל לֹא בְשָׁעָה שֶׁהוּא פוֹרֵק וְלֹא בְשָׁעָה שֶׁהוּא טוֹעֵן …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46b-yt-04",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 46a:11",
+      "bavliWindow": "Berakhot 46a:11-12 (39 words from the anchor)",
+      "sourceAnchor": "בברכת פועלים",
+      "rawCitation": "ירושלמי פ\"ב ה\"ה פ\"ו ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 6:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "שְׁתַּיִם וְשָׁלֹשׁ אָמַר לָךְ הָכָא בְּבִרְכַּת פּוֹעֲלִים עָסְקִינַן, דְּאָמַר מָר, פּוֹתֵחַ בְּ״הַזָּן״ וְכוֹלֵל ״בּוֹנֵה יְרוּשָׁלַיִם״ בְּבִרְכַּת הָאָרֶץ. רַב שֵׁשֶׁת מְתָרֵץ לְטַעְמֵיהּ, דְּכוּלֵּי עָלְמָא עַד …",
+      "anchorAmud": "46a (stated 46b)",
+      "transcriptionLine": 79,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 6:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ירושלמי פ",
+        "ה פ"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:11",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 4,
+          "wordCosine": 0.104,
+          "heSnippet": "עַד כַּמָּה יִפְרוֹס. רִבִּי חִנְנָא וְרִבִּי מָנָא חַד אָמַר עַד כְּזַיִת. וְחָרָנָה אָמַר עַד פָּחוֹת מִכְּזַיִת. מַאן דָּמַר כְּזַיִת. כְּיַי דְּתַנִּינָן תַּמָּן וְכוּלָּן פְּתִיתִין …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:16-17",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 5,
+          "wordCosine": 0.103,
+          "heSnippet": "הַכּוֹסֵס אֶת הַחִטִּים אוֹמֵר עֲלֶיהֶן בּוֹרֵא מִינֵי זֶרְעוֹנִין. אָ‍פְיָין וּבִישְּׁלָן בִּזְמַן שֶׁהַפְּרוּסוֹת קַיָימוֹת אוֹמֵר עֲלֵיהֶן הַמּוֹצִיא לֶחֶם מִן הָאָרֶץ וּמְבָרֵךְ לְאַחֲרָיו שָׁלֹשׁ בְּרָכוֹת. אִם …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46b-yt-05",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 46a:12",
+      "bavliWindow": "Berakhot 46a:12-13 (21 words from the anchor)",
+      "sourceAnchor": "הטוה\"מ דאורייתא",
+      "rawCitation": "ירושלמי פ\"ז ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 7:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "וּמַאן דְּאָמַר שָׁלֹשׁ וְאַרְבַּע קָסָבַר ״הַטּוֹב וְהַמֵּטִיב״ דְּאוֹרָיְיתָא הִיא. אָמַר רַב יוֹסֵף: תִּדַּע דְּ״הַטּוֹב וְהַמֵּטִיב״ לָאו דְּאוֹרָיְיתָא שֶׁהֲרֵי פּוֹעֲלִים עוֹקְרִים אוֹתָהּ.",
+      "anchorAmud": "46a (stated 46b)",
+      "transcriptionLine": 80,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ז ה"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "phrase ≥ 0.08",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:5",
+          "phraseOverlap": 0.118,
+          "phraseOverlapRaw": 0.19,
+          "sharedWords": 4,
+          "wordCosine": 0.107,
+          "heSnippet": "… אֶת הַכֹּל קַשְׁיָא. אִין תֵּימַר זוּ הַטּוֹב וְהַמֵּטִיב. לֵית אַתְּ יָכִיל. שַׁנְיָיא הִיא דְּאָמַר רַב חוּנָא מִשֶּׁנִּיתְּנוּ הֲרוּגֵי בֵיתָר לִקְבוּרָה נִקְבְּעָה הַטּוֹב וְהַמֵּטִיב. הַטּוֹב …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:8",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.039,
+          "heSnippet": "אָכַל דְּמַאי. הֲדָא אָמְרָה אָכַל פֵּירוֹת סָפֵק נִיתַקְּנוּ סָפֵק לֹא נִיתַקְּנוּ מְזַמְּנִין. אָמַר רִבִּי שִׁמְעוֹן אַחֲוֵי דְּרִבִּי בְּרֶכְיָה. בְּשָׁעָה שֶׁגָּזְרוּ עַל הַדְּמַאי רוֹב עַמֵּי …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46b-yt-06",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 46a:14",
+      "bavliWindow": "Berakhot 46a:14 (40 words from the anchor)",
+      "sourceAnchor": "שהרי פותח",
+      "rawCitation": "ירושלמי פ\"ח ה\"ה",
+      "targetRef": "Jerusalem Talmud Berakhot 8:5",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "תִּדַּע דְּ״הַטּוֹב וְהַמֵּטִיב״ לָאו דְּאוֹרָיְיתָא שֶׁהֲרֵי פּוֹתֵחַ בָּהּ בְּ״בָרוּךְ״ וְאֵין חוֹתֵם בָּהּ בְּ״בָרוּךְ״, כִּדְתַנְיָא: כׇּל הַבְּרָכוֹת כּוּלָּן פּוֹתֵחַ בָּהֶן בְּ״בָרוּךְ״ וְחוֹתֵם בָּהֶן בְּ״בָרוּךְ״, חוּץ …",
+      "anchorAmud": "46a (stated 46b)",
+      "transcriptionLine": 81,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:5 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ירושלמי פ"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:7",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.028,
+          "heSnippet": "מַה עָשָׂה צִבְעוֹן וַעֲנָה. זִימֵּן חֲמוֹרָה וְהֶעֱלָה עָלֶיהָ סוּס זָכָר וְיָצָא מֵהֶן פִּרְדָּה. אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא לָהֶם. אַתֶּם הֵבֵאתֶם לְעוֹלָם דָּבָר שֶׁהוּא מַזִּיקָן …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:4",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.025,
+          "heSnippet": "אַבָּא בַּר בַּר חָנָה וְרַב חוּנָא הֲווּן יָתְבִין אָכְלִין. וַהֲוָה רִבִּי זְעִירָא קָאִים מְשַׁמֵּשׁ קוֹמֵיהוֹן עָלוּ וְטָעִין תְּרַוֵּיהוֹן בְּחָדָא יָדָא. אֲמַר לֵיהּ אַבָּא בַּר …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-46b-yt-07",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 46a:14",
+      "bavliWindow": "Berakhot 46a:14 (34 words from the anchor)",
+      "sourceAnchor": "כל הברכות",
+      "rawCitation": "ירושלמי שם",
+      "targetRef": "Jerusalem Talmud Berakhot 8:5",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "וְאֵין חוֹתֵם בָּהּ בְּ״בָרוּךְ״, כִּדְתַנְיָא: כׇּל הַבְּרָכוֹת כּוּלָּן פּוֹתֵחַ בָּהֶן בְּ״בָרוּךְ״ וְחוֹתֵם בָּהֶן בְּ״בָרוּךְ״, חוּץ מִבִּרְכַּת הַפֵּירוֹת וּבִרְכַּת הַמִּצְווֹת, וּבְרָכָה הַסְּמוּכָה לַחֲבֶרְתָּהּ, וּבְרָכָה אַחֲרוֹנָה …",
+      "flags": [
+        "ibid"
+      ],
+      "anchorAmud": "46a (stated 46b)",
+      "transcriptionLine": 82,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:5 (app data, pinned Guggenheimer edition)",
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:7",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.031,
+          "heSnippet": "מַה עָשָׂה צִבְעוֹן וַעֲנָה. זִימֵּן חֲמוֹרָה וְהֶעֱלָה עָלֶיהָ סוּס זָכָר וְיָצָא מֵהֶן פִּרְדָּה. אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא לָהֶם. אַתֶּם הֵבֵאתֶם לְעוֹלָם דָּבָר שֶׁהוּא מַזִּיקָן …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:4",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.028,
+          "heSnippet": "אַבָּא בַּר בַּר חָנָה וְרַב חוּנָא הֲווּן יָתְבִין אָכְלִין. וַהֲוָה רִבִּי זְעִירָא קָאִים מְשַׁמֵּשׁ קוֹמֵיהוֹן עָלוּ וְטָעִין תְּרַוֵּיהוֹן בְּחָדָא יָדָא. אֲמַר לֵיהּ אַבָּא בַּר …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-47a-yt-01",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 46b:2",
+      "bavliWindow": "Berakhot 46b:2-3 (30 words from the anchor)",
+      "sourceAnchor": "מה הם אומרים",
+      "rawCitation": "בירושלמי פ\"ז ה\"ה",
+      "targetRef": "Jerusalem Talmud Berakhot 7:5",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "עוֹקְרִין אוֹתָהּ בְּבֵית הָאֵבֶל. כִּדְתַנְיָא: מָה הֵם אוֹמְרִים בְּבֵית הָאֵבֶל? ״בָּרוּךְ הַטּוֹב וְהַמֵּטִיב״. רַבִּי עֲקִיבָא אוֹמֵר: ״בָּרוּךְ דַּיַּין הָאֱמֶת״. ״הַטּוֹב וְהַמֵּטִיב״ אִין, ״דַּיַּין אֱמֶת״ …",
+      "anchorAmud": "46b (stated 47a)",
+      "transcriptionLine": 84,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:5 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ז ה",
+        "בא בר ר"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:5:10",
+          "phraseOverlap": 0.077,
+          "phraseOverlapRaw": 0.077,
+          "sharedWords": 2,
+          "wordCosine": 0.122,
+          "cue": "בא בר ר",
+          "heSnippet": "רִבִּי זְרִיקָן בַּר חָמוֹי דְּרִבִּי זְרִיקָן הִזְכִּיר שֶׁל חֲנוּכָּה בָּאָרֶץ וְקִילְּסוּ אוֹתוֹ. רִבִּי בָּא בְּרֵיהּ דְּרִבִּי חִיָיא בַּר בָּא הִזְכִּיר דַּיָין אֱמֶת בְּהַטּוֹב וּמֵטִיב …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:5:11",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 0,
+          "wordCosine": 0,
+          "cue": "בא בר ר",
+          "heSnippet": "רִבִּי בָּא בְּרֵיהּ דְּרִבִּי חִיָיא בַּר אַבָּא אָכַל מְהַלֵּךְ עוֹמֵד וּמְבָרֵךְ. אָכַל עוֹמֵד יוֹשֵׁב וּמְבָרֵךְ. אָכַל יוֹשֵׁב מֵיסָב וּמְבָרֵךְ. אוֹכֵל מֵיסָב מִתְעַטֵּף וּמְבָרֵךְ. אִם …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-47a-yt-02",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 47a:1-16",
+      "bavliWindow": "Berakhot 47a:1-17 (lines ±1, no anchor position)",
+      "sourceAnchor": "מים אחרונים",
+      "rawCitation": "בירושלמי פ\"ח ה\"ב",
+      "targetRef": "Jerusalem Talmud Berakhot 8:2",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "וְלֹא בְּיָדַיִם מְזוֹהָמוֹת. רָבִין וְאַבָּיֵי הֲווֹ קָא אָזְלִי בְּאוֹרְחָא, קַדְמֵיהּ חֲמָרֵיהּ דְּרַבִּין לִדְאַבָּיֵי וְלָא אֲמַר לֵיהּ ״נֵיזִיל מָר״. אֲמַר: מִדִּסְלִיק הַאי מֵרַבָּנַן מִמַּעְרְבָא, גַּס …",
+      "transcriptionLine": 86,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:2 (app data, pinned Guggenheimer edition)",
+      "chapterBest": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 8:8:6",
+        "phraseOverlap": 0.432,
+        "phraseOverlapRaw": 0.48,
+        "sharedWords": 19,
+        "wordCosine": 0.207,
+        "heSnippet": "תַּנִּי אֵין עוֹנִין אָמֵן יְתוֹמָה וְלֹא אָמֵן קְטוּפָה וְלֹא אָמֵן חֲטוּפָה. בֶּן עֲזַאי אוֹמֵר הָעוֹנֶה אָמֵן יְתוֹמָה יְהוּ בָנָיו יְתוֹמִים. חֲטוּפָה יִתְחַטְּפוּ שְׁנוֹתָיו. קְטוּפָה …",
+        "halakha": "8:8"
+      },
+      "cues": [
+        "ה ג",
+        "ח ה"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "phrase ≥ 0.08",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:2:1",
+          "phraseOverlap": 0.143,
+          "phraseOverlapRaw": 0.143,
+          "sharedWords": 5,
+          "wordCosine": 0.088,
+          "heSnippet": "משנה: בֵּית שַׁמַּאי אוֹמְרִים נוֹטְלִין לְיָדַיִם וְאַחַר כַּךְ מוֹזְגִּין אֶת הַכּוֹס. וּבֵית הִלֵּל אוֹמְרִים מוֹזְגִּין הַכּוֹס תְּחִילָּה וְאַחַר כַּךְ נוֹטְלִין לְיָדַיִם."
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:2:9-10",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0.06,
+          "sharedWords": 16,
+          "wordCosine": 0.134,
+          "heSnippet": "שְׁמוּאֵל סְלַק לְגַבֵּי רַב. חָמָא יָתֵיהּ אֲכַל [בְּחָתָה יָדֵיהּ]. אֲמַר לֵיהּ מַהוּ כֵן. אֲמַר לֵיהּ אִיסְתְּנֵיס אֲנִי. רִבִּי זְעִירָא כַּד סְלִיק לְהָכָא חָמָא כֹּהֲנָיָא …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-47b-yt-01",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 47a:4",
+      "bavliWindow": "Berakhot 47a:4-5 (27 words from the anchor)",
+      "sourceAnchor": "אין המסובין",
+      "rawCitation": "בירושלמי פ\"ו ה\"ו",
+      "targetRef": "Jerusalem Talmud Berakhot 6:6",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "שְׁמוּאֵל בַּר שִׁילַת מִשְּׁמֵיהּ דְּרַב: אֵין הַמְסוּבִּין רַשָּׁאִין לֶאֱכוֹל כְּלוּם עַד שֶׁיִּטְעוֹם הַבּוֹצֵעַ. יָתֵיב רַב סָפְרָא וְקָאָמַר: ״לִטְעוֹם״ אִיתְּמַר. לְמַאי נָפְקָא מִינַּהּ? שֶׁחַיָּיב אָדָם …",
+      "anchorAmud": "47a (stated 47b)",
+      "transcriptionLine": 88,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 6:6 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ו ה",
+        "ש ר"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:6:3-4",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 5,
+          "wordCosine": 0.094,
+          "heSnippet": "תַּנִּי סֵדֶר סְעוּדָה אוֹרְחִין נִכְנָסִין וְיוֹשְׁבִין עַל הַסַּפְסָלִין וְעַל הַקַּתֶדְרָיוֹת עַד שֶׁכּוּלָּן מִתְכַּנְּסִין. הֵבִיאוּ לָהֶן יַיִן כָּל אֶחָד וְאֶחָד מְבָרֵךְ לְעַצְמוֹ. הֵבִיאוּ לָהֶן לְיָדַיִם …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:6:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 0,
+          "wordCosine": 0,
+          "heSnippet": "משנה: הָיוּ יוֹשְׁבִין כָּל אֶחָד וְאֶחָד מְבָרֵךְ לְעַצְמוֹ. הֵיסֵיבוּ אֶחָד מְבָרֵךְ לְכוּלָּן. בָּא לָהֶן יַיִן בְּתוֹךְ הַמָּזוֹן כָּל אֶחָד מְבָרֵךְ לְעַצְמוֹ לְאַחַר הַמָּזוֹן אֶחָד …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-47b-yt-02",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 47b:1-21",
+      "bavliWindow": "Berakhot 47b:1-22 (lines ±1, no anchor position)",
+      "sourceAnchor": "הבוצע",
+      "rawCitation": "ירושלמי פ\"ו ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 6:1",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "״מִכֹּל מַעְשְׂרֹתֵיכֶם תָּרִימוּ״. וּמָה רָאִיתָ? הַאי אִידְּגַן וְהַאי לָא אִידְּגַן. מַעֲשֵׂר שֵׁנִי וְהֶקְדֵּשׁ שֶׁנִּפְדּוּ: פְּשִׁיטָא! הָכָא בְּמַאי עָסְקִינַן — כְּגוֹן שֶׁנָּתַן אֶת הַקֶּרֶן, וְלֹא …",
+      "transcriptionLine": 89,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 6:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ו ה"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "phrase ≥ 0.08",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:5",
+          "phraseOverlap": 0.091,
+          "phraseOverlapRaw": 0.1,
+          "sharedWords": 7,
+          "wordCosine": 0.075,
+          "heSnippet": "יַיִן בִּזְמַן שֶׁהוּא כְּמוֹת שֶׁהוּא אוֹמֵר עָלָיו בּוֹרֵא פְּרִי הָעֵץ וְאֵין נוֹטְלִין מִמֶּנּוּ לַיָּדַיִם. בִּזְמַן שֶׁהוּא מָזוּג אוֹמֵר עָלָיו בּוֹרֵא פְּרִי הַגֶּפֶן וְנוֹטְלִין מִמֶּנּוּ …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 6:1:12",
+          "phraseOverlap": 0.088,
+          "phraseOverlapRaw": 0.167,
+          "sharedWords": 6,
+          "wordCosine": 0.066,
+          "heSnippet": "… אֲסוּרִין לִטְעוֹם כְּלוּם עַד שֶׁיִּטְעוֹם הַמְבָרֵךְ. רִבִּי יְהוֹשֻׁעַ בֶּן לֵוִי אָמַר שׁוֹתִין אַף עַל פִּי שֶׁלֹּא שָׁתָה. מַה פְּלִיג. מַה דָּמַר רַב כְּשֶׁהָיוּ כּוּלָּם …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-47b-yt-03",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 47b:1-21",
+      "bavliWindow": "Berakhot 47b:1-22 (lines ±1, no anchor position)",
+      "sourceAnchor": "אין עונין אמן",
+      "rawCitation": "בירושלמי פ\"ח ה\"ח",
+      "targetRef": "Jerusalem Talmud Berakhot 8:8",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "״מִכֹּל מַעְשְׂרֹתֵיכֶם תָּרִימוּ״. וּמָה רָאִיתָ? הַאי אִידְּגַן וְהַאי לָא אִידְּגַן. מַעֲשֵׂר שֵׁנִי וְהֶקְדֵּשׁ שֶׁנִּפְדּוּ: פְּשִׁיטָא! הָכָא בְּמַאי עָסְקִינַן — כְּגוֹן שֶׁנָּתַן אֶת הַקֶּרֶן, וְלֹא …",
+      "transcriptionLine": 90,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:8 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ח ה",
+        "ג ה",
+        "א ה",
+        "בזמן יתומה מפרש לה ר"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:8:2-3",
+          "phraseOverlap": 0.064,
+          "phraseOverlapRaw": 0.059,
+          "sharedWords": 12,
+          "wordCosine": 0.11,
+          "heSnippet": "הלכה: אָמַר רִבִּי בָּא עַל יְדֵי שֶׁהִיא בְּרָכָה קְטַנָּה שֶׁמָּא יִשְׁכַּח וְיִשְׁתֶּה. בְּרַם הָכָא [מִכֵּיוָן שֶׁהוּא מְשַׁלְשְׁלָהּ] עַל הַכּוֹס אֵינוֹ שׁוֹכֵחַ. הָא אַחַר יִשְׂרָאֵל …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:8:5-6",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0.043,
+          "sharedWords": 14,
+          "wordCosine": 0.116,
+          "heSnippet": "תַּנָּא רִבִּי אוֹשַׁעְיָא עוֹנֶה הוּא אָדָם אָמֵן אֲפִילוּ לֹא אָכַל. וְאֵינוֹ אוֹמֵר נְבָרֵךְ שֶׁאָכַלְנוּ מִשֶּׁלּוֹ אֶלָּא אִם כֵּן אָכַל. תַּנִּי אֵין עוֹנִין אָמֵן יְתוֹמָה …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-47b-yt-04",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 47b:15",
+      "bavliWindow": "Berakhot 47b:15-16 (40 words from the anchor)",
+      "sourceAnchor": "אבל דמאי",
+      "rawCitation": "בירושלמי פ\"ז",
+      "targetRef": "Jerusalem Talmud Berakhot 7",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "הַמּוּטָּל בַּעֲרִיסָה אֵין מְזַמְּנִין עָלָיו, אֲבָל עוֹשִׂין אוֹתוֹ סְנִיף לַעֲשָׂרָה. וְאָמַר רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: תִּשְׁעָה וְעֶבֶד מִצְטָרְפִין. מֵיתִיבִי: מַעֲשֶׂה בְּרַבִּי אֱלִיעֶזֶר שֶׁנִּכְנַס לְבֵית …",
+      "flags": [
+        "chapter-only"
+      ],
+      "transcriptionLine": 91,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot chapter 7 (whole chapter: no halakha cited)",
+      "cues": [
+        "ז סוף ה",
+        "ל טעמא משום מיגו כו",
+        "דמזמנין. ועוד למ",
+        "ג דדמאי דמיירי בעניי חברים שהעניים בעצמם יתקנו ל"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.15 + 5 words",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:2:1-2",
+          "phraseOverlap": 0.171,
+          "phraseOverlapRaw": 0.225,
+          "sharedWords": 9,
+          "wordCosine": 0.24,
+          "heSnippet": "משנה: נָשִׁים וַעֲבָדִים וּקְטַנִּים אֵין מְזַמְּנִין עֲלֵיהֶן. עַד כַּמָּה מְזַמְּנִין עַד כְּזַיִת. רִבִּי יְהוּדָה אוֹמֵר עַד כְּבֵיצָה. הלכה: רִבִּי סִימוֹן בְּשֵׁם רִבִּי יְהוֹשֻׁעַ בֶּן …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:2:4",
+          "phraseOverlap": 0.2,
+          "phraseOverlapRaw": 0.167,
+          "sharedWords": 3,
+          "wordCosine": 0.16,
+          "heSnippet": "תַּנִּי קָטָן וְסֵפֶר תּוֹרָה עוֹשִׂין אוֹתוֹ סְנִיף. אָמַר רִבִּי יוּדָן כֵּינִי מַתְנִיתָא קָטָן לְסֵפֶר תּוֹרָה עוֹשִׂין אוֹתוֹ סְנִיף."
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-47b-mid-01",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 47b:21",
+      "bavliWindow": "Berakhot 47b:21 (38 words from the anchor)",
+      "sourceAnchor": "קטן פורח",
+      "rawCitation": "ועב\"ר פל\"ח",
+      "targetRef": "Bereshit Rabbah 38",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "אָמַר רַבִּי יוֹחָנָן: קָטָן פּוֹרֵחַ מְזַמְּנִין עָלָיו. תַּנְיָא נָמֵי הָכִי: קָטָן שֶׁהֵבִיא שְׁתֵּי שְׂעָרוֹת מְזַמְּנִין עָלָיו, וְשֶׁלֹּא הֵבִיא שְׁתֵּי שְׂעָרוֹת אֵין מְזַמְּנִין עָלָיו, וְאֵין …",
+      "transcriptionLine": 96,
+      "textSource": "cache",
+      "fetchedRef": "Bereshit Rabbah 38",
+      "cues": [
+        "ר פל",
+        "ז ה"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 38:3",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0.079,
+          "sharedWords": 2,
+          "wordCosine": 0.054,
+          "heSnippet": "רַבִּי יוֹחָנָן פָּתַח (משלי יז, יג): מֵשִׁיב רָעָה תַּחַת טוֹבָה לֹא תָמוּשׁ רָעָה מִבֵּיתוֹ, אָמַר רַבִּי יוֹחָנָן אִם קִדֶּמְךָ חֲבֵרְךָ בַּעֲדָשִׁים קַדְמֶנּוּ בְּבָשָׂר, לָמָּה …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 38:10-11",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0.053,
+          "sharedWords": 3,
+          "wordCosine": 0.052,
+          "heSnippet": "הָבָה נֵרְדָה (בראשית יא, ז), זֶה אֶחָד מִן הַדְּבָרִים שֶׁשִּׁנּוּ לְתַלְמַי הַמֶּלֶךְ, הָבָה אֵרְדָה וְאָבְלָה. (בראשית יא, ז): וְנָבְלָה שָׁם שְׂפָתָם, אָמַר רַבִּי אַבָּא …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-mid-01",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 48a:2",
+      "bavliWindow": "Berakhot 48a:2-3 (40 words from the anchor)",
+      "sourceAnchor": "היודע למי",
+      "rawCitation": "ובב\"ר פפ\"ב",
+      "targetRef": "Bereshit Rabbah 82",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "הָא דְּאָמַר רַב נַחְמָן: קָטָן הַיּוֹדֵעַ לְמִי מְבָרְכִין מְזַמְּנִין עָלָיו. אַבָּיֵי וְרָבָא הֲווֹ יָתְבִי קַמֵּיהּ דְּרַבָּה. אֲמַר לְהוּ רַבָּה: לְמִי מְבָרְכִין? אָמְרִי לֵיהּ: לְרַחֲמָנָא. …",
+      "transcriptionLine": 98,
+      "textSource": "cache",
+      "fetchedRef": "Bereshit Rabbah 82",
+      "cues": [
+        "ז ה",
+        "ר פפ",
+        "ש ורב יהודה בריה דר",
+        "א יודע בטיב ברכה ומ"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 82:4",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.039,
+          "heSnippet": "וַיֹּאמֶר לוֹ אֱלֹהִים אֲנִי אֵל שַׁדַּי פְּרֵה וּרְבֵה (בראשית לה, יא), רַבִּי יוּדָן בְּשֵׁם רַבִּי יִצְחָק אָמַר הָיִיתִי אוֹמֵר רְאוּבֵן כְּבָר הוּא מִבַּחוּץ, שִׁמְעוֹן …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 82:15",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.038,
+          "heSnippet": "וְאֵלֶּה בְנֵי צִבְעוֹן וְאַיָּה וגו' (בראשית לו, כד), וְאֵלֶּה בְנֵי צִבְעוֹן וְאַיָּה וַעֲנָה, מָה רָאָה הַכָּתוּב לִכְתֹּב עֲנָה עֲנָה תְּרֵי זִמְנֵי, תְּרֵי נִינְהוּ, לְעוֹלָם …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-mid-02",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 48a:4",
+      "bavliWindow": "Berakhot 48a:4 (40 words from the anchor)",
+      "sourceAnchor": "תשעה אכלו דגן",
+      "rawCitation": "ב\"ר פפ\"ב",
+      "targetRef": "Bereshit Rabbah 82",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "שְׁמוּאֵל בַּר שִׁילַת מִשְּׁמֵיהּ דְּרַב: תִּשְׁעָה אָכְלוּ דָּגָן וְאֶחָד אָכַל יָרָק מִצְטָרְפִין. אָמַר רַבִּי זֵירָא: בְּעַאי מִינֵּיהּ מֵרַב יְהוּדָה: שְׁמֹנָה מַהוּ? שִׁבְעָה מַהוּ? אָמַר …",
+      "transcriptionLine": 99,
+      "textSource": "cache",
+      "fetchedRef": "Bereshit Rabbah 82",
+      "cues": [
+        "ר פפ",
+        "ז ה",
+        "מ שהבאתי שם גי"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 82:4-5",
+          "phraseOverlap": 0.057,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.043,
+          "heSnippet": "וַיֹּאמֶר לוֹ אֱלֹהִים אֲנִי אֵל שַׁדַּי פְּרֵה וּרְבֵה (בראשית לה, יא), רַבִּי יוּדָן בְּשֵׁם רַבִּי יִצְחָק אָמַר הָיִיתִי אוֹמֵר רְאוּבֵן כְּבָר הוּא מִבַּחוּץ, שִׁמְעוֹן …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 82:7-8",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0.05,
+          "sharedWords": 6,
+          "wordCosine": 0.074,
+          "heSnippet": "וַיִּסְעוּ מִבֵּית אֵל וַיְהִי עוֹד כִּבְרַת הָאָרֶץ (בראשית לה, טז), אָמַר רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב בְּשָׁעָה שֶׁהָאָרֶץ חֲלוּלָה כִּכְבָרָה וְהַבָּר מָצוּי. רַבָּנָן אָמְרֵי כְּבָר …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-mid-03",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 48a:5",
+      "bavliWindow": "Berakhot 48a:5 (35 words from the anchor)",
+      "sourceAnchor": "ינאי מלכא",
+      "rawCitation": "ב\"ר שם",
+      "targetRef": "Bereshit Rabbah 82",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "יַנַּאי מַלְכָּא וּמַלְכְּתָא כְּרִיכוּ רִיפְתָּא בַּהֲדֵי הֲדָדֵי, וּמִדִּקְטַל לְהוּ לְרַבָּנַן לָא הֲוָה לֵיהּ אִינִישׁ לְבָרוֹכֵי לְהוּ. אֲמַר לַהּ לִדְבֵיתְהוּ: מַאן יָהֵיב לַן גַּבְרָא דִּמְבָרֵךְ …",
+      "flags": [
+        "ibid"
+      ],
+      "transcriptionLine": 100,
+      "textSource": "cache",
+      "fetchedRef": "Bereshit Rabbah 82",
+      "cues": [
+        "ר שם וירושלמי פ",
+        "ב ובנזיר פ",
+        "ג בשינוי דהכא איתא מדקטל להו לרבנן כו",
+        "אבא אמר על השניה ובב"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 82:14-15",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 5,
+          "wordCosine": 0.057,
+          "heSnippet": "וְתִמְנַע הָיְתָה פִילֶגֶשׁ לֶאֱלִיפַז בֶּן עֵשָׂו (בראשית לו, יב), תָּנֵי רַבִּי שִׁמְעוֹן בֶּן יוֹחָאי לָמָּה לִי לִדְרשׁ וְלוֹמַר וְתִמְנַע הָיְתָה פִילֶגֶשׁ לֶאֱלִיפַז, לְהוֹדִיעַ שִׁבְחוֹ …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 82:9-10",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.047,
+          "heSnippet": "וַיְהִי בְּצֵאת נַפְשָׁהּ וַתִּקְרָא שְׁמוֹ בֶּן אוֹנִי (בראשית לה, יח), בַּר צַעֲרִי בִּלְשׁוֹן אֲרַמִּי. (בראשית לה, יח): וְאָבִיו קָרָא לוֹ בִנְיָמִין, בִּלְשׁוֹן הַקֹּדֶשׁ. (בראשית …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-yt-04",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 48a:7",
+      "bavliWindow": "Berakhot 48a:7-8 (38 words from the anchor)",
+      "sourceAnchor": "לעולם אינו מוציא",
+      "rawCitation": "בירושלמי פ\"ג ה\"ג",
+      "targetRef": "Jerusalem Talmud Berakhot 3:3",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "בַּר אַבָּא אָמַר רַבִּי יוֹחָנָן: לְעוֹלָם אֵינוֹ מוֹצִיא אֶת הָרַבִּים יְדֵי חוֹבָתָן עַד שֶׁיֹּאכַל כְּזַיִת דָּגָן. מֵיתִיבִי, רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: עָלָה וְהֵסֵיב …",
+      "transcriptionLine": 101,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 3:3 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ל לר",
+        "בירושלמי פ",
+        "ג ריש ה",
+        "ב ה",
+        "א וה",
+        "ח ה",
+        "כ אכל הוא עירובי ותקן להאי דמדמאי. ובירושלמי פ",
+        "ב ובנזיר פ",
+        "ג ובב"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.15 + 5 words",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 3:3:9-10",
+          "phraseOverlap": 0.179,
+          "phraseOverlapRaw": 0.132,
+          "sharedWords": 8,
+          "wordCosine": 0.158,
+          "heSnippet": "תַּנִּי כָּל מִצְוֹת שֶׁאָדָם פָּטוּר אָדָם מוֹצִיא אֶת הָרַבִּים יְדֵי חוֹבָתָן חוּץ מִבִּרְכַּת הַמָּזוֹן. וְהָא דְתַנִּינָן כָּל שֶׁאֵינוֹ חַיָיב בַּדָּבָר אֵין מוֹצִיא אֶת הָרַבִּים …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 3:3:2-3",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.076,
+          "heSnippet": "הלכה: נָשִׁים מְנַיִין וְלִמַּדְתֶּם אוֹתָם אֶת בְּנֵיכֶם. אֶת בְּנֵיכֶם וְלֹא אֶת בְּנוֹתֵיכֶם. עֲבָדִים מְנַיִין שֶׁנֶּאֱמַר שְׁמַע יִשְׂרָאֵל יי אֱלֹהֵינוּ יי אֶחָד. אֶת שֶׁאֵין לוֹ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-mid-04",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 48a:7",
+      "bavliWindow": "Berakhot 48a:7-8 (38 words from the anchor)",
+      "sourceAnchor": "לעולם אינו מוציא",
+      "rawCitation": "ובב\"ר פל\"ח",
+      "targetRef": "Bereshit Rabbah 38",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "בַּר אַבָּא אָמַר רַבִּי יוֹחָנָן: לְעוֹלָם אֵינוֹ מוֹצִיא אֶת הָרַבִּים יְדֵי חוֹבָתָן עַד שֶׁיֹּאכַל כְּזַיִת דָּגָן. מֵיתִיבִי, רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: עָלָה וְהֵסֵיב …",
+      "transcriptionLine": 101,
+      "textSource": "cache",
+      "fetchedRef": "Bereshit Rabbah 38",
+      "cues": [
+        "ל לר",
+        "בירושלמי פ",
+        "ג ריש ה",
+        "ב ה",
+        "א וה",
+        "ח ה",
+        "כ אכל הוא עירובי ותקן להאי דמדמאי. ובירושלמי פ",
+        "ב ובנזיר פ",
+        "ג ובב"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 38:9-10",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0.053,
+          "sharedWords": 6,
+          "wordCosine": 0.078,
+          "cue": "ח ה",
+          "heSnippet": "וַיֵּרֶד ה' לִרְאֹת אֶת הָעִיר וְאֶת הַמִּגְדָּל וגו' (בראשית יא, ה), תָּנֵי רַבִּי שִׁמְעוֹן בַּר חֲלַפְתָּא זוֹ אַחַת מֵעֶשֶׂר יְרִידוֹת הָאֲמוּרוֹת בַּתּוֹרָה. (בראשית יא, …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 38:3",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0.079,
+          "sharedWords": 6,
+          "wordCosine": 0.144,
+          "heSnippet": "רַבִּי יוֹחָנָן פָּתַח (משלי יז, יג): מֵשִׁיב רָעָה תַּחַת טוֹבָה לֹא תָמוּשׁ רָעָה מִבֵּיתוֹ, אָמַר רַבִּי יוֹחָנָן אִם קִדֶּמְךָ חֲבֵרְךָ בַּעֲדָשִׁים קַדְמֶנּוּ בְּבָשָׂר, לָמָּה …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-mid-05",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 48b:2",
+      "bavliWindow": "Berakhot 48b:2-3 (40 words from the anchor)",
+      "sourceAnchor": "אותו היום",
+      "rawCitation": "במד\"ר פכ\"ג",
+      "targetRef": "Bamidbar Rabbah 23",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "… דְּאָמַר רַב מַתְנָא: אוֹתוֹ הַיּוֹם שֶׁנִּיתְּנוּ הֲרוּגֵי בֵּיתָר לִקְבוּרָה תִּקְנוּ בְּיַבְנֶה ״הַטּוֹב וְהַמֵּטִיב״. ״הַטּוֹב״ שֶׁלֹּא הִסְרִיחוּ, ״וְהַמֵּטִיב״ שֶׁנִּיתְּנוּ לִקְבוּרָה. תָּנוּ רַבָּנַן, סֵדֶר בִּרְכַּת הַמָּזוֹן …",
+      "anchorAmud": "48b (stated 48a)",
+      "transcriptionLine": 102,
+      "textSource": "snapshot",
+      "fetchedRef": "Bamidbar Rabbah 23",
+      "cues": [
+        "ר פכ",
+        "ר פסוק בלע ה",
+        "ח ה",
+        "ז ה",
+        "ד ה"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bamidbar Rabbah 23:7",
+          "phraseOverlap": 0.286,
+          "phraseOverlapRaw": 0.25,
+          "sharedWords": 17,
+          "wordCosine": 0.237,
+          "cue": "ח ה",
+          "heSnippet": "… הַמָּזוֹן. מִשֶּׁחָרְבָה, הוֹסִיפוּ בּוֹנֵה יְרוּשָׁלָיִם, מִשֶּׁנִּקְבְּרוּ הֲרוּגֵי בֵּיתָר, הוֹסִיפוּ הַטּוֹב וְהַמֵּטִיב, הַטּוֹב שֶׁלֹא הִסְרִיחוּ וְהַמֵּטִיב שֶׁנִּתְּנוּ לִקְבוּרָה. וְאֵין לְךָ חֲבִיבָה מִכֻּלָּם יוֹתֵר מִבִּרְכַּת עַל …"
+        },
+        {
+          "sefariaRef": "Bamidbar Rabbah 23:13-14",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 8,
+          "wordCosine": 0.061,
+          "cue": "ח ה",
+          "heSnippet": "וְהִקְרִיתֶם לָכֶם עָרִים (במדבר לה, יא), זֶה שֶׁאָמַר הַכָּתוּב (תהלים כה, ח): טוֹב וְיָשָׁר ה' עַל כֵּן יוֹרֶה חַטָּאִים בַּדָּרֶךְ. (תהלים כה, ו): זְכֹר …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-yt-06",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 48b:2",
+      "bavliWindow": "Berakhot 48b:2-3 (40 words from the anchor)",
+      "sourceAnchor": "אותו היום",
+      "rawCitation": "ירושלמי פ\"ח ה\"ה",
+      "targetRef": "Jerusalem Talmud Berakhot 8:5",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "הֲרוּגֵי בֵּיתָר. דְּאָמַר רַב מַתְנָא: אוֹתוֹ הַיּוֹם שֶׁנִּיתְּנוּ הֲרוּגֵי בֵּיתָר לִקְבוּרָה תִּקְנוּ בְּיַבְנֶה ״הַטּוֹב וְהַמֵּטִיב״. ״הַטּוֹב״ שֶׁלֹּא הִסְרִיחוּ, ״וְהַמֵּטִיב״ שֶׁנִּיתְּנוּ לִקְבוּרָה. תָּנוּ רַבָּנַן, סֵדֶר …",
+      "anchorAmud": "48b (stated 48a)",
+      "transcriptionLine": 102,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:5 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ר פכ",
+        "ר פסוק בלע ה",
+        "ח ה",
+        "ז ה",
+        "ד ה"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "phrase ≥ 0.08",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:9",
+          "phraseOverlap": 0.143,
+          "phraseOverlapRaw": 0.1,
+          "sharedWords": 2,
+          "wordCosine": 0.094,
+          "heSnippet": "רַב הוּנָא בְשֵׁם [רַב] רִבִּי אַבָּהוּ בְשֵׁם רִבִּי יוֹחָנָן אַף בְּמוֹצָאֵי יוֹם הַכִּיפּוּרִים מְבָרֵךְ עָלֶיהָ שֶׁכְּבָר שָׁבַת הָאוֹר כָּל אוֹתוֹ הַיּוֹם."
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:2",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.067,
+          "heSnippet": "הלכה: בֵּית שַׁמַּאי אוֹמְרִים כו׳. תַּנִּי אָמַר רִבִּי יְהוּדָה לֹא נֶחְלְקוּ בֵית שַׁמַּאי וּבֵית הִלֵּל עַל הַמָּזוֹן שֶהִיא בַתְּחִילָּה וְעַל הַבְדָּלָה שֶׁהִיא בַסּוֹף. וְעַל …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-yt-07",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 48b:2",
+      "bavliWindow": "Berakhot 48b:2-3 (40 words from the anchor)",
+      "sourceAnchor": "אותו היום",
+      "rawCitation": "ירושלמי פ\"ח ה\"ה פ\"ז ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 7:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "הֲרוּגֵי בֵּיתָר. דְּאָמַר רַב מַתְנָא: אוֹתוֹ הַיּוֹם שֶׁנִּיתְּנוּ הֲרוּגֵי בֵּיתָר לִקְבוּרָה תִּקְנוּ בְּיַבְנֶה ״הַטּוֹב וְהַמֵּטִיב״. ״הַטּוֹב״ שֶׁלֹּא הִסְרִיחוּ, ״וְהַמֵּטִיב״ שֶׁנִּיתְּנוּ לִקְבוּרָה. תָּנוּ רַבָּנַן, סֵדֶר …",
+      "anchorAmud": "48b (stated 48a)",
+      "transcriptionLine": 102,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ר פכ",
+        "ר פסוק בלע ה",
+        "ח ה",
+        "ז ה",
+        "ד ה"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:5",
+          "phraseOverlap": 0.4,
+          "phraseOverlapRaw": 0.4,
+          "sharedWords": 16,
+          "wordCosine": 0.323,
+          "heSnippet": "… וְהַמֵּטִיב. לֵית אַתְּ יָכִיל. שַׁנְיָיא הִיא דְּאָמַר רַב חוּנָא מִשֶּׁנִּיתְּנוּ הֲרוּגֵי בֵיתָר לִקְבוּרָה נִקְבְּעָה הַטּוֹב וְהַמֵּטִיב. הַטּוֹב שֶׁלֹּא נִסְרְחוּ וְהַמֵּטִיב שֶׁנִּיתְּנוּ לִקְבוּרָה. אָמַר רַב …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:7",
+          "phraseOverlap": 0.057,
+          "phraseOverlapRaw": 0.05,
+          "sharedWords": 4,
+          "wordCosine": 0.098,
+          "heSnippet": "רִבִּי זְעוּרָא בְּעִי אִילֵּין שְׁלֹשָׁה קְרוּיוֹת מַה אַתְּ עֲבִיד לוֹן. כִּשְׁלֹשָׁה שֶׁאָכְלוּ כְּאַחַת. אוֹ כִשְׁלֹשָׁה שֶׁאָכְלוּ זֶה בִּפְנֵי עַצְמוֹ וְזֶה בִּפְנֵי עַצְמוֹ וְזֶה בִּפְנֵי …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-yt-08",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 48b:5",
+      "bavliWindow": "Berakhot 48b:5 (37 words from the anchor)",
+      "sourceAnchor": "מנין לבהמ\"ז",
+      "rawCitation": "ירושלמי פ\"ז ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 7:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "… מִנַּיִן לְבִרְכַּת הַמָּזוֹן מִן הַתּוֹרָה? שֶׁנֶּאֱמַר: ״וְאָכַלְתָּ וְשָׂבָעְתָּ וּבֵרַכְתָּ״ זוֹ בִּרְכַּת ״הַזָּן״, ״אֶת ה׳ אֱלֹהֶיךָ״ זוֹ בִּרְכַּת הַזִּמּוּן, ״עַל הָאָרֶץ״ זוֹ בִּרְכַּת הָאָרֶץ, ״הַטּוֹבָה״ …",
+      "anchorAmud": "48b (stated 48a)",
+      "transcriptionLine": 103,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ז ה",
+        "ד ה"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:5",
+          "phraseOverlap": 0.676,
+          "phraseOverlapRaw": 0.649,
+          "sharedWords": 18,
+          "wordCosine": 0.39,
+          "heSnippet": "… אָמַר הַטּוֹב וְהַמֵּטִיב דְּבַר תּוֹרָה דִּכְתִיב וְאָכַלְתָּ וְשָׂבָעְתָּ וּבֵרַכְתָּ זוּ בִּרְכַּת הַזִּימּוּן. אֶת יי אֱלֹהֶיךָ זוּ הַזָּן אֶת הַכֹּל. עַל הָאָרֶץ זוּ בִּרְכַּת הָאָרֶץ. …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:6-7",
+          "phraseOverlap": 0.088,
+          "phraseOverlapRaw": 0.081,
+          "sharedWords": 8,
+          "wordCosine": 0.138,
+          "heSnippet": "כָּתוּב בַּתּוֹרָה בְּרָכָה לְפָנֶיהָ וְאֵין כָּתוּב בַּתּוֹרָה בְּרָכָה לְאַחֲרֶיהָ. מַה כָּתוּב בָּהּ לְפָנֶיהָ כִּי שֵׁם יי אֶקְרָא הָבוּ גּוֹדֶל לֶאלֹהֵינוּ. כְּתִיב בְּמָזוֹן בְּרָכָה לְאַחֲרֶיהָ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-yt-09",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 48b:7",
+      "bavliWindow": "Berakhot 48b:7-8 (35 words from the anchor)",
+      "sourceAnchor": "ר' יצחק",
+      "rawCitation": "ובירושלמי פ\"ז ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 7:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "רַבִּי יִצְחָק אוֹמֵר: אֵינוֹ צָרִיךְ, הֲרֵי הוּא אוֹמֵר ״וּבֵרַךְ אֶת לַחְמְךָ וְאֶת מֵימֶיךָ״, אַל תִּקְרֵי ״וּבֵרַךְ״ אֶלָּא ״וּבָרֵךְ״. וְאֵימָתַי קָרוּי ״לֶחֶם״ קוֹדֶם שֶׁיֹּאכְלֶנּוּ. רַבִּי …",
+      "anchorAmud": "48b (stated 48a)",
+      "transcriptionLine": 106,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ז ה",
+        "ד ה",
+        "יצחק לר",
+        "נתן לר"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.15 + 5 words",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:6",
+          "phraseOverlap": 0.185,
+          "phraseOverlapRaw": 0.143,
+          "sharedWords": 10,
+          "wordCosine": 0.244,
+          "heSnippet": "כָּתוּב בַּתּוֹרָה בְּרָכָה לְפָנֶיהָ וְאֵין כָּתוּב בַּתּוֹרָה בְּרָכָה לְאַחֲרֶיהָ. מַה כָּתוּב בָּהּ לְפָנֶיהָ כִּי שֵׁם יי אֶקְרָא הָבוּ גּוֹדֶל לֶאלֹהֵינוּ. כְּתִיב בְּמָזוֹן בְּרָכָה לְאַחֲרֶיהָ …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:3-4",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.065,
+          "heSnippet": "רִבִּי אַבָּא בְּשֵׁם רַב חוּנָא רִבִּי זְעִירָא בְּשֵׁם אַבָּא בַּר יִרְמְיָה שְׁלֹשָׁה חוֹבָה שְׁנַיִם רְשׁוּת. אָמְרָהּ רִבִּי זְעִירָא קוֹמֵי רִבִּי יָסָא. אָמַר לֵיהּ אֲנִי …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-mid-06",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 48b:9",
+      "bavliWindow": "Berakhot 48b:9-10 (39 words from the anchor)",
+      "sourceAnchor": "שהנשים דברניות",
+      "rawCitation": "ב\"ר פי\"ח",
+      "targetRef": "Bereshit Rabbah 18",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "וְכׇל כָּךְ לָמָּה? לְפִי שֶׁהַנָּשִׁים דַּבְּרָנִיּוֹת הֵן. וּשְׁמוּאֵל אָמַר: כְּדֵי לְהִסְתַּכֵּל בְּיׇפְיוֹ שֶׁל שָׁאוּל, דִּכְתִיב: ״מִשִּׁכְמוֹ וָמַעְלָה גָּבֹהַּ מִכׇּל הָעָם״. וְרַבִּי יוֹחָנָן אָמַר: לְפִי …",
+      "anchorAmud": "48b (stated 48a)",
+      "transcriptionLine": 107,
+      "textSource": "network",
+      "fetchedRef": "Bereshit Rabbah 18",
+      "cues": [
+        "ר פי"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 18:3-4",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 7,
+          "wordCosine": 0.107,
+          "heSnippet": "רַב חִסְדָא אָמַר בָּנָה בָהּ מְגוֹרוֹת יוֹתֵר מִן הָאִישׁ, רְחָבָה מִלְּמַטָּן וְצָרָה מִלְּמַעְלָן, כְּדֵי שֶׁתְּהֵא מְקַבֶּלֶת עֻבָּרִים. (בראשית ב, כב): וַיְבִאֶהָ אֶל הָאָדָם, אָמַר …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 18:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 5,
+          "wordCosine": 0.075,
+          "heSnippet": "וַיִּבֶן ה' אֱלֹהִים אֶת הַצֵּלָע, רַבִּי אֶלְעָזָר בְּשֵׁם רַבִּי יוֹסֵי בֶּן זִמְרָא אָמַר נִתַּן בָּהּ בִּינָה יוֹתֵר מִן הָאִישׁ, דְּתָנִינָן בַּת י\"א שָׁנָה וְיוֹם …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-mid-07",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 48b:9",
+      "bavliWindow": "Berakhot 48b:9-10 (40 words from the anchor)",
+      "sourceAnchor": "להסתכל ביפיו",
+      "rawCitation": "מדרש שמואל פי\"ג",
+      "targetRef": "Midrash Shmuel 13",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "… וּשְׁמוּאֵל אָמַר: כְּדֵי לְהִסְתַּכֵּל בְּיׇפְיוֹ שֶׁל שָׁאוּל, דִּכְתִיב: ״מִשִּׁכְמוֹ וָמַעְלָה גָּבֹהַּ מִכׇּל הָעָם״. וְרַבִּי יוֹחָנָן אָמַר: לְפִי שֶׁאֵין מַלְכוּת נוֹגַעַת בַּחֲבֶרְתָּהּ אֲפִילּוּ כִּמְלֹא נִימָא. …",
+      "anchorAmud": "48b (stated 48a)",
+      "transcriptionLine": 108,
+      "textSource": "network",
+      "fetchedRef": "Midrash Shmuel 13",
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.15 + 5 words",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Midrash Shmuel 13:6-7",
+          "phraseOverlap": 0.152,
+          "phraseOverlapRaw": 0.175,
+          "sharedWords": 8,
+          "wordCosine": 0.131,
+          "heSnippet": "… ג' א'), ר' יהושע בריה דר' (בודי) [בירי] מוסיף תרתי, והוא לחץ את בני ישראל בחזקה (שופטים ד' ג'), מהו בחזקה, רבי יצחק אמר …"
+        },
+        {
+          "sefariaRef": "Midrash Shmuel 13:8-9",
+          "phraseOverlap": 0.061,
+          "phraseOverlapRaw": 0.05,
+          "sharedWords": 13,
+          "wordCosine": 0.139,
+          "heSnippet": "ויעבר בארץ שלישה (שמואל א' ט' ד'), בי רמתה, המה עולים במעלה וגו', ותעננה אותם ותאמרנה יש וגו' (שם שם י\"א י\"ב), רבי יודן …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48a-mid-08",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 48b:9",
+      "bavliWindow": "Berakhot 48b:9-10 (40 words from the anchor)",
+      "sourceAnchor": "לפי שאין מלכות",
+      "rawCitation": "שהש\"ר פ\"ז",
+      "targetRef": "Shir HaShirim Rabbah 7",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "מִכׇּל הָעָם״. וְרַבִּי יוֹחָנָן אָמַר: לְפִי שֶׁאֵין מַלְכוּת נוֹגַעַת בַּחֲבֶרְתָּהּ אֲפִילּוּ כִּמְלֹא נִימָא. וְאֵין לִי אֶלָּא בִּרְכַּת הַמָּזוֹן. בִּרְכַּת הַתּוֹרָה מִנַּיִן? אָמַר רַבִּי יִשְׁמָעֵאל: …",
+      "anchorAmud": "48b (stated 48a)",
+      "transcriptionLine": 109,
+      "textSource": "network",
+      "fetchedRef": "Shir HaShirim Rabbah 7",
+      "cues": [
+        "ר פ"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Shir HaShirim Rabbah 7:1:2",
+          "phraseOverlap": 0.059,
+          "phraseOverlapRaw": 0.05,
+          "sharedWords": 5,
+          "wordCosine": 0.066,
+          "heSnippet": "וְנֶחֱזֶה בָּךְ, אֻמּוֹת הָעוֹלָם אוֹמְרוֹת לְיִשְׂרָאֵל עַד מָתַי אַתֶּם מֵתִים עַל אֱלֹהֵיכֶם וּמְשַׁלְּמִין לוֹ, הֲדָא הוּא דִכְתִיב (שיר השירים א, ג): עַל כֵּן עֲלָמוֹת …"
+        },
+        {
+          "sefariaRef": "Shir HaShirim Rabbah 7:9:1-7:10:1",
+          "phraseOverlap": 0.059,
+          "phraseOverlapRaw": 0.05,
+          "sharedWords": 7,
+          "wordCosine": 0.062,
+          "heSnippet": "אָמַרְתִּי אֶעֱלֶה בְתָמָר, אָמַרְתִּי שֶׁאֲנִי מִתְעַלֶּה בְּכָל הָאֻמָּה כֻּלָּה וְלֹא נִתְעַלֵּיתִי אֶלָּא בָּכֶם. אֹחֲזָה בְּסַנְסִנָּיו, בְּסַנְסַנַּיָּה הֲדָא תְּמָרְתָא כִּדְלָא עָבְדָה כְּלוּם לָא פְּחִיתָא דְּהִיא …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-48b-mid-01",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 48b:10",
+      "bavliWindow": "Berakhot 48b:10 (40 words from the anchor)",
+      "sourceAnchor": "א\"ר ישמעאל",
+      "rawCitation": "מדרש שמואל פי\"ג",
+      "targetRef": "Midrash Shmuel 13",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "בִּרְכַּת הַמָּזוֹן. בִּרְכַּת הַתּוֹרָה מִנַּיִן? אָמַר רַבִּי יִשְׁמָעֵאל: קַל וָחוֹמֶר, עַל חַיֵּי שָׁעָה מְבָרֵךְ, עַל חַיֵּי עוֹלָם הַבָּא לֹא כׇּל שֶׁכֵּן. רַבִּי חִיָּיא בַּר …",
+      "transcriptionLine": 111,
+      "textSource": "network",
+      "fetchedRef": "Midrash Shmuel 13",
+      "cues": [
+        "ז ה",
+        "ד ה",
+        "ה ע",
+        "מ רב ואליבא דר"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Midrash Shmuel 13:9",
+          "phraseOverlap": 0.2,
+          "phraseOverlapRaw": 0.2,
+          "sharedWords": 13,
+          "wordCosine": 0.205,
+          "heSnippet": "… נתן (לנו, אשר גמלנו כל טוב) [לך] (שם) כתיב בתורה [ברכה] לפניה ואין כתיב בה [ברכה] לאחריה, מה כתיב בתורה לפניה, כי שם ה' …"
+        },
+        {
+          "sefariaRef": "Midrash Shmuel 13:8",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.045,
+          "heSnippet": "ויעבר בארץ שלישה (שמואל א' ט' ד'), בי רמתה, המה עולים במעלה וגו', ותעננה אותם ותאמרנה יש וגו' (שם שם י\"א י\"ב), רבי יודן …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-49a-yt-01",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 49a:9",
+      "bavliWindow": "Berakhot 49a:9-10 (19 words from the anchor)",
+      "sourceAnchor": "מקדש ישראל ור\"ח",
+      "rawCitation": "ירושלמי פ\"ט ה\"ג",
+      "targetRef": "Jerusalem Talmud Berakhot 9:3",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "יִשְׂרָאֵל וְהַזְּמַנִּים״! יִשְׂרָאֵל דְּקַדְּשִׁינְהוּ לִזְמַנִּים. ״מְקַדֵּשׁ יִשְׂרָאֵל וְרָאשֵׁי חֳדָשִׁים״! יִשְׂרָאֵל דְּקַדְּשִׁינְהוּ לְרָאשֵׁי חֳדָשִׁים. ״מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל וְהַזְּמַנִּים״! חוּץ מִזּוֹ.",
+      "transcriptionLine": 118,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 9:3 (app data, pinned Guggenheimer edition)",
+      "chapterBest": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 9:2:15-16",
+        "phraseOverlap": 0.211,
+        "phraseOverlapRaw": 0.211,
+        "sharedWords": 4,
+        "wordCosine": 0.138,
+        "heSnippet": "… חֳדָשִׁים. רִבִּי חִיָיא בַּר אַשִּׁי אָמַר מְקַדֵּשׁ יִשְׂרָאֵל וְרָאשֵׁי חֳדָשִׁים. שְׁמוּאֵל אָמַר צָרִיךְ לוֹמַר וְהַשִּׂיאֵנוּ. רַב אָמַר צָרִיךְ לְהַזְכִּיר בָּהּ זְמָן. תַּנִּי רִבִּי הוֹשַׁעְיָה …",
+        "halakha": "9:2"
+      },
+      "cues": [
+        "ט ה",
+        "ש ר"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 9:3:2",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.045,
+          "heSnippet": "הלכה: בָּנָה בַּיִת חָדָשׁ וְקָנָה כֵּלִים חֲדָשִׁים כו׳. אָמַר רִבִּי חִיָיא בַּר בָּא לֹא סוֹף דָּבָר חֲדָשִׁים אֶלָּא אֲפִילוּ שְׁחָקִים כְּאִילּוּ הֵם חֲדָשִׁים לוֹ. …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 9:3:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.044,
+          "heSnippet": "משנה: בָּנָה בַּיִת חָדָשׁ וְקָנָה כֵּלִים חֲדָשִׁים אוֹמֵר בָּרוּךְ שֶׁהִגִּיעָנוּ לַזְּמַן הַזֶּה. מְבָרֵךְ עַל הָרָעָה מֵעֵין הַטּוֹבָה וְעַל הַטּוֹבָה מֵעֵין הָרָעָה. וְהַזּוֹעֵק לְשֶׁעָבַר הֲרֵי …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-49a-yt-02",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 49a:14",
+      "bavliWindow": "Berakhot 49a:14-15 (40 words from the anchor)",
+      "sourceAnchor": "ורב נחמן אמר",
+      "rawCitation": "ובירושלמי פ\"ח ה\"ז",
+      "targetRef": "Jerusalem Talmud Berakhot 8:7",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "עַל יְרוּשָׁלָיִם״ חוֹתֵם בְּ״בוֹנֵה יְרוּשָׁלָיִם״. וְרַב נַחְמָן אָמַר: אֲפִילּוּ פָּתַח בְּ״רַחֵם עַל יִשְׂרָאֵל״ חוֹתֵם בְּ״בוֹנֵה יְרוּשָׁלָיִם״, מִשּׁוּם שֶׁנֶּאֱמַר ״בּוֹנֵה יְרוּשָׁלַיִם ה׳ נִדְחֵי יִשְׂרָאֵל יְכַנֵּס״: …",
+      "transcriptionLine": 119,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:7 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ח ה",
+        "חילא אם אמר מנחם ירושלים יצא והוא כדעת ר"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:7:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 0,
+          "wordCosine": 0,
+          "heSnippet": "משנה: מִי שֶׁאָכַל וְשָׁכַח וְלֹא בֵּירַךְ. בֵּית שַׁמַּאי אוֹמְרִים יַחְזוֹר לִמְקוֹמוֹ וִיבָרֵךְ. וּבֵית הִלֵּל אוֹמְרִים יְבָרֵךְ בְּמָקוֹם שֶׁנִּזְכָּר. וְעַד מָתַי מְבָרֵךְ עַד כְּדֵי שֶׁיִּתְאַכֵּל …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:7:2",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 0,
+          "wordCosine": 0,
+          "heSnippet": "הלכה: רִבִּי יוּסְטָא בַּר שׁוּנֶם אֲמַר תְּרֵין אֲמוֹרָיִן חַד אֲמַר טַעֲמוֹן דְּבֵית שַׁמַּאי וְחַד אֲמַר טַעֲמוֹן דְּבֵית הִלֵּל. מַאן דָּמַר טַעֲמוֹן דְּבֵית שַׁמַּאי אִילּוּ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-49a-yt-03",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 49a:16",
+      "bavliWindow": "Berakhot 49a:16-17 (40 words from the anchor)",
+      "sourceAnchor": "כל ברכה",
+      "rawCitation": "ירושלמי פ\"ז ה\"ה",
+      "targetRef": "Jerusalem Talmud Berakhot 7:5",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "מַלְכוּת. מַאי קָא מַשְׁמַע לַן, כׇּל בְּרָכָה שֶׁאֵין בָּהּ מַלְכוּת לֹא שְׁמָהּ בְּרָכָה? וְהָא אַמְרַהּ רַבִּי יוֹחָנָן חֲדָא זִימְנָא! אָמַר רַבִּי זֵירָא: לוֹמַר שֶׁצְּרִיכָה …",
+      "transcriptionLine": 120,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:5 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ירושלמי פ",
+        "ה ועמש",
+        "ב ב"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:5:2-3",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0.067,
+          "sharedWords": 3,
+          "wordCosine": 0.12,
+          "heSnippet": "הלכה: שְׁתֵּי חֲבוּרוֹת שֶׁהָיוּ אוֹכְלִין בְּבַיִת אֶחָד כו׳‏. רִבִּי יוֹנָה וְרִבִּי אַבָּא בַּר זָמִינָא בְשֵׁם רִבִּי זְעִירָא לִשְׁנֵי בָתִּים נִצְרְכָה. אָמַר רִבִּי יוֹחָנָן וְהֵן …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:5:6",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.109,
+          "heSnippet": "רִבִּי יִרְמְיָה בְשֵׁם רִבִּי יוֹחָנָן רִאשׁוֹנִים הָיוּ שׁוֹאֲלִין שְׂמֹאל מַהוּ שֶׁתְּסַיֵיעַ לִימִין בְּכוֹס שֶׁל בְּרָכָה. אַתְּ שְׁמַע מִינָּהּ תְּלָת. אַתְּ שְׁמַע שֶׁהוּא צָרִיךְ לְתוֹפְסוֹ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-49a-yt-04",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 49a:19",
+      "bavliWindow": "Berakhot 49a:19-20 (40 words from the anchor)",
+      "sourceAnchor": "טעה ולא הזכיר של שבת",
+      "rawCitation": "בירושלמי פ\"ז ה\"ד",
+      "targetRef": "Jerusalem Talmud Berakhot 7:4",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "קַמֵּיהּ דְּרַב הוּנָא, וְיָתֵיב וְקָאָמַר: טָעָה וְלֹא הִזְכִּיר שֶׁל שַׁבָּת, אוֹמֵר: ״בָּרוּךְ שֶׁנָּתַן שַׁבָּתוֹת לִמְנוּחָה לְעַמּוֹ יִשְׂרָאֵל בְּאַהֲבָה לְאוֹת וְלִבְרִית, בָּרוּךְ מְקַדֵּשׁ הַשַּׁבָּת״. אֲמַר …",
+      "transcriptionLine": 121,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:4 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ז ה",
+        "ש ר",
+        "ירמיה מתונה בשם רב ושם איתא החתימה בכל שבת כו",
+        "ט ומהימנא וכן דרי",
+        "ג שה"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:4:2",
+          "phraseOverlap": 0.25,
+          "phraseOverlapRaw": 0.222,
+          "sharedWords": 3,
+          "wordCosine": 0.16,
+          "heSnippet": "… תַּנִּי הָיָה יוֹשֵׁב וְאוֹכֵל בְּשַׁבָּת וְשָׁכַח וְלֹא הִזְכִּיר שֶׁל שַׁבָּת. רַב אָמַר חוֹזֵר. וּשְׁמוּאֵל אָמַר אֵינוֹ חוֹזֵר."
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:4:4",
+          "phraseOverlap": 0.135,
+          "phraseOverlapRaw": 0.075,
+          "sharedWords": 6,
+          "wordCosine": 0.168,
+          "heSnippet": "חָנָן בַּר אַבָּא וַחֲבֵרָיָיא הֲווּ יָתְבִין אָכְלִין בְּשַׁבָּתָא. מִן דְּאָכְלִין וּבָרְכִין קָם אֲזַל לֵיהּ. חֲזַר לְגַבָּן אַשְׁכַּחְנוּן בָּרְכִין. אֲמַר וְלֹא כְּבָר בֵּירַכְנוּ. אָמְרִין לֵיהּ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-50a-mid-01",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 50a:12",
+      "bavliWindow": "Berakhot 50a:12-13 (40 words from the anchor)",
+      "sourceAnchor": "היה ר\"מ אומר",
+      "rawCitation": "מכילתא בשלח פ\"ג",
+      "targetRef": "Mekhilta d'Rabbi Yishmael",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "",
+      "flags": [
+        "unnumbered"
+      ],
+      "transcriptionLine": 135,
+      "confidence": "needs-manual-ref",
+      "resolutionStatus": "needs-manual-ref",
+      "hint": "Mekhilta tractate/chapter: Beshalach parsha 3",
+      "error": "unnumbered ref spans several Sefaria sections",
+      "candidates": []
+    },
+    {
+      "id": "ye-ber-50a-yt-10",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 50a:20",
+      "bavliWindow": "Berakhot 50a:20-21 (34 words from the anchor)",
+      "sourceAnchor": "תנינא חדא זימנא",
+      "rawCitation": "הירושלמי שבתוס' ריש פרקין",
+      "targetRef": "Jerusalem Talmud Berakhot 7",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "… קָא מַשְׁמַע לַן? תְּנֵינָא חֲדָא זִימְנָא, שְׁלֹשָׁה שֶׁאָכְלוּ כְּאַחַת חַיָּיבִין לְזַמֵּן! הָא קָא מַשְׁמַע לַן, כִּי הָא דְּאָמַר רַבִּי אַבָּא אָמַר שְׁמוּאֵל: שְׁלֹשָׁה שֶׁיָּשְׁבוּ …",
+      "flags": [
+        "chapter-from-פרקין",
+        "chapter-only"
+      ],
+      "transcriptionLine": 138,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot chapter 7 (whole chapter: no halakha cited)",
+      "cues": [
+        "את הירושלמי שבתוס",
+        "כ ע",
+        "ש ועפנ"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:4:1",
+          "phraseOverlap": 0.25,
+          "phraseOverlapRaw": 0.25,
+          "sharedWords": 6,
+          "wordCosine": 0.295,
+          "heSnippet": "משנה: רַשָּׁאִין לֵיחָלֵק כו׳. שְׁלוֹשָׁה שֶׁאָכְלוּ כְּאַחַת אֵינָן רְשָׁאִין לֵיחָלֵק וְכֵן אַרְבָּעָה וְכֵן חֲמִשָּׁה. שִׁשָּׁה נֶחְלָקִין עַד עֲשָׂרָה. וַעֲשָׂרָה אֵינָן נֶחֱלָקִין עַד שֶׁיְּהוּ עֶשְׂרִים."
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:1-2",
+          "phraseOverlap": 0.167,
+          "phraseOverlapRaw": 0.147,
+          "sharedWords": 10,
+          "wordCosine": 0.286,
+          "heSnippet": "משנה: שְׁלֹשָׁה שֶׁאָכְלוּ כְּאַחַת חַיָיבִין לְזַמֵּן. אָכַל דְּמַאי וּמַעֲשֵׂר רִאשׁוֹן שֶׁנִּיטְּלָה תְרוּמָתוֹ וּמַעֲשֵׂר שֵׁנִי וְהֶקְדֵּשׁ שֶׁנִּיפְדּוּ וְהַשַּׁמָּשׁ שֶׁאָכַל כְּזַיִת וְהַכּוּתִי מְזַמְּנִין עֲלֵיהֶן. אֲבָל אִם …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-50b-yt-01",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 50b:4",
+      "bavliWindow": "Berakhot 50b:4-5 (39 words from the anchor)",
+      "sourceAnchor": "אם יש שמש",
+      "rawCitation": "בירושלמי פ\"ח ה\"ח",
+      "targetRef": "Jerusalem Talmud Berakhot 8:8",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "שְׁתֵּי חֲבוּרוֹת וְכוּ׳. תָּנָא: אִם יֵשׁ שַׁמָּשׁ בֵּינֵיהֶם שַׁמָּשׁ מְצָרְפָן. אֵין מְבָרְכִין עַל הַיַּיִן. תָּנוּ רַבָּנַן: יַיִן עַד שֶׁלֹּא נָתַן לְתוֹכוֹ מַיִם אֵין מְבָרְכִין …",
+      "transcriptionLine": 141,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:8 (app data, pinned Guggenheimer edition)",
+      "chapterBest": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 8:5:5",
+        "phraseOverlap": 0.2,
+        "phraseOverlapRaw": 0.2,
+        "sharedWords": 4,
+        "wordCosine": 0.186,
+        "heSnippet": "עַל דַּעְתְּהוֹן דְּבֵית שַׁמַּאי אֲשֶׁר בָּרָא פְּרִי הַגֶּפֶן. עַל דַּעְתְּיהוֹן דְּבֵית הִלֵּל בּוֹרֵא פְּרִי הַגֶּפֶן. יַיִן מִתְחַדֵּשׁ בְּכָל שָׁנָה וְשָׁנָה. הָאֵשׁ אֵינוֹ מִתְחַדֵּשׁ בְּכָל …",
+        "halakha": "8:5"
+      },
+      "cues": [
+        "ח ה"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:8:1",
+          "phraseOverlap": 0.056,
+          "phraseOverlapRaw": 0.051,
+          "sharedWords": 4,
+          "wordCosine": 0.143,
+          "heSnippet": "משנה: בָּא לָהֶן יַיִן אַחַר הַמָּזוֹן וְאֵין שָׁם אֶלָּא אוֹתוֹ הַכּוֹס. בֵּית שַׁמַּאי אוֹמְרִים מְבָרֵךְ עַל הַיַּיִן וְאַחַר כַּךְ מְבָרֵךְ עַל הַמָּזוֹן. וּבֵית הִלֵּל …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:8:5",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.103,
+          "heSnippet": "תַּנָּא רִבִּי אוֹשַׁעְיָא עוֹנֶה הוּא אָדָם אָמֵן אֲפִילוּ לֹא אָכַל. וְאֵינוֹ אוֹמֵר נְבָרֵךְ שֶׁאָכַלְנוּ מִשֶּׁלּוֹ אֶלָּא אִם כֵּן אָכַל."
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-50b-yt-04",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 50b:13",
+      "bavliWindow": "Berakhot 50b:13-14 (23 words from the anchor)",
+      "sourceAnchor": "אמר רב יהודה",
+      "rawCitation": "בירושלמי פ\"ז ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 7:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "אָמַר רַב יְהוּדָה: שָׁכַח וְהִכְנִיס אוֹכָלִין לְתוֹךְ פִּיו בְּלֹא בְּרָכָה מְסַלְּקָן לְצַד אֶחָד וּמְבָרֵךְ. תַּנְיָא חֲדָא: בּוֹלְעָן, וְתַנְיָא אִידַּךְ: פּוֹלְטָן, וְתַנְיָא אִידַּךְ: מְסַלְּקָן.",
+      "transcriptionLine": 144,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ז ה",
+        "ש ר",
+        "ה ור",
+        "יוסי בר אבין [דהוא ר",
+        "ה ס",
+        "יצחק כו"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:5",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.052,
+          "heSnippet": "שְׁלֹשָׁה שֶׁאָכְלוּ כְּאַחַת וּבִיקֵּשׁ אֶחָד מֵהֶן לֵילֵךְ לוֹ דְּבֵית רַב אָמַרֵי יְבָרֵךְ בְּרָכָה רִאשׁוֹנָה וְיֵלֶךְ לוֹ. אֵי זוּ הִיא בְּרָכָה רִאשׁוֹנָה. דְּבֵית רַב אָמְרֵי …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:8",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.038,
+          "heSnippet": "אָכַל דְּמַאי. הֲדָא אָמְרָה אָכַל פֵּירוֹת סָפֵק נִיתַקְּנוּ סָפֵק לֹא נִיתַקְּנוּ מְזַמְּנִין. אָמַר רִבִּי שִׁמְעוֹן אַחֲוֵי דְּרִבִּי בְּרֶכְיָה. בְּשָׁעָה שֶׁגָּזְרוּ עַל הַדְּמַאי רוֹב עַמֵּי …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-51a-yt-01",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 51a:3",
+      "bavliWindow": "Berakhot 51a:3-4 (30 words from the anchor)",
+      "sourceAnchor": "טבל ועלה",
+      "rawCitation": "בירושלמי פ\"ט ה\"ג",
+      "targetRef": "Jerusalem Talmud Berakhot 9:3",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "… וִיבָרֵךְ. דְּתַנְיָא: טָבַל וְעָלָה, אוֹמֵר בַּעֲלִיָּיתוֹ ״בָּרוּךְ אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ עַל הַטְּבִילָה״. וְלָא הִיא, הָתָם מֵעִיקָּרָא גַּבְרָא לָא חֲזֵי, הָכָא מֵעִיקָּרָא גַּבְרָא חֲזֵי, …",
+      "transcriptionLine": 146,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 9:3 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ט ה"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 9:3:4",
+          "phraseOverlap": 0.214,
+          "phraseOverlapRaw": 0.2,
+          "sharedWords": 5,
+          "wordCosine": 0.17,
+          "heSnippet": "… לַעֲשׂוֹת מְזוּזָה לִשְׁמוֹ. כְּשֶׁהוּא קוֹבְעָהּ אוֹמֵר בָּרוּךְ אֲשֶׁר קִידְּשָׁנוּ בְמִצְוֹתָיו וְצִיוָּנוּ עַל מִצְוַת מְזוּזָה. הְעוֹשֶׂה תְפִילִין לְעַצְמוֹ כו׳. לְאַחֵר כו׳. כְּשֶׁהוּא לוֹבֵשׁ אוֹמֵר עַל …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 9:3:5",
+          "phraseOverlap": 0.214,
+          "phraseOverlapRaw": 0.167,
+          "sharedWords": 5,
+          "wordCosine": 0.146,
+          "heSnippet": "… בְמִצְוֹתָיו וְצִיוָּנוּ עַל הַמִּילָה. אֲבִי הַבֶּן אוֹמֵר בָּרוּךְ אֲשֶׁר קִידְּשָׁנוּ בְמִצְוֹתָיו וְצִיוָּנוּ לְהַכְנִיסוֹ בִּבְרִיתוֹ שֶׁל אַבְרָהָם אָבִינוּ. הָעוֹמְדִים שָׁם צְרִיכִין לוֹמַר כְּשֵׁם שֶׁהִכְנַסְתּוֹ לַבְּרִית …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-51b-yt-02",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 51b:3",
+      "bavliWindow": "Berakhot 51b:3-4 (17 words from the anchor)",
+      "sourceAnchor": "ונותן עיניו",
+      "rawCitation": "בירושלמי פ\"ז ה\"ה ובפ\"ה ה\"ג",
+      "targetRef": "Jerusalem Talmud Berakhot 5:3",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "וְנוֹתֵן עֵינָיו בּוֹ כִּי הֵיכִי דְּלָא נַיסַּח דַּעְתֵּיהּ מִינֵּיהּ. וּמְשַׁגְּרוֹ לְאַנְשֵׁי בֵּיתוֹ בְּמַתָּנָה כִּי הֵיכִי דְּתִתְבָּרַךְ דְּבֵיתְהוּ.",
+      "transcriptionLine": 155,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 5:3 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ז ה",
+        "ה ה"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 5:3:10",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.038,
+          "heSnippet": "אָמַר רִבִּי יְהוֹשֻׁעַ דְּרוֹמָיָא שְׁלשָׁה דְּבָרִים רוּבָּן וּמִיעוּטָן רַע וּבֵינוֹנִתָן יָפֶה הַשְּׂאוֹר וְהַמֶּלַח וְהַסֵּרוּב. בַּתְּחִילָּה מְסָרֵב שְׁנִיָיה מְעַמְעֵם. וּבַשְּׁלִישִׁית רָץ וּבָא. רִבִּי חוּנָא הֲוָה …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 5:3:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 0,
+          "wordCosine": 0,
+          "heSnippet": "משנה: הָאוֹמֵר עַל קַן צִפּוֹר יַגִּיעוּ רַחֲמֶיךָ וְעַל טוֹב יִזָּכֵר שִׁמְךָ מוֹדִים מוֹדִים מְשַׁתְּקִין אוֹתוֹ. הָעוֹבֵר לִפְנֵי הַתֵּיבָה וְטָעָה יַעֲבוֹר אַחֵר תַּחְתָּיו וְלֹא יְהֵא …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-51b-mid-01",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 51b:1-25",
+      "bavliWindow": "Berakhot 51b:1-26 (lines ±1, no anchor position)",
+      "sourceAnchor": "פרק ח בורא מאורי",
+      "rawCitation": "ב\"ר פי\"א",
+      "targetRef": "Bereshit Rabbah 11",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "אֲנַן נַעֲבֵד לְחוּמְרָא. וּמַגְבִּיהוֹ מִן הַקַּרְקַע טֶפַח. אָמַר רַב אַחָא בְּרַבִּי חֲנִינָא: מַאי קְרָאָה — ״כּוֹס יְשׁוּעוֹת אֶשָּׂא וּבְשֵׁם ה׳ אֶקְרָא״. וְנוֹתֵן עֵינָיו בּוֹ …",
+      "flags": [
+        "anchor-is-chapter-heading"
+      ],
+      "transcriptionLine": 159,
+      "textSource": "snapshot",
+      "fetchedRef": "Bereshit Rabbah 11",
+      "cues": [
+        "א וי"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 11:3-4",
+          "phraseOverlap": 0.016,
+          "phraseOverlapRaw": 0.014,
+          "sharedWords": 23,
+          "wordCosine": 0.095,
+          "heSnippet": "בֵּרְכוֹ בִּיצִיאָה, רַבִּי לֵוִי בְּשֵׁם רַבִּי יוֹסֵי בְּרַבִּי חֲנִינָא אָמַר, כָּל יוֹם שֶׁיֵּשׁ בּוֹ חֶסְרוֹן, כְּתִיב בּוֹ בְּרָכָה וְאֵינוֹ חָסֵר כְּלוּם. בַּחֲמִישִׁי נִבְרְאוּ עוֹפוֹת …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 11:1-2",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0.004,
+          "sharedWords": 26,
+          "wordCosine": 0.102,
+          "heSnippet": "וַיְבָרֶךְ אֱלֹהִים אֶת יוֹם הַשְּׁבִיעִי וַיְקַדֵּשׁ אֹתוֹ, כְּתִיב (משלי י, כב): בִּרְכַּת ה' הִיא תַעֲשִׁיר וְלֹא יוֹסִיף עֶצֶב עִמָּהּ. בִּרְכַּת ה' הִיא תַעֲשִׁיר, זוֹ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-51b-mid-02",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 51b:17",
+      "bavliWindow": "Berakhot 51b:17-18 (40 words from the anchor)",
+      "sourceAnchor": "ולא על כו' של ע\"ז",
+      "rawCitation": "עב\"ר פ\"ג",
+      "targetRef": "Bereshit Rabbah 3",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "… עַל הַבְּשָׂמִים שֶׁל עֲבוֹדָה זָרָה. וְאֵין מְבָרְכִין עַל הַנֵּר עַד שֶׁיֵּאוֹתוּ לְאוֹרוֹ. מִי שֶׁאָכַל, וְשָׁכַח וְלֹא בֵּירַךְ. בֵּית שַׁמַּאי אוֹמְרִים: יַחְזוֹר לִמְקוֹמוֹ וִיבָרֵךְ. וּבֵית …",
+      "transcriptionLine": 161,
+      "textSource": "cache",
+      "fetchedRef": "Bereshit Rabbah 3",
+      "cues": [
+        "ר פ"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.15 + 5 words",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 3:6",
+          "phraseOverlap": 0.15,
+          "phraseOverlapRaw": 0.15,
+          "sharedWords": 7,
+          "wordCosine": 0.102,
+          "heSnippet": "… דְּרַבִּי אַבָּהוּ דָּרַשׁ בְּקֵיסָרִין, מִנַּיִן שֶׁאֵין מְבָרְכִין עַל הַנֵּר עַד שֶׁיֵּאוֹתוּ לְאוֹרוֹ, מִן הָכָא, וַיַּרְא, וַיַּבְדֵּל. רַבִּי יְהוּדָה בְּרַבִּי סִימוֹן אָמַר הִבְדִּילוֹ לוֹ. רַבָּנָן …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 3:4",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 4,
+          "wordCosine": 0.079,
+          "heSnippet": "רַבִּי שִׁמְעוֹן בֶּן יְהוֹצָדָק שָׁאַל לְרַבִּי שְׁמוּאֵל בַּר נַחְמָן, אָמַר לוֹ מִפְּנֵי שֶׁשָּׁמַעְתִּי עָלֶיךָ שֶׁאַתָּה בַּעַל אַגָּדָה, מֵהֵיכָן נִבְרֵאת הָאוֹרָה, אָמַר לוֹ מְלַמֵּד שֶׁנִּתְעַטֵּף …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-51b-mid-03",
+      "targetCategory": "midrash",
+      "bavliRef": "Berakhot 51b:20",
+      "bavliWindow": "Berakhot 51b:20-21 (40 words from the anchor)",
+      "sourceAnchor": "ואין עונין",
+      "rawCitation": "ב\"ר פס\"ו",
+      "targetRef": "Bereshit Rabbah 66",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "וְעוֹנִין ״אָמֵן״ אַחַר יִשְׂרָאֵל הַמְבָרֵךְ, וְאֵין עוֹנִין ״אָמֵן״ אַחַר כּוּתִי הַמְבָרֵךְ, עַד שֶׁיִּשְׁמַע כׇּל הַבְּרָכָה כּוּלָּהּ. גְּמָ׳ תָּנוּ רַבָּנַן: דְּבָרִים שֶׁבֵּין בֵּית שַׁמַּאי וּבֵית …",
+      "transcriptionLine": 163,
+      "textSource": "snapshot",
+      "fetchedRef": "Bereshit Rabbah 66",
+      "cues": [
+        "ח ה",
+        "ג ה",
+        "א ה",
+        "מ פ",
+        "ח כאן תמיה על הפ",
+        "ו. ובממ",
+        "ת הא במחלל כוס איסור נכון והעיקר היא להגי",
+        "וכן הגיה הפ"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Bereshit Rabbah 66:5-6",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 8,
+          "wordCosine": 0.149,
+          "heSnippet": "וַיְהִי כַּאֲשֶׁר כִּלָּה יִצְחָק לְבָרֵךְ אֶת יַעֲקֹב (בראשית כז, ל), אָמַר רַבִּי אַיְּבוּ פּוּלְיוֹנוֹ שֶׁל אָבִינוּ יִצְחָק מְפֻלָּשׁ הָיָה, זֶה בָּא מִכָּאן וְזֶה בָּא …"
+        },
+        {
+          "sefariaRef": "Bereshit Rabbah 66:3-4",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 3,
+          "wordCosine": 0.043,
+          "heSnippet": "וְיִתֶּן לְךָ, יִתֵּן וְיַחֲזֹר וְיִתֶּן לְךָ. יִתֶּן לְךָ בְּרָכוֹת, וְיִתֶּן לְךָ כְּבִישָׁן. יִתֶּן לְךָ שֶׁלְּךָ, וְיִתֶּן לְךָ שֶׁל אָבִיךָ. יִתֶּן לְךָ שֶׁלְּךָ, וְיִתֶּן לְךָ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-52a-yt-04",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 52a:4",
+      "bavliWindow": "Berakhot 52a:4 (40 words from the anchor)",
+      "sourceAnchor": "א\"ר יהודה",
+      "rawCitation": "ובפ\"ג ה\"ג",
+      "targetRef": "Jerusalem Talmud Berakhot 3:3",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "הַאי סְבָרָא בֵּית שַׁמַּאי, דְּתַנְיָא אָמַר רַבִּי יְהוּדָה: לֹא נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל עַל הַמָּזוֹן שֶׁבִּתְחִלָּה וְעַל הַבְדָּלָה שֶׁהִיא בַּסּוֹף, עַל מָה נֶחְלְקוּ …",
+      "flags": [
+        "work-inferred"
+      ],
+      "transcriptionLine": 170,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 3:3 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ח ה",
+        "ה בחילוף דב",
+        "ה והגר",
+        "מ קיימתי גי",
+        "ג ה",
+        "ש לדעת ר",
+        "כ פליגי ב",
+        "ה ומ",
+        "כ ב"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 3:3:7",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.081,
+          "heSnippet": "וּבִרְכַּת הַמָּזוֹן דִּכְתִיב וְאָכַלְתָּ וְשָׂבָעְתָּ וּבֵרַכְתָּ אֶת יי אֱלֹהֶיךָ."
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 3:3:5",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.071,
+          "heSnippet": "וְחַיָיבִין בִתְפִילָּה כְּדֵי שֶׁיְּהֵא כָּל אֶחָד וְאֶחָד מְבַקֵּשׁ רַחֲמִים עַל עַצְמוֹ."
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-52a-yt-05",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 52a:8",
+      "bavliWindow": "Berakhot 52a:8-9 (40 words from the anchor)",
+      "sourceAnchor": "בא להם יין",
+      "rawCitation": "ירושלמי פ\"ז ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 7:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "הַמָּזוֹן טְעוּנָה כּוֹס? וְהָא תְּנַן: בָּא לָהֶם יַיִן לְאַחַר הַמָּזוֹן, אִם אֵין שָׁם אֶלָּא אוֹתוֹ כּוֹס, בֵּית שַׁמַּאי אוֹמְרִים: מְבָרֵךְ עַל הַיַּיִן וְאַחַר כָּךְ …",
+      "transcriptionLine": 171,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ז ה",
+        "ה ושם מוכח דלר",
+        "ה קודם קידוש ול"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:6-7",
+          "phraseOverlap": 0.05,
+          "phraseOverlapRaw": 0.05,
+          "sharedWords": 8,
+          "wordCosine": 0.13,
+          "heSnippet": "כָּתוּב בַּתּוֹרָה בְּרָכָה לְפָנֶיהָ וְאֵין כָּתוּב בַּתּוֹרָה בְּרָכָה לְאַחֲרֶיהָ. מַה כָּתוּב בָּהּ לְפָנֶיהָ כִּי שֵׁם יי אֶקְרָא הָבוּ גּוֹדֶל לֶאלֹהֵינוּ. כְּתִיב בְּמָזוֹן בְּרָכָה לְאַחֲרֶיהָ …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:3",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 4,
+          "wordCosine": 0.115,
+          "heSnippet": "רִבִּי אַבָּא בְּשֵׁם רַב חוּנָא רִבִּי זְעִירָא בְּשֵׁם אַבָּא בַּר יִרְמְיָה שְׁלֹשָׁה חוֹבָה שְׁנַיִם רְשׁוּת. אָמְרָהּ רִבִּי זְעִירָא קוֹמֵי רִבִּי יָסָא. אָמַר לֵיהּ אֲנִי …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-52a-yt-09",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 52a:14",
+      "bavliWindow": "Berakhot 52a:14-15 (27 words from the anchor)",
+      "sourceAnchor": "שאם אתה אומר מוזגין",
+      "rawCitation": "ירושלמי פ\"ח ה\"ג",
+      "targetRef": "Jerusalem Talmud Berakhot 8:3",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "… מוֹזְגִין אֶת הַכּוֹס תְּחִלָּה, גְּזֵרָה שֶׁמָּא יִטָּמְאוּ מַשְׁקִין שֶׁאֲחוֹרֵי הַכּוֹס מֵחֲמַת יָדָיו, וְיַחְזְרוּ וִיטַמְּאוּ אֶת הַכּוֹס. וְלִיטַּמּוּ יָדַיִם לְכוֹס!",
+      "transcriptionLine": 174,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:3 (app data, pinned Guggenheimer edition)",
+      "chapterBest": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 8:2:1-2",
+        "phraseOverlap": 0.5,
+        "phraseOverlapRaw": 0.481,
+        "sharedWords": 9,
+        "wordCosine": 0.431,
+        "heSnippet": "משנה: בֵּית שַׁמַּאי אוֹמְרִים נוֹטְלִין לְיָדַיִם וְאַחַר כַּךְ מוֹזְגִּין אֶת הַכּוֹס. וּבֵית הִלֵּל אוֹמְרִים מוֹזְגִּין הַכּוֹס תְּחִילָּה וְאַחַר כַּךְ נוֹטְלִין לְיָדַיִם. הלכה: מַה טַעֲמוֹן …",
+        "halakha": "8:2"
+      },
+      "cues": [
+        "ח ה",
+        "ש וב",
+        "מ ור",
+        "ה ע"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:3:2",
+          "phraseOverlap": 0.208,
+          "phraseOverlapRaw": 0.208,
+          "sharedWords": 5,
+          "wordCosine": 0.25,
+          "heSnippet": "… טוּמְאָה. מַה טַעַמוֹן דְּבֵית שַׁמַּאי שֶׁלֹּא יִטָּמֵאוּ מַשְׁקִין שֶׁבְּמַפָּה מִן הַכֶּסֶת וְיַחְזְרוּ וִיטַמְּאוּ אֶת יָדָיו."
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:3:3",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.123,
+          "heSnippet": "וּמַה טַעַמוֹן דְּבֵית הִלֵּל לְעוֹלָם סָפֵק מַשְׁקִין לְיָדַיִם טָהוֹר. דָּבָר אַחֵר אֵין יְָדַיִם לְחוּלִּין."
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-52b-yt-03",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 52b:18",
+      "bavliWindow": "Berakhot 52b:18-19 (40 words from the anchor)",
+      "sourceAnchor": "נמצא אתה מפסיד",
+      "rawCitation": "בירושלמי פ\"ח ה\"ד ועי' פ\"ז ה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 7:1",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "אַתָּה אוֹמֵר נוֹטְלִין לַיָּדַיִם תְּחִלָּה, נִמְצָא אַתָּה מַפְסִיד אֶת הָאוֹכָלִין. אֲבָל נְטִילַת יָדַיִם לְבֵית שַׁמַּאי תְּחִלָּה לָא סְבִירָא לְהוּ. מַאי טַעְמָא? מִשּׁוּם פֵּירוּרִין. וּבֵית …",
+      "transcriptionLine": 178,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 7:1 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ה ג",
+        "ח ה",
+        "א שם איתא ל",
+        "ל דהתם כיון שנעשה בדרך האכלה לא מותר משא",
+        "י שם לחכמים אין נוטלין מ",
+        "ח לאיבוד אוכלין הוא לרי"
+      ],
+      "confidence": "low",
+      "confidenceBasis": "below thresholds",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:1",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 2,
+          "wordCosine": 0.066,
+          "heSnippet": "משנה: שְׁלֹשָׁה שֶׁאָכְלוּ כְּאַחַת חַיָיבִין לְזַמֵּן. אָכַל דְּמַאי וּמַעֲשֵׂר רִאשׁוֹן שֶׁנִּיטְּלָה תְרוּמָתוֹ וּמַעֲשֵׂר שֵׁנִי וְהֶקְדֵּשׁ שֶׁנִּיפְדּוּ וְהַשַּׁמָּשׁ שֶׁאָכַל כְּזַיִת וְהַכּוּתִי מְזַמְּנִין עֲלֵיהֶן. אֲבָל אִם …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 7:1:2",
+          "phraseOverlap": 0,
+          "phraseOverlapRaw": 0,
+          "sharedWords": 1,
+          "wordCosine": 0.035,
+          "heSnippet": "הלכה: הָכָא אִיתְמַר אֵין רְשָׁאִין לְחַלֵּק. וָכָה אִיתְמַר חַיַָיבִין לְזַמֵּן. שְׁמוּאֵל אָמַר כַּאן בִּתְחִילָּה כַּאן בְּסוֹף. אֵי זֶהוּ בִּתְחִילָּה וְאֵי זֶהוּ בְּסוֹף. תְּרֵין אֲמוֹרָיִן …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-52b-yt-04",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 52b:1-34",
+      "bavliWindow": "Berakhot 52b:1-35 (lines ±1, no anchor position)",
+      "sourceAnchor": "ר' יהודה אומר",
+      "rawCitation": "ירושלמי פ\"ח ה\"ה",
+      "targetRef": "Jerusalem Talmud Berakhot 8:5",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "… אִיפְּכָא, וּבְהָא נָמֵי הֲלָכָה כְּבֵית הִלֵּל. בֵּית שַׁמַּאי אוֹמְרִים: נֵר וּמָזוֹן וְכוּ׳. רַב הוּנָא בַּר יְהוּדָה אִיקְּלַע לְבֵי רָבָא. חַזְיֵיהּ לְרָבָא דְּבָרֵיךְ אַבְּשָׂמִים בְּרֵישָׁא. …",
+      "transcriptionLine": 179,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:5 (app data, pinned Guggenheimer edition)",
+      "chapterBest": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 8:3:1",
+        "phraseOverlap": 0.933,
+        "phraseOverlapRaw": 0.933,
+        "sharedWords": 11,
+        "wordCosine": 0.193,
+        "heSnippet": "משנה: בֵּית שַׁמַּאי אוֹמְרִים מְקַנֵּחַ יָדָיו בְּמַפָּה וּמֵנִיחָהּ עַל הַשּׁוּלְחָן. וּבֵית הִלֵּל אוֹמְרִים עַל הַכֶּסֶת.",
+        "halakha": "8:3"
+      },
+      "cues": [
+        "ח ה",
+        "א בחילוף דב",
+        "ה ועמש"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:2",
+          "phraseOverlap": 0.688,
+          "phraseOverlapRaw": 0.537,
+          "sharedWords": 23,
+          "wordCosine": 0.255,
+          "heSnippet": "הלכה: בֵּית שַׁמַּאי אוֹמְרִים כו׳. תַּנִּי אָמַר רִבִּי יְהוּדָה לֹא נֶחְלְקוּ בֵית שַׁמַּאי וּבֵית הִלֵּל עַל הַמָּזוֹן שֶהִיא בַתְּחִילָּה וְעַל הַבְדָּלָה שֶׁהִיא בַסּוֹף. וְעַל …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:1",
+          "phraseOverlap": 0.593,
+          "phraseOverlapRaw": 0.593,
+          "sharedWords": 13,
+          "wordCosine": 0.197,
+          "heSnippet": "משנה: בֵּית שַׁמַּאי אוֹמְרִים נֵר וּמָזוֹן בְּשָׂמִים וְהַבְדָּלָה. וּבֵית הִלֵּל אוֹמְרִים נֵר וּבְשָׂמִים וּמָזוֹן וְהַבְדָּלָה. בֵּית שַׁמַּאי אוֹמְרִים שֶׁבָּרָא מְאוֹר הָאֵשׁ. וּבֵית הִלֵּל אוֹמְרִים …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-52b-yt-05",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 52b:1-34",
+      "bavliWindow": "Berakhot 52b:1-35 (lines ±1, no anchor position)",
+      "sourceAnchor": "ר' יהודה אומר",
+      "rawCitation": "ירושלמי פ\"ח ה\"ה וה\"א",
+      "targetRef": "Jerusalem Talmud Berakhot 8:1",
+      "status": "pending",
+      "anchorSource": "whole-amud",
+      "bavliSnippet": "… — נִטְמָא כּוּלּוֹ. בְּמַאי קָא מִיפַּלְגִי? בֵּית שַׁמַּאי סָבְרִי אָסוּר לְהִשְׁתַּמֵּשׁ בִּכְלִי שֶׁנִּטְמְאוּ אֲחוֹרָיו בְּמַשְׁקִין, גְּזֵרָה מִשּׁוּם נִיצוֹצוֹת. וְלֵיכָּא לְמִגְזַר שֶׁמָּא יִטָּמְאוּ הַמַּשְׁקִין שֶׁבַּיָּדַיִם …",
+      "flags": [
+        "halakha-continues-chapter"
+      ],
+      "transcriptionLine": 179,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:1 (app data, pinned Guggenheimer edition)",
+      "chapterBest": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 8:3:1",
+        "phraseOverlap": 0.933,
+        "phraseOverlapRaw": 0.933,
+        "sharedWords": 11,
+        "wordCosine": 0.193,
+        "heSnippet": "משנה: בֵּית שַׁמַּאי אוֹמְרִים מְקַנֵּחַ יָדָיו בְּמַפָּה וּמֵנִיחָהּ עַל הַשּׁוּלְחָן. וּבֵית הִלֵּל אוֹמְרִים עַל הַכֶּסֶת.",
+        "halakha": "8:3"
+      },
+      "cues": [
+        "ח ה",
+        "א בחילוף דב",
+        "ה ועמש"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:1:1",
+          "phraseOverlap": 0.452,
+          "phraseOverlapRaw": 0.452,
+          "sharedWords": 8,
+          "wordCosine": 0.125,
+          "heSnippet": "משנה: אֵילוּ דְּבָרִים שֶׁבֵּין בֵּית שַׁמַּאי וּבֵית הִלֵּל בִּסְעוּדָה. בֵּית שַׁמַּאי אוֹמְרִים מְבָרֵךְ עַל הַיּוֹם וְאַחַר כַּךְ מְבָרֵךְ עַל הַיַּיִן. וּבֵית הִלֵּל אוֹמְרִים מְבָרֵךְ …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:1:7",
+          "phraseOverlap": 0.289,
+          "phraseOverlapRaw": 0.277,
+          "sharedWords": 32,
+          "wordCosine": 0.25,
+          "heSnippet": "וְקַשְׁיָא עַל דִּבְרֵי בֵית הִלֵּל בְּמוֹצָאֵי שַׁבָּת הֵיךְ עֲבִידָה. הָיָה יוֹשֵׁב וְאוֹכֵל בְּשַׁבָּת וְחָשְׁכָה מוֹצָאֵי שַׁבָּת וְאֵין שָׁם אֶלָּא אוֹתוֹ הַכּוֹס אַתְּ אָמַר מֵנִיחוֹ …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-52b-yt-06",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 52b:29",
+      "bavliWindow": "Berakhot 52b:29 (40 words from the anchor)",
+      "sourceAnchor": "בברא ובורא",
+      "rawCitation": "בירושלמי פ\"ח ה\"ה",
+      "targetRef": "Jerusalem Talmud Berakhot 8:5",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "וְנוֹטֵיהֶם״. אֶלָּא אָמַר רַב יוֹסֵף: בְּ״בָרָא״ וּ״בוֹרֵא״ כּוּלֵּי עָלְמָא לָא פְּלִיגִי דְּבָרָא מַשְׁמַע, כִּי פְּלִיגִי בִּ״מְאוֹר״ וּ״מְאוֹרֵי״. דְּבֵית שַׁמַּאי סָבְרִי חֲדָא נְהוֹרָא אִיכָּא בְּנוּרָא, …",
+      "transcriptionLine": 180,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:5 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ע ל",
+        "ח ה"
+      ],
+      "confidence": "medium",
+      "confidenceBasis": "shared words only",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:1",
+          "phraseOverlap": 0.074,
+          "phraseOverlapRaw": 0.074,
+          "sharedWords": 4,
+          "wordCosine": 0.183,
+          "heSnippet": "משנה: בֵּית שַׁמַּאי אוֹמְרִים נֵר וּמָזוֹן בְּשָׂמִים וְהַבְדָּלָה. וּבֵית הִלֵּל אוֹמְרִים נֵר וּבְשָׂמִים וּמָזוֹן וְהַבְדָּלָה. בֵּית שַׁמַּאי אוֹמְרִים שֶׁבָּרָא מְאוֹר הָאֵשׁ. וּבֵית הִלֵּל אוֹמְרִים …"
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:5:5",
+          "phraseOverlap": 0.08,
+          "phraseOverlapRaw": 0.08,
+          "sharedWords": 3,
+          "wordCosine": 0.137,
+          "heSnippet": "עַל דַּעְתְּהוֹן דְּבֵית שַׁמַּאי אֲשֶׁר בָּרָא פְּרִי הַגֶּפֶן. עַל דַּעְתְּיהוֹן דְּבֵית הִלֵּל בּוֹרֵא פְּרִי הַגֶּפֶן. יַיִן מִתְחַדֵּשׁ בְּכָל שָׁנָה וְשָׁנָה. הָאֵשׁ אֵינוֹ מִתְחַדֵּשׁ בְּכָל …"
+        }
+      ]
+    },
+    {
+      "id": "ye-ber-52b-yt-07",
+      "targetCategory": "direct-talmud",
+      "bavliRef": "Berakhot 52b:33",
+      "bavliWindow": "Berakhot 52b:33-34 (39 words from the anchor)",
+      "sourceAnchor": "מה טעם קאמר",
+      "rawCitation": "בירושלמי פ\"ח ה\"ו",
+      "targetRef": "Jerusalem Talmud Berakhot 8:6",
+      "status": "pending",
+      "anchorSource": "audit",
+      "bavliSnippet": "… ״מַה טַּעַם״ קָאָמַר: מַה טַּעַם אֵין מְבָרְכִין עַל הַנֵּר וְלֹא עַל הַבְּשָׂמִים שֶׁל גּוֹיִם מִפְּנֵי שֶׁסְּתָם מְסִבַּת גּוֹיִם לַעֲבוֹדָה זָרָה. תָּנוּ רַבָּנַן: אוּר שֶׁשָּׁבַת …",
+      "transcriptionLine": 181,
+      "textSource": "local",
+      "fetchedRef": "Jerusalem Talmud Berakhot 8:6 (app data, pinned Guggenheimer edition)",
+      "cues": [
+        "ח ה",
+        "ל דל",
+        "ג רק בבשמים קאמר וכן הוא משום דלא שבת ואם לא היה נר בשמים של ע",
+        "ג של ישראל. ועפנ"
+      ],
+      "confidence": "high",
+      "confidenceBasis": "phrase ≥ 0.20",
+      "resolutionStatus": "candidates",
+      "candidates": [
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:6:2",
+          "phraseOverlap": 0.333,
+          "phraseOverlapRaw": 0.278,
+          "sharedWords": 2,
+          "wordCosine": 0.116,
+          "heSnippet": "… תַּנָּא רִבִּי יַעֲקֹב קוֹמֵי רִבִּי יִרְמְיָה מְבָרְכִין עַל הַבְּשָׂמִים שֶׁל גּוֹיִם. מַהוּ פְלִיג. קַיּוֹמוּנָהּ [בִּמְעַשֵּׁין] לִפְנֵי חֲנוּתוֹ."
+        },
+        {
+          "sefariaRef": "Jerusalem Talmud Berakhot 8:6:1",
+          "phraseOverlap": 0.241,
+          "phraseOverlapRaw": 0.241,
+          "sharedWords": 5,
+          "wordCosine": 0.279,
+          "heSnippet": "משנה: אֵין מְבָרְכִין עַל הַנֵּר וְעַל הַבְּשָׂמִים שֶׁל גּוֹיִם וְעַל הַנֵּר וְעַל הַבְּשָׂמִים שֶׁל מֵתִים וְעַל הַנֵּר וְעַל הַבְּשָׂמִים שֶׁלִּפְנֵי עֲבוֹדָה זָרָה. וְאֵין מְבָרְכִין …"
+        }
+      ]
+    }
+  ]
+}
