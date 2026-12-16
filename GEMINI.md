@@ -17,7 +17,7 @@ Never silently change scope or violate a logged decision. If a spec or constrain
 ## 2. Four Hard Invariants (Never Violate)
 
 1. **Provenance, not categories (D-026):** Keep exactly four parallel categories (`shared-mishnah`, `direct-talmud`, `tosefta`, `midrash`) and four top-bar filter pills (`D-024`/`D-025` breakpoints). Curated sources (`mesorat-hashas`, `yefeh-einayim`) live under `provenance`. Never add a 5th category or filter pill.
-2. **Precomputed parallels only (D-005, D-028):** Never fetch parallel links from Sefaria at runtime. Curated tractates (`Berakhot`) read prebuilt texts and precomputed parallel indexes from `public/data/`; live-fetched tractates read texts via `src/lib/sefariaLiveClient.ts` behind `HybridTextRepository` and return `[]` from `getParallelsForSection()` with zero network requests and an honest status pill in `SectionNotes`.
+2. **Precomputed parallels only (D-005, D-028, D-029):** Never fetch parallel links from Sefaria at runtime. Curated tractates (`Berakhot`) read prebuilt texts and precomputed parallel indexes from `public/data/`; live-fetched tractates read texts via `src/lib/sefariaLiveClient.ts` behind `HybridTextRepository`, read only precomputed reverse back-links (`parallels/live-<tractate>-bavli-<amud>.json`, 73 pairs for the 7 live catalog tractates, D-029) or return `[]` with zero Sefaria link requests, and display an honest status pill in `SectionNotes`. The other 83 cross-tractate Bavli links outside the 8-tractate picker remain one-way (`reverseId: null`).
 3. **Golden-set & boundary integrity (D-017, `tests/uiBoundary.test.ts`):**
    - Never weaken or delete `tests/goldenSet.test.ts` or `tests/goldenSet.json`; fix the pipeline or matching logic instead.
    - React components in `src/components/` may NEVER call `fetch`, reference `sefaria.org/api` or `/data/`, or import `staticJsonRepository`, `hybridTextRepository`, or `sefariaLiveClient`.
@@ -37,4 +37,4 @@ Before committing or pushing to `main` (Vercel auto-deploys on push):
 2. `npm run typecheck` — 0 TypeScript errors.
 3. `npm test` — 100% passing Vitest suite (never skip or weaken failing tests).
 4. `npm run build` — clean production Vite bundle.
-5. Stage explicit paths (`git add src scripts tests package.json *.md`, etc.) rather than `git add .` so stray local files (such as untracked scan PDFs) are never accidentally committed.
+5. Stage explicit paths (`git add src scripts tests package.json *.md`, plus `public/data` when data files intentionally change) rather than `git add .` so stray local files (such as untracked scan PDFs) are never accidentally committed. Push `main` to both `origin` (`natefein/beinhatalmudim`) and `rabbinate` (`rabbinate/beinhatalmudim`, which Vercel deploys).

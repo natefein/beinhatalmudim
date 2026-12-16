@@ -11,7 +11,7 @@ import { createContext, useContext } from 'react';
 import { hebrewNumeral } from '../core/hebrewNumerals';
 import type { ParallelCategory, ParallelEntry, Provenance, Talmud } from '../core/types';
 import { targetTalmud } from './categories';
-import type { TractateId } from './tractates';
+import { type TractateId, tractateIdForBookTitle } from './tractates';
 
 export type UiLang = 'en' | 'he';
 export type CuratedProvenance = Exclude<Provenance, 'sefaria'>;
@@ -408,7 +408,7 @@ export function spanLinesLabel(entry: ParallelEntry | undefined, fallback: strin
   const s = entry?.sourceRef;
   if (lang === 'en' || !s || (s.corpus !== 'bavli' && s.corpus !== 'yerushalmi')) return fallback;
   const span = s.startSegment ? ([s.startSegment, s.endSegment ?? s.startSegment] as const) : null;
-  return talmudRefLabel(s.corpus, s.sectionId, span, lang);
+  return talmudRefLabel(s.corpus, s.sectionId, span, lang, tractateIdForBookTitle(s.book) ?? 'berakhot');
 }
 
 /** Citation of a parallel's target. Hebrew uses Talmud formatting or Sefaria's heRef (D-022). */
@@ -417,7 +417,7 @@ export function citationLabel(entry: ParallelEntry, lang: UiLang): string {
   if (t.corpus === 'bavli' || t.corpus === 'yerushalmi') {
     if (lang === 'en') return t.corpus === 'yerushalmi' ? t.canonicalRef.replace('Jerusalem Talmud', 'Yerushalmi') : t.canonicalRef;
     const span = t.startSegment ? ([t.startSegment, t.endSegment ?? t.startSegment] as const) : null;
-    return talmudRefLabel(t.corpus, t.sectionId, span, 'he');
+    return talmudRefLabel(t.corpus, t.sectionId, span, 'he', tractateIdForBookTitle(t.book) ?? 'berakhot');
   }
   return lang === 'he' && t.heRef ? t.heRef : t.canonicalRef;
 }

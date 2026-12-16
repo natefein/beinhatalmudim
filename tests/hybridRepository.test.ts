@@ -37,7 +37,7 @@ describe('HybridTextRepository (D-028)', () => {
     expect(fetchFn).not.toHaveBeenCalled();
   });
 
-  it('routes Shabbat strictly to SefariaLiveClient and returns [] parallels with 0 network calls (D-005)', async () => {
+  it('routes Shabbat text to SefariaLiveClient and serves precomputed reverse back-links with 0 Sefaria link calls (D-005, D-029)', async () => {
     const fetchFn = vi.fn(async () =>
       jsonResponse({
         ref: 'Shabbat 2a',
@@ -54,11 +54,22 @@ describe('HybridTextRepository (D-028)', () => {
     const hybrid = new HybridTextRepository(staticRepo, liveClient);
     const service = new ParallelService(hybrid);
 
-    // Parallels for live tractates return [] with zero network or static calls
+    // Live amud without Berakhot back-links returns [] with 0 Sefaria API calls
     expect(await hybrid.getParallelsForSection('bavli', '2a', 'shabbat')).toEqual([]);
     expect(await service.getMarginSpans('bavli', '2a', 'shabbat')).toEqual([]);
     expect(fetchFn).toHaveBeenCalledTimes(0);
-    expect(staticLoader).toHaveBeenCalledTimes(0);
+
+    // Live amud WITH precomputed Berakhot back-link loads from static parallels/live-*.json with 0 Sefaria API calls
+    const revList = await hybrid.getParallelsForSection('bavli', '150a', 'shabbat');
+    expect(revList.map((e) => e.id)).toContain('p-shabbat-150a.8_9--b-25b.11');
+    const rev = revList.find((e) => e.id === 'p-shabbat-150a.8_9--b-25b.11')!;
+    const resolvedBerakhot = await service.resolve(rev);
+    expect(resolvedBerakhot.passage?.kind).toBe('talmud');
+    expect(resolvedBerakhot.passage?.kind === 'talmud' && resolvedBerakhot.passage.displayTitle).toBe('Berakhot 25b');
+    const fwd = await service.getReverse(rev);
+    expect(fwd?.id).toBe('p-b-25b.11--shabbat-150a.8_9');
+    expect((await service.getReverse(fwd!))?.id).toBe(rev.id);
+    expect(fetchFn).toHaveBeenCalledTimes(0);
 
     // Section list is synchronous metadata from tractates.ts
     const bavliSections = await hybrid.getSectionsForTractate('bavli', 'shabbat');
@@ -76,6 +87,5 @@ describe('HybridTextRepository (D-028)', () => {
     expect(sec!.isLive).toBe(true);
     expect(sec!.displayTitle).toBe('Shabbat 2a');
     expect(fetchFn).toHaveBeenCalledTimes(1);
-    expect(staticLoader).toHaveBeenCalledTimes(0);
   });
 });

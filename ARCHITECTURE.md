@@ -2,7 +2,7 @@
 
 Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
-System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client; D-026–D-028). Current status and the active queue live in `TASKS.md`.
+System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas; D-026–D-029). Current status and the active queue live in `TASKS.md`.
 
 ## 1. Tech Stack
 
@@ -69,7 +69,7 @@ yefeh-einayim/
 │       ├── manifest.json                # Section lists, edition metadata, licenses, export date
 │       ├── bavli/                       # One JSON file per amud (2a.json, 2b.json, ...)
 │       ├── yerushalmi/                  # One JSON file per halakha (1-1.json, 1-2.json, ...)
-│       ├── parallels/                   # One precomputed parallel index per section (bavli-2a.json, ...)
+│       ├── parallels/                   # Precomputed parallel indexes: bavli-2a.json, yerushalmi-1-1.json, and live-<tractate>-bavli-<amud>.json (D-029)
 │       └── snippets/                    # Pre-extracted Tosefta, Midrash & other-tractate Bavli passages + 1-line context
 ├── src/
 │   ├── lib/
@@ -151,7 +151,7 @@ Rather than running heavy link-discovery logic in the browser, all parallel sour
 
   - Phase 2 strategies emit into the four existing categories and tag each entry with `provenance` (how the link was found); Sefaria-graph entries omit it.
 
-  - MesoratHashasStrategy (`direct-talmud`, provenance `mesorat-hashas`): Bavli-to-Bavli parallel sugyot (Option 1 clusters from scripts/lib/mesoratClusters.ts). Within-Berakhot clusters become pivotable pairs; other tractates become `bavli-other` companion snippets (target lines whole + 1 line of context, William Davidson Hebrew/English from raw/mh-cache/).
+  - MesoratHashasStrategy (`direct-talmud`, provenance `mesorat-hashas`): Bavli-to-Bavli parallel sugyot (Option 1 clusters from scripts/lib/mesoratClusters.ts). Within-Berakhot clusters become pivotable pairs; other tractates become `bavli-other` companion snippets (target lines whole + 1 line of context, William Davidson Hebrew/English from raw/mh-cache/). For the 73 pairs targeting the 7 live non-Berakhot catalog tractates (`Shabbat`, `Eruvin`, `Pesachim`, `Yoma`, `Sukkah`, `Megillah`, `Taanit`), the build also emits precomputed reverse entries (`parallels/live-<tractate>-bavli-<amud>.json`, 63 sections) and sets `reverseId` on both directions so readers can pivot in-app (D-029); the remaining 83 cross-tractate links stay one-way (`reverseId: null`).
 
   - YefehEinayimStrategy (provenance `yefeh-einayim`): Reads human-approved raw/berakhot-*.approved.json batches, keeps sourceAnchor (dibbur hamatchil) and note, files Midrash targets under `midrash` as companion snippets and Yerushalmi targets under `direct-talmud` as pivotable pairs (reverse Yerushalmi -> Bavli links computed at build time).
 
@@ -313,8 +313,8 @@ Snippet files are named by `snippetFile()` in `src/core/paths.ts` (e.g. `snippet
 
 - **`StaticJsonRepository(loader)`** implements `TextRepository` for curated Berakhot JSON files in `public/data/`. `fetchLoader('/data')` in the browser; tests inject an in-memory build. Each file is requested at most once; failures are never cached; unknown section ids (not in the manifest) return `null` / `[]` without any request. An HTML response (a static host's SPA fallback page) also counts as missing (D-023).
 - **`SefariaLiveClient`** (`src/lib/sefariaLiveClient.ts`) fetches primary texts for non-curated tractates from Sefaria's public `/api/v3/texts/` endpoint (preferring Davidson/Guggenheimer, filtering `"Google Translate"`, tolerantly aligning `en: null`, cleaning via `src/lib/sanitizeSefariaText.ts`, and caching in IndexedDB `bein-hatalmudim-live` at `CACHE_SCHEMA_VERSION = 1` with 30-day TTL and silent in-memory fallback, D-028). Also provides `getBookShape()`.
-- **`HybridTextRepository(staticRepo, liveClient)`** routes curated tractates (`berakhot`) strictly to `StaticJsonRepository` and live tractates (`shabbat`, `eruvin`, `pesachim`, `yoma`, `sukkah`, `megillah`, `taanit`) to `SefariaLiveClient`, always returning `[]` from `getParallelsForSection` for live tractates with zero network calls (D-005, D-028).
-- **`ParallelService(repo, { hiddenProvenance? })`** (every method accepts optional `tractate = 'berakhot'` and skips entries whose provenance is hidden; none are by default since D-027):
+- **`HybridTextRepository(staticRepo, liveClient)`** routes curated tractates (`berakhot`) strictly to `StaticJsonRepository` and live tractates (`shabbat`, `eruvin`, `pesachim`, `yoma`, `sukkah`, `megillah`, `taanit`) to `SefariaLiveClient` for texts while delegating `getParallelsForSection` to `StaticJsonRepository` (`liveParallelsFile`, returning precomputed reverse back-links to Berakhot or `[]` when none exist, with zero Sefaria API calls; D-005, D-028, D-029).
+- **`ParallelService(repo, { hiddenProvenance? })`** (every method accepts optional `tractate = 'berakhot'`, maps `targetRef.book` via `tractateIdForBookTitle()` in `resolve()` and `getReverse()` including pivotable `bavli-other` entries, and skips entries whose provenance is hidden; none are by default since D-027):
   - `getMarginSpans(talmud, sectionId)` → `MarginSpan[]` (one per source range, reading order; `icons: { category, count }[]` in display order, `count` = distinct targets).
   - `getParallelsCovering(talmud, sectionId, start?, end?)` and `getGroupedParallels(...)` → `ParallelGroup[]` for the companion pane.
   - `resolve(entry)` → `ResolvedParallel` with a `TalmudPassage` (Berakhot target lines + `prevContext`/`nextContext`, `null` at section edges) or a `CompanionPassage` (snippet, including `bavli-other`).
@@ -335,8 +335,8 @@ The URL is the single source of truth for navigation and browser/mobile back ges
 
 - **Strict Layer Separation:** React components in `src/components/` may NEVER fetch raw Sefaria URLs, import `sefariaLiveClient` / `hybridTextRepository` / `staticJsonRepository`, or bypass `TextRepository` / `ParallelService` (enforced by `tests/uiBoundary.test.ts`). Only `DataProvider.tsx` wires `HybridTextRepository` (and `SefariaLiveClient` lives in `src/lib/`).
 
-- **Precomputed Parallels Only (D-005):** Never fetch parallel links from Sefaria at runtime. Precomputed parallel generation in `scripts/build-berakhot-data.ts` remains strictly Berakhot-scoped at build time (rejecting any Talmud-to-Talmud link unless **both ends** are in Berakhot, and only including Tosefta/Midrash links whose source end is in Bavli or Yerushalmi Berakhot, with zero commentaries or halakhic codes), while primary text reading supports live tractates via `HybridTextRepository` (which returns `[]` for parallels with zero network requests).
-  - **One build-time exception (D-026):** Mesoret HaShas Option 1 entries (provenance `mesorat-hashas`) may point from Bavli Berakhot to another Bavli tractate, but only as a `bavli-other` companion snippet. The source end is always Bavli Berakhot, and another tractate is never a reader page or a pivot target from a parallel card.
+- **Precomputed Parallels Only (D-005):** Never fetch parallel links from Sefaria at runtime. Precomputed parallel generation in `scripts/build-berakhot-data.ts` remains strictly Berakhot-anchored at build time (rejecting any Talmud-to-Talmud link unless **both ends** are in Berakhot, and only including Tosefta/Midrash links whose source end is in Bavli or Yerushalmi Berakhot, with zero commentaries or halakhic codes), while primary text reading supports live tractates via `HybridTextRepository`.
+  - **Cross-tractate Mesoret HaShas exception (D-026, D-029):** Mesoret HaShas Option 1 entries (provenance `mesorat-hashas`) may point from Bavli Berakhot to another Bavli tractate as a `bavli-other` companion snippet. For the 7 live catalog tractates (`shabbat`, `eruvin`, `pesachim`, `yoma`, `sukkah`, `megillah`, `taanit`), the build also writes precomputed reverse entries (`parallels/live-<tractate>-bavli-<amud>.json`) and wires `reverseId` both ways for in-app pivoting (D-029); the remaining 83 cross-tractate links stay one-way with `reverseId: null` and Sefaria links only.
 
 - **Provenance, Not Categories:** new curated sources are tagged with `provenance` inside the four existing categories (D-026). Never add a category or filter pill; the top-bar breakpoints (D-024, D-025) assume four.
 

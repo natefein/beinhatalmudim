@@ -8,9 +8,13 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { type BuildResult, buildData } from '../scripts/build-berakhot-data';
 import { OTHER_BAVLI_EDITIONS } from '../scripts/strategies/mesoratHashasStrategy';
 import { APPROVED_FILE, type ApprovedBatch } from '../scripts/strategies/yefehEinayimStrategy';
+import { isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
 import { HIDDEN_PROVENANCE, ParallelService } from '../src/core/parallelService';
+import { liveParallelsFile } from '../src/core/paths';
+import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
 import { StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
 import type { ExternalSnippet, ParallelEntry, Provenance } from '../src/core/types';
+import { MemoryLiveCache, SefariaLiveClient } from '../src/lib/sefariaLiveClient';
 import { inMemoryLoader } from './helpers/inMemoryData';
 
 const RAW = resolve(__dirname, '..', 'raw');
@@ -68,12 +72,37 @@ describe('Mesoret HaShas, Option 1 (D-026)', () => {
     }
   });
 
-  it('shows other tractates as whole William Davidson snippets with context and a Sefaria link', () => {
+  it('shows other tractates as whole William Davidson snippets with context and a Sefaria link, with bidirectional reverse entries for the 7 live catalog tractates (D-029)', () => {
     const cross = fromSource('mesorat-hashas').filter((e) => e.targetRef.corpus === 'bavli-other');
     expect(cross).toHaveLength(156);
+    const liveById = new Map(result.liveEntries.map((e) => [e.id, e]));
+    let liveBidirectional = 0;
+    let oneWayOther = 0;
+
     for (const e of cross) {
-      expect(e.reverseId).toBeNull();
       expect(e.targetRef.book).not.toBe('Berakhot');
+      const catalogTractate = tractateIdForBookTitle(e.targetRef.book);
+      if (catalogTractate && !isCuratedTractate(catalogTractate)) {
+        liveBidirectional++;
+        expect(e.reverseId, e.id).toBeTruthy();
+        const rev = liveById.get(e.reverseId!);
+        expect(rev, e.id).toBeDefined();
+        expect(rev!.sourceRef.corpus).toBe('bavli');
+        expect(rev!.sourceRef.book).toBe(e.targetRef.book);
+        expect(rev!.sourceRef.sectionId).toBe(e.targetRef.sectionId.split(' ').at(-1));
+        expect(rev!.targetRef.corpus).toBe('bavli');
+        expect(rev!.targetRef.book).toBe('Berakhot');
+        expect(rev!.targetRef.canonicalRef).toBe(e.sourceRef.canonicalRef);
+        expect(rev!.reverseId).toBe(e.id);
+        expect(rev!.snippetId).toBeNull();
+        expect(rev!.provenance).toBe('mesorat-hashas');
+        const liveFile = result.files.get(liveParallelsFile(catalogTractate, 'bavli', rev!.sourceRef.sectionId)) as ParallelEntry[] | undefined;
+        expect(liveFile?.some((x) => x.id === rev!.id), rev!.id).toBe(true);
+      } else {
+        oneWayOther++;
+        expect(e.reverseId, e.id).toBeNull();
+      }
+
       const s = snippets.get(e.snippetId!)!;
       expect(s, e.id).toBeDefined();
       expect(s.corpus).toBe('bavli-other');
@@ -89,6 +118,38 @@ describe('Mesoret HaShas, Option 1 (D-026)', () => {
       expect(s.editions.en).toEqual(OTHER_BAVLI_EDITIONS.en);
       expect(e.targetRef.heRef).toMatch(/^[א-ת]/);
     }
+
+    expect(liveBidirectional).toBe(73);
+    expect(oneWayOther).toBe(83);
+    expect(result.liveEntries).toHaveLength(73);
+    expect(result.counts['mesorat.liveReverseEntries']).toBe(73);
+    expect(result.counts['mesorat.liveReverseSections']).toBe(63);
+  });
+
+  it('resolves a bavli-other live-tractate entry and its reverse entry both ways through ParallelService + HybridTextRepository (D-029)', async () => {
+    const hybrid = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ cache: new MemoryLiveCache() }),
+    );
+    const service = new ParallelService(hybrid);
+    const fwd = await service.getEntry('bavli', '25b', 'p-b-25b.11--shabbat-150a.8_9', 'berakhot');
+    expect(fwd).not.toBeNull();
+    const resolvedFwd = await service.resolve(fwd!);
+    expect(resolvedFwd.passage?.kind).toBe('companion');
+
+    const rev = await service.getReverse(fwd!);
+    expect(rev).not.toBeNull();
+    expect(rev!.id).toBe('p-shabbat-150a.8_9--b-25b.11');
+    expect(rev!.sourceRef.book).toBe('Shabbat');
+    expect(rev!.sourceRef.sectionId).toBe('150a');
+
+    const resolvedRev = await service.resolve(rev!);
+    expect(resolvedRev.passage?.kind).toBe('talmud');
+    if (resolvedRev.passage?.kind === 'talmud') {
+      expect(resolvedRev.passage.displayTitle).toBe('Berakhot 25b');
+      expect(resolvedRev.passage.segments.map((s) => s.id)).toEqual(['Berakhot 25b:11']);
+    }
+    expect((await service.getReverse(rev!))?.id).toBe(fwd!.id);
   });
 
   it('has full English for every other-tractate snippet (fetched into raw/mh-cache/)', () => {

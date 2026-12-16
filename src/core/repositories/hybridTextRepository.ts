@@ -3,7 +3,7 @@
 //   - Live tractates (Shabbat, Eruvin, Pesachim, Yoma, Sukkah, Megillah, Ta'anit) serve texts from
 //     SefariaLiveClient with IndexedDB caching and return [] for parallels with zero network calls (D-005).
 
-import { type TractateId, getTractateSectionSummaries, isCuratedTractate } from '../../app/tractates';
+import { type TractateId, getTractateSectionSummaries, isAvailableTractate, isCuratedTractate } from '../../app/tractates';
 import type { SefariaLiveClient } from '../../lib/sefariaLiveClient';
 import type { DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
 import type { TextRepository } from './repository.interface';
@@ -28,9 +28,12 @@ export class HybridTextRepository implements TextRepository {
 
   getParallelsForSection(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot'): Promise<ParallelEntry[]> {
     if (isCuratedTractate(tractate)) {
+      return this.staticRepo.getParallelsForSection(talmud, sectionId, 'berakhot');
+    }
+    if (isAvailableTractate(tractate)) {
+      // Precomputed reverse back-links to Berakhot (D-029); zero Sefaria API calls (D-005).
       return this.staticRepo.getParallelsForSection(talmud, sectionId, tractate);
     }
-    // Precomputed parallels only (D-005): never fetch parallel links from Sefaria at runtime.
     return Promise.resolve([]);
   }
 

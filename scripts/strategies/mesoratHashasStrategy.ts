@@ -6,9 +6,10 @@
 //   - other tractate         -> a companion snippet (target lines + 1 line of context each side, same amud),
 //                               William Davidson Hebrew + English from raw/mh-cache/ (CC-BY-NC, D-010)
 
+import { isCuratedTractate, tractateIdForBookTitle } from '../../src/app/tractates';
 import type { ExternalSnippet, ParallelEntry, RefRange } from '../../src/core/types';
 import { type MesoratRawLink, clusterBavliLinks, isOption1, type Cluster } from '../lib/mesoratClusters';
-import { parallelId, parseTalmudRef, splitIntoPieces } from '../refs';
+import { parallelId, parseTalmudRef, sefariaUrl, splitIntoPieces } from '../refs';
 import { CompanionResolver } from './companionCommon';
 import { type BuildContext, type BuildStrategy, type StrategyOutput, emptyOutput } from './strategy.interface';
 import { pairEntries } from './talmudPairs';
@@ -92,6 +93,48 @@ export class MesoratHashasStrategy implements BuildStrategy {
         snippetId: r.snippet.snippetId,
         provenance: 'mesorat-hashas',
       };
+
+      // Bidirectional Mesoret HaShas for the 7 live non-Berakhot catalog tractates (D-029).
+      // The remaining 83 cross-tractate Bavli links stay one-way with reverseId: null.
+      const targetTractate = tractateIdForBookTitle(target.book);
+      if (targetTractate && !isCuratedTractate(targetTractate)) {
+        const targetAmud = target.sectionId.split(' ').at(-1)!;
+        const revSource: RefRange = {
+          corpus: 'bavli',
+          book: target.book,
+          sectionId: targetAmud,
+          ...(target.startSegment !== undefined ? { startSegment: target.startSegment } : {}),
+          ...(target.endSegment !== undefined ? { endSegment: target.endSegment } : {}),
+          canonicalRef: target.canonicalRef,
+          ...(target.heRef ? { heRef: target.heRef } : {}),
+        };
+        const revTarget: RefRange = {
+          corpus: 'bavli',
+          book: 'Berakhot',
+          sectionId: source.sectionId,
+          ...(source.startSegment !== undefined ? { startSegment: source.startSegment } : {}),
+          ...(source.endSegment !== undefined ? { endSegment: source.endSegment } : {}),
+          canonicalRef: source.canonicalRef,
+        };
+        const reverseId = parallelId(revSource, revTarget);
+        entry.reverseId = reverseId;
+        out.liveEntries.push({
+          id: reverseId,
+          sourceRef: revSource,
+          targetRef: revTarget,
+          category: 'direct-talmud',
+          sources: ['direct-talmud'],
+          linkTypes: [...entry.linkTypes],
+          note: null,
+          sourceAnchor: null,
+          sefariaUrl: sefariaUrl(source.canonicalRef),
+          reverseId: entry.id,
+          snippetId: null,
+          provenance: 'mesorat-hashas',
+        });
+        ctx.notes.count('mesorat.liveReverseEntries');
+      }
+
       out.entries.push(entry);
       ctx.notes.count('mesorat.crossEntries');
     }

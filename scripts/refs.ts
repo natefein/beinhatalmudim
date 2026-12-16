@@ -152,8 +152,8 @@ export function sefariaUrl(ref: string): string {
 
 function shortRef(r: RefRange): string {
   const addr = (s: string) => s.replace(/:/g, '.').replace(/-/g, '_');
-  if (r.corpus === 'bavli') return `b-${addr(r.canonicalRef.slice(BAVLI_PREFIX.length))}`;
-  if (r.corpus === 'yerushalmi') return `y-${addr(r.canonicalRef.slice(YER_PREFIX.length))}`;
+  if (r.corpus === 'bavli' && r.book === 'Berakhot') return `b-${addr(r.canonicalRef.slice(BAVLI_PREFIX.length))}`;
+  if (r.corpus === 'yerushalmi' && r.book === 'Jerusalem Talmud Berakhot') return `y-${addr(r.canonicalRef.slice(YER_PREFIX.length))}`;
   return addr(r.canonicalRef.toLowerCase())
     .replace(/[^a-z0-9._]+/g, '-')
     .replace(/^-+|-+$/g, '');

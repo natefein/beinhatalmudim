@@ -6,7 +6,7 @@
 //   - the reverse entry for the pivot flow — SPEC Flow C
 //   - a provenance switch-off (empty since D-027: every source is shown) — D-026
 
-import type { TractateId } from '../app/tractates';
+import { type TractateId, tractateIdForBookTitle } from '../app/tractates';
 import type { TextRepository } from './repositories/repository.interface';
 import { type ParsedRef, rangesOverlap } from './refRange';
 import {
@@ -159,7 +159,8 @@ export class ParallelService {
   async resolve(entry: ParallelEntry): Promise<ResolvedParallel> {
     const t = entry.targetRef;
     if (isTalmud(t.corpus)) {
-      const section = await this.repo.getSection(t.corpus, t.sectionId);
+      const targetTractate = tractateIdForBookTitle(t.book) ?? 'berakhot';
+      const section = await this.repo.getSection(t.corpus, t.sectionId, targetTractate);
       if (!section) return { entry, passage: null };
       const start = t.startSegment ?? 1;
       const end = t.endSegment ?? section.segments.length;
@@ -181,10 +182,20 @@ export class ParallelService {
     return { entry, passage: snippet ? { kind: 'companion', snippet } : null };
   }
 
-  /** The entry pointing back from a Talmud target to where the reader came from (pivot flow). */
+  /** The entry pointing back from a Talmud target (including pivotable live-catalog bavli-other targets, D-029). */
   async getReverse(entry: ParallelEntry): Promise<ParallelEntry | null> {
     const t = entry.targetRef;
-    if (!entry.reverseId || !isTalmud(t.corpus)) return null;
-    return this.getEntry(t.corpus, t.sectionId, entry.reverseId);
+    if (!entry.reverseId) return null;
+    if (isTalmud(t.corpus)) {
+      const targetTractate = tractateIdForBookTitle(t.book) ?? 'berakhot';
+      return this.getEntry(t.corpus, t.sectionId, entry.reverseId, targetTractate);
+    }
+    if (t.corpus === 'bavli-other') {
+      const targetTractate = tractateIdForBookTitle(t.book);
+      const targetSectionId = t.sectionId.split(' ').at(-1);
+      if (!targetTractate || !targetSectionId) return null;
+      return this.getEntry('bavli', targetSectionId, entry.reverseId, targetTractate);
+    }
+    return null;
   }
 }

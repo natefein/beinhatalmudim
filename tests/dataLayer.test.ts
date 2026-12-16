@@ -208,7 +208,8 @@ describe('refRange helpers', () => {
     // Needs the texts from scripts/fetch-phase2-texts.ts in raw/.
     // + 17 new Midrash snippet files for the approved Yefeh Einayim 6a–10b batch,
     // + 24 for 11a–20b, 21a–30b and 31a–41a, + 17 for 41b–53a and 53b–64a.
-    expect(builtFiles().size).toBe(1243);
+    // + 63 precomputed reverse parallel files for the 7 live catalog tractates (D-029).
+    expect(builtFiles().size).toBe(1306);
   });
 });
 

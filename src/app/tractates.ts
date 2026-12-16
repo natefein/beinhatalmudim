@@ -147,3 +147,15 @@ export function getTractateSectionSummaries(talmud: Talmud, tractate: TractateId
 export function firstSectionId(talmud: Talmud, _tractate: TractateId = ACTIVE_TRACTATE): string {
   return talmud === 'bavli' ? '2a' : '1:1';
 }
+
+const BOOK_TITLE_TO_TRACTATE = new Map<string, TractateId>(
+  TRACTATES.flatMap((id) => [
+    [TRACTATE_META[id].bavliBook, id] as const,
+    [TRACTATE_META[id].yerushalmiBook, id] as const,
+  ]),
+);
+
+/** Maps a Sefaria book title (e.g. "Shabbat", "Taanit", "Berakhot") to its catalog TractateId, or null if outside the 8-tractate picker. */
+export function tractateIdForBookTitle(book: string): TractateId | null {
+  return BOOK_TITLE_TO_TRACTATE.get(book.trim()) ?? null;
+}

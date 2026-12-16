@@ -25,6 +25,8 @@ export interface BuildContext {
 
 export interface StrategyOutput {
   entries: ParallelEntry[];
+  /** Reverse parallels anchored on live catalog tractates (D-029), written to parallels/live-*.json. */
+  liveEntries: ParallelEntry[];
   snippets: ExternalSnippet[];
   /** Segment refs this strategy identifies as Mishnah text (only SharedMishnahStrategy sets these). */
   mishnahSegments: Set<string>;
@@ -36,4 +38,4 @@ export interface BuildStrategy {
   run(ctx: BuildContext): StrategyOutput;
 }
 
-export const emptyOutput = (): StrategyOutput => ({ entries: [], snippets: [], mishnahSegments: new Set() });
+export const emptyOutput = (): StrategyOutput => ({ entries: [], liveEntries: [], snippets: [], mishnahSegments: new Set() });

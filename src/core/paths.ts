@@ -1,6 +1,7 @@
 // File-naming rules for public/data/, shared by the build pipeline and the StaticJsonRepository
 // so both sides always agree on where a section, parallel index, or snippet lives.
 
+import type { TractateId } from '../app/tractates';
 import type { Talmud } from './types';
 
 const sectionSlug = (sectionId: string): string => sectionId.replace(/:/g, '-');
@@ -12,6 +13,10 @@ export const sectionFile = (talmud: Talmud, sectionId: string): string =>
 /** "parallels/bavli-2a.json", "parallels/yerushalmi-1-1.json" */
 export const parallelsFile = (talmud: Talmud, sectionId: string): string =>
   `parallels/${talmud}-${sectionSlug(sectionId)}.json`;
+
+/** Precomputed reverse parallels anchored on a live catalog tractate (D-029): "parallels/live-shabbat-bavli-150a.json" */
+export const liveParallelsFile = (tractate: TractateId, talmud: Talmud, sectionId: string): string =>
+  `parallels/live-${tractate}-${talmud}-${sectionSlug(sectionId)}.json`;
 
 /** "Tosefta Berakhot 1:1-2" -> "snippets/Tosefta_Berakhot_1.1-2.json" */
 export const snippetFile = (snippetId: string): string =>

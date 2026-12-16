@@ -91,10 +91,23 @@ function TalmudPassageView({ passage, entry, mode, onPivot, marks }: { passage: 
   );
 }
 
-function CompanionPassageView({ passage, entry, mode, marks }: { passage: CompanionPassage; entry: ParallelEntry; mode: DisplayMode; marks: Marks }) {
+function CompanionPassageView({
+  passage,
+  entry,
+  mode,
+  onPivot,
+  marks,
+}: {
+  passage: CompanionPassage;
+  entry: ParallelEntry;
+  mode: DisplayMode;
+  onPivot: () => void;
+  marks: Marks;
+}) {
   const { t, dir } = useI18n();
   const s = passage.snippet;
   const tint = CATEGORY_META[entry.category].tint;
+  const canPivot = entry.targetRef.corpus === 'bavli-other' && Boolean(entry.reverseId);
   const asSegment = (x: (typeof s.segments)[number], i: number) => ({
     id: x.ref,
     index: i,
@@ -117,14 +130,29 @@ function CompanionPassageView({ passage, entry, mode, marks }: { passage: Compan
         </p>
       )}
       <div dir={dir} className="mt-5 space-y-2 px-3">
-        <a
-          href={s.sefariaUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex min-h-10 items-center gap-2 rounded-md border border-rule px-4 text-sm font-medium text-ink transition-colors hover:bg-chrome"
-        >
-          {t.continueOnSefaria} <span aria-hidden>↗</span>
-        </a>
+        <div className="flex flex-wrap items-center gap-3">
+          {canPivot && (
+            <button
+              type="button"
+              onClick={onPivot}
+              className="inline-flex min-h-10 items-center gap-2 rounded-md bg-ink px-4 text-sm font-medium text-white transition-opacity hover:opacity-90"
+            >
+              <span aria-hidden>⇄</span> {t.openAsPrimary}
+            </button>
+          )}
+          <a
+            href={s.sefariaUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={
+              canPivot
+                ? 'text-sm text-ink-soft underline decoration-rule underline-offset-4 hover:text-ink'
+                : 'inline-flex min-h-10 items-center gap-2 rounded-md border border-rule px-4 text-sm font-medium text-ink transition-colors hover:bg-chrome'
+            }
+          >
+            {t.continueOnSefaria} <span aria-hidden>↗</span>
+          </a>
+        </div>
         {editions.length > 0 && (
           <p className="text-xs leading-relaxed text-muted">
             {editions.map(([label, id], i) => (
@@ -155,6 +183,6 @@ export function PassageView({ resolved, mode, onPivot, marks }: { resolved: Reso
   return passage.kind === 'talmud' ? (
     <TalmudPassageView passage={passage} entry={entry} mode={mode} onPivot={() => onPivot(entry)} marks={marks} />
   ) : (
-    <CompanionPassageView passage={passage} entry={entry} mode={mode} marks={marks} />
+    <CompanionPassageView passage={passage} entry={entry} mode={mode} onPivot={() => onPivot(entry)} marks={marks} />
   );
 }

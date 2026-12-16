@@ -2,7 +2,7 @@
 // The loader is injected so the same code runs in the browser (fetch) and in tests (in-memory files).
 
 import type { TractateId } from '../../app/tractates';
-import { MANIFEST_FILE, parallelsFile, sectionFile, snippetFile } from '../paths';
+import { MANIFEST_FILE, liveParallelsFile, parallelsFile, sectionFile, snippetFile } from '../paths';
 import type { DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
 import type { TextRepository } from './repository.interface';
 
@@ -59,7 +59,9 @@ export class StaticJsonRepository implements TextRepository {
   }
 
   async getParallelsForSection(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot'): Promise<ParallelEntry[]> {
-    if (tractate !== 'berakhot') return [];
+    if (tractate !== 'berakhot') {
+      return (await this.load<ParallelEntry[]>(liveParallelsFile(tractate, talmud, sectionId))) ?? [];
+    }
     if (!(await this.knownSection(talmud, sectionId))) return [];
     return (await this.load<ParallelEntry[]>(parallelsFile(talmud, sectionId))) ?? [];
   }

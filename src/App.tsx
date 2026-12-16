@@ -8,7 +8,7 @@ import { MESSAGES, type UiLang, UiLangContext, talmudRefLabel } from './app/i18n
 import { useParallelDiff } from './app/parallelDiff';
 import { type DisplayMode, useDisplayMode, useHiddenCategories, useUiLang } from './app/preferences';
 import { type ScrollAnchor, captureAnchor, restoreAnchor } from './app/scrollAnchor';
-import { type TractateId, firstSectionId, getTractateSectionSummaries, isCuratedTractate } from './app/tractates';
+import { type TractateId, firstSectionId, getTractateSectionSummaries, isCuratedTractate, tractateIdForBookTitle } from './app/tractates';
 import { DESKTOP_QUERY, useMediaQuery } from './app/useMediaQuery';
 import { DEFAULT_LOCATION, type ReaderLocation, openedCompanionHere, useReaderLocation } from './app/urlState';
 import { AboutDialog } from './components/AboutDialog';
@@ -133,12 +133,15 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
   const pivot = useCallback(
     (entry: ParallelEntry) => {
       const t = entry.targetRef;
-      if (t.corpus !== 'bavli' && t.corpus !== 'yerushalmi') return;
+      if (t.corpus !== 'bavli' && t.corpus !== 'yerushalmi' && !(t.corpus === 'bavli-other' && entry.reverseId)) return;
+      const targetTalmud: Talmud = t.corpus === 'bavli-other' ? 'bavli' : t.corpus;
+      const targetTractate: TractateId = tractateIdForBookTitle(t.book) ?? loc.tractate;
+      const targetSectionId = t.corpus === 'bavli-other' ? (t.sectionId.split(' ').at(-1) ?? t.sectionId) : t.sectionId;
       const range: [number, number] = [t.startSegment ?? 1, t.endSegment ?? t.startSegment ?? 1];
       navigate({
-        talmud: t.corpus,
-        tractate: loc.tractate,
-        sectionId: t.sectionId,
+        talmud: targetTalmud,
+        tractate: targetTractate,
+        sectionId: targetSectionId,
         highlight: range,
         // Desktop: the companion shows the reverse parallel back to where the reader came from.
         span: desktop && entry.reverseId ? range : null,

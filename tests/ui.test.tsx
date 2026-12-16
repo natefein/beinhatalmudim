@@ -810,15 +810,15 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     await waitFor(() => expect((document.querySelector('[data-companion-header]') as HTMLElement).textContent).toContain('Berakhot 11a:4-7'));
   });
 
-  it('shows another tractate as a snippet with context, Sefaria link and a working Diff, and no pivot', async () => {
-    renderAt('/bavli/2b?span=8-10&parallel=p-b-2b.8_10--megillah-20b.4_5&cat=direct-talmud');
+  it('shows a non-catalog Bavli tractate (Sanhedrin) as a snippet with context, Sefaria link and working Diff, and no pivot (D-029)', async () => {
+    renderAt('/bavli/berakhot/10b?span=9-10&parallel=p-b-10b.9_10--sanhedrin-12b.8_9&cat=direct-talmud');
     const h = await header();
-    await waitFor(() => expect(h.textContent).toContain('Megillah 20b:4-5'));
+    await waitFor(() => expect(h.textContent).toContain('Sanhedrin 12b:8-9'));
     expect(h.querySelector('h2 text')!.textContent).toBe('ב');
-    expect(h.textContent).toContain('Bavli parallel · from Berakhot 2b:8-10');
+    expect(h.textContent).toContain('Bavli parallel · from Berakhot 10b:9-10');
     expect(h.querySelector('[data-provenance="mesorat-hashas"]')).toBeTruthy();
     const link = await within(companion()).findByRole('link', { name: /Continue on Sefaria/ });
-    expect(link.getAttribute('href')).toBe('https://www.sefaria.org/Megillah.20b.4-5');
+    expect(link.getAttribute('href')).toBe('https://www.sefaria.org/Sanhedrin.12b.8-9');
     // target lines plus one muted context line on each side
     await waitFor(() => expect(companion().querySelectorAll('.opacity-55').length).toBe(2));
     expect(within(companion()).queryByRole('button', { name: /Open as Primary/ })).toBeNull();
@@ -827,6 +827,55 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     fireEvent.click(diff);
     expect(diff.getAttribute('aria-pressed')).toBe('true');
     await waitFor(() => expect(companion().querySelector('.diff-word') ?? within(h).queryByRole('note')).toBeTruthy());
+  });
+
+  it('pivots bidirectionally from Berakhot to a live catalog tractate (Shabbat 150a) with the reverse margin icon and Berakhot companion (D-029)', async () => {
+    const shabbatLines = Array.from({ length: 10 }, (_, i) => `שורה ${i + 1} בשבת קנ עא`);
+    const shabbatEn = Array.from({ length: 10 }, (_, i) => `Shabbat 150a line ${i + 1}`);
+    const fetchFn = vi.fn(async (url: string) => {
+      if (url.includes('Shabbat%20150a')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Shabbat 150a',
+            heRef: 'שבת ק״נ א',
+            versions: [
+              { language: 'he', versionTitle: 'William Davidson Edition - Vocalized Aramaic', license: 'CC-BY-NC', text: shabbatLines },
+              { language: 'en', versionTitle: 'William Davidson Edition - English', license: 'CC-BY-NC', text: shabbatEn },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      return new Response('Not found', { status: 404 });
+    });
+
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+    window.history.replaceState(null, '', '/bavli/berakhot/25b?span=11&parallel=p-b-25b.11--shabbat-150a.8_9&cat=direct-talmud');
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+
+    const h = await header();
+    await waitFor(() => expect(h.textContent).toContain('Shabbat 150a:8-9'));
+    expect(await within(companion()).findByRole('link', { name: /Continue on Sefaria/ })).toBeTruthy();
+    const pivotBtn = await within(companion()).findByRole('button', { name: /Open as Primary/ });
+    fireEvent.click(pivotBtn);
+
+    await waitFor(() =>
+      expect(path()).toBe('/bavli/shabbat/150a?span=8-9&parallel=p-shabbat-150a.8_9--b-25b.11&cat=direct-talmud&highlight=8-9'),
+    );
+    await screen.findByRole('heading', { name: 'Shabbat 150a' });
+    // Reverse margin icon is present on Shabbat 150a lines 8-9, and Berakhot 25b:11 opens in the companion pane
+    const revIcon = await railIcon('Shabbat 150a:8-9');
+    expect(revIcon.querySelector('text')!.textContent).toBe('ב');
+    await waitFor(() =>
+      expect((document.querySelector('[data-companion-header]') as HTMLElement).textContent).toContain('Berakhot 25b:11'),
+    );
   });
 
   it('credits Yefeh Einayim and shows its dibbur hamatchil and note below the title bar (English and Hebrew)', async () => {
