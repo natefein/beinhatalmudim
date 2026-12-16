@@ -21,12 +21,10 @@ export interface Messages {
   // home screen (D-031)
   goHome: string;
   homeDescription: string;
+  homeOpenForm: string;
   chooseTalmud: string;
-  tractateGrid: string;
-  jumpToSection: Record<Talmud, string>;
-  jumpToSectionIn: (tractateName: string, talmud: Talmud) => string;
-  openTractate: (tractateName: string, startLabel: string) => string;
-  sectionCountLabel: (talmud: Talmud, count: number) => string;
+  homeSectionLabel: Record<Talmud, string>;
+  homeOpen: string;
   // top bar
   back: string;
   brand: string;
@@ -127,12 +125,10 @@ export interface Messages {
 const en: Messages = {
   goHome: 'Go to Bein haTalmudim home',
   homeDescription: 'Read Talmud Bavli and Talmud Yerushalmi side by side with parallels across Mishnah, Talmud, Tosefta, and Midrash.',
+  homeOpenForm: 'Choose a passage to read',
   chooseTalmud: 'Choose Talmud',
-  tractateGrid: 'Tractates',
-  jumpToSection: { bavli: 'Jump to Daf…', yerushalmi: 'Jump to Halakhah…' },
-  jumpToSectionIn: (name, talmud) => `Jump to ${talmud === 'bavli' ? 'daf' : 'halakha'} in ${name}`,
-  openTractate: (name, start) => `Open ${name} (${start})`,
-  sectionCountLabel: (talmud, count) => `${count} ${talmud === 'bavli' ? 'amudim' : 'halakhot'}`,
+  homeSectionLabel: { bavli: 'Daf', yerushalmi: 'Chapter & Halakhah' },
+  homeOpen: 'Open',
   back: 'Back',
   brand: 'Bein haTalmudim',
   brandSubtitle: 'Bavli · Yerushalmi Parallels',
@@ -237,12 +233,10 @@ const heUnit = (u: Unit) => (u === 'amud' ? 'בעמוד זה' : 'בהלכה זו
 const he: Messages = {
   goHome: 'חזרה לעמוד הבית של בין התלמודים',
   homeDescription: 'קריאת תלמוד בבלי ותלמוד ירושלמי זה לצד זה, עם מקבילות במשנה, בתלמוד, בתוספתא ובמדרש.',
+  homeOpenForm: 'בחירת קטע לקריאה',
   chooseTalmud: 'בחירת תלמוד',
-  tractateGrid: 'מסכתות',
-  jumpToSection: { bavli: 'מעבר לדף…', yerushalmi: 'מעבר להלכה…' },
-  jumpToSectionIn: (name, talmud) => `מעבר ל${talmud === 'bavli' ? 'דף' : 'הלכה'} במסכת ${name}`,
-  openTractate: (name, start) => `פתיחת מסכת ${name} (${start})`,
-  sectionCountLabel: (talmud, count) => `${count} ${talmud === 'bavli' ? 'עמודים' : 'הלכות'}`,
+  homeSectionLabel: { bavli: 'דף', yerushalmi: 'פרק והלכה' },
+  homeOpen: 'פתח',
   back: 'חזרה',
   brand: 'בין התלמודים',
   brandSubtitle: 'מקבילות בבלי · ירושלמי',

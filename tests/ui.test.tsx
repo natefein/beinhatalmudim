@@ -231,10 +231,14 @@ describe('HomeScreen', () => {
     expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
   });
 
-  it('jumps straight to a tractate opening section, a specific Bavli daf, or a specific Yerushalmi halakha', async () => {
-    // 1. Clicking a tractate opens 2a immediately
+  it('submits the single dynamic form to Bavli Berakhot 2a by default, to a specific Bavli daf, or to a Yerushalmi halakha', async () => {
+    // 1. Default form (Bavli + Berakhot + Daf 2a) submits straight to /bavli/berakhot/2a
     renderAt('/');
-    fireEvent.click(screen.getByRole('button', { name: 'Open Berakhot (2a)' }));
+    const tractateSelect = () => screen.getByLabelText('Tractate') as HTMLSelectElement;
+    const dafSelect = () => screen.getByLabelText('Daf') as HTMLSelectElement;
+    expect(tractateSelect().value).toBe('berakhot');
+    expect(dafSelect().value).toBe('2a');
+    fireEvent.click(screen.getByRole('button', { name: /Open/ }));
     await waitFor(() => expect(path()).toBe('/bavli/berakhot/2a'));
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
 
@@ -244,18 +248,26 @@ describe('HomeScreen', () => {
     await waitFor(() => expect(path()).toBe('/'));
     expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
 
-    // 2. Selecting a specific Bavli daf (Daf 25b) jumps straight there
-    const berakhotDafSelect = screen.getByRole('combobox', { name: 'Jump to daf in Berakhot' }) as HTMLSelectElement;
-    fireEvent.change(berakhotDafSelect, { target: { value: '25b' } });
+    // 2. Selecting a specific Bavli tractate & daf (Berakhot 25b) and submitting jumps straight there
+    fireEvent.change(tractateSelect(), { target: { value: 'berakhot' } });
+    fireEvent.change(dafSelect(), { target: { value: '25b' } });
+    fireEvent.click(screen.getByRole('button', { name: /Open/ }));
     await waitFor(() => expect(path()).toBe('/bavli/berakhot/25b'));
     await screen.findByRole('heading', { name: 'Berakhot 25b' });
 
-    // Return Home again, switch toggle to Yerushalmi, and jump to Halakhah 1:2
+    // 3. Return Home, switch to Yerushalmi, change tractate, verify dynamic Halakhah reset & jump to 1:2
     fireEvent.click(within(document.querySelector('header')!).getByRole('button', { name: /^Bein haTalmudim/ }));
     await waitFor(() => expect(path()).toBe('/'));
     fireEvent.click(screen.getByRole('button', { name: 'Yerushalmi' }));
-    const berakhotHalSelect = screen.getByRole('combobox', { name: 'Jump to halakha in Berakhot' }) as HTMLSelectElement;
-    fireEvent.change(berakhotHalSelect, { target: { value: '1:2' } });
+    const halSelect = () => screen.getByLabelText('Chapter & Halakhah') as HTMLSelectElement;
+    expect(halSelect().value).toBe('1:1');
+    // Switching tractate updates section count and resets to 1:1
+    fireEvent.change(tractateSelect(), { target: { value: 'sukkah' } });
+    expect(halSelect().value).toBe('1:1');
+    expect(halSelect().options.length).toBe(49);
+    fireEvent.change(tractateSelect(), { target: { value: 'berakhot' } });
+    fireEvent.change(halSelect(), { target: { value: '1:2' } });
+    fireEvent.click(screen.getByRole('button', { name: /Open/ }));
     await waitFor(() => expect(path()).toBe('/yerushalmi/berakhot/1:2'));
     await screen.findByRole('heading', { name: 'Yerushalmi Berakhot 1:2' });
   });
@@ -267,6 +279,9 @@ describe('HomeScreen', () => {
     expect(h1.getAttribute('dir')).toBe('rtl');
     expect(screen.getByRole('button', { name: 'ירושלמי' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'אודות בין התלמודים' })).toBeTruthy();
+    expect(screen.getByLabelText('מסכת')).toBeTruthy();
+    expect(screen.getByLabelText('דף')).toBeTruthy();
+    expect(screen.getByRole('button', { name: /פתח/ })).toBeTruthy();
     // Main home surface has zero Latin letters in Hebrew UI mode
     expect(screen.getByRole('main').textContent).not.toMatch(/[A-Za-z]/);
   });

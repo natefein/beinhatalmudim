@@ -27,9 +27,6 @@ const SAMPLES: Record<string, unknown[][]> = {
   comingSoon: [['X']],
   notInTractate: [['X']],
   goToSection: [['X']],
-  jumpToSectionIn: [['X', 'bavli'], ['X', 'yerushalmi']],
-  openTractate: [['X', 'X']],
-  sectionCountLabel: [['bavli', 125], ['yerushalmi', 58]],
 };
 
 /** Every leaf string of a message bundle, calling functions with their sample arguments. */

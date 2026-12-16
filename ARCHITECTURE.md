@@ -103,7 +103,7 @@ yefeh-einayim/
 │   │   ├── SafeHtml.tsx                 # The only HTML renderer (dompurify: b, i, em, strong, br); SafeDiffHtml for diff marks
 │   │   ├── CategoryBadge.tsx            # Shape + Hebrew letter badge
 │   │   ├── SectionNotes.tsx             # Whole-section pills / "No mapped parallels" note
-│   │   ├── HomeScreen.tsx               # Dedicated Home Screen at `/` with Bavli/Yerushalmi toggle & 8-tractate direct-jump grid (D-031)
+│   │   ├── HomeScreen.tsx               # Dedicated Home Screen at `/` with scholarly serif hero & single dynamic Talmud/Tractate/Section form (D-031)
 │   │   ├── TopBar.tsx                   # Clickable brand home link, Talmud switcher, dynamic location picker, Prev/Next, icon filters, display toggle, ע / E switch, tractate picker (D-024, D-031)
 │   │   ├── ReaderPane.tsx               # Primary reading column with Mesoret HaShas margin rail
 │   │   ├── MarginRail.tsx               # Source icons + vertical span brackets (44px mobile tap targets)
@@ -330,7 +330,7 @@ Snippet files are named by `snippetFile()` in `src/core/paths.ts` (e.g. `snippet
 
 The URL is the single source of truth for navigation and browser/mobile back gestures (D-009, D-028):
 
-- **Home Screen (`/`):** Renders `<HomeScreen />` directly (no `<TopBar />`, zero network requests; `useManifest` stays lazy until entering `<Reader />` or opening `<AboutDialog />`, D-031). Clicking a tractate opens `2a`/`1:1` immediately; choosing a Daf or Halakhah navigates straight to `/<talmud>/<tractate>/<sectionId>`. Malformed non-root paths normalize via `history.replaceState` to `/`. Clicking the `Bein haTalmudim` brand in `TopBar` navigates back to `/`.
+- **Home Screen (`/`):** Renders `<HomeScreen />` directly (no `<TopBar />`, zero network requests; `useManifest` stays lazy until entering `<Reader />` or opening `<AboutDialog />`, D-031). A single elevated dynamic form selects Bavli/Yerushalmi, Tractate, and Daf/Halakhah and submits straight to `/<talmud>/<tractate>/<sectionId>`. Malformed non-root paths normalize via `history.replaceState` to `/`. Clicking the `Bein haTalmudim` brand in `TopBar` navigates back to `/`.
 
 - **Canonical primary view:** `/bavli/<tractate>/<sectionId>` or `/yerushalmi/<tractate>/<sectionId>` (e.g. `/bavli/berakhot/2a`, `/yerushalmi/shabbat/1:1`). Legacy 2-segment Berakhot links (`/bavli/2a`, `/yerushalmi/1:1`) parse to `berakhot` and normalize via `history.replaceState` without pushing an extra history entry.
 
