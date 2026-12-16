@@ -178,7 +178,24 @@ export class ParallelService {
         },
       };
     }
-    const snippet = entry.snippetId ? await this.repo.getSnippet(entry.snippetId) : null;
+    let anchorHe: string | undefined;
+    if (entry.snippetId && isTalmud(entry.sourceRef.corpus)) {
+      const srcTractate = tractateIdForBookTitle(entry.sourceRef.book) ?? 'berakhot';
+      try {
+        const srcSec = await this.repo.getSection(entry.sourceRef.corpus, entry.sourceRef.sectionId, srcTractate);
+        if (srcSec) {
+          const s = entry.sourceRef.startSegment ?? 1;
+          const e = entry.sourceRef.endSegment ?? srcSec.segments.length;
+          anchorHe = srcSec.segments
+            .slice(s - 1, e)
+            .map((seg) => seg.he)
+            .join(' ');
+        }
+      } catch {
+        // Anchor lookup is best-effort only; snippet resolution proceeds without it.
+      }
+    }
+    const snippet = entry.snippetId ? await this.repo.getSnippet(entry.snippetId, anchorHe ? { anchorHe } : undefined) : null;
     return { entry, passage: snippet ? { kind: 'companion', snippet } : null };
   }
 

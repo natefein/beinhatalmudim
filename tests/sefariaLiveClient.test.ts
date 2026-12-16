@@ -68,7 +68,7 @@ describe('SefariaLiveClient', () => {
         index: 1,
         isMishnah: true,
         kind: 'text',
-        he: '<b>מַתְנִי׳</b> יְצִיאוֹת הַשַּׁבָּת',
+        he: 'מַתְנִי׳ יְצִיאוֹת הַשַּׁבָּת',
         en: '<strong>MISHNA:</strong> Carryings out',
       },
       {
@@ -76,7 +76,7 @@ describe('SefariaLiveClient', () => {
         index: 2,
         isMishnah: false,
         kind: 'text',
-        he: '<b>גְּמָ׳</b> תְּנַן הָתָם',
+        he: 'גְּמָ׳ תְּנַן הָתָם',
         en: '<b>GEMARA:</b> We learned there',
       },
       {
@@ -445,9 +445,15 @@ describe('SefariaLiveClient', () => {
     expect(bavliOther!.nextContext?.index).toBe(8);
   });
 
-  it('falls back cleanly to the enclosing section when Sefaria link segment exceeds section length (e.g. Sifrei Devarim 41:25)', async () => {
-    const twentyHe = Array.from({ length: 20 }, (_, i) => `פסקה ${i + 1}`);
-    const twentyEn = Array.from({ length: 20 }, (_, i) => `Paragraph ${i + 1}`);
+  it('falls back to the enclosing section without an anchor and snaps to segment 18 with Ta\'anit 2a:11 anchor on Sifrei Devarim 41:25', async () => {
+    const twentyHe = Array.from({ length: 20 }, (_, i) => {
+      if (i === 16) return 'וּלְעָבְדוֹ – זֶה תַּלְמוּד.';
+      if (i === 17)
+        return '<b>דָּבָר אַחֵר: וּלְעָבְדוֹ – זוֹ תְּפִלָּה</b>; וְכִי יֵשׁ עֲבוֹדָה בַּלֵּב? בְּכָל לְבַבְכֶם — הָא מַה תַּלְמוּד לוֹמַר וּלְעָבְדוֹ – זוֹ תְּפִלָּה!';
+      if (i === 18) return 'רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: הֲרֵי זוֹ אַזְהָרָה לַכֹּהֲנִים.';
+      return `<b>פסקה ${i + 1}</b> תוכן אחר`;
+    });
+    const twentyEn = Array.from({ length: 20 }, (_, i) => (i === 17 ? '<b>Another word:</b> to serve Him — this refers to prayer.' : `Paragraph ${i + 1}`));
     const fetchFn = vi.fn(async () =>
       jsonResponse({
         ref: 'Sifrei Devarim 41',
@@ -460,16 +466,35 @@ describe('SefariaLiveClient', () => {
     );
 
     const client = new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() });
-    const snip = await client.getSnippet('Sifrei Devarim 41:25');
 
-    expect(snip).not.toBeNull();
-    expect(snip!.corpus).toBe('midrash');
-    expect(snip!.collection).toBe('Sifrei Devarim');
-    expect(snip!.sefariaUrl).toBe('https://www.sefaria.org/Sifrei_Devarim.41');
-    expect(snip!.truncated).toBe(true);
-    expect(snip!.totalSegments).toBe(20);
-    expect(snip!.segments.map((s) => s.index)).toEqual([1, 2, 3]);
-    expect(snip!.prevContext).toBeNull();
-    expect(snip!.nextContext).toBeNull();
+    // Without anchorHe: falls back cleanly to the truncated enclosing section
+    const noAnchor = await client.getSnippet('Sifrei Devarim 41:25');
+    expect(noAnchor).not.toBeNull();
+    expect(noAnchor!.corpus).toBe('midrash');
+    expect(noAnchor!.collection).toBe('Sifrei Devarim');
+    expect(noAnchor!.sefariaUrl).toBe('https://www.sefaria.org/Sifrei_Devarim.41');
+    expect(noAnchor!.truncated).toBe(true);
+    expect(noAnchor!.totalSegments).toBe(20);
+    expect(noAnchor!.segments.map((s) => s.index)).toEqual([1, 2, 3]);
+    expect(noAnchor!.segments[0]!.he).not.toMatch(/<\/?(b|strong)\b/i);
+
+    // With Ta'anit 2a:11 Hebrew anchor: snaps directly to segment 18 with ±1 context and zero bold Hebrew tags
+    const taanitAnchor =
+      'וּמְנָא לַן דְּבִתְפִלָּה — דְּתַנְיָא: לְאַהֲבָה אֶת ה׳ אֱלֹהֵיכֶם וּלְעָבְדוֹ בְּכָל לְבַבְכֶם, אֵיזוֹ הִיא עֲבוֹדָה שֶׁהִיא בַּלֵּב — הֱוֵי אוֹמֵר: זוֹ תְּפִלָּה.';
+    const snapped = await client.getSnippet('Sifrei Devarim 41:25', { anchorHe: taanitAnchor });
+    expect(snapped).not.toBeNull();
+    expect(snapped!.displayTitle).toBe('Sifrei Devarim 41:18');
+    expect(snapped!.sefariaUrl).toBe('https://www.sefaria.org/Sifrei_Devarim.41.18');
+    expect(snapped!.truncated).toBe(false);
+    expect(snapped!.totalSegments).toBe(1);
+    expect(snapped!.segments).toHaveLength(1);
+    expect(snapped!.segments[0]!.index).toBe(18);
+    expect(snapped!.segments[0]!.ref).toBe('Sifrei Devarim 41:18');
+    expect(snapped!.segments[0]!.he).not.toMatch(/<\/?(b|strong)\b/i);
+    expect(snapped!.segments[0]!.he).toContain('וּלְעָבְדוֹ – זוֹ תְּפִלָּה');
+    expect(snapped!.segments[0]!.en).toBe('<b>Another word:</b> to serve Him — this refers to prayer.');
+    expect(snapped!.prevContext?.index).toBe(17);
+    expect(snapped!.nextContext?.index).toBe(19);
+    expect(fetchFn).toHaveBeenCalledTimes(1); // cached section reused
   });
 });

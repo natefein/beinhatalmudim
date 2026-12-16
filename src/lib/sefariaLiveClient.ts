@@ -3,11 +3,13 @@
 // Strictly fetches primary & companion texts — NEVER fetches parallel links (D-005).
 
 import { TRACTATE_META, type TractateId, getTractateSectionIds } from '../app/tractates';
+import { lcsMatch, phraseWords, tokenizeWords } from '../core/hebrewDiff';
 import { hebrewNumeral } from '../core/hebrewNumerals';
+import type { SnippetOptions } from '../core/repositories/repository.interface';
 import type { CompanionCorpus, Edition, ExternalSnippet, Section, Segment, SnippetSegment, Talmud } from '../core/types';
-import { cleanText, inferLiveMishnahFlags, isBlank, isHadran } from './sanitizeSefariaText';
+import { cleanHebrewText, cleanText, inferLiveMishnahFlags, isBlank, isHadran, plainText } from './sanitizeSefariaText';
 
-export const CACHE_SCHEMA_VERSION = 1;
+export const CACHE_SCHEMA_VERSION = 2;
 const DB_NAME = 'bein-hatalmudim-live';
 const DB_VERSION = 1;
 const STORE_NAME = 'cache';
@@ -306,6 +308,48 @@ function inferSnippetCorpus(snippetId: string): CompanionCorpus {
   return 'midrash';
 }
 
+/**
+ * Finds the best-matching 1-based segment index inside a re-segmented Sefaria section
+ * when a stale link points past the section's end (e.g. Sifrei Devarim 41:25 -> segment 18).
+ */
+function findBestMatchingSegmentIndex(heSegments: readonly unknown[], anchorHe?: string): number | null {
+  if (!anchorHe) return null;
+  const anchorPlain = plainText(cleanHebrewText(anchorHe));
+  const aToks = tokenizeWords(anchorPlain).map((t) => t.norm);
+  const aCounts = aToks.map((w) => w !== '');
+  const aSet = new Set(aToks.filter((w) => w.length >= 2));
+  if (aSet.size < 2) return null;
+
+  let bestIndex: number | null = null;
+  let bestScore = 0;
+
+  for (let i = 0; i < heSegments.length; i++) {
+    const segPlain = flattenLines(heSegments[i], null, String(i + 1))
+      .map((l) => plainText(cleanHebrewText(l.he)))
+      .join(' ');
+    if (!segPlain) continue;
+    const bToks = tokenizeWords(segPlain).map((t) => t.norm);
+    const bCounts = bToks.map((w) => w !== '');
+    const match = lcsMatch(aToks, bToks);
+    const pw = phraseWords(match.pairs, aCounts, bCounts);
+    let sharedUniq = 0;
+    const seen = new Set<string>();
+    for (const w of bToks) {
+      if (w.length >= 2 && aSet.has(w) && !seen.has(w)) {
+        seen.add(w);
+        sharedUniq++;
+      }
+    }
+    if (sharedUniq < 3 || (pw < 2 && match.common < 5)) continue;
+    const score = match.common * 2 + sharedUniq * 2 + pw;
+    if (score > bestScore) {
+      bestScore = score;
+      bestIndex = i + 1;
+    }
+  }
+  return bestIndex;
+}
+
 export class SefariaLiveClient {
   private readonly fetchFn: typeof fetch;
   private readonly cache: LiveCache;
@@ -436,7 +480,7 @@ export class SefariaLiveClient {
       if (heArr.length === 0) return null;
 
       const cleanedPairs = heArr.map((rawHe, i) => {
-        const he = cleanText(rawHe);
+        const he = cleanHebrewText(rawHe);
         const hadran = isHadran(he);
         const en = hadran ? null : cleanText(enArr[i]) || null;
         return { he, en, hadran };
@@ -525,7 +569,7 @@ export class SefariaLiveClient {
    * Hydrates a companion snippet (Tosefta, Midrash, or other-tractate Bavli) on demand via Sefaria v3,
    * matching the build-time CompanionResolver shape (+1/-1 context lines, >5 truncation for Tosefta/Midrash, D-030).
    */
-  async getSnippet(snippetId: string): Promise<ExternalSnippet | null> {
+  async getSnippet(snippetId: string, opts?: SnippetOptions): Promise<ExternalSnippet | null> {
     const trimmed = snippetId.trim();
     if (!trimmed) return null;
 
@@ -560,7 +604,7 @@ export class SefariaLiveClient {
     let lines: RawLine[];
     let prev: RawLine | null = null;
     let next: RawLine | null = null;
-    let fellBackToSection = false;
+    let resolvedRef = trimmed;
 
     if (whole || sec.ref === startStr) {
       lines = Array.isArray(sec.heText)
@@ -572,10 +616,18 @@ export class SefariaLiveClient {
       if (len === 0) return null;
       if (startSeg < 1 || startSeg > len) {
         // Sefaria's link graph occasionally holds a stale segment number after a work is re-segmented
-        // (e.g. Sifrei Devarim 41:25 where Sifrei Devarim 41 now has 20 segments). Fall back cleanly
-        // to the enclosing section rather than failing to load.
-        fellBackToSection = true;
-        lines = flattenLines(sec.heText, sec.enText, sec.ref);
+        // (e.g. Sifrei Devarim 41:25 where Sifrei Devarim 41 now has 20 segments). When the source
+        // span's Hebrew anchor is available, snap to the best-matching segment; else show the section.
+        const matchedSeg = findBestMatchingSegmentIndex(sec.heText, opts?.anchorHe);
+        if (matchedSeg !== null) {
+          resolvedRef = `${sec.ref}:${matchedSeg}`;
+          lines = flattenLines(sec.heText[matchedSeg - 1], enArr[matchedSeg - 1], resolvedRef);
+          if (matchedSeg > 1) prev = flattenLines(sec.heText[matchedSeg - 2], enArr[matchedSeg - 2], `${sec.ref}:${matchedSeg - 1}`).at(-1) ?? null;
+          if (matchedSeg < len) next = flattenLines(sec.heText[matchedSeg], enArr[matchedSeg], `${sec.ref}:${matchedSeg + 1}`)[0] ?? null;
+        } else {
+          resolvedRef = sec.ref;
+          lines = flattenLines(sec.heText, sec.enText, sec.ref);
+        }
       } else {
         const cappedEnd = Math.min(endSeg, len);
         lines = [];
@@ -591,7 +643,7 @@ export class SefariaLiveClient {
 
     const toSeg = (l: RawLine): SnippetSegment => {
       const en = cleanText(l.en);
-      return { index: lastNumber(l.ref), ref: l.ref, he: cleanText(l.he), en: en || null };
+      return { index: lastNumber(l.ref), ref: l.ref, he: cleanHebrewText(l.he), en: en || null };
     };
 
     let segments = lines.map(toSeg).filter((s) => !isBlank(s.he));
@@ -605,10 +657,10 @@ export class SefariaLiveClient {
 
     return {
       snippetId: trimmed,
-      displayTitle: trimmed,
+      displayTitle: resolvedRef,
       corpus,
       collection: sec.collection,
-      sefariaUrl: sefariaUrlForRef(fellBackToSection ? sec.ref : trimmed),
+      sefariaUrl: sefariaUrlForRef(resolvedRef),
       prevContext: prevSeg && !isBlank(prevSeg.he) ? prevSeg : null,
       segments,
       nextContext: truncated ? null : nextSeg && !isBlank(nextSeg.he) ? nextSeg : null,

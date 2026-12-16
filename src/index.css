@@ -79,8 +79,8 @@
 }
 
 /* Hebrew text blocks (D-019). SBL Hebrew at 23px balances Source Serif 4 at 17px; 1.9 leading keeps
-   stacked nikud clear between lines. SBL has one weight, and the browser's synthetic bold fills in
-   dagesh and vowel marks, so bold is drawn as a thin outline instead (~0.6px at 23px). */
+   stacked nikud clear between lines. Hebrew text never renders bold — visual emphasis is reserved
+   strictly for Diff / arrival highlights. */
 .he-text {
   font-family: var(--font-hebrew);
   font-size: 1.4375rem;
@@ -90,8 +90,8 @@
 }
 .he-text strong,
 .he-text b {
-  font-weight: 400;
-  -webkit-text-stroke: 0.026em currentColor;
+  font-weight: inherit;
+  -webkit-text-stroke: 0;
 }
 
 /* Words unique to one side of a diff. No padding/margins/borders, so line boxes and the margin

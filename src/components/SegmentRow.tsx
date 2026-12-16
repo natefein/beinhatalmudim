@@ -40,7 +40,7 @@ export function SegmentRow({ segment, mode, tint, mishnahStart, muted, rowRef, h
       >
         <div className="flex w-full items-center gap-4">
           <span className="h-px flex-1 bg-rule" />
-          <SafeHtml as="span" dir="rtl" lang="he" className="font-hebrew text-lg text-muted" html={segment.he} />
+          <SafeHtml as="span" dir="rtl" lang="he" className="font-hebrew text-lg text-muted" html={segment.he} stripBold />
           <span className="h-px flex-1 bg-rule" />
         </div>
         {mode === 'bilingual' && (
@@ -71,9 +71,9 @@ export function SegmentRow({ segment, mode, tint, mishnahStart, muted, rowRef, h
         </div>
       )}
       {heUnique ? (
-        <SafeDiffHtml dir="rtl" lang="he" className="he-text" html={segment.he} unique={heUnique} />
+        <SafeDiffHtml dir="rtl" lang="he" className="he-text" html={segment.he} unique={heUnique} stripBold />
       ) : (
-        <SafeHtml dir="rtl" lang="he" className="he-text" html={segment.he} />
+        <SafeHtml dir="rtl" lang="he" className="he-text" html={segment.he} stripBold />
       )}
       {mode === 'bilingual' &&
         (segment.en ? (

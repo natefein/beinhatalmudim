@@ -18,6 +18,7 @@ const KNOWN_TAGS = new Set([
   'a', 'b', 'big', 'br', 'div', 'em', 'font', 'i', 'p', 'small', 'span', 'strong', 'sub', 'sup', 'u',
 ]);
 const KEPT_TAGS = new Set(['b', 'i', 'em', 'strong']);
+const HEBREW_KEPT_TAGS = new Set(['i', 'em']);
 const VOID_TAGS = new Set(['br']);
 /** Tags where a repeated opener is a typo for the closer. */
 const NON_NESTING = new Set(['b', 'strong']);
@@ -92,7 +93,8 @@ function escapeText(s: string): string {
     .replace(/>/g, '&gt;');
 }
 
-function serialize(nodes: Node[]): string {
+function serialize(nodes: Node[], stripBold = false): string {
+  const kept = stripBold ? HEBREW_KEPT_TAGS : KEPT_TAGS;
   let out = '';
   nodes.forEach((n, i) => {
     if (n.type === 'text') {
@@ -109,8 +111,8 @@ function serialize(nodes: Node[]): string {
       out += '<br>';
       return;
     }
-    const inner = serialize(n.children);
-    if (KEPT_TAGS.has(n.name)) {
+    const inner = serialize(n.children, stripBold);
+    if (kept.has(n.name)) {
       out += inner.trim() === '' ? inner : `<${n.name}>${inner}</${n.name}>`;
     } else {
       out += inner; // unwrap presentation wrappers
@@ -119,16 +121,25 @@ function serialize(nodes: Node[]): string {
   return out;
 }
 
-/** Clean one Sefaria HTML string (Hebrew or English). Returns '' for null/empty input. */
-export function cleanText(html: unknown): string {
-  if (typeof html !== 'string' || html.trim() === '') return '';
-  let s = serialize(parse(html).children);
+function finalizeClean(s: string): string {
   s = s.replace(/[\u00a0\s]+/g, ' ');
   s = s.replace(/\s*<br>\s*/g, '<br>').replace(/(<br>){3,}/g, '<br><br>');
   s = s.replace(/^(\s|<br>)+|(\s|<br>)+$/g, '');
   // Drop empty formatting pairs left behind after deletions, e.g. "<i> </i>".
   s = s.replace(/<(b|i|em|strong)>\s*<\/\1>/g, ' ').replace(/ {2,}/g, ' ').trim();
   return s;
+}
+
+/** Clean one Sefaria HTML string (keeping <b>/<strong> for English Davidson literal emphasis). Returns '' for null/empty input. */
+export function cleanText(html: unknown): string {
+  if (typeof html !== 'string' || html.trim() === '') return '';
+  return finalizeClean(serialize(parse(html).children, false));
+}
+
+/** Clean one Hebrew/Aramaic Sefaria HTML string, unwrapping <b>/<strong> so Hebrew never renders bold. */
+export function cleanHebrewText(html: unknown): string {
+  if (typeof html !== 'string' || html.trim() === '') return '';
+  return finalizeClean(serialize(parse(html).children, true));
 }
 
 const ENTITY_MAP: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };

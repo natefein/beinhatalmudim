@@ -83,6 +83,31 @@ describe('SegmentRow', () => {
     expect(screen.getByRole('separator', { name: 'End of chapter' })).toBeTruthy();
     expect(screen.queryByText(TRANSLATION_UNAVAILABLE)).toBeNull();
   });
+
+  it('never renders bold tags in Hebrew text (with or without Diff), while preserving bold in English translations', () => {
+    const boldSeg: Segment = {
+      index: 1,
+      id: 'Berakhot 2a:1',
+      he: '<b>מַתְנִי׳</b> <strong>מֵאֵימָתַי</strong> קוֹרִין',
+      en: '<strong>MISHNA:</strong> <b>From when</b> does one recite',
+      kind: 'text',
+      isMishnah: true,
+    };
+
+    const { container, rerender } = render(<SegmentRow segment={boldSeg} mode="bilingual" />);
+    const he = container.querySelector('[lang="he"]')!;
+    const en = container.querySelector('[lang="en"]')!;
+    expect(he.querySelector('b, strong')).toBeNull();
+    expect(he.textContent).toBe('מַתְנִי׳ מֵאֵימָתַי קוֹרִין');
+    expect(en.querySelector('strong')?.textContent).toBe('MISHNA:');
+    expect(en.querySelector('b')?.textContent).toBe('From when');
+
+    // Diff highlights still work cleanly with bold stripped from Hebrew
+    rerender(<SegmentRow segment={boldSeg} mode="bilingual" heUnique={[false, true, false]} />);
+    const heDiff = container.querySelector('[lang="he"]')!;
+    expect(heDiff.querySelector('b, strong')).toBeNull();
+    expect(heDiff.querySelector('[data-diff="unique"]')?.textContent).toBe('מֵאֵימָתַי');
+  });
 });
 
 // ---------------------------------------------------------------- URL state (D-009, D-028)

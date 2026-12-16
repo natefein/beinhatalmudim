@@ -5,6 +5,11 @@
 import type { TractateId } from '../../app/tractates';
 import type { DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
 
+export interface SnippetOptions {
+  /** Hebrew text of the source span, used only to locate the matching segment when a live Sefaria link points past a re-segmented section's end. */
+  anchorHe?: string;
+}
+
 export interface TextRepository {
   /** Section lists, editions, licenses, snapshot date. Rejects if the manifest cannot be loaded. */
   getManifest(): Promise<DataManifest>;
@@ -13,7 +18,7 @@ export interface TextRepository {
   /** Precomputed parallels whose source lies in this section ([] for unknown or live-only tractates). */
   getParallelsForSection(talmud: Talmud, sectionId: string, tractate?: TractateId): Promise<ParallelEntry[]>;
   /** A Tosefta/Midrash/other-Bavli companion passage, or null if missing. */
-  getSnippet(snippetId: string): Promise<ExternalSnippet | null>;
+  getSnippet(snippetId: string, opts?: SnippetOptions): Promise<ExternalSnippet | null>;
   /** Ordered section summaries for a tractate's location picker (D-028). */
   getSectionsForTractate?(talmud: Talmud, tractate: TractateId): Promise<SectionSummary[]>;
 }

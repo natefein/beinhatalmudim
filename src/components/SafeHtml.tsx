@@ -10,18 +10,21 @@ import { type HTMLAttributes, type ReactNode, createElement } from 'react';
 import { tokenizeWords, wordIndexByChar } from '../core/hebrewDiff';
 
 export const ALLOWED_TAGS = ['b', 'i', 'em', 'strong', 'br'];
+export const HEBREW_ALLOWED_TAGS = ['i', 'em', 'br'];
 
-export function sanitize(html: string): string {
-  return DOMPurify.sanitize(html, { ALLOWED_TAGS, ALLOWED_ATTR: [] });
+export function sanitize(html: string, stripBold = false): string {
+  return DOMPurify.sanitize(html, { ALLOWED_TAGS: stripBold ? HEBREW_ALLOWED_TAGS : ALLOWED_TAGS, ALLOWED_ATTR: [] });
 }
 
 interface SafeHtmlProps extends Omit<HTMLAttributes<HTMLElement>, 'children' | 'dangerouslySetInnerHTML'> {
   html: string;
   as?: 'div' | 'p' | 'span';
+  /** Unwrap <b>/<strong> tags (used for Hebrew text, where emphasis is reserved for Diff/arrival highlights). */
+  stripBold?: boolean;
 }
 
-export function SafeHtml({ html, as = 'div', ...rest }: SafeHtmlProps) {
-  return createElement(as, { ...rest, dangerouslySetInnerHTML: { __html: sanitize(html) } });
+export function SafeHtml({ html, as = 'div', stripBold = false, ...rest }: SafeHtmlProps) {
+  return createElement(as, { ...rest, dangerouslySetInnerHTML: { __html: sanitize(html, stripBold) } });
 }
 
 // ---------------------------------------------------------------- sanitized markup -> tree
@@ -87,7 +90,7 @@ interface SafeDiffHtmlProps extends SafeHtmlProps {
   unique: readonly boolean[];
 }
 
-export function SafeDiffHtml({ html, unique, as = 'div', ...rest }: SafeDiffHtmlProps) {
+export function SafeDiffHtml({ html, unique, as = 'div', stripBold = false, ...rest }: SafeDiffHtmlProps) {
   const pieces = parseSanitized(sanitize(html));
   const acc: string[] = [];
   walkText(pieces, acc);
@@ -135,6 +138,7 @@ export function SafeDiffHtml({ html, unique, as = 'div', ...rest }: SafeDiffHtml
         offset += 1;
         return [createElement('br', { key: key++ })];
       }
+      if (stripBold && (p.tag === 'b' || p.tag === 'strong')) return render(p.children);
       return [createElement(p.tag, { key: key++ }, ...render(p.children))];
     });
 

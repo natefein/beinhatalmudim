@@ -6,7 +6,7 @@
 import { type TractateId, getTractateSectionSummaries, isAvailableTractate, isCuratedTractate } from '../../app/tractates';
 import type { SefariaLiveClient } from '../../lib/sefariaLiveClient';
 import type { DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
-import type { TextRepository } from './repository.interface';
+import type { SnippetOptions, TextRepository } from './repository.interface';
 import type { StaticJsonRepository } from './staticJsonRepository';
 
 export class HybridTextRepository implements TextRepository {
@@ -37,14 +37,14 @@ export class HybridTextRepository implements TextRepository {
     return Promise.resolve([]);
   }
 
-  async getSnippet(snippetId: string): Promise<ExternalSnippet | null> {
+  async getSnippet(snippetId: string, opts?: SnippetOptions): Promise<ExternalSnippet | null> {
     try {
       const staticSnippet = await this.staticRepo.getSnippet(snippetId);
       if (staticSnippet) return staticSnippet;
     } catch {
       // Fall through to live Sefaria hydration if the static asset lookup fails.
     }
-    return this.liveClient.getSnippet(snippetId);
+    return this.liveClient.getSnippet(snippetId, opts);
   }
 
   async getSectionsForTractate(talmud: Talmud, tractate: TractateId = 'berakhot'): Promise<SectionSummary[]> {

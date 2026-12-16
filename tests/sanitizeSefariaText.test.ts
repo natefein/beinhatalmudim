@@ -2,7 +2,7 @@
 
 import { describe, expect, it } from 'vitest';
 
-import { cleanText, inferLiveMishnahFlags, isBlank, isHadran, plainText, stripNikud } from '../src/lib/sanitizeSefariaText';
+import { cleanHebrewText, cleanText, inferLiveMishnahFlags, isBlank, isHadran, plainText, stripNikud } from '../src/lib/sanitizeSefariaText';
 
 describe('sanitizeSefariaText', () => {
   it('removes footnote markers together with nested footnote bodies', () => {
@@ -70,5 +70,13 @@ describe('sanitizeSefariaText', () => {
       { he: 'אָמַר רַבִּי יוֹחָנָן', en: 'Rabbi Yochanan said' },
     ];
     expect(inferLiveMishnahFlags('yerushalmi', segs)).toEqual([true, true, false, false]);
+  });
+
+  it('cleanHebrewText unwraps <b> and <strong> while keeping <i>/<em>/<br> and stripping footnotes', () => {
+    const raw =
+      '<b>וְהָיָה אִם שָׁמֹעַ</b> <strong>וּלְעָבְדוֹ</strong><sup class="footnote-marker">1</sup><i class="footnote">note</i> <i>דבר אחר</i><br>זו תפלה';
+    expect(cleanHebrewText(raw)).toBe('וְהָיָה אִם שָׁמֹעַ וּלְעָבְדוֹ <i>דבר אחר</i><br>זו תפלה');
+    // English cleanText still preserves <b> and <strong>
+    expect(cleanText('<strong>MISHNA:</strong> <b>Bold</b> text')).toBe('<strong>MISHNA:</strong> <b>Bold</b> text');
   });
 });

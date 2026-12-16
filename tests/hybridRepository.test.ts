@@ -2,7 +2,7 @@
 //   - Curated tractates (Berakhot) route strictly to StaticJsonRepository (precomputed parallels intact).
 //   - Live tractates (Shabbat, etc.) route strictly to SefariaLiveClient with [] parallels and 0 link fetches (D-005).
 
-import { describe, expect, it, vi } from 'vitest';
+import { beforeAll, describe, expect, it, vi } from 'vitest';
 
 import { ParallelService } from '../src/core/parallelService';
 import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
@@ -14,6 +14,11 @@ const jsonResponse = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
 
 describe('HybridTextRepository (D-028)', () => {
+  beforeAll(() => {
+    // Warm the lazy in-memory buildData() snapshot once outside individual 5s test timeouts.
+    inMemoryLoader();
+  }, 15_000);
+
   it('routes Berakhot strictly to StaticJsonRepository with precomputed parallels and zero live API calls', async () => {
     const fetchFn = vi.fn(async () => jsonResponse({}));
     const staticRepo = new StaticJsonRepository(inMemoryLoader());
@@ -161,6 +166,50 @@ describe('HybridTextRepository (D-028)', () => {
       expect(liveFetch).toHaveBeenCalledTimes(1); // cached section reused
     } finally {
       vi.stubGlobal('fetch', originalFetch);
+    }
+  });
+
+  it('passes the source Hebrew anchor from ParallelService.resolve so re-segmented Sifrei Devarim 41:25 snaps to segment 18', async () => {
+    const taanitSegs = Array.from({ length: 12 }, (_, i) =>
+      i === 10
+        ? 'וּמְנָא לַן דְּבִתְפִלָּה — דְּתַנְיָא: לְאַהֲבָה אֶת ה׳ אֱלֹהֵיכֶם וּלְעָבְדוֹ בְּכָל לְבַבְכֶם, אֵיזוֹ הִיא עֲבוֹדָה שֶׁהִיא בַּלֵּב — הֱוֵי אוֹמֵר: זוֹ תְּפִלָּה.'
+        : `שורה ${i + 1}`,
+    );
+    const sifreiSegs = Array.from({ length: 20 }, (_, i) =>
+      i === 17
+        ? '<b>דָּבָר אַחֵר: וּלְעָבְדוֹ – זוֹ תְּפִלָּה</b>; וְכִי יֵשׁ עֲבוֹדָה בַּלֵּב? בְּכָל לְבַבְכֶם — וּלְעָבְדוֹ – זוֹ תְּפִלָּה!'
+        : `פסקה ${i + 1}`,
+    );
+    const liveFetch = vi.fn(async (url: string) => {
+      if (url.includes('Taanit%202a')) {
+        return jsonResponse({
+          ref: 'Taanit 2a',
+          versions: [{ language: 'he', versionTitle: 'William Davidson Edition - Vocalized Aramaic', license: 'CC-BY-NC', text: taanitSegs }],
+        });
+      }
+      return jsonResponse({
+        ref: 'Sifrei Devarim 41',
+        indexTitle: 'Sifrei Devarim',
+        versions: [{ language: 'he', versionTitle: 'Sefaria Vocalized Edition', license: 'CC0', text: sifreiSegs }],
+      });
+    });
+
+    const hybrid = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: liveFetch as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+    const service = new ParallelService(hybrid);
+    const entry = await service.getEntry('bavli', '2a', 'p-taanit-2a.11--sifrei-devarim-41.25', 'taanit');
+    expect(entry).not.toBeNull();
+
+    const resolved = await service.resolve(entry!);
+    expect(resolved.passage?.kind).toBe('companion');
+    if (resolved.passage?.kind === 'companion') {
+      expect(resolved.passage.snippet.segments.map((s) => s.index)).toEqual([18]);
+      expect(resolved.passage.snippet.prevContext?.index).toBe(17);
+      expect(resolved.passage.snippet.nextContext?.index).toBe(19);
+      expect(resolved.passage.snippet.sefariaUrl).toBe('https://www.sefaria.org/Sifrei_Devarim.41.18');
+      expect(resolved.passage.snippet.segments[0]!.he).not.toMatch(/<\/?(b|strong)\b/i);
     }
   });
 });
