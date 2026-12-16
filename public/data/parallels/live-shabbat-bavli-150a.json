@@ -1,5 +1,166 @@
 [
   {
+    "id": "p-shabbat-150a.3--jerusalem-talmud-shabbat-23.3.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "150a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 150a:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "23:3",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shabbat 23:3:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Shabbat 23:3",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.23.3.1",
+    "reverseId": "p-jerusalem-talmud-shabbat-23.3.1--shabbat-150a.3",
+    "snippetId": null
+  },
+  {
+    "id": "p-shabbat-150a.3--tosefta-shabbat-18.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "150a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 150a:3"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat",
+      "sectionId": "Tosefta Shabbat 18",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Tosefta Shabbat 18:7",
+      "heRef": "תוספתא שבת י״ח:ז׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.18.7",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat 18:7"
+  },
+  {
+    "id": "p-shabbat-150a.5--tosefta-shabbat-lieberman-17.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "150a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 150a:5"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 17",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 17:11",
+      "heRef": "תוספתא שבת (ליברמן) י״ז:י״א"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).17.11",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 17:11"
+  },
+  {
+    "id": "p-shabbat-150a.5--tosefta-shabbat-18.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "150a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 150a:5"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat",
+      "sectionId": "Tosefta Shabbat 18",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Tosefta Shabbat 18:6",
+      "heRef": "תוספתא שבת י״ח:ו׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.18.6",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat 18:6"
+  },
+  {
+    "id": "p-shabbat-150a.5_6--avodah-zarah-7a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "150a",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 150a:5-6"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Avodah Zarah",
+      "sectionId": "Avodah Zarah 7a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Avodah Zarah 7a:8",
+      "heRef": "עבודה זרה ז׳ א:ח׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.7a.8",
+    "reverseId": null,
+    "snippetId": "Avodah Zarah 7a:8",
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-shabbat-150a.8_9--b-25b.11",
     "sourceRef": {
       "corpus": "bavli",

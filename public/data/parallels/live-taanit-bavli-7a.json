@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-taanit-7a.3_5--yoma-72b.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "7a",
+      "startSegment": 3,
+      "endSegment": 5,
+      "canonicalRef": "Taanit 7a:3-5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "72b",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Yoma 72b:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.72b.14",
+    "reverseId": "p-yoma-72b.14--taanit-7a.3_5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-taanit-7a.10_11--b-63b.12",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,6 +62,39 @@
     "sefariaUrl": "https://www.sefaria.org/Berakhot.63b.12",
     "reverseId": "p-b-63b.12--taanit-7a.10_11",
     "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-taanit-7a.10_11--makkot-10a.20",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "7a",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Taanit 7a:10-11"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Makkot",
+      "sectionId": "Makkot 10a",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Makkot 10a:20",
+      "heRef": "מכות י׳ א:כ׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Makkot.10a.20",
+    "reverseId": null,
+    "snippetId": "Makkot 10a:20",
     "provenance": "mesorat-hashas"
   }
 ]

@@ -20,10 +20,11 @@ export interface MesoratRawLink {
   _id: string;
   category: string;
   type: string;
-  index_title: string;
+  index_title?: string;
   ref: string;
   anchorRef: string;
   anchorRefExpanded?: string[];
+  sourceHeRef?: string;
 }
 
 /** "Shabbat 12b:3", "Shabbat 12b:3-5", "Shabbat 12b:3-13a:2", "Shabbat 12b" → parts (lines null = whole amud). */
@@ -96,8 +97,8 @@ export interface ClusterResult {
   talmudOther: Map<string, number>;
 }
 
-/** Clusters every Talmud-category link record anchored in Berakhot. */
-export function clusterBavliLinks(records: readonly MesoratRawLink[]): ClusterResult {
+/** Clusters every Talmud-category link record anchored in `sourceBook` (defaults to Berakhot). */
+export function clusterBavliLinks(records: readonly MesoratRawLink[], sourceBook = 'Berakhot'): ClusterResult {
   const allRecords = records;
   const unparsedBavli: string[] = [];
   const talmudOther = new Map<string, number>();
@@ -108,25 +109,26 @@ export function clusterBavliLinks(records: readonly MesoratRawLink[]): ClusterRe
     if (r.category !== 'Talmud') continue;
     const tgt = parseRef(r.ref);
     const src = parseRef(r.anchorRef);
-    if (!src || src.tractate !== 'Berakhot') continue;
-    if (!tgt && BAVLI.has(r.index_title)) unparsedBavli.push(r.ref);
+    if (!src || src.tractate !== sourceBook) continue;
+    if (!tgt && r.index_title && BAVLI.has(r.index_title)) unparsedBavli.push(r.ref);
     if (!tgt || !BAVLI.has(tgt.tractate)) {
-      talmudOther.set(r.index_title, (talmudOther.get(r.index_title) ?? 0) + 1);
+      const k = r.index_title ?? 'unknown';
+      talmudOther.set(k, (talmudOther.get(k) ?? 0) + 1);
       continue;
     }
     rawRecords++;
-    if (seen.has(r._id)) continue; // a within-Berakhot link is stored on both amudim
-    seen.add(r._id);
-    const within = tgt.tractate === 'Berakhot';
-    // Within Berakhot, read every link from its earlier end so each pair has one direction (but never from a broad end).
+    if (r._id && seen.has(r._id)) continue; // a within-tractate link is stored on both amudim
+    if (r._id) seen.add(r._id);
+    const within = tgt.tractate === sourceBook;
+    // Within the same tractate, read every link from its earlier end so each pair has one direction (but never from a broad end).
     const earlier = amudKey(tgt.amud) * 1000 + (tgt.start ?? 0) < amudKey(src.amud) * 1000 + (src.start ?? 0);
     if (within && !tgt.broad && (earlier || src.broad))
       links.push({ id: r._id, type: r.type || '(none)', src: tgt, tgt: src, within });
     else links.push({ id: r._id, type: r.type || '(none)', src, tgt, within });
   }
 
-  // ---------------------------------------------------------------- fan-out per Berakhot line
-  // Every Bavli link touching a Berakhot line counts (from either end of within-Berakhot links).
+  // ---------------------------------------------------------------- fan-out per source line
+  // Every Bavli link touching a source line counts (from either end of within-tractate links).
   const fanout = new Map<string, Set<string>>();
   const touch = (loc: Loc, tractate: string) => {
     if (loc.start == null) return;
@@ -138,7 +140,7 @@ export function clusterBavliLinks(records: readonly MesoratRawLink[]): ClusterRe
   };
   for (const l of links) {
     touch(l.src, l.tgt.tractate);
-    if (l.within) touch(l.tgt, 'Berakhot');
+    if (l.within) touch(l.tgt, sourceBook);
   }
   const fanOf = (amud: string, line: number | null) => (line == null ? 0 : fanout.get(`${amud}:${line}`)?.size ?? 0);
 

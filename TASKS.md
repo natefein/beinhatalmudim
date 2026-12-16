@@ -1,21 +1,22 @@
 # TASKS.md — Current State & Active Queue
 
 Living status file. Check here first for where things stand and what's next; `DECISIONS.md` holds the reasoning.
-Update this file whenever a task starts, finishes or changes. Last updated: 2026-12-16 (D-029 Bidirectional Cross-Tractate Mesoret HaShas live for the 7 catalog tractates).
+Update this file whenever a task starts, finishes or changes. Last updated: 2026-12-16 (D-030 Baseline Sefaria Parallels Across All 7 Live Catalog Tractates + Live Companion Snippet Hydration).
 
 ## Current State
 
-**Bein haTalmudim v1 + Phase 2 Steps 1–4 (through D-029) are live on `main`** (deployed by Vercel on push).
+**Bein haTalmudim v1 + Phase 2 (through D-030) are live on `main`** (deployed by Vercel on push).
 
-- **245/245 tests passing** across 11 test files; 1,306 static data files in `public/data/` (1,243 Berakhot/snippet files + 63 precomputed reverse parallel files for live catalog tractates).
-- **Hybrid Data Architecture (D-028, D-029):**
-  - **Curated static tractate (`Berakhot`):** Bavli Berakhot (125 amudim / 2,749 lines) and Yerushalmi Berakhot (58 halakhot / 655 lines), William Davidson / Guggenheimer editions, served statically from `public/data/` with full precomputed parallel indexes.
-  - **Live Sefaria v3 tractates (`Shabbat`, `Eruvin`, `Pesachim`, `Yoma`, `Sukkah`, `Megillah`, `Ta'anit`):** all 8 picker tractates enabled in both Talmuds via `HybridTextRepository` + `SefariaLiveClient` with versioned IndexedDB caching (`CACHE_SCHEMA_VERSION = 1`, silent in-memory fallback), shared pure sanitizer (`src/lib/sanitizeSefariaText.ts`), dynamic footer attribution, and honest live-text status pill in `SectionNotes`. Parallels remain strictly precomputed (zero runtime link fetches, D-005), now including **73 precomputed bidirectional Mesoret HaShas back-links** (`parallels/live-<tractate>-bavli-<amud>.json`, 63 sections) between Berakhot and the 7 live catalog tractates (D-029).
+- **256/256 tests passing** across 12 test files; **2,871** static data files in `public/data/` (1,243 Berakhot/snippet files untouched + 1,628 precomputed live-tractate parallel files; `raw/live-tractates/` is 8.9 MB, `public/data/` is 29 MB).
+- **Hybrid Data Architecture (D-028, D-029, D-030):**
+  - **Curated static tractate (`Berakhot`):** Bavli Berakhot (125 amudim / 2,749 lines) and Yerushalmi Berakhot (58 halakhot / 655 lines), William Davidson / Guggenheimer editions, served statically from `public/data/` with full precomputed Sefaria + Mesoret HaShas + Yefeh Einayim parallel indexes and static companion snippets.
+  - **Live Sefaria v3 tractates (`Shabbat`, `Eruvin`, `Pesachim`, `Yoma`, `Sukkah`, `Megillah`, `Ta'anit`):** all 8 picker tractates enabled in both Talmuds via `HybridTextRepository` + `SefariaLiveClient` (versioned IndexedDB caching `CACHE_SCHEMA_VERSION = 1`, `actualLanguage` guard, no 30-day caching of transient English misses, silent in-memory fallback, shared pure sanitizer `src/lib/sanitizeSefariaText.ts`, dynamic footer attribution).
+  - **Precomputed baseline parallels on all 7 live tractates (D-030):** **11,267** entries across **1,628** files (`parallels/live-<tractate>-<talmud>-<section>.json`) with zero runtime link fetches (D-005): `shared-mishnah` (1,281), `direct-talmud` (5,760, including 1,817 `mesorat-hashas` entries & all 73 D-029 Berakhot ↔ live7 back-links), `tosefta` (2,517), and `midrash` (1,709). Companion snippets (`tosefta`, `midrash`, non-catalog `bavli-other`) hydrate on demand via `SefariaLiveClient.getSnippet()` (IndexedDB-cached) when not present in `public/data/snippets/`.
   - **Canonical multi-tractate URLs:** `/bavli/<tractate>/<section>` and `/yerushalmi/<tractate>/<section>` with seamless `replaceState` normalization of legacy `/bavli/2a` and `/yerushalmi/1:1` links and `?compare=<sefariaRef>` reserved.
 - **Berakhot Sefaria-graph parallels:** Shared Mishnah, Direct Talmud, Tosefta, Midrash.
 - **Berakhot Mesoret HaShas, Option 1** (provenance `mesorat-hashas`, category `direct-talmud`): 17 within-Berakhot pivotable pairs plus 156 cross-tractate `bavli-other` snippets — **73 bidirectional & pivotable** into the 7 live catalog tractates (with precomputed reverse entries back to Berakhot, D-029) and **83 one-way** Sefaria-linked snippets for tractates outside the 8-tractate picker.
 - **Berakhot Yefeh Einayim `2a–64a`** (provenance `yefeh-einayim`, seven approved batches, the whole tractate): 125 approved entries (95 Midrash, 30 Yerushalmi); three are already Sefaria links and show as Sefaria entries, so 150 reader entries carry the Yefeh Einayim credit (Yerushalmi pairs count in both directions). Dibbur hamatchil kept on every entry.
-- Reader: 4 filter pills, target-aware ב/י badge, quiet "via …" credit, bilingual interface (ע · E), live tractate switcher.
+- Reader: 4 filter pills, target-aware ב/י badge, quiet "via …" credit, bilingual interface (ע · E), live tractate switcher, `SectionNotes` live pill rendered alongside whole-section spans and filter notices.
 
 ## Completed Milestones (details in `DECISIONS.md`)
 
@@ -25,6 +26,7 @@ Update this file whenever a task starts, finishes or changes. Last updated: 2026
 - [x] **Phase 2 Steps 1–2, provenance architecture, Mesoret HaShas & Yefeh Einayim `2a–64a`:** D-026 (data, as provenance), D-027 (live in the reader), and all seven Berakhot Yefeh Einayim batches (`2a–5b`, `6a–10b`, `11a–20b`, `21a–30b`, `31a–41a`, `41b–53a`, `53b–64a`).
 - [x] **D-028 — Hybrid Data Architecture:** shared pure sanitizer (`src/lib/sanitizeSefariaText.ts`), `SefariaLiveClient` with versioned IndexedDB cache, `HybridTextRepository`, multi-tractate canonical routes with legacy Berakhot normalization, dynamic live attribution, live status pill, all 8 picker tractates enabled, `npm run pack:context`, and `GEMINI.md`.
 - [x] **D-029 — Bidirectional Cross-Tractate Mesoret HaShas (Live Catalog Tractates):** precomputed reverse entries (`parallels/live-<tractate>-bavli-<amud>.json`, 73 entries across 63 sections) and in-app "Open as Primary" pivot between Berakhot and the 7 live catalog tractates, while keeping the remaining 83 cross-tractate Bavli links one-way with Sefaria links.
+- [x] **D-030 — Baseline Sefaria Parallels Across All 7 Live Catalog Tractates + Live Companion Snippet Hydration:** offline link/shape snapshots in `raw/live-tractates/` (`scripts/fetch-live-tractate-links.ts`), 11,267 precomputed baseline parallel entries across 1,628 Bavli & Yerushalmi sections (`scripts/build-live-tractate-parallels.ts`), `SefariaLiveClient.getSnippet()` on-demand companion hydration + `actualLanguage`/transient-cache hardenings, `SectionNotes` whole-span fix, and `tests/liveBaselineParallels.test.ts`.
 
 ## Up Next (Active Queue)
 

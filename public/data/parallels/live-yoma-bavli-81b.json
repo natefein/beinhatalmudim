@@ -1,5 +1,99 @@
 [
   {
+    "id": "p-yoma-81b.1_11--jerusalem-talmud-yoma-8.3.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "81b",
+      "startSegment": 1,
+      "endSegment": 11,
+      "canonicalRef": "Yoma 81b:1-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "8:3",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Yoma 8:3:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.3.10",
+    "reverseId": "p-jerusalem-talmud-yoma-8.3.10--yoma-81a.1_22",
+    "snippetId": null
+  },
+  {
+    "id": "p-yoma-81b.2_3--rosh-hashanah-9a.5_7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "81b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 81b:2-3"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Rosh Hashanah",
+      "sectionId": "Rosh Hashanah 9a",
+      "startSegment": 5,
+      "endSegment": 7,
+      "canonicalRef": "Rosh Hashanah 9a:5-7",
+      "heRef": "ראש השנה ט׳ א:ה׳-ז׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.9a.5-7",
+    "reverseId": null,
+    "snippetId": "Rosh Hashanah 9a:5-7",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-81b.2_3--sifra-emor-chapter-14-5_6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "81b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 81b:2-3"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Emor, Chapter 14 5",
+      "canonicalRef": "Sifra, Emor, Chapter 14 5-6",
+      "heRef": "ספרא, אמור, פרק יד ה׳-ו׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Emor,_Chapter_14.5-6",
+    "reverseId": null,
+    "snippetId": "Sifra, Emor, Chapter 14 5-6"
+  },
+  {
     "id": "p-yoma-81b.4--b-8b.2_3",
     "sourceRef": {
       "corpus": "bavli",
@@ -64,5 +158,37 @@
     "reverseId": "p-b-36b.14_15--yoma-81b.5_6",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-81b.6--mekhilta-derabbi-shimon-ben-yochai-additions-3.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "81b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Yoma 81b:6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Mekhilta DeRabbi Shimon Ben Yochai",
+      "sectionId": "Mekhilta DeRabbi Shimon Ben Yochai, Additions 3",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Mekhilta DeRabbi Shimon Ben Yochai, Additions 3:5",
+      "heRef": "מכילתא דרבי שמעון בן יוחאי, הוספה ג׳:ה׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Shimon_Ben_Yochai,_Additions.3.5",
+    "reverseId": null,
+    "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai, Additions 3:5"
   }
 ]

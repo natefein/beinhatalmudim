@@ -1,5 +1,132 @@
 [
   {
+    "id": "p-megillah-19b.1_15--jerusalem-talmud-megillah-2.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "19b",
+      "startSegment": 1,
+      "endSegment": 15,
+      "canonicalRef": "Megillah 19b:1-15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "2:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Megillah 2:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.2.5.2",
+    "reverseId": "p-jerusalem-talmud-megillah-2.5.2--megillah-19b.1_15",
+    "snippetId": null
+  },
+  {
+    "id": "p-megillah-19b.5--jerusalem-talmud-megillah-4.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "19b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Megillah 19b:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "4:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Megillah 4:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.4.1.5",
+    "reverseId": "p-jerusalem-talmud-megillah-4.1.5--megillah-19b.5",
+    "snippetId": null
+  },
+  {
+    "id": "p-megillah-19b.6--jerusalem-talmud-megillah-2.5.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "19b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Megillah 19b:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "2:5",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Megillah 2:5:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Megillah 2:4",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.2.5.1",
+    "reverseId": "p-jerusalem-talmud-megillah-2.5.1--megillah-19b.6",
+    "snippetId": null
+  },
+  {
+    "id": "p-megillah-19b.14_15--chullin-15b.11_14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "19b",
+      "startSegment": 14,
+      "endSegment": 15,
+      "canonicalRef": "Megillah 19b:14-15"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Chullin",
+      "sectionId": "Chullin 15b",
+      "startSegment": 11,
+      "endSegment": 14,
+      "canonicalRef": "Chullin 15b:11-14",
+      "heRef": "חולין ט״ו ב:י״א"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.15b.11-14",
+    "reverseId": null,
+    "snippetId": "Chullin 15b:11-14",
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-megillah-19b.15--b-15a.17_18",
     "sourceRef": {
       "corpus": "bavli",

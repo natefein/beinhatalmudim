@@ -1,5 +1,68 @@
 [
   {
+    "id": "p-taanit-24a.1_18--jerusalem-talmud-taanit-4.2.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "24a",
+      "startSegment": 1,
+      "endSegment": 18,
+      "canonicalRef": "Taanit 24a:1-18"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Taanit",
+      "sectionId": "4:2",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Taanit 4:2:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.4.2.6",
+    "reverseId": "p-jerusalem-talmud-taanit-4.2.6--taanit-17a.1_15",
+    "snippetId": null
+  },
+  {
+    "id": "p-taanit-24a.13--shir-hashirim-rabbah-4.1.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "24a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Taanit 24a:13"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Shir HaShirim Rabbah",
+      "sectionId": "Shir HaShirim Rabbah 4:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shir HaShirim Rabbah 4:1:3",
+      "heRef": "שיר השירים רבה ד׳:א׳:ג׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shir_HaShirim_Rabbah.4.1.3",
+    "reverseId": null,
+    "snippetId": "Shir HaShirim Rabbah 4:1:3"
+  },
+  {
     "id": "p-taanit-24a.18--b-20a.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,5 +94,68 @@
     "reverseId": "p-b-20a.4--taanit-24a.18",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-taanit-24a.18--sanhedrin-106b.12_14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "24a",
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Taanit 24a:18"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sanhedrin",
+      "sectionId": "Sanhedrin 106b",
+      "startSegment": 12,
+      "endSegment": 14,
+      "canonicalRef": "Sanhedrin 106b:12-14",
+      "heRef": "סנהדרין ק״ו ב:י״ב-י״ד"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.106b.12-14",
+    "reverseId": null,
+    "snippetId": "Sanhedrin 106b:12-14",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-taanit-24a.18--tanna-debei-eliyahu-zuta-additions-to-seder-eliyahu-zuta-mavo-53",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "24a",
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Taanit 24a:18"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Tanna DeBei Eliyahu Zuta",
+      "sectionId": "Tanna DeBei Eliyahu Zuta, Additions to Seder Eliyahu Zuta, Mavo 53",
+      "canonicalRef": "Tanna DeBei Eliyahu Zuta, Additions to Seder Eliyahu Zuta, Mavo 53",
+      "heRef": "תנא דבי אליהו זוטא, נספחים לסדר אליהו זוטא, מבוא נ״ג"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tanna_DeBei_Eliyahu_Zuta,_Additions_to_Seder_Eliyahu_Zuta,_Mavo.53",
+    "reverseId": null,
+    "snippetId": "Tanna DeBei Eliyahu Zuta, Additions to Seder Eliyahu Zuta, Mavo 53"
   }
 ]

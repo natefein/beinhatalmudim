@@ -121,7 +121,9 @@ describe('Mesoret HaShas, Option 1 (D-026)', () => {
 
     expect(liveBidirectional).toBe(73);
     expect(oneWayOther).toBe(83);
-    expect(result.liveEntries).toHaveLength(73);
+    expect(
+      result.liveEntries.filter((e) => e.provenance === 'mesorat-hashas' && e.targetRef.book === 'Berakhot'),
+    ).toHaveLength(73);
     expect(result.counts['mesorat.liveReverseEntries']).toBe(73);
     expect(result.counts['mesorat.liveReverseSections']).toBe(63);
   });

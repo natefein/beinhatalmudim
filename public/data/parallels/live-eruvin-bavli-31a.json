@@ -1,5 +1,69 @@
 [
   {
+    "id": "p-eruvin-31a.10_11--pesachim-35a.4_5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "31a",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Eruvin 31a:10-11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35a",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 35a:4-5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.35a.4-5",
+    "reverseId": "p-pesachim-35a.4_5--eruvin-31a.10_11",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-31a.10_11--jerusalem-talmud-eruvin-3.2.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "31a",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Eruvin 31a:10-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "3:2",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Eruvin 3:2:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Eruvin 3:2",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.3.2.1",
+    "reverseId": "p-jerusalem-talmud-eruvin-3.2.1--eruvin-31a.10_11",
+    "snippetId": null
+  },
+  {
     "id": "p-eruvin-31a.12--b-47a.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -29,6 +93,134 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Berakhot.47a.14",
     "reverseId": "p-b-47a.14--eruvin-31a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-31a.12--eruvin-17b.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "31a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Eruvin 31a:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "17b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Eruvin 17b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.17b.8",
+    "reverseId": "p-eruvin-17b.8--eruvin-31a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-31a.12--pesachim-35b.2_3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "31a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Eruvin 31a:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Pesachim 35b:2-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.35b.2-3",
+    "reverseId": "p-pesachim-35b.2_3--eruvin-31a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-31a.12--shabbat-127b.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "31a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Eruvin 31a:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "127b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Shabbat 127b:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.127b.15",
+    "reverseId": "p-shabbat-127b.15--eruvin-31a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-31a.12--sukkah-35b.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "31a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Eruvin 31a:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "35b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Sukkah 35b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.35b.8",
+    "reverseId": "p-sukkah-35b.8--eruvin-31a.12",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   }

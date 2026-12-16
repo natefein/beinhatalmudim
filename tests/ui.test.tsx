@@ -13,6 +13,7 @@ import { DEFAULT_LOCATION, formatLocation, parseLocation } from '../src/app/urlS
 import { AttributionFooter } from '../src/components/AttributionFooter';
 import { SafeDiffHtml, SafeHtml, plainTextOf, sanitize } from '../src/components/SafeHtml';
 import { SegmentRow, TRANSLATION_UNAVAILABLE } from '../src/components/SegmentRow';
+import { SectionNotes } from '../src/components/SectionNotes';
 import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
 import { StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
 import type { DataManifest, Segment } from '../src/core/types';
@@ -749,7 +750,7 @@ describe('Tractate and daf / halakha pickers', () => {
 
     await waitFor(() => expect(path()).toBe('/bavli/shabbat/2a'));
     await screen.findByRole('heading', { name: 'Shabbat 2a' });
-    expect(screen.getByRole('status').textContent).toBe('Live Sefaria text · Curated parallels are currently in Berakhot');
+    expect(screen.getByRole('status').textContent).toBe('Live Sefaria text · Sefaria parallels (curated commentaries in Berakhot)');
     const footer = screen.getByRole('contentinfo', { name: 'Sources and licenses' });
     expect(footer.textContent).toContain('Fetched live from the Sefaria API.');
     expect(footer.textContent).toContain('William Davidson Edition - Vocalized Aramaic (CC-BY-NC)');
@@ -917,5 +918,188 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     await waitFor(() => expect(plain.textContent).toContain('Yerushalmi Berakhot 1:1:1'));
     expect(plain.querySelector('[data-provenance]')).toBeNull();
     expect(document.querySelector('[data-curated-note]')).toBeNull();
+  });
+});
+
+// ---------------------------------------------------------------- Live catalog baseline parallels (D-030)
+describe('Live catalog baseline parallels in the reader (D-030)', () => {
+  const companion = () => screen.getByRole('complementary');
+  const header = async () => (await waitFor(() => document.querySelector<HTMLElement>('[data-companion-header]')))!;
+
+  it('renders Sukkah 2a margin badges, pivots Shared Mishnah to Yerushalmi Sukkah 1:1, and hydrates Tosefta snippets on demand', async () => {
+    const fetchFn = vi.fn(async (url: string) => {
+      if (url.includes('Sukkah%202a')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Sukkah 2a',
+            heRef: 'סוכה ב׳ א',
+            versions: [
+              {
+                language: 'he',
+                versionTitle: 'William Davidson Edition - Vocalized Aramaic',
+                license: 'CC-BY-NC',
+                text: Array.from({ length: 12 }, (_, i) => (i === 0 ? 'סוכה שהיא גבוהה למעלה מעשרים אמה' : `שורה ${i + 1}`)),
+              },
+              {
+                language: 'en',
+                actualLanguage: 'en',
+                versionTitle: 'William Davidson Edition - English',
+                license: 'CC-BY-NC',
+                text: Array.from({ length: 12 }, (_, i) => (i === 0 ? 'MISHNA: A sukka that is higher than twenty cubits' : `Line ${i + 1}`)),
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      if (url.includes('Jerusalem%20Talmud%20Sukkah%201%3A1')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Jerusalem Talmud Sukkah 1:1',
+            versions: [
+              {
+                language: 'he',
+                versionTitle: 'The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015',
+                license: 'CC-BY',
+                text: ['משנה: סוכה שהיא גבוהה', 'הלכה: גמרא ירושלמי', 'עוד קטע בירושלמי'],
+              },
+              {
+                language: 'en',
+                actualLanguage: 'en',
+                versionTitle: 'The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015',
+                license: 'CC-BY',
+                text: ['Mishnah: A sukkah that is tall', 'Halakhah: Yerushalmi discussion', 'More Yerushalmi text'],
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      if (url.includes('Jerusalem%20Talmud%20Sukkah%201%3A2')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Jerusalem Talmud Sukkah 1:2',
+            versions: [
+              {
+                language: 'he',
+                versionTitle: 'The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015',
+                license: 'CC-BY',
+                text: ['משנה: והשאינה גבוהה'],
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      if (url.includes('Tosefta%20Eruvin%201')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Tosefta Eruvin 1',
+            indexTitle: 'Tosefta Eruvin',
+            versions: [
+              { language: 'he', versionTitle: 'Vilna Edition', license: 'Public Domain', text: ['מבוי שהוא גבוה מעשרים אמה', 'שורה שנייה'] },
+              { language: 'en', actualLanguage: 'en', versionTitle: 'Sefaria Community Translation', license: 'CC0', text: ['An alleyway higher than twenty cubits', 'Second line'] },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      return new Response('Not found', { status: 404 });
+    });
+
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+    window.history.replaceState(null, '', '/bavli/sukkah/2a');
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+
+    await screen.findByRole('heading', { name: 'Sukkah 2a' });
+
+    // Margin badges render from precomputed parallels/live-sukkah-bavli-2a.json (zero link API calls)
+    const mishnahBtn = await waitFor(() => {
+      const b = primary().querySelector<HTMLButtonElement>('button[data-category="shared-mishnah"][data-span="Sukkah 2a:1-2"]');
+      expect(b).toBeTruthy();
+      return b!;
+    });
+    expect(mishnahBtn.querySelector('text')!.textContent).toBe('מ');
+
+    const toseftaBtn = await waitFor(() => {
+      const b = primary().querySelector<HTMLButtonElement>('button[data-category="tosefta"][data-span="Sukkah 2a:3-4"]');
+      expect(b).toBeTruthy();
+      return b!;
+    });
+    expect(toseftaBtn.querySelector('text')!.textContent).toBe('ת');
+
+    // Clicking Tosefta badge hydrates Tosefta Eruvin 1:1 on demand via SefariaLiveClient.getSnippet()
+    fireEvent.click(toseftaBtn);
+    const hTosefta = await header();
+    await waitFor(() => expect(hTosefta.textContent).toContain('Tosefta Eruvin 1:1'));
+    await waitFor(() => expect(companion().textContent).toContain('מבוי שהוא גבוה מעשרים אמה'));
+    expect(companion().textContent).toContain('An alleyway higher than twenty cubits');
+    expect(companion().textContent).toContain('Vilna Edition (Public Domain)');
+
+    // Clicking Shared Mishnah badge opens the Shared Mishnah group; selecting Yerushalmi Sukkah 1:1:1 allows pivoting
+    fireEvent.click(mishnahBtn);
+    const jt11Btn = await within(companion()).findByRole('button', { name: /Yerushalmi Sukkah 1:1:1/ });
+    fireEvent.click(jt11Btn);
+    await waitFor(() => expect(companion().textContent).toContain('Mishnah: A sukkah that is tall'));
+    fireEvent.click(within(companion()).getByRole('button', { name: /Open as Primary/ }));
+
+    await waitFor(() => expect(path()).toContain('/yerushalmi/sukkah/1:1'));
+    await screen.findByRole('heading', { name: 'Yerushalmi Sukkah 1:1' });
+  });
+
+  it('renders whole-section parallel pills and allFiltered notices alongside the live status pill in SectionNotes', () => {
+    const onOpen = vi.fn();
+    const wholeSourceRef = {
+      corpus: 'bavli' as const,
+      book: 'Sukkah',
+      sectionId: '2a',
+      canonicalRef: 'Sukkah 2a',
+    };
+    const wholeSpan = {
+      key: 'Sukkah 2a',
+      sourceRef: wholeSourceRef,
+      entries: [
+        {
+          id: 'p-test-whole',
+          sourceRef: wholeSourceRef,
+          targetRef: { corpus: 'yerushalmi' as const, book: 'Jerusalem Talmud Sukkah', sectionId: '1:1', startSegment: 1, endSegment: 1, canonicalRef: 'Jerusalem Talmud Sukkah 1:1:1' },
+          category: 'direct-talmud' as const,
+          sources: ['direct-talmud' as const],
+          linkTypes: ['related passage'],
+          note: null,
+          sourceAnchor: null,
+          sefariaUrl: 'https://www.sefaria.org/Jerusalem_Talmud_Sukkah.1.1.1',
+          reverseId: null,
+          snippetId: null,
+        },
+      ],
+      icons: [{ category: 'direct-talmud' as const, count: 1 }],
+    };
+
+    render(
+      <SectionNotes
+        talmud="bavli"
+        wholeSpans={[wholeSpan]}
+        empty={false}
+        allFiltered={true}
+        isLive={true}
+        activeKey={null}
+        onOpen={onOpen}
+      />,
+    );
+
+    expect(screen.getByRole('status').textContent).toBe('Live Sefaria text · Sefaria parallels (curated commentaries in Berakhot)');
+    const wholeBtn = screen.getByRole('button', { name: /Whole-section parallel/ });
+    expect(wholeBtn).toBeTruthy();
+    fireEvent.click(wholeBtn);
+    expect(onOpen).toHaveBeenCalledWith(wholeSpan, 'direct-talmud');
+    expect(screen.getByText(/hidden by your filters/i)).toBeTruthy();
   });
 });

@@ -1,5 +1,68 @@
 [
   {
+    "id": "p-eruvin-30a.1_21--jerusalem-talmud-shabbat-16.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "30a",
+      "startSegment": 1,
+      "endSegment": 21,
+      "canonicalRef": "Eruvin 30a:1-21"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "16:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 16:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.16.3.3",
+    "reverseId": "p-jerusalem-talmud-shabbat-16.3.3--eruvin-30a.1_21",
+    "snippetId": null
+  },
+  {
+    "id": "p-eruvin-30a.2--tosefta-eruvin-6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "30a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Eruvin 30a:2"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Eruvin",
+      "sectionId": "Tosefta Eruvin 6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tosefta Eruvin 6:2",
+      "heRef": "תוספתא עירובין ו׳:ב׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin.6.2",
+    "reverseId": null,
+    "snippetId": "Tosefta Eruvin 6:2"
+  },
+  {
     "id": "p-eruvin-30a.8--b-35b.16_17",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,5 +94,68 @@
     "reverseId": "p-b-35b.16_17--eruvin-30a.8",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-30a.12_13--eruvin-81a.8_9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "30a",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Eruvin 30a:12-13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "81a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Eruvin 81a:8-9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.81a.8-9",
+    "reverseId": "p-eruvin-81a.8_9--eruvin-30a.12_13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-30a.13--jerusalem-talmud-eruvin-3.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "30a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Eruvin 30a:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "3:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Eruvin 3:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.3.1.9",
+    "reverseId": "p-jerusalem-talmud-eruvin-3.1.9--eruvin-30a.13",
+    "snippetId": null
   }
 ]

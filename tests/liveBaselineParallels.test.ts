@@ -1,0 +1,134 @@
+// Offline pipeline & data integrity tests for D-030:
+//   - All 7 live catalog tractates have precomputed baseline parallel files for both Bavli and Yerushalmi.
+//   - Zero dangling reverseId pointers across every live and Berakhot parallel file.
+//   - Sukkah 2a has bidirectional Shared Mishnah -> Jerusalem Talmud Sukkah 1:1 plus direct Talmud & Tosefta entries.
+//   - All 73 D-029 Berakhot <-> live7 Mesoret HaShas bidirectional pairs remain intact.
+
+import { describe, expect, it } from 'vitest';
+
+import { TRACTATES, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
+import { ParallelService } from '../src/core/parallelService';
+import { liveParallelsFile, parallelsFile } from '../src/core/paths';
+import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
+import { StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
+import type { ParallelEntry, Talmud } from '../src/core/types';
+import { MemoryLiveCache, SefariaLiveClient } from '../src/lib/sefariaLiveClient';
+import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
+
+const LIVE_TRACTATES = TRACTATES.filter((t) => !isCuratedTractate(t));
+
+describe('Live catalog tractate baseline parallels (D-030)', () => {
+  const files = builtFiles();
+  const liveParallelEntries = new Map<string, ParallelEntry[]>();
+  const allEntriesById = new Map<string, { file: string; entry: ParallelEntry }>();
+
+  for (const [path, raw] of files) {
+    if (!path.startsWith('parallels/')) continue;
+    const entries = JSON.parse(raw) as ParallelEntry[];
+    if (path.startsWith('parallels/live-')) liveParallelEntries.set(path, entries);
+    for (const entry of entries) {
+      allEntriesById.set(entry.id, { file: path, entry });
+    }
+  }
+
+  it('produces precomputed parallel files for both Bavli and Yerushalmi across all 7 live tractates', () => {
+    for (const tractate of LIVE_TRACTATES) {
+      const bavliFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-bavli-`));
+      const jtFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-yerushalmi-`));
+      expect(bavliFiles.length, `${tractate} bavli`).toBeGreaterThan(20);
+      expect(jtFiles.length, `${tractate} yerushalmi`).toBeGreaterThan(15);
+
+      const tractateEntries = [...bavliFiles, ...jtFiles].flatMap((p) => liveParallelEntries.get(p)!);
+      const cats = new Set(tractateEntries.map((e) => e.category));
+      expect(cats, tractate).toEqual(new Set(['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash']));
+    }
+  });
+
+  it('maintains 100% valid reverseId pointers with zero dangling references across all built parallel files', () => {
+    let checked = 0;
+    const dangling: string[] = [];
+    const badTarget: string[] = [];
+
+    for (const [id, { entry }] of allEntriesById) {
+      if (!entry.reverseId) continue;
+      checked++;
+      const target = allEntriesById.get(entry.reverseId);
+      if (!target) {
+        dangling.push(`${id} -> ${entry.reverseId}`);
+        continue;
+      }
+      // For cross-amud spans (D-011/D-014), multiple amud entries legitimately share one reverse entry
+      // anchored at the starting amud; verify the reverse entry's source matches our target and points back.
+      if (target.entry.sourceRef.canonicalRef !== entry.targetRef.canonicalRef || !target.entry.reverseId) {
+        badTarget.push(`${id} -> ${entry.reverseId}`);
+      }
+
+      // Also verify the reverse entry lives in the exact file the repository looks up
+      const t = entry.targetRef;
+      if (t.corpus === 'bavli' || t.corpus === 'yerushalmi' || t.corpus === 'bavli-other') {
+        const targetTractate = tractateIdForBookTitle(t.book);
+        if (targetTractate) {
+          const targetTalmud: Talmud = t.corpus === 'yerushalmi' ? 'yerushalmi' : 'bavli';
+          const bareSec = t.corpus === 'bavli-other' ? t.sectionId.split(' ').at(-1)! : t.sectionId;
+          const expectedFile = isCuratedTractate(targetTractate)
+            ? parallelsFile(targetTalmud, bareSec)
+            : liveParallelsFile(targetTractate, targetTalmud, bareSec);
+          expect(target.file, `${id} expected file`).toBe(expectedFile);
+        }
+      }
+    }
+
+    expect(dangling).toEqual([]);
+    expect(badTarget).toEqual([]);
+    expect(checked).toBeGreaterThan(5000);
+  });
+
+  it('connects Sukkah 2a bidirectionally to Jerusalem Talmud Sukkah 1:1 via Shared Mishnah and resolves both directions', async () => {
+    const sukkah2a = liveParallelEntries.get(liveParallelsFile('sukkah', 'bavli', '2a')) ?? [];
+    const jt11 = liveParallelEntries.get(liveParallelsFile('sukkah', 'yerushalmi', '1:1')) ?? [];
+
+    const shared = sukkah2a.find(
+      (e) =>
+        e.category === 'shared-mishnah' &&
+        e.targetRef.corpus === 'yerushalmi' &&
+        e.targetRef.book === 'Jerusalem Talmud Sukkah' &&
+        e.targetRef.sectionId === '1:1',
+    );
+    expect(shared).toBeDefined();
+    expect(shared!.reverseId).toBeTruthy();
+
+    const reverse = jt11.find((e) => e.id === shared!.reverseId);
+    expect(reverse).toBeDefined();
+    expect(reverse!.category).toBe('shared-mishnah');
+    expect(reverse!.targetRef.book).toBe('Sukkah');
+    expect(reverse!.targetRef.sectionId).toBe('2a');
+    expect(reverse!.reverseId).toBe(shared!.id);
+
+    // Also has Direct Talmud and Tosefta connections on Sukkah 2a
+    expect(sukkah2a.some((e) => e.category === 'direct-talmud')).toBe(true);
+    expect(sukkah2a.some((e) => e.category === 'tosefta' && e.snippetId === e.targetRef.canonicalRef)).toBe(true);
+
+    // Verify ParallelService.getReverse works symmetrically through HybridTextRepository with 0 live calls
+    const hybrid = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ cache: new MemoryLiveCache() }),
+    );
+    const service = new ParallelService(hybrid);
+    expect((await service.getReverse(shared!))?.id).toBe(reverse!.id);
+    expect((await service.getReverse(reverse!))?.id).toBe(shared!.id);
+  });
+
+  it('preserves all 73 D-029 bidirectional Berakhot <-> live7 Mesoret HaShas pairs', () => {
+    const berakhotCross = [...allEntriesById.values()]
+      .filter(({ file, entry }) => !file.startsWith('parallels/live-') && entry.provenance === 'mesorat-hashas' && entry.targetRef.corpus === 'bavli-other')
+      .map(({ entry }) => entry);
+    const bidirectional = berakhotCross.filter((e) => e.reverseId !== null);
+    expect(bidirectional).toHaveLength(73);
+    for (const fwd of bidirectional) {
+      const rev = allEntriesById.get(fwd.reverseId!);
+      expect(rev, fwd.id).toBeDefined();
+      expect(rev!.entry.targetRef.book).toBe('Berakhot');
+      expect(rev!.entry.reverseId).toBe(fwd.id);
+    }
+  });
+});

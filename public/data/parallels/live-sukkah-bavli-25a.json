@@ -1,5 +1,69 @@
 [
   {
+    "id": "p-sukkah-25a.3--eruvin-50b.7_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "25a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Sukkah 25a:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "50b",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Eruvin 50b:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.50b.7-8",
+    "reverseId": "p-eruvin-50b.7_8--sukkah-25a.3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-sukkah-25a.4--jerusalem-talmud-sukkah-2.5.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "25a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Sukkah 25a:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "2:5",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Sukkah 2:5:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Sukkah 2:4",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.2.5.1",
+    "reverseId": "p-jerusalem-talmud-sukkah-2.5.1--sukkah-25a.4",
+    "snippetId": null
+  },
+  {
     "id": "p-sukkah-25a.5_6--b-11a.4_6",
     "sourceRef": {
       "corpus": "bavli",
@@ -64,5 +128,69 @@
     "reverseId": "p-b-16a.20_21--sukkah-25a.5_6",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-sukkah-25a.9--shemot-rabbah-20.19",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "25a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Sukkah 25a:9"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Shemot Rabbah",
+      "sectionId": "Shemot Rabbah 20",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Shemot Rabbah 20:19",
+      "heRef": "שמות רבה כ׳:י״ט"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shemot_Rabbah.20.19",
+    "reverseId": null,
+    "snippetId": "Shemot Rabbah 20:19"
+  },
+  {
+    "id": "p-sukkah-25a.11--sifrei-bamidbar-68.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "25a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Sukkah 25a:11"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Bamidbar",
+      "sectionId": "Sifrei Bamidbar 68",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifrei Bamidbar 68:1",
+      "heRef": "ספרי במדבר ס״ח:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.68.1",
+    "reverseId": null,
+    "snippetId": "Sifrei Bamidbar 68:1"
   }
 ]

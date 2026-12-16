@@ -37,7 +37,7 @@ describe('HybridTextRepository (D-028)', () => {
     expect(fetchFn).not.toHaveBeenCalled();
   });
 
-  it('routes Shabbat text to SefariaLiveClient and serves precomputed reverse back-links with 0 Sefaria link calls (D-005, D-029)', async () => {
+  it('routes Shabbat text to SefariaLiveClient and serves precomputed baseline & Berakhot back-links with 0 Sefaria link calls (D-005, D-029, D-030)', async () => {
     const fetchFn = vi.fn(async () =>
       jsonResponse({
         ref: 'Shabbat 2a',
@@ -54,9 +54,13 @@ describe('HybridTextRepository (D-028)', () => {
     const hybrid = new HybridTextRepository(staticRepo, liveClient);
     const service = new ParallelService(hybrid);
 
-    // Live amud without Berakhot back-links returns [] with 0 Sefaria API calls
-    expect(await hybrid.getParallelsForSection('bavli', '2a', 'shabbat')).toEqual([]);
-    expect(await service.getMarginSpans('bavli', '2a', 'shabbat')).toEqual([]);
+    // Live amud loads precomputed baseline parallels from static parallels/live-*.json with 0 Sefaria API calls (D-005, D-030)
+    const shabbat2aParallels = await hybrid.getParallelsForSection('bavli', '2a', 'shabbat');
+    expect(shabbat2aParallels.length).toBeGreaterThan(0);
+    expect(shabbat2aParallels.some((e) => e.category === 'shared-mishnah')).toBe(true);
+    expect((await service.getMarginSpans('bavli', '2a', 'shabbat')).length).toBeGreaterThan(0);
+    // Out-of-range section returns [] with 0 Sefaria API calls
+    expect(await hybrid.getParallelsForSection('bavli', '999a', 'shabbat')).toEqual([]);
     expect(fetchFn).toHaveBeenCalledTimes(0);
 
     // Live amud WITH precomputed Berakhot back-link loads from static parallels/live-*.json with 0 Sefaria API calls
@@ -86,6 +90,37 @@ describe('HybridTextRepository (D-028)', () => {
     expect(sec).not.toBeNull();
     expect(sec!.isLive).toBe(true);
     expect(sec!.displayTitle).toBe('Shabbat 2a');
+    expect(fetchFn).toHaveBeenCalledTimes(1);
+  });
+
+  it('serves static Berakhot snippets with 0 liveClient calls and falls back to SefariaLiveClient.getSnippet for live-tractate snippets (D-030)', async () => {
+    const fetchFn = vi.fn(async () =>
+      jsonResponse({
+        ref: 'Tosefta Sukkah 1',
+        indexTitle: 'Tosefta Sukkah',
+        versions: [
+          { language: 'he', versionTitle: 'Vilna Edition', license: 'Public Domain', text: ['סוכה גבוהה', 'שורה שנייה'] },
+          { language: 'en', actualLanguage: 'en', versionTitle: 'Sefaria Community Translation', license: 'CC0', text: ['A tall sukkah', 'Second line'] },
+        ],
+      }),
+    );
+    const staticRepo = new StaticJsonRepository(inMemoryLoader());
+    const liveClient = new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() });
+    const hybrid = new HybridTextRepository(staticRepo, liveClient);
+
+    // Curated Berakhot static snippet resolves locally with 0 live API calls
+    const berakhotSnip = await hybrid.getSnippet('Tosefta Berakhot 1:1');
+    expect(berakhotSnip).not.toBeNull();
+    expect(berakhotSnip!.corpus).toBe('tosefta');
+    expect(fetchFn).toHaveBeenCalledTimes(0);
+
+    // Live-tractate companion snippet not in public/data/snippets/ hydrates via SefariaLiveClient.getSnippet()
+    const liveSnip = await hybrid.getSnippet('Tosefta Sukkah 1:1');
+    expect(liveSnip).not.toBeNull();
+    expect(liveSnip!.corpus).toBe('tosefta');
+    expect(liveSnip!.segments[0]!.he).toBe('סוכה גבוהה');
+    expect(liveSnip!.segments[0]!.en).toBe('A tall sukkah');
+    expect(liveSnip!.nextContext?.index).toBe(2);
     expect(fetchFn).toHaveBeenCalledTimes(1);
   });
 });

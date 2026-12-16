@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-yoma-22b.5--sifrei-bamidbar-131.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "22b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Yoma 22b:5"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Bamidbar",
+      "sectionId": "Sifrei Bamidbar 131",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifrei Bamidbar 131:1",
+      "heRef": "ספרי במדבר קל״א:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.131.1",
+    "reverseId": null,
+    "snippetId": "Sifrei Bamidbar 131:1"
+  },
+  {
     "id": "p-yoma-22b.5_6--b-35b.4_5",
     "sourceRef": {
       "corpus": "bavli",
@@ -29,6 +61,135 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Berakhot.35b.4-5",
     "reverseId": "p-b-35b.4_5--yoma-22b.5_6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-22b.9--kohelet-rabbah-7.16.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "22b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Yoma 22b:9"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Kohelet Rabbah",
+      "sectionId": "Kohelet Rabbah 7:16",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Kohelet Rabbah 7:16:1",
+      "heRef": "קוהלת רבה ז׳:ט״ז:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.7.16.1",
+    "reverseId": null,
+    "snippetId": "Kohelet Rabbah 7:16:1"
+  },
+  {
+    "id": "p-yoma-22b.9--pirkei-derabbi-eliezer-44.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "22b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Yoma 22b:9"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Pirkei DeRabbi Eliezer",
+      "sectionId": "Pirkei DeRabbi Eliezer 44",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Pirkei DeRabbi Eliezer 44:10",
+      "heRef": "פרקי דרבי אליעזר מ״ד:י׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.44.10",
+    "reverseId": null,
+    "snippetId": "Pirkei DeRabbi Eliezer 44:10"
+  },
+  {
+    "id": "p-yoma-22b.9_10--bava-kamma-20b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "22b",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Yoma 22b:9-10"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Bava Kamma",
+      "sectionId": "Bava Kamma 20b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bava Kamma 20b:3",
+      "heRef": "בבא קמא כ׳ ב:ג׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Kamma.20b.3",
+    "reverseId": null,
+    "snippetId": "Bava Kamma 20b:3",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-22b.15--shabbat-56a.13_14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "22b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Yoma 22b:15"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "56a",
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Shabbat 56a:13-14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.56a.13-14",
+    "reverseId": "p-shabbat-56a.13_14--yoma-22b.15",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   }

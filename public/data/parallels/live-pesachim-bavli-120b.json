@@ -1,5 +1,101 @@
 [
   {
+    "id": "p-pesachim-120b.2--taanit-12a.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "120b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Pesachim 120b:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "12a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Taanit 12a:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Taanit.12a.12",
+    "reverseId": "p-taanit-12a.12--pesachim-120b.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-120b.5_6--megillah-21a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "120b",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 120b:5-6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "21a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Megillah 21a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Megillah.21a.8",
+    "reverseId": "p-megillah-21a.8--pesachim-120b.5_6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-120b.5_6--mekhilta-derabbi-shimon-ben-yochai-12.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "120b",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 120b:5-6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Mekhilta DeRabbi Shimon Ben Yochai",
+      "sectionId": "Mekhilta DeRabbi Shimon Ben Yochai 12",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Mekhilta DeRabbi Shimon Ben Yochai 12:8",
+      "heRef": "מכילתא דרבי שמעון בן יוחאי י״ב:ח׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Shimon_Ben_Yochai.12.8",
+    "reverseId": null,
+    "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 12:8"
+  },
+  {
     "id": "p-pesachim-120b.5_8--b-9a.14_16",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,5 +127,70 @@
     "reverseId": "p-b-9a.14_16--pesachim-120b.5_8",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-120b.7_8--avodah-zarah-46a.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "120b",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Pesachim 120b:7-8"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Avodah Zarah",
+      "sectionId": "Avodah Zarah 46a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Avodah Zarah 46a:1",
+      "heRef": "עבודה זרה מ״ו א:א׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.46a.1",
+    "reverseId": null,
+    "snippetId": "Avodah Zarah 46a:1",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-120b.9--sifrei-bamidbar-118.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "120b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Pesachim 120b:9"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Bamidbar",
+      "sectionId": "Sifrei Bamidbar 118",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifrei Bamidbar 118:1",
+      "heRef": "ספרי במדבר קי״ח:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.118.1",
+    "reverseId": null,
+    "snippetId": "Sifrei Bamidbar 118:1"
   }
 ]

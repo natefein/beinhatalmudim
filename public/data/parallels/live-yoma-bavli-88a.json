@@ -1,5 +1,163 @@
 [
   {
+    "id": "p-yoma-88a.1_2--shabbat-121a.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "88a",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Yoma 88a:1-2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "121a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 121a:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.121a.2",
+    "reverseId": "p-shabbat-121a.2--yoma-88a.1_2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-88a.1_12--jerusalem-talmud-yoma-8.1.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "88a",
+      "startSegment": 1,
+      "endSegment": 12,
+      "canonicalRef": "Yoma 88a:1-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "8:1",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Yoma 8:1:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.1.10",
+    "reverseId": "p-jerusalem-talmud-yoma-8.1.10--yoma-88a.1_12",
+    "snippetId": null
+  },
+  {
+    "id": "p-yoma-88a.3--jerusalem-talmud-taanit-1.6.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "88a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 88a:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Taanit",
+      "sectionId": "1:6",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Taanit 1:6:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.1.6.9",
+    "reverseId": "p-jerusalem-talmud-taanit-1.6.9--yoma-88a.3",
+    "snippetId": null
+  },
+  {
+    "id": "p-yoma-88a.3--tosefta-yoma-4.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "88a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 88a:3"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yoma",
+      "sectionId": "Tosefta Yoma 4",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Tosefta Yoma 4:7",
+      "heRef": "תוספתא יומא ד׳:ז׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma.4.7",
+    "reverseId": null,
+    "snippetId": "Tosefta Yoma 4:7"
+  },
+  {
+    "id": "p-yoma-88a.5_7--yoma-8a.9_11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "88a",
+      "startSegment": 5,
+      "endSegment": 7,
+      "canonicalRef": "Yoma 88a:5-7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "8a",
+      "startSegment": 9,
+      "endSegment": 11,
+      "canonicalRef": "Yoma 8a:9-11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.8a.9-11",
+    "reverseId": "p-yoma-8a.9_11--yoma-88a.5_7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-yoma-88a.10_11--b-57a.18_20",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,5 +189,37 @@
     "reverseId": "p-b-57a.18_20--yoma-88a.10_11",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-88a.12--pesikta-rabbati-38.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "88a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Yoma 88a:12"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Pesikta Rabbati",
+      "sectionId": "Pesikta Rabbati 38",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Pesikta Rabbati 38:1",
+      "heRef": "פסיקתא רבתי ל״ח:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesikta_Rabbati.38.1",
+    "reverseId": null,
+    "snippetId": "Pesikta Rabbati 38:1"
   }
 ]

@@ -2,7 +2,7 @@
 
 Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
-System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas; D-026–D-029). Current status and the active queue live in `TASKS.md`.
+System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 7 live catalog tractates + live companion snippet hydration; D-026–D-030). Current status and the active queue live in `TASKS.md`.
 
 ## 1. Tech Stack
 
@@ -36,10 +36,13 @@ yefeh-einayim/
 │   ├── berakhot-<range>.yefeh-einayim.json / .resolved-candidates.json / .review.md   # Batch working files
 │   ├── mesorat-hashas.audit.json / .md  # Read-only Mesoret HaShas audit report
 │   ├── mh-cache/                        # Other-tractate amudim, William Davidson Hebrew (.json) + English (.en.json)
-│   └── ye-cache/                        # Yefeh Einayim resolver cache; texts/ = Midrash sections the snapshot lacks
+│   ├── ye-cache/                        # Yefeh Einayim resolver cache; texts/ = Midrash sections the snapshot lacks
+│   └── live-tractates/<tractate>/       # Offline Sefaria link & shape snapshots for the 7 live catalog tractates (D-030)
 ├── scripts/
 │   ├── check-berakhot.mjs               # Milestone 0 data audit script (counts, coverage, raw snapshot)
-│   ├── build-berakhot-data.ts           # Orchestrates build-time strategies -> outputs public/data/
+│   ├── build-berakhot-data.ts           # Orchestrates build-time strategies + live baseline parallels -> outputs public/data/
+│   ├── fetch-live-tractate-links.ts     # Resumable, rate-limited offline link/shape snapshot fetcher for the 7 live tractates (D-030)
+│   ├── build-live-tractate-parallels.ts # Offline baseline parallel builder for the 7 live tractates (D-030)
 │   ├── cleanText.ts                     # Re-exports shared pure sanitizer from src/lib/sanitizeSefariaText.ts (D-028)
 │   ├── pack-context.mjs                 # Bundles config, docs, src/, scripts/, tests/ to /tmp/bht-context.txt (D-028)
 │   ├── rawStore.ts                      # Read-only, offline access to raw/ incl. mh-cache/ and ye-cache/texts/
@@ -69,8 +72,8 @@ yefeh-einayim/
 │       ├── manifest.json                # Section lists, edition metadata, licenses, export date
 │       ├── bavli/                       # One JSON file per amud (2a.json, 2b.json, ...)
 │       ├── yerushalmi/                  # One JSON file per halakha (1-1.json, 1-2.json, ...)
-│       ├── parallels/                   # Precomputed parallel indexes: bavli-2a.json, yerushalmi-1-1.json, and live-<tractate>-bavli-<amud>.json (D-029)
-│       └── snippets/                    # Pre-extracted Tosefta, Midrash & other-tractate Bavli passages + 1-line context
+│       ├── parallels/                   # Precomputed parallel indexes: bavli-2a.json, yerushalmi-1-1.json, and live-<tractate>-<talmud>-<section>.json (D-029, D-030)
+│       └── snippets/                    # Pre-extracted Berakhot Tosefta, Midrash & other-tractate Bavli snippets + 1-line context (live tractates hydrate via SefariaLiveClient.getSnippet, D-030)
 ├── src/
 │   ├── lib/
 │   │   ├── sanitizeSefariaText.ts       # Shared pure Sefaria HTML sanitizer, isHadran, inferLiveMishnahFlags (D-012, D-028)
@@ -127,7 +130,8 @@ yefeh-einayim/
     ├── phase2.test.ts                   # Mesoret HaShas Option 1, Yefeh Einayim batches, provenance, visibility (D-026, D-027)
     ├── sanitizeSefariaText.test.ts      # Pure Sefaria HTML sanitizer, Hadran & live Mishnah marker inference (D-028)
     ├── sefariaLiveClient.test.ts        # Live v3 parsing, Google Translate filter, IndexedDB cache/fallback (D-028)
-    ├── hybridRepository.test.ts         # Static Berakhot vs live tractate routing & D-005 zero-link-fetch guarantee (D-028)
+    ├── hybridRepository.test.ts         # Static Berakhot vs live tractate routing, snippet fallback & D-005 zero-link-fetch guarantee (D-028–D-030)
+    ├── liveBaselineParallels.test.ts    # Offline verification of all 7 live tractates' baseline parallels & zero dangling reverseIds (D-030)
     └── pipeline.test.ts                 # Range normalization, deduplication, footnote stripping, and boundary checks
 ```
 
@@ -312,8 +316,8 @@ Snippet files are named by `snippetFile()` in `src/core/paths.ts` (e.g. `snippet
 ### E. Runtime Data Layer (src/core/)
 
 - **`StaticJsonRepository(loader)`** implements `TextRepository` for curated Berakhot JSON files in `public/data/`. `fetchLoader('/data')` in the browser; tests inject an in-memory build. Each file is requested at most once; failures are never cached; unknown section ids (not in the manifest) return `null` / `[]` without any request. An HTML response (a static host's SPA fallback page) also counts as missing (D-023).
-- **`SefariaLiveClient`** (`src/lib/sefariaLiveClient.ts`) fetches primary texts for non-curated tractates from Sefaria's public `/api/v3/texts/` endpoint (preferring Davidson/Guggenheimer, filtering `"Google Translate"`, tolerantly aligning `en: null`, cleaning via `src/lib/sanitizeSefariaText.ts`, and caching in IndexedDB `bein-hatalmudim-live` at `CACHE_SCHEMA_VERSION = 1` with 30-day TTL and silent in-memory fallback, D-028). Also provides `getBookShape()`.
-- **`HybridTextRepository(staticRepo, liveClient)`** routes curated tractates (`berakhot`) strictly to `StaticJsonRepository` and live tractates (`shabbat`, `eruvin`, `pesachim`, `yoma`, `sukkah`, `megillah`, `taanit`) to `SefariaLiveClient` for texts while delegating `getParallelsForSection` to `StaticJsonRepository` (`liveParallelsFile`, returning precomputed reverse back-links to Berakhot or `[]` when none exist, with zero Sefaria API calls; D-005, D-028, D-029).
+- **`SefariaLiveClient`** (`src/lib/sefariaLiveClient.ts`) fetches primary texts (`getSection`) and on-demand companion snippets (`getSnippet`, matching build-time ±1 context and `> 5 → 3` Tosefta/Midrash truncation rules, D-030) from Sefaria's public `/api/v3/texts/` endpoint (preferring Davidson/Guggenheimer, filtering `"Google Translate"` and non-English `actualLanguage` editions, skipping 30-day caching on transient English misses, tolerantly aligning `en: null`, cleaning via `src/lib/sanitizeSefariaText.ts`, and caching in IndexedDB `bein-hatalmudim-live` at `CACHE_SCHEMA_VERSION = 1` with 30-day TTL and silent in-memory fallback, D-028, D-030). Also provides `getBookShape()`.
+- **`HybridTextRepository(staticRepo, liveClient)`** routes curated tractates (`berakhot`) strictly to `StaticJsonRepository` and live tractates (`shabbat`, `eruvin`, `pesachim`, `yoma`, `sukkah`, `megillah`, `taanit`) to `SefariaLiveClient` for primary texts while delegating `getParallelsForSection` to `StaticJsonRepository` (`liveParallelsFile`, serving precomputed baseline parallels and Berakhot back-links with zero Sefaria link API calls; D-005, D-028–D-030). `getSnippet()` checks `StaticJsonRepository` first (0 live calls for Berakhot) and falls back to `SefariaLiveClient.getSnippet()` for live-tractate companion targets (D-030).
 - **`ParallelService(repo, { hiddenProvenance? })`** (every method accepts optional `tractate = 'berakhot'`, maps `targetRef.book` via `tractateIdForBookTitle()` in `resolve()` and `getReverse()` including pivotable `bavli-other` entries, and skips entries whose provenance is hidden; none are by default since D-027):
   - `getMarginSpans(talmud, sectionId)` → `MarginSpan[]` (one per source range, reading order; `icons: { category, count }[]` in display order, `count` = distinct targets).
   - `getParallelsCovering(talmud, sectionId, start?, end?)` and `getGroupedParallels(...)` → `ParallelGroup[]` for the companion pane.
@@ -335,8 +339,8 @@ The URL is the single source of truth for navigation and browser/mobile back ges
 
 - **Strict Layer Separation:** React components in `src/components/` may NEVER fetch raw Sefaria URLs, import `sefariaLiveClient` / `hybridTextRepository` / `staticJsonRepository`, or bypass `TextRepository` / `ParallelService` (enforced by `tests/uiBoundary.test.ts`). Only `DataProvider.tsx` wires `HybridTextRepository` (and `SefariaLiveClient` lives in `src/lib/`).
 
-- **Precomputed Parallels Only (D-005):** Never fetch parallel links from Sefaria at runtime. Precomputed parallel generation in `scripts/build-berakhot-data.ts` remains strictly Berakhot-anchored at build time (rejecting any Talmud-to-Talmud link unless **both ends** are in Berakhot, and only including Tosefta/Midrash links whose source end is in Bavli or Yerushalmi Berakhot, with zero commentaries or halakhic codes), while primary text reading supports live tractates via `HybridTextRepository`.
-  - **Cross-tractate Mesoret HaShas exception (D-026, D-029):** Mesoret HaShas Option 1 entries (provenance `mesorat-hashas`) may point from Bavli Berakhot to another Bavli tractate as a `bavli-other` companion snippet. For the 7 live catalog tractates (`shabbat`, `eruvin`, `pesachim`, `yoma`, `sukkah`, `megillah`, `taanit`), the build also writes precomputed reverse entries (`parallels/live-<tractate>-bavli-<amud>.json`) and wires `reverseId` both ways for in-app pivoting (D-029); the remaining 83 cross-tractate links stay one-way with `reverseId: null` and Sefaria links only.
+- **Precomputed Parallels Only (D-005, D-028–D-030):** Never fetch parallel links from Sefaria at runtime (`/api/links/` or `/api/related/`). All parallel indexes—curated Berakhot (`parallels/bavli-*.json`, `parallels/yerushalmi-*.json`) and baseline Sefaria parallels across the 7 live catalog tractates (`parallels/live-<tractate>-<talmud>-<section>.json`, 11,267 entries across 1,628 sections built offline from `raw/live-tractates/`, D-030)—are precomputed at build time with zero commentaries or halakhic codes. Primary texts and live-tractate companion snippets (`tosefta`, `midrash`, non-catalog `bavli-other`) hydrate on demand via `SefariaLiveClient` behind `HybridTextRepository`.
+  - **Cross-tractate Mesoret HaShas (D-026, D-029, D-030):** Option 1 `mesorat-hashas` links between any two tractates in the 8-tractate catalog are bidirectional and pivotable in-app (including the 73 Berakhot ↔ live7 pairs of D-029 and live7 ↔ live7 pairs of D-030); links pointing to Bavli tractates outside the 8-tractate picker remain one-way `bavli-other` companion snippets (`reverseId: null`) with Sefaria links only.
 
 - **Provenance, Not Categories:** new curated sources are tagged with `provenance` inside the four existing categories (D-026). Never add a category or filter pill; the top-bar breakpoints (D-024, D-025) assume four.
 

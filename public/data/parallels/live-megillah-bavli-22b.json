@@ -1,5 +1,131 @@
 [
   {
+    "id": "p-megillah-22b.1_19--jerusalem-talmud-taanit-2.6.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "22b",
+      "startSegment": 1,
+      "endSegment": 19,
+      "canonicalRef": "Megillah 22b:1-19"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Taanit",
+      "sectionId": "2:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Taanit 2:6:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.2.6.3",
+    "reverseId": "p-jerusalem-talmud-taanit-2.6.3--megillah-22b.1_19",
+    "snippetId": null
+  },
+  {
+    "id": "p-megillah-22b.6_7--arakhin-2a.9_10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "22b",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Megillah 22b:6-7"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Arakhin",
+      "sectionId": "Arakhin 2a",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Arakhin 2a:9-10",
+      "heRef": "ערכין ב׳ א:ט׳-י׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.2a.9-10",
+    "reverseId": null,
+    "snippetId": "Arakhin 2a:9-10",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-22b.11--sifra-behar-chapter-9-5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "22b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Megillah 22b:11"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Behar, Chapter 9 5",
+      "canonicalRef": "Sifra, Behar, Chapter 9 5",
+      "heRef": "ספרא, בהר, פרק ט ה׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Behar,_Chapter_9.5",
+    "reverseId": null,
+    "snippetId": "Sifra, Behar, Chapter 9 5"
+  },
+  {
+    "id": "p-megillah-22b.17_18--sukkah-53a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "22b",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Megillah 22b:17-18"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "53a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Sukkah 53a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.53a.8",
+    "reverseId": "p-sukkah-53a.8--megillah-22b.17_18",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-megillah-22b.18--b-31b.26_27",
     "sourceRef": {
       "corpus": "bavli",
@@ -29,6 +155,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Berakhot.31b.26-27",
     "reverseId": "p-b-31b.26_27--megillah-22b.18",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-22b.18--taanit-25a.17_18",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "22b",
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Megillah 22b:18"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "25a",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Taanit 25a:17-18"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Taanit.25a.17-18",
+    "reverseId": "p-taanit-25a.17_18--megillah-22b.18",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   }

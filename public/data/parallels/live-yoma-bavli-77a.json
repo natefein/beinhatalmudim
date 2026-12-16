@@ -1,5 +1,70 @@
 [
   {
+    "id": "p-yoma-77a.1--kiddushin-72b.6_7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "77a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Yoma 77a:1"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Kiddushin",
+      "sectionId": "Kiddushin 72b",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Kiddushin 72b:6-7",
+      "heRef": "קידושין ע״ב ב:ו׳-ז׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.72b.6-7",
+    "reverseId": null,
+    "snippetId": "Kiddushin 72b:6-7",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-77a.1--mekhilta-derabbi-shimon-ben-yochai-12.37",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "77a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Yoma 77a:1"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Mekhilta DeRabbi Shimon Ben Yochai",
+      "sectionId": "Mekhilta DeRabbi Shimon Ben Yochai 12",
+      "startSegment": 37,
+      "endSegment": 37,
+      "canonicalRef": "Mekhilta DeRabbi Shimon Ben Yochai 12:37",
+      "heRef": "מכילתא דרבי שמעון בן יוחאי י״ב:ל״ז"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Shimon_Ben_Yochai.12.37",
+    "reverseId": null,
+    "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 12:37"
+  },
+  {
     "id": "p-yoma-77a.3_4--b-7a.12_13",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,5 +96,69 @@
     "reverseId": "p-b-7a.12_13--yoma-77a.3_4",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-77a.6--mekhilta-derabbi-shimon-ben-yochai-13.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "77a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Yoma 77a:6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Mekhilta DeRabbi Shimon Ben Yochai",
+      "sectionId": "Mekhilta DeRabbi Shimon Ben Yochai 13",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Mekhilta DeRabbi Shimon Ben Yochai 13:3",
+      "heRef": "מכילתא דרבי שמעון בן יוחאי י״ג:ג׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Shimon_Ben_Yochai.13.3",
+    "reverseId": null,
+    "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 13:3"
+  },
+  {
+    "id": "p-yoma-77a.11--bamidbar-rabbah-3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "77a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Yoma 77a:11"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Bamidbar Rabbah 3:2",
+      "heRef": "במדבר רבה ג׳:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.3.2",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 3:2"
   }
 ]

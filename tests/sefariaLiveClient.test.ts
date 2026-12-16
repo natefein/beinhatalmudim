@@ -277,4 +277,171 @@ describe('SefariaLiveClient', () => {
     expect(shape2).toEqual(shape1);
     expect(fetchFn).toHaveBeenCalledTimes(1);
   });
+
+  it('rejects non-English translations tagged language:"en" (actualLanguage:"de") and falls back to true English (D-030)', async () => {
+    const fetchFn = vi
+      .fn()
+      .mockResolvedValueOnce(
+        jsonResponse({
+          ref: 'Sukkah 2a',
+          heRef: 'סוכה ב׳ א',
+          versions: [
+            { language: 'he', versionTitle: 'William Davidson Edition - Vocalized Aramaic', license: 'CC-BY-NC', text: ['סוכה שהיא גבוהה'] },
+            { language: 'en', actualLanguage: 'de', versionTitle: 'Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]', license: 'Public Domain', text: ['Eine Sukka'] },
+          ],
+          available_versions: [
+            { language: 'en', actualLanguage: 'de', versionTitle: 'Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]' },
+            { language: 'en', actualLanguage: 'en', versionTitle: 'William Davidson Edition - English' },
+          ],
+        }),
+      )
+      .mockResolvedValueOnce(
+        jsonResponse({
+          ref: 'Sukkah 2a',
+          versions: [
+            { language: 'en', actualLanguage: 'en', versionTitle: 'William Davidson Edition - English', license: 'CC-BY-NC', text: ['A sukka that is higher'] },
+          ],
+        }),
+      );
+
+    const client = new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() });
+    const sec = await client.getSection('bavli', 'sukkah', '2a');
+
+    expect(fetchFn).toHaveBeenCalledTimes(2);
+    expect(sec!.editions.en).toEqual({ versionTitle: 'William Davidson Edition - English', license: 'CC-BY-NC' });
+    expect(sec!.segments[0]!.en).toBe('A sukka that is higher');
+  });
+
+  it('does not cache a degraded Hebrew-only result when eligible English is listed in available_versions (D-030)', async () => {
+    const fetchFn = vi
+      .fn()
+      // First call: primary has only Hebrew, available_versions lists William Davidson English
+      .mockResolvedValueOnce(
+        jsonResponse({
+          ref: 'Sukkah 2b',
+          versions: [{ language: 'he', versionTitle: 'William Davidson Edition - Vocalized Aramaic', license: 'CC-BY-NC', text: ['אמר רבה'] }],
+          available_versions: [{ language: 'en', actualLanguage: 'en', versionTitle: 'William Davidson Edition - English' }],
+        }),
+      )
+      // Follow-up English request transiently fails (503)
+      .mockResolvedValueOnce(new Response('Service Unavailable', { status: 503 }))
+      // Next getSection call should retry instead of reading a stale Hebrew-only cache record
+      .mockResolvedValueOnce(
+        jsonResponse({
+          ref: 'Sukkah 2b',
+          versions: [
+            { language: 'he', versionTitle: 'William Davidson Edition - Vocalized Aramaic', license: 'CC-BY-NC', text: ['אמר רבה'] },
+            { language: 'en', actualLanguage: 'en', versionTitle: 'William Davidson Edition - English', license: 'CC-BY-NC', text: ['Rabba said'] },
+          ],
+          available_versions: [{ language: 'en', actualLanguage: 'en', versionTitle: 'William Davidson Edition - English' }],
+        }),
+      );
+
+    const client = new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() });
+    const first = await client.getSection('bavli', 'sukkah', '2b');
+    expect(first!.editions.en).toBeNull();
+    expect(fetchFn).toHaveBeenCalledTimes(2);
+
+    const second = await client.getSection('bavli', 'sukkah', '2b');
+    expect(second!.editions.en?.versionTitle).toBe('William Davidson Edition - English');
+    expect(second!.segments[0]!.en).toBe('Rabba said');
+    expect(fetchFn).toHaveBeenCalledTimes(3);
+
+    // Now that English succeeded, third call hits cache cleanly
+    const third = await client.getSection('bavli', 'sukkah', '2b');
+    expect(third).toEqual(second);
+    expect(fetchFn).toHaveBeenCalledTimes(3);
+  });
+
+  it('hydrates companion snippets via getSnippet with ±1 context, Google Translate exclusion, and section caching (D-030)', async () => {
+    const fetchFn = vi.fn(async () =>
+      jsonResponse({
+        ref: 'Tosefta Sukkah 1',
+        indexTitle: 'Tosefta Sukkah',
+        versions: [
+          {
+            language: 'he',
+            versionTitle: 'Vilna Edition',
+            license: 'Public Domain',
+            text: ['שורה ראשונה', 'סוכה גבוהה<sup class="footnote-marker">1</sup><i class="footnote">note</i>', 'שורה שלישית'],
+          },
+          {
+            language: 'en',
+            versionTitle: 'Google Translate',
+            license: 'unknown',
+            text: ['Machine 1', 'Machine 2', 'Machine 3'],
+          },
+        ],
+        available_versions: [{ language: 'en', versionTitle: 'Google Translate' }],
+      }),
+    );
+
+    const client = new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() });
+    const snip = await client.getSnippet('Tosefta Sukkah 1:2');
+
+    expect(snip).not.toBeNull();
+    expect(snip!.corpus).toBe('tosefta');
+    expect(snip!.collection).toBe('Tosefta Sukkah');
+    expect(snip!.sefariaUrl).toBe('https://www.sefaria.org/Tosefta_Sukkah.1.2');
+    expect(snip!.editions).toEqual({
+      he: { versionTitle: 'Vilna Edition', license: 'Public Domain' },
+      en: null,
+    });
+    expect(snip!.prevContext).toEqual({ index: 1, ref: 'Tosefta Sukkah 1:1', he: 'שורה ראשונה', en: null });
+    expect(snip!.segments).toEqual([{ index: 2, ref: 'Tosefta Sukkah 1:2', he: 'סוכה גבוהה', en: null }]);
+    expect(snip!.nextContext).toEqual({ index: 3, ref: 'Tosefta Sukkah 1:3', he: 'שורה שלישית', en: null });
+    expect(snip!.truncated).toBe(false);
+    expect(snip!.totalSegments).toBe(1);
+    expect(fetchFn).toHaveBeenCalledTimes(1);
+
+    // Another segment in the same cached section reuses the cached section with 0 additional fetches
+    const snip1 = await client.getSnippet('Tosefta Sukkah 1:1');
+    expect(snip1!.prevContext).toBeNull();
+    expect(snip1!.segments[0]!.he).toBe('שורה ראשונה');
+    expect(snip1!.nextContext?.index).toBe(2);
+    expect(fetchFn).toHaveBeenCalledTimes(1);
+  });
+
+  it('truncates >5-segment Tosefta/Midrash snippets to 3 lines while keeping bavli-other untruncated (D-030)', async () => {
+    const sevenHe = ['א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ז', 'ח'];
+    const sevenEn = ['1', '2', '3', '4', '5', '6', '7', '8'];
+    const fetchFn = vi.fn(async (url: string) => {
+      if (url.includes('Vayikra%20Rabbah%2030')) {
+        return jsonResponse({
+          ref: 'Vayikra Rabbah 30',
+          indexTitle: 'Vayikra Rabbah',
+          versions: [
+            { language: 'he', versionTitle: 'Midrash Rabbah', license: 'Public Domain', text: sevenHe },
+            { language: 'en', actualLanguage: 'en', versionTitle: 'Sefaria Community Translation', license: 'CC0', text: sevenEn },
+          ],
+        });
+      }
+      return jsonResponse({
+        ref: 'Sanhedrin 43a',
+        indexTitle: 'Sanhedrin',
+        versions: [
+          { language: 'he', versionTitle: 'William Davidson Edition - Vocalized Aramaic', license: 'CC-BY-NC', text: sevenHe },
+          { language: 'en', actualLanguage: 'en', versionTitle: 'William Davidson Edition - English', license: 'CC-BY-NC', text: sevenEn },
+        ],
+      });
+    });
+
+    const client = new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() });
+
+    const midrash = await client.getSnippet('Vayikra Rabbah 30:2-7');
+    expect(midrash!.corpus).toBe('midrash');
+    expect(midrash!.truncated).toBe(true);
+    expect(midrash!.totalSegments).toBe(6);
+    expect(midrash!.segments.map((s) => s.index)).toEqual([2, 3, 4]);
+    expect(midrash!.prevContext?.index).toBe(1);
+    expect(midrash!.nextContext).toBeNull();
+
+    const bavliOther = await client.getSnippet('Sanhedrin 43a:2-7');
+    expect(bavliOther!.corpus).toBe('bavli-other');
+    expect(bavliOther!.truncated).toBe(false);
+    expect(bavliOther!.totalSegments).toBe(6);
+    expect(bavliOther!.segments.map((s) => s.index)).toEqual([2, 3, 4, 5, 6, 7]);
+    expect(bavliOther!.prevContext?.index).toBe(1);
+    expect(bavliOther!.nextContext?.index).toBe(8);
+  });
 });

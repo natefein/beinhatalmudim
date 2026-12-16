@@ -23,6 +23,7 @@ import {
   type Segment,
   type Talmud,
 } from '../src/core/types';
+import { type LiveTractateBundle, buildLiveBaselineParallels } from './build-live-tractate-parallels';
 import { cleanText, isBlank, isHadran, plainText, stripNikud } from './cleanText';
 import { type RawTextResponse, RawStore, pickVersion } from './rawStore';
 import { type TalmudCorpus, amudSortKey, segmentRefs, yerushalmiHebrewTitle } from './refs';
@@ -252,6 +253,7 @@ function mergeEntries(entries: ParallelEntry[], notes: Notes): ParallelEntry[] {
 function validate(
   entries: ParallelEntry[],
   liveEntries: ParallelEntry[],
+  liveBundles: Map<TractateId, LiveTractateBundle>,
   snippets: Map<string, ExternalSnippet>,
   sections: Record<Talmud, Map<string, Section>>,
   notes: Notes,
@@ -264,9 +266,25 @@ function validate(
     if (!sec || s === undefined || e === undefined) return null;
     return s >= 1 && e >= s && e <= sec.segments.length ? sec : null;
   };
+  const liveInBounds = (tractate: TractateId, talmud: Talmud, sectionId: string, s?: number, e?: number): boolean => {
+    if (s === undefined || e === undefined || s < 1 || e < s) return false;
+    if (!getTractateSectionIds(talmud, tractate).includes(sectionId)) return false;
+    const bundle = liveBundles.get(tractate);
+    if (!bundle) return true; // D-029 reverse entry when live snapshot for that tractate isn't present
+    const len = bundle[talmud].lengths.get(sectionId) ?? 0;
+    return e <= len;
+  };
 
   /** D-015: a range made only of Hadran lines is a mis-anchored link (never a margin icon or pivot landing). */
   const onlyHadran = (sec: Section, s: number, e: number) => sec.segments.slice(s - 1, e).every((g) => g.kind === 'hadran');
+  const onlyLiveHadran = (tractate: TractateId, book: string, sectionId: string, s: number, e: number) => {
+    const hadran = liveBundles.get(tractate)?.hadranLines;
+    if (!hadran || hadran.size === 0) return false;
+    for (let i = s; i <= e; i++) {
+      if (!hadran.has(`${book} ${sectionId}:${i}`)) return false;
+    }
+    return true;
+  };
 
   for (const e of entries) {
     const src = e.sourceRef;
@@ -306,22 +324,27 @@ function validate(
   for (const e of liveEntries) {
     const src = e.sourceRef;
     const tractate = tractateIdForBookTitle(src.book);
-    if (src.corpus !== 'bavli' || !tractate || isCuratedTractate(tractate)) {
-      throw new BuildError(`Live reverse entry ${e.id}: invalid source tractate ${src.book}`);
+    if ((src.corpus !== 'bavli' && src.corpus !== 'yerushalmi') || !tractate || isCuratedTractate(tractate)) {
+      throw new BuildError(`Live entry ${e.id}: invalid source tractate ${src.book}`);
     }
-    if (!getTractateSectionIds('bavli', tractate).includes(src.sectionId)) {
-      throw new BuildError(`Live reverse entry ${e.id}: source section ${src.book} ${src.sectionId} out of bounds`);
-    }
-    if (src.startSegment === undefined || src.endSegment === undefined || src.startSegment < 1 || src.endSegment < src.startSegment) {
-      throw new BuildError(`Live reverse entry ${e.id}: invalid source segment range`);
-    }
+    if (!liveInBounds(tractate, src.corpus, src.sectionId, src.startSegment, src.endSegment)) continue;
+    if (onlyLiveHadran(tractate, src.book, src.sectionId, src.startSegment!, src.endSegment!)) continue;
+
     const t = e.targetRef;
-    if (t.corpus !== 'bavli' && t.corpus !== 'yerushalmi') {
-      throw new BuildError(`Live reverse entry ${e.id}: target ${t.canonicalRef} must be Berakhot Talmud`);
+    if (t.corpus === 'bavli' || t.corpus === 'yerushalmi') {
+      const tgtTractate = tractateIdForBookTitle(t.book);
+      if (!tgtTractate) continue;
+      if (isCuratedTractate(tgtTractate)) {
+        const sec = inBounds(t.corpus, t.sectionId, t.startSegment, t.endSegment);
+        if (!sec || onlyHadran(sec, t.startSegment!, t.endSegment!)) continue;
+      } else {
+        if (!liveInBounds(tgtTractate, t.corpus, t.sectionId, t.startSegment, t.endSegment)) continue;
+        if (onlyLiveHadran(tgtTractate, t.book, t.sectionId, t.startSegment!, t.endSegment!)) continue;
+      }
+    } else if (!e.snippetId) {
+      throw new BuildError(`Live entry ${e.id}: companion target missing snippetId`);
     }
-    const sec = inBounds(t.corpus, t.sectionId, t.startSegment, t.endSegment);
-    if (!sec) throw new BuildError(`Live reverse entry ${e.id}: Berakhot target ${t.canonicalRef} out of bounds`);
-    if (onlyHadran(sec, t.startSegment!, t.endSegment!)) continue;
+
     const key = `${src.canonicalRef}|${t.canonicalRef}`;
     const seen = ids.get(e.id);
     if (seen && seen !== key) throw new BuildError(`Parallel id collision: ${e.id} (${seen} vs ${key})`);
@@ -374,6 +397,9 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     for (const r of out.mishnahSegments) mishnahSegments.add(r);
   }
 
+  const liveBaseline = buildLiveBaselineParallels(opts.rawDir, notes);
+  allLiveEntries.push(...liveBaseline.entries);
+
   const sectionMaps: Record<Talmud, Map<string, Section>> = {
     bavli: new Map(bavli.map((s) => [s.sectionId, s])),
     yerushalmi: new Map(yerushalmi.map((s) => [s.sectionId, s])),
@@ -384,7 +410,14 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   notes.count('isMishnah.bavli', bavli.flatMap((s) => s.segments).filter((g) => g.isMishnah).length);
   notes.count('isMishnah.yerushalmi', yerushalmi.flatMap((s) => s.segments).filter((g) => g.isMishnah).length);
 
-  const validated = validate(mergeEntries(allEntries, notes), mergeEntries(allLiveEntries, notes), snippetMap, sectionMaps, notes);
+  const validated = validate(
+    mergeEntries(allEntries, notes),
+    mergeEntries(allLiveEntries, notes),
+    liveBaseline.bundles,
+    snippetMap,
+    sectionMaps,
+    notes,
+  );
   const entries = validated.entries.sort(
     (a, b) =>
       a.sourceRef.corpus.localeCompare(b.sourceRef.corpus) ||
@@ -393,8 +426,9 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   );
   const liveEntries = validated.liveEntries.sort(
     (a, b) =>
+      a.sourceRef.corpus.localeCompare(b.sourceRef.corpus) ||
       a.sourceRef.book.localeCompare(b.sourceRef.book, 'en') ||
-      amudSortKey(a.sourceRef.sectionId) - amudSortKey(b.sourceRef.sectionId) ||
+      a.sourceRef.sectionId.localeCompare(b.sourceRef.sectionId, 'en', { numeric: true }) ||
       entryOrder(a, b),
   );
 
@@ -429,7 +463,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
       entries.filter((e) => e.sourceRef.corpus === s.talmud && e.sourceRef.sectionId === s.sectionId).sort(entryOrder),
     );
   }
-  // Precomputed reverse parallels anchored on the 7 live non-Berakhot catalog tractates (D-029).
+  // Precomputed parallels anchored on the 7 live non-Berakhot catalog tractates (D-029, D-030).
   const liveGroups = new Map<string, { tractate: TractateId; talmud: Talmud; sectionId: string; entries: ParallelEntry[] }>();
   for (const e of liveEntries) {
     const tractate = tractateIdForBookTitle(e.sourceRef.book)!;
@@ -442,7 +476,15 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   for (const g of [...liveGroups.values()].sort((a, b) => liveParallelsFile(a.tractate, a.talmud, a.sectionId).localeCompare(liveParallelsFile(b.tractate, b.talmud, b.sectionId), 'en'))) {
     files.set(liveParallelsFile(g.tractate, g.talmud, g.sectionId), g.entries.sort(entryOrder));
   }
-  notes.count('mesorat.liveReverseSections', liveGroups.size);
+  notes.count('liveBaseline.totalEntries', liveEntries.length);
+  notes.count('liveBaseline.totalSections', liveGroups.size);
+  // Keep D-029 counter: distinct sections carrying a Berakhot Mesoret HaShas reverse entry.
+  const d029ReverseSections = new Set(
+    liveEntries
+      .filter((e) => e.provenance === 'mesorat-hashas' && e.targetRef.book === 'Berakhot')
+      .map((e) => `${e.sourceRef.book}|${e.sourceRef.sectionId}`),
+  );
+  notes.count('mesorat.liveReverseSections', d029ReverseSections.size);
   const snippetPaths = new Map<string, string>();
   for (const s of snippets) {
     const path = snippetFile(s.snippetId);
@@ -534,6 +576,7 @@ function printSummary(r: BuildResult, outDir: string): void {
     ['Mesoret HaShas: Option 1 clusters / within pairs / cross entries', `${n('mesorat.option1Clusters')} / ${n('mesorat.withinPairs')} / ${n('mesorat.crossEntries')}`],
     ['Mesoret HaShas snippets / without English', `${n('mesorat.snippets')} / ${n('mesorat.snippetsWithoutEnglish')}`],
     ['Mesoret HaShas live reverse entries / sections', `${n('mesorat.liveReverseEntries')} / ${n('mesorat.liveReverseSections')}`],
+    ['Live tractate baseline entries / sections', `${n('liveBaseline.totalEntries')} / ${n('liveBaseline.totalSections')}`],
     ['Yefeh Einayim approved / midrash entries / Yerushalmi pairs', `${n('yefehEinayim.approvedIn')} / ${n('yefehEinayim.midrashEntries')} / ${n('yefehEinayim.talmudPairs')}`],
     ['Curated entries (hidden in UI): Mesoret HaShas direct-talmud / Yefeh Einayim direct-talmud + midrash', `${n('provenance.mesorat-hashas.direct-talmud')} / ${n('provenance.yefeh-einayim.direct-talmud')} + ${n('provenance.yefeh-einayim.midrash')}`],
     ['Files written', String(r.files.size)],

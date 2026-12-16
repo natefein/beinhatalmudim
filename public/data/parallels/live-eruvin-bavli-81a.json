@@ -1,0 +1,98 @@
+[
+  {
+    "id": "p-eruvin-81a.7--tosefta-eruvin-5.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "81a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Eruvin 81a:7"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Eruvin",
+      "sectionId": "Tosefta Eruvin 5",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Tosefta Eruvin 5:5",
+      "heRef": "תוספתא עירובין ה׳:ה׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin.5.5",
+    "reverseId": null,
+    "snippetId": "Tosefta Eruvin 5:5"
+  },
+  {
+    "id": "p-eruvin-81a.8_9--eruvin-30a.12_13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "81a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Eruvin 81a:8-9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "30a",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Eruvin 30a:12-13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.30a.12-13",
+    "reverseId": "p-eruvin-30a.12_13--eruvin-81a.8_9",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-81a.17_18--jerusalem-talmud-eruvin-7.10.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "81a",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Eruvin 81a:17-18"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "7:10",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Eruvin 7:10:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Eruvin 7:11",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.7.10.1",
+    "reverseId": "p-jerusalem-talmud-eruvin-7.10.1--eruvin-81a.17_18",
+    "snippetId": null
+  }
+]

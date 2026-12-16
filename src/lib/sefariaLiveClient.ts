@@ -1,10 +1,10 @@
-// Live Sefaria v3 text client with versioned IndexedDB caching + silent in-memory fallback (D-028).
+// Live Sefaria v3 text & companion snippet client with versioned IndexedDB caching + silent in-memory fallback (D-028, D-030).
 // Lives in src/lib/ (outside src/components/ and src/app/) so UI layer boundaries stay clean.
-// Strictly fetches primary/companion texts — NEVER fetches parallel links (D-005).
+// Strictly fetches primary & companion texts — NEVER fetches parallel links (D-005).
 
 import { TRACTATE_META, type TractateId, getTractateSectionIds } from '../app/tractates';
 import { hebrewNumeral } from '../core/hebrewNumerals';
-import type { Edition, Section, Segment, Talmud } from '../core/types';
+import type { CompanionCorpus, Edition, ExternalSnippet, Section, Segment, SnippetSegment, Talmud } from '../core/types';
 import { cleanText, inferLiveMishnahFlags, isBlank, isHadran } from './sanitizeSefariaText';
 
 export const CACHE_SCHEMA_VERSION = 1;
@@ -13,6 +13,9 @@ const DB_VERSION = 1;
 const STORE_NAME = 'cache';
 const CACHE_TTL_MS = 30 * 24 * 60 * 60 * 1000; // 30 days
 const SEFARIA_API = 'https://www.sefaria.org/api';
+
+const SNIPPET_MAX_SEGMENTS = 5;
+const SNIPPET_TRUNCATE_TO = 3;
 
 export const IGNORED_ENGLISH_VERSIONS: ReadonlySet<string> = new Set(['Google Translate']);
 
@@ -149,6 +152,7 @@ export class IndexedDbLiveCache implements LiveCache {
 
 interface SefariaV3Version {
   language?: string;
+  actualLanguage?: string;
   versionTitle?: string;
   license?: string;
   text?: unknown;
@@ -156,6 +160,7 @@ interface SefariaV3Version {
 
 interface SefariaAvailableVersion {
   language?: string;
+  actualLanguage?: string;
   versionTitle?: string;
   license?: string;
 }
@@ -163,9 +168,19 @@ interface SefariaAvailableVersion {
 interface SefariaV3Response {
   ref?: string;
   heRef?: string;
+  book?: string;
+  indexTitle?: string;
   error?: string;
   versions?: SefariaV3Version[];
   available_versions?: SefariaAvailableVersion[];
+}
+
+interface CachedCompanionSection {
+  ref: string;
+  collection: string;
+  heText: unknown;
+  enText: unknown;
+  editions: { he: Edition | null; en: Edition | null };
 }
 
 export interface SefariaLiveClientOptions {
@@ -215,37 +230,80 @@ function isNonEnglishTagged(title: string | undefined): boolean {
   return Boolean(title && /\[[a-z]{2,3}\]\s*$/i.test(title));
 }
 
-function pickBestEnglish(versions: readonly SefariaV3Version[], preferredTitle: string): SefariaV3Version | null {
-  const usable = versions.filter(
-    (v) => v.language === 'en' && v.versionTitle && !IGNORED_ENGLISH_VERSIONS.has(v.versionTitle) && hasAnyText(v.text),
-  );
-  if (usable.length === 0) return null;
-  return (
-    usable.find((v) => v.versionTitle === preferredTitle) ??
-    usable.find((v) => !isNonEnglishTagged(v.versionTitle)) ??
-    usable[0]!
-  );
+function isEligibleEnglish(v: { language?: string; actualLanguage?: string; versionTitle?: string }): boolean {
+  if (v.language !== 'en') return false;
+  if (v.actualLanguage && v.actualLanguage !== 'en') return false;
+  if (!v.versionTitle || IGNORED_ENGLISH_VERSIONS.has(v.versionTitle)) return false;
+  if (isNonEnglishTagged(v.versionTitle)) return false;
+  return true;
 }
 
-function pickBestHebrew(versions: readonly SefariaV3Version[], preferredTitle: string): SefariaV3Version | null {
+function pickBestEnglish(versions: readonly SefariaV3Version[], preferredTitle?: string): SefariaV3Version | null {
+  const usable = versions.filter((v) => isEligibleEnglish(v) && hasAnyText(v.text));
+  if (usable.length === 0) return null;
+  if (preferredTitle) {
+    const exact = usable.find((v) => v.versionTitle === preferredTitle);
+    if (exact) return exact;
+  }
+  return usable[0]!;
+}
+
+function pickBestHebrew(versions: readonly SefariaV3Version[], preferredTitle?: string): SefariaV3Version | null {
   const usable = versions.filter((v) => v.language === 'he' && hasAnyText(v.text));
   if (usable.length === 0) return null;
-  return usable.find((v) => v.versionTitle === preferredTitle) ?? usable[0]!;
+  if (preferredTitle) {
+    const exact = usable.find((v) => v.versionTitle === preferredTitle);
+    if (exact) return exact;
+  }
+  return usable[0]!;
 }
 
 function findAvailableFallbackEnglish(
   available: readonly SefariaAvailableVersion[],
-  preferredTitle: string,
+  preferredTitle?: string,
 ): string | null {
-  const candidates = available.filter(
-    (v) => v.language === 'en' && v.versionTitle && !IGNORED_ENGLISH_VERSIONS.has(v.versionTitle),
-  );
+  const candidates = available.filter(isEligibleEnglish);
   if (candidates.length === 0) return null;
-  return (
-    candidates.find((v) => v.versionTitle === preferredTitle)?.versionTitle ??
-    candidates.find((v) => !isNonEnglishTagged(v.versionTitle))?.versionTitle ??
-    candidates[0]!.versionTitle!
-  );
+  if (preferredTitle) {
+    const exact = candidates.find((v) => v.versionTitle === preferredTitle);
+    if (exact?.versionTitle) return exact.versionTitle;
+  }
+  return candidates[0]!.versionTitle!;
+}
+
+interface RawLine {
+  ref: string;
+  he: unknown;
+  en: unknown;
+}
+
+function flattenLines(he: unknown, en: unknown, ref: string): RawLine[] {
+  if (Array.isArray(he)) {
+    const enArr = Array.isArray(en) ? en : [];
+    return he.flatMap((h, k) => flattenLines(h, enArr[k], `${ref}:${k + 1}`));
+  }
+  return [{ ref, he, en }];
+}
+
+const lastNumber = (ref: string) => Number(ref.match(/(\d+)$/)?.[1] ?? 0);
+
+function sefariaUrlForRef(ref: string): string {
+  const m = ref.match(/^(.*?) (\d+[ab]?(?::\d+)*(?:-\d+[ab]?(?::\d+)*)?)$/);
+  const title = m ? m[1]! : ref;
+  const address = m ? `.${m[2]!.replace(/:/g, '.')}` : '';
+  const encTitle = encodeURIComponent(title.replace(/ /g, '_'))
+    .replace(/%2C/g, ',')
+    .replace(/%27/g, "'")
+    .replace(/%3B/g, ';');
+  return `https://www.sefaria.org/${encTitle}${address}`;
+}
+
+function inferSnippetCorpus(snippetId: string): CompanionCorpus {
+  if (/^Tosefta\b/i.test(snippetId)) return 'tosefta';
+  if (!/^Jerusalem Talmud\b/i.test(snippetId) && /^[^:]+\s+\d+[ab](?::|$|-)/.test(snippetId)) {
+    return 'bavli-other';
+  }
+  return 'midrash';
 }
 
 export class SefariaLiveClient {
@@ -296,6 +354,64 @@ export class SefariaLiveClient {
     return p;
   }
 
+  private async fetchVersions(
+    tref: string,
+    preferred?: { he?: string; en?: string },
+  ): Promise<{
+    primary: SefariaV3Response;
+    heVer: SefariaV3Version | null;
+    enVer: SefariaV3Version | null;
+    hasEligibleAvailableEn: boolean;
+  } | null> {
+    const baseUrl = `${SEFARIA_API}/v3/texts/${encodeURIComponent(tref)}`;
+    const primary = await this.fetchJson<SefariaV3Response>(`${baseUrl}?version=primary&version=english`);
+    if (!primary) return null;
+
+    const versions: SefariaV3Version[] = [...(primary.versions ?? [])];
+    const available = primary.available_versions ?? [];
+    const hasEligibleAvailableEn = available.some(isEligibleEnglish);
+
+    let heVer = pickBestHebrew(versions, preferred?.he);
+    let enVer = pickBestEnglish(versions, preferred?.en);
+
+    const followUpParams: string[] = [];
+    if (
+      preferred?.he &&
+      heVer?.versionTitle !== preferred.he &&
+      available.some((v) => v.language === 'he' && v.versionTitle === preferred.he)
+    ) {
+      followUpParams.push(`version=${encodeURIComponent(`hebrew|${preferred.he}`)}`);
+    }
+    if (!preferred?.en || enVer?.versionTitle !== preferred.en) {
+      const hasPreferredEn = Boolean(
+        preferred?.en && available.some((v) => isEligibleEnglish(v) && v.versionTitle === preferred.en),
+      );
+      if (hasPreferredEn && preferred?.en) {
+        followUpParams.push(`version=${encodeURIComponent(`english|${preferred.en}`)}`);
+      } else if (!enVer) {
+        const fallbackEn = findAvailableFallbackEnglish(available, preferred?.en);
+        if (fallbackEn) {
+          followUpParams.push(`version=${encodeURIComponent(`english|${fallbackEn}`)}`);
+        }
+      }
+    }
+
+    if (followUpParams.length > 0) {
+      try {
+        const extra = await this.fetchJson<SefariaV3Response>(`${baseUrl}?${followUpParams.join('&')}`);
+        if (extra?.versions?.length) {
+          versions.push(...extra.versions);
+          heVer = pickBestHebrew(versions, preferred?.he);
+          enVer = pickBestEnglish(versions, preferred?.en);
+        }
+      } catch {
+        // Keep the primary Hebrew response; caller skips 30-day cache if eligible English was missed.
+      }
+    }
+
+    return { primary, heVer, enVer, hasEligibleAvailableEn };
+  }
+
   async getSection(talmud: Talmud, tractate: TractateId, sectionId: string): Promise<Section | null> {
     const validIds = getTractateSectionIds(talmud, tractate);
     const idx = validIds.indexOf(sectionId);
@@ -309,49 +425,11 @@ export class SefariaLiveClient {
       const meta = TRACTATE_META[tractate];
       const book = talmud === 'bavli' ? meta.bavliBook : meta.yerushalmiBook;
       const tref = `${book} ${sectionId}`;
-      const baseUrl = `${SEFARIA_API}/v3/texts/${encodeURIComponent(tref)}`;
 
-      const primary = await this.fetchJson<SefariaV3Response>(`${baseUrl}?version=primary&version=english`);
-      if (!primary) return null;
+      const fetched = await this.fetchVersions(tref, PREFERRED_EDITIONS[talmud]);
+      if (!fetched || !fetched.heVer) return null;
 
-      const preferred = PREFERRED_EDITIONS[talmud];
-      const versions: SefariaV3Version[] = [...(primary.versions ?? [])];
-      const available = primary.available_versions ?? [];
-
-      let heVer = pickBestHebrew(versions, preferred.he);
-      let enVer = pickBestEnglish(versions, preferred.en);
-
-      // Check if a follow-up fetch can retrieve the preferred edition or a non-machine English fallback.
-      const followUpParams: string[] = [];
-      if (
-        heVer?.versionTitle !== preferred.he &&
-        available.some((v) => v.language === 'he' && v.versionTitle === preferred.he)
-      ) {
-        followUpParams.push(`version=${encodeURIComponent(`hebrew|${preferred.he}`)}`);
-      }
-      if (enVer?.versionTitle !== preferred.en) {
-        const hasPreferredEn = available.some((v) => v.language === 'en' && v.versionTitle === preferred.en);
-        if (hasPreferredEn) {
-          followUpParams.push(`version=${encodeURIComponent(`english|${preferred.en}`)}`);
-        } else if (!enVer) {
-          const fallbackEn = findAvailableFallbackEnglish(available, preferred.en);
-          if (fallbackEn) {
-            followUpParams.push(`version=${encodeURIComponent(`english|${fallbackEn}`)}`);
-          }
-        }
-      }
-
-      if (followUpParams.length > 0) {
-        const extra = await this.fetchJson<SefariaV3Response>(`${baseUrl}?${followUpParams.join('&')}`);
-        if (extra?.versions?.length) {
-          versions.push(...extra.versions);
-          heVer = pickBestHebrew(versions, preferred.he);
-          enVer = pickBestEnglish(versions, preferred.en);
-        }
-      }
-
-      if (!heVer) return null;
-
+      const { primary, heVer, enVer, hasEligibleAvailableEn } = fetched;
       const heArr = extractSegments(heVer.text, talmud, sectionId);
       const enArr = enVer ? extractSegments(enVer.text, talmud, sectionId) : [];
 
@@ -404,9 +482,131 @@ export class SefariaLiveClient {
         isLive: true,
       };
 
-      await this.writeCache(cacheKey, section);
+      // Avoid caching a transient partial English miss for 30 days (D-030).
+      if (section.editions.en !== null || !hasEligibleAvailableEn) {
+        await this.writeCache(cacheKey, section);
+      }
       return section;
     });
+  }
+
+  private async fetchCompanionSection(sectionRef: string, corpus: CompanionCorpus): Promise<CachedCompanionSection | null> {
+    const cacheKey = `v${CACHE_SCHEMA_VERSION}:snippet-sec:${sectionRef}`;
+    const cached = await this.readCache<CachedCompanionSection>(cacheKey);
+    if (cached) return cached;
+
+    return this.dedupe(cacheKey, async () => {
+      const preferred = corpus === 'bavli-other' ? PREFERRED_EDITIONS.bavli : undefined;
+      const fetched = await this.fetchVersions(sectionRef, preferred);
+      if (!fetched || !fetched.heVer) return null;
+
+      const { primary, heVer, enVer, hasEligibleAvailableEn } = fetched;
+      const ref = primary.ref ?? sectionRef;
+      const collection = primary.indexTitle ?? primary.book ?? ref.replace(/ [\d:ab]+.*$/, '');
+      const result: CachedCompanionSection = {
+        ref,
+        collection,
+        heText: heVer.text,
+        enText: enVer?.text ?? null,
+        editions: {
+          he: toEdition(heVer),
+          en: enVer ? toEdition(enVer) : null,
+        },
+      };
+
+      if (result.editions.en !== null || !hasEligibleAvailableEn) {
+        await this.writeCache(cacheKey, result);
+      }
+      return result;
+    });
+  }
+
+  /**
+   * Hydrates a companion snippet (Tosefta, Midrash, or other-tractate Bavli) on demand via Sefaria v3,
+   * matching the build-time CompanionResolver shape (+1/-1 context lines, >5 truncation for Tosefta/Midrash, D-030).
+   */
+  async getSnippet(snippetId: string): Promise<ExternalSnippet | null> {
+    const trimmed = snippetId.trim();
+    if (!trimmed) return null;
+
+    const corpus = inferSnippetCorpus(trimmed);
+    const rm = trimmed.match(/^(.*?)(?:-([\d:]+[ab]?))?$/);
+    if (!rm) return null;
+    const startStr = rm[1]!;
+    const endStr = rm[2] ?? null;
+
+    const segMatch = startStr.match(/^(.*\d[ab]?):(\d+)$/);
+    let sec: CachedCompanionSection | null = null;
+    let whole = false;
+    let startSeg = 1;
+    let endSeg = 1;
+
+    if (segMatch) {
+      const enclosingRef = segMatch[1]!;
+      sec = await this.fetchCompanionSection(enclosingRef, corpus);
+      if (sec) {
+        startSeg = Number(segMatch[2]);
+        if (endStr === null) endSeg = startSeg;
+        else if (/^\d+$/.test(endStr)) endSeg = Number(endStr);
+        else endSeg = Number.POSITIVE_INFINITY; // cross-section range: cap at end of first section (D-014)
+      }
+    }
+    if (!sec) {
+      sec = await this.fetchCompanionSection(startStr, corpus);
+      if (!sec) return null;
+      whole = true;
+    }
+
+    let lines: RawLine[];
+    let prev: RawLine | null = null;
+    let next: RawLine | null = null;
+
+    if (whole || sec.ref === startStr) {
+      lines = Array.isArray(sec.heText)
+        ? flattenLines(sec.heText, sec.enText, sec.ref)
+        : [{ ref: sec.ref, he: sec.heText, en: sec.enText }];
+    } else if (Array.isArray(sec.heText)) {
+      const enArr = Array.isArray(sec.enText) ? sec.enText : [];
+      const len = sec.heText.length;
+      if (startSeg < 1 || startSeg > len) return null;
+      const cappedEnd = Math.min(endSeg, len);
+      lines = [];
+      for (let i = startSeg; i <= cappedEnd; i++) {
+        lines.push(...flattenLines(sec.heText[i - 1], enArr[i - 1], `${sec.ref}:${i}`));
+      }
+      if (startSeg > 1) prev = flattenLines(sec.heText[startSeg - 2], enArr[startSeg - 2], `${sec.ref}:${startSeg - 1}`).at(-1) ?? null;
+      if (cappedEnd < len) next = flattenLines(sec.heText[cappedEnd], enArr[cappedEnd], `${sec.ref}:${cappedEnd + 1}`)[0] ?? null;
+    } else {
+      lines = [{ ref: sec.ref, he: sec.heText, en: sec.enText }];
+    }
+
+    const toSeg = (l: RawLine): SnippetSegment => {
+      const en = cleanText(l.en);
+      return { index: lastNumber(l.ref), ref: l.ref, he: cleanText(l.he), en: en || null };
+    };
+
+    let segments = lines.map(toSeg).filter((s) => !isBlank(s.he));
+    if (segments.length === 0) return null;
+
+    const prevSeg = prev ? toSeg(prev) : null;
+    const nextSeg = next ? toSeg(next) : null;
+    const totalSegments = segments.length;
+    const truncated = corpus !== 'bavli-other' && totalSegments > SNIPPET_MAX_SEGMENTS;
+    if (truncated) segments = segments.slice(0, SNIPPET_TRUNCATE_TO);
+
+    return {
+      snippetId: trimmed,
+      displayTitle: trimmed,
+      corpus,
+      collection: sec.collection,
+      sefariaUrl: sefariaUrlForRef(trimmed),
+      prevContext: prevSeg && !isBlank(prevSeg.he) ? prevSeg : null,
+      segments,
+      nextContext: truncated ? null : nextSeg && !isBlank(nextSeg.he) ? nextSeg : null,
+      truncated,
+      totalSegments,
+      editions: sec.editions,
+    };
   }
 
   async getBookShape(bookTitle: string): Promise<unknown | null> {

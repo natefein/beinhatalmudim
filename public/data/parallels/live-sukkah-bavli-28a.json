@@ -1,5 +1,38 @@
 [
   {
+    "id": "p-sukkah-28a.6_7--bava-batra-134a.7_9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "28a",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Sukkah 28a:6-7"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Bava Batra",
+      "sectionId": "Bava Batra 134a",
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Bava Batra 134a:7-9",
+      "heRef": "בבא בתרא קל״ד א:ז׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Batra.134a.7-9",
+    "reverseId": null,
+    "snippetId": "Bava Batra 134a:7-9",
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-sukkah-28a.8--b-11a.20_21",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,5 +64,163 @@
     "reverseId": "p-b-11a.20_21--sukkah-28a.8",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-sukkah-28a.8_9--jerusalem-talmud-sukkah-2.8.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "28a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Sukkah 28a:8-9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "2:8",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Sukkah 2:8:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Sukkah 2:7",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.2.8.1",
+    "reverseId": "p-jerusalem-talmud-sukkah-2.8.1--sukkah-28a.8_9",
+    "snippetId": null
+  },
+  {
+    "id": "p-sukkah-28a.8_9--jerusalem-talmud-sukkah-2.9.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "28a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Sukkah 28a:8-9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "2:9",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Sukkah 2:9:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Sukkah 2:8",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.2.9.1",
+    "reverseId": "p-jerusalem-talmud-sukkah-2.9.1--sukkah-28a.8_9",
+    "snippetId": null
+  },
+  {
+    "id": "p-sukkah-28a.10--sifra-emor-chapter-17-9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "28a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Sukkah 28a:10"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Emor, Chapter 17 9",
+      "canonicalRef": "Sifra, Emor, Chapter 17 9",
+      "heRef": "ספרא, אמור, פרק יז ט׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Emor,_Chapter_17.9",
+    "reverseId": null,
+    "snippetId": "Sifra, Emor, Chapter 17 9"
+  },
+  {
+    "id": "p-sukkah-28a.12--mekhilta-derabbi-shimon-ben-yochai-13.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "28a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Sukkah 28a:12"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Mekhilta DeRabbi Shimon Ben Yochai",
+      "sectionId": "Mekhilta DeRabbi Shimon Ben Yochai 13",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Mekhilta DeRabbi Shimon Ben Yochai 13:8",
+      "heRef": "מכילתא דרבי שמעון בן יוחאי י״ג:ח׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Shimon_Ben_Yochai.13.8",
+    "reverseId": null,
+    "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 13:8"
+  },
+  {
+    "id": "p-sukkah-28a.12--sifrei-bamidbar-115.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "28a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Sukkah 28a:12"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Bamidbar",
+      "sectionId": "Sifrei Bamidbar 115",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifrei Bamidbar 115:1",
+      "heRef": "ספרי במדבר קט״ו:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.115.1",
+    "reverseId": null,
+    "snippetId": "Sifrei Bamidbar 115:1"
   }
 ]

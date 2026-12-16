@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-yoma-4b.1_14--jerusalem-talmud-yoma-1.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "4b",
+      "startSegment": 1,
+      "endSegment": 14,
+      "canonicalRef": "Yoma 4b:1-14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "1:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Yoma 1:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.1.9",
+    "reverseId": "p-jerusalem-talmud-yoma-1.1.9--yoma-4b.1_14",
+    "snippetId": null
+  },
+  {
     "id": "p-yoma-4b.2--b-30b.19_20",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,5 +62,131 @@
     "reverseId": "p-b-30b.19_20--yoma-4b.2",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-4b.3--taanit-28b.8_9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "4b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 4b:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "28b",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Taanit 28b:8-9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Taanit.28b.8-9",
+    "reverseId": "p-taanit-28b.8_9--yoma-4b.3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-4b.4--mekhilta-derabbi-shimon-ben-yochai-19.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "4b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Yoma 4b:4"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Mekhilta DeRabbi Shimon Ben Yochai",
+      "sectionId": "Mekhilta DeRabbi Shimon Ben Yochai 19",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Mekhilta DeRabbi Shimon Ben Yochai 19:9",
+      "heRef": "מכילתא דרבי שמעון בן יוחאי י״ט:ט׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Shimon_Ben_Yochai.19.9",
+    "reverseId": null,
+    "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 19:9"
+  },
+  {
+    "id": "p-yoma-4b.11--bamidbar-rabbah-14.21",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "4b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Yoma 4b:11"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 14",
+      "startSegment": 21,
+      "endSegment": 21,
+      "canonicalRef": "Bamidbar Rabbah 14:21",
+      "heRef": "במדבר רבה י״ד:כ״א"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.14.21",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 14:21"
+  },
+  {
+    "id": "p-yoma-4b.11--tanna-debei-eliyahu-zuta-additions-to-seder-eliyahu-zuta-mavo-8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "4b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Yoma 4b:11"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Tanna DeBei Eliyahu Zuta",
+      "sectionId": "Tanna DeBei Eliyahu Zuta, Additions to Seder Eliyahu Zuta, Mavo 8",
+      "canonicalRef": "Tanna DeBei Eliyahu Zuta, Additions to Seder Eliyahu Zuta, Mavo 8",
+      "heRef": "תנא דבי אליהו זוטא, נספחים לסדר אליהו זוטא, מבוא ח׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tanna_DeBei_Eliyahu_Zuta,_Additions_to_Seder_Eliyahu_Zuta,_Mavo.8",
+    "reverseId": null,
+    "snippetId": "Tanna DeBei Eliyahu Zuta, Additions to Seder Eliyahu Zuta, Mavo 8"
   }
 ]

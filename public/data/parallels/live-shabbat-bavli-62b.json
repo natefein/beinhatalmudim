@@ -1,5 +1,166 @@
 [
   {
+    "id": "p-shabbat-62b.1_8--tosefta-shabbat-lieberman-4.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "62b",
+      "startSegment": 1,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 62b:1-8"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 4",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 4:11",
+      "heRef": "תוספתא שבת (ליברמן) ד׳:י״א"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).4.11",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 4:11"
+  },
+  {
+    "id": "p-shabbat-62b.1_8--tosefta-shabbat-5.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "62b",
+      "startSegment": 1,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 62b:1-8"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat",
+      "sectionId": "Tosefta Shabbat 5",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Tosefta Shabbat 5:10",
+      "heRef": "תוספתא שבת ה׳:י׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.5.10",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat 5:10"
+  },
+  {
+    "id": "p-shabbat-62b.7--tosefta-sotah-15.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "62b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 62b:7"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Sotah",
+      "sectionId": "Tosefta Sotah 15",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Tosefta Sotah 15:4",
+      "heRef": "תוספתא סוטה ט״ו:ד׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah.15.4",
+    "reverseId": null,
+    "snippetId": "Tosefta Sotah 15:4"
+  },
+  {
+    "id": "p-shabbat-62b.7_8--megillah-5b.1_2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "62b",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 62b:7-8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "5b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Megillah 5b:1-2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Megillah.5b.1-2",
+    "reverseId": "p-megillah-5b.1_2--shabbat-62b.7_8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-62b.10_12--kiddushin-71b.6_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "62b",
+      "startSegment": 10,
+      "endSegment": 12,
+      "canonicalRef": "Shabbat 62b:10-12"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Kiddushin",
+      "sectionId": "Kiddushin 71b",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Kiddushin 71b:6-8",
+      "heRef": "קידושין ע״א ב:ו׳-ח׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.71b.6-8",
+    "reverseId": null,
+    "snippetId": "Kiddushin 71b:6-8",
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-shabbat-62b.14_15--b-43b.15",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,5 +192,101 @@
     "reverseId": "p-b-43b.15--shabbat-62b.14_15",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-62b.15_16--eruvin-29a.19",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "62b",
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Shabbat 62b:15-16"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "29a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Eruvin 29a:19"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.29a.19",
+    "reverseId": "p-eruvin-29a.19--shabbat-62b.15_16",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-62b.19--pesikta-derav-kahana-17.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "62b",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Shabbat 62b:19"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Pesikta DeRav Kahana",
+      "sectionId": "Pesikta DeRav Kahana 17",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Pesikta DeRav Kahana 17:6",
+      "heRef": "פסיקתא דרב כהנא י״ז:ו׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesikta_DeRav_Kahana.17.6",
+    "reverseId": null,
+    "snippetId": "Pesikta DeRav Kahana 17:6"
+  },
+  {
+    "id": "p-shabbat-62b.20--mekhilta-derabbi-shimon-ben-yochai-20.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "62b",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Shabbat 62b:20"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Mekhilta DeRabbi Shimon Ben Yochai",
+      "sectionId": "Mekhilta DeRabbi Shimon Ben Yochai 20",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Mekhilta DeRabbi Shimon Ben Yochai 20:13",
+      "heRef": "מכילתא דרבי שמעון בן יוחאי כ׳:י״ג"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Shimon_Ben_Yochai.20.13",
+    "reverseId": null,
+    "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 20:13"
   }
 ]

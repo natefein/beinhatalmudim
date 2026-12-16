@@ -1,5 +1,166 @@
 [
   {
+    "id": "p-megillah-3b.1_17--jerusalem-talmud-megillah-1.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Megillah 3b:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.1.4",
+    "reverseId": "p-jerusalem-talmud-megillah-1.1.4--megillah-3b.1_17",
+    "snippetId": null
+  },
+  {
+    "id": "p-megillah-3b.3--moed-katan-28b.1_2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Megillah 3b:3"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Moed Katan",
+      "sectionId": "Moed Katan 28b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Moed Katan 28b:1-2",
+      "heRef": "מועד קטן כ״ח ב:א׳-ב׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.28b.1-2",
+    "reverseId": null,
+    "snippetId": "Moed Katan 28b:1-2",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-3b.7--yalkut-shimoni-on-torah-271.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Megillah 3b:7"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Yalkut Shimoni on Torah",
+      "sectionId": "Yalkut Shimoni on Torah 271",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Yalkut Shimoni on Torah 271:1",
+      "heRef": "ילקוט שמעוני על התורה ער״א:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yalkut_Shimoni_on_Torah.271.1",
+    "reverseId": null,
+    "snippetId": "Yalkut Shimoni on Torah 271:1"
+  },
+  {
+    "id": "p-megillah-3b.7_9--nazir-48b.6_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Megillah 3b:7-9"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Nazir",
+      "sectionId": "Nazir 48b",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Nazir 48b:6-8",
+      "heRef": "נזיר מ״ח ב:ו׳-ח׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.48b.6-8",
+    "reverseId": null,
+    "snippetId": "Nazir 48b:6-8",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-3b.8--tosefta-nazir-6.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Megillah 3b:8"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Nazir",
+      "sectionId": "Tosefta Nazir 6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Tosefta Nazir 6:3",
+      "heRef": "תוספתא נזיר ו׳:ג׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Nazir.6.3",
+    "reverseId": null,
+    "snippetId": "Tosefta Nazir 6:3"
+  },
+  {
     "id": "p-megillah-3b.8_9--b-19b.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,6 +191,380 @@
     "sefariaUrl": "https://www.sefaria.org/Berakhot.19b.16",
     "reverseId": "p-b-19b.16--megillah-3b.8_9",
     "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-3b.8_9--sanhedrin-35a.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Megillah 3b:8-9"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sanhedrin",
+      "sectionId": "Sanhedrin 35a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Sanhedrin 35a:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.35a.13",
+    "reverseId": null,
+    "snippetId": "Sanhedrin 35a:13",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-3b.8_9--zevachim-100a.6_7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Megillah 3b:8-9"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Zevachim",
+      "sectionId": "Zevachim 100a",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Zevachim 100a:6-7",
+      "heRef": "זבחים ק׳ א:ו׳-ז׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.100a.6-7",
+    "reverseId": null,
+    "snippetId": "Zevachim 100a:6-7",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-3b.8_9--bamidbar-rabbah-10.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Megillah 3b:8-9"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 10",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Bamidbar Rabbah 10:11",
+      "heRef": "במדבר רבה י׳:י״א"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.10.11",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 10:11"
+  },
+  {
+    "id": "p-megillah-3b.11--tosefta-megillah-1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Megillah 3b:11"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Megillah",
+      "sectionId": "Tosefta Megillah 1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Tosefta Megillah 1:1",
+      "heRef": "תוספתא מגילה א׳:א׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Megillah.1.1",
+    "reverseId": null,
+    "snippetId": "Tosefta Megillah 1:1"
+  },
+  {
+    "id": "p-megillah-3b.11--sifra-vayikra-dibbura-denedavah-chapter-4-1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Megillah 3b:11"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Vayikra Dibbura DeNedavah, Chapter 4 1",
+      "canonicalRef": "Sifra, Vayikra Dibbura DeNedavah, Chapter 4 1",
+      "heRef": "ספרא, ויקרא דבורא דנדבה, פרק ד א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Vayikra_Dibbura_DeNedavah,_Chapter_4.1",
+    "reverseId": null,
+    "snippetId": "Sifra, Vayikra Dibbura DeNedavah, Chapter 4 1"
+  },
+  {
+    "id": "p-megillah-3b.11--sifra-vayikra-dibbura-denedavah-section-4-12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Megillah 3b:11"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Vayikra Dibbura DeNedavah, Section 4 12",
+      "canonicalRef": "Sifra, Vayikra Dibbura DeNedavah, Section 4 12",
+      "heRef": "ספרא, ויקרא דבורא דנדבה, פרשה ד י״ב"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Vayikra_Dibbura_DeNedavah,_Section_4.12",
+    "reverseId": null,
+    "snippetId": "Sifra, Vayikra Dibbura DeNedavah, Section 4 12"
+  },
+  {
+    "id": "p-megillah-3b.11_12--sifra-emor-section-10-6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Megillah 3b:11-12"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Emor, Section 10 6",
+      "canonicalRef": "Sifra, Emor, Section 10 6",
+      "heRef": "ספרא, אמור, פרשה י ו׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Emor,_Section_10.6",
+    "reverseId": null,
+    "snippetId": "Sifra, Emor, Section 10 6"
+  },
+  {
+    "id": "p-megillah-3b.11_12--sifra-vayikra-dibbura-denedavah-section-14-9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Megillah 3b:11-12"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Vayikra Dibbura DeNedavah, Section 14 9",
+      "canonicalRef": "Sifra, Vayikra Dibbura DeNedavah, Section 14 9",
+      "heRef": "ספרא, ויקרא דבורא דנדבה, פרשה יד ט׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Vayikra_Dibbura_DeNedavah,_Section_14.9",
+    "reverseId": null,
+    "snippetId": "Sifra, Vayikra Dibbura DeNedavah, Section 14 9"
+  },
+  {
+    "id": "p-megillah-3b.15--sifra-behar-section-4-7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Megillah 3b:15"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Behar, Section 4 7",
+      "canonicalRef": "Sifra, Behar, Section 4 7",
+      "heRef": "ספרא, בהר, פרשה ד ז׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Behar,_Section_4.7",
+    "reverseId": null,
+    "snippetId": "Sifra, Behar, Section 4 7"
+  },
+  {
+    "id": "p-megillah-3b.15--sifra-shemini-chapter-5-8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Megillah 3b:15"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Shemini, Chapter 5 8",
+      "canonicalRef": "Sifra, Shemini, Chapter 5 8",
+      "heRef": "ספרא, שמיני, פרק ה ח׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Shemini,_Chapter_5.8",
+    "reverseId": null,
+    "snippetId": "Sifra, Shemini, Chapter 5 8"
+  },
+  {
+    "id": "p-megillah-3b.15--yalkut-shimoni-on-torah-537.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Megillah 3b:15"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Yalkut Shimoni on Torah",
+      "sectionId": "Yalkut Shimoni on Torah 537",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Yalkut Shimoni on Torah 537:14",
+      "heRef": "ילקוט שמעוני על התורה תקל״ז:י״ד"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yalkut_Shimoni_on_Torah.537.14",
+    "reverseId": null,
+    "snippetId": "Yalkut Shimoni on Torah 537:14"
+  },
+  {
+    "id": "p-megillah-3b.15_16--arakhin-32a.12_13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3b",
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Megillah 3b:15-16"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Arakhin",
+      "sectionId": "Arakhin 32a",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Arakhin 32a:12-13",
+      "heRef": "ערכין ל״ב א:י״ב"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.32a.12-13",
+    "reverseId": null,
+    "snippetId": "Arakhin 32a:12-13",
     "provenance": "mesorat-hashas"
   }
 ]

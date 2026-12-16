@@ -26,6 +26,8 @@ export interface TractateMeta {
   bavliBook: string;
   /** Sefaria English title for Yerushalmi (e.g. "Jerusalem Talmud Taanit"). */
   yerushalmiBook: string;
+  /** Sefaria English title for Mishnah (e.g. "Mishnah Ta'anit" — note apostrophe on Ta'anit). */
+  mishnahBook: string;
   /** Hebrew tractate name (e.g. "ברכות"). */
   heBook: string;
   /** Last Bavli amud (all 8 tractates start at 2a). */
@@ -38,6 +40,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
   berakhot: {
     bavliBook: 'Berakhot',
     yerushalmiBook: 'Jerusalem Talmud Berakhot',
+    mishnahBook: 'Mishnah Berakhot',
     heBook: 'ברכות',
     bavliLastAmud: '64a',
     yerushalmiHalakhotPerChapter: [6, 9, 6, 6, 5, 8, 5, 8, 5],
@@ -45,6 +48,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
   shabbat: {
     bavliBook: 'Shabbat',
     yerushalmiBook: 'Jerusalem Talmud Shabbat',
+    mishnahBook: 'Mishnah Shabbat',
     heBook: 'שבת',
     bavliLastAmud: '157b',
     yerushalmiHalakhotPerChapter: [11, 7, 8, 3, 4, 9, 4, 7, 7, 6, 6, 6, 7, 4, 3, 9, 7, 3, 6, 5, 3, 6, 5, 5],
@@ -52,6 +56,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
   eruvin: {
     bavliBook: 'Eruvin',
     yerushalmiBook: 'Jerusalem Talmud Eruvin',
+    mishnahBook: 'Mishnah Eruvin',
     heBook: 'עירובין',
     bavliLastAmud: '105a',
     yerushalmiHalakhotPerChapter: [10, 8, 10, 10, 8, 10, 10, 9, 5, 14],
@@ -59,6 +64,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
   pesachim: {
     bavliBook: 'Pesachim',
     yerushalmiBook: 'Jerusalem Talmud Pesachim',
+    mishnahBook: 'Mishnah Pesachim',
     heBook: 'פסחים',
     bavliLastAmud: '121b',
     yerushalmiHalakhotPerChapter: [8, 7, 8, 9, 10, 6, 13, 8, 10, 7],
@@ -66,6 +72,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
   yoma: {
     bavliBook: 'Yoma',
     yerushalmiBook: 'Jerusalem Talmud Yoma',
+    mishnahBook: 'Mishnah Yoma',
     heBook: 'יומא',
     bavliLastAmud: '88a',
     yerushalmiHalakhotPerChapter: [8, 4, 9, 6, 7, 7, 3, 7],
@@ -73,6 +80,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
   sukkah: {
     bavliBook: 'Sukkah',
     yerushalmiBook: 'Jerusalem Talmud Sukkah',
+    mishnahBook: 'Mishnah Sukkah',
     heBook: 'סוכה',
     bavliLastAmud: '56b',
     yerushalmiHalakhotPerChapter: [12, 10, 12, 7, 8],
@@ -80,6 +88,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
   megillah: {
     bavliBook: 'Megillah',
     yerushalmiBook: 'Jerusalem Talmud Megillah',
+    mishnahBook: 'Mishnah Megillah',
     heBook: 'מגילה',
     bavliLastAmud: '32a',
     yerushalmiHalakhotPerChapter: [12, 7, 7, 12],
@@ -87,6 +96,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
   taanit: {
     bavliBook: 'Taanit',
     yerushalmiBook: 'Jerusalem Talmud Taanit',
+    mishnahBook: "Mishnah Ta'anit",
     heBook: 'תענית',
     bavliLastAmud: '31a',
     yerushalmiHalakhotPerChapter: [8, 14, 11, 7],

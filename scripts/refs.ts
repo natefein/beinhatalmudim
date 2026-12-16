@@ -6,8 +6,8 @@ import type { RefRange, Talmud } from '../src/core/types';
 
 export interface TalmudCorpus {
   talmud: Talmud;
-  /** Sefaria book title used in segment refs. */
-  book: 'Berakhot' | 'Jerusalem Talmud Berakhot';
+  /** Sefaria book title used in segment refs (e.g. "Berakhot", "Shabbat", "Jerusalem Talmud Sukkah"). */
+  book: string;
   /** Section ids in reading order ("2a", "2b", … / "1:1", "1:2", …). */
   order: string[];
   /** Number of segments in each section. */
@@ -26,16 +26,17 @@ export interface TalmudSpan {
 const BAVLI_PREFIX = 'Berakhot ';
 const YER_PREFIX = 'Jerusalem Talmud Berakhot ';
 
-export function isBavliRef(ref: string): boolean {
-  return /^Berakhot \d+(?:[ab](?::|$|-)|$|-\d+$)/.test(ref);
+export function isBavliRef(ref: string, book = 'Berakhot'): boolean {
+  const escaped = book.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`^${escaped} \\d+(?:[ab](?::|$|-)|$|-\\d+$)`).test(ref);
 }
-export function isYerushalmiRef(ref: string): boolean {
-  return ref.startsWith(YER_PREFIX);
+export function isYerushalmiRef(ref: string, book = 'Jerusalem Talmud Berakhot'): boolean {
+  return ref.startsWith(`${book} `);
 }
 
 /** Parses a Talmud ref into start/end positions. Returns null for refs outside the corpus or malformed. */
 export function parseTalmudRef(corpus: TalmudCorpus, ref: string): TalmudSpan | null {
-  const span = corpus.talmud === 'bavli' ? parseBavli(ref) : parseYerushalmi(corpus, ref);
+  const span = corpus.talmud === 'bavli' ? parseBavli(corpus, ref) : parseYerushalmi(corpus, ref);
   if (!span) return null;
   for (const p of [span.start, span.end]) {
     const len = corpus.lengths.get(p.section);
@@ -46,9 +47,10 @@ export function parseTalmudRef(corpus: TalmudCorpus, ref: string): TalmudSpan | 
   return span;
 }
 
-function parseBavli(ref: string): TalmudSpan | null {
-  if (!ref.startsWith(BAVLI_PREFIX)) return null;
-  const [startStr, endStr, extra] = ref.slice(BAVLI_PREFIX.length).split('-');
+function parseBavli(corpus: TalmudCorpus, ref: string): TalmudSpan | null {
+  const prefix = `${corpus.book} `;
+  if (!ref.startsWith(prefix)) return null;
+  const [startStr, endStr, extra] = ref.slice(prefix.length).split('-');
   if (extra !== undefined || !startStr) return null;
   // Whole daf ("Berakhot 30" = 30a-30b) or a range of whole dapim ("Berakhot 30-31").
   const daf = startStr.match(/^(\d+)$/);
@@ -69,8 +71,9 @@ function parseBavli(ref: string): TalmudSpan | null {
 }
 
 function parseYerushalmi(corpus: TalmudCorpus, ref: string): TalmudSpan | null {
-  if (!ref.startsWith(YER_PREFIX)) return null;
-  const [startStr, endStr, extra] = ref.slice(YER_PREFIX.length).split('-');
+  const prefix = `${corpus.book} `;
+  if (!ref.startsWith(prefix)) return null;
+  const [startStr, endStr, extra] = ref.slice(prefix.length).split('-');
   if (extra !== undefined || !startStr) return null;
   let m: RegExpMatchArray | null;
   // Whole chapter: "Jerusalem Talmud Berakhot 3"

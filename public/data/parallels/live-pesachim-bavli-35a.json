@@ -1,5 +1,227 @@
 [
   {
+    "id": "p-pesachim-35a.1_15--jerusalem-talmud-pesachim-2.4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35a",
+      "startSegment": 1,
+      "endSegment": 15,
+      "canonicalRef": "Pesachim 35a:1-15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "2:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Pesachim 2:4:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.2.4.3",
+    "reverseId": "p-jerusalem-talmud-pesachim-2.4.3--pesachim-35a.1_15",
+    "snippetId": null
+  },
+  {
+    "id": "p-pesachim-35a.4_5--eruvin-31a.10_11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35a",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 35a:4-5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "31a",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Eruvin 31a:10-11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.31a.10-11",
+    "reverseId": "p-eruvin-31a.10_11--pesachim-35a.4_5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-35a.4_5--jerusalem-talmud-pesachim-2.4.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35a",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 35a:4-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "2:4",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Pesachim 2:4:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Pesachim 2:5",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.2.4.1",
+    "reverseId": "p-jerusalem-talmud-pesachim-2.4.1--pesachim-35a.4_5",
+    "snippetId": null
+  },
+  {
+    "id": "p-pesachim-35a.6--menachot-70a.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 35a:6"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Menachot",
+      "sectionId": "Menachot 70a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Menachot 70a:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.70a.17",
+    "reverseId": null,
+    "snippetId": "Menachot 70a:17",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-35a.11--jerusalem-talmud-pesachim-2.4.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Pesachim 35a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "2:4",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Pesachim 2:4:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.2.4.4",
+    "reverseId": "p-jerusalem-talmud-pesachim-2.4.4--pesachim-35a.11",
+    "snippetId": null
+  },
+  {
+    "id": "p-pesachim-35a.11--tosefta-challah-1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Pesachim 35a:11"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Challah",
+      "sectionId": "Tosefta Challah 1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Tosefta Challah 1:1",
+      "heRef": "תוספתא חלה א׳:א׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Challah.1.1",
+    "reverseId": null,
+    "snippetId": "Tosefta Challah 1:1"
+  },
+  {
+    "id": "p-pesachim-35a.11--tosefta-pesachim-2.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Pesachim 35a:11"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Pesachim",
+      "sectionId": "Tosefta Pesachim 2",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Tosefta Pesachim 2:10",
+      "heRef": "תוספתא פסחים ב׳:י׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim.2.10",
+    "reverseId": null,
+    "snippetId": "Tosefta Pesachim 2:10"
+  },
+  {
     "id": "p-pesachim-35a.14--b-37b.7_8",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,6 +252,39 @@
     "sefariaUrl": "https://www.sefaria.org/Berakhot.37b.7-8",
     "reverseId": "p-b-37b.7_8--pesachim-35a.14",
     "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-35a.14--menachot-75b.8_9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Pesachim 35a:14"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Menachot",
+      "sectionId": "Menachot 75b",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Menachot 75b:8-9",
+      "heRef": "מנחות ע״ה ב:ח׳-ט׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.75b.8-9",
+    "reverseId": null,
+    "snippetId": "Menachot 75b:8-9",
     "provenance": "mesorat-hashas"
   }
 ]

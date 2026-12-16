@@ -37,8 +37,10 @@ export class HybridTextRepository implements TextRepository {
     return Promise.resolve([]);
   }
 
-  getSnippet(snippetId: string): Promise<ExternalSnippet | null> {
-    return this.staticRepo.getSnippet(snippetId);
+  async getSnippet(snippetId: string): Promise<ExternalSnippet | null> {
+    const staticSnippet = await this.staticRepo.getSnippet(snippetId);
+    if (staticSnippet) return staticSnippet;
+    return this.liveClient.getSnippet(snippetId);
   }
 
   async getSectionsForTractate(talmud: Talmud, tractate: TractateId = 'berakhot'): Promise<SectionSummary[]> {

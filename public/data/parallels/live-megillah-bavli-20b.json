@@ -1,5 +1,68 @@
 [
   {
+    "id": "p-megillah-20b.1_17--jerusalem-talmud-megillah-2.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "20b",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Megillah 20b:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "2:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Megillah 2:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.2.6.2",
+    "reverseId": "p-jerusalem-talmud-megillah-2.6.2--megillah-20b.1_17",
+    "snippetId": null
+  },
+  {
+    "id": "p-megillah-20b.2_3--pesachim-2a.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "20b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Megillah 20b:2-3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "2a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 2a:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.2a.5",
+    "reverseId": "p-pesachim-2a.5--megillah-20b.2_3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-megillah-20b.4_5--b-2b.8_10",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,5 +94,166 @@
     "reverseId": "p-b-2b.8_10--megillah-20b.4_5",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-20b.6_10--jerusalem-talmud-megillah-2.6.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "20b",
+      "startSegment": 6,
+      "endSegment": 10,
+      "canonicalRef": "Megillah 20b:6-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "2:6",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Megillah 2:6:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Megillah 2:5",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.2.6.1",
+    "reverseId": "p-jerusalem-talmud-megillah-2.6.1--megillah-20b.6_10",
+    "snippetId": null
+  },
+  {
+    "id": "p-megillah-20b.6_10--jerusalem-talmud-megillah-2.7.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "20b",
+      "startSegment": 6,
+      "endSegment": 10,
+      "canonicalRef": "Megillah 20b:6-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "2:7",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Megillah 2:7:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Megillah 2:6",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.2.7.1",
+    "reverseId": "p-jerusalem-talmud-megillah-2.7.1--megillah-20b.6_10",
+    "snippetId": null
+  },
+  {
+    "id": "p-megillah-20b.10--tosefta-megillah-2.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "20b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Megillah 20b:10"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Megillah",
+      "sectionId": "Tosefta Megillah 2",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Tosefta Megillah 2:6",
+      "heRef": "תוספתא מגילה ב׳:ו׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Megillah.2.6",
+    "reverseId": null,
+    "snippetId": "Tosefta Megillah 2:6"
+  },
+  {
+    "id": "p-megillah-20b.17--sotah-17b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "20b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Megillah 20b:17"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sotah",
+      "sectionId": "Sotah 17b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Sotah 17b:3",
+      "heRef": "סוטה י״ז ב:ג׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.17b.3",
+    "reverseId": null,
+    "snippetId": "Sotah 17b:3",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-20b.17--bamidbar-rabbah-9.43",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "20b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Megillah 20b:17"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 9",
+      "startSegment": 43,
+      "endSegment": 43,
+      "canonicalRef": "Bamidbar Rabbah 9:43",
+      "heRef": "במדבר רבה ט׳:מ״ג"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.9.43",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 9:43"
   }
 ]

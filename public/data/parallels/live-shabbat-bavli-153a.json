@@ -1,5 +1,133 @@
 [
   {
+    "id": "p-shabbat-153a.5--kohelet-rabbah-9.8.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "153a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 153a:5"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Kohelet Rabbah",
+      "sectionId": "Kohelet Rabbah 9:8",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Kohelet Rabbah 9:8:1",
+      "heRef": "קוהלת רבה ט׳:ח׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.9.8.1",
+    "reverseId": null,
+    "snippetId": "Kohelet Rabbah 9:8:1"
+  },
+  {
+    "id": "p-shabbat-153a.8--bamidbar-rabbah-21.21",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "153a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 153a:8"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 21",
+      "startSegment": 21,
+      "endSegment": 21,
+      "canonicalRef": "Bamidbar Rabbah 21:21",
+      "heRef": "במדבר רבה כ״א:כ״א"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.21.21",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 21:21"
+  },
+  {
+    "id": "p-shabbat-153a.11--jerusalem-talmud-shabbat-24.1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "153a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 153a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "24:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shabbat 24:1:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Shabbat 24:1",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.24.1.1",
+    "reverseId": "p-jerusalem-talmud-shabbat-24.1.1--shabbat-153a.11",
+    "snippetId": null
+  },
+  {
+    "id": "p-shabbat-153a.11--tosefta-shabbat-18.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "153a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 153a:11"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat",
+      "sectionId": "Tosefta Shabbat 18",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Tosefta Shabbat 18:12",
+      "heRef": "תוספתא שבת י״ח:י״ב"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.18.12",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat 18:12"
+  },
+  {
     "id": "p-shabbat-153a.13--b-53b.14_15",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,5 +159,70 @@
     "reverseId": "p-b-53b.14_15--shabbat-153a.13",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-153a.17--yevamot-113a.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "153a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Shabbat 153a:17"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Yevamot",
+      "sectionId": "Yevamot 113a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Yevamot 113a:13",
+      "heRef": "יבמות קי״ג א:י״ג"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.113a.13",
+    "reverseId": null,
+    "snippetId": "Yevamot 113a:13",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-153a.17--tosefta-terumot-1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "153a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Shabbat 153a:17"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Terumot",
+      "sectionId": "Tosefta Terumot 1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Tosefta Terumot 1:1",
+      "heRef": "תוספתא תרומות א׳:א׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Terumot.1.1",
+    "reverseId": null,
+    "snippetId": "Tosefta Terumot 1:1"
   }
 ]
