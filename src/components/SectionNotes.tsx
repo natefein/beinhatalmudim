@@ -15,13 +15,25 @@ interface SectionNotesProps {
   empty: boolean;
   /** The section has parallels, but every category is hidden by the filter pills. */
   allFiltered: boolean;
+  /** True when the section was fetched live from Sefaria v3 without precomputed parallels (D-028). */
+  isLive?: boolean;
   activeKey: string | null;
   onOpen: (span: MarginSpan, category: ParallelCategory) => void;
 }
 
-export function SectionNotes({ talmud, wholeSpans, empty, allFiltered, activeKey, onOpen }: SectionNotesProps) {
+export function SectionNotes({ talmud, wholeSpans, empty, allFiltered, isLive, activeKey, onOpen }: SectionNotesProps) {
   const unit = talmud === 'bavli' ? 'amud' : 'halakha';
   const { t, dir } = useI18n();
+  if (isLive) {
+    return (
+      <div dir={dir} className="mt-3">
+        <p role="status" className="inline-flex items-center gap-2 rounded-full border border-rule bg-white px-3 py-1 text-xs text-ink-soft">
+          <span aria-hidden className="inline-block h-2 w-2 shrink-0 rounded-full bg-[var(--color-mishnah)]" />
+          <span>{t.liveTextStatus}</span>
+        </p>
+      </div>
+    );
+  }
   if (empty) {
     return (
       <p dir={dir} className="mt-3 text-sm text-muted">

@@ -1,5 +1,6 @@
-// Required attribution (D-010, D-018): Sefaria, the pinned Talmud editions, and the Tosefta/Midrash
+// Required attribution (D-010, D-018, D-028): Sefaria, the pinned Talmud editions, and the Tosefta/Midrash
 // editions actually used by the app (from manifest.usedCompanionEditions — blocklisted works never appear).
+// For live-fetched sections (section.isLive), credits Sefaria and the active section's live editions dynamically.
 // Editions Sefaria reports as "unknown" show their title only (listed in D-018 for verification).
 // Hebrew interface (D-022): the credits are translated, but edition titles and license identifiers
 // stay exactly as Sefaria records them, isolated as left-to-right English inside the Hebrew paragraph.
@@ -7,7 +8,7 @@
 import type { ReactNode } from 'react';
 
 import { useI18n } from '../app/i18n';
-import type { DataManifest, Edition } from '../core/types';
+import type { DataManifest, Edition, Section } from '../core/types';
 
 const withLicense = (e: Edition) => (e.license && e.license !== 'unknown' ? `${e.versionTitle} (${e.license})` : e.versionTitle);
 
@@ -18,8 +19,57 @@ const Id = ({ children }: { children: ReactNode }) => (
   </bdi>
 );
 
-export function AttributionFooter({ manifest, onOpenAbout }: { manifest: DataManifest | undefined; onOpenAbout?: () => void }) {
+export function AttributionFooter({
+  manifest,
+  section,
+  onOpenAbout,
+}: {
+  manifest: DataManifest | undefined;
+  section?: Section | null;
+  onOpenAbout?: () => void;
+}) {
   const { t, lang, dir } = useI18n();
+
+  if (section?.isLive) {
+    const activeEditions = [section.editions.he, ...(section.editions.en ? [section.editions.en] : [])];
+    const hasNc = activeEditions.some((e) => e.license.includes('NC'));
+    const talmudHeading =
+      section.talmud === 'bavli'
+        ? lang === 'he'
+          ? 'תלמוד בבלי'
+          : 'Talmud Bavli'
+        : lang === 'he'
+          ? 'תלמוד ירושלמי'
+          : 'Talmud Yerushalmi';
+    return (
+      <footer dir={dir} lang={lang} className="mt-10 border-t border-rule px-3 pt-5 text-xs leading-relaxed text-muted" aria-label={t.sourcesAndLicenses}>
+        <p>
+          {t.courtesyOf}{' '}
+          <a href="https://www.sefaria.org" target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
+            {t.sefaria}
+          </a>
+          .
+        </p>
+        <p className="mt-1.5">
+          <span className="text-ink-soft">{talmudHeading}:</span> <Id>{activeEditions.map(withLicense).join('; ')}</Id>.
+          {hasNc ? ` ${t.nonCommercial}` : ''}
+        </p>
+        <p className="mt-3">
+          {t.liveFetchedFromSefaria}
+          {onOpenAbout && (
+            <>
+              {' '}
+              ·{' '}
+              <button type="button" onClick={onOpenAbout} className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
+                {t.aboutLink}
+              </button>
+            </>
+          )}
+        </p>
+      </footer>
+    );
+  }
+
   if (!manifest) return null;
   const { bavli, yerushalmi } = manifest.editions;
   const companions = Object.entries(manifest.usedCompanionEditions ?? {});

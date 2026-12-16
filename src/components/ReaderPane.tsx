@@ -2,8 +2,9 @@
 
 import { type ReactNode, useEffect, useRef } from 'react';
 
-import { hebrewSectionTitle, sectionShort, useI18n } from '../app/i18n';
+import { corpusKickerFor, hebrewSectionTitle, sectionShort, useI18n } from '../app/i18n';
 import type { DisplayMode } from '../app/preferences';
+import type { TractateId } from '../app/tractates';
 import type { LineRange } from '../app/urlState';
 import type { MarginSpan } from '../core/parallelService';
 import type { ParallelCategory, Section } from '../core/types';
@@ -13,6 +14,7 @@ import { SegmentRow } from './SegmentRow';
 
 interface ReaderPaneProps {
   section: Section;
+  tractate?: TractateId;
   railSpans: MarginSpan[];
   wholeSpans: MarginSpan[];
   hasParallels: boolean;
@@ -46,7 +48,7 @@ function SectionNav({ section, onNavigate, position }: { section: Section; onNav
 }
 
 export function ReaderPane(props: ReaderPaneProps) {
-  const { section, railSpans, wholeSpans, mode, highlight, activeSpanKey, compact, onOpen, onNavigateSection, footer } = props;
+  const { section, tractate = 'berakhot', railSpans, wholeSpans, mode, highlight, activeSpanKey, compact, onOpen, onNavigateSection, footer } = props;
   const rowEls = useRef(new Map<number, HTMLElement>());
   const columnRef = useRef<HTMLDivElement>(null);
   const gutter = railWidth(compact);
@@ -69,13 +71,13 @@ export function ReaderPane(props: ReaderPaneProps) {
         {lang === 'he' ? (
           // Hebrew interface: one right-aligned Hebrew title (the English title would only repeat it).
           <div dir="rtl" className="mt-3 px-3">
-            <p className="text-xs font-medium text-muted">{t.corpusKicker[section.talmud]}</p>
-            <h1 className="mt-1 font-hebrew text-[1.75rem] font-semibold text-ink">{hebrewSectionTitle(section.talmud, section.sectionId)}</h1>
+            <p className="text-xs font-medium text-muted">{corpusKickerFor(section.talmud, tractate, lang)}</p>
+            <h1 className="mt-1 font-hebrew text-[1.75rem] font-semibold text-ink">{hebrewSectionTitle(section.talmud, section.sectionId, tractate)}</h1>
           </div>
         ) : (
           <div className="mt-3 flex items-end justify-between gap-4 px-3">
             <div>
-              <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">{t.corpusKicker[section.talmud]}</p>
+              <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted">{corpusKickerFor(section.talmud, tractate, lang)}</p>
               <h1 className="mt-1 text-2xl font-semibold tracking-tight text-ink">{section.displayTitle}</h1>
             </div>
             <p dir="rtl" lang="he" className="font-hebrew text-2xl text-ink-soft">
@@ -89,6 +91,7 @@ export function ReaderPane(props: ReaderPaneProps) {
             wholeSpans={wholeSpans}
             empty={!props.hasParallels}
             allFiltered={props.allFiltered}
+            isLive={Boolean(section.isLive)}
             activeKey={activeSpanKey}
             onOpen={onOpen}
           />
@@ -114,7 +117,7 @@ export function ReaderPane(props: ReaderPaneProps) {
           spans={railSpans}
           rowEls={rowEls}
           columnRef={columnRef}
-          layoutKey={`${section.talmud}|${section.sectionId}|${mode}`}
+          layoutKey={`${tractate}|${section.talmud}|${section.sectionId}|${mode}`}
           activeKey={activeSpanKey}
           compact={compact}
           onOpen={onOpen}

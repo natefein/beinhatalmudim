@@ -3,11 +3,12 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 
 import { CATEGORY_META } from './app/categories';
-import { useManifest, useMarginSpans, useSection } from './app/DataProvider';
-import { MESSAGES, type UiLang, UiLangContext } from './app/i18n';
+import { useManifest, useMarginSpans, useSection, useTractateSections } from './app/DataProvider';
+import { MESSAGES, type UiLang, UiLangContext, talmudRefLabel } from './app/i18n';
 import { useParallelDiff } from './app/parallelDiff';
 import { type DisplayMode, useDisplayMode, useHiddenCategories, useUiLang } from './app/preferences';
 import { type ScrollAnchor, captureAnchor, restoreAnchor } from './app/scrollAnchor';
+import { type TractateId, firstSectionId, getTractateSectionSummaries, isCuratedTractate } from './app/tractates';
 import { DESKTOP_QUERY, useMediaQuery } from './app/useMediaQuery';
 import { DEFAULT_LOCATION, type ReaderLocation, openedCompanionHere, useReaderLocation } from './app/urlState';
 import { AboutDialog } from './components/AboutDialog';
@@ -19,7 +20,14 @@ import { TopBar } from './components/TopBar';
 import type { MarginSpan } from './core/parallelService';
 import type { ParallelCategory, ParallelEntry, Talmud } from './core/types';
 
-const cleared = (loc: ReaderLocation): ReaderLocation => ({ ...loc, span: null, parallel: null, cat: null, highlight: null });
+const cleared = (loc: ReaderLocation): ReaderLocation => ({
+  ...loc,
+  span: null,
+  parallel: null,
+  cat: null,
+  highlight: null,
+  compare: null,
+});
 
 export function App() {
   const { loc, navigate } = useReaderLocation();
@@ -39,8 +47,14 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
   const [uiLang, setUiLang] = useUiLang();
   const t = MESSAGES[uiLang];
   const manifest = useManifest();
-  const section = useSection(loc.talmud, loc.sectionId);
-  const spans = useMarginSpans(loc.talmud, loc.sectionId);
+  const section = useSection(loc.talmud, loc.sectionId, loc.tractate);
+  const spans = useMarginSpans(loc.talmud, loc.sectionId, loc.tractate);
+  const tractateSections = useTractateSections(loc.talmud, loc.tractate);
+  const pickerSections =
+    tractateSections.data ??
+    (isCuratedTractate(loc.tractate)
+      ? (manifest.data?.sections[loc.talmud] ?? [])
+      : getTractateSectionSummaries(loc.talmud, loc.tractate));
   const primaryRef = useRef<HTMLElement>(null);
   const companionRef = useRef<HTMLDivElement>(null);
   const pendingAnchors = useRef<{ primary: ScrollAnchor | null; companion: ScrollAnchor | null } | null>(null);
@@ -80,7 +94,8 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
 
   // ---- navigation actions
   const navigateSection = useCallback(
-    (sectionId: string, talmud: Talmud = loc.talmud) => navigate({ ...cleared(loc), talmud, sectionId }),
+    (sectionId: string, talmud: Talmud = loc.talmud, tractate: TractateId = loc.tractate) =>
+      navigate({ ...cleared(loc), talmud, tractate, sectionId }),
     [loc, navigate],
   );
 
@@ -122,15 +137,17 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
       const range: [number, number] = [t.startSegment ?? 1, t.endSegment ?? t.startSegment ?? 1];
       navigate({
         talmud: t.corpus,
+        tractate: loc.tractate,
         sectionId: t.sectionId,
         highlight: range,
         // Desktop: the companion shows the reverse parallel back to where the reader came from.
         span: desktop && entry.reverseId ? range : null,
         parallel: desktop ? entry.reverseId : null,
         cat: desktop && entry.reverseId ? entry.category : null,
+        compare: null,
       });
     },
-    [navigate, desktop],
+    [navigate, desktop, loc.tractate],
   );
 
   // ---- display toggle keeps the visible line anchored in both panes
@@ -166,7 +183,7 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
   useEffect(() => {
     if (!loc.highlight && primaryRef.current) primaryRef.current.scrollTop = 0;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [loc.talmud, loc.sectionId]);
+  }, [loc.tractate, loc.talmud, loc.sectionId]);
 
   // ---- mobile: keep the source span visible above the half-height drawer
   useEffect(() => {
@@ -198,11 +215,14 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
       <TopBar
         manifest={manifest.data}
         talmud={loc.talmud}
+        tractate={loc.tractate}
+        sections={pickerSections}
         section={section.data}
         sectionId={loc.sectionId}
         mode={mode}
         hidden={hidden}
-        onSwitchTalmud={(t) => navigateSection(manifest.data?.sections[t][0]?.sectionId ?? (t === 'bavli' ? '2a' : '1:1'), t)}
+        onSwitchTalmud={(nextTalmud) => navigateSection(firstSectionId(nextTalmud, loc.tractate), nextTalmud, loc.tractate)}
+        onSwitchTractate={(nextTractate) => navigateSection(firstSectionId(loc.talmud, nextTractate), loc.talmud, nextTractate)}
         onNavigateSection={(id) => navigateSection(id)}
         onToggleCategory={toggleHidden}
         onSetMode={changeMode}
@@ -213,9 +233,13 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
         <main ref={primaryRef} className="min-h-0 min-w-0 flex-1 overflow-y-auto" aria-label={t.primaryText}>
           {notFound && (
             <div className="mx-auto max-w-xl px-6 py-16 text-center">
-              <p className="text-ink">{t.notInBerakhot}</p>
-              <button type="button" className="mt-3 text-sm underline" onClick={() => navigate(DEFAULT_LOCATION)}>
-                {t.goToStart}
+              <p className="text-ink">{t.notInTractate(t.tractateName[loc.tractate])}</p>
+              <button
+                type="button"
+                className="mt-3 text-sm underline"
+                onClick={() => navigateSection(firstSectionId(loc.talmud, loc.tractate))}
+              >
+                {t.goToSection(talmudRefLabel(loc.talmud, firstSectionId(loc.talmud, loc.tractate), null, uiLang, loc.tractate))}
               </button>
             </div>
           )}
@@ -224,6 +248,7 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
           {section.data && (
             <ReaderPane
               section={section.data}
+              tractate={loc.tractate}
               railSpans={railSpans}
               wholeSpans={wholeSpans}
               hasParallels={hasParallels}
@@ -234,7 +259,7 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
               compact={!desktop}
               onOpen={openSpan}
               onNavigateSection={(id) => navigateSection(id)}
-              footer={<AttributionFooter manifest={manifest.data} onOpenAbout={openAbout} />}
+              footer={<AttributionFooter manifest={manifest.data} section={section.data} onOpenAbout={openAbout} />}
               heMarks={diff && !diff.lowOverlap ? diff.primary : null}
             />
           )}

@@ -1,44 +1,37 @@
 # TASKS.md — Current State & Active Queue
 
 Living status file. Check here first for where things stand and what's next; `DECISIONS.md` holds the reasoning.
-Update this file whenever a task starts, finishes or changes. Last updated: 2026-12-15 (Yefeh Einayim live for the whole tractate, 2a–64a).
+Update this file whenever a task starts, finishes or changes. Last updated: 2026-12-16 (D-028 Hybrid Data Architecture live across all 8 catalog tractates).
 
 ## Current State
 
-**Bein haTalmudim v1 + Phase 2 Steps 1–2 are live on `main`** (deployed by Vercel on push).
+**Bein haTalmudim v1 + Phase 2 Steps 1–3 (through D-028) are live on `main`** (deployed by Vercel on push).
 
-- 223/223 tests passing; 1,243 static data files in `public/data/`.
-- **Texts:** Bavli Berakhot (125 amudim / 2,749 lines) and Yerushalmi Berakhot (58 halakhot / 655 lines), William Davidson / Guggenheimer editions.
-- **Sefaria-graph parallels:** Shared Mishnah, Direct Talmud, Tosefta, Midrash.
-- **Mesoret HaShas, Option 1** (provenance `mesorat-hashas`, category `direct-talmud`): 17 within-Berakhot pivotable pairs plus 156 cross-tractate `bavli-other` snippets.
-- **Yefeh Einayim `2a–64a`** (provenance `yefeh-einayim`, seven approved batches, the whole tractate): 125 approved entries (95 Midrash, 30 Yerushalmi); three are already Sefaria links and show as Sefaria entries, so 150 reader entries carry the Yefeh Einayim credit (Yerushalmi pairs count in both directions). Dibbur hamatchil kept on every entry.
-- Reader: 4 filter pills, target-aware ב/י badge, quiet "via …" credit, bilingual interface (ע · E).
+- **243/243 tests passing** across 11 test files; 1,243 static Berakhot data files in `public/data/` (0 byte changes from D-028).
+- **Hybrid Data Architecture (D-028):**
+  - **Curated static tractate (`Berakhot`):** Bavli Berakhot (125 amudim / 2,749 lines) and Yerushalmi Berakhot (58 halakhot / 655 lines), William Davidson / Guggenheimer editions, served statically from `public/data/` with full precomputed parallel indexes.
+  - **Live Sefaria v3 tractates (`Shabbat`, `Eruvin`, `Pesachim`, `Yoma`, `Sukkah`, `Megillah`, `Ta'anit`):** all 8 picker tractates enabled in both Talmuds via `HybridTextRepository` + `SefariaLiveClient` with versioned IndexedDB caching (`CACHE_SCHEMA_VERSION = 1`, silent in-memory fallback), shared pure sanitizer (`src/lib/sanitizeSefariaText.ts`), dynamic footer attribution, and honest live-text status pill in `SectionNotes`. Parallels remain strictly precomputed (`[]` for live tractates, zero runtime link fetches, D-005).
+  - **Canonical multi-tractate URLs:** `/bavli/<tractate>/<section>` and `/yerushalmi/<tractate>/<section>` with seamless `replaceState` normalization of legacy `/bavli/2a` and `/yerushalmi/1:1` links and `?compare=<sefariaRef>` reserved.
+- **Berakhot Sefaria-graph parallels:** Shared Mishnah, Direct Talmud, Tosefta, Midrash.
+- **Berakhot Mesoret HaShas, Option 1** (provenance `mesorat-hashas`, category `direct-talmud`): 17 within-Berakhot pivotable pairs plus 156 cross-tractate `bavli-other` snippets.
+- **Berakhot Yefeh Einayim `2a–64a`** (provenance `yefeh-einayim`, seven approved batches, the whole tractate): 125 approved entries (95 Midrash, 30 Yerushalmi); three are already Sefaria links and show as Sefaria entries, so 150 reader entries carry the Yefeh Einayim credit (Yerushalmi pairs count in both directions). Dibbur hamatchil kept on every entry.
+- Reader: 4 filter pills, target-aware ב/י badge, quiet "via …" credit, bilingual interface (ע · E), live tractate switcher.
 
 ## Completed Milestones (details in `DECISIONS.md`)
 
 - [x] **Architecture & scope:** D-001–D-012 (Berakhot scope, stacked bilingual text, categories, static JSON, margin rail, split layout, RefRange, URL state, pinned editions, Mishnah pairing, text cleaning).
 - [x] **Milestones 0–2, snapshot, pipeline & golden set:** D-013–D-017.
 - [x] **Milestone 3, reader UI, Diff, branding & top bar:** D-018–D-025 (UI choices, typography, Hebrew word diff, name & About, ע / E switch, SPA hosting & audit, tractate picker, calmer top bar).
-- [x] **Phase 2 Steps 1–2, provenance architecture, Mesoret HaShas & Yefeh Einayim `2a–5b`:** D-026 (data, as provenance) and D-027 (live in the reader).
+- [x] **Phase 2 Steps 1–2, provenance architecture, Mesoret HaShas & Yefeh Einayim `2a–64a`:** D-026 (data, as provenance), D-027 (live in the reader), and all seven Berakhot Yefeh Einayim batches (`2a–5b`, `6a–10b`, `11a–20b`, `21a–30b`, `31a–41a`, `41b–53a`, `53b–64a`).
+- [x] **D-028 — Hybrid Data Architecture:** shared pure sanitizer (`src/lib/sanitizeSefariaText.ts`), `SefariaLiveClient` with versioned IndexedDB cache, `HybridTextRepository`, multi-tractate canonical routes with legacy Berakhot normalization, dynamic live attribution, live status pill, all 8 picker tractates enabled, `npm run pack:context`, and `GEMINI.md`.
 
 ## Up Next (Active Queue)
 
-- [x] **Yefeh Einayim `6a–41a` (live):** transcription saved in `raw/yefeh-einayim/transcription-6a-41a.txt` (7 scan pages), parsed into four batches: `6a-10b`, `11a-20b`, `21a-30b`, `31a-41a`. Seeds, `resolved-candidates.json` and `review.md` are written for each.
-  - [x] Helper scripts take `--range` (2a–5b output unchanged); new `scripts/parse-yefeh-einayim-transcription.ts`.
-  - [x] Page 1 (`5b end–10b`) re-transcribed cleanly and swapped into the transcription (the garbled first OCR is gone).
-  - [x] Resolver run online on the Mac (all candidates resolved).
-  - [x] **`6a-10b` approved:** 24 of 58 candidates in `raw/berakhot-6a-10b.approved.json` (21 high, 3 medium; 7a-mid-04 pinned to 7a:31-32, 8a-mid-10 to 8a:21). One, 10b:28 → JT 1:1:18, is already a Sefaria link and merges as a Sefaria entry. Tests updated for it (1,202 data files).
-  - [x] **`6a-10b` built and live:** fetch (8 new Midrash sections) → `build:data` (1,202 files) → `npm test` (223 passing).
-  - [x] **`11a-20b`, `21a-30b`, `31a-41a` approved:** 21 + 13 + 17 entries (`raw/berakhot-<range>.approved.json`); whole-amud anchors pinned by hand (15a-yt-01 → 15a:5, 21a-yt-03 → 21a:7, 26b-mid-04/05 → 26b:4-7); 36b-yt-06 and 37b-mid-01/02 sit on 37a/38a, where the scan's daf header is uncertain. 21a:13 → JT 1:1:4 and 38a:14 → Bereshit Rabbah 15:7 are already Sefaria links and merge as Sefaria entries. Tests updated (88 approved entries, 1,226 data files).
-  - [x] **`11a-41a` built and live:** fetch (7 new Midrash sections) → `build:data` (1,226 files) → `npm test` (223 passing). Yerushalmi targets kept as cited by the Yefeh Einayim even where the chapter check found a stronger match in another halakha (15a-yt-01, 29b-yt-01, 35b-yt-04, 40b-yt-05).
-  - Tosefta candidates are shown but the build only takes Midrash and Yerushalmi from approved files: approving Tosefta needs a small `YefehEinayimStrategy` addition first.
-- [x] **Yefeh Einayim `41b–64a` (live):** transcription of scan pages 8–11 in `raw/yefeh-einayim/transcription-41b-64a.txt` (end of the tractate), parsed into `41b-53a` and `53b-64a`; seeds, `resolved-candidates.json` and `review.md` written.
-  - [x] Resolver run online on the Mac (2 of 71 candidates in `53b-64a` still fetch-error; neither approved).
-  - [x] **`41b-53a` and `53b-64a` approved:** 17 of 73 (15 high, 2 medium; 5 Midrash, 12 Yerushalmi) and 20 of 71 (19 high, 1 medium; all Midrash) in `raw/berakhot-<range>.approved.json`. Whole-amud anchors pinned by hand: 52b-yt-04/05 → 52b:25, 54a-mid-04 → 54a:6, 61a-mid-06 → 61a:9-10. 63a-mid-05 was dropped after the first build: 63b already carries the Kerem b'Yavneh baraita via 63a-mid-08/09/13.
-  - [x] **Built and live:** fetch (6 new Midrash sections) → `build:data` (1,243 files) → `npm test` (223 passing).
-  - Daf headers on the scan run one amud late for 45b–47b, 48a's entries belong to 48b, and 63a–64a commentary spills over; the resolver uses the amud where each dibbur hamatchil actually is (45a, 45b, 46a, 48b, 63b, 64a), and the approved files record that amud.
-  - Yerushalmi targets kept as cited even where the chapter check preferred another halakha (44a-yt-03, 52b-yt-04/05).
-- [ ] **Optional follow-up for approved batches:** the parser now reads `עב"ר` ("see Bereshit Rabbah"), which turned up 4 references missed in earlier batches: 8a "זו מיתה" → Bereshit Rabbah 32, 16b "אין קורין אבות" → Bereshit Rabbah 39, 18b "שאפי' במיתתן" → Bereshit Rabbah 24, 29b "מצוה להתפלל עם דמדומי" → Bereshit Rabbah 32.
+- [ ] **Arbitrary Dual-Pane Comparison (`?compare=<sefariaRef>`):** "Load any text" picker in the companion pane header using `SefariaLiveClient` + `getBookShape`, with Hebrew word-diff support.
+- [ ] **Mobile Side-by-Side Ergonomics:** evaluate stacked split-view vs. drawer toggle on mobile viewports.
+- [ ] **Berakhot Gold-Standard Follow-ups:**
+  - Wire Tosefta entries from Yefeh Einayim into `YefehEinayimStrategy`.
+  - Optionally ingest the 4 `עב"ר` Bereshit Rabbah references turned up after earlier batches (`8a` "זו מיתה" → Bereshit Rabbah 32, `16b` "אין קורין אבות" → Bereshit Rabbah 39, `18b` "שאפי' במיתתן" → Bereshit Rabbah 24, `29b` "מצוה להתפלל עם דמדומי" → Bereshit Rabbah 32).
 - [ ] **Deferred maintenance:** upgrade the dev-only Vitest 3 packages to clear the `tinypool` / `@vitest/mocker` advisories (D-023), when convenient. Production dependencies are clean.
 
 ## Workflow Rules for Batches

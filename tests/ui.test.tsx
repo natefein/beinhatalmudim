@@ -13,8 +13,10 @@ import { DEFAULT_LOCATION, formatLocation, parseLocation } from '../src/app/urlS
 import { AttributionFooter } from '../src/components/AttributionFooter';
 import { SafeDiffHtml, SafeHtml, plainTextOf, sanitize } from '../src/components/SafeHtml';
 import { SegmentRow, TRANSLATION_UNAVAILABLE } from '../src/components/SegmentRow';
+import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
 import { StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
 import type { DataManifest, Segment } from '../src/core/types';
+import { MemoryLiveCache, SefariaLiveClient } from '../src/lib/sefariaLiveClient';
 import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
 
 const manifest = (): DataManifest => JSON.parse(builtFiles().get('manifest.json')!);
@@ -82,27 +84,42 @@ describe('SegmentRow', () => {
   });
 });
 
-// ---------------------------------------------------------------- URL state (D-009)
+// ---------------------------------------------------------------- URL state (D-009, D-028)
 describe('URL state', () => {
-  it('round-trips every reader parameter', () => {
-    const loc = parseLocation('/yerushalmi/1:1', '?span=1-5&parallel=p-y-1.1.1--b-2a.1_5&cat=shared-mishnah&highlight=3')!;
+  it('round-trips every reader parameter in canonical 3-segment form and supports legacy 2-segment Berakhot routes', () => {
+    const loc = parseLocation('/yerushalmi/berakhot/1:1', '?span=1-5&parallel=p-y-1.1.1--b-2a.1_5&cat=shared-mishnah&highlight=3&compare=Shabbat+2a')!;
     expect(loc).toEqual({
       talmud: 'yerushalmi',
+      tractate: 'berakhot',
       sectionId: '1:1',
       span: [1, 5],
       parallel: 'p-y-1.1.1--b-2a.1_5',
       cat: 'shared-mishnah',
       highlight: [3, 3],
+      compare: 'Shabbat 2a',
     });
-    expect(formatLocation(loc)).toBe('/yerushalmi/1:1?span=1-5&parallel=p-y-1.1.1--b-2a.1_5&cat=shared-mishnah&highlight=3');
-    expect(formatLocation(DEFAULT_LOCATION)).toBe('/bavli/2a');
+    expect(formatLocation(loc)).toBe(
+      '/yerushalmi/berakhot/1:1?span=1-5&parallel=p-y-1.1.1--b-2a.1_5&cat=shared-mishnah&highlight=3&compare=Shabbat+2a',
+    );
+    expect(formatLocation(DEFAULT_LOCATION)).toBe('/bavli/berakhot/2a');
+
+    // Legacy 2-segment URLs parse to Berakhot
+    expect(parseLocation('/bavli/2a', '')).toEqual(DEFAULT_LOCATION);
+    expect(parseLocation('/yerushalmi/1:1', '?span=1-5')).toMatchObject({
+      talmud: 'yerushalmi',
+      tractate: 'berakhot',
+      sectionId: '1:1',
+      span: [1, 5],
+    });
   });
 
-  it('rejects malformed paths and ignores malformed parameters', () => {
+  it('rejects malformed paths and unknown tractates, and ignores malformed parameters', () => {
     expect(parseLocation('/bavli/1:1', '')).toBeNull();
     expect(parseLocation('/yerushalmi/2a', '')).toBeNull();
     expect(parseLocation('/mishnah/1:1', '')).toBeNull();
-    const loc = parseLocation('/bavli/2a', '?span=5-2&cat=commentary&highlight=x')!;
+    expect(parseLocation('/bavli/unknown/2a', '')).toBeNull();
+    const loc = parseLocation('/bavli/shabbat/2a', '?span=5-2&cat=commentary&highlight=x')!;
+    expect(loc.tractate).toBe('shabbat');
     expect(loc.span).toBeNull();
     expect(loc.cat).toBeNull();
     expect(loc.highlight).toBeNull();
@@ -154,7 +171,7 @@ describe('AttributionFooter', () => {
 describe('Reader', () => {
   it('redirects / to Berakhot 2a and renders Hebrew blocks with explicit RTL inside an LTR frame', async () => {
     renderAt('/');
-    await waitFor(() => expect(path()).toBe('/bavli/2a'));
+    await waitFor(() => expect(path()).toBe('/bavli/berakhot/2a'));
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     const blocks = primary().querySelectorAll('[data-kind="text"] [lang="he"]');
     expect(blocks.length).toBeGreaterThan(5);
@@ -162,8 +179,21 @@ describe('Reader', () => {
     expect(primary().closest('[dir="rtl"]')).toBeNull();
   });
 
+  it('normalizes legacy 2-segment /bavli/2a and /yerushalmi/1:1 links to canonical Berakhot paths via replaceState', async () => {
+    const beforeLen = window.history.length;
+    renderAt('/bavli/2a');
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    await waitFor(() => expect(path()).toBe('/bavli/berakhot/2a'));
+    expect(window.history.length).toBe(beforeLen);
+    cleanup();
+
+    renderAt('/yerushalmi/1:1');
+    await screen.findByRole('heading', { name: 'Yerushalmi Berakhot 1:1' });
+    await waitFor(() => expect(path()).toBe('/yerushalmi/berakhot/1:1'));
+  });
+
   it('shows margin icons with a count for multi-target spans; only the icons are clickable', async () => {
-    renderAt('/bavli/2b');
+    renderAt('/bavli/berakhot/2b');
     const icons = await waitFor(() => {
       const found = primary().querySelectorAll<HTMLButtonElement>('button[data-category]');
       expect(found.length).toBeGreaterThan(0);
@@ -174,33 +204,33 @@ describe('Reader', () => {
     expect(multi!.getAttribute('aria-label')).toMatch(/\(\d+ passages\)/);
     // Text rows are not interactive: clicking a line opens nothing.
     fireEvent.click(primary().querySelector('[data-kind="text"]')!);
-    expect(path()).toBe('/bavli/2b');
+    expect(path()).toBe('/bavli/berakhot/2b');
   });
 
   it('opens a shared-mishnah parallel, pivots to the Yerushalmi with the reverse link, and Back returns', async () => {
-    renderAt('/bavli/2a');
+    renderAt('/bavli/berakhot/2a');
     const icon = await waitFor(() => {
       const b = primary().querySelector<HTMLButtonElement>('button[data-category="shared-mishnah"]');
       expect(b).toBeTruthy();
       return b!;
     });
     fireEvent.click(icon);
-    await waitFor(() => expect(path()).toBe('/bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah'));
+    await waitFor(() => expect(path()).toBe('/bavli/berakhot/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah'));
     const companion = await screen.findByRole('complementary');
     expect(within(companion).getByText('Yerushalmi Berakhot 1:1:1')).toBeTruthy();
 
     fireEvent.click(await within(companion).findByRole('button', { name: /Open as Primary/ }));
     await waitFor(() =>
-      expect(path()).toBe('/yerushalmi/1:1?span=1&parallel=p-y-1.1.1--b-2a.1_5&cat=shared-mishnah&highlight=1'),
+      expect(path()).toBe('/yerushalmi/berakhot/1:1?span=1&parallel=p-y-1.1.1--b-2a.1_5&cat=shared-mishnah&highlight=1'),
     );
     await screen.findByRole('heading', { name: 'Yerushalmi Berakhot 1:1' });
 
     act(() => window.history.back());
-    await waitFor(() => expect(path()).toBe('/bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah'));
+    await waitFor(() => expect(path()).toBe('/bavli/berakhot/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah'));
   });
 
   it('closes the companion with X back to the clean section URL', async () => {
-    renderAt('/bavli/2b');
+    renderAt('/bavli/berakhot/2b');
     const icon = await waitFor(() => {
       const b = primary().querySelector<HTMLButtonElement>('button[data-category="tosefta"]');
       expect(b).toBeTruthy();
@@ -209,7 +239,7 @@ describe('Reader', () => {
     fireEvent.click(icon);
     await waitFor(() => expect(window.location.search).toContain('cat=tosefta'));
     fireEvent.click(within(await screen.findByRole('complementary')).getByRole('button', { name: /close/i }));
-    await waitFor(() => expect(path()).toBe('/bavli/2b'));
+    await waitFor(() => expect(path()).toBe('/bavli/berakhot/2b'));
   });
 
   it('shows a quiet whole-section pill instead of a full-page bracket (34b)', async () => {
@@ -233,7 +263,7 @@ describe('Reader', () => {
   });
 
   it('remembers Hebrew-only mode and hidden categories in localStorage, not the URL', async () => {
-    renderAt('/bavli/2b');
+    renderAt('/bavli/berakhot/2b');
     await screen.findByRole('heading', { name: 'Berakhot 2b' });
     fireEvent.click(screen.getByRole('button', { name: 'עברית' }));
     await waitFor(() => expect(primary().querySelector('.en-text')).toBeNull());
@@ -241,10 +271,10 @@ describe('Reader', () => {
     await waitFor(() => expect(primary().querySelector('button[data-category="tosefta"]')).toBeNull());
     expect(window.localStorage.getItem(STORAGE_KEYS.displayMode)).toBe('"hebrew"');
     expect(JSON.parse(window.localStorage.getItem(STORAGE_KEYS.hidden)!)).toEqual(['tosefta']);
-    expect(path()).toBe('/bavli/2b');
+    expect(path()).toBe('/bavli/berakhot/2b');
 
     cleanup();
-    renderAt('/bavli/2b');
+    renderAt('/bavli/berakhot/2b');
     await screen.findByRole('heading', { name: 'Berakhot 2b' });
     expect(primary().querySelector('.en-text')).toBeNull();
     expect(screen.getByRole('button', { name: /Tosefta/, pressed: false })).toBeTruthy();
@@ -252,7 +282,7 @@ describe('Reader', () => {
 
   it('uses a bottom drawer on mobile that closes with the back gesture', async () => {
     (globalThis as { __desktop?: boolean }).__desktop = false;
-    renderAt('/bavli/2b');
+    renderAt('/bavli/berakhot/2b');
     const icon = await waitFor(() => {
       const b = primary().querySelector<HTMLButtonElement>('button[data-category="direct-talmud"]');
       expect(b).toBeTruthy();
@@ -262,7 +292,7 @@ describe('Reader', () => {
     const drawer = await screen.findByRole('dialog');
     expect(drawer).toBeTruthy();
     act(() => window.history.back());
-    await waitFor(() => expect(path()).toBe('/bavli/2b'));
+    await waitFor(() => expect(path()).toBe('/bavli/berakhot/2b'));
     await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
   });
 });
@@ -292,7 +322,7 @@ describe('SafeDiffHtml', () => {
 });
 
 describe('Highlight differences toggle', () => {
-  const MISHNAH = '/bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah';
+  const MISHNAH = '/bavli/berakhot/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah';
   const diffButton = () => screen.queryByRole('button', { name: 'Diff' });
   const companion = () => screen.getByRole('complementary');
   const openReady = async (url: string) => {
@@ -426,7 +456,7 @@ describe('About dialog', () => {
     expect(d.closest('[dir="rtl"]')).toBeNull(); // LTR frame
     fireEvent.click(within(d).getByRole('button', { name: 'Close About' }));
     await waitFor(() => expect(dialog()).toBeNull());
-    expect(path()).toBe('/bavli/2a'); // not in the URL
+    expect(path()).toBe('/bavli/berakhot/2a'); // not in the URL
   });
 
   it('opens from the footer and closes with Escape or a backdrop click', async () => {
@@ -447,7 +477,7 @@ describe('About dialog', () => {
   });
 
   it('Escape closes only About when a parallel is open underneath', async () => {
-    const url = '/bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah';
+    const url = '/bavli/berakhot/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah';
     renderAt(url);
     await screen.findByRole('complementary');
     fireEvent.click(aboutButtons()[0]!);
@@ -602,49 +632,45 @@ describe('About dialog contact link', () => {
   }
 });
 
-// ---------------------------------------------------------------- tractate + daf/halakha pickers (D-024)
+// ---------------------------------------------------------------- tractate + daf/halakha pickers (D-024, D-028)
 describe('Tractate and daf / halakha pickers', () => {
-  const UPCOMING_EN = ['Shabbat', 'Eruvin', 'Pesachim', 'Yoma', 'Sukkah', 'Megillah', "Ta'anit"];
-  const UPCOMING_HE = ['שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'מגילה', 'תענית'];
+  const ALL_EN = ['Berakhot', 'Shabbat', 'Eruvin', 'Pesachim', 'Yoma', 'Sukkah', 'Megillah', "Ta'anit"];
+  const ALL_HE = ['ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'מגילה', 'תענית'];
   const bar = () => within(document.querySelector('header')!);
   const select = (name: string) => bar().getByRole('combobox', { name }) as HTMLSelectElement;
   const optionTexts = (s: HTMLSelectElement) => [...s.options].map((o) => o.textContent);
 
-  it('English: Berakhot is the active tractate; upcoming tractates are listed but disabled', async () => {
-    renderAt('/bavli/2a');
+  it('English: all 8 tractates are enabled with Berakhot active by default', async () => {
+    renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     const t = select('Tractate');
     expect(t.value).toBe('berakhot');
     expect(t.selectedOptions[0]!.textContent).toBe('Berakhot');
-    expect(t.selectedOptions[0]!.disabled).toBe(false);
-    const upcoming = [...t.options].slice(1);
-    expect(upcoming.map((o) => o.textContent)).toEqual(UPCOMING_EN.map((n) => `${n} (Coming soon)`));
-    upcoming.forEach((o) => expect(o.disabled).toBe(true));
-    expect([...t.options].filter((o) => !o.disabled)).toHaveLength(1);
+    expect(optionTexts(t)).toEqual(ALL_EN);
+    [...t.options].forEach((o) => expect(o.disabled).toBe(false));
   });
 
-  it('Hebrew: ברכות is active and the upcoming tractates read "(בקרוב)" and are disabled', async () => {
+  it('Hebrew: all 8 tractates are enabled in Hebrew with ברכות active', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
-    renderAt('/bavli/2a');
+    renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
     const t = select('מסכת');
     expect(t.value).toBe('berakhot');
     expect(t.selectedOptions[0]!.textContent).toBe('ברכות');
     expect(t.getAttribute('dir')).toBe('rtl');
-    const upcoming = [...t.options].slice(1);
-    expect(upcoming.map((o) => o.textContent)).toEqual(UPCOMING_HE.map((n) => `${n} (בקרוב)`));
-    upcoming.forEach((o) => expect(o.disabled).toBe(true));
+    expect(optionTexts(t)).toEqual(ALL_HE);
+    [...t.options].forEach((o) => expect(o.disabled).toBe(false));
   });
 
   it('English: jumps straight to any amud and any halakha, updating the URL and loading the section', async () => {
-    renderAt('/bavli/2a');
+    renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     const daf = select('Go to daf and amud');
     expect(daf.options).toHaveLength(125);
     expect([optionTexts(daf)[0], optionTexts(daf).at(-1)]).toEqual(['Daf 2a', 'Daf 64a']);
     fireEvent.change(daf, { target: { value: '34b' } });
     await screen.findByRole('heading', { name: 'Berakhot 34b' });
-    expect(path()).toBe('/bavli/34b');
+    expect(path()).toBe('/bavli/berakhot/34b');
     expect(select('Go to daf and amud').value).toBe('34b');
 
     fireEvent.click(bar().getByRole('button', { name: 'Yerushalmi' }));
@@ -654,19 +680,19 @@ describe('Tractate and daf / halakha pickers', () => {
     expect([optionTexts(hal)[0], optionTexts(hal).at(-1)]).toEqual(['Ch. 1 · Hal. 1', 'Ch. 9 · Hal. 5']);
     fireEvent.change(hal, { target: { value: '9:5' } });
     await screen.findByRole('heading', { name: 'Yerushalmi Berakhot 9:5' });
-    expect(path()).toBe('/yerushalmi/9:5');
+    expect(path()).toBe('/yerushalmi/berakhot/9:5');
     expect(select('Tractate').value).toBe('berakhot'); // stays on Berakhot throughout
   });
 
   it('Hebrew: the same one-step jump works with Hebrew labels', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
-    renderAt('/bavli/2a');
+    renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
     const daf = select('מעבר לדף ולעמוד');
     expect([optionTexts(daf)[0], optionTexts(daf).at(-1)]).toEqual(['דף ב׳ ע״א', 'דף ס״ד ע״א']);
     fireEvent.change(daf, { target: { value: '64a' } });
     await screen.findByRole('heading', { name: 'ברכות דף ס״ד ע״א' });
-    expect(path()).toBe('/bavli/64a');
+    expect(path()).toBe('/bavli/berakhot/64a');
 
     fireEvent.click(bar().getByRole('button', { name: 'ירושלמי' }));
     await screen.findByRole('heading', { name: 'ירושלמי ברכות פרק א׳ הלכה א׳' });
@@ -674,7 +700,67 @@ describe('Tractate and daf / halakha pickers', () => {
     expect([optionTexts(hal)[0], optionTexts(hal).at(-1)]).toEqual(['פרק א׳ · הלכה א׳', 'פרק ט׳ · הלכה ה׳']);
     fireEvent.change(hal, { target: { value: '3:2' } });
     await screen.findByRole('heading', { name: 'ירושלמי ברכות פרק ג׳ הלכה ב׳' });
-    expect(path()).toBe('/yerushalmi/3:2');
+    expect(path()).toBe('/yerushalmi/berakhot/3:2');
+  });
+
+  it('switches to a live tractate (Shabbat), renders live status pill & attribution, and switches to Yerushalmi Shabbat', async () => {
+    const fetchFn = vi.fn(async (url: string) => {
+      if (url.includes('Shabbat%202a')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Shabbat 2a',
+            heRef: 'שבת ב׳ א',
+            versions: [
+              { language: 'he', versionTitle: 'William Davidson Edition - Vocalized Aramaic', license: 'CC-BY-NC', text: ['<b>מתני׳</b> יציאות השבת'] },
+              { language: 'en', versionTitle: 'William Davidson Edition - English', license: 'CC-BY-NC', text: ['<b>MISHNA:</b> The acts of carrying out on Shabbat'] },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      if (url.includes('Jerusalem%20Talmud%20Shabbat%201%3A1')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Jerusalem Talmud Shabbat 1:1',
+            versions: [
+              { language: 'he', versionTitle: 'The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015', license: 'CC-BY', text: ['<b>משנה:</b> יציאות השבת'] },
+              { language: 'en', versionTitle: 'The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015', license: 'CC-BY', text: ['Mishnah: Carryings on Shabbat'] },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      return new Response('Not found', { status: 404 });
+    });
+
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+    window.history.replaceState(null, '', '/bavli/berakhot/2a');
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    fireEvent.change(select('Tractate'), { target: { value: 'shabbat' } });
+
+    await waitFor(() => expect(path()).toBe('/bavli/shabbat/2a'));
+    await screen.findByRole('heading', { name: 'Shabbat 2a' });
+    expect(screen.getByRole('status').textContent).toBe('Live Sefaria text · Curated parallels are currently in Berakhot');
+    const footer = screen.getByRole('contentinfo', { name: 'Sources and licenses' });
+    expect(footer.textContent).toContain('Fetched live from the Sefaria API.');
+    expect(footer.textContent).toContain('William Davidson Edition - Vocalized Aramaic (CC-BY-NC)');
+    expect(footer.querySelector('details')).toBeNull();
+
+    // Switch to Yerushalmi while staying in Shabbat
+    fireEvent.click(bar().getByRole('button', { name: 'Yerushalmi' }));
+    await waitFor(() => expect(path()).toBe('/yerushalmi/shabbat/1:1'));
+    await screen.findByRole('heading', { name: 'Yerushalmi Shabbat 1:1' });
+    expect(select('Tractate').value).toBe('shabbat');
+    expect(screen.getByRole('contentinfo', { name: 'Sources and licenses' }).textContent).toContain('Guggenheimer');
   });
 });
 
@@ -718,7 +804,7 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
 
     fireEvent.click(await within(companion()).findByRole('button', { name: /Open as Primary/ }));
     await waitFor(() =>
-      expect(path()).toBe('/bavli/16a?span=20-23&parallel=p-b-16a.20_23--b-11a.4_7&cat=direct-talmud&highlight=20-23'),
+      expect(path()).toBe('/bavli/berakhot/16a?span=20-23&parallel=p-b-16a.20_23--b-11a.4_7&cat=direct-talmud&highlight=20-23'),
     );
     await screen.findByRole('heading', { name: 'Berakhot 16a' });
     await waitFor(() => expect((document.querySelector('[data-companion-header]') as HTMLElement).textContent).toContain('Berakhot 11a:4-7'));

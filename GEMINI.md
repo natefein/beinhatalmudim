@@ -1,0 +1,40 @@
+# GEMINI.md — Antigravity / Gemini Agent Operating Manual
+
+This manual mirrors `CLAUDE.md` for Google Antigravity / Gemini agents working as the **Local Builder** in Bein haTalmudim's two-agent workflow (Architect/PM designs specs; Local Builder executes, tests, updates docs, and commits cleanly to `main`).
+
+## 1. Sources of Truth (Read Before Editing)
+
+Always read these files before proposing plans or editing code:
+
+- **`TASKS.md`** — Check first for current state, passing test count, active queue, and batch workflow rules.
+- **`DECISIONS.md`** — Locked product, data, and architectural decisions (`D-001` onward).
+- **`ARCHITECTURE.md`** — Tech stack, folder structure, hybrid repository layer, range-aware schemas, and runtime boundaries.
+- **`SPEC.md`** — Product scope, double-window UX, bilingual layout, and acceptance criteria.
+- **`CLAUDE.md`** — Parallel agent rules; keep `CLAUDE.md` and `GEMINI.md` in sync when architectural rules evolve.
+
+Never silently change scope or violate a logged decision. If a spec or constraint conflicts with a logged decision, pause and explain the trade-off plainly before editing.
+
+## 2. Four Hard Invariants (Never Violate)
+
+1. **Provenance, not categories (D-026):** Keep exactly four parallel categories (`shared-mishnah`, `direct-talmud`, `tosefta`, `midrash`) and four top-bar filter pills (`D-024`/`D-025` breakpoints). Curated sources (`mesorat-hashas`, `yefeh-einayim`) live under `provenance`. Never add a 5th category or filter pill.
+2. **Precomputed parallels only (D-005, D-028):** Never fetch parallel links from Sefaria at runtime. Curated tractates (`Berakhot`) read prebuilt texts and precomputed parallel indexes from `public/data/`; live-fetched tractates read texts via `src/lib/sefariaLiveClient.ts` behind `HybridTextRepository` and return `[]` from `getParallelsForSection()` with zero network requests and an honest status pill in `SectionNotes`.
+3. **Golden-set & boundary integrity (D-017, `tests/uiBoundary.test.ts`):**
+   - Never weaken or delete `tests/goldenSet.test.ts` or `tests/goldenSet.json`; fix the pipeline or matching logic instead.
+   - React components in `src/components/` may NEVER call `fetch`, reference `sefaria.org/api` or `/data/`, or import `staticJsonRepository`, `hybridTextRepository`, or `sefariaLiveClient`.
+   - All raw HTML rendering and `DOMPurify` sanitization (`['b', 'i', 'em', 'strong', 'br']`, `ALLOWED_ATTR: []`) live exclusively in `src/components/SafeHtml.tsx`. Both build-time and live-client cleaning share `src/lib/sanitizeSefariaText.ts` (stripping footnotes *with* their inner text, D-012).
+4. **Explicit directionality & scroll preservation:** Keep the outer frame LTR (`dir="ltr"`), apply `dir="rtl" lang="he"` explicitly to Hebrew blocks, keep primary left and companion right, and preserve scroll anchoring across Bilingual/Hebrew-only and interface-language switches. Keep Hebrew UI strings in `src/app/i18n.ts` free of Latin `[A-Za-z]` letters (`tests/i18n.test.ts`).
+
+## 3. Atomic Documentation & Context Snapshots
+
+- **Lockstep documentation:** Every architectural task must update `TASKS.md` and append a concise `DECISIONS.md` entry (plus `ARCHITECTURE.md`, `SPEC.md`, `CLAUDE.md`, `GEMINI.md` whenever contracts or boundaries change) **in the same commit as the code**. Routine Yefeh Einayim batches update `TASKS.md` only.
+- **Context snapshots:** Run `npm run pack:context` (`scripts/pack-context.mjs`) whenever the Architect/PM needs a fresh single-file bundle of project config, Markdown docs, `src/`, `scripts/`, and `tests/` at `/tmp/bht-context.txt`.
+
+## 4. Verification & Git Hygiene
+
+Before committing or pushing to `main` (Vercel auto-deploys on push):
+
+1. `npm run build:data` — verify `git status public/data` is clean unless a data-pipeline or curated-batch change was intentionally made.
+2. `npm run typecheck` — 0 TypeScript errors.
+3. `npm test` — 100% passing Vitest suite (never skip or weaken failing tests).
+4. `npm run build` — clean production Vite bundle.
+5. Stage explicit paths (`git add src scripts tests package.json *.md`, etc.) rather than `git add .` so stray local files (such as untracked scan PDFs) are never accidentally committed.

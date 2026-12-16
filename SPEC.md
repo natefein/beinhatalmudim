@@ -30,6 +30,13 @@ A distraction-free, bilingual web application (inspired by the Yefeh Einayim and
 
 - **Attribution Footer:** Displays required CC-BY-NC / CC-BY attribution for Sefaria, the William Davidson Edition, and Guggenheimer's Jerusalem Talmud.
 
+### Phase 2 Extensions Live (D-026–D-028)
+
+The MVP above has grown cleanly into Phase 2 without changing its four-category mental model:
+
+- **Curated Provenance Layers (D-026, D-027):** Berakhot now includes Mesoret HaShas (Option 1) and the full tractate Yefeh Einayim (`2a–64a`) as `provenance` tags inside the four existing categories, with target-aware `ב`/`י` badges, quiet `"via …"` credits, and dibbur hamatchil annotations.
+- **Hybrid Live-Tractate Reading (D-028):** Seven additional tractates (`Shabbat`, `Eruvin`, `Pesachim`, `Yoma`, `Sukkah`, `Megillah`, `Ta'anit`) are live in both Talmuds via `HybridTextRepository` and a browser Sefaria v3 client (`SefariaLiveClient`) with IndexedDB caching, canonical `/<talmud>/<tractate>/<section>` URLs (backward-compatible with `/bavli/2a` and `/yerushalmi/1:1`), dynamic footer attribution, and an honest live-text status pill. Parallel indexes remain strictly precomputed (D-005).
+
 ### Out of Scope (Do Not Build Yet)
 
 - Other Talmud tractates beyond Berakhot and cross-tractate Talmud links (Phase 2).

@@ -14,7 +14,8 @@
     "audit": "node scripts/check-berakhot.mjs",
     "build:data": "tsx scripts/build-berakhot-data.ts",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "pack:context": "node scripts/pack-context.mjs"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",

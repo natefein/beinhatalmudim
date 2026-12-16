@@ -28,6 +28,8 @@ describe('UI layer boundary', () => {
     expect(src).not.toMatch(/sefaria\.org\/api/);
     expect(src).not.toMatch(/public\/data|['"`]\/data\//);
     expect(src).not.toMatch(/from ['"][^'"]*repositories\/staticJsonRepository['"]/);
+    expect(src).not.toMatch(/from ['"][^'"]*repositories\/hybridTextRepository['"]/);
+    expect(src).not.toMatch(/from ['"][^'"]*lib\/sefariaLiveClient['"]/);
   });
 
   it('renders raw HTML only inside SafeHtml.tsx', () => {

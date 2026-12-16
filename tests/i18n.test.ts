@@ -3,8 +3,8 @@
 
 import { describe, expect, it } from 'vitest';
 
-import { MESSAGES, citationLabel, hebrewSectionTitle, sectionPickerLabel, talmudRefLabel } from '../src/app/i18n';
-import { ACTIVE_TRACTATE, TRACTATES, isAvailableTractate } from '../src/app/tractates';
+import { MESSAGES, citationLabel, corpusKickerFor, hebrewSectionTitle, sectionPickerLabel, talmudRefLabel } from '../src/app/i18n';
+import { ACTIVE_TRACTATE, TRACTATES, isAvailableTractate, isCuratedTractate } from '../src/app/tractates';
 import { hebrewNumeral } from '../src/core/hebrewNumerals';
 import type { ParallelEntry } from '../src/core/types';
 import { builtFiles } from './helpers/inMemoryData';
@@ -25,6 +25,8 @@ const SAMPLES: Record<string, unknown[][]> = {
   companionEditions: [[7]],
   snapshotExported: [['2026']],
   comingSoon: [['X']],
+  notInTractate: [['X']],
+  goToSection: [['X']],
 };
 
 /** Every leaf string of a message bundle, calling functions with their sample arguments. */
@@ -73,9 +75,14 @@ describe('Hebrew numerals and locations', () => {
     expect(sectionPickerLabel('yerushalmi', '1:1', 'he')).toBe('פרק א׳ · הלכה א׳');
     expect(sectionPickerLabel('yerushalmi', '9:5', 'en')).toBe('Ch. 9 · Hal. 5');
     expect(hebrewSectionTitle('bavli', '64a')).toBe('ברכות דף ס״ד ע״א');
+    expect(hebrewSectionTitle('bavli', '2a', 'shabbat')).toBe('שבת דף ב׳ ע״א');
+    expect(hebrewSectionTitle('yerushalmi', '1:1', 'taanit')).toBe('ירושלמי תענית פרק א׳ הלכה א׳');
     expect(talmudRefLabel('bavli', '2a', [1, 5], 'he')).toBe('ברכות ב׳ ע״א:א׳–ה׳');
     expect(talmudRefLabel('yerushalmi', '1:1', [3, 3], 'he')).toBe('ירושלמי ברכות א׳:א׳:ג׳');
     expect(talmudRefLabel('bavli', '2a', [1, 5], 'en')).toBe('Berakhot 2a:1-5');
+    expect(talmudRefLabel('yerushalmi', '1:1', null, 'en', 'shabbat')).toBe('Yerushalmi Shabbat 1:1');
+    expect(corpusKickerFor('bavli', 'shabbat', 'en')).toBe('Talmud Bavli · Shabbat');
+    expect(corpusKickerFor('yerushalmi', 'taanit', 'he')).toBe('תלמוד ירושלמי · מסכת תענית');
   });
 });
 
@@ -102,10 +109,11 @@ describe('Hebrew citations in the built data', () => {
   });
 });
 
-describe('Tractate picker (D-024)', () => {
-  it('has Berakhot as the only available tractate and names every tractate in both languages', () => {
+describe('Tractate picker (D-024, D-028)', () => {
+  it('enables all 8 tractates (Berakhot curated, 7 live) and names every tractate in both languages', () => {
     expect(ACTIVE_TRACTATE).toBe('berakhot');
-    expect(TRACTATES.filter(isAvailableTractate)).toEqual(['berakhot']);
+    expect(TRACTATES.filter(isCuratedTractate)).toEqual(['berakhot']);
+    expect(TRACTATES.filter(isAvailableTractate)).toEqual([...TRACTATES]);
     expect(TRACTATES).toEqual(['berakhot', 'shabbat', 'eruvin', 'pesachim', 'yoma', 'sukkah', 'megillah', 'taanit']);
     expect(Object.keys(MESSAGES.en.tractateName)).toEqual([...TRACTATES]);
     expect(Object.keys(MESSAGES.he.tractateName)).toEqual([...TRACTATES]);

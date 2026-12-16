@@ -7,9 +7,9 @@
 
 import { FILTERABLE } from '../app/categories';
 import { type UiLang, sectionPickerLabel, useI18n } from '../app/i18n';
-import { ACTIVE_TRACTATE, TRACTATES, isAvailableTractate } from '../app/tractates';
+import { TRACTATES, type TractateId, isAvailableTractate } from '../app/tractates';
 import type { DisplayMode } from '../app/preferences';
-import type { DataManifest, ParallelCategory, Section, Talmud } from '../core/types';
+import type { DataManifest, ParallelCategory, Section, SectionSummary, Talmud } from '../core/types';
 import { CategoryBadge } from './CategoryBadge';
 
 const FILTER_GLYPH: Record<string, string> = { 'shared-mishnah': 'מ', 'direct-talmud': 'בי', tosefta: 'ת', midrash: 'מד' };
@@ -17,11 +17,14 @@ const FILTER_GLYPH: Record<string, string> = { 'shared-mishnah': 'מ', 'direct-t
 interface TopBarProps {
   manifest: DataManifest | undefined;
   talmud: Talmud;
+  tractate: TractateId;
+  sections: SectionSummary[];
   section: Section | null | undefined;
   sectionId: string;
   mode: DisplayMode;
   hidden: ParallelCategory[];
   onSwitchTalmud: (t: Talmud) => void;
+  onSwitchTractate: (tractate: TractateId) => void;
   onNavigateSection: (sectionId: string) => void;
   onToggleCategory: (c: ParallelCategory) => void;
   onSetMode: (m: DisplayMode) => void;
@@ -45,8 +48,8 @@ const iconBtn =
   'grid min-h-11 min-w-11 place-items-center rounded-md text-ink-soft transition-colors hover:bg-chrome sm:min-h-9 sm:min-w-9';
 
 export function TopBar(props: TopBarProps) {
-  const { manifest, talmud, section, sectionId, mode, hidden } = props;
-  const sections = manifest?.sections[talmud] ?? [];
+  const { manifest, talmud, tractate, section, sectionId, mode, hidden } = props;
+  const sections = props.sections.length > 0 ? props.sections : tractate === 'berakhot' ? (manifest?.sections[talmud] ?? []) : [];
   const { t, lang } = useI18n();
   const rtl = lang === 'he' ? 'rtl' : undefined;
 
@@ -90,12 +93,12 @@ export function TopBar(props: TopBarProps) {
       {/* Location cluster: tractate | ← daf/halakha → in one bordered control. Physical left borders, not
           divide-x: Tailwind's dividers are logical and land on the wrong side of the dir="rtl" selects. */}
       <div role="group" aria-label={t.location} className="flex items-stretch overflow-hidden rounded-md border border-rule bg-white [&>*+*]:border-l [&>*+*]:border-rule">
-        {/* Tractate (D-024): Berakhot only; upcoming tractates are listed but disabled. */}
+        {/* Tractate (D-024, D-028): all 8 tractates enabled (Berakhot static + 7 live via Sefaria v3). */}
         <select
           aria-label={t.tractate}
           title={t.tractate}
-          value={ACTIVE_TRACTATE}
-          onChange={() => undefined}
+          value={tractate}
+          onChange={(e) => props.onSwitchTractate(e.target.value as TractateId)}
           dir={rtl}
           className={`${clusterSelect} w-[6.75rem] font-medium`}
         >

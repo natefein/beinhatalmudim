@@ -1,8 +1,9 @@
-// MVP TextRepository: loads one pre-built JSON file at a time from public/data/ (D-005).
+// MVP / curated TextRepository: loads one pre-built JSON file at a time from public/data/ (D-005).
 // The loader is injected so the same code runs in the browser (fetch) and in tests (in-memory files).
 
+import type { TractateId } from '../../app/tractates';
 import { MANIFEST_FILE, parallelsFile, sectionFile, snippetFile } from '../paths';
-import type { DataManifest, ExternalSnippet, ParallelEntry, Section, Talmud } from '../types';
+import type { DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
 import type { TextRepository } from './repository.interface';
 
 /** Returns the parsed JSON at a path relative to public/data/, or null when the file does not exist. */
@@ -51,17 +52,24 @@ export class StaticJsonRepository implements TextRepository {
     return m.sections[talmud]?.some((s) => s.sectionId === sectionId) ?? false;
   }
 
-  async getSection(talmud: Talmud, sectionId: string): Promise<Section | null> {
+  async getSection(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot'): Promise<Section | null> {
+    if (tractate !== 'berakhot') return null;
     if (!(await this.knownSection(talmud, sectionId))) return null;
     return this.load<Section>(sectionFile(talmud, sectionId));
   }
 
-  async getParallelsForSection(talmud: Talmud, sectionId: string): Promise<ParallelEntry[]> {
+  async getParallelsForSection(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot'): Promise<ParallelEntry[]> {
+    if (tractate !== 'berakhot') return [];
     if (!(await this.knownSection(talmud, sectionId))) return [];
     return (await this.load<ParallelEntry[]>(parallelsFile(talmud, sectionId))) ?? [];
   }
 
   async getSnippet(snippetId: string): Promise<ExternalSnippet | null> {
     return this.load<ExternalSnippet>(snippetFile(snippetId));
+  }
+
+  async getSectionsForTractate(talmud: Talmud, tractate: TractateId = 'berakhot'): Promise<SectionSummary[]> {
+    if (tractate !== 'berakhot') return [];
+    return (await this.getManifest()).sections[talmud] ?? [];
   }
 }

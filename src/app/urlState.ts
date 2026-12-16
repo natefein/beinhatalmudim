@@ -1,15 +1,18 @@
-// URL is the single source of truth for navigation (D-009):
-//   /bavli/2a
-//   /yerushalmi/1:1?span=1-5&parallel=<id>&cat=tosefta&highlight=3-4
+// URL is the single source of truth for navigation (D-009, D-028):
+//   Canonical: /bavli/<tractate>/<sectionId>   e.g. /bavli/berakhot/2a, /yerushalmi/shabbat/1:1
+//   Legacy:    /bavli/2a, /yerushalmi/1:1      (resolved to berakhot and normalized via replaceState)
+//   Query:     ?span=1-5&parallel=<id>&cat=tosefta&highlight=3-4&compare=<sefariaRef>
 
 import { useCallback, useEffect, useState } from 'react';
 
 import { CATEGORY_ORDER, type ParallelCategory, type Talmud } from '../core/types';
+import { ACTIVE_TRACTATE, type TractateId, isTractateId } from './tractates';
 
 export type LineRange = [number, number];
 
 export interface ReaderLocation {
   talmud: Talmud;
+  tractate: TractateId;
   sectionId: string;
   /** Source span whose parallels are open in the companion window. */
   span: LineRange | null;
@@ -19,15 +22,19 @@ export interface ReaderLocation {
   cat: ParallelCategory | null;
   /** Lines to highlight on arrival (after a pivot). */
   highlight: LineRange | null;
+  /** Reserved for arbitrary companion comparison (?compare=<sefariaRef>, D-028). */
+  compare: string | null;
 }
 
 export const DEFAULT_LOCATION: ReaderLocation = {
   talmud: 'bavli',
+  tractate: ACTIVE_TRACTATE,
   sectionId: '2a',
   span: null,
   parallel: null,
   cat: null,
   highlight: null,
+  compare: null,
 };
 
 const parseRange = (v: string | null): LineRange | null => {
@@ -40,22 +47,42 @@ const parseRange = (v: string | null): LineRange | null => {
 };
 const formatRange = (r: LineRange) => (r[0] === r[1] ? String(r[0]) : `${r[0]}-${r[1]}`);
 
+const isLegacyBerakhotPath = (pathname: string): boolean => /^\/(bavli|yerushalmi)\/[^/]+\/?$/.test(pathname);
+
 export function parseLocation(pathname: string, search: string): ReaderLocation | null {
-  const m = pathname.match(/^\/(bavli|yerushalmi)\/([^/]+)\/?$/);
-  if (!m) return null;
-  const sectionId = decodeURIComponent(m[2]!);
-  const talmud = m[1] as Talmud;
+  let talmud: Talmud;
+  let tractate: TractateId;
+  let rawSection: string;
+
+  const canonical = pathname.match(/^\/(bavli|yerushalmi)\/([a-z]+)\/([^/]+)\/?$/);
+  if (canonical) {
+    if (!isTractateId(canonical[2]!)) return null;
+    talmud = canonical[1] as Talmud;
+    tractate = canonical[2];
+    rawSection = canonical[3]!;
+  } else {
+    const legacy = pathname.match(/^\/(bavli|yerushalmi)\/([^/]+)\/?$/);
+    if (!legacy) return null;
+    talmud = legacy[1] as Talmud;
+    tractate = 'berakhot';
+    rawSection = legacy[2]!;
+  }
+
+  const sectionId = decodeURIComponent(rawSection);
   const valid = talmud === 'bavli' ? /^\d+[ab]$/.test(sectionId) : /^\d+:\d+$/.test(sectionId);
   if (!valid) return null;
+
   const q = new URLSearchParams(search);
   const cat = q.get('cat');
   return {
     talmud,
+    tractate,
     sectionId,
     span: parseRange(q.get('span')),
     parallel: q.get('parallel') || null,
     cat: cat && (CATEGORY_ORDER as readonly string[]).includes(cat) ? (cat as ParallelCategory) : null,
     highlight: parseRange(q.get('highlight')),
+    compare: q.get('compare')?.trim() || null,
   };
 }
 
@@ -65,8 +92,9 @@ export function formatLocation(loc: ReaderLocation): string {
   if (loc.parallel) q.set('parallel', loc.parallel);
   if (loc.cat) q.set('cat', loc.cat);
   if (loc.highlight) q.set('highlight', formatRange(loc.highlight));
+  if (loc.compare) q.set('compare', loc.compare);
   const qs = q.toString();
-  return `/${loc.talmud}/${loc.sectionId}${qs ? `?${qs}` : ''}`;
+  return `/${loc.talmud}/${loc.tractate}/${loc.sectionId}${qs ? `?${qs}` : ''}`;
 }
 
 export interface NavigateOptions {
@@ -82,7 +110,17 @@ export function useReaderLocation() {
   const [loc, setLoc] = useState<ReaderLocation | null>(read);
 
   useEffect(() => {
-    const onPop = () => setLoc(read());
+    // Normalize legacy 2-segment Berakhot URLs (/bavli/2a -> /bavli/berakhot/2a) without pushing history.
+    const normalizeLegacy = () => {
+      if (!isLegacyBerakhotPath(window.location.pathname)) return;
+      const parsed = read();
+      if (parsed) window.history.replaceState(window.history.state, '', formatLocation(parsed));
+    };
+    normalizeLegacy();
+    const onPop = () => {
+      normalizeLegacy();
+      setLoc(read());
+    };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
   }, []);

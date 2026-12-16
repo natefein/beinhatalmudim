@@ -1,12 +1,15 @@
-// The UI's only door to data (CLAUDE.md §5): one StaticJsonRepository + one ParallelService.
-// Components use the hooks below; they never fetch files or Sefaria URLs themselves.
+// The UI's only door to data (CLAUDE.md §5): one HybridTextRepository + one ParallelService.
+// Components use the hooks below; they never fetch files or API endpoints themselves.
 
 import { type ReactNode, createContext, useContext, useEffect, useMemo, useState } from 'react';
 
 import { ParallelService } from '../core/parallelService';
+import { HybridTextRepository } from '../core/repositories/hybridTextRepository';
 import type { TextRepository } from '../core/repositories/repository.interface';
 import { StaticJsonRepository, fetchLoader } from '../core/repositories/staticJsonRepository';
-import type { Talmud } from '../core/types';
+import type { SectionSummary, Talmud } from '../core/types';
+import { SefariaLiveClient } from '../lib/sefariaLiveClient';
+import { type TractateId, getTractateSectionSummaries } from './tractates';
 
 interface DataContextValue {
   repo: TextRepository;
@@ -17,7 +20,12 @@ const DataContext = createContext<DataContextValue | null>(null);
 
 export function DataProvider({ repo, children }: { repo?: TextRepository; children: ReactNode }) {
   const value = useMemo(() => {
-    const r = repo ?? new StaticJsonRepository(fetchLoader(`${import.meta.env.BASE_URL}data`));
+    const r =
+      repo ??
+      new HybridTextRepository(
+        new StaticJsonRepository(fetchLoader(`${import.meta.env.BASE_URL}data`)),
+        new SefariaLiveClient(),
+      );
     return { repo: r, service: new ParallelService(r) };
   }, [repo]);
   return <DataContext.Provider value={value}>{children}</DataContext.Provider>;
@@ -62,12 +70,23 @@ export function useManifest() {
   return useAsync('manifest', () => repo.getManifest());
 }
 
-export function useSection(talmud: Talmud, sectionId: string) {
+export function useSection(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot') {
   const { repo } = useData();
-  return useAsync(`section|${talmud}|${sectionId}`, () => repo.getSection(talmud, sectionId));
+  return useAsync(`section|${tractate}|${talmud}|${sectionId}`, () => repo.getSection(talmud, sectionId, tractate));
 }
 
-export function useMarginSpans(talmud: Talmud, sectionId: string) {
+export function useMarginSpans(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot') {
   const { service } = useData();
-  return useAsync(`spans|${talmud}|${sectionId}`, () => service.getMarginSpans(talmud, sectionId));
+  return useAsync(`spans|${tractate}|${talmud}|${sectionId}`, () => service.getMarginSpans(talmud, sectionId, tractate));
+}
+
+export function useTractateSections(talmud: Talmud, tractate: TractateId): AsyncState<SectionSummary[]> {
+  const { repo } = useData();
+  return useAsync(`sections|${tractate}|${talmud}`, () =>
+    repo.getSectionsForTractate
+      ? repo.getSectionsForTractate(talmud, tractate)
+      : tractate === 'berakhot'
+        ? repo.getManifest().then((m) => m.sections[talmud] ?? [])
+        : Promise.resolve(getTractateSectionSummaries(talmud, tractate)),
+  );
 }

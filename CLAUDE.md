@@ -12,6 +12,8 @@ Before proposing plans or writing code, always read:
 
 - DECISIONS.md (locked product, data, and technical decisions)
 
+- GEMINI.md (parallel operating rules for Google Antigravity / Gemini agents; keep both manuals in sync)
+
 Never silently change scope or violate a logged decision. If you hit a constraint that conflicts with SPEC.md or ARCHITECTURE.md, pause and explain the trade-off in plain language before proceeding.
 
 ## 2. Working Style & Communication
@@ -42,15 +44,15 @@ Never silently change scope or violate a logged decision. If you hit a constrain
 
 ## 5. Hard Architectural Guardrails
 
-- **Strict Layer Separation:** React components in src/components/ may NEVER fetch raw Sefaria URLs or bypass TextRepository / ParallelService.
+- **Strict Layer Separation:** React components in `src/components/` may NEVER fetch raw Sefaria URLs, import `sefariaLiveClient` / `hybridTextRepository` / `staticJsonRepository`, or bypass `TextRepository` / `ParallelService` (`tests/uiBoundary.test.ts`). `DataProvider.tsx` wires `HybridTextRepository` (composing `StaticJsonRepository` for curated Berakhot with `src/lib/sefariaLiveClient.ts` for live-fetched tractates, D-028).
 
-- **Async Per-Section Loading:** Load one section JSON file at a time from public/data/ via async repository methods. Keep parallel indexes precomputed (never compute them via live Sefaria API calls).
+- **Async Per-Section Loading & Precomputed Parallels (D-005, D-028):** Load curated sections one JSON file at a time from `public/data/` and live-tractate sections on demand via `SefariaLiveClient` (with versioned IndexedDB caching). Keep parallel indexes strictly precomputed (never compute or fetch them via live Sefaria API calls; live-only tractates return `[]` with zero network requests).
 
-- **Strict Berakhot Boundary:** For Talmud-to-Talmud links, **both ends** must be in Berakhot (Berakhot and Jerusalem Talmud Berakhot). For Tosefta and Midrash links, the source end must be in Bavli Berakhot or Yerushalmi Berakhot. Zero commentaries or halakhic codes may leak through. **One exception (D-026):** Mesoret HaShas Option 1 entries (provenance `mesorat-hashas`) may point from Bavli Berakhot to another Bavli tractate, but only as a `bavli-other` companion snippet; the source end is always Bavli Berakhot, and another tractate is never a reader page or a pivot target.
+- **Strict Berakhot Boundary (Precomputed Parallels):** For precomputed Talmud-to-Talmud links, **both ends** must be in Berakhot (Berakhot and Jerusalem Talmud Berakhot). For Tosefta and Midrash links, the source end must be in Bavli Berakhot or Yerushalmi Berakhot. Zero commentaries or halakhic codes may leak through. **One exception (D-026):** Mesoret HaShas Option 1 entries (provenance `mesorat-hashas`) may point from Bavli Berakhot to another Bavli tractate, but only as a `bavli-other` companion snippet; the source end is always Bavli Berakhot, and another tractate is never a pivot target from a parallel card. Primary text reading of other catalog tractates is served live via `HybridTextRepository` (D-028) without touching `public/data/`.
 
-- **Mishnah Pairing:** Resolve Shared Mishnah links and isMishnah strictly via Sefaria's Mishnah-to-Talmud links (handling both mishnah in talmud and related passage), never by matching chapter/halakha numbers.
+- **Mishnah Pairing:** Resolve Berakhot's Shared Mishnah links and `isMishnah` strictly via Sefaria's Mishnah-to-Talmud links (handling both `mishnah in talmud` and `related passage`), never by matching chapter/halakha numbers. Only live-fetched sections without link-graph data use `inferLiveMishnahFlags()` in `src/lib/sanitizeSefariaText.ts` for display cues (D-028).
 
-- **Dual-Layer Text Cleaning:** Clean both Hebrew and English in scripts/cleanText.ts, removing footnote tags *together with their inner text*. Also sanitize rendered HTML in the UI with dompurify allowing only ['b', 'i', 'em', 'strong', 'br'].
+- **Dual-Layer Text Cleaning:** Clean both Hebrew and English through the shared pure sanitizer in `src/lib/sanitizeSefariaText.ts` (re-exported by `scripts/cleanText.ts` and used by `src/lib/sefariaLiveClient.ts`), removing footnote tags *together with their inner text*. Also sanitize rendered HTML in the UI with `dompurify` in `SafeHtml.tsx` allowing only `['b', 'i', 'em', 'strong', 'br']`.
 
 - **Explicit Directionality:** Keep the outer frame LTR; set dir="rtl" lang="he" explicitly on every Hebrew block. Place primary pane on the left and companion pane on the right explicitly.
 

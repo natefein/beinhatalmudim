@@ -35,17 +35,18 @@ interface CompanionPaneProps {
   diff: ParallelDiff | null;
 }
 
-const sourceLabel = (loc: ReaderLocation, lang: 'en' | 'he') => talmudRefLabel(loc.talmud, loc.sectionId, loc.span, lang);
+const sourceLabel = (loc: ReaderLocation, lang: 'en' | 'he') =>
+  talmudRefLabel(loc.talmud, loc.sectionId, loc.span, lang, loc.tractate);
 
 /** Parallels for exactly the open span (falls back to anything overlapping it). */
 function useSpanGroups(loc: ReaderLocation) {
   const { service } = useData();
-  const key = loc.span ? `groups|${loc.talmud}|${loc.sectionId}|${loc.span.join('-')}` : null;
+  const key = loc.span ? `groups|${loc.tractate}|${loc.talmud}|${loc.sectionId}|${loc.span.join('-')}` : null;
   return useAsync<ParallelGroup[]>(key, async () => {
     const [s, e] = loc.span!;
-    const spans = await service.getMarginSpans(loc.talmud, loc.sectionId);
+    const spans = await service.getMarginSpans(loc.talmud, loc.sectionId, loc.tractate);
     const exact = spans.find((x) => x.sourceRef.startSegment === s && x.sourceRef.endSegment === e);
-    if (!exact) return service.getGroupedParallels(loc.talmud, loc.sectionId, s, e);
+    if (!exact) return service.getGroupedParallels(loc.talmud, loc.sectionId, s, e, loc.tractate);
     const by = new Map<ParallelCategory, ParallelEntry[]>();
     for (const en of exact.entries) by.set(en.category, [...(by.get(en.category) ?? []), en]);
     return CATEGORY_ORDER.filter((c) => by.has(c)).map((c) => ({ category: c, entries: by.get(c)! }));
@@ -54,8 +55,8 @@ function useSpanGroups(loc: ReaderLocation) {
 
 export function useSelectedEntry(loc: ReaderLocation) {
   const { service } = useData();
-  return useAsync(loc.parallel ? `entry|${loc.talmud}|${loc.sectionId}|${loc.parallel}` : null, () =>
-    service.getEntry(loc.talmud, loc.sectionId, loc.parallel!),
+  return useAsync(loc.parallel ? `entry|${loc.tractate}|${loc.talmud}|${loc.sectionId}|${loc.parallel}` : null, () =>
+    service.getEntry(loc.talmud, loc.sectionId, loc.parallel!, loc.tractate),
   );
 }
 

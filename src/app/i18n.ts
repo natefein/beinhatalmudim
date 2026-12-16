@@ -62,7 +62,9 @@ export interface Messages {
   next: string;
   corpusKicker: Record<Talmud, string>;
   notInBerakhot: string;
+  notInTractate: (tractateName: string) => string;
   goToStart: string;
+  goToSection: (label: string) => string;
   loadError: string;
   loading: string;
   mishnah: string;
@@ -70,6 +72,7 @@ export interface Messages {
   translationUnavailable: string;
   railIcon: (hint: string, count: number, lines: string) => string;
   noParallels: (unit: Unit) => string;
+  liveTextStatus: string;
   wholeSectionParallel: string;
   wholeSectionTitle: (label: string, unit: Unit) => string;
   allFiltered: (unit: Unit) => string;
@@ -100,6 +103,7 @@ export interface Messages {
   nonCommercial: string;
   companionEditions: (n: number) => string;
   snapshotExported: (date: string) => string;
+  liveFetchedFromSefaria: string;
   aboutLink: string;
   // About dialog
   closeAbout: string;
@@ -163,7 +167,9 @@ const en: Messages = {
   next: 'Next',
   corpusKicker: { bavli: 'Talmud Bavli · Berakhot', yerushalmi: 'Talmud Yerushalmi · Berakhot' },
   notInBerakhot: 'That section isn’t in Berakhot.',
+  notInTractate: (name) => `That section isn’t in ${name}.`,
   goToStart: 'Go to Berakhot 2a',
+  goToSection: (label) => `Go to ${label}`,
   loadError: 'Couldn’t load this section. Please try again.',
   loading: 'Loading…',
   mishnah: 'Mishnah',
@@ -171,6 +177,7 @@ const en: Messages = {
   translationUnavailable: 'Translation unavailable for this segment',
   railIcon: (hint, count, lines) => `${hint}${count > 1 ? ` (${count} passages)` : ''} for ${lines}`,
   noParallels: (u) => `No mapped parallels on this ${u}`,
+  liveTextStatus: 'Live Sefaria text · Curated parallels are currently in Berakhot',
   wholeSectionParallel: 'Whole-section parallel',
   wholeSectionTitle: (label, u) => `${label} for the whole ${u}`,
   allFiltered: (u) => `All parallels on this ${u} are hidden by your filters`,
@@ -199,6 +206,7 @@ const en: Messages = {
   nonCommercial: 'Non-commercial use only.',
   companionEditions: (n) => `Tosefta & Midrash editions (${n})`,
   snapshotExported: (d) => `Snapshot exported ${d}.`,
+  liveFetchedFromSefaria: 'Fetched live from the Sefaria API.',
   aboutLink: 'About Bein haTalmudim',
   closeAbout: 'Close About',
   aboutSubtitle: 'Berakhot parallels between the Bavli and the Yerushalmi',
@@ -262,7 +270,9 @@ const he: Messages = {
   next: 'הבא',
   corpusKicker: { bavli: 'תלמוד בבלי · מסכת ברכות', yerushalmi: 'תלמוד ירושלמי · מסכת ברכות' },
   notInBerakhot: 'קטע זה אינו במסכת ברכות.',
+  notInTractate: (name) => `קטע זה אינו במסכת ${name}.`,
   goToStart: 'מעבר לברכות דף ב׳ ע״א',
+  goToSection: (label) => `מעבר אל ${label}`,
   loadError: 'לא הצלחנו לטעון את הקטע. נסו שוב.',
   loading: 'טוען…',
   mishnah: 'משנה',
@@ -270,6 +280,7 @@ const he: Messages = {
   translationUnavailable: 'אין תרגום לקטע זה',
   railIcon: (hint, count, lines) => `${hint}${count > 1 ? ` (${count} קטעים)` : ''} ל־${lines}`,
   noParallels: (u) => `אין מקבילות ממופות ${heUnit(u)}`,
+  liveTextStatus: 'טקסט חי מספריא · המקבילות המובחרות זמינות כעת במסכת ברכות',
   wholeSectionParallel: 'מקבילה לכל הקטע',
   wholeSectionTitle: (label, u) => `${label} ${u === 'amud' ? 'לכל העמוד' : 'לכל ההלכה'}`,
   allFiltered: (u) => `כל המקבילות ${heUnit(u)} מוסתרות על ידי המסננים`,
@@ -299,6 +310,7 @@ const he: Messages = {
   nonCommercial: 'לשימוש לא מסחרי בלבד.',
   companionEditions: (n) => `מהדורות התוספתא והמדרש (${n})`,
   snapshotExported: (d) => `הנתונים נלקחו מספריא בתאריך ${d}.`,
+  liveFetchedFromSefaria: 'נטען ישירות מממשק ספריא.',
   aboutLink: 'אודות בין התלמודים',
   closeAbout: 'סגירת חלון האודות',
   aboutSubtitle: 'מקבילות במסכת ברכות בין הבבלי לירושלמי',
@@ -355,21 +367,37 @@ export function sectionPickerLabel(talmud: Talmud, sectionId: string, lang: UiLa
   return lang === 'he' ? `פרק ${hebrewNumeral(ch!)} · הלכה ${hebrewNumeral(hal!)}` : `Ch. ${ch} · Hal. ${hal}`;
 }
 
+/** Corpus kicker above the section title, e.g. "Talmud Bavli · Shabbat" / "תלמוד בבלי · מסכת שבת". */
+export function corpusKickerFor(talmud: Talmud, tractate: TractateId, lang: UiLang): string {
+  const name = MESSAGES[lang].tractateName[tractate];
+  if (lang === 'he') return talmud === 'bavli' ? `תלמוד בבלי · מסכת ${name}` : `תלמוד ירושלמי · מסכת ${name}`;
+  return talmud === 'bavli' ? `Talmud Bavli · ${name}` : `Talmud Yerushalmi · ${name}`;
+}
+
 /** Hebrew page title: "ברכות דף ב׳ ע״א" / "ירושלמי ברכות פרק א׳ הלכה א׳". */
-export function hebrewSectionTitle(talmud: Talmud, sectionId: string): string {
-  if (talmud === 'bavli') return `ברכות דף ${hebrewSectionShort(talmud, sectionId)}`;
+export function hebrewSectionTitle(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot'): string {
+  const book = MESSAGES.he.tractateName[tractate];
+  if (talmud === 'bavli') return `${book} דף ${hebrewSectionShort(talmud, sectionId)}`;
   const [ch, hal] = sectionId.split(':').map(Number);
-  return `ירושלמי ברכות פרק ${hebrewNumeral(ch!)} הלכה ${hebrewNumeral(hal!)}`;
+  return `ירושלמי ${book} פרק ${hebrewNumeral(ch!)} הלכה ${hebrewNumeral(hal!)}`;
 }
 
 /** A Talmud location with optional line span: "Berakhot 2a:1-5" / "ברכות ב׳ ע״א:א׳–ה׳". */
-export function talmudRefLabel(talmud: Talmud, sectionId: string, span: readonly [number, number] | null, lang: UiLang): string {
+export function talmudRefLabel(
+  talmud: Talmud,
+  sectionId: string,
+  span: readonly [number, number] | null,
+  lang: UiLang,
+  tractate: TractateId = 'berakhot',
+): string {
   if (lang === 'en') {
-    const book = talmud === 'bavli' ? 'Berakhot' : 'Yerushalmi Berakhot';
+    const name = MESSAGES.en.tractateName[tractate];
+    const book = talmud === 'bavli' ? name : `Yerushalmi ${name}`;
     if (!span) return `${book} ${sectionId}`;
     return `${book} ${sectionId}:${span[0]}${span[1] !== span[0] ? `-${span[1]}` : ''}`;
   }
-  const book = talmud === 'bavli' ? 'ברכות' : 'ירושלמי ברכות';
+  const name = MESSAGES.he.tractateName[tractate];
+  const book = talmud === 'bavli' ? name : `ירושלמי ${name}`;
   const where = `${book} ${hebrewSectionShort(talmud, sectionId)}`;
   if (!span) return where;
   return `${where}:${hebrewNumeral(span[0])}${span[1] !== span[0] ? `–${hebrewNumeral(span[1])}` : ''}`;

@@ -76,14 +76,16 @@ export interface Segment {
 
 export interface Section {
   talmud: Talmud;
-  tractate: 'Berakhot';
+  tractate: string;
   sectionId: string;
   displayTitle: string;
   hebrewTitle: string;
   prevSectionId: string | null;
   nextSectionId: string | null;
-  editions: { he: Edition; en: Edition };
+  editions: { he: Edition; en: Edition | null };
   segments: Segment[];
+  /** True for sections fetched live from Sefaria v3 (omitted on static JSON files, D-028). */
+  isLive?: boolean;
 }
 
 export interface ParallelEntry {

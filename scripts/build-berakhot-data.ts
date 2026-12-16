@@ -22,7 +22,7 @@ import {
   type Segment,
   type Talmud,
 } from '../src/core/types';
-import { cleanText, isBlank, plainText, stripNikud } from './cleanText';
+import { cleanText, isBlank, isHadran, plainText, stripNikud } from './cleanText';
 import { type RawTextResponse, RawStore, pickVersion } from './rawStore';
 import { type TalmudCorpus, amudSortKey, segmentRefs, yerushalmiHebrewTitle } from './refs';
 import { IGNORED_ENGLISH_VERSIONS, SNIPPET_MAX_SEGMENTS, SNIPPET_TRUNCATE_TO } from './strategies/companionCommon';
@@ -77,8 +77,6 @@ class Notes implements BuildNotes {
     this.flags.push(message);
   }
 }
-
-const isHadran = (he: string) => /^הדרן\s+עלך/.test(stripNikud(plainText(he)));
 
 // ---------------------------------------------------------------- sections
 

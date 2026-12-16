@@ -2,23 +2,23 @@
 
 Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
-System architecture, build-time strategy pipeline, range-aware data schemas, and runtime boundaries for the Berakhot MVP and Phase 2 curated sources (Mesoret HaShas, Yefeh Einayim; D-026, D-027). Current status and the active queue live in `TASKS.md`.
+System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client; D-026–D-028). Current status and the active queue live in `TASKS.md`.
 
 ## 1. Tech Stack
 
 - **Frontend Framework:** React 19 + TypeScript (bundled with Vite)
 
-- **Routing / State:** URL-driven navigation via a small History API wrapper (`src/app/urlState.ts`) as the single source of truth for active Talmud, section, segment, and open parallel panel state; per-viewer display preferences (display mode, filters, interface language) in localStorage (D-018, D-022)
+- **Routing / State:** URL-driven navigation via a small History API wrapper (`src/app/urlState.ts`) as the single source of truth for active Talmud, tractate, section, segment, open parallel panel, and reserved `?compare=` state; per-viewer display preferences (display mode, filters, interface language) in localStorage (D-018, D-022, D-028)
 
 - **Styling:** Tailwind CSS 4 via `@tailwindcss/vite`, design tokens in `src/index.css`; SBL Hebrew (public/fonts, with Frank Ruhl Libre / Noto Serif Hebrew fallbacks) for Hebrew, Source Serif 4 for English translation and Plus Jakarta Sans for UI chrome, all self-hosted (D-019) (explicit LTR outer frame, explicit dir="rtl" lang="he" on Hebrew blocks)
 
-- **Testing:** Vitest 3 (unit, pipeline, golden-set, data-layer tests in Node; UI tests in jsdom with @testing-library/react; `tests/setup.ts` stubs browser APIs jsdom lacks)
+- **Testing:** Vitest 3 (unit, pipeline, golden-set, data-layer, live-client, and hybrid-repo tests in Node; UI tests in jsdom with @testing-library/react; `tests/setup.ts` stubs browser APIs jsdom lacks)
 
 - **Data Pipeline:** Node.js + TypeScript (tsx) build scripts that ingest saved Sefaria API snapshots in raw/ and output clean, per-section JSON files in public/data/
 
-- **HTML Sanitization:** Pipeline-level DOM/HTML cleaning (stripping footnote tags *and* their inner text in both Hebrew and English) plus dompurify in the UI as a final safety net
+- **HTML Sanitization:** Shared pure sanitizer (`src/lib/sanitizeSefariaText.ts`, re-exported by `scripts/cleanText.ts` and used by `src/lib/sefariaLiveClient.ts`, stripping footnote tags *and* their inner text in both Hebrew and English) plus dompurify in the UI (`SafeHtml.tsx`) as a final safety net (D-012, D-028)
 
-- **Runtime Backend:** None for MVP. Per-section JSON files are served statically from public/data/ behind an async repository interface.
+- **Runtime Backend:** None. Curated tractates (Berakhot) serve static per-section JSON from `public/data/` via `StaticJsonRepository`; non-curated catalog tractates fetch texts directly from Sefaria's public v3 API via `SefariaLiveClient` with versioned IndexedDB caching, composed behind `HybridTextRepository` (D-028). Parallel indexes stay strictly precomputed (D-005).
 
 ## 2. Folder Structure
 
@@ -26,7 +26,8 @@ System architecture, build-time strategy pipeline, range-aware data schemas, and
 yefeh-einayim/
 ├── SPEC.md                              # Product requirements and acceptance criteria
 ├── ARCHITECTURE.md                      # System design, patterns, and schemas (this file)
-├── CLAUDE.md                            # AI coding agent operating rules
+├── CLAUDE.md                            # AI coding agent operating rules (Claude)
+├── GEMINI.md                            # AI coding agent operating rules (Antigravity / Gemini, D-028)
 ├── DECISIONS.md                         # Running log of product, data, and technical choices
 ├── TASKS.md                             # Living status: current state, active queue, batch workflow
 ├── raw/                                 # Saved Sefaria snapshot + Phase 2 inputs (everything the build reads)
@@ -39,7 +40,8 @@ yefeh-einayim/
 ├── scripts/
 │   ├── check-berakhot.mjs               # Milestone 0 data audit script (counts, coverage, raw snapshot)
 │   ├── build-berakhot-data.ts           # Orchestrates build-time strategies -> outputs public/data/
-│   ├── cleanText.ts                     # Shared Hebrew + English sanitizer (strips footnotes + inner text)
+│   ├── cleanText.ts                     # Re-exports shared pure sanitizer from src/lib/sanitizeSefariaText.ts (D-028)
+│   ├── pack-context.mjs                 # Bundles config, docs, src/, scripts/, tests/ to /tmp/bht-context.txt (D-028)
 │   ├── rawStore.ts                      # Read-only, offline access to raw/ incl. mh-cache/ and ye-cache/texts/
 │   ├── refs.ts                          # Talmud ref parsing, per-section range splitting, ids, Sefaria URLs
 │   ├── fetch-phase2-texts.ts            # Only Phase 2 network step: fills mh-cache/ + ye-cache/texts/ (D-026)
@@ -70,22 +72,26 @@ yefeh-einayim/
 │       ├── parallels/                   # One precomputed parallel index per section (bavli-2a.json, ...)
 │       └── snippets/                    # Pre-extracted Tosefta, Midrash & other-tractate Bavli passages + 1-line context
 ├── src/
+│   ├── lib/
+│   │   ├── sanitizeSefariaText.ts       # Shared pure Sefaria HTML sanitizer, isHadran, inferLiveMishnahFlags (D-012, D-028)
+│   │   └── sefariaLiveClient.ts         # Browser Sefaria v3 client + versioned IndexedDB cache & memory fallback (D-028)
 │   ├── core/
-│   │   ├── types.ts                     # Shared TypeScript interfaces (RefRange, ParallelEntry, etc.)
+│   │   ├── types.ts                     # Shared TypeScript interfaces (RefRange, ParallelEntry, Section w/ isLive, etc.)
 │   │   ├── paths.ts                     # public/data/ file-naming rules shared by pipeline and repository
 │   │   ├── refRange.ts                  # parseRef() + rangesOverlap() for URLs and golden-set matching
 │   │   ├── hebrewDiff.ts                # Pure Hebrew-aware word LCS diff + phrase-overlap guard (D-020)
 │   │   ├── hebrewNumerals.ts            # Gematria in Sefaria style (א׳, י״א, ט״ו), shared by pipeline and UI (D-022)
 │   │   ├── repositories/
-│   │   │   ├── repository.interface.ts  # Async data-access contract
-│   │   │   └── staticJsonRepository.ts  # MVP implementation fetching per-section JSON from public/data/
+│   │   │   ├── repository.interface.ts  # Async data-access contract (tractate-aware)
+│   │   │   ├── staticJsonRepository.ts  # Curated static JSON loader from public/data/
+│   │   │   └── hybridTextRepository.ts  # Composes StaticJsonRepository (curated) + SefariaLiveClient (live, D-028)
 │   │   └── parallelService.ts           # Reads precomputed parallel indexes & hydrates target passages; HIDDEN_PROVENANCE switch
 │   ├── app/                             # UI wiring (no rendering of text)
-│   │   ├── DataProvider.tsx             # Creates the repository + ParallelService; useSection/useMarginSpans hooks
-│   │   ├── urlState.ts                  # parse/format URL <-> ReaderLocation, history push/replace
+│   │   ├── DataProvider.tsx             # Wires HybridTextRepository + ParallelService; useSection/useMarginSpans/useTractateSections
+│   │   ├── urlState.ts                  # Canonical /<talmud>/<tractate>/<section>, legacy Berakhot normalization, reserved ?compare= (D-028)
 │   │   ├── preferences.ts               # localStorage display mode, hidden categories, interface language (D-018, D-022)
-│   │   ├── i18n.ts                      # English/Hebrew UI dictionary, useI18n(), Hebrew location + citation labels (D-022), parallel labels + "via" credits (D-027)
-│   │   ├── tractates.ts                 # Tractate picker list; Berakhot is the only available tractate (D-024)
+│   │   ├── i18n.ts                      # English/Hebrew UI dictionary, useI18n(), tractate-aware location + citation labels (D-022, D-028)
+│   │   ├── tractates.ts                 # 8-tractate catalog, curated set, verified Bavli/Yerushalmi section shapes (D-024, D-028)
 │   │   ├── categories.ts                # Badge shapes, colours, Hebrew glyphs incl. target-aware ב/י (names live in i18n.ts)
 │   │   ├── scrollAnchor.ts              # Keeps the visible line in place on Bilingual/Hebrew toggle
 │   │   ├── parallelDiff.ts              # Primary span vs open parallel -> per-line diff marks (D-020)
@@ -119,6 +125,9 @@ yefeh-einayim/
     ├── setup.ts
     ├── helpers/inMemoryData.ts          # Builds public/data in memory for data-layer tests
     ├── phase2.test.ts                   # Mesoret HaShas Option 1, Yefeh Einayim batches, provenance, visibility (D-026, D-027)
+    ├── sanitizeSefariaText.test.ts      # Pure Sefaria HTML sanitizer, Hadran & live Mishnah marker inference (D-028)
+    ├── sefariaLiveClient.test.ts        # Live v3 parsing, Google Translate filter, IndexedDB cache/fallback (D-028)
+    ├── hybridRepository.test.ts         # Static Berakhot vs live tractate routing & D-005 zero-link-fetch guarantee (D-028)
     └── pipeline.test.ts                 # Range normalization, deduplication, footnote stripping, and boundary checks
 ```
 
@@ -159,9 +168,10 @@ Loading one JSON file per section from public/data/ keeps the initial bundle tin
 ```ts
 export interface TextRepository {
   getManifest(): Promise<DataManifest>;
-  getSection(talmud: 'bavli' | 'yerushalmi', sectionId: string): Promise<Section | null>;
-  getParallelsForSection(talmud: 'bavli' | 'yerushalmi', sectionId: string): Promise<ParallelEntry[]>;
+  getSection(talmud: 'bavli' | 'yerushalmi', sectionId: string, tractate?: TractateId): Promise<Section | null>;
+  getParallelsForSection(talmud: 'bavli' | 'yerushalmi', sectionId: string, tractate?: TractateId): Promise<ParallelEntry[]>;
   getSnippet(snippetId: string): Promise<ExternalSnippet | null>;
+  getSectionsForTractate?(talmud: 'bavli' | 'yerushalmi', tractate: TractateId): Promise<SectionSummary[]>;
 }
 ```
 
@@ -204,7 +214,7 @@ export interface RefRange {
 }
 ```
 
-Within the `bavli` corpus, the reader only ever opens Berakhot; other tractates appear only as `bavli-other` companion targets.
+Within the precomputed parallel index, Berakhot is the curated `bavli`/`yerushalmi` tractate; other Bavli tractates referenced by Berakhot Mesoret HaShas appear as `bavli-other` companion snippets. For primary reading, `Section.tractate` is a `string`, `Section.editions.en` may be `Edition | null` when no non-machine English translation exists, and live-fetched sections carry `isLive: true` (omitted on static JSON files in `public/data/`, D-028).
 
 ### B. Per-Section Text File (public/data/bavli/2a.json, public/data/yerushalmi/1-1.json)
 
@@ -301,8 +311,10 @@ Snippet files are named by `snippetFile()` in `src/core/paths.ts` (e.g. `snippet
 
 ### E. Runtime Data Layer (src/core/)
 
-- **`StaticJsonRepository(loader)`** implements `TextRepository`. `fetchLoader('/data')` in the browser; tests inject an in-memory build. Each file is requested at most once; failures are never cached; unknown section ids (not in the manifest) return `null` / `[]` without any request. An HTML response (a static host's SPA fallback page) also counts as missing (D-023).
-- **`ParallelService(repo, { hiddenProvenance? })`** (every method skips entries whose provenance is hidden; none are by default since D-027):
+- **`StaticJsonRepository(loader)`** implements `TextRepository` for curated Berakhot JSON files in `public/data/`. `fetchLoader('/data')` in the browser; tests inject an in-memory build. Each file is requested at most once; failures are never cached; unknown section ids (not in the manifest) return `null` / `[]` without any request. An HTML response (a static host's SPA fallback page) also counts as missing (D-023).
+- **`SefariaLiveClient`** (`src/lib/sefariaLiveClient.ts`) fetches primary texts for non-curated tractates from Sefaria's public `/api/v3/texts/` endpoint (preferring Davidson/Guggenheimer, filtering `"Google Translate"`, tolerantly aligning `en: null`, cleaning via `src/lib/sanitizeSefariaText.ts`, and caching in IndexedDB `bein-hatalmudim-live` at `CACHE_SCHEMA_VERSION = 1` with 30-day TTL and silent in-memory fallback, D-028). Also provides `getBookShape()`.
+- **`HybridTextRepository(staticRepo, liveClient)`** routes curated tractates (`berakhot`) strictly to `StaticJsonRepository` and live tractates (`shabbat`, `eruvin`, `pesachim`, `yoma`, `sukkah`, `megillah`, `taanit`) to `SefariaLiveClient`, always returning `[]` from `getParallelsForSection` for live tractates with zero network calls (D-005, D-028).
+- **`ParallelService(repo, { hiddenProvenance? })`** (every method accepts optional `tractate = 'berakhot'` and skips entries whose provenance is hidden; none are by default since D-027):
   - `getMarginSpans(talmud, sectionId)` → `MarginSpan[]` (one per source range, reading order; `icons: { category, count }[]` in display order, `count` = distinct targets).
   - `getParallelsCovering(talmud, sectionId, start?, end?)` and `getGroupedParallels(...)` → `ParallelGroup[]` for the companion pane.
   - `resolve(entry)` → `ResolvedParallel` with a `TalmudPassage` (Berakhot target lines + `prevContext`/`nextContext`, `null` at section edges) or a `CompanionPassage` (snippet, including `bavli-other`).
@@ -311,24 +323,24 @@ Snippet files are named by `snippetFile()` in `src/core/paths.ts` (e.g. `snippet
 
 ## 5. URL-Driven State & Pivot Flow
 
-The URL is the single source of truth for navigation and browser/mobile back gestures:
+The URL is the single source of truth for navigation and browser/mobile back gestures (D-009, D-028):
 
-- **Primary view:** /bavli/2a or /yerushalmi/1:1
+- **Canonical primary view:** `/bavli/<tractate>/<sectionId>` or `/yerushalmi/<tractate>/<sectionId>` (e.g. `/bavli/berakhot/2a`, `/yerushalmi/shabbat/1:1`). Legacy 2-segment Berakhot links (`/bavli/2a`, `/yerushalmi/1:1`) parse to `berakhot` and normalize via `history.replaceState` without pushing an extra history entry.
 
-- **With open parallel:** /bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah (`parallel` omitted when the span has several targets: the companion shows the grouped list; closing the companion pane or pressing the mobile back gesture clears the query params cleanly)
+- **With open parallel:** `/bavli/berakhot/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah` (`parallel` omitted when the span has several targets: the companion shows the grouped list; closing the companion pane or pressing the mobile back gesture clears the query params cleanly). `?compare=<sefariaRef>` is reserved for arbitrary companion comparison.
 
-- **Pivot ("Open as Primary"):** Navigates to /yerushalmi/1:1?span=1&parallel=<reverse-id>&cat=shared-mishnah&highlight=1 (on desktop, opening the reverse parallel automatically; on mobile, closing the drawer and highlighting segment 1). Pushing a new URL entry makes browser/phone back buttons return cleanly to the exact previous location.
+- **Pivot ("Open as Primary"):** Navigates to `/yerushalmi/berakhot/1:1?span=1&parallel=<reverse-id>&cat=shared-mishnah&highlight=1` (on desktop, opening the reverse parallel automatically; on mobile, closing the drawer and highlighting segment 1). Pushing a new URL entry makes browser/phone back buttons return cleanly to the exact previous location.
 
 ## 6. Architectural Guardrails (For AI Agents)
 
-- **Strict Layer Separation:** React components in src/components/ may NEVER fetch raw Sefaria URLs or bypass TextRepository / ParallelService.
+- **Strict Layer Separation:** React components in `src/components/` may NEVER fetch raw Sefaria URLs, import `sefariaLiveClient` / `hybridTextRepository` / `staticJsonRepository`, or bypass `TextRepository` / `ParallelService` (enforced by `tests/uiBoundary.test.ts`). Only `DataProvider.tsx` wires `HybridTextRepository` (and `SefariaLiveClient` lives in `src/lib/`).
 
-- **Strict Corpus Boundaries:** scripts/build-berakhot-data.ts must reject any Talmud-to-Talmud link unless **both ends** are in Berakhot (Berakhot and Jerusalem Talmud Berakhot), and must only include Tosefta and Midrash links whose source end is in Bavli Berakhot or Yerushalmi Berakhot. Zero commentaries or halakhic codes may leak through.
-  - **One exception (D-026):** Mesoret HaShas Option 1 entries (provenance `mesorat-hashas`) may point from Bavli Berakhot to another Bavli tractate, but only as a `bavli-other` companion snippet. The source end is always Bavli Berakhot, and another tractate is never a reader page or a pivot target.
+- **Precomputed Parallels Only (D-005):** Never fetch parallel links from Sefaria at runtime. Precomputed parallel generation in `scripts/build-berakhot-data.ts` remains strictly Berakhot-scoped at build time (rejecting any Talmud-to-Talmud link unless **both ends** are in Berakhot, and only including Tosefta/Midrash links whose source end is in Bavli or Yerushalmi Berakhot, with zero commentaries or halakhic codes), while primary text reading supports live tractates via `HybridTextRepository` (which returns `[]` for parallels with zero network requests).
+  - **One build-time exception (D-026):** Mesoret HaShas Option 1 entries (provenance `mesorat-hashas`) may point from Bavli Berakhot to another Bavli tractate, but only as a `bavli-other` companion snippet. The source end is always Bavli Berakhot, and another tractate is never a reader page or a pivot target from a parallel card.
 
 - **Provenance, Not Categories:** new curated sources are tagged with `provenance` inside the four existing categories (D-026). Never add a category or filter pill; the top-bar breakpoints (D-024, D-025) assume four.
 
-- **Dual-Layer Text Cleaning:** Clean both Hebrew and English in scripts/cleanText.ts (deleting footnote elements along with their inner text, not just unwrapping tags). Keep dompurify in the UI allowing only ['b', 'i', 'em', 'strong', 'br'].
+- **Dual-Layer Text Cleaning:** Clean both Hebrew and English through the shared pure sanitizer (`src/lib/sanitizeSefariaText.ts`, re-exported by `scripts/cleanText.ts` and called by `src/lib/sefariaLiveClient.ts`, deleting footnote elements along with their inner text, not just unwrapping tags). Keep dompurify in the UI (`SafeHtml.tsx`) allowing only `['b', 'i', 'em', 'strong', 'br']`.
 
 - **Explicit Directionality:** Keep the outer frame LTR; set dir="rtl" lang="he" explicitly on every Hebrew block. Place primary pane on the left and companion pane on the right explicitly.
 

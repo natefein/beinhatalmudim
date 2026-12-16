@@ -6,6 +6,7 @@
 //   - the reverse entry for the pivot flow — SPEC Flow C
 //   - a provenance switch-off (empty since D-027: every source is shown) — D-026
 
+import type { TractateId } from '../app/tractates';
 import type { TextRepository } from './repositories/repository.interface';
 import { type ParsedRef, rangesOverlap } from './refRange';
 import {
@@ -86,15 +87,15 @@ export class ParallelService {
   }
 
   /** Every visible parallel anchored in a section (the one place the gate is applied). */
-  private async entriesFor(talmud: Talmud, sectionId: string): Promise<ParallelEntry[]> {
-    const all = await this.repo.getParallelsForSection(talmud, sectionId);
+  private async entriesFor(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot'): Promise<ParallelEntry[]> {
+    const all = await this.repo.getParallelsForSection(talmud, sectionId, tractate);
     if (!this.hidden.size) return all;
     return all.filter((e) => !this.hidden.has(e.provenance ?? 'sefaria'));
   }
 
   /** Spans with parallels in a section, in reading order, for the margin rail. */
-  async getMarginSpans(talmud: Talmud, sectionId: string): Promise<MarginSpan[]> {
-    const entries = await this.entriesFor(talmud, sectionId);
+  async getMarginSpans(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot'): Promise<MarginSpan[]> {
+    const entries = await this.entriesFor(talmud, sectionId, tractate);
     const spans = new Map<string, MarginSpan>();
     for (const e of entries) {
       const key = e.sourceRef.canonicalRef;
@@ -121,15 +122,27 @@ export class ParallelService {
   }
 
   /** Every parallel whose source range overlaps the given lines of a section. */
-  async getParallelsCovering(talmud: Talmud, sectionId: string, startSegment?: number, endSegment?: number): Promise<ParallelEntry[]> {
-    const entries = await this.entriesFor(talmud, sectionId);
+  async getParallelsCovering(
+    talmud: Talmud,
+    sectionId: string,
+    startSegment?: number,
+    endSegment?: number,
+    tractate: TractateId = 'berakhot',
+  ): Promise<ParallelEntry[]> {
+    const entries = await this.entriesFor(talmud, sectionId, tractate);
     const probe: ParsedRef = { corpus: talmud, sectionId, startSegment, endSegment: endSegment ?? startSegment };
     return entries.filter((e) => rangesOverlap(e.sourceRef, probe));
   }
 
   /** Parallels for one span (or lines), grouped in companion-pane display order. */
-  async getGroupedParallels(talmud: Talmud, sectionId: string, startSegment?: number, endSegment?: number): Promise<ParallelGroup[]> {
-    const entries = await this.getParallelsCovering(talmud, sectionId, startSegment, endSegment);
+  async getGroupedParallels(
+    talmud: Talmud,
+    sectionId: string,
+    startSegment?: number,
+    endSegment?: number,
+    tractate: TractateId = 'berakhot',
+  ): Promise<ParallelGroup[]> {
+    const entries = await this.getParallelsCovering(talmud, sectionId, startSegment, endSegment, tractate);
     const groups = new Map<ParallelCategory, ParallelEntry[]>();
     for (const e of entries) groups.set(e.category, [...(groups.get(e.category) ?? []), e]);
     return [...groups.entries()]
@@ -138,8 +151,8 @@ export class ParallelService {
   }
 
   /** Looks up an entry by id within its source section (the section is known from the URL). */
-  async getEntry(talmud: Talmud, sectionId: string, id: string): Promise<ParallelEntry | null> {
-    return (await this.entriesFor(talmud, sectionId)).find((e) => e.id === id) ?? null;
+  async getEntry(talmud: Talmud, sectionId: string, id: string, tractate: TractateId = 'berakhot'): Promise<ParallelEntry | null> {
+    return (await this.entriesFor(talmud, sectionId, tractate)).find((e) => e.id === id) ?? null;
   }
 
   /** Loads the target passage for display in the companion pane. */
