@@ -18,6 +18,15 @@ export type CuratedProvenance = Exclude<Provenance, 'sefaria'>;
 type Unit = 'amud' | 'halakha';
 
 export interface Messages {
+  // home screen (D-031)
+  goHome: string;
+  homeDescription: string;
+  chooseTalmud: string;
+  tractateGrid: string;
+  jumpToSection: Record<Talmud, string>;
+  jumpToSectionIn: (tractateName: string, talmud: Talmud) => string;
+  openTractate: (tractateName: string, startLabel: string) => string;
+  sectionCountLabel: (talmud: Talmud, count: number) => string;
   // top bar
   back: string;
   brand: string;
@@ -116,6 +125,14 @@ export interface Messages {
 }
 
 const en: Messages = {
+  goHome: 'Go to Bein haTalmudim home',
+  homeDescription: 'Read Talmud Bavli and Talmud Yerushalmi side by side with parallels across Mishnah, Talmud, Tosefta, and Midrash.',
+  chooseTalmud: 'Choose Talmud',
+  tractateGrid: 'Tractates',
+  jumpToSection: { bavli: 'Jump to Daf…', yerushalmi: 'Jump to Halakhah…' },
+  jumpToSectionIn: (name, talmud) => `Jump to ${talmud === 'bavli' ? 'daf' : 'halakha'} in ${name}`,
+  openTractate: (name, start) => `Open ${name} (${start})`,
+  sectionCountLabel: (talmud, count) => `${count} ${talmud === 'bavli' ? 'amudim' : 'halakhot'}`,
   back: 'Back',
   brand: 'Bein haTalmudim',
   brandSubtitle: 'Bavli · Yerushalmi Parallels',
@@ -218,6 +235,14 @@ const en: Messages = {
 const heUnit = (u: Unit) => (u === 'amud' ? 'בעמוד זה' : 'בהלכה זו');
 
 const he: Messages = {
+  goHome: 'חזרה לעמוד הבית של בין התלמודים',
+  homeDescription: 'קריאת תלמוד בבלי ותלמוד ירושלמי זה לצד זה, עם מקבילות במשנה, בתלמוד, בתוספתא ובמדרש.',
+  chooseTalmud: 'בחירת תלמוד',
+  tractateGrid: 'מסכתות',
+  jumpToSection: { bavli: 'מעבר לדף…', yerushalmi: 'מעבר להלכה…' },
+  jumpToSectionIn: (name, talmud) => `מעבר ל${talmud === 'bavli' ? 'דף' : 'הלכה'} במסכת ${name}`,
+  openTractate: (name, start) => `פתיחת מסכת ${name} (${start})`,
+  sectionCountLabel: (talmud, count) => `${count} ${talmud === 'bavli' ? 'עמודים' : 'הלכות'}`,
   back: 'חזרה',
   brand: 'בין התלמודים',
   brandSubtitle: 'מקבילות בבלי · ירושלמי',

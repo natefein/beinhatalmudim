@@ -10,15 +10,16 @@ import { type DisplayMode, useDisplayMode, useHiddenCategories, useUiLang } from
 import { type ScrollAnchor, captureAnchor, restoreAnchor } from './app/scrollAnchor';
 import { type TractateId, firstSectionId, getTractateSectionSummaries, isCuratedTractate, tractateIdForBookTitle } from './app/tractates';
 import { DESKTOP_QUERY, useMediaQuery } from './app/useMediaQuery';
-import { DEFAULT_LOCATION, type ReaderLocation, openedCompanionHere, useReaderLocation } from './app/urlState';
+import { type ReaderLocation, openedCompanionHere, useReaderLocation } from './app/urlState';
 import { AboutDialog } from './components/AboutDialog';
 import { AttributionFooter } from './components/AttributionFooter';
 import { CompanionPane, useSelectedEntry } from './components/CompanionPane';
+import { HomeScreen } from './components/HomeScreen';
 import { useResolved } from './components/ParallelCard';
 import { ReaderPane } from './components/ReaderPane';
 import { TopBar } from './components/TopBar';
 import type { MarginSpan } from './core/parallelService';
-import type { ParallelCategory, ParallelEntry, Talmud } from './core/types';
+import type { DataManifest, ParallelCategory, ParallelEntry, Talmud } from './core/types';
 
 const cleared = (loc: ReaderLocation): ReaderLocation => ({
   ...loc,
@@ -30,30 +31,72 @@ const cleared = (loc: ReaderLocation): ReaderLocation => ({
 });
 
 export function App() {
-  const { loc, navigate } = useReaderLocation();
+  const { loc, navigate, navigateHome } = useReaderLocation();
+  const [uiLang, setUiLang] = useUiLang();
+  const [aboutOpen, setAboutOpen] = useState(false);
+  const openAbout = useCallback(() => setAboutOpen(true), []);
+  const closeAbout = useCallback(() => setAboutOpen(false), []);
+  // Keep `/` at zero network requests: only load manifest when in the reader or opening About (D-031).
+  const manifest = useManifest(Boolean(loc) || aboutOpen);
 
   useEffect(() => {
-    if (!loc) navigate(DEFAULT_LOCATION, { replace: true });
-  }, [loc, navigate]);
+    document.documentElement.lang = uiLang;
+  }, [uiLang]);
 
-  if (!loc) return null;
-  return <Reader loc={loc} navigate={navigate} />;
+  const openFromHome = useCallback(
+    (talmud: Talmud, tractate: TractateId, sectionId: string) =>
+      navigate({ talmud, tractate, sectionId, span: null, parallel: null, cat: null, highlight: null, compare: null }),
+    [navigate],
+  );
+
+  return (
+    <UiLangContext.Provider value={uiLang}>
+      {loc ? (
+        <Reader
+          loc={loc}
+          manifest={manifest.data}
+          uiLang={uiLang}
+          setUiLang={setUiLang}
+          onOpenAbout={openAbout}
+          onGoHome={() => navigateHome()}
+          navigate={navigate}
+        />
+      ) : (
+        <HomeScreen onOpenSection={openFromHome} onOpenAbout={openAbout} onSetUiLang={setUiLang} />
+      )}
+      <AboutDialog open={aboutOpen} onClose={closeAbout} manifest={manifest.data} />
+    </UiLangContext.Provider>
+  );
 }
 
-function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<typeof useReaderLocation>['navigate'] }) {
+function Reader({
+  loc,
+  manifest,
+  uiLang,
+  setUiLang,
+  onOpenAbout,
+  onGoHome,
+  navigate,
+}: {
+  loc: ReaderLocation;
+  manifest: DataManifest | undefined;
+  uiLang: UiLang;
+  setUiLang: (l: UiLang) => void;
+  onOpenAbout: () => void;
+  onGoHome: () => void;
+  navigate: ReturnType<typeof useReaderLocation>['navigate'];
+}) {
   const desktop = useMediaQuery(DESKTOP_QUERY);
   const [mode, setMode] = useDisplayMode();
   const [hidden, toggleHidden] = useHiddenCategories();
-  const [uiLang, setUiLang] = useUiLang();
   const t = MESSAGES[uiLang];
-  const manifest = useManifest();
   const section = useSection(loc.talmud, loc.sectionId, loc.tractate);
   const spans = useMarginSpans(loc.talmud, loc.sectionId, loc.tractate);
   const tractateSections = useTractateSections(loc.talmud, loc.tractate);
   const pickerSections =
     tractateSections.data ??
     (isCuratedTractate(loc.tractate)
-      ? (manifest.data?.sections[loc.talmud] ?? [])
+      ? (manifest?.sections[loc.talmud] ?? [])
       : getTractateSectionSummaries(loc.talmud, loc.tractate));
   const primaryRef = useRef<HTMLElement>(null);
   const companionRef = useRef<HTMLDivElement>(null);
@@ -66,11 +109,6 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
   const [diffOn, setDiffOn] = useState(false);
   const diff = useParallelDiff(diffOn && Boolean(loc.parallel), section.data, loc.span, resolved.data);
   const toggleDiff = useCallback(() => setDiffOn((d) => !d), []);
-
-  // ---- About (D-021): local state, not in the URL
-  const [aboutOpen, setAboutOpen] = useState(false);
-  const openAbout = useCallback(() => setAboutOpen(true), []);
-  const closeAbout = useCallback(() => setAboutOpen(false), []);
 
   // ---- spans: split whole-section spans into pills, apply category filters
   const { railSpans, wholeSpans, hasParallels, allFiltered } = useMemo(() => {
@@ -171,9 +209,6 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
     },
     [uiLang, setUiLang],
   );
-  useEffect(() => {
-    document.documentElement.lang = uiLang;
-  }, [uiLang]);
   useLayoutEffect(() => {
     const p = pendingAnchors.current;
     if (!p) return;
@@ -213,10 +248,9 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
   const notFound = section.data === null && !section.loading;
 
   return (
-    <UiLangContext.Provider value={uiLang}>
     <div className="flex h-full flex-col bg-page" dir="ltr" lang={uiLang}>
       <TopBar
-        manifest={manifest.data}
+        manifest={manifest}
         talmud={loc.talmud}
         tractate={loc.tractate}
         sections={pickerSections}
@@ -224,12 +258,13 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
         sectionId={loc.sectionId}
         mode={mode}
         hidden={hidden}
+        onGoHome={onGoHome}
         onSwitchTalmud={(nextTalmud) => navigateSection(firstSectionId(nextTalmud, loc.tractate), nextTalmud, loc.tractate)}
         onSwitchTractate={(nextTractate) => navigateSection(firstSectionId(loc.talmud, nextTractate), loc.talmud, nextTractate)}
         onNavigateSection={(id) => navigateSection(id)}
         onToggleCategory={toggleHidden}
         onSetMode={changeMode}
-        onOpenAbout={openAbout}
+        onOpenAbout={onOpenAbout}
         onSetUiLang={changeUiLang}
       />
       <div className="relative flex min-h-0 flex-1">
@@ -262,7 +297,7 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
               compact={!desktop}
               onOpen={openSpan}
               onNavigateSection={(id) => navigateSection(id)}
-              footer={<AttributionFooter manifest={manifest.data} section={section.data} onOpenAbout={openAbout} />}
+              footer={<AttributionFooter manifest={manifest} section={section.data} onOpenAbout={onOpenAbout} />}
               heMarks={diff && !diff.lowOverlap ? diff.primary : null}
             />
           )}
@@ -311,8 +346,6 @@ function Reader({ loc, navigate }: { loc: ReaderLocation; navigate: ReturnType<t
           diff={diff}
         />
       )}
-      <AboutDialog open={aboutOpen} onClose={closeAbout} manifest={manifest.data} />
     </div>
-    </UiLangContext.Provider>
   );
 }

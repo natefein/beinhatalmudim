@@ -65,9 +65,9 @@ export function useAsync<T>(key: string | null, load: () => Promise<T>): AsyncSt
   return state.key === key ? state : { data: undefined, error: undefined, loading: key !== null };
 }
 
-export function useManifest() {
+export function useManifest(enabled = true) {
   const { repo } = useData();
-  return useAsync('manifest', () => repo.getManifest());
+  return useAsync(enabled ? 'manifest' : null, () => repo.getManifest());
 }
 
 export function useSection(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot') {

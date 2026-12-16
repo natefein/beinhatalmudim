@@ -193,11 +193,89 @@ describe('AttributionFooter', () => {
   });
 });
 
+// ---------------------------------------------------------------- Home Screen at `/` (D-031)
+describe('HomeScreen', () => {
+  it('renders at `/` with zero network requests, no reader TopBar, bold title, one-sentence description, and working About dialog', async () => {
+    const loader = vi.fn(inMemoryLoader());
+    window.history.replaceState(null, '', '/');
+    render(
+      <DataProvider repo={new StaticJsonRepository(loader)}>
+        <App />
+      </DataProvider>,
+    );
+
+    expect(path()).toBe('/');
+    expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
+    expect(screen.getByText(/Read Talmud Bavli and Talmud Yerushalmi side by side/)).toBeTruthy();
+    // No Reader TopBar on `/` (no filter pills or Bilingual toggle)
+    expect(document.querySelector('header')).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Bilingual' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Tosefta' })).toBeNull();
+    // Zero network / repository requests on `/` initial render
+    expect(loader).not.toHaveBeenCalled();
+
+    // Clicking About opens AboutDialog cleanly without changing the URL
+    fireEvent.click(screen.getByRole('button', { name: 'About Bein haTalmudim' }));
+    const d = await screen.findByRole('dialog', { name: 'About Bein haTalmudim' });
+    expect(d).toBeTruthy();
+    expect(path()).toBe('/');
+    fireEvent.click(within(d).getByRole('button', { name: 'Close About' }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+  });
+
+  it('normalizes malformed non-root paths to `/` via replaceState', async () => {
+    const beforeLen = window.history.length;
+    renderAt('/unknown/not-a-route');
+    await waitFor(() => expect(path()).toBe('/'));
+    expect(window.history.length).toBe(beforeLen);
+    expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
+  });
+
+  it('jumps straight to a tractate opening section, a specific Bavli daf, or a specific Yerushalmi halakha', async () => {
+    // 1. Clicking a tractate opens 2a immediately
+    renderAt('/');
+    fireEvent.click(screen.getByRole('button', { name: 'Open Berakhot (2a)' }));
+    await waitFor(() => expect(path()).toBe('/bavli/berakhot/2a'));
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+
+    // Return Home by clicking the brand button in TopBar
+    const bar = document.querySelector('header')!;
+    fireEvent.click(within(bar).getByRole('button', { name: /^Bein haTalmudim/ }));
+    await waitFor(() => expect(path()).toBe('/'));
+    expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
+
+    // 2. Selecting a specific Bavli daf (Daf 25b) jumps straight there
+    const berakhotDafSelect = screen.getByRole('combobox', { name: 'Jump to daf in Berakhot' }) as HTMLSelectElement;
+    fireEvent.change(berakhotDafSelect, { target: { value: '25b' } });
+    await waitFor(() => expect(path()).toBe('/bavli/berakhot/25b'));
+    await screen.findByRole('heading', { name: 'Berakhot 25b' });
+
+    // Return Home again, switch toggle to Yerushalmi, and jump to Halakhah 1:2
+    fireEvent.click(within(document.querySelector('header')!).getByRole('button', { name: /^Bein haTalmudim/ }));
+    await waitFor(() => expect(path()).toBe('/'));
+    fireEvent.click(screen.getByRole('button', { name: 'Yerushalmi' }));
+    const berakhotHalSelect = screen.getByRole('combobox', { name: 'Jump to halakha in Berakhot' }) as HTMLSelectElement;
+    fireEvent.change(berakhotHalSelect, { target: { value: '1:2' } });
+    await waitFor(() => expect(path()).toBe('/yerushalmi/berakhot/1:2'));
+    await screen.findByRole('heading', { name: 'Yerushalmi Berakhot 1:2' });
+  });
+
+  it('switches the Home Screen to pure Hebrew (RTL) via the corner ע · E toggle', async () => {
+    renderAt('/');
+    fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
+    const h1 = await screen.findByRole('heading', { level: 1, name: 'בין התלמודים' });
+    expect(h1.getAttribute('dir')).toBe('rtl');
+    expect(screen.getByRole('button', { name: 'ירושלמי' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'אודות בין התלמודים' })).toBeTruthy();
+    // Main home surface has zero Latin letters in Hebrew UI mode
+    expect(screen.getByRole('main').textContent).not.toMatch(/[A-Za-z]/);
+  });
+});
+
 // ---------------------------------------------------------------- the reader (SPEC §4–6)
 describe('Reader', () => {
-  it('redirects / to Berakhot 2a and renders Hebrew blocks with explicit RTL inside an LTR frame', async () => {
-    renderAt('/');
-    await waitFor(() => expect(path()).toBe('/bavli/berakhot/2a'));
+  it('renders Berakhot 2a Hebrew blocks with explicit RTL inside an LTR frame', async () => {
+    renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     const blocks = primary().querySelectorAll('[data-kind="text"] [lang="he"]');
     expect(blocks.length).toBeGreaterThan(5);

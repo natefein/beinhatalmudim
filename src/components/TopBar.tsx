@@ -23,6 +23,7 @@ interface TopBarProps {
   sectionId: string;
   mode: DisplayMode;
   hidden: ParallelCategory[];
+  onGoHome: () => void;
   onSwitchTalmud: (t: Talmud) => void;
   onSwitchTractate: (tractate: TractateId) => void;
   onNavigateSection: (sectionId: string) => void;
@@ -63,10 +64,15 @@ export function TopBar(props: TopBarProps) {
             <path d="M8.5 3 4.5 7l4 4" />
           </svg>
         </button>
-        <div className="hidden flex-col gap-0.5 py-0.5 leading-snug sm:flex">
+        <button
+          type="button"
+          onClick={props.onGoHome}
+          title={t.goHome}
+          className="flex min-h-9 flex-col justify-center gap-0.5 rounded-md px-1 py-0.5 text-left leading-snug transition-colors hover:bg-chrome"
+        >
           {lang === 'he' ? (
             <>
-              <span dir="rtl" className="font-hebrew text-[17px] font-semibold leading-none text-ink">
+              <span dir="rtl" className="font-hebrew text-[16px] font-semibold leading-none text-ink sm:text-[17px]">
                 {t.brand}
               </span>
               <span dir="rtl" className="hidden font-hebrew text-[13px] leading-none text-muted xl:block">
@@ -75,11 +81,11 @@ export function TopBar(props: TopBarProps) {
             </>
           ) : (
             <>
-              <span className="text-[15px] font-semibold leading-none tracking-tight text-ink">Bein haTalmudim</span>
+              <span className="text-[14px] font-semibold leading-none tracking-tight text-ink sm:text-[15px]">Bein haTalmudim</span>
               <span className="hidden text-[11px] leading-none text-muted xl:block">{t.brandSubtitle}</span>
             </>
           )}
-        </div>
+        </button>
       </div>
 
       <div role="group" aria-label={t.talmudGroup} className="flex overflow-hidden rounded-md border border-rule">

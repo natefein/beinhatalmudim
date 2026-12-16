@@ -1,4 +1,5 @@
-// URL is the single source of truth for navigation (D-009, D-028):
+// URL is the single source of truth for navigation (D-009, D-028, D-031):
+//   Home:      /
 //   Canonical: /bavli/<tractate>/<sectionId>   e.g. /bavli/berakhot/2a, /yerushalmi/shabbat/1:1
 //   Legacy:    /bavli/2a, /yerushalmi/1:1      (resolved to berakhot and normalized via replaceState)
 //   Query:     ?span=1-5&parallel=<id>&cat=tosefta&highlight=3-4&compare=<sefariaRef>
@@ -48,6 +49,8 @@ const parseRange = (v: string | null): LineRange | null => {
 const formatRange = (r: LineRange) => (r[0] === r[1] ? String(r[0]) : `${r[0]}-${r[1]}`);
 
 const isLegacyBerakhotPath = (pathname: string): boolean => /^\/(bavli|yerushalmi)\/[^/]+\/?$/.test(pathname);
+
+export const isHomePath = (pathname: string): boolean => pathname === '/' || pathname === '';
 
 export function parseLocation(pathname: string, search: string): ReaderLocation | null {
   let talmud: Talmud;
@@ -110,15 +113,23 @@ export function useReaderLocation() {
   const [loc, setLoc] = useState<ReaderLocation | null>(read);
 
   useEffect(() => {
-    // Normalize legacy 2-segment Berakhot URLs (/bavli/2a -> /bavli/berakhot/2a) without pushing history.
-    const normalizeLegacy = () => {
-      if (!isLegacyBerakhotPath(window.location.pathname)) return;
+    // Normalize legacy 2-segment Berakhot URLs (/bavli/2a -> /bavli/berakhot/2a) and malformed
+    // non-root paths (/unknown/foo -> /) without pushing extra history entries (D-028, D-031).
+    const normalizeUrl = () => {
+      const path = window.location.pathname;
+      if (isHomePath(path)) return;
       const parsed = read();
-      if (parsed) window.history.replaceState(window.history.state, '', formatLocation(parsed));
+      if (parsed) {
+        if (isLegacyBerakhotPath(path)) {
+          window.history.replaceState(window.history.state, '', formatLocation(parsed));
+        }
+        return;
+      }
+      window.history.replaceState(null, '', '/');
     };
-    normalizeLegacy();
+    normalizeUrl();
     const onPop = () => {
-      normalizeLegacy();
+      normalizeUrl();
       setLoc(read());
     };
     window.addEventListener('popstate', onPop);
@@ -133,7 +144,13 @@ export function useReaderLocation() {
     setLoc(next);
   }, []);
 
-  return { loc, navigate };
+  const navigateHome = useCallback((opts: { replace?: boolean } = {}) => {
+    if (opts.replace) window.history.replaceState(null, '', '/');
+    else window.history.pushState(null, '', '/');
+    setLoc(null);
+  }, []);
+
+  return { loc, isHome: loc === null, navigate, navigateHome };
 }
 
 /** True when the current history entry was pushed by opening the companion window. */

@@ -152,25 +152,21 @@ function AboutEn({ t, counts: c }: { t: Messages; counts: Counts }) {
     <>
       <Section title={t.aboutBuilt}>
         <li>
-          A side-by-side reader for <em>Berakhot</em> in the Bavli and the Yerushalmi: {c.amudim} Bavli amudim ({c.bavliLines} lines) and{' '}
-          {c.halakhot} Yerushalmi halakhot ({c.yerLines} lines).
+          A side-by-side reader across 8 tractates in the Bavli and the Yerushalmi: curated static <em>Berakhot</em> ({c.amudim} Bavli amudim ({c.bavliLines} lines) and{' '}
+          {c.halakhot} Yerushalmi halakhot ({c.yerLines} lines)) plus 7 additional tractates (<em>Shabbat</em>, <em>Eruvin</em>, <em>Pesachim</em>, <em>Yoma</em>, <em>Sukkah</em>, <em>Megillah</em>, and <em>Ta’anit</em>) fetched live from the Sefaria v3 API with IndexedDB caching.
         </li>
         <li>
-          A <em>Mesoret HaShas</em>-style margin rail with vertical span brackets, and filter pills for Shared Mishnah, Direct Talmud, Tosefta
-          and Midrash parallels.
+          A <em>Mesoret HaShas</em>-style margin rail with vertical span brackets, precomputed baseline Sefaria parallels across all 8 tractates, and filter pills for Shared Mishnah, Direct Talmud, Tosefta and Midrash parallels.
         </li>
         <li>
-          Curated parallels alongside Sefaria’s links: <em>Mesoret HaShas</em> parallel sugyot elsewhere in the Bavli (strict multi-line matches
-          only), shown as Direct Talmud parallels with a ב badge, and the first <em>Yefeh Einayim</em> batch (<em>Berakhot</em> 2a–5b), with
-          its <em>dibbur hamatchil</em>. Each is quietly credited in the companion pane.
+          Curated parallels alongside Sefaria’s links: bidirectional <em>Mesoret HaShas</em> parallel sugyot across the 8 catalog tractates (shown as Direct Talmud parallels with a ב badge), and all seven reviewed <em>Yefeh Einayim</em> batches on <em>Berakhot</em> (2a–64a), with their <em>dibbur hamatchil</em> and notes. Each is quietly credited in the companion pane.
         </li>
         <li>
           Hebrew/Aramaic set right-to-left above the English translation, a Hebrew-only toggle that keeps your place, and quiet end-of-chapter{' '}
           <em>hadran</em> dividers.
         </li>
         <li>
-          Typography chosen for reading: SBL Hebrew (23px, line-height 1.9, with a light outline for bold so <em>nikud</em> stays clear),
-          Source Serif 4 for the translation and Plus Jakarta Sans for controls.
+          Typography chosen for reading: SBL Hebrew (23px, line-height 1.9, with no bold in Hebrew text so visual emphasis stays reserved for Diff and arrival highlights), Source Serif 4 for the translation, and Plus Jakarta Sans for controls.
         </li>
         <li>
           An offline, Hebrew-aware <strong>Diff</strong> toggle that ignores <em>nikud</em> and <em>ktiv malei / chaser</em> spelling,
@@ -184,27 +180,22 @@ function AboutEn({ t, counts: c }: { t: Messages; counts: Counts }) {
 
       <Section title={t.aboutWhy}>
         <li>
-          Instant, offline-friendly loading: each amud or halakha is a small pre-built file, and every parallel is computed ahead of time, all
-          behind a single data interface (<code className={code}>TextRepository</code>).
+          Instant parallel rendering: every parallel index across all 8 tractates is precomputed ahead of time (zero runtime link API calls), while non-Berakhot primary texts and companion snippets hydrate cleanly on demand behind a single <code className={code}>TextRepository</code> interface.
         </li>
         <li>
-          <em>Berakhot</em> first, so every edge case (ranges, the <em>hadran</em>, Lieberman’s Tosefta numbering, thematic parallels) is
-          verified against a hand-checked golden set before the reader grows to more tractates.
+          <em>Berakhot</em> first as a gold standard, so every edge case (ranges, the <em>hadran</em>, Lieberman’s Tosefta numbering, thematic parallels) is verified against a hand-checked golden set as the reader grows to more tractates.
         </li>
-        <li>The address bar is the navigation: every view has a link, and browser and phone back gestures work as expected.</li>
+        <li>The address bar is the navigation: every view has a shareable link, and browser and phone back gestures work as expected.</li>
         <li>
-          Clean, safe text: footnotes are stripped when the data is built, and everything shown passes a strict sanitizer that allows only bold,
-          italics and line breaks.
+          Clean, safe text: footnotes are stripped in a shared pure sanitizer, and everything shown passes a strict sanitizer in the UI.
         </li>
         <li>Every edition is credited with its license, starting with Sefaria, the William Davidson Talmud and Guggenheimer’s Yerushalmi.</li>
       </Section>
 
       <Section title={t.aboutLeft}>
-        <li>
-          Phase 2: continue the <em>Yefeh Einayim</em> on <em>Berakhot</em> past 2a–5b, one reviewed batch at a time.
-        </li>
-        <li>Optionally review and add the higher-confidence two-hop links (a Bavli and a Yerushalmi line sharing the same Tosefta or Midrash).</li>
-        <li>Publish as a static website so it works on phones and can be shared.</li>
+        <li>Arbitrary dual-pane comparison (<code className={code}>?compare=</code>) to load any Sefaria text side by side with Hebrew word-diff support.</li>
+        <li>Curated commentary layers (such as <em>Yefeh Einayim</em> and <em>Tosefta Kifshutah</em>) beyond <em>Berakhot</em>, plus Tosefta entries from <em>Yefeh Einayim</em> on <em>Berakhot</em>.</li>
+        <li>Mobile side-by-side layout refinements and expanding the catalog to additional tractates.</li>
       </Section>
 
       <p className="mt-6 text-xs text-muted">Texts and links courtesy of Sefaria. Sources and licenses are listed at the bottom of every page.</p>
@@ -224,23 +215,19 @@ function AboutHe({ t, counts: c }: { t: Messages; counts: Counts }) {
     <div className="font-hebrew text-[1.05rem]">
       <Section title={t.aboutBuilt} hebrew>
         <li>
-          קורא זה לצד זה למסכת ברכות בבבלי ובירושלמי: {c.amudim} עמודים בבבלי ({c.bavliLines} שורות) ו־{c.halakhot} הלכות בירושלמי (
-          {c.yerLines} שורות).
+          קורא זה לצד זה ב־8 מסכתות בבבלי ובירושלמי: מסכת ברכות המובחרת והשמורה מראש ({c.amudim} עמודים בבבלי ({c.bavliLines} שורות) ו־{c.halakhot} הלכות בירושלמי ({c.yerLines} שורות)), ועוד 7 מסכתות (שבת, עירובין, פסחים, יומא, סוכה, מגילה ותענית) הנטענות בשידור חי מממשק ספריא עם שמירה מקומית בדפדפן.
         </li>
         <li>
-          פס שוליים בסגנון <strong>מסורת הש״ס</strong>, עם סוגריים אנכיים שמסמנים את היקף כל מקבילה, וכפתורי סינון למשנה משותפת, למקבילות
-          תלמודיות ישירות, לתוספתא ולמדרש.
+          פס שוליים בסגנון <strong>מסורת הש״ס</strong>, עם סוגריים אנכיים שמסמנים את היקף כל מקבילה, מקבילות בסיס מחושבות מראש מבית ספריא בכל 8 המסכתות, וכפתורי סינון למשנה משותפת, למקבילות תלמודיות ישירות, לתוספתא ולמדרש.
         </li>
         <li>
-          מקבילות מובחרות לצד הקישורים של ספריא: סוגיות מקבילות בשאר הבבלי לפי <strong>מסורת הש״ס</strong> (רק התאמות מדויקות של כמה
-          שורות), המוצגות כמקבילות תלמודיות עם הסמל ב, והמנה הראשונה מתוך ״יפה עיניים״ (ברכות ב׳ ע״א–ה׳ ע״ב) עם הדיבור המתחיל. לכל אחת
-          מצוין המקור בשקט בחלון המקבילה.
+          מקבילות מובחרות לצד הקישורים של ספריא: סוגיות מקבילות דו־כיווניות ב־8 המסכתות לפי <strong>מסורת הש״ס</strong> (המוצגות כמקבילות תלמודיות עם הסמל ב), וכל שבע המנות המבוקרות מתוך ״יפה עיניים״ על מסכת ברכות (ב׳ ע״א–ס״ד ע״א) עם הדיבור המתחיל וההערות. לכל אחת מצוין המקור בשקט בחלון המקבילה.
         </li>
         <li>
           הטקסט העברי והארמי מימין לשמאל מעל התרגום האנגלי, מצב ״עברית בלבד״ ששומר על מקום הקריאה, וקווי ״הדרן״ שקטים בסוף כל פרק.
         </li>
         <li>
-          טיפוגרפיה שנבחרה לקריאה: <L>SBL Hebrew</L> (23 פיקסלים, ריווח שורות 1.9, והדגשה בקו מתאר עדין כדי שהניקוד יישאר ברור),{' '}
+          טיפוגרפיה שנבחרה לקריאה: <L>SBL Hebrew</L> (23 פיקסלים, ריווח שורות 1.9, ללא הדגשה עבה בטקסט העברי כדי שההדגשות יישמרו להשוואה ולהגעה),{' '}
           <L>Source Serif 4</L> לתרגום ו־<L>Plus Jakarta Sans</L> לפקדים.
         </li>
         <li>
@@ -254,27 +241,22 @@ function AboutHe({ t, counts: c }: { t: Messages; counts: Counts }) {
 
       <Section title={t.aboutWhy} hebrew>
         <li>
-          טעינה מיידית שמתאימה גם לעבודה בלי רשת: כל עמוד או הלכה הם קובץ קטן שנבנה מראש, וכל המקבילות מחושבות מראש — הכול דרך ממשק
-          נתונים אחד (<code className={code}>TextRepository</code>).
+          הצגת מקבילות מיידית: כל מפתחות המקבילות ב־8 המסכתות מחושבים מראש (ללא בקשות רשת לקישורים בזמן קריאה), בעוד טקסטים ראשיים וקטעי תוספתא ומדרש בשאר המסכתות נטענים לפי דרישה דרך ממשק נתונים אחד (<code className={code}>TextRepository</code>).
         </li>
         <li>
-          מתחילים במסכת ברכות, כדי שכל מקרה קצה (טווחי שורות, ה״הדרן״, מספור התוספתא של ליברמן, מקבילות רעיוניות) ייבדק מול מערך בדיקה
-          שנבדק בעבודת יד, לפני שהקורא יתרחב למסכתות נוספות.
+          מסכת ברכות משמשת אבן בוחן, כך שכל מקרה קצה (טווחי שורות, ה״הדרן״, מספור התוספתא של ליברמן, מקבילות רעיוניות) נבדק מול מערך בדיקה שנבדק בעבודת יד ככל שהקורא מתרחב למסכתות נוספות.
         </li>
-        <li>שורת הכתובת היא הניווט: לכל תצוגה יש קישור משלה, וכפתור ״אחורה״ בדפדפן ובטלפון פועל כמצופה.</li>
+        <li>שורת הכתובת היא הניווט: לכל תצוגה יש קישור שניתן לשתף, וכפתור ״אחורה״ בדפדפן ובטלפון פועל כמצופה.</li>
         <li>
-          טקסט נקי ובטוח: הערות השוליים מוסרות כבר בשלב בניית הנתונים, וכל מה שמוצג עובר מסנן קפדני שמתיר רק הדגשה, הטיה ושבירת שורה.
+          טקסט נקי ובטוח: הערות השוליים מוסרות במסנן אחיד, וכל מה שמוצג עובר ניקוי קפדני בממשק.
         </li>
         <li>כל מהדורה מקבלת קרדיט עם הרישיון שלה, החל מספריא, התלמוד הבבלי במהדורת ויליאם דוידסון והירושלמי בתרגום גוגנהיימר.</li>
       </Section>
 
       <Section title={t.aboutLeft} hebrew>
-        <li>שלב ב׳: המשך ״יפה עיניים״ על מסכת ברכות מעבר לב׳ ע״א–ה׳ ע״ב, מנה אחר מנה, כל אחת אחרי בדיקה.</li>
-        <li>
-          בדיקה, ואם נרצה גם הוספה, של הקישורים העקיפים ברמת הביטחון הגבוהה (שורה בבבלי ושורה בירושלמי שמצביעות על אותה תוספתא או אותו
-          מדרש).
-        </li>
-        <li>פרסום כאתר סטטי, כדי שיעבוד גם בטלפונים ויהיה אפשר לשתף אותו.</li>
+        <li>השוואה חופשית בין כל שני טקסטים מספריא זה לצד זה עם השוואת מילים בעברית.</li>
+        <li>הרחבת שכבות הפרשנות המובחרות (כגון ״יפה עיניים״ ו״תוספתא כפשוטה״) מעבר למסכת ברכות, והוספת הפניות התוספתא מתוך ״יפה עיניים״ בברכות.</li>
+        <li>שיפור תצוגת הצד־אל־צד במכשירים ניידים והרחבת הקטלוג למסכתות נוספות.</li>
       </Section>
 
       <p className="mt-6 text-sm text-muted">הטקסטים והקישורים באדיבות ספריא. המקורות והרישיונות מפורטים בתחתית כל עמוד.</p>
