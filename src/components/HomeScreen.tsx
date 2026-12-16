@@ -1,6 +1,6 @@
 // Dedicated Home Screen at `/` (D-031):
-// Warm, calm title-page layout using the app's scholarly serif fonts, zero Reader TopBar chrome,
-// and zero network requests on load. One clean dynamic form selects Talmud, Tractate, and Daf/Halakhah.
+// Crisp flat editorial layout matching the exact surface, typography, hairline rules, and control
+// geometry of TopBar.tsx and ReaderPane.tsx. Zero Reader TopBar chrome and zero network requests on `/`.
 
 import { useState } from 'react';
 
@@ -17,9 +17,27 @@ interface HomeScreenProps {
 const quietLetter =
   'grid min-h-9 min-w-7 place-items-center rounded px-1 text-sm text-muted underline-offset-[6px] decoration-[1.5px] transition-colors hover:text-ink aria-pressed:text-ink aria-pressed:font-semibold aria-pressed:underline';
 
-const fieldLabel = 'block text-xs font-medium text-ink-soft';
-const fieldSelect =
-  'mt-1.5 min-h-11 w-full rounded-xl border border-rule bg-chrome/60 px-3.5 text-sm text-ink transition-colors hover:border-ink-soft/40 hover:bg-white focus:border-ink focus:bg-white';
+const selectBase =
+  'h-10 w-full appearance-none rounded-md border border-rule bg-white pe-9 ps-3 text-sm text-ink transition-colors hover:border-ink-soft/40 focus:border-ink';
+
+function SelectChevron() {
+  return (
+    <svg
+      aria-hidden
+      width="14"
+      height="14"
+      viewBox="0 0 14 14"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="pointer-events-none absolute end-3 top-1/2 -translate-y-1/2 text-ink-soft"
+    >
+      <path d="M3.5 5.25 7 8.75l3.5-3.5" />
+    </svg>
+  );
+}
 
 export function HomeScreen({ onOpenSection, onOpenAbout, onSetUiLang }: HomeScreenProps) {
   const [talmud, setTalmud] = useState<Talmud>('bavli');
@@ -27,6 +45,8 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onSetUiLang }: HomeScre
   const [sectionId, setSectionId] = useState<string>(() => firstSectionId('bavli', ACTIVE_TRACTATE));
   const { t, lang, dir } = useI18n();
   const rtl = lang === 'he' ? 'rtl' : undefined;
+  const labelClass =
+    lang === 'he' ? 'block text-xs font-medium text-muted' : 'block text-[11px] font-medium uppercase tracking-[0.16em] text-muted';
 
   const sectionIds = getTractateSectionIds(talmud, tractate);
 
@@ -42,13 +62,9 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onSetUiLang }: HomeScre
   };
 
   return (
-    <div
-      className="flex min-h-full flex-col bg-[linear-gradient(180deg,#fdfbf7_0%,#f7f3ea_100%)] text-ink"
-      dir="ltr"
-      lang={lang}
-    >
-      {/* Minimalist corner ע · E language switch (no Reader TopBar on `/`). */}
-      <div className="flex shrink-0 justify-end px-4 pt-4 sm:px-6">
+    <div className="flex min-h-full flex-col bg-page text-ink" dir="ltr" lang={lang}>
+      {/* Minimalist corner ע · E language switch matching TopBar (no Reader TopBar on `/`). */}
+      <div className="flex shrink-0 justify-end px-4 pt-3.5 sm:px-5">
         <div role="group" aria-label={t.uiLanguage} title={t.uiLanguage} className="flex items-center">
           <button
             type="button"
@@ -78,59 +94,41 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onSetUiLang }: HomeScre
         </div>
       </div>
 
-      <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col items-center justify-center px-5 pb-14 pt-4 sm:px-6">
-        {/* Centered Scholarly Serif Hero */}
-        {lang === 'he' ? (
-          <div className="text-center">
-            <h1 dir="rtl" lang="he" className="font-hebrew text-4xl font-bold leading-[1.15] text-ink sm:text-[3.25rem]">
-              {t.brand}
-            </h1>
-            <p dir="rtl" lang="he" className="mt-2 font-hebrew text-xl text-ink-soft/85">
-              {t.brandSubtitle}
-            </p>
-          </div>
-        ) : (
-          <div className="text-center">
-            <h1 className="font-serif text-4xl font-semibold leading-[1.12] tracking-normal text-ink sm:text-[3.25rem]">
-              {t.brand}
-            </h1>
-            <p dir="rtl" lang="he" className="mt-2 font-hebrew text-2xl text-ink-soft/85 sm:text-[1.85rem]">
-              בין התלמודים
-            </p>
-          </div>
-        )}
+      <main className="mx-auto flex w-full max-w-md flex-1 flex-col justify-center px-5 pb-16 pt-6 sm:px-6">
+        {/* Flat editorial hero matching TopBar & ReaderPane typography */}
+        <div dir={dir} className="border-b border-rule pb-6 text-center">
+          {lang === 'he' ? (
+            <>
+              <h1 dir="rtl" lang="he" className="font-hebrew text-3xl font-semibold leading-tight text-ink sm:text-4xl">
+                {t.brand}
+              </h1>
+              <p dir="rtl" lang="he" className="mt-1 font-hebrew text-base text-muted">
+                {t.brandSubtitle}
+              </p>
+            </>
+          ) : (
+            <>
+              <h1 className="font-sans text-3xl font-bold tracking-tight text-ink sm:text-4xl">{t.brand}</h1>
+              <p dir="rtl" lang="he" className="mt-1.5 font-hebrew text-2xl leading-none text-ink-soft">
+                בין התלמודים
+              </p>
+            </>
+          )}
 
-        {/* Concise one-sentence description + inline About link */}
-        <p
-          dir={dir}
-          className={`mt-5 max-w-lg text-center text-[var(--color-translation)] ${
-            lang === 'he' ? 'font-hebrew text-[1.1875rem] leading-[1.75]' : 'font-serif text-[1.0625rem] leading-[1.7]'
-          }`}
-        >
-          {t.homeDescription}{' '}
-          <button
-            type="button"
-            onClick={onOpenAbout}
-            aria-label={t.aboutTitle}
-            className="inline font-sans text-sm font-medium text-ink underline decoration-ink-soft/40 underline-offset-4 transition-colors hover:decoration-ink"
-          >
-            {t.about}
-          </button>
-        </p>
-
-        {/* Quiet scholarly signature: hairline divider with the 4 parallel-category dots */}
-        <div aria-hidden className="my-7 flex w-full max-w-xs items-center gap-3.5">
-          <span className="h-px flex-1 bg-rule" />
-          <span className="flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-mishnah)] opacity-85" />
-            <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-talmud)] opacity-85" />
-            <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-tosefta)] opacity-85" />
-            <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-midrash)] opacity-85" />
-          </span>
-          <span className="h-px flex-1 bg-rule" />
+          <p dir={dir} className="mt-4 font-sans text-[15px] leading-relaxed text-ink-soft">
+            {t.homeDescription}{' '}
+            <button
+              type="button"
+              onClick={onOpenAbout}
+              aria-label={t.aboutTitle}
+              className="inline font-medium text-ink underline decoration-rule underline-offset-4 transition-colors hover:decoration-ink-soft"
+            >
+              {t.about}
+            </button>
+          </p>
         </div>
 
-        {/* Single clean elevated dynamic form */}
+        {/* Single flat dynamic form matching TopBar & ReaderPane control geometry */}
         <form
           aria-label={t.homeOpenForm}
           dir={dir}
@@ -138,17 +136,19 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onSetUiLang }: HomeScre
             e.preventDefault();
             onOpenSection(talmud, tractate, sectionId);
           }}
-          className="w-full max-w-xl rounded-2xl border border-rule bg-white/95 p-5 shadow-[0_10px_32px_rgba(27,27,27,0.06)] sm:p-7"
+          className="mt-6 space-y-5"
         >
-          {/* Bavli / Yerushalmi segmented toggle */}
-          <div role="group" aria-label={t.chooseTalmud} className="grid grid-cols-2 rounded-xl border border-rule bg-chrome p-1">
-            {(['bavli', 'yerushalmi'] as const).map((c) => (
+          {/* Bavli / Yerushalmi segmented toggle matching TopBar */}
+          <div role="group" aria-label={t.chooseTalmud} className="grid grid-cols-2 overflow-hidden rounded-md border border-rule bg-white">
+            {(['bavli', 'yerushalmi'] as const).map((c, idx) => (
               <button
                 key={c}
                 type="button"
                 aria-pressed={talmud === c}
                 onClick={() => handleTalmudChange(c)}
-                className="min-h-10 rounded-lg px-4 text-sm font-medium text-ink-soft transition-colors hover:text-ink aria-pressed:bg-ink aria-pressed:text-white aria-pressed:shadow-xs aria-pressed:hover:text-white"
+                className={`min-h-10 px-4 text-sm font-medium text-ink transition-colors hover:bg-chrome aria-pressed:bg-ink aria-pressed:text-white aria-pressed:hover:bg-ink ${
+                  idx > 0 ? 'border-s border-rule' : ''
+                }`}
               >
                 {t.talmudName[c]}
               </button>
@@ -156,50 +156,56 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onSetUiLang }: HomeScre
           </div>
 
           {/* Dynamic Tractate + Daf/Halakhah dropdowns */}
-          <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
-              <label htmlFor="home-tractate" className={fieldLabel}>
+              <label htmlFor="home-tractate" className={labelClass}>
                 {t.tractate}
               </label>
-              <select
-                id="home-tractate"
-                value={tractate}
-                dir={rtl}
-                onChange={(e) => handleTractateChange(e.target.value as TractateId)}
-                className={`${fieldSelect} font-medium`}
-              >
-                {TRACTATES.map((id) => (
-                  <option key={id} value={id}>
-                    {t.tractateName[id]}
-                  </option>
-                ))}
-              </select>
+              <div className="relative mt-1.5">
+                <select
+                  id="home-tractate"
+                  value={tractate}
+                  dir={rtl}
+                  onChange={(e) => handleTractateChange(e.target.value as TractateId)}
+                  className={`${selectBase} font-medium`}
+                >
+                  {TRACTATES.map((id) => (
+                    <option key={id} value={id}>
+                      {t.tractateName[id]}
+                    </option>
+                  ))}
+                </select>
+                <SelectChevron />
+              </div>
             </div>
 
             <div>
-              <label htmlFor="home-section" className={fieldLabel}>
+              <label htmlFor="home-section" className={labelClass}>
                 {t.homeSectionLabel[talmud]}
               </label>
-              <select
-                id="home-section"
-                value={sectionId}
-                dir={rtl}
-                onChange={(e) => setSectionId(e.target.value)}
-                className={fieldSelect}
-              >
-                {sectionIds.map((id) => (
-                  <option key={id} value={id}>
-                    {sectionPickerLabel(talmud, id, lang)}
-                  </option>
-                ))}
-              </select>
+              <div className="relative mt-1.5">
+                <select
+                  id="home-section"
+                  value={sectionId}
+                  dir={rtl}
+                  onChange={(e) => setSectionId(e.target.value)}
+                  className={selectBase}
+                >
+                  {sectionIds.map((id) => (
+                    <option key={id} value={id}>
+                      {sectionPickerLabel(talmud, id, lang)}
+                    </option>
+                  ))}
+                </select>
+                <SelectChevron />
+              </div>
             </div>
           </div>
 
-          {/* Primary Open submit action */}
+          {/* Primary Open submit button matching reader dark active buttons */}
           <button
             type="submit"
-            className="mt-6 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-ink px-5 text-sm font-medium text-white transition-colors hover:bg-ink/90"
+            className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-md bg-ink px-4 text-sm font-medium text-white transition-opacity hover:opacity-90"
           >
             <span>{t.homeOpen}</span>
             <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
