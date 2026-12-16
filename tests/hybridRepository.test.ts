@@ -6,7 +6,7 @@ import { describe, expect, it, vi } from 'vitest';
 
 import { ParallelService } from '../src/core/parallelService';
 import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
-import { StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
+import { StaticJsonRepository, fetchLoader } from '../src/core/repositories/staticJsonRepository';
 import { MemoryLiveCache, SefariaLiveClient } from '../src/lib/sefariaLiveClient';
 import { inMemoryLoader } from './helpers/inMemoryData';
 
@@ -122,5 +122,45 @@ describe('HybridTextRepository (D-028)', () => {
     expect(liveSnip!.segments[0]!.en).toBe('A tall sukkah');
     expect(liveSnip!.nextContext?.index).toBe(2);
     expect(fetchFn).toHaveBeenCalledTimes(1);
+  });
+
+  it('falls through to SefariaLiveClient.getSnippet when a static host returns 200 HTML SPA fallback or errors on a missing snippet', async () => {
+    const originalFetch = globalThis.fetch;
+    const spaFetch = vi.fn(async (url: string | URL) => {
+      const s = String(url);
+      if (s.includes('Sifrei_Devarim_41.25')) {
+        return new Response('<!doctype html><div id="root"></div>', { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } });
+      }
+      // Also simulate a CDN returning HTML without a text/html content-type
+      return new Response('<!doctype html><html></html>', { status: 200, headers: { 'content-type': 'text/plain' } });
+    });
+    vi.stubGlobal('fetch', spaFetch);
+    try {
+      const liveFetch = vi.fn(async () =>
+        jsonResponse({
+          ref: 'Sifrei Devarim 41',
+          indexTitle: 'Sifrei Devarim',
+          versions: [
+            { language: 'he', versionTitle: 'Sefaria Vocalized Edition', license: 'CC0', text: ['פסקה א', 'פסקה ב'] },
+            { language: 'en', actualLanguage: 'en', versionTitle: 'Trans. by Marty Jaffee, 2015', license: 'CC-BY-NC', text: ['Para 1', 'Para 2'] },
+          ],
+        }),
+      );
+      const staticRepo = new StaticJsonRepository(fetchLoader('/data'));
+      const liveClient = new SefariaLiveClient({ fetchFn: liveFetch as unknown as typeof fetch, cache: new MemoryLiveCache() });
+      const hybrid = new HybridTextRepository(staticRepo, liveClient);
+
+      const s1 = await hybrid.getSnippet('Sifrei Devarim 41:25');
+      expect(s1).not.toBeNull();
+      expect(s1!.collection).toBe('Sifrei Devarim');
+      expect(s1!.segments[0]!.he).toBe('פסקה א');
+
+      const s2 = await hybrid.getSnippet('Sifrei Devarim 41:1');
+      expect(s2).not.toBeNull();
+      expect(s2!.segments[0]!.en).toBe('Para 1');
+      expect(liveFetch).toHaveBeenCalledTimes(1); // cached section reused
+    } finally {
+      vi.stubGlobal('fetch', originalFetch);
+    }
   });
 });

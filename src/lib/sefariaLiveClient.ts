@@ -560,6 +560,7 @@ export class SefariaLiveClient {
     let lines: RawLine[];
     let prev: RawLine | null = null;
     let next: RawLine | null = null;
+    let fellBackToSection = false;
 
     if (whole || sec.ref === startStr) {
       lines = Array.isArray(sec.heText)
@@ -568,14 +569,22 @@ export class SefariaLiveClient {
     } else if (Array.isArray(sec.heText)) {
       const enArr = Array.isArray(sec.enText) ? sec.enText : [];
       const len = sec.heText.length;
-      if (startSeg < 1 || startSeg > len) return null;
-      const cappedEnd = Math.min(endSeg, len);
-      lines = [];
-      for (let i = startSeg; i <= cappedEnd; i++) {
-        lines.push(...flattenLines(sec.heText[i - 1], enArr[i - 1], `${sec.ref}:${i}`));
+      if (len === 0) return null;
+      if (startSeg < 1 || startSeg > len) {
+        // Sefaria's link graph occasionally holds a stale segment number after a work is re-segmented
+        // (e.g. Sifrei Devarim 41:25 where Sifrei Devarim 41 now has 20 segments). Fall back cleanly
+        // to the enclosing section rather than failing to load.
+        fellBackToSection = true;
+        lines = flattenLines(sec.heText, sec.enText, sec.ref);
+      } else {
+        const cappedEnd = Math.min(endSeg, len);
+        lines = [];
+        for (let i = startSeg; i <= cappedEnd; i++) {
+          lines.push(...flattenLines(sec.heText[i - 1], enArr[i - 1], `${sec.ref}:${i}`));
+        }
+        if (startSeg > 1) prev = flattenLines(sec.heText[startSeg - 2], enArr[startSeg - 2], `${sec.ref}:${startSeg - 1}`).at(-1) ?? null;
+        if (cappedEnd < len) next = flattenLines(sec.heText[cappedEnd], enArr[cappedEnd], `${sec.ref}:${cappedEnd + 1}`)[0] ?? null;
       }
-      if (startSeg > 1) prev = flattenLines(sec.heText[startSeg - 2], enArr[startSeg - 2], `${sec.ref}:${startSeg - 1}`).at(-1) ?? null;
-      if (cappedEnd < len) next = flattenLines(sec.heText[cappedEnd], enArr[cappedEnd], `${sec.ref}:${cappedEnd + 1}`)[0] ?? null;
     } else {
       lines = [{ ref: sec.ref, he: sec.heText, en: sec.enText }];
     }
@@ -599,7 +608,7 @@ export class SefariaLiveClient {
       displayTitle: trimmed,
       corpus,
       collection: sec.collection,
-      sefariaUrl: sefariaUrlForRef(trimmed),
+      sefariaUrl: sefariaUrlForRef(fellBackToSection ? sec.ref : trimmed),
       prevContext: prevSeg && !isBlank(prevSeg.he) ? prevSeg : null,
       segments,
       nextContext: truncated ? null : nextSeg && !isBlank(nextSeg.he) ? nextSeg : null,

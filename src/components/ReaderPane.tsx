@@ -91,7 +91,6 @@ export function ReaderPane(props: ReaderPaneProps) {
             wholeSpans={wholeSpans}
             empty={!props.hasParallels}
             allFiltered={props.allFiltered}
-            isLive={Boolean(section.isLive)}
             activeKey={activeSpanKey}
             onOpen={onOpen}
           />

@@ -38,8 +38,12 @@ export class HybridTextRepository implements TextRepository {
   }
 
   async getSnippet(snippetId: string): Promise<ExternalSnippet | null> {
-    const staticSnippet = await this.staticRepo.getSnippet(snippetId);
-    if (staticSnippet) return staticSnippet;
+    try {
+      const staticSnippet = await this.staticRepo.getSnippet(snippetId);
+      if (staticSnippet) return staticSnippet;
+    } catch {
+      // Fall through to live Sefaria hydration if the static asset lookup fails.
+    }
     return this.liveClient.getSnippet(snippetId);
   }
 

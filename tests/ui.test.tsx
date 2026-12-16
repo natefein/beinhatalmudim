@@ -750,7 +750,7 @@ describe('Tractate and daf / halakha pickers', () => {
 
     await waitFor(() => expect(path()).toBe('/bavli/shabbat/2a'));
     await screen.findByRole('heading', { name: 'Shabbat 2a' });
-    expect(screen.getByRole('status').textContent).toBe('Live Sefaria text · Sefaria parallels (curated commentaries in Berakhot)');
+    expect(screen.queryByRole('status')).toBeNull();
     const footer = screen.getByRole('contentinfo', { name: 'Sources and licenses' });
     expect(footer.textContent).toContain('Fetched live from the Sefaria API.');
     expect(footer.textContent).toContain('William Davidson Edition - Vocalized Aramaic (CC-BY-NC)');
@@ -1054,7 +1054,7 @@ describe('Live catalog baseline parallels in the reader (D-030)', () => {
     await screen.findByRole('heading', { name: 'Yerushalmi Sukkah 1:1' });
   });
 
-  it('renders whole-section parallel pills and allFiltered notices alongside the live status pill in SectionNotes', () => {
+  it('renders whole-section parallel pills and allFiltered notices without any live status pill in SectionNotes', () => {
     const onOpen = vi.fn();
     const wholeSourceRef = {
       corpus: 'bavli' as const,
@@ -1089,17 +1089,55 @@ describe('Live catalog baseline parallels in the reader (D-030)', () => {
         wholeSpans={[wholeSpan]}
         empty={false}
         allFiltered={true}
-        isLive={true}
         activeKey={null}
         onOpen={onOpen}
       />,
     );
 
-    expect(screen.getByRole('status').textContent).toBe('Live Sefaria text · Sefaria parallels (curated commentaries in Berakhot)');
+    expect(screen.queryByRole('status')).toBeNull();
     const wholeBtn = screen.getByRole('button', { name: /Whole-section parallel/ });
     expect(wholeBtn).toBeTruthy();
     fireEvent.click(wholeBtn);
     expect(onOpen).toHaveBeenCalledWith(wholeSpan, 'direct-talmud');
     expect(screen.getByText(/hidden by your filters/i)).toBeTruthy();
+  });
+
+  it('shows an outbound Sefaria link in the companion pane when a live snippet truly fails to load (e.g. offline)', async () => {
+    const fetchFn = vi.fn(async (url: string) => {
+      if (url.includes('Taanit%202a')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Taanit 2a',
+            heRef: 'תענית ב׳ א',
+            versions: [
+              {
+                language: 'he',
+                versionTitle: 'William Davidson Edition - Vocalized Aramaic',
+                license: 'CC-BY-NC',
+                text: Array.from({ length: 12 }, (_, i) => `שורה ${i + 1}`),
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      return new Response('Offline', { status: 503 });
+    });
+
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+    window.history.replaceState(null, '', '/bavli/taanit/2a?span=11&parallel=p-taanit-2a.11--sifrei-devarim-41.25&cat=midrash');
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+
+    await screen.findByRole('heading', { name: 'Taanit 2a' });
+    await waitFor(() => expect(companion().textContent).toContain('This passage could not be loaded.'));
+    const link = within(companion()).getByRole('link', { name: /View on Sefaria/ });
+    expect(link.getAttribute('href')).toBe('https://www.sefaria.org/Sifrei_Devarim.41.25');
   });
 });

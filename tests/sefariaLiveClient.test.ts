@@ -444,4 +444,32 @@ describe('SefariaLiveClient', () => {
     expect(bavliOther!.prevContext?.index).toBe(1);
     expect(bavliOther!.nextContext?.index).toBe(8);
   });
+
+  it('falls back cleanly to the enclosing section when Sefaria link segment exceeds section length (e.g. Sifrei Devarim 41:25)', async () => {
+    const twentyHe = Array.from({ length: 20 }, (_, i) => `פסקה ${i + 1}`);
+    const twentyEn = Array.from({ length: 20 }, (_, i) => `Paragraph ${i + 1}`);
+    const fetchFn = vi.fn(async () =>
+      jsonResponse({
+        ref: 'Sifrei Devarim 41',
+        indexTitle: 'Sifrei Devarim',
+        versions: [
+          { language: 'he', versionTitle: 'Sefaria Vocalized Edition', license: 'CC0', text: twentyHe },
+          { language: 'en', actualLanguage: 'en', versionTitle: 'Trans. by Marty Jaffee, 2015', license: 'CC-BY-NC', text: twentyEn },
+        ],
+      }),
+    );
+
+    const client = new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() });
+    const snip = await client.getSnippet('Sifrei Devarim 41:25');
+
+    expect(snip).not.toBeNull();
+    expect(snip!.corpus).toBe('midrash');
+    expect(snip!.collection).toBe('Sifrei Devarim');
+    expect(snip!.sefariaUrl).toBe('https://www.sefaria.org/Sifrei_Devarim.41');
+    expect(snip!.truncated).toBe(true);
+    expect(snip!.totalSegments).toBe(20);
+    expect(snip!.segments.map((s) => s.index)).toEqual([1, 2, 3]);
+    expect(snip!.prevContext).toBeNull();
+    expect(snip!.nextContext).toBeNull();
+  });
 });

@@ -72,7 +72,6 @@ export interface Messages {
   translationUnavailable: string;
   railIcon: (hint: string, count: number, lines: string) => string;
   noParallels: (unit: Unit) => string;
-  liveTextStatus: string;
   wholeSectionParallel: string;
   wholeSectionTitle: (label: string, unit: Unit) => string;
   allFiltered: (unit: Unit) => string;
@@ -177,7 +176,6 @@ const en: Messages = {
   translationUnavailable: 'Translation unavailable for this segment',
   railIcon: (hint, count, lines) => `${hint}${count > 1 ? ` (${count} passages)` : ''} for ${lines}`,
   noParallels: (u) => `No mapped parallels on this ${u}`,
-  liveTextStatus: 'Live Sefaria text · Sefaria parallels (curated commentaries in Berakhot)',
   wholeSectionParallel: 'Whole-section parallel',
   wholeSectionTitle: (label, u) => `${label} for the whole ${u}`,
   allFiltered: (u) => `All parallels on this ${u} are hidden by your filters`,
@@ -280,7 +278,6 @@ const he: Messages = {
   translationUnavailable: 'אין תרגום לקטע זה',
   railIcon: (hint, count, lines) => `${hint}${count > 1 ? ` (${count} קטעים)` : ''} ל־${lines}`,
   noParallels: (u) => `אין מקבילות ממופות ${heUnit(u)}`,
-  liveTextStatus: 'טקסט חי מספריא · מקבילות ספריא (פרשנות מובחרת במסכת ברכות)',
   wholeSectionParallel: 'מקבילה לכל הקטע',
   wholeSectionTitle: (label, u) => `${label} ${u === 'amud' ? 'לכל העמוד' : 'לכל ההלכה'}`,
   allFiltered: (u) => `כל המקבילות ${heUnit(u)} מוסתרות על ידי המסננים`,

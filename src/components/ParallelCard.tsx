@@ -176,9 +176,19 @@ export function PassageView({ resolved, mode, onPivot, marks }: { resolved: Reso
   const { t, dir } = useI18n();
   if (!passage)
     return (
-      <p dir={dir} className="px-3 text-sm text-muted">
-        {t.passageUnavailable}
-      </p>
+      <div dir={dir} className="space-y-4 px-3">
+        <p className="text-sm text-muted">{t.passageUnavailable}</p>
+        {entry.sefariaUrl && (
+          <a
+            href={entry.sefariaUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-10 items-center gap-2 rounded-md border border-rule px-4 text-sm font-medium text-ink transition-colors hover:bg-chrome"
+          >
+            {t.viewOnSefaria} <span aria-hidden>↗</span>
+          </a>
+        )}
+      </div>
     );
   return passage.kind === 'talmud' ? (
     <TalmudPassageView passage={passage} entry={entry} mode={mode} onPivot={() => onPivot(entry)} marks={marks} />

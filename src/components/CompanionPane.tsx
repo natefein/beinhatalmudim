@@ -287,6 +287,9 @@ export function CompanionPane(props: CompanionPaneProps) {
         {selected.data === null && !selected.loading && <p dir={dir} className="px-3 text-sm text-muted">{t.parallelUnavailable}</p>}
         {entry && <CuratedNote entry={entry} />}
         {resolved.data && <PassageView resolved={resolved.data} mode={mode} onPivot={onPivot} marks={diffOn && diff && !diff.lowOverlap ? diff.companion : null} />}
+        {!resolved.loading && !resolved.data && resolved.error && entry && (
+          <PassageView resolved={{ entry, passage: null }} mode={mode} onPivot={onPivot} />
+        )}
         {resolved.loading && <p dir={dir} className="px-3 text-sm text-muted">{t.loading}</p>}
       </Frame>
     );

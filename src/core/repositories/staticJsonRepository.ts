@@ -17,8 +17,15 @@ export function fetchLoader(baseUrl = '/data'): DataLoader {
     const res = await fetch(`${baseUrl.replace(/\/$/, '')}/${path}`);
     if (res.status === 404) return null;
     if (!res.ok) throw new Error(`Failed to load ${path}: HTTP ${res.status}`);
-    if ((res.headers.get('content-type') ?? '').includes('text/html')) return null;
-    return res.json();
+    const contentType = (res.headers.get('content-type') ?? '').toLowerCase();
+    if (contentType.includes('text/html')) return null;
+    const text = await res.text();
+    if (text.trimStart().startsWith('<')) return null;
+    try {
+      return JSON.parse(text);
+    } catch {
+      return null;
+    }
   };
 }
 
