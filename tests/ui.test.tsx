@@ -563,11 +563,13 @@ describe('About dialog', () => {
     fireEvent.click(aboutButtons()[0]!);
     const d = (await waitFor(() => dialog()))!;
     expect(d.getAttribute('aria-modal')).toBe('true');
-    for (const h of ['What we have built so far', 'Why we built it this way', 'What is still left to do'])
+    for (const h of ['What is Bein haTalmudim', 'How we find and verify parallels', 'Where we are heading'])
       expect(within(d).getByRole('heading', { name: h })).toBeTruthy();
     expect(d.textContent).toContain('125 Bavli amudim (2,749 lines)');
     expect(d.textContent).toContain('58 Yerushalmi halakhot (655 lines)');
-    expect(d.textContent).toMatch(/Yefeh Einayim/); // the upcoming layer keeps its name
+    expect(d.textContent).toMatch(/Yefeh Einayim/);
+    expect(d.textContent).toMatch(/Tosefta Kifshutah/);
+    expect(d.textContent).toMatch(/all parallels between Talmud Bavli and Talmud Yerushalmi/);
     within(d).getAllByText('בין התלמודים').forEach((el) => {
       expect(el.getAttribute('dir')).toBe('rtl');
       expect(el.getAttribute('lang')).toBe('he');
@@ -721,10 +723,13 @@ describe('Interface language (ע / E)', () => {
     const d = await screen.findByRole('dialog', { name: 'אודות בין התלמודים' });
     expect(d.getAttribute('dir')).toBe('rtl');
     expect(d.getAttribute('lang')).toBe('he');
-    for (const h of ['מה בנינו עד כה', 'למה בנינו זאת כך', 'מה עוד נשאר לעשות']) expect(within(d).getByRole('heading', { name: h })).toBeTruthy();
+    for (const h of ['מהו בין התלמודים', 'איך אנו מאתרים ומאמתים מקבילות', 'לאן אנו שואפים להגיע']) expect(within(d).getByRole('heading', { name: h })).toBeTruthy();
     expect(d.textContent).toContain('125 עמודים בבבלי (2,749 שורות)');
     expect(d.textContent).toContain('58 הלכות בירושלמי (655 שורות)');
     expect(d.textContent).toContain('יפה עיניים');
+    expect(d.textContent).toContain('תוספתא כפשוטה');
+    // Hebrew About prose itself contains zero stray Latin letters
+    expect(d.querySelector('[data-about-body="he"]')!.textContent).not.toMatch(/[A-Za-z]/);
     fireEvent.click(within(d).getByRole('button', { name: 'סגירת חלון האודות' }));
     await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
   });
