@@ -93,5 +93,74 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.5.2.2",
     "reverseId": "p-jerusalem-talmud-eruvin-5.2.2--eruvin-57a.13",
     "snippetId": null
+  },
+  {
+    "id": "p-eruvin-57a.17--jerusalem-talmud-eruvin-5.2.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "57a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Eruvin 57a:17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "5:2",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Eruvin 5:2:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.5.2.1",
+    "reverseId": "p-jerusalem-talmud-eruvin-5.2.1--eruvin-57a.17",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 4:12:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.4.12.1"
+  },
+  {
+    "id": "p-eruvin-57a.17--tosefta-eruvin-lieberman-4.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "57a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Eruvin 57a:17"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Eruvin (Lieberman)",
+      "sectionId": "Tosefta Eruvin (Lieberman) 4",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Tosefta Eruvin (Lieberman) 4:12",
+      "heRef": "תוספתא עירובין (ליברמן) ד׳:י״ב"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin_(Lieberman).4.12",
+    "reverseId": null,
+    "snippetId": "Tosefta Eruvin (Lieberman) 4:12",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 4:12:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.4.12.1"
   }
 ]

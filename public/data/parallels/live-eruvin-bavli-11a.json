@@ -124,6 +124,75 @@
     "snippetId": null
   },
   {
+    "id": "p-eruvin-11a.2--jerusalem-talmud-eruvin-1.1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "11a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Eruvin 11a:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "1:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Eruvin 1:1:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.1.1.1",
+    "reverseId": "p-jerusalem-talmud-eruvin-1.1.1--eruvin-11a.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 1:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.1.2.1"
+  },
+  {
+    "id": "p-eruvin-11a.2--tosefta-eruvin-lieberman-1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "11a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Eruvin 11a:2"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Eruvin (Lieberman)",
+      "sectionId": "Tosefta Eruvin (Lieberman) 1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tosefta Eruvin (Lieberman) 1:2",
+      "heRef": "תוספתא עירובין (ליברמן) א׳:ב׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin_(Lieberman).1.2",
+    "reverseId": null,
+    "snippetId": "Tosefta Eruvin (Lieberman) 1:2",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 1:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.1.2.1"
+  },
+  {
     "id": "p-eruvin-11a.3--eruvin-2a.1_2",
     "sourceRef": {
       "corpus": "bavli",

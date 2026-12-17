@@ -1,5 +1,39 @@
 [
   {
+    "id": "p-jerusalem-talmud-eruvin-9.1.1--eruvin-91a.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "9:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Eruvin 9:1:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "91a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Eruvin 91a:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.91a.2",
+    "reverseId": "p-eruvin-91a.2--jerusalem-talmud-eruvin-9.1.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 7:14:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.7.14.1"
+  },
+  {
     "id": "p-jerusalem-talmud-eruvin-9.1.1--eruvin-89a.4_5",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -30,6 +64,41 @@
     "sefariaUrl": "https://www.sefaria.org/Eruvin.89a.4-5",
     "reverseId": "p-eruvin-89a.4_5--jerusalem-talmud-eruvin-9.1.1",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-eruvin-9.1.1--tosefta-eruvin-lieberman-7.14",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "9:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Eruvin 9:1:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Eruvin (Lieberman)",
+      "sectionId": "Tosefta Eruvin (Lieberman) 7",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Tosefta Eruvin (Lieberman) 7:14",
+      "heRef": "תוספתא עירובין (ליברמן) ז׳:י״ד"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin_(Lieberman).7.14",
+    "reverseId": null,
+    "snippetId": "Tosefta Eruvin (Lieberman) 7:14",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 7:14:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.7.14.1"
   },
   {
     "id": "p-jerusalem-talmud-eruvin-9.1.2--eruvin-89a.1_17",

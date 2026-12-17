@@ -95,6 +95,41 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-eruvin-3.2.3--tosefta-eruvin-lieberman-2.10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "3:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Eruvin 3:2:3"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Eruvin (Lieberman)",
+      "sectionId": "Tosefta Eruvin (Lieberman) 2",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Tosefta Eruvin (Lieberman) 2:10",
+      "heRef": "תוספתא עירובין (ליברמן) ב׳:י׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin_(Lieberman).2.10",
+    "reverseId": null,
+    "snippetId": "Tosefta Eruvin (Lieberman) 2:10",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 2:10:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.2.10.1"
+  },
+  {
     "id": "p-jerusalem-talmud-eruvin-3.2.4--eruvin-31b.1_20",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -124,5 +159,39 @@
     "sefariaUrl": "https://www.sefaria.org/Eruvin.31b.1-20",
     "reverseId": "p-eruvin-31b.1_20--jerusalem-talmud-eruvin-3.2.4",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-eruvin-3.2.5--eruvin-31b.14",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "3:2",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Eruvin 3:2:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "31b",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Eruvin 31b:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.31b.14",
+    "reverseId": "p-eruvin-31b.14--jerusalem-talmud-eruvin-3.2.5",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 2:11:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.2.11.2"
   }
 ]

@@ -1,5 +1,74 @@
 [
   {
+    "id": "p-eruvin-35a.1--jerusalem-talmud-eruvin-3.3.1_2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "35a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Eruvin 35a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "3:3",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Eruvin 3:3:1-2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.3.3.1-2",
+    "reverseId": "p-jerusalem-talmud-eruvin-3.3.1_2--eruvin-35a.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 2:15:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.2.15.2"
+  },
+  {
+    "id": "p-eruvin-35a.1--tosefta-eruvin-lieberman-2.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "35a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Eruvin 35a:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Eruvin (Lieberman)",
+      "sectionId": "Tosefta Eruvin (Lieberman) 2",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Tosefta Eruvin (Lieberman) 2:15",
+      "heRef": "תוספתא עירובין (ליברמן) ב׳:ט״ו"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin_(Lieberman).2.15",
+    "reverseId": null,
+    "snippetId": "Tosefta Eruvin (Lieberman) 2:15",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 2:15:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.2.15.2"
+  },
+  {
     "id": "p-eruvin-35a.1_20--jerusalem-talmud-eruvin-3.3.6",
     "sourceRef": {
       "corpus": "bavli",
