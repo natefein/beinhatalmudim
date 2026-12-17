@@ -22,7 +22,7 @@ import { hebrewNumeral } from '../src/core/hebrewNumerals';
 import type { ParallelEntry, RefRange, Talmud } from '../src/core/types';
 import { cleanHebrewText, plainText } from '../src/lib/sanitizeSefariaText';
 import type { CachedV3Text, TkLinkRecord, TkShape } from './fetch-tosefta-kifshutah';
-import { contentPhraseOverlap, contentSequence, contentWords } from './lib/hebrewScoring';
+import { contentSequence, contentWords } from './lib/hebrewScoring';
 import { detectParallelMarkers, extractProseYerushalmiRefs } from './lib/tkProseRefs';
 import { type TalmudCorpus, parallelId, sefariaUrl, talmudCanonical } from './refs';
 import type { BuildNotes } from './strategies/strategy.interface';
@@ -278,7 +278,28 @@ function matchingSnippets(aText: string, bText: string, windowWords = 7): { a: s
   };
 }
 
-function scorePair(aText: string, bText: string): OverlapMetrics {
+const cwCache = new Map<string, Set<string>>();
+const seqCache = new Map<string, string[]>();
+
+function cachedContentWords(s: string): Set<string> {
+  let v = cwCache.get(s);
+  if (!v) {
+    v = contentWords(s);
+    cwCache.set(s, v);
+  }
+  return v;
+}
+
+function cachedContentSequence(s: string): string[] {
+  let v = seqCache.get(s);
+  if (!v) {
+    v = contentSequence(s);
+    seqCache.set(s, v);
+  }
+  return v;
+}
+
+function scorePair(aText: string, bText: string, includeAuditFields = true): OverlapMetrics {
   const cleanA = aText.trim();
   const cleanB = bText.trim();
   if (!cleanA || !cleanB) {
@@ -295,26 +316,36 @@ function scorePair(aText: string, bText: string): OverlapMetrics {
     };
   }
 
-  const cwA = contentWords(cleanA);
-  const cwB = contentWords(cleanB);
+  const cwA = cachedContentWords(cleanA);
+  const cwB = cachedContentWords(cleanB);
   let shared = 0;
   for (const w of cwA) if (cwB.has(w)) shared++;
   const union = cwA.size + cwB.size - shared;
   const jaccard = union > 0 ? shared / union : 0;
 
-  const seqA = contentSequence(cleanA);
-  const seqB = contentSequence(cleanB);
-  const { common: lcsCommon, pairs } = lcsMatch(seqA, seqB);
-  const pw = phraseWords(pairs, seqA.map(() => true), seqB.map(() => true));
-  const phraseOv = contentPhraseOverlap(seqA, seqB);
-  const rawDiffOverlap = diffHebrewLines([cleanA], [cleanB]).overlap;
+  const seqA = cachedContentSequence(cleanA);
+  const seqB = cachedContentSequence(cleanB);
+  // Fast zero-overlap check before O(n*m) LCS DP: if seqA and seqB share zero tokens, LCS is strictly 0.
+  const bSeqSet = new Set(seqB);
+  const anySeqOverlap = seqA.some((w) => bSeqSet.has(w));
+  let lcsCommon = 0;
+  let pw = 0;
+  let phraseOv = 0;
+  if (anySeqOverlap) {
+    const { common, pairs } = lcsMatch(seqA, seqB);
+    lcsCommon = common;
+    pw = phraseWords(pairs, seqA.map(() => true), seqB.map(() => true));
+    const shorter = Math.min(seqA.length, seqB.length);
+    phraseOv = shorter === 0 ? 0 : (shorter < 3 ? common : pw) / shorter;
+  }
+  const rawDiffOverlap = includeAuditFields ? diffHebrewLines([cleanA], [cleanB]).overlap : 0;
 
   const compositeScore = Math.min(
     100,
     Math.round(phraseOv * 50 + Math.min(pw, 12) * 3.5 + Math.min(shared, 10) * 1.5),
   );
 
-  const snips = matchingSnippets(cleanA, cleanB, 7);
+  const snips = includeAuditFields ? matchingSnippets(cleanA, cleanB, 7) : { a: '', b: '' };
   return {
     sharedContentTokens: shared,
     jaccard: Number(jaccard.toFixed(3)),
@@ -328,10 +359,16 @@ function scorePair(aText: string, bText: string): OverlapMetrics {
   };
 }
 
+function isAcceptedTosefta(m: OverlapMetrics): boolean {
+  return m.compositeScore >= TK_TOSEFTA_MIN_SCORE && m.phraseWords >= 2 && m.sharedContentTokens >= 2;
+}
+
 function isHighMatch(m: OverlapMetrics): boolean {
   return (
-    m.compositeScore >= TK_TWO_HOP_MIN_SCORE ||
-    (m.phraseWords >= TK_TWO_HOP_ALT_PHRASE_WORDS && m.phraseOverlap >= TK_TWO_HOP_ALT_PHRASE_OVERLAP)
+    m.phraseWords >= 2 &&
+    m.sharedContentTokens >= 2 &&
+    (m.compositeScore >= TK_TWO_HOP_MIN_SCORE ||
+      (m.phraseWords >= TK_TWO_HOP_ALT_PHRASE_WORDS && m.phraseOverlap >= TK_TWO_HOP_ALT_PHRASE_OVERLAP))
   );
 }
 
@@ -541,8 +578,9 @@ function makeToseftaHeRef(heChapterRef: string | undefined, heBook: string, ch: 
  */
 export function mineToseftaKifshutah(
   tractate: TractateId,
-  opts: { rawDir: string; baselineEntries: readonly ParallelEntry[] },
+  opts: { rawDir: string; baselineEntries: readonly ParallelEntry[]; includeAuditFields?: boolean },
 ): TkMineResult | null {
+  const includeAuditFields = opts.includeAuditFields ?? true;
   const meta = TRACTATE_META[tractate];
   const titles = TK_BOOK_TITLE[tractate];
   const dir = join(opts.rawDir, 'tk-cache', tractate);
@@ -688,7 +726,7 @@ export function mineToseftaKifshutah(
           startSeg = rawStart;
           endSeg = Math.min(segs.length, Math.max(startSeg, rawEnd ?? startSeg));
           const exactText = segs.slice(startSeg - 1, endSeg).join(' ');
-          const exactMetrics = scorePair(exactText, toseftaHe);
+          const exactMetrics = scorePair(exactText, toseftaHe, includeAuditFields);
           preSnapScore = exactMetrics.compositeScore;
           metrics = exactMetrics;
 
@@ -699,7 +737,7 @@ export function mineToseftaKifshutah(
 
           let bestAdj: { idx: number; delta: number; m: OverlapMetrics } | null = null;
           for (const opt of adjOptions) {
-            const m = scorePair(segs[opt.idx - 1]!, toseftaHe);
+            const m = scorePair(segs[opt.idx - 1]!, toseftaHe, includeAuditFields);
             if (!bestAdj || m.compositeScore > bestAdj.m.compositeScore) {
               bestAdj = { idx: opt.idx, delta: opt.delta, m };
             }
@@ -714,9 +752,9 @@ export function mineToseftaKifshutah(
         } else {
           refGranularity = 'section';
           let bestIdx = 1;
-          let bestM = scorePair(segs[0]!, toseftaHe);
+          let bestM = scorePair(segs[0]!, toseftaHe, includeAuditFields);
           for (let i = 1; i < segs.length; i++) {
-            const m = scorePair(segs[i]!, toseftaHe);
+            const m = scorePair(segs[i]!, toseftaHe, includeAuditFields);
             if (m.compositeScore > bestM.compositeScore || (m.compositeScore === bestM.compositeScore && m.phraseWords > bestM.phraseWords)) {
               bestM = m;
               bestIdx = i + 1;
@@ -767,7 +805,7 @@ export function mineToseftaKifshutah(
             existing.isLink = isLink;
             existing.dhOrder = dhOrder;
             existing.rec.bucket = classifyBucket(metrics);
-            existing.rec.accepted = !existing.rec.alreadyInBaseline && metrics.compositeScore >= TK_TOSEFTA_MIN_SCORE;
+            existing.rec.accepted = !existing.rec.alreadyInBaseline && isAcceptedTosefta(metrics);
           }
           return;
         }
@@ -799,7 +837,7 @@ export function mineToseftaKifshutah(
           baselineMatch: base.match,
           baselineRefs: base.refs,
           metrics,
-          accepted: !alreadyInBaseline && metrics.compositeScore >= TK_TOSEFTA_MIN_SCORE,
+          accepted: !alreadyInBaseline && isAcceptedTosefta(metrics),
           bucket: classifyBucket(metrics),
         };
         candidateMap.set(key, { rec, isSnapped, isLink, dhOrder });
@@ -851,7 +889,7 @@ export function mineToseftaKifshutah(
               continue;
             }
             const base = checkBaselineTwoHop(baseline, b.sectionId, b.startSeg, b.endSeg, y.sectionId, y.startSeg, y.endSeg);
-            const m = scorePair(b.text, y.text);
+            const m = scorePair(b.text, y.text, includeAuditFields);
             const accepted = !base.matched && isHighMatch(m);
             twoHopMap.set(pairKey, {
               key: pairKey,
@@ -970,7 +1008,11 @@ export function buildToseftaKifshutahEntries(
     notes: BuildNotes;
   },
 ): ParallelEntry[] {
-  const mined = mineToseftaKifshutah(tractate, { rawDir: opts.rawDir, baselineEntries: opts.baselineEntries });
+  const mined = mineToseftaKifshutah(tractate, {
+    rawDir: opts.rawDir,
+    baselineEntries: opts.baselineEntries,
+    includeAuditFields: false,
+  });
   if (!mined) return [];
 
   const titles = TK_BOOK_TITLE[tractate];

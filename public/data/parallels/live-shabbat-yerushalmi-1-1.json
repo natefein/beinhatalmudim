@@ -250,6 +250,40 @@
     "snippetId": "Tosefta Shabbat (Lieberman) 9:11"
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-1.1.3--shabbat-80a.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "80a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 80a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.80a.3",
+    "reverseId": "p-shabbat-80a.3--jerusalem-talmud-shabbat-1.1.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 9:10:5",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.9.10.5"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-1.1.3--shabbat-80b.1_9",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -279,6 +313,41 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.80b.1-9",
     "reverseId": "p-shabbat-80b.1_9--jerusalem-talmud-shabbat-1.1.3",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-1.1.3--tosefta-shabbat-lieberman-9.10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:3"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 9",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 9:10",
+      "heRef": "תוספתא שבת (ליברמן) ט׳:י׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).9.10",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 9:10",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 9:10:4",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.9.10.4"
   },
   {
     "id": "p-jerusalem-talmud-shabbat-1.1.5--tosefta-negaim-7.10",
@@ -1217,6 +1286,75 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-1.1.20--shabbat-101a.4",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:20"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "101a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 101a:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.101a.4",
+    "reverseId": "p-shabbat-101a.4--jerusalem-talmud-shabbat-1.1.20",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 10:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.10.7.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-1.1.20--tosefta-shabbat-lieberman-10.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:20"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 10",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 10:7",
+      "heRef": "תוספתא שבת (ליברמן) י׳:ז׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).10.7",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 10:7",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 10:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.10.7.1"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-1.1.20_21--bamidbar-rabbah-12.17",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -1309,6 +1447,41 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.3b.1-13",
     "reverseId": "p-shabbat-3b.1_13--jerusalem-talmud-shabbat-1.1.21",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-1.1.21--tosefta-shabbat-lieberman-10.19",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 21,
+      "endSegment": 21,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:21"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 10",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 10:19",
+      "heRef": "תוספתא שבת (ליברמן) י׳:י״ט"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).10.19",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 10:19",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 10:19:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.10.19.1"
   },
   {
     "id": "p-jerusalem-talmud-shabbat-1.1.23--shabbat-6a.9",
@@ -1465,6 +1638,41 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.91b.8",
     "reverseId": "p-shabbat-91b.8--jerusalem-talmud-shabbat-1.1.24",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-1.1.24--tosefta-shabbat-lieberman-10.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 24,
+      "endSegment": 24,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:24"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 10",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 10:1",
+      "heRef": "תוספתא שבת (ליברמן) י׳:א׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).10.1",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 10:1",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 10:1:5",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.10.1.5"
   },
   {
     "id": "p-jerusalem-talmud-shabbat-1.1.25--shabbat-7a.1_9",

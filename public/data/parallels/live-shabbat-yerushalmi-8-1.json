@@ -32,6 +32,41 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-8.1.1--tosefta-shabbat-lieberman-8.10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "8:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shabbat 8:1:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 8",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 8:10",
+      "heRef": "תוספתא שבת (ליברמן) ח׳:י׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).8.10",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 8:10",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 8:10:9",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.8.10.9"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-8.1.2--pesachim-108b.1_8",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -716,6 +751,40 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.77b.12",
     "reverseId": "p-shabbat-77b.12--jerusalem-talmud-shabbat-8.1.13",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-8.1.13--shabbat-78a.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "8:1",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Jerusalem Talmud Shabbat 8:1:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "78a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 78a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.78a.1",
+    "reverseId": "p-shabbat-78a.1--jerusalem-talmud-shabbat-8.1.13",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 8:9:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.8.9.1"
   },
   {
     "id": "p-jerusalem-talmud-shabbat-8.1.13--tosefta-shabbat-lieberman-8.9",

@@ -471,5 +471,74 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.78b.4",
     "reverseId": "p-shabbat-78b.4--jerusalem-talmud-shabbat-8.2.6",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-8.2.6--shabbat-78b.5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "8:2",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Shabbat 8:2:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "78b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 78b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.78b.5",
+    "reverseId": "p-shabbat-78b.5--jerusalem-talmud-shabbat-8.2.6",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 8:12:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.8.12.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-8.2.6--tosefta-shabbat-lieberman-8.12",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "8:2",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Shabbat 8:2:6"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 8",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 8:12",
+      "heRef": "תוספתא שבת (ליברמן) ח׳:י״ב"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).8.12",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 8:12",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 8:12:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.8.12.1"
   }
 ]

@@ -257,6 +257,40 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-shabbat-128a.11--jerusalem-talmud-shabbat-18.2.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "128a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 128a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "18:2",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shabbat 18:2:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.18.2.1",
+    "reverseId": "p-jerusalem-talmud-shabbat-18.2.1--shabbat-128a.11",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 14:10:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.14.10.1"
+  },
+  {
     "id": "p-shabbat-128a.11--tosefta-shabbat-lieberman-14.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -351,5 +385,40 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.15.12",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 15:12"
+  },
+  {
+    "id": "p-shabbat-128a.13--tosefta-shabbat-lieberman-14.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "128a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 128a:13"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 14",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 14:11",
+      "heRef": "תוספתא שבת (ליברמן) י״ד:י״א"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).14.11",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 14:11",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 14:11:4",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.14.11.4"
   }
 ]

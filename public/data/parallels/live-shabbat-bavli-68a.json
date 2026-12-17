@@ -251,6 +251,40 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-shabbat-68a.8--jerusalem-talmud-shabbat-7.1.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "68a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 68a:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "7:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 7:1:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.1.3",
+    "reverseId": "p-jerusalem-talmud-shabbat-7.1.3--shabbat-68a.8",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 8:5:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.8.5.1"
+  },
+  {
     "id": "p-shabbat-68a.8--tosefta-shabbat-lieberman-8.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -313,5 +347,40 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.9.4",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 9:4"
+  },
+  {
+    "id": "p-shabbat-68a.9--tosefta-shabbat-lieberman-8.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "68a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 68a:9"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 8",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 8:6",
+      "heRef": "תוספתא שבת (ליברמן) ח׳:ו׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).8.6",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 8:6",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 8:6:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.8.6.1"
   }
 ]

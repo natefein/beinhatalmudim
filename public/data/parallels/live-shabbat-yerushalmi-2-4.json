@@ -1,5 +1,39 @@
 [
   {
+    "id": "p-jerusalem-talmud-shabbat-2.4.1--shabbat-29b.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "2:4",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shabbat 2:4:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "29b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 29b:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.29b.6",
+    "reverseId": "p-shabbat-29b.6--jerusalem-talmud-shabbat-2.4.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 2:5:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.2.5.1"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-2.4.1--shabbat-29b.3",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -30,6 +64,41 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.29b.3",
     "reverseId": "p-shabbat-29b.3--jerusalem-talmud-shabbat-2.4.1",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-2.4.1--tosefta-shabbat-lieberman-2.5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "2:4",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shabbat 2:4:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 2",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 2:5",
+      "heRef": "תוספתא שבת (ליברמן) ב׳:ה׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).2.5",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 2:5",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 2:5:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.2.5.1"
   },
   {
     "id": "p-jerusalem-talmud-shabbat-2.4.2--sifrei-zuta-midrashah-shel-lod-place-of-compilation-of-sifrei-zuta-and-its-final-redactor-35",
