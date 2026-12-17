@@ -87,8 +87,13 @@ export function extractProseYerushalmiRefs(
       continue;
     }
 
-    // Strip optional self-tractate name (incl. Yoma's "כיפורים"/"כפורים" alias) or "כאן" / "שלנו"
-    const selfAliases = tractate === 'yoma' ? [selfHe, 'כיפורים', 'כפורים'] : [selfHe];
+    // Strip optional self-tractate name (incl. Yoma's "כיפורים"/"כפורים" and Ta'anit's "תעניות" aliases) or "כאן" / "שלנו"
+    const selfAliases =
+      tractate === 'yoma'
+        ? [selfHe, 'כיפורים', 'כפורים']
+        : tractate === 'taanit'
+          ? [selfHe, 'תעניות']
+          : [selfHe];
     const selfPattern = selfAliases.map((a) => `ב?${a}`).join('|');
     const cleaned = win
       .replace(new RegExp(`^\\s*(?:מסכת\\s+)?(?:${selfPattern}|כאן|שלנו|דידן|הכא)\\s*`), ' ')

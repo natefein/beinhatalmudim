@@ -252,7 +252,7 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
       expect(tr.sources.mesoratHashas.active).toBe(true);
     }
 
-    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(6);
+    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(7);
     expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(1);
     expect(fromRepo!.totals.bySource.yefehEinayim.entries).toBeGreaterThan(100);
   });

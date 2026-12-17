@@ -207,11 +207,11 @@
     {
       "id": "taanit",
       "mode": "live",
-      "totalParallels": 884,
+      "totalParallels": 926,
       "categories": {
         "sharedMishnah": 95,
-        "directTalmud": 402,
-        "tosefta": 131,
+        "directTalmud": 408,
+        "tosefta": 167,
         "midrash": 256
       },
       "sources": {
@@ -224,8 +224,8 @@
           "count": 69
         },
         "toseftaKifshutah": {
-          "active": false,
-          "count": 0
+          "active": true,
+          "count": 42
         },
         "yefehEinayim": {
           "active": false,
@@ -236,11 +236,11 @@
   ],
   "totals": {
     "tractatesLive": 8,
-    "totalParallels": 14016,
+    "totalParallels": 14058,
     "byCategory": {
       "sharedMishnah": 1402,
-      "directTalmud": 6950,
-      "tosefta": 3333,
+      "directTalmud": 6956,
+      "tosefta": 3369,
       "midrash": 2331
     },
     "bySource": {
@@ -253,8 +253,8 @@
         "entries": 2007
       },
       "toseftaKifshutah": {
-        "tractates": 6,
-        "entries": 628
+        "tractates": 7,
+        "entries": 670
       },
       "yefehEinayim": {
         "tractates": 1,
