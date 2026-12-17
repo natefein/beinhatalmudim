@@ -1,5 +1,6 @@
-// URL is the single source of truth for navigation (D-009, D-028, D-031):
+// URL is the single source of truth for navigation (D-009, D-028, D-031, D-033):
 //   Home:      /
+//   Updates:   /updates
 //   Canonical: /bavli/<tractate>/<sectionId>   e.g. /bavli/berakhot/2a, /yerushalmi/shabbat/1:1
 //   Legacy:    /bavli/2a, /yerushalmi/1:1      (resolved to berakhot and normalized via replaceState)
 //   Query:     ?span=1-5&parallel=<id>&cat=tosefta&highlight=3-4&compare=<sefariaRef>
@@ -51,6 +52,20 @@ const formatRange = (r: LineRange) => (r[0] === r[1] ? String(r[0]) : `${r[0]}-$
 const isLegacyBerakhotPath = (pathname: string): boolean => /^\/(bavli|yerushalmi)\/[^/]+\/?$/.test(pathname);
 
 export const isHomePath = (pathname: string): boolean => pathname === '/' || pathname === '';
+
+export const isUpdatesPath = (pathname: string): boolean => /^\/updates\/?$/.test(pathname);
+
+export type AppRoute =
+  | { view: 'home' }
+  | { view: 'updates' }
+  | { view: 'reader'; loc: ReaderLocation };
+
+export function parseRoute(pathname: string, search: string): AppRoute | null {
+  if (isHomePath(pathname)) return { view: 'home' };
+  if (isUpdatesPath(pathname)) return { view: 'updates' };
+  const loc = parseLocation(pathname, search);
+  return loc ? { view: 'reader', loc } : null;
+}
 
 export function parseLocation(pathname: string, search: string): ReaderLocation | null {
   let talmud: Talmud;
@@ -107,18 +122,22 @@ export interface NavigateOptions {
   companion?: boolean;
 }
 
-/** Reads the location from the URL and keeps it in sync with back/forward navigation. */
+/** Reads the current route from the URL and keeps it in sync with back/forward navigation. */
 export function useReaderLocation() {
-  const read = () => parseLocation(window.location.pathname, window.location.search);
-  const [loc, setLoc] = useState<ReaderLocation | null>(read);
+  const read = (): AppRoute => parseRoute(window.location.pathname, window.location.search) ?? { view: 'home' };
+  const [route, setRoute] = useState<AppRoute>(read);
 
   useEffect(() => {
-    // Normalize legacy 2-segment Berakhot URLs (/bavli/2a -> /bavli/berakhot/2a) and malformed
-    // non-root paths (/unknown/foo -> /) without pushing extra history entries (D-028, D-031).
+    // Normalize legacy 2-segment Berakhot URLs (/bavli/2a -> /bavli/berakhot/2a), trailing slash on /updates/,
+    // and malformed non-root paths (/unknown/foo -> /) without pushing extra history entries (D-028, D-031, D-033).
     const normalizeUrl = () => {
       const path = window.location.pathname;
       if (isHomePath(path)) return;
-      const parsed = read();
+      if (isUpdatesPath(path)) {
+        if (path !== '/updates') window.history.replaceState(window.history.state, '', '/updates');
+        return;
+      }
+      const parsed = parseLocation(path, window.location.search);
       if (parsed) {
         if (isLegacyBerakhotPath(path)) {
           window.history.replaceState(window.history.state, '', formatLocation(parsed));
@@ -130,7 +149,7 @@ export function useReaderLocation() {
     normalizeUrl();
     const onPop = () => {
       normalizeUrl();
-      setLoc(read());
+      setRoute(read());
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
@@ -141,16 +160,31 @@ export function useReaderLocation() {
     const state = { companion: Boolean(opts.companion) };
     if (opts.replace) window.history.replaceState(state, '', url);
     else window.history.pushState(state, '', url);
-    setLoc(next);
+    setRoute({ view: 'reader', loc: next });
   }, []);
 
   const navigateHome = useCallback((opts: { replace?: boolean } = {}) => {
     if (opts.replace) window.history.replaceState(null, '', '/');
     else window.history.pushState(null, '', '/');
-    setLoc(null);
+    setRoute({ view: 'home' });
   }, []);
 
-  return { loc, isHome: loc === null, navigate, navigateHome };
+  const navigateUpdates = useCallback((opts: { replace?: boolean } = {}) => {
+    if (opts.replace) window.history.replaceState(null, '', '/updates');
+    else window.history.pushState(null, '', '/updates');
+    setRoute({ view: 'updates' });
+  }, []);
+
+  const loc = route.view === 'reader' ? route.loc : null;
+  return {
+    route,
+    loc,
+    isHome: route.view === 'home',
+    isUpdates: route.view === 'updates',
+    navigate,
+    navigateHome,
+    navigateUpdates,
+  };
 }
 
 /** True when the current history entry was pushed by opening the companion window. */

@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 
 import { CATEGORY_META } from './app/categories';
-import { useManifest, useMarginSpans, useSection, useTractateSections } from './app/DataProvider';
+import { useCoverage, useManifest, useMarginSpans, useSection, useTractateSections } from './app/DataProvider';
 import { MESSAGES, type UiLang, UiLangContext, talmudRefLabel } from './app/i18n';
 import { useParallelDiff } from './app/parallelDiff';
 import { type DisplayMode, useDisplayMode, useHiddenCategories, useUiLang } from './app/preferences';
@@ -18,6 +18,7 @@ import { HomeScreen } from './components/HomeScreen';
 import { useResolved } from './components/ParallelCard';
 import { ReaderPane } from './components/ReaderPane';
 import { TopBar } from './components/TopBar';
+import { UpdatesPage } from './components/UpdatesPage';
 import type { MarginSpan } from './core/parallelService';
 import type { DataManifest, ParallelCategory, ParallelEntry, Talmud } from './core/types';
 
@@ -31,19 +32,20 @@ const cleared = (loc: ReaderLocation): ReaderLocation => ({
 });
 
 export function App() {
-  const { loc, navigate, navigateHome } = useReaderLocation();
+  const { route, navigate, navigateHome, navigateUpdates } = useReaderLocation();
   const [uiLang, setUiLang] = useUiLang();
   const [aboutOpen, setAboutOpen] = useState(false);
   const openAbout = useCallback(() => setAboutOpen(true), []);
   const closeAbout = useCallback(() => setAboutOpen(false), []);
-  // Keep `/` at zero network requests: only load manifest when in the reader or opening About (D-031).
-  const manifest = useManifest(Boolean(loc) || aboutOpen);
+  // Keep `/` at zero network requests: load manifest only in reader/About, and coverage.json only on `/updates` (D-031, D-033).
+  const manifest = useManifest(route.view === 'reader' || aboutOpen);
+  const coverage = useCoverage(route.view === 'updates');
 
   useEffect(() => {
     document.documentElement.lang = uiLang;
   }, [uiLang]);
 
-  const openFromHome = useCallback(
+  const openSection = useCallback(
     (talmud: Talmud, tractate: TractateId, sectionId: string) =>
       navigate({ talmud, tractate, sectionId, span: null, parallel: null, cat: null, highlight: null, compare: null }),
     [navigate],
@@ -51,20 +53,35 @@ export function App() {
 
   return (
     <UiLangContext.Provider value={uiLang}>
-      {loc ? (
+      {route.view === 'reader' ? (
         <Reader
-          loc={loc}
+          loc={route.loc}
           manifest={manifest.data}
           uiLang={uiLang}
           setUiLang={setUiLang}
           onOpenAbout={openAbout}
+          onOpenUpdates={() => navigateUpdates()}
           onGoHome={() => navigateHome()}
           navigate={navigate}
         />
+      ) : route.view === 'updates' ? (
+        <UpdatesPage
+          coverage={coverage.data}
+          loading={coverage.loading}
+          onGoHome={() => navigateHome()}
+          onOpenTractate={openSection}
+          onOpenAbout={openAbout}
+          onSetUiLang={setUiLang}
+        />
       ) : (
-        <HomeScreen onOpenSection={openFromHome} onOpenAbout={openAbout} onSetUiLang={setUiLang} />
+        <HomeScreen
+          onOpenSection={openSection}
+          onOpenAbout={openAbout}
+          onOpenUpdates={() => navigateUpdates()}
+          onSetUiLang={setUiLang}
+        />
       )}
-      <AboutDialog open={aboutOpen} onClose={closeAbout} manifest={manifest.data} />
+      <AboutDialog open={aboutOpen} onClose={closeAbout} manifest={manifest.data} onOpenUpdates={() => navigateUpdates()} />
     </UiLangContext.Provider>
   );
 }
@@ -75,6 +92,7 @@ function Reader({
   uiLang,
   setUiLang,
   onOpenAbout,
+  onOpenUpdates,
   onGoHome,
   navigate,
 }: {
@@ -83,6 +101,7 @@ function Reader({
   uiLang: UiLang;
   setUiLang: (l: UiLang) => void;
   onOpenAbout: () => void;
+  onOpenUpdates: () => void;
   onGoHome: () => void;
   navigate: ReturnType<typeof useReaderLocation>['navigate'];
 }) {
@@ -297,7 +316,7 @@ function Reader({
               compact={!desktop}
               onOpen={openSpan}
               onNavigateSection={(id) => navigateSection(id)}
-              footer={<AttributionFooter manifest={manifest} section={section.data} onOpenAbout={onOpenAbout} />}
+              footer={<AttributionFooter manifest={manifest} section={section.data} onOpenAbout={onOpenAbout} onOpenUpdates={onOpenUpdates} />}
               heMarks={diff && !diff.lowOverlap ? diff.primary : null}
             />
           )}

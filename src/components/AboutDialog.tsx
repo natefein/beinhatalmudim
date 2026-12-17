@@ -12,6 +12,7 @@ interface AboutDialogProps {
   open: boolean;
   onClose: () => void;
   manifest: DataManifest | undefined;
+  onOpenUpdates?: () => void;
 }
 
 
@@ -28,7 +29,7 @@ function Section({ title, children, hebrew }: { title: string; children: ReactNo
   );
 }
 
-export function AboutDialog({ open, onClose, manifest }: AboutDialogProps) {
+export function AboutDialog({ open, onClose, manifest, onOpenUpdates }: AboutDialogProps) {
   const { t, lang, dir } = useI18n();
   const panelRef = useRef<HTMLDivElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -117,6 +118,24 @@ export function AboutDialog({ open, onClose, manifest }: AboutDialogProps) {
 
         <div className="min-h-0 overflow-y-auto overscroll-contain px-5 pb-6">
           {lang === 'he' ? <AboutHe t={t} counts={counts} /> : <AboutEn t={t} counts={counts} />}
+          {onOpenUpdates && (
+            <p className="mt-4 text-sm">
+              <a
+                href="/updates"
+                onClick={(e) => {
+                  if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    onClose();
+                    onOpenUpdates();
+                  }
+                }}
+                className="inline-flex items-center gap-1.5 font-medium text-ink underline decoration-rule underline-offset-4 transition-colors hover:decoration-ink-soft"
+              >
+                <span>{t.aboutUpdatesLink}</span>
+                <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
+              </a>
+            </p>
+          )}
           <Contact t={t} hebrew={lang === 'he'} />
         </div>
       </div>

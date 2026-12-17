@@ -4,6 +4,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { MESSAGES, citationLabel, corpusKickerFor, hebrewSectionTitle, sectionPickerLabel, talmudRefLabel } from '../src/app/i18n';
+import { SHAS_CATALOG, TOTAL_SHAS_TRACTATES } from '../src/app/shasCatalog';
 import { ACTIVE_TRACTATE, TRACTATES, isAvailableTractate, isCuratedTractate } from '../src/app/tractates';
 import { hebrewNumeral } from '../src/core/hebrewNumerals';
 import type { ParallelEntry } from '../src/core/types';
@@ -27,6 +28,17 @@ const SAMPLES: Record<string, unknown[][]> = {
   comingSoon: [['X']],
   notInTractate: [['X']],
   goToSection: [['X']],
+  updatesStatOfShas: [[48]],
+  updatesOfLive: [[5, 8]],
+  updatesEntriesCount: [['603']],
+  updatesSectionShasNote: [[48]],
+  updatesSourceMishnahDesc: [['1,402', 8]],
+  updatesSourceDirectDesc: [['6,948', 8]],
+  updatesSourceToseftaDesc: [['3,310', 8]],
+  updatesSourceMidrashDesc: [['2,331', 8]],
+  updatesSourceMesoratDesc: [['2,007', 8]],
+  updatesSourceTkDesc: [['603', 5, 8]],
+  updatesSourceYeDesc: [['150', 1, 8]],
 };
 
 /** Every leaf string of a message bundle, calling functions with their sample arguments. */
@@ -126,5 +138,17 @@ describe('Tractate picker (D-024, D-028)', () => {
     expect(MESSAGES.en.tractate).toBe('Tractate');
     expect(MESSAGES.he.tractate).toBe('מסכת');
     expect(MESSAGES.he.sectionPicker).toEqual({ bavli: 'מעבר לדף ולעמוד', yerushalmi: 'מעבר לפרק ולהלכה' });
+  });
+
+  it('lists all 48 Shas tractates across 6 Sedarim with pure Hebrew names and every live catalog tractate mapped (D-033)', () => {
+    expect(SHAS_CATALOG).toHaveLength(6);
+    expect(TOTAL_SHAS_TRACTATES).toBe(48);
+    const all = SHAS_CATALOG.flatMap((s) => s.tractates);
+    for (const s of SHAS_CATALOG) {
+      expect(s.he).not.toMatch(/[A-Za-z]/);
+      for (const tr of s.tractates) expect(tr.he).not.toMatch(/[A-Za-z]/);
+    }
+    const mapped = all.map((tr) => tr.catalogId).filter(Boolean);
+    expect(new Set(mapped)).toEqual(new Set(TRACTATES));
   });
 });

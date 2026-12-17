@@ -26,3 +26,6 @@ export const snippetFile = (snippetId: string): string =>
     .replace(/[^A-Za-z0-9._-]+/g, '')}.json`;
 
 export const MANIFEST_FILE = 'manifest.json';
+
+/** Build-time coverage summary across all catalog tractates (D-033). */
+export const COVERAGE_FILE = 'coverage.json';

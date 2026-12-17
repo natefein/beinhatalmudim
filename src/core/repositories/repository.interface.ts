@@ -3,7 +3,7 @@
 // Parallel indexes always come from precomputed files (D-005).
 
 import type { TractateId } from '../../app/tractates';
-import type { DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
+import type { CoverageReport, DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
 
 export interface SnippetOptions {
   /** Hebrew text of the source span, used only to locate the matching segment when a live Sefaria link points past a re-segmented section's end. */
@@ -21,4 +21,6 @@ export interface TextRepository {
   getSnippet(snippetId: string, opts?: SnippetOptions): Promise<ExternalSnippet | null>;
   /** Ordered section summaries for a tractate's location picker (D-028). */
   getSectionsForTractate?(talmud: Talmud, tractate: TractateId): Promise<SectionSummary[]>;
+  /** Build-time coverage report for the /updates progress page (D-033). */
+  getCoverage?(): Promise<CoverageReport | null>;
 }

@@ -2,7 +2,7 @@
 // Crisp flat editorial layout matching the exact surface, typography, hairline rules, and control
 // geometry of TopBar.tsx and ReaderPane.tsx. Zero Reader TopBar chrome and zero network requests on `/`.
 
-import { useState } from 'react';
+import { type MouseEvent, useState } from 'react';
 
 import { type UiLang, sectionPickerLabel, useI18n } from '../app/i18n';
 import { ACTIVE_TRACTATE, TRACTATES, type TractateId, firstSectionId, getTractateSectionIds } from '../app/tractates';
@@ -11,6 +11,7 @@ import type { Talmud } from '../core/types';
 interface HomeScreenProps {
   onOpenSection: (talmud: Talmud, tractate: TractateId, sectionId: string) => void;
   onOpenAbout: () => void;
+  onOpenUpdates: () => void;
   onSetUiLang: (lang: UiLang) => void;
 }
 
@@ -39,7 +40,7 @@ function SelectChevron() {
   );
 }
 
-export function HomeScreen({ onOpenSection, onOpenAbout, onSetUiLang }: HomeScreenProps) {
+export function HomeScreen({ onOpenSection, onOpenAbout, onOpenUpdates, onSetUiLang }: HomeScreenProps) {
   const [talmud, setTalmud] = useState<Talmud>('bavli');
   const [tractate, setTractate] = useState<TractateId>(ACTIVE_TRACTATE);
   const [sectionId, setSectionId] = useState<string>(() => firstSectionId('bavli', ACTIVE_TRACTATE));
@@ -211,6 +212,23 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onSetUiLang }: HomeScre
             <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
           </button>
         </form>
+
+        {/* Quiet, inviting link to the /updates progress checklist & roadmap (D-033) */}
+        <div dir={dir} className="mt-6 border-t border-rule pt-5 text-center">
+          <a
+            href="/updates"
+            onClick={(e: MouseEvent<HTMLAnchorElement>) => {
+              if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                e.preventDefault();
+                onOpenUpdates();
+              }
+            }}
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-ink-soft underline decoration-rule underline-offset-4 transition-colors hover:text-ink hover:decoration-ink-soft"
+          >
+            <span>{t.homeUpdatesCta}</span>
+            <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
+          </a>
+        </div>
       </main>
 
       <footer dir={dir} className="shrink-0 px-4 pb-5 text-center text-xs text-muted">

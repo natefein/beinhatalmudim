@@ -2,8 +2,8 @@
 // The loader is injected so the same code runs in the browser (fetch) and in tests (in-memory files).
 
 import type { TractateId } from '../../app/tractates';
-import { MANIFEST_FILE, liveParallelsFile, parallelsFile, sectionFile, snippetFile } from '../paths';
-import type { DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
+import { COVERAGE_FILE, MANIFEST_FILE, liveParallelsFile, parallelsFile, sectionFile, snippetFile } from '../paths';
+import type { CoverageReport, DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
 import type { TextRepository } from './repository.interface';
 
 /** Returns the parsed JSON at a path relative to public/data/, or null when the file does not exist. */
@@ -80,5 +80,9 @@ export class StaticJsonRepository implements TextRepository {
   async getSectionsForTractate(talmud: Talmud, tractate: TractateId = 'berakhot'): Promise<SectionSummary[]> {
     if (tractate !== 'berakhot') return [];
     return (await this.getManifest()).sections[talmud] ?? [];
+  }
+
+  async getCoverage(): Promise<CoverageReport | null> {
+    return this.load<CoverageReport>(COVERAGE_FILE);
   }
 }

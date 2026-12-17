@@ -480,3 +480,22 @@ Use this file to record finalized product choices, architectural trade-offs, and
     - Updated `AboutEn` and `AboutHe` to reflect active *Tosefta Kifshutah* mining in *Pesachim*.
   - **Tests:** Added `tests/toseftaKifshutah.test.ts` (counts, 100% `provenanceRef`/`provenanceUrl` + zero prose + pure-Hebrew `heRef`, 100% two-hop `reverseId` symmetry, `±1` rescued anchors, localized EN/HE credit formatting) and expanded `tests/ui.test.tsx` (clickable TK links in both list view and companion header across EN and pure HE). **273/273 tests pass** across 13 test files.
 - **Reason:** Uncovers 138 high-precision Tosefta and Bavli↔Yerushalmi parallels missing from Sefaria's link graph on Pesachim, credits Rabbi Saul Lieberman's *Tosefta Kifshutah* transparently with one-click outbound Sefaria citations without ever quoting copyrighted commentary prose, and proves the parameterized pipeline for rolling out the remaining Moed tractates one at a time.
+
+#### D-033: Public Progress Checklist & Updates Page (`/updates`)
+
+- **Date:** 2026-12-17
+- **Extends:** D-031 (Dedicated Home Screen at `/`) and the build-time data pipeline (`build:data`).
+- **Decision:**
+  - **Auto-generated `public/data/coverage.json` (`scripts/build-berakhot-data.ts`, `src/core/paths.ts`, `src/core/types.ts`):**
+    - Added deterministic `buildCoverageReport(files)` at the end of `npm run build:data` (no volatile timestamps; **0 diffs** on all curated Berakhot and live parallel files; `2,873` static files total).
+    - Scans the actual built `parallels/*.json` files for every tractate in `TRACTATES` to emit per-tractate `mode`, `totalParallels`, 4-category counts (`sharedMishnah`, `directTalmud`, `tosefta`, `midrash`), and 4-source counts (`baseline`, `mesoratHashas`, `toseftaKifshutah`, `yefehEinayim`), plus top-level `totals` (`8` tractates live, `13,991` total indexed parallels: `11,231` baseline + `2,007` Mesoret HaShas + `603` Tosefta Kifshutah across `5` tractates + `150` Yefeh Einayim across `1` tractate).
+    - Exposed cleanly through `TextRepository.getCoverage()`, `StaticJsonRepository`, `HybridTextRepository`, and `useCoverage(enabled)` in `src/app/DataProvider.tsx` (preserving `tests/uiBoundary.test.ts` layer separation and zero network requests on `/`).
+  - **Routing & prominent links (`src/app/urlState.ts`, `src/App.tsx`, `src/components/HomeScreen.tsx`, `src/components/AboutDialog.tsx`, `src/components/AttributionFooter.tsx`):**
+    - `useReaderLocation()` now supports three top-level views: `home` (`/`), `updates` (`/updates`, normalizing `/updates/` via `replaceState`), and `reader` (`/<talmud>/<tractate>/<section>`), with `navigateUpdates()` and full browser Back/Forward `popstate` support.
+    - Added an inviting link beneath the Home Screen form (`"See what we’ve built & what’s coming next →"` / `"ראו מה כבר בנינו ומה בתכנון ←"`), plus quiet links in `AboutDialog` and `AttributionFooter`.
+  - **`<UpdatesPage />` & Full Shas Catalog (`src/components/UpdatesPage.tsx`, `src/app/shasCatalog.ts`, `src/app/i18n.ts`):**
+    - Matches the exact flat white editorial design system of `HomeScreen`, `TopBar`, and `ReaderPane` (`bg-page`, `border-rule`, `font-sans` + `.font-hebrew`, zero drop shadows, no `<TopBar />`, minimal `← Bein haTalmudim` + `ע · E` top row).
+    - Displays: (1) live 4-stat milestone celebration strip, (2) Parallel Corpora & Classical Sources checklist (`✓` / `◐` / `☐`, driven live from `coverage.json`), (3) Live Tractate Coverage matrix with clickable links straight to `/bavli/<tractate>/2a`, (4) Full Shas Checklist across all 6 Sedarim and **48** Talmud tractates (37 Bavli + 39 Yerushalmi; live tractates checked off and clickable, upcoming tractates unchecked with single-Talmud labels where applicable), and (5) Reader Features checklist (6 shipped + 3 upcoming).
+    - Full English & pure-Hebrew parity (`tests/i18n.test.ts` enforces zero Latin characters in `MESSAGES.he` and `SHAS_CATALOG` Hebrew labels).
+  - **Tests:** Added `CoverageReport` integrity tests in `tests/dataLayer.test.ts`, `SHAS_CATALOG` + i18n checks in `tests/i18n.test.ts`, and `/updates` navigation, zero-TopBar, lazy-fetch, live-tractate jump, and Hebrew RTL tests in `tests/ui.test.tsx`. **279/279 tests pass** across 13 test files.
+- **Reason:** Gives learners and contributors a living, auto-updating celebration of everything already built alongside a transparent, full-Shas roadmap—without any manual count maintenance as new tractates and classical indices ship.

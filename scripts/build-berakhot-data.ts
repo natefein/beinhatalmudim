@@ -8,11 +8,12 @@ import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-import { type TractateId, getTractateSectionIds, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
-import { MANIFEST_FILE, liveParallelsFile, parallelsFile, sectionFile, snippetFile } from '../src/core/paths';
+import { TRACTATES, type TractateId, getTractateSectionIds, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
+import { COVERAGE_FILE, MANIFEST_FILE, liveParallelsFile, parallelsFile, sectionFile, snippetFile } from '../src/core/paths';
 import {
   CATEGORY_ORDER,
   MERGE_PRIORITY,
+  type CoverageReport,
   type DataManifest,
   type Edition,
   type ExternalSnippet,
@@ -22,6 +23,7 @@ import {
   type SectionSummary,
   type Segment,
   type Talmud,
+  type TractateCoverage,
 } from '../src/core/types';
 import { type LiveTractateBundle, buildLiveBaselineParallels } from './build-live-tractate-parallels';
 import { cleanText, isBlank, isHadran, plainText, stripNikud } from './cleanText';
@@ -541,8 +543,89 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     counts,
   };
   files.set(MANIFEST_FILE, manifest);
+  files.set(COVERAGE_FILE, buildCoverageReport(files));
 
   return { files, sections: { bavli, yerushalmi }, entries, liveEntries, snippets, counts, flags: notes.flags };
+}
+
+/** Auto-generates public/data/coverage.json by scanning the built parallel files (D-033). Deterministic (no timestamps). */
+export function buildCoverageReport(files: Map<string, unknown>): CoverageReport {
+  const byTractate = new Map<TractateId, ParallelEntry[]>(TRACTATES.map((id) => [id, []]));
+
+  for (const [path, value] of files) {
+    if (!path.startsWith('parallels/') || !path.endsWith('.json') || !Array.isArray(value)) continue;
+    const entries = value as ParallelEntry[];
+    if (path.startsWith('parallels/live-')) {
+      const m = path.match(/^parallels\/live-([a-z]+)-(?:bavli|yerushalmi)-/);
+      const id = m?.[1] as TractateId | undefined;
+      if (id && byTractate.has(id)) byTractate.get(id)!.push(...entries);
+    } else if (path.startsWith('parallels/bavli-') || path.startsWith('parallels/yerushalmi-')) {
+      byTractate.get('berakhot')!.push(...entries);
+    }
+  }
+
+  const tractates: TractateCoverage[] = TRACTATES.map((id) => {
+    const list = byTractate.get(id) ?? [];
+    let sharedMishnah = 0;
+    let directTalmud = 0;
+    let tosefta = 0;
+    let midrash = 0;
+    let baseline = 0;
+    let mesoratHashas = 0;
+    let toseftaKifshutah = 0;
+    let yefehEinayim = 0;
+
+    for (const e of list) {
+      if (e.category === 'shared-mishnah') sharedMishnah++;
+      else if (e.category === 'direct-talmud') directTalmud++;
+      else if (e.category === 'tosefta') tosefta++;
+      else if (e.category === 'midrash') midrash++;
+
+      if (!e.provenance || e.provenance === 'sefaria') baseline++;
+      else if (e.provenance === 'mesorat-hashas') mesoratHashas++;
+      else if (e.provenance === 'tosefta-kifshutah') toseftaKifshutah++;
+      else if (e.provenance === 'yefeh-einayim') yefehEinayim++;
+    }
+
+    return {
+      id,
+      mode: isCuratedTractate(id) ? 'curated' : 'live',
+      totalParallels: list.length,
+      categories: { sharedMishnah, directTalmud, tosefta, midrash },
+      sources: {
+        baseline: { active: baseline > 0, count: baseline },
+        mesoratHashas: { active: mesoratHashas > 0, count: mesoratHashas },
+        toseftaKifshutah: { active: toseftaKifshutah > 0, count: toseftaKifshutah },
+        yefehEinayim: { active: yefehEinayim > 0, count: yefehEinayim },
+      },
+    };
+  });
+
+  const sumSource = (key: keyof TractateCoverage['sources']) => ({
+    tractates: tractates.filter((t) => t.sources[key].active).length,
+    entries: tractates.reduce((acc, t) => acc + t.sources[key].count, 0),
+  });
+
+  return {
+    schemaVersion: 1,
+    tractates,
+    totals: {
+      tractatesLive: tractates.length,
+      totalParallels: tractates.reduce((acc, t) => acc + t.totalParallels, 0),
+      byCategory: {
+        sharedMishnah: tractates.reduce((acc, t) => acc + t.categories.sharedMishnah, 0),
+        directTalmud: tractates.reduce((acc, t) => acc + t.categories.directTalmud, 0),
+        tosefta: tractates.reduce((acc, t) => acc + t.categories.tosefta, 0),
+        midrash: tractates.reduce((acc, t) => acc + t.categories.midrash, 0),
+      },
+      bySource: {
+        baseline: sumSource('baseline'),
+        mesoratHashas: sumSource('mesoratHashas'),
+        toseftaKifshutah: sumSource('toseftaKifshutah'),
+        yefehEinayim: sumSource('yefehEinayim'),
+      },
+    },
+  };
 }
 
 function ctxOrder(ctx: BuildContext, e: ParallelEntry): number {

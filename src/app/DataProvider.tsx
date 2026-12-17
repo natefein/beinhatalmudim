@@ -7,7 +7,7 @@ import { ParallelService } from '../core/parallelService';
 import { HybridTextRepository } from '../core/repositories/hybridTextRepository';
 import type { TextRepository } from '../core/repositories/repository.interface';
 import { StaticJsonRepository, fetchLoader } from '../core/repositories/staticJsonRepository';
-import type { SectionSummary, Talmud } from '../core/types';
+import type { CoverageReport, SectionSummary, Talmud } from '../core/types';
 import { SefariaLiveClient } from '../lib/sefariaLiveClient';
 import { type TractateId, getTractateSectionSummaries } from './tractates';
 
@@ -68,6 +68,11 @@ export function useAsync<T>(key: string | null, load: () => Promise<T>): AsyncSt
 export function useManifest(enabled = true) {
   const { repo } = useData();
   return useAsync(enabled ? 'manifest' : null, () => repo.getManifest());
+}
+
+export function useCoverage(enabled = true): AsyncState<CoverageReport | null> {
+  const { repo } = useData();
+  return useAsync(enabled ? 'coverage' : null, () => (repo.getCoverage ? repo.getCoverage() : Promise.resolve(null)));
 }
 
 export function useSection(talmud: Talmud, sectionId: string, tractate: TractateId = 'berakhot') {

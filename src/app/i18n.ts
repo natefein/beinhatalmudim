@@ -18,13 +18,69 @@ export type CuratedProvenance = Exclude<Provenance, 'sefaria'>;
 type Unit = 'amud' | 'halakha';
 
 export interface Messages {
-  // home screen (D-031)
+  // home screen (D-031) & updates roadmap (D-033)
   goHome: string;
   homeDescription: string;
   homeOpenForm: string;
   chooseTalmud: string;
   homeSectionLabel: Record<Talmud, string>;
   homeOpen: string;
+  homeUpdatesCta: string;
+  updatesLink: string;
+  aboutUpdatesLink: string;
+  updatesTitle: string;
+  updatesSubtitle: string;
+  updatesLoading: string;
+  updatesStatTractates: string;
+  updatesStatOfShas: (total: number) => string;
+  updatesStatParallels: string;
+  updatesStatCategories: string;
+  updatesStatTk: string;
+  updatesStatYe: string;
+  updatesOfLive: (active: number, total: number) => string;
+  updatesEntriesCount: (count: string) => string;
+  updatesSectionSources: string;
+  updatesSectionMatrix: string;
+  updatesSectionShas: string;
+  updatesSectionShasNote: (total: number) => string;
+  updatesSectionFeatures: string;
+  updatesStatusDone: string;
+  updatesStatusInProgress: string;
+  updatesStatusPlanned: string;
+  updatesColTractate: string;
+  updatesColBaseline: string;
+  updatesColMesorat: string;
+  updatesColTk: string;
+  updatesColYe: string;
+  updatesColTotal: string;
+  updatesModeCurated: string;
+  updatesModeLive: string;
+  updatesTalmudOnly: Record<Talmud, string>;
+  updatesSourceMishnahTitle: string;
+  updatesSourceMishnahDesc: (count: string, tractates: number) => string;
+  updatesSourceDirectTitle: string;
+  updatesSourceDirectDesc: (count: string, tractates: number) => string;
+  updatesSourceToseftaTitle: string;
+  updatesSourceToseftaDesc: (count: string, tractates: number) => string;
+  updatesSourceMidrashTitle: string;
+  updatesSourceMidrashDesc: (count: string, tractates: number) => string;
+  updatesSourceMesoratTitle: string;
+  updatesSourceMesoratDesc: (count: string, tractates: number) => string;
+  updatesSourceTkTitle: string;
+  updatesSourceTkDesc: (count: string, active: number, total: number) => string;
+  updatesSourceYeTitle: string;
+  updatesSourceYeDesc: (count: string, active: number, total: number) => string;
+  updatesSourceClassicalTitle: string;
+  updatesSourceClassicalDesc: string;
+  updatesFeatureSideBySide: string;
+  updatesFeatureDiff: string;
+  updatesFeatureFilters: string;
+  updatesFeaturePivot: string;
+  updatesFeatureProvenance: string;
+  updatesFeatureBilingualUi: string;
+  updatesFeatureSearch: string;
+  updatesFeatureAudit: string;
+  updatesFeaturePolish: string;
   // top bar
   back: string;
   brand: string;
@@ -129,6 +185,72 @@ const en: Messages = {
   chooseTalmud: 'Choose Talmud',
   homeSectionLabel: { bavli: 'Daf', yerushalmi: 'Chapter & Halakhah' },
   homeOpen: 'Open',
+  homeUpdatesCta: 'See what we’ve built & what’s coming next',
+  updatesLink: 'Updates',
+  aboutUpdatesLink: 'View full progress checklist & roadmap',
+  updatesTitle: 'Updates & Roadmap',
+  updatesSubtitle:
+    'Everything already live in Bein haTalmudim, and our checklist toward mapping every parallel across Bavli, Yerushalmi, Mishnah, Tosefta, and the Midrashim.',
+  updatesLoading: 'Loading live coverage counts…',
+  updatesStatTractates: 'Tractates live',
+  updatesStatOfShas: (total) => `of ${total} across Shas`,
+  updatesStatParallels: 'Indexed parallels',
+  updatesStatCategories: 'across 4 categories',
+  updatesStatTk: 'Tosefta Kifshutah',
+  updatesStatYe: 'Yefeh Einayim',
+  updatesOfLive: (active, total) => `${active} / ${total} live tractates`,
+  updatesEntriesCount: (count) => `${count} parallels`,
+  updatesSectionSources: 'Parallel Corpora & Classical Sources',
+  updatesSectionMatrix: 'Live Tractate Coverage',
+  updatesSectionShas: 'Full Shas Checklist',
+  updatesSectionShasNote: (total) =>
+    `All ${total} tractates with Bavli or Yerushalmi Gemara across the six Sedarim. Checked tractates open straight into the reader.`,
+  updatesSectionFeatures: 'Reader Features',
+  updatesStatusDone: 'Live',
+  updatesStatusInProgress: 'In progress',
+  updatesStatusPlanned: 'Upcoming',
+  updatesColTractate: 'Tractate',
+  updatesColBaseline: 'Baseline',
+  updatesColMesorat: 'Mesoret HaShas',
+  updatesColTk: 'Tosefta Kifshutah',
+  updatesColYe: 'Yefeh Einayim',
+  updatesColTotal: 'Total',
+  updatesModeCurated: 'Curated',
+  updatesModeLive: 'Live',
+  updatesTalmudOnly: { bavli: 'Bavli only', yerushalmi: 'Yerushalmi only' },
+  updatesSourceMishnahTitle: 'Mishnah Parallels',
+  updatesSourceMishnahDesc: (count, tractates) =>
+    `${count} shared-Mishnah links live across all ${tractates} catalog tractates, anchored precisely to Mishnah blocks.`,
+  updatesSourceDirectTitle: 'Bavli ↔ Yerushalmi Direct Parallels',
+  updatesSourceDirectDesc: (count, tractates) =>
+    `${count} bidirectional Talmud parallels live across all ${tractates} catalog tractates with one-click pivoting.`,
+  updatesSourceToseftaTitle: 'Tosefta Parallels',
+  updatesSourceToseftaDesc: (count, tractates) =>
+    `${count} Tosefta parallels live across all ${tractates} catalog tractates with edition deduplication.`,
+  updatesSourceMidrashTitle: 'Midrash Parallels (Halakhah & Aggadah)',
+  updatesSourceMidrashDesc: (count, tractates) =>
+    `${count} baseline Midrash parallels live across all ${tractates} catalog tractates; deeper Midrash Halakhah and Aggadah mining planned.`,
+  updatesSourceMesoratTitle: 'Mesoret HaShas',
+  updatesSourceMesoratDesc: (count, tractates) =>
+    `${count} within-tractate and cross-tractate Bavli parallels live across all ${tractates} catalog tractates.`,
+  updatesSourceTkTitle: 'Tosefta Kifshutah',
+  updatesSourceTkDesc: (count, active, total) =>
+    `Live on ${active} of ${total} catalog tractates (${count} parallels) with clickable Sefaria provenance and two-hop Bavli ↔ Yerushalmi links; remaining Moed tractates underway.`,
+  updatesSourceYeTitle: 'Yefeh Einayim',
+  updatesSourceYeDesc: (count, active, total) =>
+    `Complete across Berakhot 2a–64a (${active} of ${total} catalog tractates, ${count} reviewed parallels); scanning and extracting additional tractates upcoming.`,
+  updatesSourceClassicalTitle: 'Additional Classical Indices',
+  updatesSourceClassicalDesc:
+    'Masoret HaTosefta and Yerushalmi-side cross-reference traditions such as Mareh HaPanim and Gilyon HaShas.',
+  updatesFeatureSideBySide: 'Side-by-side Bavli & Yerushalmi comparative reader with bilingual English/Hebrew toggle',
+  updatesFeatureDiff: 'Word-level Hebrew diffing between parallel passages',
+  updatesFeatureFilters: 'Four-category parallel filtering (Mishnah, Talmud, Tosefta, Midrash)',
+  updatesFeaturePivot: 'One-click “Open as Primary” pivoting between Talmuds and tractates',
+  updatesFeatureProvenance: 'Transparent, clickable scholarly provenance (Yefeh Einayim, Mesoret HaShas, Tosefta Kifshutah)',
+  updatesFeatureBilingualUi: 'Full English & Hebrew interface toggle',
+  updatesFeatureSearch: 'Full-text & quick-jump reference search',
+  updatesFeatureAudit: 'Cross-catalog data quality & alignment audit',
+  updatesFeaturePolish: 'Mobile & tablet refinements, custom share previews, and Home Screen polish',
   back: 'Back',
   brand: 'Bein haTalmudim',
   brandSubtitle: 'Bavli · Yerushalmi Parallels',
@@ -241,6 +363,71 @@ const he: Messages = {
   chooseTalmud: 'בחירת תלמוד',
   homeSectionLabel: { bavli: 'דף', yerushalmi: 'פרק והלכה' },
   homeOpen: 'פתח',
+  homeUpdatesCta: 'ראו מה כבר בנינו ומה בתכנון',
+  updatesLink: 'עדכונים',
+  aboutUpdatesLink: 'לרשימת ההתקדמות ומפת הדרכים המלאה',
+  updatesTitle: 'עדכונים ומפת דרכים',
+  updatesSubtitle:
+    'כל מה שכבר פועל בבין התלמודים, ורשימת היעדים למיפוי כל המקבילות בין הבבלי, הירושלמי, המשנה, התוספתא והמדרשים.',
+  updatesLoading: 'טוען נתוני כיסוי עדכניים…',
+  updatesStatTractates: 'מסכתות זמינות',
+  updatesStatOfShas: (total) => `מתוך ${total} בש״ס`,
+  updatesStatParallels: 'מקבילות ממופות',
+  updatesStatCategories: 'ב־4 קטגוריות',
+  updatesStatTk: 'תוספתא כפשוטה',
+  updatesStatYe: 'יפה עיניים',
+  updatesOfLive: (active, total) => `${active} מתוך ${total} מסכתות זמינות`,
+  updatesEntriesCount: (count) => `${count} מקבילות`,
+  updatesSectionSources: 'מאגרי מקבילות ומקורות קלאסיים',
+  updatesSectionMatrix: 'כיסוי המסכתות הזמינות',
+  updatesSectionShas: 'רשימת מסכתות הש״ס המלאה',
+  updatesSectionShasNote: (total) =>
+    `כל ${total} המסכתות שבהן גמרא בבבלי או בירושלמי על פני ששת הסדרים. לחיצה על מסכת מסומנת פותחת אותה ישירות בקורא.`,
+  updatesSectionFeatures: 'יכולות הקורא',
+  updatesStatusDone: 'פעיל',
+  updatesStatusInProgress: 'בתהליך',
+  updatesStatusPlanned: 'בתכנון',
+  updatesColTractate: 'מסכת',
+  updatesColBaseline: 'בסיס',
+  updatesColMesorat: 'מסורת הש״ס',
+  updatesColTk: 'תוספתא כפשוטה',
+  updatesColYe: 'יפה עיניים',
+  updatesColTotal: 'סה״כ',
+  updatesModeCurated: 'מובחר',
+  updatesModeLive: 'חי',
+  updatesTalmudOnly: { bavli: 'בבלי בלבד', yerushalmi: 'ירושלמי בלבד' },
+  updatesSourceMishnahTitle: 'מקבילות במשנה',
+  updatesSourceMishnahDesc: (count, tractates) =>
+    `${count} קישורי משנה משותפת פעילים בכל ${tractates} מסכתות הקטלוג, ממוקדים במדויק בקטעי המשנה.`,
+  updatesSourceDirectTitle: 'מקבילות ישירות בין בבלי לירושלמי',
+  updatesSourceDirectDesc: (count, tractates) =>
+    `${count} מקבילות תלמודיות דו־כיווניות פעילות בכל ${tractates} מסכתות הקטלוג עם מעבר בלחיצה אחת.`,
+  updatesSourceToseftaTitle: 'מקבילות בתוספתא',
+  updatesSourceToseftaDesc: (count, tractates) =>
+    `${count} מקבילות תוספתא פעילות בכל ${tractates} מסכתות הקטלוג עם ניפוי כפילויות בין מהדורות.`,
+  updatesSourceMidrashTitle: 'מקבילות במדרש (הלכה ואגדה)',
+  updatesSourceMidrashDesc: (count, tractates) =>
+    `${count} מקבילות מדרש בסיסיות פעילות בכל ${tractates} מסכתות הקטלוג; מיפוי עמוק יותר של מדרשי הלכה ואגדה בתכנון.`,
+  updatesSourceMesoratTitle: 'מסורת הש״ס',
+  updatesSourceMesoratDesc: (count, tractates) =>
+    `${count} מקבילות בתוך מסכתות הבבלי וביניהן פעילות בכל ${tractates} מסכתות הקטלוג.`,
+  updatesSourceTkTitle: 'תוספתא כפשוטה',
+  updatesSourceTkDesc: (count, active, total) =>
+    `פעיל ב־${active} מתוך ${total} מסכתות הקטלוג (${count} מקבילות) עם קישורי מקור לספריא ומקבילות בבלי ↔ ירושלמי; שאר מסכתות מועד בעבודה.`,
+  updatesSourceYeTitle: 'יפה עיניים',
+  updatesSourceYeDesc: (count, active, total) =>
+    `הושלם על פני ברכות ב׳ ע״א–ס״ד ע״א (${active} מתוך ${total} מסכתות הקטלוג, ${count} מקבילות מבוקרות); סריקה ומיפוי של מסכתות נוספות בתכנון.`,
+  updatesSourceClassicalTitle: 'מפתחות קלאסיים נוספים',
+  updatesSourceClassicalDesc: 'מסורת התוספתא ומסורות הפניה מצד הירושלמי כגון מראה הפנים וגיליון הש״ס.',
+  updatesFeatureSideBySide: 'קורא השוואתי לבבלי ולירושלמי זה לצד זה עם מעבר בין דו־לשוני לעברית בלבד',
+  updatesFeatureDiff: 'השוואת מילים בעברית בין קטעים מקבילים',
+  updatesFeatureFilters: 'סינון מקבילות לפי ארבע קטגוריות (משנה, תלמוד, תוספתא, מדרש)',
+  updatesFeaturePivot: 'מעבר בלחיצה אחת ("פתח כטקסט ראשי") בין התלמודים ובין המסכתות',
+  updatesFeatureProvenance: 'ייחוס מקורות שקוף ולחיץ (יפה עיניים, מסורת הש״ס, תוספתא כפשוטה)',
+  updatesFeatureBilingualUi: 'ממשק מלא בעברית ובאנגלית',
+  updatesFeatureSearch: 'חיפוש טקסט מלא וקפיצה מהירה למראי מקום',
+  updatesFeatureAudit: 'בקרת איכות ויישור מקיפה על פני כל הקטלוג',
+  updatesFeaturePolish: 'שיפורי מובייל וטאבלט, תצוגות שיתוף מותאמות וליטוש עמוד הבית',
   back: 'חזרה',
   brand: 'בין התלמודים',
   brandSubtitle: 'מקבילות בבלי · ירושלמי',

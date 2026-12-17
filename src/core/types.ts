@@ -178,3 +178,53 @@ export interface DataManifest {
   };
   counts: Record<string, number>;
 }
+
+export interface CoverageSourceStat {
+  active: boolean;
+  count: number;
+}
+
+export interface TractateCoverage {
+  id: string;
+  mode: 'curated' | 'live';
+  totalParallels: number;
+  categories: {
+    sharedMishnah: number;
+    directTalmud: number;
+    tosefta: number;
+    midrash: number;
+  };
+  sources: {
+    baseline: CoverageSourceStat;
+    mesoratHashas: CoverageSourceStat;
+    toseftaKifshutah: CoverageSourceStat;
+    yefehEinayim: CoverageSourceStat;
+  };
+}
+
+export interface CoverageTotalsSource {
+  tractates: number;
+  entries: number;
+}
+
+/** Auto-generated coverage report across all catalog tractates, emitted by build:data (D-033). */
+export interface CoverageReport {
+  schemaVersion: 1;
+  tractates: TractateCoverage[];
+  totals: {
+    tractatesLive: number;
+    totalParallels: number;
+    byCategory: {
+      sharedMishnah: number;
+      directTalmud: number;
+      tosefta: number;
+      midrash: number;
+    };
+    bySource: {
+      baseline: CoverageTotalsSource;
+      mesoratHashas: CoverageTotalsSource;
+      toseftaKifshutah: CoverageTotalsSource;
+      yefehEinayim: CoverageTotalsSource;
+    };
+  };
+}

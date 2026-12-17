@@ -290,6 +290,92 @@ describe('HomeScreen', () => {
   });
 });
 
+// ---------------------------------------------------------------- Public Updates & Progress Checklist at `/updates` (D-033)
+describe('UpdatesPage at /updates (D-033)', () => {
+  it('navigates from HomeScreen to /updates with zero Reader TopBar, fetches coverage.json only on /updates, and renders all checklists', async () => {
+    const loader = vi.fn(inMemoryLoader());
+    window.history.replaceState(null, '', '/');
+    render(
+      <DataProvider repo={new StaticJsonRepository(loader)}>
+        <App />
+      </DataProvider>,
+    );
+
+    // Zero network requests on `/`
+    expect(loader).not.toHaveBeenCalled();
+
+    // Click the Updates link on the Home Screen
+    const updatesLink = screen.getByRole('link', { name: /See what we’ve built/ });
+    expect(updatesLink.getAttribute('href')).toBe('/updates');
+    fireEvent.click(updatesLink);
+
+    await waitFor(() => expect(path()).toBe('/updates'));
+    expect(screen.getByRole('heading', { level: 1, name: 'Updates & Roadmap' })).toBeTruthy();
+    // No Reader TopBar on `/updates`
+    expect(document.querySelector('header')).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Bilingual' })).toBeNull();
+
+    // Only coverage.json was fetched
+    await waitFor(() => expect(loader).toHaveBeenCalledWith('coverage.json'));
+    expect(loader.mock.calls.map((c) => c[0])).toEqual(['coverage.json']);
+
+    // All 4 major sections render with live data
+    const sourcesSec = screen.getByRole('region', { name: 'Parallel Corpora & Classical Sources' });
+    expect(sourcesSec.textContent).toContain('Mishnah Parallels');
+    expect(sourcesSec.textContent).toContain('Tosefta Kifshutah');
+    expect(sourcesSec.textContent).toContain('Yefeh Einayim');
+    expect(sourcesSec.textContent).toContain('Additional Classical Indices');
+
+    const matrixSec = screen.getByRole('region', { name: 'Live Tractate Coverage' });
+    expect(within(matrixSec).getByRole('link', { name: /Berakhot/ }).getAttribute('href')).toBe('/bavli/berakhot/2a');
+    expect(within(matrixSec).getByRole('link', { name: /Sukkah/ }).getAttribute('href')).toBe('/bavli/sukkah/2a');
+
+    const shasSec = screen.getByRole('region', { name: 'Full Shas Checklist' });
+    expect(shasSec.textContent).toContain('Seder Zeraim');
+    expect(shasSec.textContent).toContain('Seder Tohorot');
+    // Live tractates are clickable links; upcoming tractates are plain text (not links)
+    expect(within(shasSec).getByRole('link', { name: /Berakhot/ }).getAttribute('href')).toBe('/bavli/berakhot/2a');
+    expect(within(shasSec).getByRole('link', { name: /Pesachim/ }).getAttribute('href')).toBe('/bavli/pesachim/2a');
+    expect(within(shasSec).queryByRole('link', { name: /Sanhedrin/ })).toBeNull();
+    expect(shasSec.textContent).toContain('Sanhedrin');
+    expect(shasSec.textContent).toContain('Niddah');
+
+    const featuresSec = screen.getByRole('region', { name: 'Reader Features' });
+    expect(featuresSec.textContent).toContain('Word-level Hebrew diffing');
+    expect(featuresSec.textContent).toContain('Full-text & quick-jump reference search');
+
+    // Clicking ← Bein haTalmudim returns cleanly to `/`
+    fireEvent.click(screen.getByRole('link', { name: /Bein haTalmudim/ }));
+    await waitFor(() => expect(path()).toBe('/'));
+    expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
+  });
+
+  it('jumps straight into the reader when clicking a live tractate on /updates, and normalizes /updates/', async () => {
+    renderAt('/updates/');
+    await waitFor(() => expect(path()).toBe('/updates'));
+    const shasSec = await screen.findByRole('region', { name: 'Full Shas Checklist' });
+    fireEvent.click(within(shasSec).getByRole('link', { name: /Berakhot/ }));
+    await waitFor(() => expect(path()).toBe('/bavli/berakhot/2a'));
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+  });
+
+  it('switches /updates to pure Hebrew (RTL) with zero Latin letters in main content', async () => {
+    renderAt('/updates');
+    await screen.findByRole('heading', { level: 1, name: 'Updates & Roadmap' });
+    fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
+
+    const h1 = await screen.findByRole('heading', { level: 1, name: 'עדכונים ומפת דרכים' });
+    expect(h1).toBeTruthy();
+    const main = screen.getByRole('main');
+    expect(main.getAttribute('dir')).toBe('rtl');
+    expect(main.textContent).toContain('מאגרי מקבילות ומקורות קלאסיים');
+    expect(main.textContent).toContain('רשימת מסכתות הש״ס המלאה');
+    expect(main.textContent).toContain('סדר זרעים');
+    expect(main.textContent).toContain('יכולות הקורא');
+    expect(main.textContent).not.toMatch(/[A-Za-z]/);
+  });
+});
+
 // ---------------------------------------------------------------- the reader (SPEC §4–6)
 describe('Reader', () => {
   it('renders Berakhot 2a Hebrew blocks with explicit RTL inside an LTR frame', async () => {

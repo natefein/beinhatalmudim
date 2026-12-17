@@ -1,11 +1,15 @@
 // Milestone 2 contract tests for StaticJsonRepository and ParallelService (SPEC Flows A–C, D-005/D-006).
 
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 
+import { TRACTATES } from '../src/app/tractates';
 import { ParallelService } from '../src/core/parallelService';
+import { COVERAGE_FILE } from '../src/core/paths';
 import { parseRef, rangesOverlap } from '../src/core/refRange';
 import { type DataLoader, StaticJsonRepository, fetchLoader } from '../src/core/repositories/staticJsonRepository';
-import { CATEGORY_ORDER, type DataManifest, type ParallelEntry } from '../src/core/types';
+import { CATEGORY_ORDER, type CoverageReport, type DataManifest, type ParallelEntry } from '../src/core/types';
 import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
 
 let repo: StaticJsonRepository;
@@ -210,8 +214,47 @@ describe('refRange helpers', () => {
     // + 24 for 11a–20b, 21a–30b and 31a–41a, + 17 for 41b–53a and 53b–64a.
     // + 63 precomputed reverse parallel files for the 7 live catalog tractates (D-029),
     // + 1,565 additional baseline parallel files across all 7 live catalog tractates (D-030; 1,628 live files total),
-    // + 1 Pesachim section added by Tosefta Kifshutah pilot (D-032; 1,629 live files total).
-    expect(builtFiles().size).toBe(2872);
+    // + 1 Pesachim section added by Tosefta Kifshutah pilot (D-032; 1,629 live files total),
+    // + 1 coverage.json auto-generated coverage report (D-033).
+    expect(builtFiles().size).toBe(2873);
+  });
+});
+
+describe('CoverageReport (public/data/coverage.json, D-033)', () => {
+  it('exists on disk and in the in-memory build with exact totals matching all built parallel files', async () => {
+    const diskPath = resolve(__dirname, '..', 'public', 'data', COVERAGE_FILE);
+    expect(existsSync(diskPath)).toBe(true);
+    const fromDisk = JSON.parse(readFileSync(diskPath, 'utf8')) as CoverageReport;
+    const fromRepo = await repo.getCoverage();
+    expect(fromRepo).toEqual(fromDisk);
+    expect(fromRepo!.schemaVersion).toBe(1);
+    expect(fromRepo!.tractates.map((tr) => tr.id)).toEqual([...TRACTATES]);
+
+    const allBuiltParallels = [...builtFiles().entries()]
+      .filter(([p]) => p.startsWith('parallels/') && p.endsWith('.json'))
+      .flatMap(([, text]) => JSON.parse(text) as ParallelEntry[]);
+
+    expect(fromRepo!.totals.tractatesLive).toBe(TRACTATES.length);
+    expect(fromRepo!.totals.totalParallels).toBe(allBuiltParallels.length);
+    expect(fromRepo!.totals.totalParallels).toBeGreaterThan(10000);
+
+    for (const tr of fromRepo!.tractates) {
+      expect(tr.totalParallels).toBeGreaterThan(0);
+      const catSum = tr.categories.sharedMishnah + tr.categories.directTalmud + tr.categories.tosefta + tr.categories.midrash;
+      const srcSum =
+        tr.sources.baseline.count +
+        tr.sources.mesoratHashas.count +
+        tr.sources.toseftaKifshutah.count +
+        tr.sources.yefehEinayim.count;
+      expect(catSum).toBe(tr.totalParallels);
+      expect(srcSum).toBe(tr.totalParallels);
+      expect(tr.sources.baseline.active).toBe(true);
+      expect(tr.sources.mesoratHashas.active).toBe(true);
+    }
+
+    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(5);
+    expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(1);
+    expect(fromRepo!.totals.bySource.yefehEinayim.entries).toBeGreaterThan(100);
   });
 });
 

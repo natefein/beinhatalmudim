@@ -23,10 +23,12 @@ export function AttributionFooter({
   manifest,
   section,
   onOpenAbout,
+  onOpenUpdates,
 }: {
   manifest: DataManifest | undefined;
   section?: Section | null;
   onOpenAbout?: () => void;
+  onOpenUpdates?: () => void;
 }) {
   const { t, lang, dir } = useI18n();
 
@@ -63,6 +65,24 @@ export function AttributionFooter({
               <button type="button" onClick={onOpenAbout} className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
                 {t.aboutLink}
               </button>
+            </>
+          )}
+          {onOpenUpdates && (
+            <>
+              {' '}
+              ·{' '}
+              <a
+                href="/updates"
+                onClick={(e) => {
+                  if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    onOpenUpdates();
+                  }
+                }}
+                className="underline decoration-rule underline-offset-2 hover:text-ink-soft"
+              >
+                {t.updatesLink}
+              </a>
             </>
           )}
         </p>
@@ -127,6 +147,24 @@ export function AttributionFooter({
             <button type="button" onClick={onOpenAbout} className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
               {t.aboutLink}
             </button>
+          </>
+        )}
+        {onOpenUpdates && (
+          <>
+            {' '}
+            ·{' '}
+            <a
+              href="/updates"
+              onClick={(e) => {
+                if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                  e.preventDefault();
+                  onOpenUpdates();
+                }
+              }}
+              className="underline decoration-rule underline-offset-2 hover:text-ink-soft"
+            >
+              {t.updatesLink}
+            </a>
           </>
         )}
       </p>

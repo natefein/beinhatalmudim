@@ -2,7 +2,7 @@
 
 Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
-System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 7 live catalog tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah Pesachim/Shabbat/Eruvin/Yoma/Sukkah rollout; D-026–D-032). Current status and the active queue live in `TASKS.md`.
+System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 7 live catalog tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah Pesachim/Shabbat/Eruvin/Yoma/Sukkah rollout, public progress checklist & updates page at `/updates`; D-026–D-033). Current status and the active queue live in `TASKS.md`.
 
 ## 1. Tech Stack
 
@@ -74,6 +74,7 @@ yefeh-einayim/
 │   ├── _redirects                       # Netlify / Cloudflare Pages SPA fallback: /* /index.html 200 (D-023)
 │   └── data/
 │       ├── manifest.json                # Section lists, edition metadata, licenses, export date
+│       ├── coverage.json                # Auto-generated build-time coverage totals across all catalog tractates for /updates (D-033)
 │       ├── bavli/                       # One JSON file per amud (2a.json, 2b.json, ...)
 │       ├── yerushalmi/                  # One JSON file per halakha (1-1.json, 1-2.json, ...)
 │       ├── parallels/                   # Precomputed parallel indexes: bavli-2a.json, yerushalmi-1-1.json, and live-<tractate>-<talmud>-<section>.json (D-029, D-030)
@@ -94,11 +95,12 @@ yefeh-einayim/
 │   │   │   └── hybridTextRepository.ts  # Composes StaticJsonRepository (curated) + SefariaLiveClient (live, D-028)
 │   │   └── parallelService.ts           # Reads precomputed parallel indexes & hydrates target passages; HIDDEN_PROVENANCE switch
 │   ├── app/                             # UI wiring (no rendering of text)
-│   │   ├── DataProvider.tsx             # Wires HybridTextRepository + ParallelService; useSection/useMarginSpans/useTractateSections
-│   │   ├── urlState.ts                  # Canonical /<talmud>/<tractate>/<section>, legacy Berakhot normalization, reserved ?compare= (D-028)
+│   │   ├── DataProvider.tsx             # Wires HybridTextRepository + ParallelService; useSection/useMarginSpans/useTractateSections/useCoverage
+│   │   ├── urlState.ts                  # Routes: `/`, `/updates`, `/<talmud>/<tractate>/<section>`, legacy Berakhot normalization, reserved ?compare= (D-028, D-031, D-033)
 │   │   ├── preferences.ts               # localStorage display mode, hidden categories, interface language (D-018, D-022)
 │   │   ├── i18n.ts                      # English/Hebrew UI dictionary, useI18n(), tractate-aware location + citation labels (D-022, D-028)
 │   │   ├── tractates.ts                 # 8-tractate catalog, curated set, verified Bavli/Yerushalmi section shapes (D-024, D-028)
+│   │   ├── shasCatalog.ts               # Complete 6-Seder / 48-tractate Bavli & Yerushalmi catalog for /updates roadmap checklist (D-033)
 │   │   ├── categories.ts                # Badge shapes, colours, Hebrew glyphs incl. target-aware ב/י (names live in i18n.ts)
 │   │   ├── scrollAnchor.ts              # Keeps the visible line in place on Bilingual/Hebrew toggle
 │   │   ├── parallelDiff.ts              # Primary span vs open parallel -> per-line diff marks (D-020)
@@ -107,7 +109,8 @@ yefeh-einayim/
 │   │   ├── SafeHtml.tsx                 # The only HTML renderer (dompurify: b, i, em, strong, br); SafeDiffHtml for diff marks
 │   │   ├── CategoryBadge.tsx            # Shape + Hebrew letter badge
 │   │   ├── SectionNotes.tsx             # Whole-section pills / "No mapped parallels" note
-│   │   ├── HomeScreen.tsx               # Dedicated Home Screen at `/` unified with Reader design system & single dynamic Talmud/Tractate/Section form (D-031)
+│   │   ├── HomeScreen.tsx               # Dedicated Home Screen at `/` unified with Reader design system, single dynamic form & `/updates` link (D-031, D-033)
+│   │   ├── UpdatesPage.tsx              # Public Progress Checklist & Roadmap at `/updates` driven by coverage.json & shasCatalog.ts (D-033)
 │   │   ├── TopBar.tsx                   # Clickable brand home link, Talmud switcher, dynamic location picker, Prev/Next, icon filters, display toggle, ע / E switch, tractate picker (D-024, D-031)
 │   │   ├── ReaderPane.tsx               # Primary reading column with Mesoret HaShas margin rail
 │   │   ├── MarginRail.tsx               # Source icons + vertical span brackets (44px mobile tap targets)
@@ -181,6 +184,7 @@ export interface TextRepository {
   getParallelsForSection(talmud: 'bavli' | 'yerushalmi', sectionId: string, tractate?: TractateId): Promise<ParallelEntry[]>;
   getSnippet(snippetId: string, opts?: SnippetOptions): Promise<ExternalSnippet | null>;
   getSectionsForTractate?(talmud: 'bavli' | 'yerushalmi', tractate: TractateId): Promise<SectionSummary[]>;
+  getCoverage?(): Promise<CoverageReport | null>;
 }
 ```
 
