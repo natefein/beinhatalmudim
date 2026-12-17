@@ -12,6 +12,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "audit": "node scripts/check-berakhot.mjs",
+    "audit:quality": "tsx scripts/audit-catalog-quality.ts",
     "fetch:live-links": "tsx scripts/fetch-live-tractate-links.ts",
     "build:data": "tsx scripts/build-berakhot-data.ts",
     "test": "vitest run",

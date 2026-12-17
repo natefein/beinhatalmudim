@@ -9,5 +9,7 @@ export default defineConfig({
     // Pipeline/data tests run in Node; component tests opt into jsdom with a file-level comment.
     environment: 'node',
     setupFiles: ['tests/setup.ts'],
+    // Full 8-tractate offline buildData() runs in beforeAll across multiple parallel test workers.
+    hookTimeout: 30_000,
   },
 });

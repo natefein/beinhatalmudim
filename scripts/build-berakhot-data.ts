@@ -28,8 +28,13 @@ import {
 import { type LiveTractateBundle, buildLiveBaselineParallels } from './build-live-tractate-parallels';
 import { cleanText, isBlank, isHadran, plainText, stripNikud } from './cleanText';
 import { buildStaticToseftaSnippet, buildToseftaKifshutahEntries } from './mine-tosefta-kifshutah';
+import {
+  BuildOfflineTextLookup,
+  applyGatedSnapRescue,
+  deduplicateAdjacentToseftaEditions,
+} from './lib/catalogRemediation';
 import { type RawTextResponse, RawStore, pickVersion } from './rawStore';
-import { type TalmudCorpus, amudSortKey, segmentRefs, yerushalmiHebrewTitle } from './refs';
+import { type TalmudCorpus, amudSortKey, parallelId, segmentRefs, yerushalmiHebrewTitle } from './refs';
 import { IGNORED_ENGLISH_VERSIONS, SNIPPET_MAX_SEGMENTS, SNIPPET_TRUNCATE_TO } from './strategies/companionCommon';
 import { DirectTalmudStrategy } from './strategies/directTalmudStrategy';
 import { MesoratHashasStrategy } from './strategies/mesoratHashasStrategy';
@@ -240,7 +245,15 @@ function mergeEntries(entries: ParallelEntry[], notes: Notes): ParallelEntry[] {
     if (e.note && e.note !== prev.note) {
       prev.note = [...new Set([...(prev.note ? prev.note.split('; ') : []), e.note])].join('; ');
     }
-    prev.reverseId ??= e.reverseId;
+    // D-034 Tier 1.1: prefer exact symmetric reverseId over a multi-amud cap's first-amud pointer
+    // when two entries with the same (sourceRef, targetRef) merge (e.g. Eruvin 51b <-> JT 4:8:3).
+    const exactRev = parallelId(prev.targetRef, prev.sourceRef);
+    if (!prev.reverseId) {
+      prev.reverseId = e.reverseId;
+    } else if (e.reverseId === exactRev && prev.reverseId !== exactRev) {
+      prev.reverseId = e.reverseId;
+      notes.count('remediation.reverseIdExactSymmetryPreferred');
+    }
     prev.sourceAnchor ??= e.sourceAnchor;
     // Provenance (D-026, D-032): a pair already in Sefaria's link graph stays 'sefaria' (field omitted), so a
     // curated source citing it never hides it behind the temporary gate; its anchor and note are still kept.
@@ -446,9 +459,29 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   notes.count('isMishnah.bavli', bavli.flatMap((s) => s.segments).filter((g) => g.isMishnah).length);
   notes.count('isMishnah.yerushalmi', yerushalmi.flatMap((s) => s.segments).filter((g) => g.isMishnah).length);
 
+  const mergedBerakhot = mergeEntries(allEntries, notes);
+  const mergedLive = mergeEntries(allLiveEntries, notes);
+
+  // D-034 offline quality & alignment remediation (zero network calls):
+  //   1. Tier 2 strictly gated ±1 baseline snap-rescue (atomic symmetry + static Berakhot snippet synthesis)
+  //   2. Tier 1.2 adjacent ±1 Standard-vs-Lieberman Tosefta deduplication (D-016 extension)
+  const remediationLookup = new BuildOfflineTextLookup(opts.rawDir, raw, sectionMaps, snippetMap);
+  const snapped = applyGatedSnapRescue({
+    berakhotEntries: mergedBerakhot,
+    liveEntries: mergedLive,
+    ctx,
+    berakhotHadran,
+    liveBundles: liveBaseline.bundles,
+    snippetMap,
+    lookup: remediationLookup,
+    notes,
+  });
+  const dedupedBerakhot = deduplicateAdjacentToseftaEditions(snapped.berakhotEntries, remediationLookup, notes);
+  const dedupedLive = deduplicateAdjacentToseftaEditions(snapped.liveEntries, remediationLookup, notes);
+
   const validated = validate(
-    mergeEntries(allEntries, notes),
-    mergeEntries(allLiveEntries, notes),
+    mergeEntries(dedupedBerakhot, notes),
+    mergeEntries(dedupedLive, notes),
     liveBaseline.bundles,
     snippetMap,
     sectionMaps,

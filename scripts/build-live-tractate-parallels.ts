@@ -28,6 +28,9 @@ import type { BuildNotes } from './strategies/strategy.interface';
 import { type TalmudAnchor, pairEntries } from './strategies/talmudPairs';
 import { parseToseftaRef } from './strategies/toseftaStrategy';
 import { buildToseftaKifshutahEntries } from './mine-tosefta-kifshutah';
+import { BuildOfflineTextLookup, guardMesoratIntroAnchor } from './lib/catalogRemediation';
+
+const ANCHORED_COMPANION_REF_RE = /\s\d+(?:[ab])?(?::\d+)*(?:-[\d:]+[ab]?)?$/;
 
 const PRIMARY_MISHNAH_TYPE: Record<Talmud, string> = {
   bavli: 'mishnah in talmud',
@@ -248,7 +251,11 @@ function buildDirectTalmud(bundles: Map<TractateId, LiveTractateBundle>, notes: 
   return out;
 }
 
-function buildMesoratHashas(bundles: Map<TractateId, LiveTractateBundle>, notes: BuildNotes): ParallelEntry[] {
+function buildMesoratHashas(
+  bundles: Map<TractateId, LiveTractateBundle>,
+  lookup: BuildOfflineTextLookup,
+  notes: BuildNotes,
+): ParallelEntry[] {
   const out: ParallelEntry[] = [];
   const crossLiveSeen = new Set<string>();
 
@@ -263,13 +270,17 @@ function buildMesoratHashas(bundles: Map<TractateId, LiveTractateBundle>, notes:
       const linkTypes = [...new Set(c.links.map((l) => (l.type === '(none)' ? '' : l.type)))].sort();
       const srcSpan = parseTalmudRef(b.bavli, `${b.bavli.book} ${lines(c.srcAmud, c.srcLines)}`);
       if (!srcSpan) continue;
-      const source = splitIntoPieces(b.bavli, srcSpan)[0]!;
+      const rawSource = splitIntoPieces(b.bavli, srcSpan)[0]!;
+      const source = guardMesoratIntroAnchor(b.bavli, b.tractate, rawSource, lookup, notes);
+      if (!source) continue;
 
       // 1. Within-tractate Bavli <-> Bavli pair
       if (c.within) {
         const tgtSpan = parseTalmudRef(b.bavli, `${b.bavli.book} ${lines(c.tgtAmud, c.tgtLines)}`);
         if (!tgtSpan) continue;
-        const target = splitIntoPieces(b.bavli, tgtSpan)[0]!;
+        const rawTarget = splitIntoPieces(b.bavli, tgtSpan)[0]!;
+        const target = guardMesoratIntroAnchor(b.bavli, b.tractate, rawTarget, lookup, notes);
+        if (!target || target.canonicalRef === source.canonicalRef) continue;
         out.push(
           ...pairEntries(
             'direct-talmud',
@@ -291,7 +302,9 @@ function buildMesoratHashas(bundles: Map<TractateId, LiveTractateBundle>, notes:
       if (tgtBundle) {
         const tgtSpan = parseTalmudRef(tgtBundle.bavli, `${tgtBundle.bavli.book} ${lines(c.tgtAmud, c.tgtLines)}`);
         if (!tgtSpan) continue;
-        const target = splitIntoPieces(tgtBundle.bavli, tgtSpan)[0]!;
+        const rawTarget = splitIntoPieces(tgtBundle.bavli, tgtSpan)[0]!;
+        const target = guardMesoratIntroAnchor(tgtBundle.bavli, tgtBundle.tractate, rawTarget, lookup, notes);
+        if (!target) continue;
         const pairKey = [source.canonicalRef, target.canonicalRef].sort().join(' <> ');
         if (crossLiveSeen.has(pairKey)) continue;
         crossLiveSeen.add(pairKey);
@@ -385,6 +398,12 @@ function buildIndexOnlyCompanions(b: LiveTractateBundle, kind: 'tosefta' | 'midr
         notes.count('liveBaseline.midrashDroppedBlocklist');
         continue;
       }
+      // D-034 Tier 1.3: filter unanchored whole-book / whole-treatise companion refs with no numeric section/segment
+      // (e.g. "Sifra, Baraita DeRabbi Yishmael" with no Middah number).
+      if (!ANCHORED_COMPANION_REF_RE.test(link.ref.trim())) {
+        notes.count(`liveBaseline.${kind}DroppedUnanchored`);
+        continue;
+      }
       rawLinks.push({ origin, link, collection });
     }
   }
@@ -456,7 +475,8 @@ export function buildLiveBaselineParallels(
     entries.push(...buildIndexOnlyCompanions(b, 'midrash', notes));
   }
   entries.push(...buildDirectTalmud(bundles, notes));
-  entries.push(...buildMesoratHashas(bundles, notes));
+  const lookup = new BuildOfflineTextLookup(rawDir);
+  entries.push(...buildMesoratHashas(bundles, lookup, notes));
 
   // D-032: Tosefta Kifshutah parallels for any live tractate with an offline raw/tk-cache/<tractate>/ snapshot.
   const baselineSnapshot = [...entries];

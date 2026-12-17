@@ -2,7 +2,7 @@
 
 Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
-System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 7 live catalog tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah across all 8 catalog tractates, public progress checklist & updates page at `/updates`; D-026–D-033). Current status and the active queue live in `TASKS.md`.
+System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 7 live catalog tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah across all 8 catalog tractates, public progress checklist & updates page at `/updates`, cross-catalog data quality & segment-alignment remediation; D-026–D-034). Current status and the active queue live in `TASKS.md`.
 
 ## 1. Tech Stack
 
@@ -55,10 +55,12 @@ yefeh-einayim/
 │   ├── score-mesorat-hashas.ts          # Read-only: verbal-overlap buckets for clusters (caches Hebrew in mh-cache/)
 │   ├── audit-yefeh-einayim.ts           # Read-only: matches a Yefeh Einayim extraction against the data
 │   ├── resolve-yefeh-einayim.ts         # Read-only: proposes exact Sefaria refs for review (currently 2a-5b)
+│   ├── audit-catalog-quality.ts         # Offline cross-catalog quality & ±1 alignment diagnostic (npm run audit:quality, D-034)
 │   ├── lib/
 │   │   ├── mesoratClusters.ts           # Pure clustering + Option 1 rule, shared by audit and build
 │   │   ├── hebrewScoring.ts             # Content-word / phrase-overlap helpers for resolvers & TK miner
-│   │   └── tkProseRefs.ts               # Hebrew prose Yerushalmi citation parser & parallel-marker detector for TK (D-032)
+│   │   ├── tkProseRefs.ts               # Hebrew prose Yerushalmi citation parser & parallel-marker detector for TK (D-032)
+│   │   └── catalogRemediation.ts        # Offline D-034 Tier 1 (adjacent Tosefta dedup, MH intro guard) & Tier 2 (±1 snap-rescue)
 │   └── strategies/                      # Build-time Strategy Pattern modules
 │       ├── strategy.interface.ts
 │       ├── talmudPairs.ts               # Shared: one Talmud pair -> entries both ways + reverse ids (+ provenance)
@@ -140,6 +142,8 @@ yefeh-einayim/
     ├── sefariaLiveClient.test.ts        # Live v3 parsing, Google Translate filter, IndexedDB cache/fallback (D-028)
     ├── hybridRepository.test.ts         # Static Berakhot vs live tractate routing, snippet fallback & D-005 zero-link-fetch guarantee (D-028–D-030)
     ├── liveBaselineParallels.test.ts    # Offline verification of all 7 live tractates' baseline parallels & zero dangling reverseIds (D-030)
+    ├── toseftaKifshutah.test.ts         # Offline verification of TK parallels, clickable provenance & zero prose across all 8 tractates (D-032)
+    ├── catalogQuality.test.ts           # Cross-catalog symmetry, 0 exact/±1 Tosefta collisions, MH stub & Tier 2 snap-rescue invariants (D-034)
     └── pipeline.test.ts                 # Range normalization, deduplication, footnote stripping, and boundary checks
 ```
 
