@@ -1,5 +1,39 @@
 [
   {
+    "id": "p-y-4.4.1--b-29a.13",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:4",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:4:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "29a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Berakhot 29a:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.29a.13",
+    "reverseId": "p-b-29a.13--y-4.4.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Berakhot 3:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.7.1"
+  },
+  {
     "id": "p-y-4.4.1--b-28b.13_14",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -30,6 +64,41 @@
     "sefariaUrl": "https://www.sefaria.org/Berakhot.28b.13-14",
     "reverseId": "p-b-28b.13_14--y-4.4.1",
     "snippetId": null
+  },
+  {
+    "id": "p-y-4.4.1--tosefta-berakhot-lieberman-3.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:4",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:4:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Berakhot (Lieberman)",
+      "sectionId": "Tosefta Berakhot (Lieberman) 3",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Tosefta Berakhot (Lieberman) 3:7",
+      "heRef": "תוספתא ברכות (ליברמן) ג׳:ז׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).3.7",
+    "reverseId": null,
+    "snippetId": "Tosefta Berakhot (Lieberman) 3:7",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Berakhot 3:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.7.1"
   },
   {
     "id": "p-y-4.4.2--b-29b.1_18",

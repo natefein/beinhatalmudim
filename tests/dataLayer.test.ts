@@ -215,8 +215,9 @@ describe('refRange helpers', () => {
     // + 63 precomputed reverse parallel files for the 7 live catalog tractates (D-029),
     // + 1,565 additional baseline parallel files across all 7 live catalog tractates (D-030; 1,628 live files total),
     // + 1 Pesachim section added by Tosefta Kifshutah pilot (D-032; 1,629 live files total),
-    // + 1 coverage.json auto-generated coverage report (D-033).
-    expect(builtFiles().size).toBe(2873);
+    // + 1 coverage.json auto-generated coverage report (D-033),
+    // + 8 pre-baked static Tosefta Berakhot (Lieberman) snippet files for Berakhot TK (D-032).
+    expect(builtFiles().size).toBe(2881);
   });
 });
 
@@ -252,7 +253,7 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
       expect(tr.sources.mesoratHashas.active).toBe(true);
     }
 
-    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(7);
+    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(8);
     expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(1);
     expect(fromRepo!.totals.bySource.yefehEinayim.entries).toBeGreaterThan(100);
   });

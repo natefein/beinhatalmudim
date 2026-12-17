@@ -2,7 +2,7 @@
 
 Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
-System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 7 live catalog tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah across all 7 live Moed tractates, public progress checklist & updates page at `/updates`; D-026–D-033). Current status and the active queue live in `TASKS.md`.
+System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 7 live catalog tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah across all 8 catalog tractates, public progress checklist & updates page at `/updates`; D-026–D-033). Current status and the active queue live in `TASKS.md`.
 
 ## 1. Tech Stack
 
@@ -38,7 +38,7 @@ yefeh-einayim/
 │   ├── mh-cache/                        # Other-tractate amudim, William Davidson Hebrew (.json) + English (.en.json)
 │   ├── ye-cache/                        # Yefeh Einayim resolver cache; texts/ = Midrash sections the snapshot lacks
 │   ├── live-tractates/<tractate>/       # Offline Sefaria link & shape snapshots for the 7 live catalog tractates (D-030)
-│   └── tk-cache/<tractate>/             # Offline Tosefta Kifshutah snapshots & audit reports (all 7 live Moed tractates; D-032)
+│   └── tk-cache/<tractate>/             # Offline Tosefta Kifshutah snapshots & audit reports (all 8 catalog tractates; D-032)
 ├── scripts/
 │   ├── check-berakhot.mjs               # Milestone 0 data audit script (counts, coverage, raw snapshot)
 │   ├── build-berakhot-data.ts           # Orchestrates build-time strategies + live baseline parallels -> outputs public/data/

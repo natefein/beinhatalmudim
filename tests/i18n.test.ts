@@ -37,7 +37,7 @@ const SAMPLES: Record<string, unknown[][]> = {
   updatesSourceToseftaDesc: [['3,310', 8]],
   updatesSourceMidrashDesc: [['2,331', 8]],
   updatesSourceMesoratDesc: [['2,007', 8]],
-  updatesSourceTkDesc: [['603', 5, 8]],
+  updatesSourceTkDesc: [['603', 5, 8], ['703', 8, 8]],
   updatesSourceYeDesc: [['150', 1, 8]],
 };
 

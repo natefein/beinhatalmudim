@@ -9,7 +9,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { TRACTATE_META, type TractateId, isTractateId } from '../src/app/tractates';
+import { TRACTATE_META, type TractateId, isCuratedTractate, isTractateId } from '../src/app/tractates';
 import { extractProseYerushalmiRefs } from './lib/tkProseRefs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -332,35 +332,39 @@ async function main() {
     `  Distinct cited sections for ${TRACTATE}: ${bavliAmudim.size} Bavli amudim, ${jtSections.size} Yerushalmi halakhot`,
   );
 
-  // 3. Fetch ONLY the distinct cited Bavli amudim & Yerushalmi halakhot
-  const sortedBavli = [...bavliAmudim].sort();
-  let done = 0;
-  for (const amud of sortedBavli) {
-    await fetchOrLoad<CachedV3Text>(
-      join(dir, 'talmud-texts', `bavli-${amud}.json`),
-      async () =>
-        compactV3(await fetchJson(`${API}/v3/texts/${encodeURIComponent(`${meta.bavliBook} ${amud}`)}?version=primary`)),
-      `bavli-${amud}`,
-    );
-    done++;
-    if (done % 40 === 0 || done === sortedBavli.length) {
-      console.log(`  Bavli texts: ${done}/${sortedBavli.length} (fetched ${tally.fetched}, cached ${tally.cached})`);
+  // 3. Fetch ONLY the distinct cited Bavli amudim & Yerushalmi halakhot (curated tractates reuse local raw/texts/)
+  if (isCuratedTractate(TRACTATE)) {
+    console.log(`  Using local curated raw/texts/ for ${TRACTATE} (0 extra Talmud text fetches)`);
+  } else {
+    const sortedBavli = [...bavliAmudim].sort();
+    let done = 0;
+    for (const amud of sortedBavli) {
+      await fetchOrLoad<CachedV3Text>(
+        join(dir, 'talmud-texts', `bavli-${amud}.json`),
+        async () =>
+          compactV3(await fetchJson(`${API}/v3/texts/${encodeURIComponent(`${meta.bavliBook} ${amud}`)}?version=primary`)),
+        `bavli-${amud}`,
+      );
+      done++;
+      if (done % 40 === 0 || done === sortedBavli.length) {
+        console.log(`  Bavli texts: ${done}/${sortedBavli.length} (fetched ${tally.fetched}, cached ${tally.cached})`);
+      }
     }
-  }
 
-  const sortedJt = [...jtSections].sort();
-  done = 0;
-  for (const sec of sortedJt) {
-    const slug = sec.replace(/:/g, '-');
-    await fetchOrLoad<CachedV3Text>(
-      join(dir, 'talmud-texts', `yerushalmi-${slug}.json`),
-      async () =>
-        compactV3(await fetchJson(`${API}/v3/texts/${encodeURIComponent(`${meta.yerushalmiBook} ${sec}`)}?version=primary`)),
-      `yerushalmi-${sec}`,
-    );
-    done++;
-    if (done % 25 === 0 || done === sortedJt.length) {
-      console.log(`  Yerushalmi texts: ${done}/${sortedJt.length} (fetched ${tally.fetched}, cached ${tally.cached})`);
+    const sortedJt = [...jtSections].sort();
+    done = 0;
+    for (const sec of sortedJt) {
+      const slug = sec.replace(/:/g, '-');
+      await fetchOrLoad<CachedV3Text>(
+        join(dir, 'talmud-texts', `yerushalmi-${slug}.json`),
+        async () =>
+          compactV3(await fetchJson(`${API}/v3/texts/${encodeURIComponent(`${meta.yerushalmiBook} ${sec}`)}?version=primary`)),
+        `yerushalmi-${sec}`,
+      );
+      done++;
+      if (done % 25 === 0 || done === sortedJt.length) {
+        console.log(`  Yerushalmi texts: ${done}/${sortedJt.length} (fetched ${tally.fetched}, cached ${tally.cached})`);
+      }
     }
   }
 

@@ -27,6 +27,7 @@ import {
 } from '../src/core/types';
 import { type LiveTractateBundle, buildLiveBaselineParallels } from './build-live-tractate-parallels';
 import { cleanText, isBlank, isHadran, plainText, stripNikud } from './cleanText';
+import { buildStaticToseftaSnippet, buildToseftaKifshutahEntries } from './mine-tosefta-kifshutah';
 import { type RawTextResponse, RawStore, pickVersion } from './rawStore';
 import { type TalmudCorpus, amudSortKey, segmentRefs, yerushalmiHebrewTitle } from './refs';
 import { IGNORED_ENGLISH_VERSIONS, SNIPPET_MAX_SEGMENTS, SNIPPET_TRUNCATE_TO } from './strategies/companionCommon';
@@ -406,6 +407,32 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     for (const r of out.mishnahSegments) mishnahSegments.add(r);
   }
 
+  // Curated Berakhot Tosefta Kifshutah entries + static snippet pre-baking (D-032).
+  // Reuses existing static snippets where present and synthesizes only missing Lieberman halakhot
+  // from raw/tk-cache/berakhot/tosefta-chapters/, keeping Berakhot 100% static/offline.
+  const berakhotHadran = new Set(
+    [...bavli, ...yerushalmi].flatMap((s) => s.segments.filter((g) => g.kind === 'hadran').map((g) => g.id)),
+  );
+  const berakhotTkEntries = buildToseftaKifshutahEntries('berakhot', {
+    rawDir: opts.rawDir,
+    bavli: ctx.bavli,
+    yerushalmi: ctx.yerushalmi,
+    hadranLines: berakhotHadran,
+    baselineEntries: allEntries,
+    notes,
+  });
+  for (const e of berakhotTkEntries) {
+    if (e.category === 'tosefta' && e.snippetId && !snippetMap.has(e.snippetId)) {
+      const m = e.targetRef.canonicalRef.match(/ (\d+):(\d+)$/);
+      const ch = m ? Number(m[1]) : 0;
+      const hal = m ? Number(m[2]) : 0;
+      const snip = ch >= 1 && hal >= 1 ? buildStaticToseftaSnippet(opts.rawDir, 'berakhot', ch, hal) : null;
+      if (!snip) continue;
+      snippetMap.set(snip.snippetId, snip);
+    }
+    allEntries.push(e);
+  }
+
   const liveBaseline = buildLiveBaselineParallels(opts.rawDir, notes);
   allLiveEntries.push(...liveBaseline.entries);
 
@@ -452,7 +479,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     notes.count(`entries.${cat}`, list.length);
     notes.count(`uniqueTargets.${cat}`, new Set(list.map((e) => e.targetRef.canonicalRef)).size);
   }
-  for (const p of ['mesorat-hashas', 'yefeh-einayim'] as const) {
+  for (const p of ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah'] as const) {
     for (const cat of CATEGORY_ORDER) {
       const n = entries.filter((e) => e.provenance === p && e.category === cat).length;
       if (n) notes.count(`provenance.${p}.${cat}`, n);

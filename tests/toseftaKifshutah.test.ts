@@ -1,18 +1,19 @@
-// Offline data-integrity & provenance tests for D-032: Tosefta Kifshutah (all 7 live Moed tractates).
+// Offline data-integrity & provenance tests for D-032: Tosefta Kifshutah across all 8 catalog tractates.
 // Verifies:
-//   - Net-new Tosefta Kifshutah parallels exist in live-{pesachim,shabbat,eruvin,yoma,sukkah,megillah,taanit}-*.json
-//     across both `tosefta` and bidirectional `direct-talmud`.
+//   - Net-new Tosefta Kifshutah parallels exist across curated Berakhot (parallels/{bavli,yerushalmi}-*.json)
+//     and all 7 live Moed tractates (parallels/live-<tractate>-*.json) in both `tosefta` and bidirectional `direct-talmud`.
+//   - Every Berakhot TK Tosefta entry resolves to a pre-baked static snippet in public/data/snippets/.
 //   - 100% of TK entries carry structured provenanceRef + provenanceUrl, pure-Hebrew heRef on Tosefta,
 //     and zero commentary prose fields.
 //   - 100% bidirectional reverseId symmetry on all TK two-hop Bavli <-> Yerushalmi pairs.
-//   - ±1 segment snapping rescued drifted links on both tractates, and 1-word false positives are rejected.
+//   - ±1 segment snapping rescued drifted links across tractates, and 1-word false positives are rejected.
 //   - Localized provenanceCreditLabel formats EN & pure-Hebrew HE credits cleanly.
 
 import { describe, expect, it } from 'vitest';
 
 import { provenanceCreditLabel } from '../src/app/i18n';
 import { ParallelService } from '../src/core/parallelService';
-import { liveParallelsFile } from '../src/core/paths';
+import { liveParallelsFile, parallelsFile, snippetFile } from '../src/core/paths';
 import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
 import { StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
 import type { ParallelEntry } from '../src/core/types';
@@ -20,16 +21,17 @@ import { MemoryLiveCache, SefariaLiveClient } from '../src/lib/sefariaLiveClient
 import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
 
 const ACTIVE_TK_TRACTATES = [
-  { id: 'pesachim', book: 'Pesachim', minTosefta: 90, minDirect: 30 },
-  { id: 'shabbat', book: 'Shabbat', minTosefta: 140, minDirect: 24 },
-  { id: 'eruvin', book: 'Eruvin', minTosefta: 110, minDirect: 36 },
-  { id: 'yoma', book: 'Yoma', minTosefta: 55, minDirect: 28 },
-  { id: 'sukkah', book: 'Sukkah', minTosefta: 18, minDirect: 2 },
-  { id: 'megillah', book: 'Megillah', minTosefta: 20, minDirect: 2 },
-  { id: 'taanit', book: 'Taanit', minTosefta: 32, minDirect: 6 },
+  { id: 'berakhot', book: 'Berakhot', curated: true, minTosefta: 28, minDirect: 2 },
+  { id: 'pesachim', book: 'Pesachim', curated: false, minTosefta: 90, minDirect: 30 },
+  { id: 'shabbat', book: 'Shabbat', curated: false, minTosefta: 140, minDirect: 24 },
+  { id: 'eruvin', book: 'Eruvin', curated: false, minTosefta: 110, minDirect: 36 },
+  { id: 'yoma', book: 'Yoma', curated: false, minTosefta: 55, minDirect: 28 },
+  { id: 'sukkah', book: 'Sukkah', curated: false, minTosefta: 18, minDirect: 2 },
+  { id: 'megillah', book: 'Megillah', curated: false, minTosefta: 20, minDirect: 2 },
+  { id: 'taanit', book: 'Taanit', curated: false, minTosefta: 32, minDirect: 6 },
 ] as const;
 
-describe('Tosefta Kifshutah parallels — all 7 live Moed tractates (D-032)', () => {
+describe('Tosefta Kifshutah parallels — all 8 catalog tractates (D-032)', () => {
   const files = builtFiles();
   const tkByTractate = new Map<string, ParallelEntry[]>(ACTIVE_TK_TRACTATES.map((t) => [t.id, []]));
   const otherTk: ParallelEntry[] = [];
@@ -41,7 +43,11 @@ describe('Tosefta Kifshutah parallels — all 7 live Moed tractates (D-032)', ()
     for (const entry of entries) {
       byId.set(entry.id, { file: path, entry });
       if (entry.provenance === 'tosefta-kifshutah') {
-        const matched = ACTIVE_TK_TRACTATES.find((t) => path.startsWith(`parallels/live-${t.id}-`));
+        const matched = ACTIVE_TK_TRACTATES.find((t) =>
+          t.curated
+            ? path.startsWith('parallels/bavli-') || path.startsWith('parallels/yerushalmi-')
+            : path.startsWith(`parallels/live-${t.id}-`),
+        );
         if (matched) tkByTractate.get(matched.id)!.push(entry);
         else otherTk.push(entry);
       }
@@ -83,6 +89,9 @@ describe('Tosefta Kifshutah parallels — all 7 live Moed tractates (D-032)', ()
           expect(e.snippetId, e.id).toBe(e.targetRef.canonicalRef);
           expect(e.targetRef.heRef, e.id).toMatch(/^[א-ת]/);
           expect(e.targetRef.heRef, e.id).not.toMatch(/[A-Za-z]/);
+          if (t.curated) {
+            expect(files.has(snippetFile(e.snippetId!)), `static snippet for ${e.id}`).toBe(true);
+          }
         }
       }
     }
@@ -130,6 +139,8 @@ describe('Tosefta Kifshutah parallels — all 7 live Moed tractates (D-032)', ()
     const meg20a = JSON.parse(files.get(liveParallelsFile('megillah', 'bavli', '20a'))!) as ParallelEntry[];
     const meg24b = JSON.parse(files.get(liveParallelsFile('megillah', 'bavli', '24b'))!) as ParallelEntry[];
     const taa28a = JSON.parse(files.get(liveParallelsFile('taanit', 'bavli', '28a'))!) as ParallelEntry[];
+    const ber41a = JSON.parse(files.get(parallelsFile('bavli', '41a'))!) as ParallelEntry[];
+    const berJt81 = JSON.parse(files.get(parallelsFile('yerushalmi', '8:1'))!) as ParallelEntry[];
 
     expect(
       p80a.some(
@@ -245,6 +256,22 @@ describe('Tosefta Kifshutah parallels — all 7 live Moed tractates (D-032)', ()
           e.targetRef.canonicalRef === 'Tosefta Taanit (Lieberman) 3:4',
       ),
     ).toBe(true);
+    expect(
+      ber41a.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Berakhot 41a:4' &&
+          e.targetRef.canonicalRef === 'Tosefta Berakhot (Lieberman) 4:13',
+      ),
+    ).toBe(true);
+    expect(
+      berJt81.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Jerusalem Talmud Berakhot 8:1:1' &&
+          e.targetRef.canonicalRef === 'Tosefta Berakhot (Lieberman) 5:25',
+      ),
+    ).toBe(true);
   });
 
   it('formats localized EN and pure-Hebrew HE provenance credits with chapter:halakha', () => {
@@ -296,5 +323,12 @@ describe('Tosefta Kifshutah parallels — all 7 live Moed tractates (D-032)', ()
     const taaHe = provenanceCreditLabel(taaSample, 'he')!;
     expect(taaHe).toBe('עפ״י תוספתא כפשוטה ג׳:א׳');
     expect(taaHe).not.toMatch(/[A-Za-z]/);
+
+    const berSample = tkByTractate.get('berakhot')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Berakhot 3:7:1')!;
+    expect(berSample).toBeDefined();
+    expect(provenanceCreditLabel(berSample, 'en')).toBe('via Tosefta Kifshutah 3:7');
+    const berHe = provenanceCreditLabel(berSample, 'he')!;
+    expect(berHe).toBe('עפ״י תוספתא כפשוטה ג׳:ז׳');
+    expect(berHe).not.toMatch(/[A-Za-z]/);
   });
 });

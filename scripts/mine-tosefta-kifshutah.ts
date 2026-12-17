@@ -19,8 +19,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { TRACTATES, TRACTATE_META, type TractateId, isCuratedTractate, isTractateId } from '../src/app/tractates';
 import { diffHebrewLines, lcsMatch, phraseWords, tokenizeWords } from '../src/core/hebrewDiff';
 import { hebrewNumeral } from '../src/core/hebrewNumerals';
-import type { ParallelEntry, RefRange, Talmud } from '../src/core/types';
-import { cleanHebrewText, plainText } from '../src/lib/sanitizeSefariaText';
+import type { ExternalSnippet, ParallelEntry, RefRange, SnippetSegment, Talmud } from '../src/core/types';
+import { cleanHebrewText, cleanText, isBlank, plainText } from '../src/lib/sanitizeSefariaText';
 import type { CachedV3Text, TkLinkRecord, TkShape } from './fetch-tosefta-kifshutah';
 import { contentSequence, contentWords } from './lib/hebrewScoring';
 import { detectParallelMarkers, extractProseYerushalmiRefs } from './lib/tkProseRefs';
@@ -88,6 +88,7 @@ export interface CandidateRecord {
   alreadyInBaseline: boolean;
   baselineMatch: BaselineMatchKind;
   baselineRefs: string[];
+  baselineProvenances: string[];
   metrics: OverlapMetrics;
   accepted: boolean;
   bucket: CandidateBucket;
@@ -108,6 +109,7 @@ export interface TwoHopRecord {
   tkRefs: string[];
   alreadyInBaseline: boolean;
   baselineCategories: string[];
+  baselineProvenances: string[];
   metrics: OverlapMetrics;
   accepted: boolean;
   bucket: CandidateBucket;
@@ -136,6 +138,8 @@ export interface TkMineResult {
     deduplicatedCandidates: {
       total: number;
       alreadyInBaseline: number;
+      alreadyInBaselineSefaria: number;
+      alreadyInBaselineYefehEinayim: number;
       alreadyInBaselineExact: number;
       alreadyInBaselineSameChapter: number;
       netNew: number;
@@ -157,6 +161,8 @@ export interface TkMineResult {
     twoHopBavliYerushalmi: {
       total: number;
       alreadyInBaseline: number;
+      alreadyInBaselineSefaria: number;
+      alreadyInBaselineYefehEinayim: number;
       netNew: number;
       netNewHigh: number;
       netNewMedium: number;
@@ -518,26 +524,31 @@ function checkBaselineTosefta(
   endSeg: number,
   toseftaCh: number,
   toseftaHal: number,
-): { match: BaselineMatchKind; refs: string[] } {
+): { match: BaselineMatchKind; refs: string[]; provenances: string[] } {
   const entries = baseline.toseftaBySection.get(`${talmud}|${sectionId}`) ?? [];
   const exactRefs: string[] = [];
   const chapRefs: string[] = [];
+  const exactProvs = new Set<string>();
+  const chapProvs = new Set<string>();
   for (const e of entries) {
     const s = e.sourceRef.startSegment ?? 1;
     const en = e.sourceRef.endSegment ?? s;
     if (!rangesOverlap(startSeg, endSeg, s, en)) continue;
     const parsed = parseToseftaRef(e.targetRef.canonicalRef);
     if (!parsed || parsed.tractate !== tractateKey || parsed.chapter !== toseftaCh) continue;
+    const prov = e.provenance ?? 'sefaria';
     const chHal = parseToseftaChHal(e.targetRef.canonicalRef);
     if (chHal && chHal.hal === toseftaHal) {
       exactRefs.push(e.targetRef.canonicalRef);
+      exactProvs.add(prov);
     } else {
       chapRefs.push(e.targetRef.canonicalRef);
+      chapProvs.add(prov);
     }
   }
-  if (exactRefs.length > 0) return { match: 'exact', refs: [...new Set(exactRefs)] };
-  if (chapRefs.length > 0) return { match: 'same-chapter', refs: [...new Set(chapRefs)] };
-  return { match: 'none', refs: [] };
+  if (exactRefs.length > 0) return { match: 'exact', refs: [...new Set(exactRefs)], provenances: [...exactProvs].sort() };
+  if (chapRefs.length > 0) return { match: 'same-chapter', refs: [...new Set(chapRefs)], provenances: [...chapProvs].sort() };
+  return { match: 'none', refs: [], provenances: [] };
 }
 
 function checkBaselineTwoHop(
@@ -548,9 +559,10 @@ function checkBaselineTwoHop(
   jtSectionId: string,
   jtStart: number,
   jtEnd: number,
-): { matched: boolean; categories: string[] } {
+): { matched: boolean; categories: string[]; provenances: string[] } {
   const entries = baseline.bavliToJtBySection.get(`bavli|${bavliSectionId}`) ?? [];
   const cats = new Set<string>();
+  const provs = new Set<string>();
   for (const e of entries) {
     if (e.targetRef.sectionId !== jtSectionId) continue;
     const bs = e.sourceRef.startSegment ?? 1;
@@ -559,9 +571,10 @@ function checkBaselineTwoHop(
     const je = e.targetRef.endSegment ?? js;
     if (rangesOverlap(bavliStart, bavliEnd, bs, be) && rangesOverlap(jtStart, jtEnd, js, je)) {
       cats.add(e.category);
+      provs.add(e.provenance ?? 'sefaria');
     }
   }
-  return { matched: cats.size > 0, categories: [...cats] };
+  return { matched: cats.size > 0, categories: [...cats], provenances: [...provs].sort() };
 }
 
 function makeToseftaHeRef(heChapterRef: string | undefined, heBook: string, ch: number, hal: number): string {
@@ -591,13 +604,55 @@ export function mineToseftaKifshutah(
   const baseline = indexBaselineEntries(opts.baselineEntries, meta.bavliBook, meta.yerushalmiBook);
   const tractateKey = meta.bavliBook.toLowerCase().replace(/[^a-z]/g, '');
 
+  const curated = isCuratedTractate(tractate);
+  const curatedJtChapterCache = new Map<number, string[][]>();
+  const getCuratedJtChapter = (ch: number): string[][] => {
+    let parsed = curatedJtChapterCache.get(ch);
+    if (!parsed) {
+      const rawCh = readJson<CachedV3Text>(join(opts.rawDir, 'texts', 'yerushalmi', `${ch}.json`));
+      const heVer =
+        rawCh?.versions.find(
+          (v) =>
+            v.language === 'he' &&
+            v.versionTitle === 'The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015',
+        ) ?? rawCh?.versions.find((v) => v.language === 'he');
+      const arr = Array.isArray(heVer?.text) ? (heVer.text as unknown[]) : [];
+      parsed = arr.map((hal) =>
+        Array.isArray(hal)
+          ? hal.map((seg) => plainText(cleanHebrewText(Array.isArray(seg) ? flattenStrings(seg).join(' ') : String(seg ?? ''))))
+          : [],
+      );
+      curatedJtChapterCache.set(ch, parsed);
+    }
+    return parsed;
+  };
+
   const talmudSegCache = new Map<string, string[]>();
   const getTalmudSegments = (talmud: Talmud, sectionId: string): string[] => {
     const key = `${talmud}|${sectionId}`;
     let segs = talmudSegCache.get(key);
     if (!segs) {
-      const slug = talmud === 'bavli' ? `bavli-${sectionId}.json` : `yerushalmi-${sectionId.replace(/:/g, '-')}.json`;
-      segs = extractSectionSegments(readJson<CachedV3Text>(join(dir, 'talmud-texts', slug)));
+      if (curated) {
+        if (talmud === 'bavli') {
+          const rawAmud = readJson<CachedV3Text>(join(opts.rawDir, 'texts', 'bavli', `${sectionId}.json`));
+          const heVer =
+            rawAmud?.versions.find(
+              (v) => v.language === 'he' && v.versionTitle === 'William Davidson Edition - Vocalized Aramaic',
+            ) ?? rawAmud?.versions.find((v) => v.language === 'he');
+          const txt = heVer?.text;
+          segs = Array.isArray(txt)
+            ? txt.map((seg) => plainText(cleanHebrewText(Array.isArray(seg) ? flattenStrings(seg).join(' ') : String(seg ?? ''))))
+            : [];
+        } else {
+          const [chStr, halStr] = sectionId.split(':');
+          const chNum = Number(chStr);
+          const halNum = Number(halStr);
+          segs = chNum >= 1 && halNum >= 1 ? (getCuratedJtChapter(chNum)[halNum - 1] ?? []) : [];
+        }
+      } else {
+        const slug = talmud === 'bavli' ? `bavli-${sectionId}.json` : `yerushalmi-${sectionId.replace(/:/g, '-')}.json`;
+        segs = extractSectionSegments(readJson<CachedV3Text>(join(dir, 'talmud-texts', slug)));
+      }
       talmudSegCache.set(key, segs);
     }
     return segs;
@@ -836,6 +891,7 @@ export function mineToseftaKifshutah(
           alreadyInBaseline,
           baselineMatch: base.match,
           baselineRefs: base.refs,
+          baselineProvenances: base.provenances,
           metrics,
           accepted: !alreadyInBaseline && isAcceptedTosefta(metrics),
           bucket: classifyBucket(metrics),
@@ -906,6 +962,7 @@ export function mineToseftaKifshutah(
               tkRefs: [dhRef],
               alreadyInBaseline: base.matched,
               baselineCategories: base.categories,
+              baselineProvenances: base.provenances,
               metrics: m,
               accepted,
               bucket: classifyBucket(m),
@@ -953,6 +1010,8 @@ export function mineToseftaKifshutah(
     deduplicatedCandidates: {
       total: allCandidates.length,
       alreadyInBaseline: inBaseline.length,
+      alreadyInBaselineSefaria: inBaseline.filter((c) => c.baselineProvenances.includes('sefaria')).length,
+      alreadyInBaselineYefehEinayim: inBaseline.filter((c) => c.baselineProvenances.includes('yefeh-einayim')).length,
       alreadyInBaselineExact: inBaseline.filter((c) => c.baselineMatch === 'exact').length,
       alreadyInBaselineSameChapter: inBaseline.filter((c) => c.baselineMatch === 'same-chapter').length,
       netNew: netNew.length,
@@ -974,6 +1033,8 @@ export function mineToseftaKifshutah(
     twoHopBavliYerushalmi: {
       total: allTwoHop.length,
       alreadyInBaseline: allTwoHop.length - netNewTwoHop.length,
+      alreadyInBaselineSefaria: allTwoHop.filter((t) => t.alreadyInBaseline && t.baselineProvenances.includes('sefaria')).length,
+      alreadyInBaselineYefehEinayim: allTwoHop.filter((t) => t.alreadyInBaseline && t.baselineProvenances.includes('yefeh-einayim')).length,
       netNew: netNewTwoHop.length,
       netNewHigh: netNewTwoHop.filter((t) => t.bucket === 'high').length,
       netNewMedium: netNewTwoHop.filter((t) => t.bucket === 'medium').length,
@@ -1130,6 +1191,79 @@ export function buildToseftaKifshutahEntries(
   return out;
 }
 
+/**
+ * Synthesizes a static ExternalSnippet for a Lieberman Tosefta halakha directly from
+ * raw/tk-cache/<tractate>/tosefta-chapters/<ch>.json (used by curated Berakhot so all Berakhot
+ * companion snippets stay 100% static/offline without altering existing snippet files, D-032).
+ */
+export function buildStaticToseftaSnippet(
+  rawDir: string,
+  tractate: TractateId,
+  ch: number,
+  hal: number,
+): ExternalSnippet | null {
+  const titles = TK_BOOK_TITLE[tractate];
+  const raw = readJson<CachedV3Text>(join(rawDir, 'tk-cache', tractate, 'tosefta-chapters', `${ch}.json`));
+  if (!raw) return null;
+
+  const heVer = raw.versions.find((v) => v.language === 'he');
+  const enVer = raw.versions.find(
+    (v) =>
+      v.language === 'en' &&
+      (!v.actualLanguage || v.actualLanguage === 'en') &&
+      v.versionTitle !== 'Google Translate',
+  );
+  if (!heVer) return null;
+
+  const toRawLines = (v: { text?: unknown } | undefined): unknown[] => {
+    if (!v) return [];
+    if (Array.isArray(v.text)) return v.text;
+    return typeof v.text === 'string' ? [v.text] : [];
+  };
+  const heArr = toRawLines(heVer);
+  const enArr = toRawLines(enVer);
+  if (hal < 1 || hal > heArr.length) return null;
+
+  const toSeg = (idx: number): SnippetSegment | null => {
+    if (idx < 1 || idx > heArr.length) return null;
+    const rawHe = heArr[idx - 1];
+    const rawEn = enArr[idx - 1];
+    const he = cleanText(Array.isArray(rawHe) ? flattenStrings(rawHe).join(' ') : rawHe);
+    if (isBlank(he)) return null;
+    const en = cleanText(Array.isArray(rawEn) ? flattenStrings(rawEn).join(' ') : rawEn);
+    return {
+      index: idx,
+      ref: `${titles.tosefta} ${ch}:${idx}`,
+      he,
+      en: en || null,
+    };
+  };
+
+  const targetSeg = toSeg(hal);
+  if (!targetSeg) return null;
+  const prevContext = toSeg(hal - 1);
+  const nextContext = toSeg(hal + 1);
+
+  const hasAnyEn = Boolean(targetSeg.en || prevContext?.en || nextContext?.en);
+  const snippetId = `${titles.tosefta} ${ch}:${hal}`;
+  return {
+    snippetId,
+    displayTitle: snippetId,
+    corpus: 'tosefta',
+    collection: titles.tosefta,
+    sefariaUrl: sefariaUrl(snippetId),
+    prevContext,
+    segments: [targetSeg],
+    nextContext,
+    truncated: false,
+    totalSegments: 1,
+    editions: {
+      he: heVer.versionTitle ? { versionTitle: heVer.versionTitle, license: heVer.license || 'unknown' } : null,
+      en: hasAnyEn && enVer?.versionTitle ? { versionTitle: enVer.versionTitle, license: enVer.license || 'unknown' } : null,
+    },
+  };
+}
+
 function mdEscape(s: string): string {
   return s.replace(/\|/g, '\\|').replace(/\n+/g, ' ').trim();
 }
@@ -1203,10 +1337,10 @@ function runCli() {
     `- **Non-catalog Talmud links (audit only):** **${summary.rawLinks.nonCatalogTalmud}**`,
     '',
     '## 2. D-032 Locked Acceptance Results (Post-`±1` Snapping)',
-    `- **Deduplicated Talmud → Tosefta (Lieberman) candidates:** **${summary.deduplicatedCandidates.total}** (already in baseline: **${summary.deduplicatedCandidates.alreadyInBaseline}**; net-new: **${summary.deduplicatedCandidates.netNew}**)`,
+    `- **Deduplicated Talmud → Tosefta (Lieberman) candidates:** **${summary.deduplicatedCandidates.total}** (already in baseline: **${summary.deduplicatedCandidates.alreadyInBaseline}** [Sefaria: **${summary.deduplicatedCandidates.alreadyInBaselineSefaria}**, Yefeh Einayim: **${summary.deduplicatedCandidates.alreadyInBaselineYefehEinayim}**]; net-new: **${summary.deduplicatedCandidates.netNew}**)`,
     `- **Accepted Talmud → Tosefta (\`score >= ${TK_TOSEFTA_MIN_SCORE}\`):** **${summary.deduplicatedCandidates.acceptedTosefta}** (**${summary.deduplicatedCandidates.acceptedBavli}** Bavli · **${summary.deduplicatedCandidates.acceptedYerushalmi}** Yerushalmi)`,
     `  - \`±1\` snapped among accepted: **${summary.deduplicatedCandidates.acceptedSnapped}** (**${summary.deduplicatedCandidates.acceptedSnappedRescued}** rescued from \`< ${TK_TOSEFTA_MIN_SCORE}\`)`,
-    `- **Accepted Two-Hop Bavli ↔ Yerushalmi (High):** **${summary.twoHopBavliYerushalmi.acceptedPairs}** pairs (**${summary.twoHopBavliYerushalmi.acceptedPairs * 2}** bidirectional entries; out of **${summary.twoHopBavliYerushalmi.netNew}** net-new / **${summary.twoHopBavliYerushalmi.total}** total co-cited pairs)`,
+    `- **Accepted Two-Hop Bavli ↔ Yerushalmi (High):** **${summary.twoHopBavliYerushalmi.acceptedPairs}** pairs (**${summary.twoHopBavliYerushalmi.acceptedPairs * 2}** bidirectional entries; out of **${summary.twoHopBavliYerushalmi.netNew}** net-new / **${summary.twoHopBavliYerushalmi.total}** total co-cited pairs; already in baseline: **${summary.twoHopBavliYerushalmi.alreadyInBaseline}** [Sefaria: **${summary.twoHopBavliYerushalmi.alreadyInBaselineSefaria}**, Yefeh Einayim: **${summary.twoHopBavliYerushalmi.alreadyInBaselineYefehEinayim}**])`,
     '',
     '## 3. Accepted Two-Hop Bavli ↔ Yerushalmi Pairs',
     '| # | Bavli Ref | Yerushalmi Ref | Via TK | Score (pw / ov / sh) | Bavli Hebrew | Yerushalmi Hebrew |',

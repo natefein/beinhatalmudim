@@ -223,17 +223,19 @@ describe('provenance and visibility (D-026, D-027)', () => {
   it('keeps the four categories; existing Sefaria entries carry no provenance field', () => {
     expect(new Set(result.entries.map((e) => e.category))).toEqual(new Set(['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash']));
     const provenances = new Set(result.entries.map((e) => e.provenance));
-    expect(provenances).toEqual(new Set([undefined, 'mesorat-hashas', 'yefeh-einayim']));
+    expect(provenances).toEqual(new Set([undefined, 'mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah']));
     expect(result.counts['provenance.mesorat-hashas.direct-talmud']).toBe(190);
     expect(result.counts['provenance.yefeh-einayim.direct-talmud']).toBe(56);
     expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(94);
+    expect(result.counts['provenance.tosefta-kifshutah.tosefta']).toBe(31);
+    expect(result.counts['provenance.tosefta-kifshutah.direct-talmud']).toBe(2);
   });
 
-  it('shows every Mesoret HaShas and Yefeh Einayim entry in the reader (D-027), with the switch-off still working', async () => {
+  it('shows every Mesoret HaShas, Yefeh Einayim and Tosefta Kifshutah entry in the reader (D-027, D-032), with the switch-off still working', async () => {
     expect(HIDDEN_PROVENANCE).toEqual([]);
     const repo = new StaticJsonRepository(inMemoryLoader());
     const service = new ParallelService(repo);
-    const off = new ParallelService(repo, { hiddenProvenance: ['mesorat-hashas', 'yefeh-einayim'] });
+    const off = new ParallelService(repo, { hiddenProvenance: ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah'] });
     let curated = 0;
     for (const t of ['bavli', 'yerushalmi'] as const) {
       for (const s of (await repo.getManifest()).sections[t]) {
@@ -245,7 +247,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
         expect(hidden.filter((e) => e.provenance)).toEqual([]);
       }
     }
-    expect(curated).toBe(190 + 150);
+    expect(curated).toBe(190 + 150 + 33);
     const yer = await service.getParallelsCovering('yerushalmi', '2:8', 6, 7);
     expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(true);
   });

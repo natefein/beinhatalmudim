@@ -325,6 +325,8 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(sourcesSec.textContent).toContain('Direct Talmud Parallels');
     expect(sourcesSec.textContent).toContain('Bavli ↔ Yerushalmi and Bavli ↔ Bavli');
     expect(sourcesSec.textContent).toContain('Tosefta Kifshutah');
+    expect(sourcesSec.textContent).toContain('Live across all 8 catalog tractates');
+    expect(sourcesSec.textContent).toContain('8/8');
     expect(sourcesSec.textContent).toContain('Yefeh Einayim');
     expect(sourcesSec.textContent).toContain('Additional Classical Indices');
 
@@ -373,6 +375,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(main.getAttribute('dir')).toBe('rtl');
     expect(main.textContent).toContain('מאגרי מקבילות ומקורות קלאסיים');
     expect(main.textContent).toContain('מקבילות תלמוד ישירות');
+    expect(main.textContent).toContain('פעיל בכל 8 מסכתות הקטלוג');
     expect(main.textContent).toContain('רשימת מסכתות הש״ס המלאה');
     expect(main.textContent).toContain('סדר זרעים');
     expect(main.textContent).toContain('יכולות הקורא');
