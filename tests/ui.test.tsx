@@ -322,6 +322,8 @@ describe('UpdatesPage at /updates (D-033)', () => {
     // All 4 major sections render with live data
     const sourcesSec = screen.getByRole('region', { name: 'Parallel Corpora & Classical Sources' });
     expect(sourcesSec.textContent).toContain('Mishnah Parallels');
+    expect(sourcesSec.textContent).toContain('Direct Talmud Parallels');
+    expect(sourcesSec.textContent).toContain('Bavli ↔ Yerushalmi and Bavli ↔ Bavli');
     expect(sourcesSec.textContent).toContain('Tosefta Kifshutah');
     expect(sourcesSec.textContent).toContain('Yefeh Einayim');
     expect(sourcesSec.textContent).toContain('Additional Classical Indices');
@@ -342,6 +344,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
 
     const featuresSec = screen.getByRole('region', { name: 'Reader Features' });
     expect(featuresSec.textContent).toContain('Word-level Hebrew diffing');
+    expect(featuresSec.textContent).toContain('clickable Tosefta Kifshutah citations');
     expect(featuresSec.textContent).toContain('Full-text & quick-jump reference search');
 
     // Clicking ← Bein haTalmudim returns cleanly to `/`
@@ -369,9 +372,11 @@ describe('UpdatesPage at /updates (D-033)', () => {
     const main = screen.getByRole('main');
     expect(main.getAttribute('dir')).toBe('rtl');
     expect(main.textContent).toContain('מאגרי מקבילות ומקורות קלאסיים');
+    expect(main.textContent).toContain('מקבילות תלמוד ישירות');
     expect(main.textContent).toContain('רשימת מסכתות הש״ס המלאה');
     expect(main.textContent).toContain('סדר זרעים');
     expect(main.textContent).toContain('יכולות הקורא');
+    expect(main.textContent).toContain('קישורים ישירים לתוספתא כפשוטה');
     expect(main.textContent).not.toMatch(/[A-Za-z]/);
   });
 });

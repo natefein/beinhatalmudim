@@ -178,11 +178,11 @@
     {
       "id": "megillah",
       "mode": "live",
-      "totalParallels": 922,
+      "totalParallels": 947,
       "categories": {
         "sharedMishnah": 95,
-        "directTalmud": 440,
-        "tosefta": 168,
+        "directTalmud": 442,
+        "tosefta": 191,
         "midrash": 219
       },
       "sources": {
@@ -195,8 +195,8 @@
           "count": 116
         },
         "toseftaKifshutah": {
-          "active": false,
-          "count": 0
+          "active": true,
+          "count": 25
         },
         "yefehEinayim": {
           "active": false,
@@ -236,11 +236,11 @@
   ],
   "totals": {
     "tractatesLive": 8,
-    "totalParallels": 13991,
+    "totalParallels": 14016,
     "byCategory": {
       "sharedMishnah": 1402,
-      "directTalmud": 6948,
-      "tosefta": 3310,
+      "directTalmud": 6950,
+      "tosefta": 3333,
       "midrash": 2331
     },
     "bySource": {
@@ -253,8 +253,8 @@
         "entries": 2007
       },
       "toseftaKifshutah": {
-        "tractates": 5,
-        "entries": 603
+        "tractates": 6,
+        "entries": 628
       },
       "yefehEinayim": {
         "tractates": 1,

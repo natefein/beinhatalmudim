@@ -126,6 +126,40 @@
     "snippetId": null
   },
   {
+    "id": "p-megillah-26a.4--jerusalem-talmud-megillah-3.1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "26a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Megillah 26a:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "3:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Megillah 3:1:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.3.1.1",
+    "reverseId": "p-jerusalem-talmud-megillah-3.1.1--megillah-26a.4",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Megillah 2:12:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.2.12.1"
+  },
+  {
     "id": "p-megillah-26a.6_7--jerusalem-talmud-megillah-3.1.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -155,6 +189,41 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.3.1.2",
     "reverseId": "p-jerusalem-talmud-megillah-3.1.2--megillah-26a.6_7",
     "snippetId": null
+  },
+  {
+    "id": "p-megillah-26a.8--tosefta-megillah-lieberman-2.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "26a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Megillah 26a:8"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Megillah (Lieberman)",
+      "sectionId": "Tosefta Megillah (Lieberman) 2",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Tosefta Megillah (Lieberman) 2:17",
+      "heRef": "תוספתא מגילה (ליברמן) ב׳:י״ז"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Megillah_(Lieberman).2.17",
+    "reverseId": null,
+    "snippetId": "Tosefta Megillah (Lieberman) 2:17",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Megillah 2:17:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.2.17.1"
   },
   {
     "id": "p-megillah-26a.9--sifra-metzora-section-5-5",

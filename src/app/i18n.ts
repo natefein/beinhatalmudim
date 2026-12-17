@@ -221,9 +221,9 @@ const en: Messages = {
   updatesSourceMishnahTitle: 'Mishnah Parallels',
   updatesSourceMishnahDesc: (count, tractates) =>
     `${count} shared-Mishnah links live across all ${tractates} catalog tractates, anchored precisely to Mishnah blocks.`,
-  updatesSourceDirectTitle: 'Bavli ↔ Yerushalmi Direct Parallels',
+  updatesSourceDirectTitle: 'Direct Talmud Parallels',
   updatesSourceDirectDesc: (count, tractates) =>
-    `${count} bidirectional Talmud parallels live across all ${tractates} catalog tractates with one-click pivoting.`,
+    `${count} bidirectional Bavli ↔ Yerushalmi and Bavli ↔ Bavli Talmud parallels live across all ${tractates} catalog tractates with one-click pivoting.`,
   updatesSourceToseftaTitle: 'Tosefta Parallels',
   updatesSourceToseftaDesc: (count, tractates) =>
     `${count} Tosefta parallels live across all ${tractates} catalog tractates with edition deduplication.`,
@@ -246,7 +246,7 @@ const en: Messages = {
   updatesFeatureDiff: 'Word-level Hebrew diffing between parallel passages',
   updatesFeatureFilters: 'Four-category parallel filtering (Mishnah, Talmud, Tosefta, Midrash)',
   updatesFeaturePivot: 'One-click “Open as Primary” pivoting between Talmuds and tractates',
-  updatesFeatureProvenance: 'Transparent, clickable scholarly provenance (Yefeh Einayim, Mesoret HaShas, Tosefta Kifshutah)',
+  updatesFeatureProvenance: 'Transparent scholarly provenance (Yefeh Einayim, Mesoret HaShas, and clickable Tosefta Kifshutah citations)',
   updatesFeatureBilingualUi: 'Full English & Hebrew interface toggle',
   updatesFeatureSearch: 'Full-text & quick-jump reference search',
   updatesFeatureAudit: 'Cross-catalog data quality & alignment audit',
@@ -399,9 +399,9 @@ const he: Messages = {
   updatesSourceMishnahTitle: 'מקבילות במשנה',
   updatesSourceMishnahDesc: (count, tractates) =>
     `${count} קישורי משנה משותפת פעילים בכל ${tractates} מסכתות הקטלוג, ממוקדים במדויק בקטעי המשנה.`,
-  updatesSourceDirectTitle: 'מקבילות ישירות בין בבלי לירושלמי',
+  updatesSourceDirectTitle: 'מקבילות תלמוד ישירות',
   updatesSourceDirectDesc: (count, tractates) =>
-    `${count} מקבילות תלמודיות דו־כיווניות פעילות בכל ${tractates} מסכתות הקטלוג עם מעבר בלחיצה אחת.`,
+    `${count} מקבילות תלמוד דו־כיווניות בין בבלי לירושלמי ובין בבלי לבבלי פעילות בכל ${tractates} מסכתות הקטלוג עם מעבר בלחיצה אחת.`,
   updatesSourceToseftaTitle: 'מקבילות בתוספתא',
   updatesSourceToseftaDesc: (count, tractates) =>
     `${count} מקבילות תוספתא פעילות בכל ${tractates} מסכתות הקטלוג עם ניפוי כפילויות בין מהדורות.`,
@@ -423,7 +423,7 @@ const he: Messages = {
   updatesFeatureDiff: 'השוואת מילים בעברית בין קטעים מקבילים',
   updatesFeatureFilters: 'סינון מקבילות לפי ארבע קטגוריות (משנה, תלמוד, תוספתא, מדרש)',
   updatesFeaturePivot: 'מעבר בלחיצה אחת ("פתח כטקסט ראשי") בין התלמודים ובין המסכתות',
-  updatesFeatureProvenance: 'ייחוס מקורות שקוף ולחיץ (יפה עיניים, מסורת הש״ס, תוספתא כפשוטה)',
+  updatesFeatureProvenance: 'ייחוס מחקרי שקוף למקורות המקבילה (יפה עיניים, מסורת הש״ס וקישורים ישירים לתוספתא כפשוטה)',
   updatesFeatureBilingualUi: 'ממשק מלא בעברית ובאנגלית',
   updatesFeatureSearch: 'חיפוש טקסט מלא וקפיצה מהירה למראי מקום',
   updatesFeatureAudit: 'בקרת איכות ויישור מקיפה על פני כל הקטלוג',
