@@ -1,6 +1,6 @@
-// Offline data-integrity & provenance tests for D-032: Tosefta Kifshutah (Pesachim, Shabbat, Eruvin, Yoma).
+// Offline data-integrity & provenance tests for D-032: Tosefta Kifshutah (Pesachim, Shabbat, Eruvin, Yoma, Sukkah).
 // Verifies:
-//   - Net-new Tosefta Kifshutah parallels exist in live-{pesachim,shabbat,eruvin,yoma}-*.json
+//   - Net-new Tosefta Kifshutah parallels exist in live-{pesachim,shabbat,eruvin,yoma,sukkah}-*.json
 //     across both `tosefta` and bidirectional `direct-talmud`.
 //   - 100% of TK entries carry structured provenanceRef + provenanceUrl, pure-Hebrew heRef on Tosefta,
 //     and zero commentary prose fields.
@@ -24,9 +24,10 @@ const ACTIVE_TK_TRACTATES = [
   { id: 'shabbat', book: 'Shabbat', minTosefta: 140, minDirect: 24 },
   { id: 'eruvin', book: 'Eruvin', minTosefta: 110, minDirect: 36 },
   { id: 'yoma', book: 'Yoma', minTosefta: 55, minDirect: 28 },
+  { id: 'sukkah', book: 'Sukkah', minTosefta: 18, minDirect: 2 },
 ] as const;
 
-describe('Tosefta Kifshutah parallels — Pesachim, Shabbat, Eruvin & Yoma (D-032)', () => {
+describe('Tosefta Kifshutah parallels — Pesachim, Shabbat, Eruvin, Yoma & Sukkah (D-032)', () => {
   const files = builtFiles();
   const tkByTractate = new Map<string, ParallelEntry[]>(ACTIVE_TK_TRACTATES.map((t) => [t.id, []]));
   const otherTk: ParallelEntry[] = [];
@@ -122,6 +123,8 @@ describe('Tosefta Kifshutah parallels — Pesachim, Shabbat, Eruvin & Yoma (D-03
     const ejt75 = JSON.parse(files.get(liveParallelsFile('eruvin', 'yerushalmi', '7:5'))!) as ParallelEntry[];
     const y62b = JSON.parse(files.get(liveParallelsFile('yoma', 'bavli', '62b'))!) as ParallelEntry[];
     const yjt72 = JSON.parse(files.get(liveParallelsFile('yoma', 'yerushalmi', '7:2'))!) as ParallelEntry[];
+    const suk7b = JSON.parse(files.get(liveParallelsFile('sukkah', 'bavli', '7b'))!) as ParallelEntry[];
+    const suk43b = JSON.parse(files.get(liveParallelsFile('sukkah', 'bavli', '43b'))!) as ParallelEntry[];
 
     expect(
       p80a.some(
@@ -189,6 +192,22 @@ describe('Tosefta Kifshutah parallels — Pesachim, Shabbat, Eruvin & Yoma (D-03
           e.targetRef.canonicalRef === 'Tosefta Yoma (Lieberman) 3:19',
       ),
     ).toBe(true);
+    expect(
+      suk7b.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Sukkah 7b:6' &&
+          e.targetRef.canonicalRef === 'Tosefta Sukkah (Lieberman) 1:2',
+      ),
+    ).toBe(true);
+    expect(
+      suk43b.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Sukkah 43b:13' &&
+          e.targetRef.canonicalRef === 'Tosefta Sukkah (Lieberman) 3:1',
+      ),
+    ).toBe(true);
   });
 
   it('formats localized EN and pure-Hebrew HE provenance credits with chapter:halakha', () => {
@@ -219,5 +238,12 @@ describe('Tosefta Kifshutah parallels — Pesachim, Shabbat, Eruvin & Yoma (D-03
     const yomaHe = provenanceCreditLabel(yomaSample, 'he')!;
     expect(yomaHe).toBe('עפ״י תוספתא כפשוטה ג׳:י״ט');
     expect(yomaHe).not.toMatch(/[A-Za-z]/);
+
+    const sukSample = tkByTractate.get('sukkah')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Sukkah 2:3:3')!;
+    expect(sukSample).toBeDefined();
+    expect(provenanceCreditLabel(sukSample, 'en')).toBe('via Tosefta Kifshutah 2:3');
+    const sukHe = provenanceCreditLabel(sukSample, 'he')!;
+    expect(sukHe).toBe('עפ״י תוספתא כפשוטה ב׳:ג׳');
+    expect(sukHe).not.toMatch(/[A-Za-z]/);
   });
 });

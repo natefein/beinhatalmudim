@@ -3,7 +3,7 @@
 // over an in-memory build of raw/, so they never depend on public/data on disk).
 
 import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { App } from '../src/App';
 import { DataProvider } from '../src/app/DataProvider';
@@ -35,6 +35,9 @@ function renderAt(url: string) {
 const path = () => window.location.pathname + window.location.search;
 const primary = () => screen.getByRole('main', { name: 'Primary text' });
 
+beforeAll(() => {
+  builtFiles();
+});
 beforeEach(() => {
   window.localStorage.clear();
   (globalThis as { __desktop?: boolean }).__desktop = true;
