@@ -64,6 +64,75 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-pesachim-20b.6--jerusalem-talmud-pesachim-3.6.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "20b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 20b:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "3:6",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Pesachim 3:6:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.3.6.1",
+    "reverseId": "p-jerusalem-talmud-pesachim-3.6.1--pesachim-20b.6",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:10:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.10.1"
+  },
+  {
+    "id": "p-pesachim-20b.6--tosefta-pesachim-lieberman-3.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "20b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 20b:6"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Pesachim (Lieberman)",
+      "sectionId": "Tosefta Pesachim (Lieberman) 3",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Tosefta Pesachim (Lieberman) 3:9",
+      "heRef": "תוספתא פסחים (ליברמן) ג׳:ט׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).3.9",
+    "reverseId": null,
+    "snippetId": "Tosefta Pesachim (Lieberman) 3:9",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:9:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.9.1"
+  },
+  {
     "id": "p-pesachim-20b.6--tosefta-pesachim-1.5",
     "sourceRef": {
       "corpus": "bavli",

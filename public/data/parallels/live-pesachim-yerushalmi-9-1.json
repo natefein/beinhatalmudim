@@ -63,6 +63,41 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-pesachim-9.1.1--tosefta-pesachim-lieberman-8.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "9:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Pesachim 9:1:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Pesachim (Lieberman)",
+      "sectionId": "Tosefta Pesachim (Lieberman) 8",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Tosefta Pesachim (Lieberman) 8:1",
+      "heRef": "תוספתא פסחים (ליברמן) ח׳:א׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).8.1",
+    "reverseId": null,
+    "snippetId": "Tosefta Pesachim (Lieberman) 8:1",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 8:1:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.8.1.2"
+  },
+  {
     "id": "p-jerusalem-talmud-pesachim-9.1.2--pesachim-93a.1_13",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -185,6 +220,40 @@
     "sefariaUrl": "https://www.sefaria.org/Pesachim.66b.1-13",
     "reverseId": "p-pesachim-66b.1_13--jerusalem-talmud-pesachim-9.1.3",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-9.1.3--pesachim-67a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "9:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Pesachim 9:1:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "67a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 67a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.67a.6",
+    "reverseId": "p-pesachim-67a.6--jerusalem-talmud-pesachim-9.1.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 8:4:3",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.8.4.3"
   },
   {
     "id": "p-jerusalem-talmud-pesachim-9.1.3--pesachim-93a.1_13",

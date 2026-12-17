@@ -209,8 +209,9 @@ describe('refRange helpers', () => {
     // + 17 new Midrash snippet files for the approved Yefeh Einayim 6a–10b batch,
     // + 24 for 11a–20b, 21a–30b and 31a–41a, + 17 for 41b–53a and 53b–64a.
     // + 63 precomputed reverse parallel files for the 7 live catalog tractates (D-029),
-    // + 1,565 additional baseline parallel files across all 7 live catalog tractates (D-030; 1,628 live files total).
-    expect(builtFiles().size).toBe(2871);
+    // + 1,565 additional baseline parallel files across all 7 live catalog tractates (D-030; 1,628 live files total),
+    // + 1 Pesachim section added by Tosefta Kifshutah pilot (D-032; 1,629 live files total).
+    expect(builtFiles().size).toBe(2872);
   });
 });
 

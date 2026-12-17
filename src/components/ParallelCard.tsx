@@ -2,7 +2,7 @@
 
 import { CATEGORY_META, glyphFor } from '../app/categories';
 import { useAsync, useData } from '../app/DataProvider';
-import { type Messages, citationLabel, langOf, useI18n } from '../app/i18n';
+import { type Messages, citationLabel, curatedProvenance, langOf, provenanceCreditLabel, useI18n } from '../app/i18n';
 import type { DisplayMode } from '../app/preferences';
 import type { CompanionPassage, ResolvedParallel, TalmudPassage } from '../core/parallelService';
 import type { Edition, ParallelEntry } from '../core/types';
@@ -26,30 +26,51 @@ export function useResolved(entry: ParallelEntry | null) {
 
 export function ParallelCard({ entry, mode, onSelect }: { entry: ParallelEntry; mode: DisplayMode; onSelect: () => void }) {
   const { data } = useResolved(entry);
-  const { lang } = useI18n();
+  const { lang, dir } = useI18n();
   const cite = citationLabel(entry, lang);
+  const prov = curatedProvenance(entry);
+  const creditText = provenanceCreditLabel(entry, lang);
   const first = data?.passage?.kind === 'talmud' ? data.passage.segments[0] : data?.passage?.kind === 'companion' ? data.passage.snippet.segments[0] : undefined;
   return (
-    <button
-      type="button"
-      onClick={onSelect}
-      className="block w-full rounded-lg border border-rule bg-white p-3 text-left transition-colors hover:border-ink-soft/40 hover:bg-chrome"
-    >
-      <span className="flex items-center gap-2">
-        <CategoryBadge category={entry.category} glyph={glyphFor(entry.category, [entry])} size={20} />
-        <span lang={langOf(cite)} className={`text-sm font-medium text-ink ${langOf(cite) === 'he' ? 'font-hebrew text-[15px]' : ''}`}>
-          {cite}
-        </span>
-      </span>
-      {first && (
-        <>
-          <span dir="rtl" lang="he" className="mt-2 block font-hebrew text-lg leading-relaxed text-ink">
-            {clip(toPlain(first.he), 110)}
+    <div className="rounded-lg border border-rule bg-white transition-colors hover:border-ink-soft/40 hover:bg-chrome">
+      <button type="button" onClick={onSelect} className="block w-full p-3 text-left">
+        <span className="flex items-center gap-2">
+          <CategoryBadge category={entry.category} glyph={glyphFor(entry.category, [entry])} size={20} />
+          <span lang={langOf(cite)} className={`text-sm font-medium text-ink ${langOf(cite) === 'he' ? 'font-hebrew text-[15px]' : ''}`}>
+            {cite}
           </span>
-          {mode === 'bilingual' && first.en && <span lang="en" dir="ltr" className="mt-1 block font-serif text-sm leading-snug text-translation">{clip(toPlain(first.en), 140)}</span>}
-        </>
+        </span>
+        {first && (
+          <>
+            <span dir="rtl" lang="he" className="mt-2 block font-hebrew text-lg leading-relaxed text-ink">
+              {clip(toPlain(first.he), 110)}
+            </span>
+            {mode === 'bilingual' && first.en && <span lang="en" dir="ltr" className="mt-1 block font-serif text-sm leading-snug text-translation">{clip(toPlain(first.en), 140)}</span>}
+          </>
+        )}
+      </button>
+      {prov && creditText && (
+        <div dir={dir} className="-mt-1 px-3 pb-2.5 text-xs text-muted">
+          {entry.provenance === 'tosefta-kifshutah' && entry.provenanceUrl ? (
+            <a
+              href={entry.provenanceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              title={entry.provenanceRef ?? undefined}
+              data-provenance={prov}
+              onClick={(e) => e.stopPropagation()}
+              className={`inline-flex items-center gap-0.5 underline decoration-rule underline-offset-4 hover:text-ink ${lang === 'he' ? '' : 'italic'}`}
+            >
+              {creditText} <span aria-hidden>↗</span>
+            </a>
+          ) : (
+            <span data-provenance={prov} className={lang === 'he' ? '' : 'italic'}>
+              {creditText}
+            </span>
+          )}
+        </div>
       )}
-    </button>
+    </div>
   );
 }
 

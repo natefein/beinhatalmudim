@@ -27,6 +27,7 @@ import { MIDRASH_BLOCKLIST } from './strategies/midrashStrategy';
 import type { BuildNotes } from './strategies/strategy.interface';
 import { type TalmudAnchor, pairEntries } from './strategies/talmudPairs';
 import { parseToseftaRef } from './strategies/toseftaStrategy';
+import { buildToseftaKifshutahEntries } from './mine-tosefta-kifshutah';
 
 const PRIMARY_MISHNAH_TYPE: Record<Talmud, string> = {
   bavli: 'mishnah in talmud',
@@ -456,6 +457,21 @@ export function buildLiveBaselineParallels(
   }
   entries.push(...buildDirectTalmud(bundles, notes));
   entries.push(...buildMesoratHashas(bundles, notes));
+
+  // D-032: Tosefta Kifshutah parallels for any live tractate with an offline raw/tk-cache/<tractate>/ snapshot.
+  const baselineSnapshot = [...entries];
+  for (const b of bundles.values()) {
+    entries.push(
+      ...buildToseftaKifshutahEntries(b.tractate, {
+        rawDir,
+        bavli: b.bavli,
+        yerushalmi: b.yerushalmi,
+        hadranLines: b.hadranLines,
+        baselineEntries: baselineSnapshot,
+        notes,
+      }),
+    );
+  }
 
   return { entries, bundles };
 }

@@ -170,7 +170,11 @@ const en: Messages = {
   directParallelIn: { bavli: 'Direct parallel in the Bavli', yerushalmi: 'Direct parallel in the Yerushalmi' },
   directParallelInBoth: 'Direct parallels in the Yerushalmi and the Bavli',
   talmudParallel: { bavli: 'Bavli parallel', yerushalmi: 'Yerushalmi parallel' },
-  viaSource: { 'mesorat-hashas': 'via Mesoret HaShas', 'yefeh-einayim': 'via Yefeh Einayim' },
+  viaSource: {
+    'mesorat-hashas': 'via Mesoret HaShas',
+    'yefeh-einayim': 'via Yefeh Einayim',
+    'tosefta-kifshutah': 'via Tosefta Kifshutah',
+  },
   dibburHamatchil: 's.v.',
   sameMishnahIn: { bavli: 'Same Mishnah in the Bavli', yerushalmi: 'Same Mishnah in the Yerushalmi' },
   primaryText: 'Primary text',
@@ -278,7 +282,11 @@ const he: Messages = {
   directParallelIn: { bavli: 'מקבילה ישירה בבבלי', yerushalmi: 'מקבילה ישירה בירושלמי' },
   directParallelInBoth: 'מקבילות ישירות בירושלמי ובבבלי',
   talmudParallel: { bavli: 'מקבילה בבבלי', yerushalmi: 'מקבילה בירושלמי' },
-  viaSource: { 'mesorat-hashas': 'עפ״י מסורת הש״ס', 'yefeh-einayim': 'עפ״י יפה עיניים' },
+  viaSource: {
+    'mesorat-hashas': 'עפ״י מסורת הש״ס',
+    'yefeh-einayim': 'עפ״י יפה עיניים',
+    'tosefta-kifshutah': 'עפ״י תוספתא כפשוטה',
+  },
   dibburHamatchil: 'ד״ה',
   sameMishnahIn: { bavli: 'אותה משנה בבבלי', yerushalmi: 'אותה משנה בירושלמי' },
   primaryText: 'הטקסט הראשי',
@@ -457,3 +465,15 @@ export function parallelLabel(entry: ParallelEntry, lang: UiLang): string {
 /** The curated source to credit, or null for entries from Sefaria's link graph. */
 export const curatedProvenance = (entry: ParallelEntry): CuratedProvenance | null =>
   entry.provenance && entry.provenance !== 'sefaria' ? entry.provenance : null;
+
+/** Localized provenance credit, appending chapter:halakha when provenanceRef carries one (D-032). */
+export function provenanceCreditLabel(entry: ParallelEntry, lang: UiLang): string | null {
+  const prov = curatedProvenance(entry);
+  if (!prov) return null;
+  const base = MESSAGES[lang].viaSource[prov];
+  if (!entry.provenanceRef) return base;
+  const m = entry.provenanceRef.match(/(\d+):(\d+)(?::\d+)?$/);
+  if (!m) return base;
+  const loc = lang === 'he' ? `${hebrewNumeral(Number(m[1]))}:${hebrewNumeral(Number(m[2]))}` : `${m[1]}:${m[2]}`;
+  return `${base} ${loc}`;
+}

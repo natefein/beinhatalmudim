@@ -15,7 +15,7 @@ import { CATEGORY_ORDER, type ParallelCategory, type ParallelEntry } from '../co
 import { CategoryBadge } from './CategoryBadge';
 import { ParallelCard, PassageView } from './ParallelCard';
 import { glyphFor } from '../app/categories';
-import { citationLabel, curatedProvenance, langOf, parallelLabel, talmudRefLabel, useI18n } from '../app/i18n';
+import { citationLabel, curatedProvenance, langOf, parallelLabel, provenanceCreditLabel, talmudRefLabel, useI18n } from '../app/i18n';
 
 interface CompanionPaneProps {
   loc: ReaderLocation;
@@ -270,14 +270,30 @@ export function CompanionPane(props: CompanionPaneProps) {
           )
         }
         subtitle={entry ? t.fromSource(parallelLabel(entry, lang), source) : ''}
-        credit={
-          entry &&
-          curatedProvenance(entry) && (
-            <span data-provenance={curatedProvenance(entry)} className={`shrink-0 whitespace-nowrap ${lang === 'he' ? '' : 'italic'}`}>
-              · {t.viaSource[curatedProvenance(entry)!]}
+        credit={(() => {
+          const prov = entry ? curatedProvenance(entry) : null;
+          const creditText = entry ? provenanceCreditLabel(entry, lang) : null;
+          if (!prov || !creditText) return null;
+          if (entry?.provenance === 'tosefta-kifshutah' && entry.provenanceUrl) {
+            return (
+              <a
+                href={entry.provenanceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={entry.provenanceRef ?? undefined}
+                data-provenance={prov}
+                className={`shrink-0 whitespace-nowrap underline decoration-rule underline-offset-4 hover:text-ink ${lang === 'he' ? '' : 'italic'}`}
+              >
+                · {creditText} <span aria-hidden>↗</span>
+              </a>
+            );
+          }
+          return (
+            <span data-provenance={prov} className={`shrink-0 whitespace-nowrap ${lang === 'he' ? '' : 'italic'}`}>
+              · {creditText}
             </span>
-          )
-        }
+          );
+        })()}
       >
         {total > 1 && (
           <button type="button" onClick={onShowList} dir={dir} className="mb-3 mx-3 block text-sm text-ink-soft underline decoration-rule underline-offset-4 hover:text-ink">

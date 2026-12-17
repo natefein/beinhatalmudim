@@ -1,5 +1,39 @@
 [
   {
+    "id": "p-jerusalem-talmud-pesachim-3.6.1--pesachim-20b.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "3:6",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Pesachim 3:6:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "20b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 20b:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.20b.6",
+    "reverseId": "p-pesachim-20b.6--jerusalem-talmud-pesachim-3.6.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:10:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.10.1"
+  },
+  {
     "id": "p-jerusalem-talmud-pesachim-3.6.1--pesachim-49a.1",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -30,6 +64,41 @@
     "sefariaUrl": "https://www.sefaria.org/Pesachim.49a.1",
     "reverseId": "p-pesachim-49a.1--jerusalem-talmud-pesachim-3.6.1",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-3.6.1--tosefta-pesachim-lieberman-3.10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "3:6",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Pesachim 3:6:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Pesachim (Lieberman)",
+      "sectionId": "Tosefta Pesachim (Lieberman) 3",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Tosefta Pesachim (Lieberman) 3:10",
+      "heRef": "תוספתא פסחים (ליברמן) ג׳:י׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).3.10",
+    "reverseId": null,
+    "snippetId": "Tosefta Pesachim (Lieberman) 3:10",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:10:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.10.1"
   },
   {
     "id": "p-jerusalem-talmud-pesachim-3.6.3--pesachim-13a.1_17",

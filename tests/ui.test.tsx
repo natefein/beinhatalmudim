@@ -1263,4 +1263,122 @@ describe('Live catalog baseline parallels in the reader (D-030)', () => {
     const link = within(companion()).getByRole('link', { name: /View on Sefaria/ });
     expect(link.getAttribute('href')).toBe('https://www.sefaria.org/Sifrei_Devarim.41.25');
   });
+
+  it('renders clickable Tosefta Kifshutah provenance links in both EN and pure HE (header and list view, D-032)', async () => {
+    const fetchFn = vi.fn(async (url: string) => {
+      if (url.includes('Pesachim%2020b')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Pesachim 20b',
+            heRef: 'פסחים כ׳ ב',
+            versions: [
+              {
+                language: 'he',
+                versionTitle: 'William Davidson Edition - Vocalized Aramaic',
+                license: 'CC-BY-NC',
+                text: Array.from({ length: 12 }, (_, i) => `שורה ${i + 1} ארבעה עשר שחל להיות בשבת מבערין`),
+              },
+              {
+                language: 'en',
+                actualLanguage: 'en',
+                versionTitle: 'William Davidson Edition - English',
+                license: 'CC-BY-NC',
+                text: Array.from({ length: 12 }, (_, i) => `Line ${i + 1}`),
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      if (url.includes('Jerusalem%20Talmud%20Pesachim%203%3A6')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Jerusalem Talmud Pesachim 3:6',
+            heRef: 'ירושלמי פסחים ג׳:ו׳',
+            versions: [
+              {
+                language: 'he',
+                versionTitle: 'Jerusalem Talmud, Guggenheimer',
+                license: 'CC-BY-NC',
+                text: ['משנה: ארבעה עשר שחל להיות בשבת מבערין את הכל מלפני השבת'],
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      if (url.includes('Tosefta%20Pesachim%20(Lieberman)%203')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Tosefta Pesachim (Lieberman) 3',
+            heRef: 'תוספתא פסחים (ליברמן) ג׳',
+            versions: [
+              {
+                language: 'he',
+                versionTitle: 'The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001',
+                license: 'CC-BY',
+                text: Array.from({ length: 12 }, (_, i) => `הלכה ${i + 1} ארבעה עשר שחל להיות בשבת מבערין`),
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      return new Response('Not found', { status: 404 });
+    });
+
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+
+    // 1. Multi-parallel list view on Pesachim 20b:6 shows clickable TK provenance links on cards
+    window.history.replaceState(null, '', '/bavli/pesachim/20b?span=6');
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+    await screen.findByRole('heading', { name: 'Pesachim 20b' });
+    const listLink = await waitFor(() => {
+      const a = companion().querySelector<HTMLAnchorElement>('a[data-provenance="tosefta-kifshutah"]');
+      expect(a).toBeTruthy();
+      return a!;
+    });
+    expect(listLink.getAttribute('href')).toMatch(/^https:\/\/www\.sefaria\.org\/Tosefta_Kifshutah_on_Pesachim\./);
+    expect(listLink.getAttribute('target')).toBe('_blank');
+    expect(listLink.textContent).toMatch(/via Tosefta Kifshutah \d+:\d+/);
+
+    // 2. Open the specific two-hop parallel: header displays clickable EN credit
+    cleanup();
+    window.history.replaceState(
+      null,
+      '',
+      '/bavli/pesachim/20b?span=6&parallel=p-pesachim-20b.6--jerusalem-talmud-pesachim-3.6.1&cat=direct-talmud',
+    );
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+    await screen.findByRole('heading', { name: 'Pesachim 20b' });
+    const headerLinkEn = await waitFor(() => {
+      const a = companion().querySelector<HTMLAnchorElement>('[data-companion-header] a[data-provenance="tosefta-kifshutah"]');
+      expect(a).toBeTruthy();
+      return a!;
+    });
+    expect(headerLinkEn.getAttribute('href')).toBe('https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.10.1');
+    expect(headerLinkEn.getAttribute('target')).toBe('_blank');
+    expect(headerLinkEn.textContent).toContain('via Tosefta Kifshutah 3:10');
+
+    // 3. Switch UI language to Hebrew: renders pure Hebrew credit with gematria ref and zero Latin letters
+    fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
+    await waitFor(() => {
+      const a = companion().querySelector<HTMLAnchorElement>('[data-companion-header] a[data-provenance="tosefta-kifshutah"]');
+      expect(a).toBeTruthy();
+      expect(a!.textContent).toContain('עפ״י תוספתא כפשוטה ג׳:י׳');
+      expect(a!.textContent).not.toMatch(/[A-Za-z]/);
+      expect(a!.getAttribute('href')).toBe('https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.10.1');
+    });
+  });
 });

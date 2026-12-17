@@ -239,12 +239,19 @@ function mergeEntries(entries: ParallelEntry[], notes: Notes): ParallelEntry[] {
     }
     prev.reverseId ??= e.reverseId;
     prev.sourceAnchor ??= e.sourceAnchor;
-    // Provenance (D-026): a pair already in Sefaria's link graph stays 'sefaria' (field omitted), so a
+    // Provenance (D-026, D-032): a pair already in Sefaria's link graph stays 'sefaria' (field omitted), so a
     // curated source citing it never hides it behind the temporary gate; its anchor and note are still kept.
     if ((prev.provenance ?? 'sefaria') !== (e.provenance ?? 'sefaria')) {
       notes.count('entries.mergedAcrossProvenance');
       notes.flag(`Curated and Sefaria sources found the same pair: ${key} (${prev.provenance ?? 'sefaria'} + ${e.provenance ?? 'sefaria'})`);
-      if (!prev.provenance || !e.provenance) delete prev.provenance;
+      if (!prev.provenance || !e.provenance) {
+        delete prev.provenance;
+        delete prev.provenanceRef;
+        delete prev.provenanceUrl;
+      }
+    } else if (prev.provenance) {
+      if (e.provenanceRef && !prev.provenanceRef) prev.provenanceRef = e.provenanceRef;
+      if (e.provenanceUrl && !prev.provenanceUrl) prev.provenanceUrl = e.provenanceUrl;
     }
   }
   return [...merged.values()];
@@ -577,6 +584,7 @@ function printSummary(r: BuildResult, outDir: string): void {
     ['Mesoret HaShas snippets / without English', `${n('mesorat.snippets')} / ${n('mesorat.snippetsWithoutEnglish')}`],
     ['Mesoret HaShas live reverse entries / sections', `${n('mesorat.liveReverseEntries')} / ${n('mesorat.liveReverseSections')}`],
     ['Live tractate baseline entries / sections', `${n('liveBaseline.totalEntries')} / ${n('liveBaseline.totalSections')}`],
+    ['Tosefta Kifshutah live entries (tosefta / two-hop pairs / ±1 snapped)', `${n('toseftaKifshutah.toseftaEntries')} / ${n('toseftaKifshutah.twoHopPairs')} / ${n('toseftaKifshutah.snappedAccepted')}`],
     ['Yefeh Einayim approved / midrash entries / Yerushalmi pairs', `${n('yefehEinayim.approvedIn')} / ${n('yefehEinayim.midrashEntries')} / ${n('yefehEinayim.talmudPairs')}`],
     ['Curated entries (hidden in UI): Mesoret HaShas direct-talmud / Yefeh Einayim direct-talmud + midrash', `${n('provenance.mesorat-hashas.direct-talmud')} / ${n('provenance.yefeh-einayim.direct-talmud')} + ${n('provenance.yefeh-einayim.midrash')}`],
     ['Files written', String(r.files.size)],

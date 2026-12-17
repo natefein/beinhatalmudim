@@ -16,7 +16,7 @@ export type ParallelCategory =
  * How a parallel was found (D-026) — tracked separately from its category, so curated sources slot into
  * the four existing groups instead of adding new ones. Omitted on an entry = 'sefaria' (Sefaria's link graph).
  */
-export type Provenance = 'sefaria' | 'mesorat-hashas' | 'yefeh-einayim';
+export type Provenance = 'sefaria' | 'mesorat-hashas' | 'yefeh-einayim' | 'tosefta-kifshutah';
 
 /** Display order of the companion-pane groups (D-003). */
 export const CATEGORY_ORDER: readonly ParallelCategory[] = [
@@ -103,8 +103,12 @@ export interface ParallelEntry {
   note: string | null;
   /** Yefeh Einayim dibbur hamatchil, on the entry anchored in the Bavli line it quotes (D-026). */
   sourceAnchor: string | null;
-  /** How the link was found (D-026). Omitted = 'sefaria'; set only for curated sources. */
+  /** How the link was found (D-026, D-032). Omitted = 'sefaria'; set only for curated/mined sources. */
   provenance?: Provenance;
+  /** Exact source comment ref for provenance attribution (e.g. "Tosefta Kifshutah on Pesachim 1:1:2", D-032). */
+  provenanceRef?: string | null;
+  /** Direct Sefaria URL to the provenance comment (D-032). */
+  provenanceUrl?: string | null;
   sefariaUrl: string;
   /** Berakhot Talmud targets only: id of the entry pointing back from the target (pivot flow). */
   reverseId: string | null;

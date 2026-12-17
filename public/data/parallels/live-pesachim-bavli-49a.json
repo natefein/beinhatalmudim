@@ -1,5 +1,39 @@
 [
   {
+    "id": "p-pesachim-49a.1--jerusalem-talmud-pesachim-1.8.2_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "49a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Pesachim 49a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "1:8",
+      "startSegment": 2,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Pesachim 1:8:2-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.1.8.2-8",
+    "reverseId": "p-jerusalem-talmud-pesachim-1.8.2_8--pesachim-49a.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:10:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.10.2"
+  },
+  {
     "id": "p-pesachim-49a.1--jerusalem-talmud-pesachim-3.6.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,6 +64,41 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.3.6.1",
     "reverseId": "p-jerusalem-talmud-pesachim-3.6.1--pesachim-49a.1",
     "snippetId": null
+  },
+  {
+    "id": "p-pesachim-49a.1--tosefta-pesachim-lieberman-3.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "49a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Pesachim 49a:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Pesachim (Lieberman)",
+      "sectionId": "Tosefta Pesachim (Lieberman) 3",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Tosefta Pesachim (Lieberman) 3:10",
+      "heRef": "תוספתא פסחים (ליברמן) ג׳:י׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).3.10",
+    "reverseId": null,
+    "snippetId": "Tosefta Pesachim (Lieberman) 3:10",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:10:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.10.2"
   },
   {
     "id": "p-pesachim-49a.2--tosefta-pesachim-3.9",
@@ -319,6 +388,76 @@
     "reverseId": "p-b-49b.7_8--pesachim-49a.5_6",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-49a.7--tosefta-pesachim-lieberman-3.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "49a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Pesachim 49a:7"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Pesachim (Lieberman)",
+      "sectionId": "Tosefta Pesachim (Lieberman) 3",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Tosefta Pesachim (Lieberman) 3:12",
+      "heRef": "תוספתא פסחים (ליברמן) ג׳:י״ב"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).3.12",
+    "reverseId": null,
+    "snippetId": "Tosefta Pesachim (Lieberman) 3:12",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:12:3",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.12.3"
+  },
+  {
+    "id": "p-pesachim-49a.11--tosefta-pesachim-lieberman-3.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "49a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Pesachim 49a:11"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Pesachim (Lieberman)",
+      "sectionId": "Tosefta Pesachim (Lieberman) 3",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Tosefta Pesachim (Lieberman) 3:12",
+      "heRef": "תוספתא פסחים (ליברמן) ג׳:י״ב"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).3.12",
+    "reverseId": null,
+    "snippetId": "Tosefta Pesachim (Lieberman) 3:12",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:12:5",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.12.5"
   },
   {
     "id": "p-pesachim-49a.19--tanna-debei-eliyahu-rabbah-12.1",

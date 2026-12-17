@@ -16,7 +16,13 @@ export function pairEntries(
   category: ParallelCategory,
   bavli: TalmudAnchor,
   yerushalmi: TalmudAnchor,
-  opts: { linkTypes: string[]; note: string | null; provenance?: Provenance },
+  opts: {
+    linkTypes: string[];
+    note: string | null;
+    provenance?: Provenance;
+    provenanceRef?: string;
+    provenanceUrl?: string;
+  },
 ): ParallelEntry[] {
   const make = (source: RefRange, target: RefRange, reverseSource: RefRange, reverseTarget: RefRange): ParallelEntry => ({
     id: parallelId(source, target),
@@ -31,6 +37,8 @@ export function pairEntries(
     reverseId: parallelId(reverseSource, reverseTarget),
     snippetId: null,
     ...(opts.provenance ? { provenance: opts.provenance } : {}),
+    ...(opts.provenanceRef ? { provenanceRef: opts.provenanceRef } : {}),
+    ...(opts.provenanceUrl ? { provenanceUrl: opts.provenanceUrl } : {}),
   });
   return [
     ...bavli.pieces.map((p) => make(p, yerushalmi.cap, yerushalmi.cap, bavli.cap)),

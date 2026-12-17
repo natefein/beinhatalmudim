@@ -1,5 +1,39 @@
 [
   {
+    "id": "p-jerusalem-talmud-pesachim-5.8.1--pesachim-65a.8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "5:8",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Pesachim 5:8:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "65a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Pesachim 65a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.65a.8",
+    "reverseId": "p-pesachim-65a.8--jerusalem-talmud-pesachim-5.8.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 4:12:6",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.12.6"
+  },
+  {
     "id": "p-jerusalem-talmud-pesachim-5.8.1--pesachim-64a.15",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -30,6 +64,41 @@
     "sefariaUrl": "https://www.sefaria.org/Pesachim.64a.15",
     "reverseId": "p-pesachim-64a.15--jerusalem-talmud-pesachim-5.8.1",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-5.8.1--tosefta-pesachim-lieberman-4.12",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "5:8",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Pesachim 5:8:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Pesachim (Lieberman)",
+      "sectionId": "Tosefta Pesachim (Lieberman) 4",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Tosefta Pesachim (Lieberman) 4:12",
+      "heRef": "תוספתא פסחים (ליברמן) ד׳:י״ב"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).4.12",
+    "reverseId": null,
+    "snippetId": "Tosefta Pesachim (Lieberman) 4:12",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 4:12:6",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.12.6"
   },
   {
     "id": "p-jerusalem-talmud-pesachim-5.8.2--pesachim-65b.1_13",
