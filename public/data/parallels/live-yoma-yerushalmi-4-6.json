@@ -1,5 +1,39 @@
 [
   {
+    "id": "p-jerusalem-talmud-yoma-4.6.1--yoma-45a.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "4:6",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Yoma 4:6:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "45a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Yoma 45a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.45a.7",
+    "reverseId": "p-yoma-45a.7--jerusalem-talmud-yoma-4.6.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 2:11:8",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.2.11.8"
+  },
+  {
     "id": "p-jerusalem-talmud-yoma-4.6.1--yoma-43b.16",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -30,6 +64,41 @@
     "sefariaUrl": "https://www.sefaria.org/Yoma.43b.16",
     "reverseId": "p-yoma-43b.16--jerusalem-talmud-yoma-4.6.1",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-4.6.1--tosefta-yoma-lieberman-2.11",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "4:6",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Yoma 4:6:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yoma (Lieberman)",
+      "sectionId": "Tosefta Yoma (Lieberman) 2",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Tosefta Yoma (Lieberman) 2:11",
+      "heRef": "תוספתא יומא (ליברמן) ב׳:י״א"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma_(Lieberman).2.11",
+    "reverseId": null,
+    "snippetId": "Tosefta Yoma (Lieberman) 2:11",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 2:11:8",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.2.11.8"
   },
   {
     "id": "p-jerusalem-talmud-yoma-4.6.2--yoma-45b.1_11",

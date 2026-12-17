@@ -62,6 +62,40 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-yoma-65a.15--jerusalem-talmud-yoma-6.1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "65a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Yoma 65a:15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "6:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Yoma 6:1:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.6.1.1",
+    "reverseId": "p-jerusalem-talmud-yoma-6.1.1--yoma-65a.15",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 3:9:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.9.2"
+  },
+  {
     "id": "p-yoma-65a.15--shevuot-11a.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -93,5 +127,40 @@
     "reverseId": null,
     "snippetId": "Shevuot 11a:10",
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-65a.15--tosefta-yoma-lieberman-3.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "65a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Yoma 65a:15"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yoma (Lieberman)",
+      "sectionId": "Tosefta Yoma (Lieberman) 3",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Tosefta Yoma (Lieberman) 3:9",
+      "heRef": "תוספתא יומא (ליברמן) ג׳:ט׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma_(Lieberman).3.9",
+    "reverseId": null,
+    "snippetId": "Tosefta Yoma (Lieberman) 3:9",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 3:9:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.9.2"
   }
 ]

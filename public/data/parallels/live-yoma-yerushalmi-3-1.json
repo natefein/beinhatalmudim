@@ -1,5 +1,39 @@
 [
   {
+    "id": "p-jerusalem-talmud-yoma-3.1.1--yoma-28b.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "3:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Yoma 3:1:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "28b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Yoma 28b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.28b.1",
+    "reverseId": "p-yoma-28b.1--jerusalem-talmud-yoma-3.1.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 1:15:3",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.1.15.3"
+  },
+  {
     "id": "p-jerusalem-talmud-yoma-3.1.1--yoma-28a.10_11",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -30,6 +64,41 @@
     "sefariaUrl": "https://www.sefaria.org/Yoma.28a.10-11",
     "reverseId": "p-yoma-28a.10_11--jerusalem-talmud-yoma-3.1.1",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-3.1.1--tosefta-yoma-lieberman-1.15",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "3:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Yoma 3:1:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yoma (Lieberman)",
+      "sectionId": "Tosefta Yoma (Lieberman) 1",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Tosefta Yoma (Lieberman) 1:15",
+      "heRef": "תוספתא יומא (ליברמן) א׳:ט״ו"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma_(Lieberman).1.15",
+    "reverseId": null,
+    "snippetId": "Tosefta Yoma (Lieberman) 1:15",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 1:15:3",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.1.15.3"
   },
   {
     "id": "p-jerusalem-talmud-yoma-3.1.2--yoma-28b.1_16",

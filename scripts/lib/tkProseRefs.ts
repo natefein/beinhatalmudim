@@ -87,9 +87,11 @@ export function extractProseYerushalmiRefs(
       continue;
     }
 
-    // Strip optional self-tractate name or "כאן" / "שלנו"
+    // Strip optional self-tractate name (incl. Yoma's "כיפורים"/"כפורים" alias) or "כאן" / "שלנו"
+    const selfAliases = tractate === 'yoma' ? [selfHe, 'כיפורים', 'כפורים'] : [selfHe];
+    const selfPattern = selfAliases.map((a) => `ב?${a}`).join('|');
     const cleaned = win
-      .replace(new RegExp(`^\\s*(?:מסכת\\s+)?(?:ב?${selfHe}|כאן|שלנו|דידן|הכא)\\s*`), ' ')
+      .replace(new RegExp(`^\\s*(?:מסכת\\s+)?(?:${selfPattern}|כאן|שלנו|דידן|הכא)\\s*`), ' ')
       .trim();
 
     // 1. רפ"X (Reish Perek X -> X:1) or ספ"X (Sof Perek X -> X:lastHal)

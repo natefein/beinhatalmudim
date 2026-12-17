@@ -1,5 +1,39 @@
 [
   {
+    "id": "p-jerusalem-talmud-yoma-5.7.1--yoma-61a.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:7",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:7:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "61a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Yoma 61a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.61a.7",
+    "reverseId": "p-yoma-61a.7--jerusalem-talmud-yoma-5.7.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 3:5:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.5.1"
+  },
+  {
     "id": "p-jerusalem-talmud-yoma-5.7.1--yoma-60a.9_10",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -30,6 +64,111 @@
     "sefariaUrl": "https://www.sefaria.org/Yoma.60a.9-10",
     "reverseId": "p-yoma-60a.9_10--jerusalem-talmud-yoma-5.7.1",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-5.7.1--tosefta-yoma-lieberman-3.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:7",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:7:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yoma (Lieberman)",
+      "sectionId": "Tosefta Yoma (Lieberman) 3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tosefta Yoma (Lieberman) 3:2",
+      "heRef": "תוספתא יומא (ליברמן) ג׳:ב׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma_(Lieberman).3.2",
+    "reverseId": null,
+    "snippetId": "Tosefta Yoma (Lieberman) 3:2",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 3:2:14",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.2.14"
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-5.7.1--tosefta-yoma-lieberman-3.5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:7",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:7:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yoma (Lieberman)",
+      "sectionId": "Tosefta Yoma (Lieberman) 3",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Tosefta Yoma (Lieberman) 3:5",
+      "heRef": "תוספתא יומא (ליברמן) ג׳:ה׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma_(Lieberman).3.5",
+    "reverseId": null,
+    "snippetId": "Tosefta Yoma (Lieberman) 3:5",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 3:5:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.5.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-5.7.1--tosefta-yoma-lieberman-3.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:7",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:7:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yoma (Lieberman)",
+      "sectionId": "Tosefta Yoma (Lieberman) 3",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Tosefta Yoma (Lieberman) 3:6",
+      "heRef": "תוספתא יומא (ליברמן) ג׳:ו׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma_(Lieberman).3.6",
+    "reverseId": null,
+    "snippetId": "Tosefta Yoma (Lieberman) 3:6",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 3:6:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.6.2"
   },
   {
     "id": "p-jerusalem-talmud-yoma-5.7.2--yoma-60a.1_12",
@@ -155,6 +294,41 @@
     "sefariaUrl": "https://www.sefaria.org/Yoma.61b.1-10",
     "reverseId": "p-yoma-61b.1_10--jerusalem-talmud-yoma-5.7.5",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-5.7.5--tosefta-yoma-lieberman-3.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:7",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:7:5"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yoma (Lieberman)",
+      "sectionId": "Tosefta Yoma (Lieberman) 3",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Tosefta Yoma (Lieberman) 3:7",
+      "heRef": "תוספתא יומא (ליברמן) ג׳:ז׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma_(Lieberman).3.7",
+    "reverseId": null,
+    "snippetId": "Tosefta Yoma (Lieberman) 3:7",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 3:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.7.1"
   },
   {
     "id": "p-jerusalem-talmud-yoma-5.7.5--sifra-acharei-mot-section-4-3",

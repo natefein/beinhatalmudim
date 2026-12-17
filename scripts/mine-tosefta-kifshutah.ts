@@ -44,7 +44,7 @@ export const TK_BOOK_TITLE: Record<TractateId, { tk: string; tosefta: string }> 
   shabbat: { tk: 'Tosefta Kifshutah on Shabbat', tosefta: 'Tosefta Shabbat (Lieberman)' },
   eruvin: { tk: 'Tosefta Kifshutah on Eruvin', tosefta: 'Tosefta Eruvin (Lieberman)' },
   pesachim: { tk: 'Tosefta Kifshutah on Pesachim', tosefta: 'Tosefta Pesachim (Lieberman)' },
-  yoma: { tk: 'Tosefta Kifshutah on Kippurim', tosefta: 'Tosefta Yoma (Lieberman)' },
+  yoma: { tk: 'Tosefta Kifshutah on Yoma', tosefta: 'Tosefta Yoma (Lieberman)' },
   sukkah: { tk: 'Tosefta Kifshutah on Sukkah', tosefta: 'Tosefta Sukkah (Lieberman)' },
   megillah: { tk: 'Tosefta Kifshutah on Megillah', tosefta: 'Tosefta Megillah (Lieberman)' },
   taanit: { tk: 'Tosefta Kifshutah on Taanit', tosefta: 'Tosefta Taanit (Lieberman)' },
