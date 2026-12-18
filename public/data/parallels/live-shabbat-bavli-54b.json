@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-shabbat-54b.1_21--jerusalem-talmud-beitzah-2.8.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "54b",
+      "startSegment": 1,
+      "endSegment": 21,
+      "canonicalRef": "Shabbat 54b:1-21"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:8",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:8:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.8.3",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.8.3--shabbat-54b.1_21",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-54b.1_21--jerusalem-talmud-shabbat-5.3.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -135,13 +166,12 @@
       "canonicalRef": "Shabbat 54b:18-19"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 23a",
+      "sectionId": "23a",
       "startSegment": 11,
       "endSegment": 11,
-      "canonicalRef": "Beitzah 23a:11",
-      "heRef": "ביצה כ״ג א:י״א"
+      "canonicalRef": "Beitzah 23a:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -153,8 +183,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.23a.11",
-    "reverseId": null,
-    "snippetId": "Beitzah 23a:11",
+    "reverseId": "p-beitzah-23a.11--shabbat-54b.18_19",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

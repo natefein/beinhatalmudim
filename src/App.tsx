@@ -8,7 +8,7 @@ import { MESSAGES, type UiLang, UiLangContext, talmudRefLabel } from './app/i18n
 import { useParallelDiff } from './app/parallelDiff';
 import { type DisplayMode, useDisplayMode, useHiddenCategories, useUiLang } from './app/preferences';
 import { type ScrollAnchor, captureAnchor, restoreAnchor } from './app/scrollAnchor';
-import { type TractateId, firstSectionId, getTractateSectionSummaries, isCuratedTractate, tractateIdForBookTitle } from './app/tractates';
+import { type TractateId, defaultSectionForTractate, firstSectionId, getTractateSectionSummaries, isCuratedTractate, tractateIdForBookTitle } from './app/tractates';
 import { DESKTOP_QUERY, useMediaQuery } from './app/useMediaQuery';
 import { type ReaderLocation, openedCompanionHere, useReaderLocation } from './app/urlState';
 import { AboutDialog } from './components/AboutDialog';
@@ -278,8 +278,14 @@ function Reader({
         mode={mode}
         hidden={hidden}
         onGoHome={onGoHome}
-        onSwitchTalmud={(nextTalmud) => navigateSection(firstSectionId(nextTalmud, loc.tractate), nextTalmud, loc.tractate)}
-        onSwitchTractate={(nextTractate) => navigateSection(firstSectionId(loc.talmud, nextTractate), loc.talmud, nextTractate)}
+        onSwitchTalmud={(nextTalmud) => {
+          const def = defaultSectionForTractate(loc.tractate, nextTalmud);
+          navigateSection(def.sectionId, def.talmud, loc.tractate);
+        }}
+        onSwitchTractate={(nextTractate) => {
+          const def = defaultSectionForTractate(nextTractate, loc.talmud);
+          navigateSection(def.sectionId, def.talmud, nextTractate);
+        }}
         onNavigateSection={(id) => navigateSection(id)}
         onToggleCategory={toggleHidden}
         onSetMode={changeMode}

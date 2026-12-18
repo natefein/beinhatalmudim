@@ -10,7 +10,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { TRACTATES, TRACTATE_META, type TractateId, getTractateSectionIds, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
+import { TRACTATES, TRACTATE_META, type TractateId, getTractateSectionIds, hasTalmud, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
 import type { CompanionCorpus, ParallelEntry, RefRange, Talmud } from '../src/core/types';
 import type { CompactLink, LiveTractateShape } from './fetch-live-tractate-links';
 import { clusterBavliLinks, isOption1, type Cluster, type MesoratRawLink } from './lib/mesoratClusters';
@@ -154,6 +154,7 @@ function restrictToMishnahBlock(corpus: TalmudCorpus, pieces: RefRange[], blockL
 }
 
 function buildSharedMishnah(b: LiveTractateBundle, notes: BuildNotes): ParallelEntry[] {
+  if (!hasTalmud(b.tractate, 'bavli') || !hasTalmud(b.tractate, 'yerushalmi')) return [];
   const chapterLengths = new Map(Object.entries(b.shape.mishnahChapters).map(([ch, n]) => [Number(ch), n]));
   const anchors = new Map<string, { bavli: Map<string, TalmudAnchor>; yerushalmi: Map<string, TalmudAnchor> }>();
   const slot = (k: string) => {
@@ -206,8 +207,8 @@ function buildDirectTalmud(bundles: Map<TractateId, LiveTractateBundle>, notes: 
   const bavliByBook = new Map<string, LiveTractateBundle>();
   const jtByBook = new Map<string, LiveTractateBundle>();
   for (const b of bundles.values()) {
-    bavliByBook.set(b.bavli.book, b);
-    jtByBook.set(b.yerushalmi.book, b);
+    if (hasTalmud(b.tractate, 'bavli')) bavliByBook.set(b.bavli.book, b);
+    if (hasTalmud(b.tractate, 'yerushalmi')) jtByBook.set(b.yerushalmi.book, b);
   }
 
   const pairs = new Map<string, { bBundle: LiveTractateBundle; yBundle: LiveTractateBundle; bavliRef: string; yerRef: string; types: Set<string> }>();
@@ -260,6 +261,7 @@ function buildMesoratHashas(
   const crossLiveSeen = new Set<string>();
 
   for (const b of bundles.values()) {
+    if (!hasTalmud(b.tractate, 'bavli')) continue;
     const heRefByTarget = new Map<string, string>();
     for (const l of b.links.bavli) {
       if (l.category === 'Talmud' && l.sourceHeRef) heRefByTarget.set(l.ref, l.sourceHeRef);

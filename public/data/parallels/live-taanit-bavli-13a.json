@@ -1,5 +1,67 @@
 [
   {
+    "id": "p-taanit-13a.1_13--jerusalem-talmud-beitzah-2.2.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "13a",
+      "startSegment": 1,
+      "endSegment": 13,
+      "canonicalRef": "Taanit 13a:1-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:2:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.2.3",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.2.3--taanit-13a.1_13",
+    "snippetId": null
+  },
+  {
+    "id": "p-taanit-13a.1_13--jerusalem-talmud-moed-katan-3.5.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "13a",
+      "startSegment": 1,
+      "endSegment": 13,
+      "canonicalRef": "Taanit 13a:1-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Moed Katan",
+      "sectionId": "3:5",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Jerusalem Talmud Moed Katan 3:5:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.3.5.17",
+    "reverseId": "p-jerusalem-talmud-moed-katan-3.5.17--taanit-13a.1_13",
+    "snippetId": null
+  },
+  {
     "id": "p-taanit-13a.1_13--jerusalem-talmud-yoma-8.1.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -167,13 +229,12 @@
       "canonicalRef": "Taanit 13a:11-12"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Moed Katan",
-      "sectionId": "Moed Katan 17b",
+      "sectionId": "17b",
       "startSegment": 15,
       "endSegment": 16,
-      "canonicalRef": "Moed Katan 17b:15-16",
-      "heRef": "מועד קטן י״ז ב:ט״ו-ט״ז"
+      "canonicalRef": "Moed Katan 17b:15-16"
     },
     "category": "direct-talmud",
     "sources": [
@@ -185,8 +246,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Moed_Katan.17b.15-16",
-    "reverseId": null,
-    "snippetId": "Moed Katan 17b:15-16",
+    "reverseId": "p-moed-katan-17b.15_16--taanit-13a.11_12",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

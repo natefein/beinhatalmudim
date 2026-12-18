@@ -16,7 +16,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-import { TRACTATES, TRACTATE_META, type TractateId, isCuratedTractate, isTractateId } from '../src/app/tractates';
+import { TRACTATES, TRACTATE_META, type TractateId, hasTalmud, isCuratedTractate, isTractateId } from '../src/app/tractates';
 import { diffHebrewLines, lcsMatch, phraseWords, tokenizeWords } from '../src/core/hebrewDiff';
 import { hebrewNumeral } from '../src/core/hebrewNumerals';
 import type { ExternalSnippet, ParallelEntry, RefRange, SnippetSegment, Talmud } from '../src/core/types';
@@ -44,10 +44,15 @@ export const TK_BOOK_TITLE: Record<TractateId, { tk: string; tosefta: string }> 
   shabbat: { tk: 'Tosefta Kifshutah on Shabbat', tosefta: 'Tosefta Shabbat (Lieberman)' },
   eruvin: { tk: 'Tosefta Kifshutah on Eruvin', tosefta: 'Tosefta Eruvin (Lieberman)' },
   pesachim: { tk: 'Tosefta Kifshutah on Pesachim', tosefta: 'Tosefta Pesachim (Lieberman)' },
+  shekalim: { tk: 'Tosefta Kifshutah on Shekalim', tosefta: 'Tosefta Shekalim (Lieberman)' },
   yoma: { tk: 'Tosefta Kifshutah on Yoma', tosefta: 'Tosefta Yoma (Lieberman)' },
   sukkah: { tk: 'Tosefta Kifshutah on Sukkah', tosefta: 'Tosefta Sukkah (Lieberman)' },
-  megillah: { tk: 'Tosefta Kifshutah on Megillah', tosefta: 'Tosefta Megillah (Lieberman)' },
+  beitzah: { tk: 'Tosefta Kifshutah on Beitzah', tosefta: 'Tosefta Beitzah (Lieberman)' },
+  'rosh-hashanah': { tk: 'Tosefta Kifshutah on Rosh Hashanah', tosefta: 'Tosefta Rosh Hashanah (Lieberman)' },
   taanit: { tk: 'Tosefta Kifshutah on Taanit', tosefta: 'Tosefta Taanit (Lieberman)' },
+  megillah: { tk: 'Tosefta Kifshutah on Megillah', tosefta: 'Tosefta Megillah (Lieberman)' },
+  'moed-katan': { tk: 'Tosefta Kifshutah on Moed Katan', tosefta: 'Tosefta Moed Katan (Lieberman)' },
+  chagigah: { tk: 'Tosefta Kifshutah on Chagigah', tosefta: 'Tosefta Chagigah (Lieberman)' },
 };
 
 type BaselineMatchKind = 'none' | 'exact' | 'same-chapter';
@@ -391,8 +396,8 @@ interface ParsedTalmudLink {
   endSeg: number | null;
 }
 
-function parseTargetTalmudLink(ref: string, bavliBook: string, jtBook: string): ParsedTalmudLink | null {
-  if (ref.startsWith(`${bavliBook} `)) {
+function parseTargetTalmudLink(ref: string, bavliBook: string | null, jtBook: string): ParsedTalmudLink | null {
+  if (bavliBook && ref.startsWith(`${bavliBook} `)) {
     const rest = ref.slice(bavliBook.length + 1).trim();
     const [startStr, endStr] = rest.split('-');
     if (!startStr) return null;
@@ -437,8 +442,8 @@ function detectCrossCatalogTractate(ref: string, selfTractate: TractateId): { tr
   for (const tid of TRACTATES) {
     if (tid === selfTractate) continue;
     const m = TRACTATE_META[tid];
-    if (ref.startsWith(`${m.bavliBook} `)) return { tractate: tid, talmud: 'bavli' };
-    if (ref.startsWith(`${m.yerushalmiBook} `)) return { tractate: tid, talmud: 'yerushalmi' };
+    if (hasTalmud(tid, 'bavli') && ref.startsWith(`${m.bavliBook} `)) return { tractate: tid, talmud: 'bavli' };
+    if (hasTalmud(tid, 'yerushalmi') && ref.startsWith(`${m.yerushalmiBook} `)) return { tractate: tid, talmud: 'yerushalmi' };
   }
   return null;
 }
@@ -468,7 +473,7 @@ interface BaselineIndex {
   totalBaselineBavliJtEntries: number;
 }
 
-function indexBaselineEntries(entries: readonly ParallelEntry[], bavliBook: string, jtBook: string): BaselineIndex {
+function indexBaselineEntries(entries: readonly ParallelEntry[], bavliBook: string | null, jtBook: string): BaselineIndex {
   const toseftaBySection = new Map<string, ParallelEntry[]>();
   const bavliToJtBySection = new Map<string, ParallelEntry[]>();
   let totalBaselineToseftaEntries = 0;
@@ -476,7 +481,8 @@ function indexBaselineEntries(entries: readonly ParallelEntry[], bavliBook: stri
 
   for (const e of entries) {
     if (e.provenance === 'tosefta-kifshutah') continue;
-    if (e.sourceRef.book !== bavliBook && e.sourceRef.book !== jtBook) continue;
+    const matchesBavli = bavliBook !== null && e.sourceRef.book === bavliBook;
+    if (!matchesBavli && e.sourceRef.book !== jtBook) continue;
     const sKey = `${e.sourceRef.corpus}|${e.sourceRef.sectionId}`;
     if (e.category === 'tosefta') {
       totalBaselineToseftaEntries++;
@@ -484,6 +490,7 @@ function indexBaselineEntries(entries: readonly ParallelEntry[], bavliBook: stri
       list.push(e);
       toseftaBySection.set(sKey, list);
     } else if (
+      bavliBook !== null &&
       e.sourceRef.corpus === 'bavli' &&
       e.sourceRef.book === bavliBook &&
       e.targetRef.corpus === 'yerushalmi' &&
@@ -601,7 +608,8 @@ export function mineToseftaKifshutah(
   const shape = Array.isArray(shapeArr) ? shapeArr[0] : null;
   if (!shape) return null;
 
-  const baseline = indexBaselineEntries(opts.baselineEntries, meta.bavliBook, meta.yerushalmiBook);
+  const selfBavliBook = hasTalmud(tractate, 'bavli') ? meta.bavliBook : null;
+  const baseline = indexBaselineEntries(opts.baselineEntries, selfBavliBook, meta.yerushalmiBook);
   const tractateKey = meta.bavliBook.toLowerCase().replace(/[^a-z]/g, '');
 
   const curated = isCuratedTractate(tractate);
@@ -902,7 +910,7 @@ export function mineToseftaKifshutah(
       // Source A: Sefaria /api/links/
       for (const l of dhLinks) {
         if (l.category !== 'Talmud') continue;
-        const parsed = parseTargetTalmudLink(l.ref, meta.bavliBook, meta.yerushalmiBook);
+        const parsed = parseTargetTalmudLink(l.ref, selfBavliBook, meta.yerushalmiBook);
         if (parsed) {
           if (parsed.talmud === 'bavli') totalRawBavliLinks++;
           else {

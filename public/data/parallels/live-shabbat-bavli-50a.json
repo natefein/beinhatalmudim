@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-shabbat-50a.1_19--jerusalem-talmud-beitzah-4.3.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "50a",
+      "startSegment": 1,
+      "endSegment": 19,
+      "canonicalRef": "Shabbat 50a:1-19"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "4:3",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Beitzah 4:3:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.3.11",
+    "reverseId": "p-jerusalem-talmud-beitzah-4.3.11--shabbat-50a.1_19",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-50a.1_19--jerusalem-talmud-shabbat-4.2.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -299,13 +330,12 @@
       "canonicalRef": "Shabbat 50a:12"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 8a",
+      "sectionId": "8a",
       "startSegment": 6,
       "endSegment": 7,
-      "canonicalRef": "Beitzah 8a:6-7",
-      "heRef": "ביצה ח׳ א:ו׳-ז׳"
+      "canonicalRef": "Beitzah 8a:6-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -317,8 +347,72 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.8a.6-7",
-    "reverseId": null,
-    "snippetId": "Beitzah 8a:6-7",
+    "reverseId": "p-beitzah-8a.6_7--shabbat-50a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-50a.17_18--beitzah-23a.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "50a",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Shabbat 50a:17-18"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "23a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Beitzah 23a:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.23a.14",
+    "reverseId": "p-beitzah-23a.14--shabbat-50a.17_18",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-50a.17_18--beitzah-36a.20",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "50a",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Shabbat 50a:17-18"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "36a",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Beitzah 36a:20"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.36a.20",
+    "reverseId": "p-beitzah-36a.20--shabbat-50a.17_18",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

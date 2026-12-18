@@ -1,0 +1,5517 @@
+{
+  "summary": {
+    "tractate": "chagigah",
+    "tkBook": "Tosefta Kifshutah on Chagigah",
+    "toseftaBook": "Tosefta Chagigah (Lieberman)",
+    "totalDhComments": 212,
+    "rawLinks": {
+      "sameTractateBavli": 82,
+      "sameTractateYerushalmi": 13,
+      "proseYerushalmiTotal": 27,
+      "proseYerushalmiNewBeyondLinks": 18,
+      "crossCatalogBavli": 62,
+      "crossCatalogYerushalmi": 7,
+      "crossCatalogBreakdown": {
+        "bavli:beitzah": 10,
+        "bavli:berakhot": 4,
+        "bavli:eruvin": 5,
+        "bavli:megillah": 6,
+        "bavli:moed-katan": 1,
+        "bavli:pesachim": 17,
+        "bavli:rosh-hashanah": 3,
+        "bavli:shabbat": 8,
+        "bavli:sukkah": 4,
+        "bavli:taanit": 1,
+        "bavli:yoma": 3,
+        "yerushalmi:berakhot": 1,
+        "yerushalmi:megillah": 1,
+        "yerushalmi:moed-katan": 1,
+        "yerushalmi:shekalim": 1,
+        "yerushalmi:sukkah": 3
+      },
+      "nonCatalogTalmud": 72
+    },
+    "baselineContext": {
+      "existingToseftaEntries": 134,
+      "existingBavliJtEntries": 102
+    },
+    "deduplicatedCandidates": {
+      "total": 96,
+      "alreadyInBaseline": 41,
+      "alreadyInBaselineSefaria": 41,
+      "alreadyInBaselineYefehEinayim": 0,
+      "alreadyInBaselineExact": 10,
+      "alreadyInBaselineSameChapter": 31,
+      "netNew": 55,
+      "netNewBavli": 39,
+      "netNewYerushalmi": 16,
+      "netNewProseYerushalmiOnly": 11,
+      "acceptedTosefta": 18,
+      "acceptedBavli": 11,
+      "acceptedYerushalmi": 7,
+      "acceptedSnapped": 1,
+      "acceptedSnappedRescued": 0
+    },
+    "netNewBuckets": {
+      "high": 13,
+      "medium": 19,
+      "low": 23,
+      "withParallelMarkers": 40
+    },
+    "twoHopBavliYerushalmi": {
+      "total": 30,
+      "alreadyInBaseline": 3,
+      "alreadyInBaselineSefaria": 3,
+      "alreadyInBaselineYefehEinayim": 0,
+      "netNew": 27,
+      "netNewHigh": 6,
+      "netNewMedium": 6,
+      "netNewLow": 15,
+      "acceptedPairs": 6
+    },
+    "toseftaLiebermanEnglish": {
+      "totalHalakhot": 57,
+      "englishHalakhot": 57,
+      "coveragePct": 100,
+      "heEditions": [
+        "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001 (CC-BY)"
+      ],
+      "enEditions": [
+        "Sefaria Community Translation (CC0)"
+      ],
+      "availableEnVersions": [
+        "Sefaria Community Translation (CC0)"
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "key": "bavli|25a|10-10|3:31",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 25a:10",
+      "sectionId": "25a",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 100,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:31",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ל״א",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 31,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:31:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:31:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.389,
+        "lcsCommon": 20,
+        "phraseWords": 20,
+        "phraseOverlap": 1,
+        "rawDiffOverlap": 1,
+        "compositeScore": 100,
+        "talmudSnippet": "…כִּיהוּדָה, נֶאֱמָנִין עַל הַיַּיִן בִּשְׁעַת הַיַּיִן וְעַל…",
+        "toseftaSnippet": "נאמנין על היין בשעת היין, ועל השמן…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|9b|15-15|1:8",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 9b:15",
+      "sectionId": "9b",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 95,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:8:1",
+        "Tosefta Kifshutah on Chagigah 1:8:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 1:10"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.31,
+        "lcsCommon": 14,
+        "phraseWords": 12,
+        "phraseOverlap": 0.75,
+        "rawDiffOverlap": 0.682,
+        "compositeScore": 95,
+        "talmudSnippet": "…טָלֶה״. וְאֵי זֶה — זֶה תַּלְמִיד חָכָם…",
+        "toseftaSnippet": "…תמימים, ואי זה זה, זה תלמיד חכם…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|11b|9-9|2:1",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 11b:9",
+      "sectionId": "11b",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 90,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:1:1",
+        "Tosefta Kifshutah on Chagigah 2:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Chagigah 2:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.128,
+        "lcsCommon": 14,
+        "phraseWords": 13,
+        "phraseOverlap": 0.65,
+        "rawDiffOverlap": 0.65,
+        "compositeScore": 90,
+        "talmudSnippet": "…לִשְׁנַיִם, וְלֹא בַּמֶּרְכָּבָה לַיָּחִיד, אֶלָּא אִם כֵּן…",
+        "toseftaSnippet": "…ביחיד, ולא במרכבה ביחיד, אלא אם כן…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:2|8-8|3:18",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 3:2:8",
+      "sectionId": "3:2",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 89,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:18",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:י״ח",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 18,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:18:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:18:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ג ה\"ב"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Chagigah (Lieberman) 3:18"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 21,
+        "jaccard": 0.2,
+        "lcsCommon": 24,
+        "phraseWords": 20,
+        "phraseOverlap": 0.645,
+        "rawDiffOverlap": 0.645,
+        "compositeScore": 89,
+        "talmudSnippet": "…יוֹסֵי. מְנַיִין לָרְבִיעִי בַקּוֹדֶשׁ שֶׁהוּא פָסוּל. וְדִין…",
+        "toseftaSnippet": "…יוסה מנין לרביעי בקודש שהוא פסול, ודין…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|14b|2-2|2:1",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 14b:2",
+      "sectionId": "14b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 88,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:1:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:1:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Chagigah 2:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 28,
+        "jaccard": 0.277,
+        "lcsCommon": 35,
+        "phraseWords": 31,
+        "phraseOverlap": 0.62,
+        "rawDiffOverlap": 0.579,
+        "compositeScore": 88,
+        "talmudSnippet": "…אֶלְעָזָר בֶּן עֲרָךְ מְחַמֵּר אַחֲרָיו. אָמַר לוֹ:…",
+        "toseftaSnippet": "…לעזר בן ערך מחמיר אחריו, אמ' לו,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|16b|2-2|2:8",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 16b:2",
+      "sectionId": "16b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 88,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:8:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:8:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 2:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 20,
+        "jaccard": 0.571,
+        "lcsCommon": 25,
+        "phraseWords": 22,
+        "phraseOverlap": 0.629,
+        "rawDiffOverlap": 0.595,
+        "compositeScore": 88,
+        "talmudSnippet": "…רַבָּנַן: שְׁלֹשָׁה מִזּוּגוֹת הָרִאשׁוֹנִים שֶׁאָמְרוּ שֶׁלֹּא לִסְמוֹךְ,…",
+        "toseftaSnippet": "…הן, שלשה מזוגות הראשונים שאמרו שלא לסמוך,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|24a|5-5|3:18",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 24a:5",
+      "sectionId": "24a",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 84,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:18",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:י״ח",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 18,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:18:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:18:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.471,
+        "lcsCommon": 19,
+        "phraseWords": 17,
+        "phraseOverlap": 0.548,
+        "rawDiffOverlap": 0.548,
+        "compositeScore": 84,
+        "talmudSnippet": "…יוֹסֵי: מִנַּיִן לָרְבִיעִי בַּקֹּדֶשׁ שֶׁהוּא פָּסוּל —…",
+        "toseftaSnippet": "…יוסה מנין לרביעי בקודש שהוא פסול, ודין…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|14b|9-9|2:3",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 14b:9",
+      "sectionId": "14b",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 81,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:3",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:ג׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:3:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:3:1",
+        "Tosefta Kifshutah on Chagigah 2:3:6",
+        "Tosefta Kifshutah on Chagigah 2:3:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 2:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.378,
+        "lcsCommon": 18,
+        "phraseWords": 15,
+        "phraseOverlap": 0.484,
+        "rawDiffOverlap": 0.455,
+        "compositeScore": 81,
+        "talmudSnippet": "…אוֹמֵר: ״יָקָר בְּעֵינֵי ה׳ הַמָּוְתָה לַחֲסִידָיו״. בֶּן…",
+        "toseftaSnippet": "…או' יקר בעיני ה' המותה לחסידיו, בן…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:1|1-1|3:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 3:1:1",
+      "sectionId": "3:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 78,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ד׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:4:1",
+        "Tosefta Kifshutah on Chagigah 3:4:2"
+      ],
+      "sources": [
+        "tk-links",
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.233,
+        "lcsCommon": 15,
+        "phraseWords": 15,
+        "phraseOverlap": 0.429,
+        "rawDiffOverlap": 0.429,
+        "compositeScore": 78,
+        "talmudSnippet": "משנה: חוֹמֶר בַּקּוֹדֶשׁ מִבַּתְּרוּמָה שֶׁמַּטְבִּילִין כֵּלִים בְּתוֹךְ…",
+        "toseftaSnippet": "חומר בקודש מבתרומה, שמטבילין כלים בתוך כלים,…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|17a|7-7|2:10",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 17a:7",
+      "sectionId": "17a",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 77,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:10",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:י׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:10:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:10:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 2:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.096,
+        "lcsCommon": 14,
+        "phraseWords": 14,
+        "phraseOverlap": 0.424,
+        "rawDiffOverlap": 0.412,
+        "compositeScore": 77,
+        "talmudSnippet": "…מִי שֶׁלֹּא חָג בְּיוֹם טוֹב הָרִאשׁוֹן שֶׁל…",
+        "toseftaSnippet": "…שמי שלא חג ביום טוב הראשון של…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|9b|14-14|1:7",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 9b:14",
+      "sectionId": "9b",
+      "startSeg": 14,
+      "endSeg": 14,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 76,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:7:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 1:10"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 15,
+        "jaccard": 0.306,
+        "lcsCommon": 13,
+        "phraseWords": 11,
+        "phraseOverlap": 0.44,
+        "rawDiffOverlap": 0.452,
+        "compositeScore": 76,
+        "talmudSnippet": "…רַבִּי שִׁמְעוֹן בֶּן מְנַסְיָא אוֹמֵר: גּוֹנֵב אָדָם…",
+        "toseftaSnippet": "…ר' שמעון בן מנסיא אומ' גנב אדם…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:2|1-1|3:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 3:2:1",
+      "sectionId": "3:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 75,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:7",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ז׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:7:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:7:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "הירושלמי פ\"ג ה\"ב"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בבבלי כאן",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.25,
+        "lcsCommon": 16,
+        "phraseWords": 14,
+        "phraseOverlap": 0.35,
+        "rawDiffOverlap": 0.35,
+        "compositeScore": 75,
+        "talmudSnippet": "…לַתְּרוּמָה. הַכֶּלִי מְצָרֵף מַה שֶּׁבְּתוֹכוֹ לַקּוֹדֶשׁ אֲבָל…",
+        "toseftaSnippet": "…התרומה, הכלי מצרף מה שבתוכו לקודש, אבל…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|22b|20-20|3:6",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 22b:20",
+      "sectionId": "22b",
+      "startSeg": 20,
+      "endSeg": 20,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 75,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:6",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ו׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:6:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:6:2",
+        "Tosefta Kifshutah on Chagigah 3:6:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.13,
+        "lcsCommon": 12,
+        "phraseWords": 12,
+        "phraseOverlap": 0.444,
+        "rawDiffOverlap": 0.375,
+        "compositeScore": 75,
+        "talmudSnippet": "הַנּוֹשֵׂא אֶת הַמִּדְרָס — נוֹשֵׂא אֶת הַתְּרוּמָה,…",
+        "toseftaSnippet": "הנושא את המדרס נושא את התרומה, אבל…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:1|7-7|2:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 2:1:7",
+      "sectionId": "2:1",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": 8,
+      "snappedDelta": -1,
+      "preSnapScore": 42,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Chagigah (Lieberman) 2:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 46,
+        "jaccard": 0.237,
+        "lcsCommon": 69,
+        "phraseWords": 50,
+        "phraseOverlap": 0.329,
+        "rawDiffOverlap": 0.34,
+        "compositeScore": 73,
+        "talmudSnippet": "…וְאֵינוֹ נָאֶה מְקַיֵים. נָאֶה מְקַיֵים וְאֵינוֹ נָאֶה…",
+        "toseftaSnippet": "…ואין נאה מקיים, נאה מקיים ואין נאה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|15a|3-3|2:6",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 15a:3",
+      "sectionId": "15a",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 73,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:6",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:ו׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:6:1",
+        "Tosefta Kifshutah on Chagigah 2:6:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 21,
+        "jaccard": 0.256,
+        "lcsCommon": 27,
+        "phraseWords": 19,
+        "phraseOverlap": 0.328,
+        "rawDiffOverlap": 0.323,
+        "compositeScore": 73,
+        "talmudSnippet": "…לוֹ: מֵאַיִן וּלְאַיִן בֶּן זוֹמָא? אָמַר לוֹ:…",
+        "toseftaSnippet": "…לו מאין לאין, בן זומא, אמ' לו…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|14b|7-7|2:2",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 14b:7",
+      "sectionId": "14b",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 70,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:2:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.184,
+        "lcsCommon": 15,
+        "phraseWords": 11,
+        "phraseOverlap": 0.423,
+        "rawDiffOverlap": 0.423,
+        "compositeScore": 70,
+        "talmudSnippet": "…רַבִּי עֲקִיבָא הִרְצָה לִפְנֵי רַבִּי יְהוֹשֻׁעַ, חֲנַנְיָא…",
+        "toseftaSnippet": "…ר' עקיבא הרצה לפני ר' יהושע, חנניה…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|26a|5-5|3:34",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 26a:5",
+      "sectionId": "26a",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 70,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:34",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ל״ד",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 34,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:34:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:34:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.29,
+        "lcsCommon": 11,
+        "phraseWords": 10,
+        "phraseOverlap": 0.435,
+        "rawDiffOverlap": 0.435,
+        "compositeScore": 70,
+        "talmudSnippet": "…הַקּוֹדֶשׁ, וּבִשְׁעַת הָרֶגֶל אַף עַל הַתְּרוּמָה.",
+        "toseftaSnippet": "…לתרומה, ובשעת הרגל אף על התרומה."
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|6b|7-7|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 6b:7",
+      "sectionId": "6b",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": 6,
+      "snappedDelta": 1,
+      "preSnapScore": 21,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 1:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.089,
+        "lcsCommon": 13,
+        "phraseWords": 10,
+        "phraseOverlap": 0.417,
+        "rawDiffOverlap": 0.417,
+        "compositeScore": 68,
+        "talmudSnippet": "…עוֹלָה כּוּלָּהּ לַגָּבוֹהַּ, מַה שֶּׁאֵין כֵּן בִּשְׁתֵּיהֶן.",
+        "toseftaSnippet": "…ראיה כלה לגבוה מה שאין כן בשתיהן,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|8a|5-5|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 8a:5",
+      "sectionId": "8a",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": 4,
+      "snappedDelta": 1,
+      "preSnapScore": 31,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:11",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:11"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.102,
+        "lcsCommon": 12,
+        "phraseWords": 10,
+        "phraseOverlap": 0.323,
+        "rawDiffOverlap": 0.313,
+        "compositeScore": 66,
+        "talmudSnippet": "…רִאשׁוֹן מִן הַחוּלִּין, מִכָּאן וְאֵילָךְ מִן הַמַּעֲשֵׂר.…",
+        "toseftaSnippet": "…אלא מן החולין, ועל שלמים הבאין בשאר…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|7b|8-8|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 7b:8",
+      "sectionId": "7b",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 65,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:9"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 1:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.12,
+        "lcsCommon": 15,
+        "phraseWords": 11,
+        "phraseOverlap": 0.229,
+        "rawDiffOverlap": 0.229,
+        "compositeScore": 65,
+        "talmudSnippet": "…אוֹמְרִים: מִן הַחוּלִּין, וּבֵית הִלֵּל אוֹמְרִים: מִן…",
+        "toseftaSnippet": "…הכל מן החולין, ובית הלל אומרין יבא…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:2|3-3|1:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 1:2:3",
+      "sectionId": "1:2",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 64,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:1",
+        "Tosefta Kifshutah on Chagigah 1:4:2",
+        "Tosefta Kifshutah on Chagigah 1:4:3"
+      ],
+      "sources": [
+        "prose-yerushalmi",
+        "tk-links"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"א ה\"ב"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Chagigah (Lieberman) 1:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 18,
+        "jaccard": 0.132,
+        "lcsCommon": 27,
+        "phraseWords": 17,
+        "phraseOverlap": 0.137,
+        "rawDiffOverlap": 0.129,
+        "compositeScore": 64,
+        "talmudSnippet": "…חֲגִיגָה נוֹהֶגֶת לִפְנִי הַדִּיבֵּר וּלְאַחַר הַדִּיבֶּר. מַה…",
+        "toseftaSnippet": "…חגיגה נוהגת לפני דבור ולאחר דבור, מה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|17b|2-2|2:13",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 17b:2",
+      "sectionId": "17b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 61,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:13:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:13:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.222,
+        "lcsCommon": 12,
+        "phraseWords": 9,
+        "phraseOverlap": 0.281,
+        "rawDiffOverlap": 0.281,
+        "compositeScore": 61,
+        "talmudSnippet": "…וּבֵית הִלֵּל אוֹמְרִים: אֵין לָהּ יוֹם טְבוֹחַ.…",
+        "toseftaSnippet": "…בית הלל אומ' אין לה יום טבוח.…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|11b|22-22|2:7",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 11b:22",
+      "sectionId": "11b",
+      "startSeg": 22,
+      "endSeg": 22,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 58,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:7",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:ז׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:7:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:7:4",
+        "Tosefta Kifshutah on Chagigah 2:7:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 2:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.17,
+        "lcsCommon": 9,
+        "phraseWords": 7,
+        "phraseOverlap": 0.438,
+        "rawDiffOverlap": 0.438,
+        "compositeScore": 58,
+        "talmudSnippet": "…לוֹמַר: ״לְמִן הַיּוֹם אֲשֶׁר בָּרָא אֱלֹהִים אָדָם…",
+        "toseftaSnippet": "…ת\"ל למן היום אשר ברא אלים אדם…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|22a|15-15|3:19",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 22a:15",
+      "sectionId": "22a",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 57,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:19",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:י״ט",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 19,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:19:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:19:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.108,
+        "lcsCommon": 10,
+        "phraseWords": 9,
+        "phraseOverlap": 0.29,
+        "rawDiffOverlap": 0.25,
+        "compositeScore": 57,
+        "talmudSnippet": "…יוֹסֵי: מִפְּנֵי מָה הַכֹּל נֶאֱמָנִין עַל טׇהֳרַת…",
+        "toseftaSnippet": "…נחמיה מפני מה הכל נאמנין על החטאת,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|8a|9-9|1:5",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 8a:9",
+      "sectionId": "8a",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 57,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 1:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.2,
+        "lcsCommon": 8,
+        "phraseWords": 8,
+        "phraseOverlap": 0.333,
+        "rawDiffOverlap": 0.308,
+        "compositeScore": 57,
+        "talmudSnippet": "יִשְׂרָאֵל יוֹצְאִין יְדֵי חוֹבָתָן בִּנְדָרִים וּנְדָבוֹת. תָּנוּ…",
+        "toseftaSnippet": "ישראל יוצאין ידי חובתן בנדרים ונדבות ובמעשר…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|25a|12-12|3:32",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 25a:12",
+      "sectionId": "25a",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 51,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:32",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ל״ב",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 32,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:32:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:32:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.225,
+        "lcsCommon": 11,
+        "phraseWords": 7,
+        "phraseOverlap": 0.259,
+        "rawDiffOverlap": 0.25,
+        "compositeScore": 51,
+        "talmudSnippet": "עָבְרוּ הַגִּיתּוֹת וְהַבַּדִּים וְהֵבִיאוּ לוֹ חָבִית שֶׁל…",
+        "toseftaSnippet": "עברו הגיתות והבדים, חזרו לאיסורן. הביאו לו…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|17-17|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 1:1:17",
+      "sectionId": "1:1",
+      "startSeg": 17,
+      "endSeg": 17,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 50,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי",
+        "בבבלי כאן",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Chagigah (Lieberman) 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.148,
+        "lcsCommon": 9,
+        "phraseWords": 8,
+        "phraseOverlap": 0.195,
+        "rawDiffOverlap": 0.19,
+        "compositeScore": 50,
+        "talmudSnippet": "…הָדָא. הַטָּמֵא פָּטוּר מִן הָרְאִיָיה. דִּכְתִיב וּבָאתָ…",
+        "toseftaSnippet": "הטמא פטור מן הראיה, שנ' ובאת שמה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:4|2-2|2:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 2:4:2",
+      "sectionId": "2:4",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 50,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:13:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:13:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "הירושלמי פ\"ב ה\"ד"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.148,
+        "lcsCommon": 13,
+        "phraseWords": 8,
+        "phraseOverlap": 0.178,
+        "rawDiffOverlap": 0.178,
+        "compositeScore": 50,
+        "talmudSnippet": "…שַׁבָּת. בֵּית הִלֵּל אוֹמְרִים. אֵין לָהּ יוֹם…",
+        "toseftaSnippet": "…אחריה, בית הלל אומ' אין לה יום…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|11a|5-5|1:9",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 11a:5",
+      "sectionId": "11a",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 49,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:9:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:9:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.076,
+        "lcsCommon": 8,
+        "phraseWords": 8,
+        "phraseOverlap": 0.276,
+        "rawDiffOverlap": 0.242,
+        "compositeScore": 49,
+        "talmudSnippet": "…וְאֹהָלוֹת, מִקְרָא מוּעָט וַהֲלָכוֹת מְרוּבּוֹת. נְגָעִים מִקְרָא…",
+        "toseftaSnippet": "…בסערה, מקרא מועט והלכות מרובות, אין להן…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:3|2-2|1:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 2:3:2",
+      "sectionId": "2:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:8"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ב ה\"ג"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.086,
+        "lcsCommon": 11,
+        "phraseWords": 7,
+        "phraseOverlap": 0.1,
+        "rawDiffOverlap": 0.091,
+        "compositeScore": 45,
+        "talmudSnippet": "…כְדַרְכָּהּ. אֵי זוֹ הִיא סְמִיכָה שֶׁלֹּא כְדַרְכָּהּ.…",
+        "toseftaSnippet": "…בשתיהן. אי זו היא ראיה, אילו עולות…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:8|3-3|3:35",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 3:8:3",
+      "sectionId": "3:8",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:35",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ל״ה",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 35,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:35:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:35:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:13"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.115,
+        "lcsCommon": 8,
+        "phraseWords": 7,
+        "phraseOverlap": 0.137,
+        "rawDiffOverlap": 0.137,
+        "compositeScore": 45,
+        "talmudSnippet": "תַּנֵּי. שׁוּלְחָן שֶׁנִּיטְמָא מַטְבִּילִין אוֹתוֹ בִּזְמַנּוֹ אֶפִילוּ…",
+        "toseftaSnippet": "…תרומה. שלחן שנטמא מטבילין אותו בזמנו, ואפילו…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|6a|9-9|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 6a:9",
+      "sectionId": "6a",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 1:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.077,
+        "lcsCommon": 8,
+        "phraseWords": 6,
+        "phraseOverlap": 0.231,
+        "rawDiffOverlap": 0.214,
+        "compositeScore": 45,
+        "talmudSnippet": "…עוֹלָה כּוּלָּהּ לַגָּבוֹהַּ, מַה שֶּׁאֵין כֵּן בַּחֲגִיגָה,…",
+        "toseftaSnippet": "…ראיה כולה לגבוה, מה שאין כן בחגיגה,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|15a|5-5|2:3",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 15a:5",
+      "sectionId": "15a",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 44,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:3",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:ג׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:3:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:3:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.109,
+        "lcsCommon": 10,
+        "phraseWords": 7,
+        "phraseOverlap": 0.171,
+        "rawDiffOverlap": 0.163,
+        "compositeScore": 44,
+        "talmudSnippet": "…אוֹמֵר: ״אַל תִּתֵּן אֶת פִּיךָ לַחֲטִיא אֶת…",
+        "toseftaSnippet": "…אומ' אל תתן את פיך לחטיא את…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:1|1-1|3:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 3:1:1",
+      "sectionId": "3:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 44,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:5",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ה׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:5:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"א"
+      ],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.14,
+        "lcsCommon": 7,
+        "phraseWords": 7,
+        "phraseOverlap": 0.219,
+        "rawDiffOverlap": 0.219,
+        "compositeScore": 44,
+        "talmudSnippet": "…בַקּוֹדֶשׁ. אֲחוֹרַיִים וְתוֹךְ וּבֵית צְבִיעָה בַּתְּרוּמָה אֲבָל…",
+        "toseftaSnippet": "אחורים, ותוך, ובית הצביעה, בתרומה, אבל לא…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|26a|9-9|3:29",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 26a:9",
+      "sectionId": "26a",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 34,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:29",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:כ״ט",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 29,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:29:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:29:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:12"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.182,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.286,
+        "rawDiffOverlap": 0.286,
+        "compositeScore": 34,
+        "talmudSnippet": "…תָּנָא: נֶאֱמָנִין עַל כְּלֵי חֶרֶס גַּסִּין לַקּוֹדֶשׁ.…",
+        "toseftaSnippet": "…ולפנים נאמנין על כלי חרס דקים לקודש,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|22b|17-17|3:6",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 22b:17",
+      "sectionId": "22b",
+      "startSeg": 17,
+      "endSeg": 17,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 33,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:6",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ו׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:6:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:6:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.086,
+        "lcsCommon": 5,
+        "phraseWords": 5,
+        "phraseOverlap": 0.167,
+        "rawDiffOverlap": 0.161,
+        "compositeScore": 33,
+        "talmudSnippet": "…וָתוֹךְ, אֶחָד קׇדְשֵׁי הַמִּקְדָּשׁ וְאֶחָד קׇדְשֵׁי הַגְּבוּל.…",
+        "toseftaSnippet": "…מטביל. אחד קדשי מקדש ואחד קדשי הגבול…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:2|7-7|3:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 3:2:7",
+      "sectionId": "3:2",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 31,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:6",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ו׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:6:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:6:5"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"ב"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.056,
+        "lcsCommon": 8,
+        "phraseWords": 4,
+        "phraseOverlap": 0.075,
+        "rawDiffOverlap": 0.075,
+        "compositeScore": 31,
+        "talmudSnippet": "…לְטַהֲרַת הַתְּרוּמָה. אֲבָל אִם נַעֲשֶׂה לְטַהֲרַת הַקּוֹדֶשׁ…",
+        "toseftaSnippet": "…את התרומה, אבל לא את הקדש. כיצד,…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:4|2-2|2:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 1:4:2",
+      "sectionId": "1:4",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 30,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:10",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:י׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:10:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:10:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "הירושלמי פ\"א ה\"ד"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.109,
+        "lcsCommon": 10,
+        "phraseWords": 4,
+        "phraseOverlap": 0.027,
+        "rawDiffOverlap": 0.027,
+        "compositeScore": 30,
+        "talmudSnippet": "…לֵילֵי יוֹם טוֹב הָרִאשׁוֹן. תַּלְמוּד לוֹמַר אַךְ.…",
+        "toseftaSnippet": "…מערב יום טוב, בית הלל או' מביאין…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|22a|9-9|3:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 22a:9",
+      "sectionId": "22a",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 29,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ד׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:4:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.114,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.182,
+        "rawDiffOverlap": 0.167,
+        "compositeScore": 29,
+        "talmudSnippet": "…טְהוֹרִין. אַבָּא שָׁאוּל אוֹמֵר: לַתְּרוּמָה אֲבָל לֹא…",
+        "toseftaSnippet": "…ומטביל, אבא שאול או' כך היו עושין…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:1|10-10|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 1:1:10",
+      "sectionId": "1:1",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 29,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Chagigah (Lieberman) 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.09,
+        "lcsCommon": 7,
+        "phraseWords": 4,
+        "phraseOverlap": 0.087,
+        "rawDiffOverlap": 0.106,
+        "compositeScore": 29,
+        "talmudSnippet": "…דַּהֲבַאי מִשֵּׁם רִבִּי יְהוּדָה. אַף הַסּוּמֶא. וְלֵית…",
+        "toseftaSnippet": "…אמ' משם ר' יהודה אף הסומא, שנאמ'…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|24a|7-7|3:9",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 24a:7",
+      "sectionId": "24a",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 29,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:9",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ט׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.087,
+        "lcsCommon": 3,
+        "phraseWords": 3,
+        "phraseOverlap": 0.3,
+        "rawDiffOverlap": 0.231,
+        "compositeScore": 29,
+        "talmudSnippet": "וּבַתְּרוּמָה אִם נִטְמֵאת כּוּ׳. אָמַר רַב שֵׁיזְבִי:…",
+        "toseftaSnippet": "ובתרומה אם נטמאת אחת מידיו חברתה טהורה,…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|8a|2-2|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 8a:2",
+      "sectionId": "8a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 29,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:9"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.074,
+        "lcsCommon": 7,
+        "phraseWords": 3,
+        "phraseOverlap": 0.15,
+        "rawDiffOverlap": 0.136,
+        "compositeScore": 29,
+        "talmudSnippet": "…בָּא אֶלָּא מִן הַחוּלִּין? אָמַר עוּלָּא: בְּטוֹפֵל.",
+        "toseftaSnippet": "…יביא אלא מן החולין, ועל שלמים הבאין…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|2a|6-6|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 2a:6",
+      "sectionId": "2a",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 28,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:1",
+        "Tosefta Kifshutah on Chagigah 1:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי",
+        "בבבלי כאן",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 1:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.167,
+        "lcsCommon": 4,
+        "phraseWords": 3,
+        "phraseOverlap": 0.111,
+        "rawDiffOverlap": 0.057,
+        "compositeScore": 28,
+        "talmudSnippet": "…דְּתַנְיָא: יוֹחָנָן בֶּן דַּהֲבַאי אוֹמֵר מִשּׁוּם רַבִּי…",
+        "toseftaSnippet": "…לעזרה. יוחנן בן רחביי אמ' משם ר'…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|22b|17-17|3:5",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 22b:17",
+      "sectionId": "22b",
+      "startSeg": 17,
+      "endSeg": 17,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 27,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:5",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ה׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.114,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.133,
+        "rawDiffOverlap": 0.129,
+        "compositeScore": 27,
+        "talmudSnippet": "…לָהֶם אֲחוֹרַיִם וָתוֹךְ, אֶחָד קׇדְשֵׁי הַמִּקְדָּשׁ וְאֶחָד…",
+        "toseftaSnippet": "…לו אחורים ותוך, יש לו בית הצביעה,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:1|16-16|1:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 1:1:16",
+      "sectionId": "1:1",
+      "startSeg": 16,
+      "endSeg": 16,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 27,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:5"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.056,
+        "lcsCommon": 9,
+        "phraseWords": 4,
+        "phraseOverlap": 0.05,
+        "rawDiffOverlap": 0.045,
+        "compositeScore": 27,
+        "talmudSnippet": "…יַנַּאי. בֵּית שַׁמַּי וּבֵית הִלֵּל מִקְרָא אֶחָד…",
+        "toseftaSnippet": "בית שמיי או' מרובה מדת הראיה ממדת…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:1|1-1|3:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 3:1:1",
+      "sectionId": "3:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 27,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:12",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:י״ב",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:12:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:12:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.064,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.16,
+        "rawDiffOverlap": 0.16,
+        "compositeScore": 27,
+        "talmudSnippet": "…צְבִיעָה בַּתְּרוּמָה אֲבָל לֹא בַּקּוֹדֶשׁ. הַנּוֹשֵׂא אֶת…",
+        "toseftaSnippet": "…בצל, בתרומה, אבל לא בקודש."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:1|16-16|2:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 2:1:16",
+      "sectionId": "2:1",
+      "startSeg": 16,
+      "endSeg": 16,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 25,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:5:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:5:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 2:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.05,
+        "lcsCommon": 7,
+        "phraseWords": 4,
+        "phraseOverlap": 0.066,
+        "rawDiffOverlap": 0.066,
+        "compositeScore": 25,
+        "talmudSnippet": "…שֶׁלְמֶלֶךְ וַעֲלִיָיה בְנוּיָה עַל גַּבָּיו. עָלָיו לְהַצִּיץ.…",
+        "toseftaSnippet": "…מלך ועלייה בנויה על גביו, מה עליו…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|25b|12-12|3:30",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 25b:12",
+      "sectionId": "25b",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 24,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:30",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ל׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 30,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:30:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:30:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.07,
+        "lcsCommon": 6,
+        "phraseWords": 4,
+        "phraseOverlap": 0.118,
+        "rawDiffOverlap": 0.114,
+        "compositeScore": 24,
+        "talmudSnippet": "…נֶאֱמָנִין לֹא עַל הַקַּנְקַנִּים וְלֹא עַל הַתְּרוּמָה.…",
+        "toseftaSnippet": "…אבל לא על התרומה, בשעת הגיתות והבדים…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:7|3-3|3:21",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 2:7:3",
+      "sectionId": "2:7",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 24,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:21",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:כ״א",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 21,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:21:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:21:3"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי ספ\"ב,"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Chagigah (Lieberman) 3:21"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.039,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.182,
+        "rawDiffOverlap": 0.182,
+        "compositeScore": 24,
+        "talmudSnippet": "…וְלֹא] עַם הָאָרֶץ אֶצֶל הַתְּרוּמָה. גּוּפָהּ שֶׁלְתְּרוּמָה…",
+        "toseftaSnippet": "…רשות עם הארץ, מדרסו, וחצצו, והסיטו, טהורין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|13a|10-10|2:1",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 13a:10",
+      "sectionId": "13a",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 22,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.048,
+        "lcsCommon": 5,
+        "phraseWords": 3,
+        "phraseOverlap": 0.081,
+        "rawDiffOverlap": 0.073,
+        "compositeScore": 22,
+        "talmudSnippet": "…הוּא חָכָם מֵבִין מִדַּעְתּוֹ — אִין, אִי…",
+        "toseftaSnippet": "…היה חכם מבין מדעתו. מעשה ברבן יוחנן…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|24b|8-8|3:12",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 24b:8",
+      "sectionId": "24b",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 22,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:12",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:י״ב",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:12:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:12:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.172,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.143,
+        "rawDiffOverlap": 0.25,
+        "compositeScore": 22,
+        "talmudSnippet": "…רַבִּי חֲנִינָא בֶּן אַנְטִיגְנוֹס: וְכִי יֵשׁ נְגוּבָה…",
+        "toseftaSnippet": "…ר' חנינא בן אנטיגנוס וכי יש נגובין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|6a|3-3|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 6a:3",
+      "sectionId": "6a",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 21,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 1:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.06,
+        "lcsCommon": 4,
+        "phraseWords": 3,
+        "phraseOverlap": 0.111,
+        "rawDiffOverlap": 0.111,
+        "compositeScore": 21,
+        "talmudSnippet": "…שַׁמַּאי, ״וְחַנָּה לֹא עָלָתָה כִּי אָמְרָה לְאִישָׁהּ…",
+        "toseftaSnippet": "…יהודה. וחנה לא עלתה."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|24a|8-8|3:10",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 24a:8",
+      "sectionId": "24a",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 21,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:10",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:י׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:10:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:10:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.194,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.095,
+        "rawDiffOverlap": 0.091,
+        "compositeScore": 21,
+        "talmudSnippet": "…נְגוּבָה מְטַמָּא חֲבֶירְתָּהּ לְטַמֵּא לַקֹּדֶשׁ, אֲבָל לֹא…",
+        "toseftaSnippet": "…שהיד מטמא את חברתה לטמא בקודש דברי…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|21a|1-1|3:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 21a:1",
+      "sectionId": "21a",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ד׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:4:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.037,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.222,
+        "rawDiffOverlap": 0.222,
+        "compositeScore": 20,
+        "talmudSnippet": "…לַקֹּדֶשׁ, אֲבָל לֹא לִתְרוּמָה.",
+        "toseftaSnippet": "…בתרומה, אבל לא בקדש. בקדש נותן לתוך…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|8a|6-6|1:6",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 8a:6",
+      "sectionId": "8a",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 20,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:6",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ו׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בבבלי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.087,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.133,
+        "rawDiffOverlap": 0.133,
+        "compositeScore": 20,
+        "talmudSnippet": "…יוֹצֵא יְדֵי חוֹבָתוֹ בְּמַעֲשֵׂר בְּהֵמָה. בְּיוֹם טוֹב…",
+        "toseftaSnippet": "…בה ידי חובתו, ר' שמעון אומ' אין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|18a|10-10|2:13",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 18a:10",
+      "sectionId": "18a",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:13:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:13:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 2:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.115,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.067,
+        "rawDiffOverlap": 0.067,
+        "compositeScore": 19,
+        "talmudSnippet": "…וּמֵת אֲלֶכְּסָא בְּלוֹד, וְנִכְנְסוּ כׇּל יִשְׂרָאֵל לְסוֹפְדוֹ,…",
+        "toseftaSnippet": "…שמת אלכסא בלוד, ובאו אנשי העיר להספידו,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:6|2-2|3:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 2:6:2",
+      "sectionId": "2:6",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:א׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Chagigah (Lieberman) 3:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.096,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.095,
+        "rawDiffOverlap": 0.095,
+        "compositeScore": 19,
+        "talmudSnippet": "…לְכוּלָּן. עוֹדֵיהוּ רַגָלָיו מְשׁוּקָּעוֹת בַּמַּיִם מַחֲזִיק עַצְמוֹ…",
+        "toseftaSnippet": "…המים. עודהו רגליו במים, טבל לקל שבהן…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:7|4-4|2:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 3:7:4",
+      "sectionId": "3:7",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:13:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:13:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.095,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.061,
+        "rawDiffOverlap": 0.044,
+        "compositeScore": 19,
+        "talmudSnippet": "…טוֹב שֶׁחָל לִהְיוֹת בְּעֶרֶב שַׁבָּת אוֹכֵל אַף…",
+        "toseftaSnippet": "עצרת שחל להיות בשיני, או בחמשי, או…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|18b|12-12|3:2",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 18b:12",
+      "sectionId": "18b",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 18,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:2",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ב׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:2:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:2:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בבבלי כאן",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.172,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.074,
+        "rawDiffOverlap": 0.074,
+        "compositeScore": 18,
+        "talmudSnippet": "…— יָדָיו טְהוֹרוֹת! אָמַר רַב נַחְמָן, לָא…",
+        "toseftaSnippet": "…כך ידיו טהורות."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|19a|13-13|3:1",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 19a:13",
+      "sectionId": "19a",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "segment",
+      "snappedFrom": 12,
+      "snappedDelta": 1,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:א׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.107,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.125,
+        "rawDiffOverlap": 0.125,
+        "compositeScore": 18,
+        "talmudSnippet": "מֵיתִיבִי: עוֹדֵהוּ רַגְלוֹ אַחַת בַּמַּיִם, הוּחְזַק לְדָבָר…",
+        "toseftaSnippet": "…המים. עודהו רגליו במים, טבל לקל שבהן…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|7b|8-8|1:6",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 7b:8",
+      "sectionId": "7b",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:6",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ו׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בבבלי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 1:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.075,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.042,
+        "rawDiffOverlap": 0.042,
+        "compositeScore": 17,
+        "talmudSnippet": "…— אֵינָהּ בָּאָה אֶלָּא מִן הַחוּלִּין. וְשַׁלְמֵי…",
+        "toseftaSnippet": "…המצות, אינה באה לא בחג השבועות ולא…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|22a|15-15|3:20",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 22a:15",
+      "sectionId": "22a",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 16,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:20",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:כ׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 20,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:20:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:20:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.027,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.143,
+        "rawDiffOverlap": 0.143,
+        "compositeScore": 16,
+        "talmudSnippet": "…הַכֹּל נֶאֱמָנִין עַל טׇהֳרַת יַיִן וָשֶׁמֶן כׇּל…",
+        "toseftaSnippet": "…שהכל נאמנין על שמירתה."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|22b|12-12|3:22",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 22b:12",
+      "sectionId": "22b",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 16,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:22",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:כ״ב",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 22,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:22:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:22:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.064,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.091,
+        "rawDiffOverlap": 0.091,
+        "compositeScore": 16,
+        "talmudSnippet": "…מִיָּד, עַם הָאָרֶץ שֶׁבָּא לְהַזּוֹת — אֵין…",
+        "toseftaSnippet": "…למקום. עם הארץ שאמר טהור אני לחטאת…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|21b|2-2|3:6",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 21b:2",
+      "sectionId": "21b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:6",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ו׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:6:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:6:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.054,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.077,
+        "rawDiffOverlap": 0.059,
+        "compositeScore": 15,
+        "talmudSnippet": "…לַקֹּדֶשׁ, אֲבָל לֹא לְחוּלִּין שֶׁנַּעֲשׂוּ עַל טׇהֳרַת…",
+        "toseftaSnippet": "…התרומה, אבל לא את הקדש. כיצד, היו…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|22a|2-2|3:6",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 22a:2",
+      "sectionId": "22a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:6",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ו׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:6:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:6:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.051,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.067,
+        "rawDiffOverlap": 0.059,
+        "compositeScore": 15,
+        "talmudSnippet": "…לַקּוֹדֶשׁ, אֲבָל לֹא לְחוּלִּין שֶׁנַּעֲשׂוּ עַל טׇהֳרַת…",
+        "toseftaSnippet": "…התרומה, אבל לא את הקדש. כיצד, היו…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:2|3-3|1:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 1:2:3",
+      "sectionId": "1:2",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:5:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:5:3",
+        "Tosefta Kifshutah on Chagigah 1:5:4"
+      ],
+      "sources": [
+        "tk-links",
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"א ה\"ב"
+      ],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah (Lieberman) 1:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.032,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.061,
+        "rawDiffOverlap": 0.061,
+        "compositeScore": 15,
+        "talmudSnippet": "…[פשוט] כָּל שִׁבְעָה.",
+        "toseftaSnippet": "…הזבח כל שבעה."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|24a|3-3|3:7",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 24a:3",
+      "sectionId": "24a",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 14,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:7",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ז׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:7:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.054,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.057,
+        "rawDiffOverlap": 0.051,
+        "compositeScore": 14,
+        "talmudSnippet": "…— אֵינוֹ מְצָרֵף, וַאֲתוֹ רַבָּנַן וְתַקִּינוּ דְּאַף…",
+        "toseftaSnippet": "…הקרקע אינו מצרף לא את הקודש ולא…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:8|3-3|1:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 3:8:3",
+      "sectionId": "3:8",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 13,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:2:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:2:7"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי ספ\"ג"
+      ],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.022,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.033,
+        "rawDiffOverlap": 0.03,
+        "compositeScore": 13,
+        "talmudSnippet": "…שֶׁנִּיטְמָא מַטְבִּילִין אוֹתוֹ בִּזְמַנּוֹ אֶפִילוּ בַשַּׁבָּת. דִּבְרֵי…",
+        "toseftaSnippet": "…אותו, מטבילין אותו ונותנין לו חולין לשם…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|21b|2-2|3:5",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 21b:2",
+      "sectionId": "21b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 12,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:5",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ה׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:5:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:5:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.029,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.077,
+        "rawDiffOverlap": 0.063,
+        "compositeScore": 12,
+        "talmudSnippet": "…לַקֹּדֶשׁ, אֲבָל לֹא לְחוּלִּין שֶׁנַּעֲשׂוּ עַל טׇהֳרַת…",
+        "toseftaSnippet": "…בתרומה, אבל לא בקדש. אמ' ר' יוסה…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|22b|20-20|3:5",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 22b:20",
+      "sectionId": "22b",
+      "startSeg": 20,
+      "endSeg": 20,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 12,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:5",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ה׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.028,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.074,
+        "rawDiffOverlap": 0.063,
+        "compositeScore": 12,
+        "talmudSnippet": "…הַתְּרוּמָה, אֲבָל לֹא אֶת הַקּוֹדֶשׁ. קוֹדֶשׁ, מַאי…",
+        "toseftaSnippet": "…בתרומה, אבל לא בקדש. אמ' ר' יוסה…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:1|8-8|1:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 1:1:8",
+      "sectionId": "1:1",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 12,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:2:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:2:7",
+        "Tosefta Kifshutah on Chagigah 1:2:11"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"א ה\"א",
+        "ובירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "בירושלמי כאן",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.048,
+        "lcsCommon": 7,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 12,
+        "talmudSnippet": "קָטָן. רִבִּי יִרְמְיָה וְרִבִּי אַיְיבוֹ בַּר נַגָּרִי…",
+        "toseftaSnippet": "קטן יוצא בעירוב אמו, וחייב בסוכה, ומערבין…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:6|2-2|3:35",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 3:6:2",
+      "sectionId": "3:6",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 10,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:35",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ל״ה",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 35,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:35:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:35:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.014,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.039,
+        "rawDiffOverlap": 0.039,
+        "compositeScore": 10,
+        "talmudSnippet": "…וּבִירוּשָׁלִַם נֶאֱמָנִין עַל הַקּוֹדֶשׁ אַף עַל פִּי…",
+        "toseftaSnippet": "…ואין נאמנין על טהרת תרומה. שלחן שנטמא…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|6a|12-12|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 6a:12",
+      "sectionId": "6a",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 9,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.063,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 9,
+        "talmudSnippet": "…כְּבֵית הִלֵּל? דְּקָאָמְרַתְּ: חֲגִיגָה עֲדִיפָא — דְּיֶשְׁנָהּ…",
+        "toseftaSnippet": "…בית הלל או' מרובה מדת חגיגה ממדת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|6a|15-15|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 6a:15",
+      "sectionId": "6a",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 9,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.064,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 9,
+        "talmudSnippet": "קָסָבְרִי בֵּית הִלֵּל: עוֹלָה שֶׁהִקְרִיבוּ יִשְׂרָאֵל בַּמִּדְבָּר…",
+        "toseftaSnippet": "בית שמיי או' מרובה מדת הראיה ממדת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|16b|11-11|2:10",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 16b:11",
+      "sectionId": "16b",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:10",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:י׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:10:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:10:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.043,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…שֶׁהֲרֵי סְמִיכָה אֵינָהּ אֶלָּא מִשּׁוּם שְׁבוּת, וְנֶחְלְקוּ…",
+        "toseftaSnippet": "…היא סמיכה שנחלקו עליה, בית שמיי או'…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|15a|5-5|1:8",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 15a:5",
+      "sectionId": "15a",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:8:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:8:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.042,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…הָוֵי לֹא יְשִׁיבָה וְלֹא תַּחֲרוּת, וְלֹא עוֹרֶף…",
+        "toseftaSnippet": "…מעות לא יוכל לתקון, ואומ' לוה רשע…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|16a|11-11|2:6",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 16a:11",
+      "sectionId": "16a",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:6",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:ו׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:6:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:6:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.036,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…חָס עַל כְּבוֹד קוֹנוֹ, רָתוּי לוֹ שֶׁלֹּא…",
+        "toseftaSnippet": "…מרחפת על פני המים ואומ', כנשר יעיר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|20a|3-3|3:7",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 20a:3",
+      "sectionId": "20a",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:7",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ז׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:7:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בבבלי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 3:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.064,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…מִדְרָס לַקּוֹדֶשׁ. יוֹחָנָן בֶּן גּוּדְגְּדָא הָיָה אוֹכֵל…",
+        "toseftaSnippet": "…טבילה לקודש, אבל לא לתרומה. כיצד, סלת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|7a|2-2|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 7a:2",
+      "sectionId": "7a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:9"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.028,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…אֲבָל יֵשׁ לוֹ שִׁיעוּר — לְמַטָּה, עַד…",
+        "toseftaSnippet": "…ושמחה. יש בראיה מה שאין בשתיהן, ראיה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:2|4-4|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 1:2:4",
+      "sectionId": "1:2",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"א ה\"ב"
+      ],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי",
+        "בבבלי כאן",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.018,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…וְעוֹד מִן הָדָא דְּאָמַר רִבִּי לָא בְשֵׁם…",
+        "toseftaSnippet": "…פטור מן הראיה, שנ' ובאת שמה והבאתם…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|15a|7-7|2:3",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 15a:7",
+      "sectionId": "15a",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:3",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:ג׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:3:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:3:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.032,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…נְפַק אַחֵר לְתַרְבּוּת רָעָה. נְפַק, אַשְׁכַּח זוֹנָה…",
+        "toseftaSnippet": "…זומא אחר ור' עקיבא. אחד הציץ ומת,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|15b|2-2|2:3",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 15b:2",
+      "sectionId": "15b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:3",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ב׳:ג׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:3:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:3:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.026,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "עַיְּילֵיהּ לְבֵי כְנִישְׁתָּא אַחֲרִיתִי, עַד דְּעַיְּילֵיהּ לִתְלֵיסַר…",
+        "toseftaSnippet": "…ואחד עלה בשלום וירד בשלום. בן עזיי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|2b|3-3|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 2b:3",
+      "sectionId": "2b",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.035,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…דֵעָה, אַף חֵרֵשׁ — דְּלָאו בַּר דֵּעָה…",
+        "toseftaSnippet": "…יהודה אף הסומא, שנאמ' יראה, פרט לסומא.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:5|4-4|3:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 2:5:4",
+      "sectionId": "2:5",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:2",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ב׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:2:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:2:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בבבלי כאן",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.039,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…הַנּוֹטֵל יָדָיו לַמִּקְדָּשׁ צָרִיךְ רְבִיעִית. אָמַר רִבִּי…",
+        "toseftaSnippet": "…את ידיו, בין כך ובין כך ידיו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|10b|9-9|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 10b:9",
+      "sectionId": "10b",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.01,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "אֶלָּא: אָתְיָא ״מִדְבָּר״ ״מִדְבָּר״. כְּתִיב הָכָא: ״וְיָחוֹגּוּ…",
+        "toseftaSnippet": "…יביא אלא מן החולין, ועל שלמים הבאין…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|22a|4-4|3:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 22a:4",
+      "sectionId": "22a",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ד׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:4:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.024,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…שֶׁמִּילְּאָן כֵּלִים וְהִטְבִּילָן. לְמַאן דְּאָמַר מִשּׁוּם חֲצִיצָה…",
+        "toseftaSnippet": "…שמטבילין כלים בתוך כלים, כוסות בתוך כוסות,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|25a|12-12|3:33",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 25a:12",
+      "sectionId": "25a",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:33",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ל״ג",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 33,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:33:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:33:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.014,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…וְהֵבִיאוּ לוֹ חָבִית שֶׁל יַיִן — לֹא…",
+        "toseftaSnippet": "…אמ' לו מפני מה בריות מרננות אחריך,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|26b|3-3|3:35",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 26b:3",
+      "sectionId": "26b",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:35",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:ל״ה",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 35,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:35:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:35:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.017,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…מְנוֹרָה? שֻׁלְחָן כְּתִיב בֵּיהּ ״תָּמִיד״, מְנוֹרָה לָא…",
+        "toseftaSnippet": "…תרומה. שלחן שנטמא מטבילין אותו בזמנו, ואפילו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|8a|9-9|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 8a:9",
+      "sectionId": "8a",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי",
+        "בבבלי כאן",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Chagigah 1:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.02,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…אָמְרוּ חֲכָמִים: יִשְׂרָאֵל יוֹצְאִין יְדֵי חוֹבָתָן בִּנְדָרִים…",
+        "toseftaSnippet": "…הכריעו חכמים לסייע דברי ר' יהודה. וחנה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:6|3-3|3:21",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Chagigah 2:6:3",
+      "sectionId": "2:6",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:21",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:כ״א",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 21,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:21:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:21:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.009,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…[שְׁנֵיהֶן טְהוֹרִין.] זֶה אַחַר זֶה הָרִאשׁוֹן טָהוֹר…",
+        "toseftaSnippet": "…והסיטו, טהורין לחולין, וטמאין לתרומה."
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|19a|18-18|3:1",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 19a:18",
+      "sectionId": "19a",
+      "startSeg": 18,
+      "endSeg": 18,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:א׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "אִיכָּא דְּאָמְרִי, אָמַר רַב נַחְמָן אָמַר רַבָּה…",
+        "toseftaSnippet": "אי זו היא חזקה, כל שעקר רגליו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|25a|2-2|3:22",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 25a:2",
+      "sectionId": "25a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:22",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:כ״ב",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 22,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:22:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:22:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "גְּמָ׳ בִּיהוּדָה אִין, וּבַגָּלִיל לָא, מַאי טַעְמָא?",
+        "toseftaSnippet": "שש מעלות בחטאת. ממלאין ומקדשין מי חטאת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|25b|15-15|3:19",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 25b:15",
+      "sectionId": "25b",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:19",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) ג׳:י״ט",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 19,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:19:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:19:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…בִּמְטַהֵר אֶת טִבְלוֹ לִיטּוֹל מִמֶּנּוּ נְסָכִים.",
+        "toseftaSnippet": "…תשמרו את כהנתכם לכל דבר המזבח, או…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|6a|2-2|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 6a:2",
+      "sectionId": "6a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…וְאֵילָךְ, אִם יָכוֹל לַעֲלוֹת וְלֶאֱחוֹז בְּיָדוֹ שֶׁל…",
+        "toseftaSnippet": "…לחגיגה. אם יש לו להביא מתוך ביתו,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|6a|5-5|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 6a:5",
+      "sectionId": "6a",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "בָּעֵי רַבִּי שִׁמְעוֹן: קָטָן חִיגֵּר לְדִבְרֵי בֵּית…",
+        "toseftaSnippet": "הטמא פטור מן הראיה, שנ' ובאת שמה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|9a|7-7|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Chagigah 9a:7",
+      "sectionId": "9a",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא חגיגה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…חַג. מָה לְהַלָּן לְתַשְׁלוּמִין — אַף כָּאן…",
+        "toseftaSnippet": "…לגבוה, מה שאין כן בחגיגה, בית הלל…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ],
+  "twoHop": [
+    {
+      "key": "Chagigah 24a:5 <> Jerusalem Talmud Chagigah 3:2:8",
+      "bavliRef": "Chagigah 24a:5",
+      "bavliSectionId": "24a",
+      "bavliStart": 5,
+      "bavliEnd": 5,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:2:8",
+      "yerushalmiSectionId": "3:2",
+      "yerushalmiStart": 8,
+      "yerushalmiEnd": 8,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:18",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:18:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:18:1"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 18,
+        "jaccard": 0.161,
+        "lcsCommon": 20,
+        "phraseWords": 13,
+        "phraseOverlap": 0.394,
+        "rawDiffOverlap": 0.405,
+        "compositeScore": 77,
+        "talmudSnippet": "…אָמַר רַבִּי יוֹסֵי: מִנַּיִן לָרְבִיעִי בַּקֹּדֶשׁ שֶׁהוּא…",
+        "toseftaSnippet": "תַּנֵּי רִבִּי יוֹסֵי. מְנַיִין לָרְבִיעִי בַקּוֹדֶשׁ שֶׁהוּא…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "Chagigah 22b:20 <> Jerusalem Talmud Chagigah 3:1:1",
+      "bavliRef": "Chagigah 22b:20",
+      "bavliSectionId": "22b",
+      "bavliStart": 20,
+      "bavliEnd": 20,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:1:1",
+      "yerushalmiSectionId": "3:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:5",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:5:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.125,
+        "lcsCommon": 11,
+        "phraseWords": 10,
+        "phraseOverlap": 0.37,
+        "rawDiffOverlap": 0.313,
+        "compositeScore": 63,
+        "talmudSnippet": "הַנּוֹשֵׂא אֶת הַמִּדְרָס — נוֹשֵׂא אֶת הַתְּרוּמָה,…",
+        "toseftaSnippet": "…בַּקּוֹדֶשׁ. הַנּוֹשֵׂא אֶת הַמִּדְרָס נוֹשֵׂא אֶת הַתְּרוּמָה…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Chagigah 11b:9 <> Jerusalem Talmud Chagigah 2:1:7",
+      "bavliRef": "Chagigah 11b:9",
+      "bavliSectionId": "11b",
+      "bavliStart": 9,
+      "bavliEnd": 9,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 2:1:7",
+      "yerushalmiSectionId": "2:1",
+      "yerushalmiStart": 7,
+      "yerushalmiEnd": 7,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:1",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:1:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.056,
+        "lcsCommon": 10,
+        "phraseWords": 7,
+        "phraseOverlap": 0.35,
+        "rawDiffOverlap": 0.35,
+        "compositeScore": 56,
+        "talmudSnippet": "…וְלֹא בַּמֶּרְכָּבָה לַיָּחִיד, אֶלָּא אִם כֵּן הָיָה…",
+        "toseftaSnippet": "…וְלֹא בַּמֶּרְכָּבָה. אֶלָּא אִם כֵּן הָיָה חָכָם…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Chagigah 6b:7 <> Jerusalem Talmud Chagigah 1:2:3",
+      "bavliRef": "Chagigah 6b:7",
+      "bavliSectionId": "6b",
+      "bavliStart": 7,
+      "bavliEnd": 7,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:2:3",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:3"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.143,
+        "lcsCommon": 12,
+        "phraseWords": 7,
+        "phraseOverlap": 0.292,
+        "rawDiffOverlap": 0.292,
+        "compositeScore": 54,
+        "talmudSnippet": "…— שֶׁהָרְאִיָּיה עוֹלָה כּוּלָּהּ לַגָּבוֹהַּ, מַה שֶּׁאֵין…",
+        "toseftaSnippet": "…בָּרְאִיָיה. שֶׁהָרְאִיָיה כוּלָּהּ לַּגְּבוֹהַּ. מַה שֶׁאֵין כֵּן…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "Chagigah 21b:2 <> Jerusalem Talmud Chagigah 3:2:7",
+      "bavliRef": "Chagigah 21b:2",
+      "bavliSectionId": "21b",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:2:7",
+      "yerushalmiSectionId": "3:2",
+      "yerushalmiStart": 7,
+      "yerushalmiEnd": 7,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:6",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:6:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:6:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.042,
+        "lcsCommon": 9,
+        "phraseWords": 6,
+        "phraseOverlap": 0.231,
+        "rawDiffOverlap": 0.235,
+        "compositeScore": 42,
+        "talmudSnippet": "…לְחוּלִּין שֶׁנַּעֲשׂוּ עַל טׇהֳרַת הַקֹּדֶשׁ, אַחֲרוֹנוֹת —…",
+        "toseftaSnippet": "…בְּחוּלִין שֶׁנַּעֲשׂוּ עַל טַהֲרַת הַקּוֹדֶשׁ. נִישְׁמְעִינָהּ מִן…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Chagigah 6a:9 <> Jerusalem Talmud Chagigah 1:2:3",
+      "bavliRef": "Chagigah 6a:9",
+      "bavliSectionId": "6a",
+      "bavliStart": 9,
+      "bavliEnd": 9,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:2:3",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.068,
+        "lcsCommon": 7,
+        "phraseWords": 6,
+        "phraseOverlap": 0.231,
+        "rawDiffOverlap": 0.214,
+        "compositeScore": 42,
+        "talmudSnippet": "…כֶּסֶף. שֶׁהָרְאִיָּיה עוֹלָה כּוּלָּהּ לַגָּבוֹהַּ, מַה שֶּׁאֵין…",
+        "toseftaSnippet": "…בָּרְאִיָיה. שֶׁהָרְאִיָיה כוּלָּהּ לַּגְּבוֹהַּ. מַה שֶׁאֵין כֵּן…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Chagigah 10b:9 <> Jerusalem Talmud Chagigah 1:2:3",
+      "bavliRef": "Chagigah 10b:9",
+      "bavliSectionId": "10b",
+      "bavliStart": 9,
+      "bavliEnd": 9,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:2:3",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.104,
+        "lcsCommon": 8,
+        "phraseWords": 5,
+        "phraseOverlap": 0.227,
+        "rawDiffOverlap": 0.227,
+        "compositeScore": 41,
+        "talmudSnippet": "…הָכָא: ״וְיָחוֹגּוּ לִי בַּמִּדְבָּר״, וּכְתִיב הָתָם: ״הַזְּבָחִים…",
+        "toseftaSnippet": "…עַמִּי וְיָחוֹגּוּ לִי בַּמִּדְבָּר. וּבַשִּׂמְחָה מַה שֶׁאֵין…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Chagigah 22a:2 <> Jerusalem Talmud Chagigah 3:2:7",
+      "bavliRef": "Chagigah 22a:2",
+      "bavliSectionId": "22a",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:2:7",
+      "yerushalmiSectionId": "3:2",
+      "yerushalmiStart": 7,
+      "yerushalmiEnd": 7,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:6",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:6:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:6:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.041,
+        "lcsCommon": 9,
+        "phraseWords": 6,
+        "phraseOverlap": 0.2,
+        "rawDiffOverlap": 0.176,
+        "compositeScore": 40,
+        "talmudSnippet": "…לְחוּלִּין שֶׁנַּעֲשׂוּ עַל טׇהֳרַת הַקּוֹדֶשׁ. אַחֲרוֹנוֹת —…",
+        "toseftaSnippet": "…בְּחוּלִין שֶׁנַּעֲשׂוּ עַל טַהֲרַת הַקּוֹדֶשׁ. נִישְׁמְעִינָהּ מִן…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Chagigah 6a:12 <> Jerusalem Talmud Chagigah 1:2:3",
+      "bavliRef": "Chagigah 6a:12",
+      "bavliSectionId": "6a",
+      "bavliStart": 12,
+      "bavliEnd": 12,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:2:3",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.037,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.222,
+        "rawDiffOverlap": 0.211,
+        "compositeScore": 30,
+        "talmudSnippet": "…דְּיֶשְׁנָהּ לִפְנֵי הַדִּיבּוּר, רְאִיָּיה נָמֵי יֶשְׁנָהּ לִפְנֵי…",
+        "toseftaSnippet": "…נוֹהֶגֶת לִפְנִי הַדִּיבֵּר וּלְאַחַר הַדִּיבֶּר. מַה שֶׁאֵין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Chagigah 22b:17 <> Jerusalem Talmud Chagigah 3:1:1",
+      "bavliRef": "Chagigah 22b:17",
+      "bavliSectionId": "22b",
+      "bavliStart": 17,
+      "bavliEnd": 17,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:1:1",
+      "yerushalmiSectionId": "3:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:5",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:5:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.077,
+        "lcsCommon": 3,
+        "phraseWords": 3,
+        "phraseOverlap": 0.1,
+        "rawDiffOverlap": 0.097,
+        "compositeScore": 22,
+        "talmudSnippet": "…וְהָתְנַן: אֲחוֹרַיִם וָתוֹךְ וּבֵית הַצְּבִיטָה לִתְרוּמָה!",
+        "toseftaSnippet": "…בַקּוֹדֶשׁ. אֲחוֹרַיִים וְתוֹךְ וּבֵית צְבִיעָה בַּתְּרוּמָה אֲבָל…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Chagigah 21a:1 <> Jerusalem Talmud Chagigah 3:1:1",
+      "bavliRef": "Chagigah 21a:1",
+      "bavliSectionId": "21a",
+      "bavliStart": 1,
+      "bavliEnd": 1,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:1:1",
+      "yerushalmiSectionId": "3:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:4",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:4:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.051,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.222,
+        "rawDiffOverlap": 0.222,
+        "compositeScore": 21,
+        "talmudSnippet": "…לַקֹּדֶשׁ, אֲבָל לֹא לִתְרוּמָה.",
+        "toseftaSnippet": "…בַתְּרוּמָה אֲבָל לֹא בַקּוֹדֶשׁ. אֲחוֹרַיִים וְתוֹךְ וּבֵית…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Chagigah 2a:6 <> Jerusalem Talmud Chagigah 1:1:17",
+      "bavliRef": "Chagigah 2a:6",
+      "bavliSectionId": "2a",
+      "bavliStart": 6,
+      "bavliEnd": 6,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:1:17",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 17,
+      "yerushalmiEnd": 17,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.059,
+        "lcsCommon": 3,
+        "phraseWords": 3,
+        "phraseOverlap": 0.111,
+        "rawDiffOverlap": 0.086,
+        "compositeScore": 21,
+        "talmudSnippet": "…מֵעֵינָיו פָּטוּר מִן הָרְאִיָּיה, שֶׁנֶּאֱמַר: ״יִרְאֶה״, ״יֵרָאֶה״…",
+        "toseftaSnippet": "…הַטָּמֵא פָּטוּר מִן הָרְאִיָיה. דִּכְתִיב וּבָאתָ שָּׁמָּה…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Chagigah 18b:12 <> Jerusalem Talmud Chagigah 2:5:4",
+      "bavliRef": "Chagigah 18b:12",
+      "bavliSectionId": "18b",
+      "bavliStart": 12,
+      "bavliEnd": 12,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 2:5:4",
+      "yerushalmiSectionId": "2:5",
+      "yerushalmiStart": 4,
+      "yerushalmiEnd": 4,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:2",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:2:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:2:3"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.114,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.065,
+        "rawDiffOverlap": 0.111,
+        "compositeScore": 18,
+        "talmudSnippet": "…רַבָּנַן: הַנּוֹטֵל יָדָיו, נִתְכַּוֵּון — יָדָיו טְהוֹרוֹת,…",
+        "toseftaSnippet": "…תַנִּינָן. הַנּוֹטֵל יָדָיו לַמִּקְדָּשׁ צָרִיךְ רְבִיעִית. אָמַר…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Chagigah 22a:9 <> Jerusalem Talmud Chagigah 3:1:1",
+      "bavliRef": "Chagigah 22a:9",
+      "bavliSectionId": "22a",
+      "bavliStart": 9,
+      "bavliEnd": 9,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:1:1",
+      "yerushalmiSectionId": "3:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:4",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:4:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.061,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.091,
+        "rawDiffOverlap": 0.083,
+        "compositeScore": 16,
+        "talmudSnippet": "…לַתְּרוּמָה אֲבָל לֹא לַקּוֹדֶשׁ.",
+        "toseftaSnippet": "…בַתְּרוּמָה אֲבָל לֹא בַקּוֹדֶשׁ. אֲחוֹרַיִים וְתוֹךְ וּבֵית…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Chagigah 22b:20 <> Jerusalem Talmud Chagigah 3:2:7",
+      "bavliRef": "Chagigah 22b:20",
+      "bavliSectionId": "22b",
+      "bavliStart": 20,
+      "bavliEnd": 20,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:2:7",
+      "yerushalmiSectionId": "3:2",
+      "yerushalmiStart": 7,
+      "yerushalmiEnd": 7,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:6",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:6:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:6:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.041,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 9,
+        "talmudSnippet": "…אֶת הַתְּרוּמָה, אֲבָל לֹא אֶת הַקּוֹדֶשׁ. קוֹדֶשׁ,…",
+        "toseftaSnippet": "…מִן הַתְּרוּמָה. וְדִכְוָותָהּ. הָאוֹכֵל אוֹכֶל שֵׁינִי בְמַעֲשֵׂר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 2a:6 <> Jerusalem Talmud Chagigah 1:1:10",
+      "bavliRef": "Chagigah 2a:6",
+      "bavliSectionId": "2a",
+      "bavliStart": 6,
+      "bavliEnd": 6,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:1:10",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 10,
+      "yerushalmiEnd": 10,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:2"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.085,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0.171,
+        "compositeScore": 9,
+        "talmudSnippet": "…דְּתַנְיָא: יוֹחָנָן בֶּן דַּהֲבַאי אוֹמֵר מִשּׁוּם רַבִּי…",
+        "toseftaSnippet": "…הָדָא. יוֹחָנָן בֶּן דַּהֲבַאי מִשֵּׁם רִבִּי יְהוּדָה.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 13a:10 <> Jerusalem Talmud Chagigah 2:1:7",
+      "bavliRef": "Chagigah 13a:10",
+      "bavliSectionId": "13a",
+      "bavliStart": 10,
+      "bavliEnd": 10,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 2:1:7",
+      "yerushalmiSectionId": "2:1",
+      "yerushalmiStart": 7,
+      "yerushalmiEnd": 7,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 2:1",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 2:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 2:1:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.03,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…הֵיכָן מַעֲשֵׂה הַמֶּרְכָּבָה? רַבִּי אוֹמֵר: עַד ״וָאֵרֶא״…",
+        "toseftaSnippet": "מַעֲשֶׂה בְּרַבַּן יוֹחָנָן בֶּן זַכַּאי שֶׁהָיָה מְהַלֵּךְ…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 6a:2 <> Jerusalem Talmud Chagigah 1:1:16",
+      "bavliRef": "Chagigah 6a:2",
+      "bavliSectionId": "6a",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:1:16",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 16,
+      "yerushalmiEnd": 16,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.079,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "אֲמַר לֵיהּ אַבָּיֵי: עַד הָכָא דְּמִיחַיְּיבָא אִימֵּיהּ…",
+        "toseftaSnippet": "…אֶחָד אוֹמֵר זְכוּרְךָ. וְכָתוּב אַחֵר אוֹמֵר רְגָלִים.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 2a:6 <> Jerusalem Talmud Chagigah 1:2:4",
+      "bavliRef": "Chagigah 2a:6",
+      "bavliSectionId": "2a",
+      "bavliStart": 6,
+      "bavliEnd": 6,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:2:4",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 4,
+      "yerushalmiEnd": 4,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.025,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…הַאי תַּנָּא, דְּתַנְיָא: יוֹחָנָן בֶּן דַּהֲבַאי אוֹמֵר…",
+        "toseftaSnippet": "…תּוֹרָה. תַּנָּא רִבִּי יָסָא קוֹמֵי רִבִּי יוֹחָנָן.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 22b:17 <> Jerusalem Talmud Chagigah 3:2:7",
+      "bavliRef": "Chagigah 22b:17",
+      "bavliSectionId": "22b",
+      "bavliStart": 17,
+      "bavliEnd": 17,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:2:7",
+      "yerushalmiSectionId": "3:2",
+      "yerushalmiStart": 7,
+      "yerushalmiEnd": 7,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:6",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:6:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:6:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.02,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "תָּנֵי רַב בִּיבִי קַמֵּיהּ דְּרַב נַחְמָן: כׇּל…",
+        "toseftaSnippet": "…בַּר רַב יִצְחָק בָּעֵי. מַה. רִבִּי כְרִבִּי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 24b:8 <> Jerusalem Talmud Chagigah 3:1:1",
+      "bavliRef": "Chagigah 24b:8",
+      "bavliSectionId": "24b",
+      "bavliStart": 8,
+      "bavliEnd": 8,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:1:1",
+      "yerushalmiSectionId": "3:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:12",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:12:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:12:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.042,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…נְגוּבָה לַקֹּדֶשׁ? וַהֲלֹא חִיבַּת הַקֹּדֶשׁ מַכְשַׁרְתָּן.",
+        "toseftaSnippet": "…מִדְרָס לַקּוֹדֶשׁ. לֹא כְּמִדַּת הַקּוֹדֶשׁ מִדַּת הַתְּרוּמָה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 26b:3 <> Jerusalem Talmud Chagigah 3:8:3",
+      "bavliRef": "Chagigah 26b:3",
+      "bavliSectionId": "26b",
+      "bavliStart": 3,
+      "bavliEnd": 3,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:8:3",
+      "yerushalmiSectionId": "3:8",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:35",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:35:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:35:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.034,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…לָא תָּנֵי מְנוֹרָה? שֻׁלְחָן כְּתִיב בֵּיהּ ״תָּמִיד״,…",
+        "toseftaSnippet": "תַּנֵּי. שׁוּלְחָן שֶׁנִּיטְמָא מַטְבִּילִין אוֹתוֹ בִּזְמַנּוֹ אֶפִילוּ…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 22a:4 <> Jerusalem Talmud Chagigah 3:1:1",
+      "bavliRef": "Chagigah 22a:4",
+      "bavliSectionId": "22a",
+      "bavliStart": 4,
+      "bavliEnd": 4,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:1:1",
+      "yerushalmiSectionId": "3:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:4",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:4:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.018,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…שֶׁמִּילְּאָן כֵּלִים וְהִטְבִּילָן. לְמַאן דְּאָמַר מִשּׁוּם חֲצִיצָה…",
+        "toseftaSnippet": "…שֶׁמַּטְבִּילִין כֵּלִים בְּתוֹךְ כֵּלִים בַתְּרוּמָה אֲבָל לֹא…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 2b:3 <> Jerusalem Talmud Chagigah 1:1:10",
+      "bavliRef": "Chagigah 2b:3",
+      "bavliSectionId": "2b",
+      "bavliStart": 3,
+      "bavliEnd": 3,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:1:10",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 10,
+      "yerushalmiEnd": 10,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.013,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…וְקָטָן: מָה שׁוֹטֶה וְקָטָן — דְּלָאו בְּנֵי…",
+        "toseftaSnippet": "…בָּאַנְדְּרוֹגִינֹס. מַה אָמַר כָּא רִבִּי יְהוּדָה. נִישְׁמְעִינָהּ…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 6a:15 <> Jerusalem Talmud Chagigah 1:2:3",
+      "bavliRef": "Chagigah 6a:15",
+      "bavliSectionId": "6a",
+      "bavliStart": 15,
+      "bavliEnd": 15,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:2:3",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.012,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…יִשְׂרָאֵל בַּמִּדְבָּר — עוֹלַת רְאִיָּיה הֲוַאי.",
+        "toseftaSnippet": "…לִי בַּמִּדְבָּר. וּבַשִּׂמְחָה מַה שֶׁאֵין כֵּן בִּשְׁנֵיהֶן.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 8a:9 <> Jerusalem Talmud Chagigah 1:2:4",
+      "bavliRef": "Chagigah 8a:9",
+      "bavliSectionId": "8a",
+      "bavliStart": 9,
+      "bavliEnd": 9,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:2:4",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 4,
+      "yerushalmiEnd": 4,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.006,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…לְרַבּוֹת כׇּל מִינֵי שְׂמָחוֹת לְשִׂמְחָה. מִכָּאן אָמְרוּ…",
+        "toseftaSnippet": "…רְאִיָיה כָל שֶׁהִיא. חֲכָמִים הֶם שֶׁאָמְרוּ. מָעָה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 9a:7 <> Jerusalem Talmud Chagigah 1:1:16",
+      "bavliRef": "Chagigah 9a:7",
+      "bavliSectionId": "9a",
+      "bavliStart": 7,
+      "bavliEnd": 7,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:1:16",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 16,
+      "yerushalmiEnd": 16,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:4",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:4:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.016,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0.08,
+        "compositeScore": 2,
+        "talmudSnippet": "…אָמַר רַבִּי יוֹחָנָן מִשּׁוּם רַבִּי יִשְׁמָעֵאל: נֶאֱמַר…",
+        "toseftaSnippet": "רִבִּי יוֹחָנָן בְּשֵׁם רִבִּי יַנַּאי. בֵּית שַׁמַּי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 19a:18 <> Jerusalem Talmud Chagigah 2:6:2",
+      "bavliRef": "Chagigah 19a:18",
+      "bavliSectionId": "19a",
+      "bavliStart": 18,
+      "bavliEnd": 18,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 2:6:2",
+      "yerushalmiSectionId": "2:6",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:1",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:1:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…דְּאָמְרִי, אָמַר רַב נַחְמָן אָמַר רַבָּה בַּר…",
+        "toseftaSnippet": "…כֵן אָמַר רִבִּי אֶלְעָזָר. כְּמִינְיָין הַחוּלִין כֵּן…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 26b:3 <> Jerusalem Talmud Chagigah 3:6:2",
+      "bavliRef": "Chagigah 26b:3",
+      "bavliSectionId": "26b",
+      "bavliStart": 3,
+      "bavliEnd": 3,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 3:6:2",
+      "yerushalmiSectionId": "3:6",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 3:35",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 3:35:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 3:35:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…טַעְמָא לָא תָּנֵי מְנוֹרָה? שֻׁלְחָן כְּתִיב בֵּיהּ…",
+        "toseftaSnippet": "…אֲבָל לֹא נָגַעְנוּ. פָּתַר לָהּ תְּרֵין פְּתָרִין.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Chagigah 8a:9 <> Jerusalem Talmud Chagigah 1:1:17",
+      "bavliRef": "Chagigah 8a:9",
+      "bavliSectionId": "8a",
+      "bavliStart": 9,
+      "bavliEnd": 9,
+      "yerushalmiRef": "Jerusalem Talmud Chagigah 1:1:17",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 17,
+      "yerushalmiEnd": 17,
+      "toseftaRef": "Tosefta Chagigah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Chagigah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Chagigah 1:1:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "יִשְׂרָאֵל יוֹצְאִין יְדֵי חוֹבָתָן בִּנְדָרִים וּנְדָבוֹת. תָּנוּ…",
+        "toseftaSnippet": "רִבִּי בּוּן בַּר חִיָיה בְּעָא קוֹמֵי רִבִּי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ]
+}

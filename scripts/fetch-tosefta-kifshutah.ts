@@ -9,7 +9,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { TRACTATE_META, type TractateId, isCuratedTractate, isTractateId } from '../src/app/tractates';
+import { TRACTATE_META, type TractateId, hasTalmud, isCuratedTractate, isTractateId } from '../src/app/tractates';
 import { extractProseYerushalmiRefs } from './lib/tkProseRefs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -35,10 +35,15 @@ const TK_BOOK_TITLE: Record<TractateId, { tk: string; tosefta: string }> = {
   shabbat: { tk: 'Tosefta Kifshutah on Shabbat', tosefta: 'Tosefta Shabbat (Lieberman)' },
   eruvin: { tk: 'Tosefta Kifshutah on Eruvin', tosefta: 'Tosefta Eruvin (Lieberman)' },
   pesachim: { tk: 'Tosefta Kifshutah on Pesachim', tosefta: 'Tosefta Pesachim (Lieberman)' },
+  shekalim: { tk: 'Tosefta Kifshutah on Shekalim', tosefta: 'Tosefta Shekalim (Lieberman)' },
   yoma: { tk: 'Tosefta Kifshutah on Yoma', tosefta: 'Tosefta Yoma (Lieberman)' },
   sukkah: { tk: 'Tosefta Kifshutah on Sukkah', tosefta: 'Tosefta Sukkah (Lieberman)' },
-  megillah: { tk: 'Tosefta Kifshutah on Megillah', tosefta: 'Tosefta Megillah (Lieberman)' },
+  beitzah: { tk: 'Tosefta Kifshutah on Beitzah', tosefta: 'Tosefta Beitzah (Lieberman)' },
+  'rosh-hashanah': { tk: 'Tosefta Kifshutah on Rosh Hashanah', tosefta: 'Tosefta Rosh Hashanah (Lieberman)' },
   taanit: { tk: 'Tosefta Kifshutah on Taanit', tosefta: 'Tosefta Taanit (Lieberman)' },
+  megillah: { tk: 'Tosefta Kifshutah on Megillah', tosefta: 'Tosefta Megillah (Lieberman)' },
+  'moed-katan': { tk: 'Tosefta Kifshutah on Moed Katan', tosefta: 'Tosefta Moed Katan (Lieberman)' },
+  chagigah: { tk: 'Tosefta Kifshutah on Chagigah', tosefta: 'Tosefta Chagigah (Lieberman)' },
 };
 
 export interface TkLinkRecord {
@@ -308,9 +313,12 @@ async function main() {
     );
 
     // Collect distinct Bavli & Yerushalmi sections cited in links
+    const tractateHasBavli = hasTalmud(TRACTATE, 'bavli');
     for (const l of tkLinks ?? []) {
       if (l.category !== 'Talmud') continue;
-      for (const bAmud of extractBavliAmudim(l.ref, meta.bavliBook)) bavliAmudim.add(bAmud);
+      if (tractateHasBavli) {
+        for (const bAmud of extractBavliAmudim(l.ref, meta.bavliBook)) bavliAmudim.add(bAmud);
+      }
       for (const ySec of extractYerushalmiSections(l.ref, meta.yerushalmiBook)) jtSections.add(ySec);
     }
 

@@ -124,6 +124,68 @@
     "snippetId": null
   },
   {
+    "id": "p-eruvin-46a.1_20--jerusalem-talmud-moed-katan-3.1.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "46a",
+      "startSegment": 1,
+      "endSegment": 20,
+      "canonicalRef": "Eruvin 46a:1-20"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Moed Katan",
+      "sectionId": "3:1",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Moed Katan 3:1:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.3.1.16",
+    "reverseId": "p-jerusalem-talmud-moed-katan-3.1.16--eruvin-46a.1_20",
+    "snippetId": null
+  },
+  {
+    "id": "p-eruvin-46a.2--jerusalem-talmud-beitzah-5.1.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "46a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Eruvin 46a:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "5:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Beitzah 5:1:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.5.1.8",
+    "reverseId": "p-jerusalem-talmud-beitzah-5.1.8--eruvin-46a.2",
+    "snippetId": null
+  },
+  {
     "id": "p-eruvin-46a.2--tosefta-beitzah-4.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -286,6 +348,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-eruvin-46a.16_19--jerusalem-talmud-moed-katan-3.5.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "46a",
+      "startSegment": 16,
+      "endSegment": 19,
+      "canonicalRef": "Eruvin 46a:16-19"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Moed Katan",
+      "sectionId": "3:5",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Jerusalem Talmud Moed Katan 3:5:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.3.5.14",
+    "reverseId": "p-jerusalem-talmud-moed-katan-3.5.14--eruvin-46a.16_19",
+    "snippetId": null
+  },
+  {
     "id": "p-eruvin-46a.16_19--moed-katan-20a.12_13",
     "sourceRef": {
       "corpus": "bavli",
@@ -296,13 +389,12 @@
       "canonicalRef": "Eruvin 46a:16-19"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Moed Katan",
-      "sectionId": "Moed Katan 20a",
+      "sectionId": "20a",
       "startSegment": 12,
       "endSegment": 13,
-      "canonicalRef": "Moed Katan 20a:12-13",
-      "heRef": "מועד קטן כ׳ א:י״ב-י״ג"
+      "canonicalRef": "Moed Katan 20a:12-13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -314,8 +406,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Moed_Katan.20a.12-13",
-    "reverseId": null,
-    "snippetId": "Moed Katan 20a:12-13",
+    "reverseId": "p-moed-katan-20a.12_13--eruvin-46a.16_19",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

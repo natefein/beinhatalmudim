@@ -32,6 +32,37 @@
     "snippetId": null
   },
   {
+    "id": "p-pesachim-46b.1_11--jerusalem-talmud-beitzah-2.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "46b",
+      "startSegment": 1,
+      "endSegment": 11,
+      "canonicalRef": "Pesachim 46b:1-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.1.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.1.2--pesachim-46b.1_11",
+    "snippetId": null
+  },
+  {
     "id": "p-pesachim-46b.2_3--bava-metzia-11b.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -139,13 +170,12 @@
       "canonicalRef": "Pesachim 46b:3-5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 21a",
+      "sectionId": "21a",
       "startSegment": 8,
       "endSegment": 9,
-      "canonicalRef": "Beitzah 21a:8-9",
-      "heRef": "ביצה כ״א א:ח׳-ט׳"
+      "canonicalRef": "Beitzah 21a:8-9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -157,8 +187,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.21a.8-9",
-    "reverseId": null,
-    "snippetId": "Beitzah 21a:8-9",
+    "reverseId": "p-beitzah-21a.8_9--pesachim-46b.3_5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

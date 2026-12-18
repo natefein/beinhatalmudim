@@ -31,6 +31,37 @@
     "snippetId": null
   },
   {
+    "id": "p-megillah-3a.1_21--jerusalem-talmud-shekalim-5.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3a",
+      "startSegment": 1,
+      "endSegment": 21,
+      "canonicalRef": "Megillah 3a:1-21"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "5:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Shekalim 5:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.5.1.5",
+    "reverseId": "p-jerusalem-talmud-shekalim-5.1.5--megillah-3a.1_21",
+    "snippetId": null
+  },
+  {
     "id": "p-megillah-3a.4--bava-kamma-82b.17_18",
     "sourceRef": {
       "corpus": "bavli",
@@ -203,13 +234,12 @@
       "canonicalRef": "Megillah 3a:9-10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Moed Katan",
-      "sectionId": "Moed Katan 28b",
+      "sectionId": "28b",
       "startSegment": 17,
       "endSegment": 18,
-      "canonicalRef": "Moed Katan 28b:17-18",
-      "heRef": "מועד קטן כ״ח ב:י״ז-י״ח"
+      "canonicalRef": "Moed Katan 28b:17-18"
     },
     "category": "direct-talmud",
     "sources": [
@@ -221,8 +251,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Moed_Katan.28b.17-18",
-    "reverseId": null,
-    "snippetId": "Moed Katan 28b:17-18",
+    "reverseId": "p-moed-katan-28b.17_18--megillah-3a.9_10",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

@@ -24,7 +24,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { TRACTATES, TRACTATE_META, type TractateId, getTractateSectionIds, isCuratedTractate, isTractateId } from '../src/app/tractates';
+import { TRACTATES, TRACTATE_META, type TractateId, getTractateSectionIds, hasTalmud, isCuratedTractate, isTractateId } from '../src/app/tractates';
 import { cleanText, isHadran, plainText, stripNikud } from '../src/lib/sanitizeSefariaText';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -196,19 +196,22 @@ async function fetchTractate(tractate: TractateId): Promise<boolean> {
 
   console.log(`\n=== ${tractate} (${meta.bavliBook} / ${meta.yerushalmiBook}) ===`);
 
-  // 1. Shapes (Bavli, Yerushalmi, Mishnah) -> exact segment lengths & chapter structure
+  // 1. Shapes (Bavli if present, Yerushalmi, Mishnah) -> exact segment lengths & chapter structure
+  const hasBavli = hasTalmud(tractate, 'bavli');
   const rawShapesFile = join(baseDir, 'raw-shapes.json');
   const rawShapes = await fetchOrLoad<{
-    bavli: { chapters: number[] };
+    bavli: { chapters: number[] } | null;
     yerushalmi: { chapters: number[][] };
     mishnah: { chapters: number[] };
   }>(
     rawShapesFile,
     async () => {
-      const bArr = (await fetchJson(`${API}/shape/${encodeURIComponent(meta.bavliBook.replace(/ /g, '_'))}`)) as { chapters: number[] }[];
+      const bArr = hasBavli
+        ? ((await fetchJson(`${API}/shape/${encodeURIComponent(meta.bavliBook.replace(/ /g, '_'))}`)) as { chapters: number[] }[])
+        : null;
       const yArr = (await fetchJson(`${API}/shape/${encodeURIComponent(meta.yerushalmiBook.replace(/ /g, '_'))}`)) as { chapters: number[][] }[];
       const mArr = (await fetchJson(`${API}/shape/${encodeURIComponent(meta.mishnahBook.replace(/ /g, '_'))}`)) as { chapters: number[] }[];
-      return { bavli: bArr[0]!, yerushalmi: yArr[0]!, mishnah: mArr[0]! };
+      return { bavli: bArr ? bArr[0]! : null, yerushalmi: yArr[0]!, mishnah: mArr[0]! };
     },
     tally,
     `${tractate} shapes`,
@@ -235,10 +238,12 @@ async function fetchTractate(tractate: TractateId): Promise<boolean> {
   // Write unified shape.json when shapes + chapters are available
   if (rawShapes && chapterSummaries.length === jtChapters) {
     const bavliLengths: Record<string, number> = {};
-    for (const amud of getTractateSectionIds('bavli', tractate)) {
-      const m = amud.match(/^(\d+)([ab])$/)!;
-      const idx = (Number(m[1]) - 1) * 2 + (m[2] === 'b' ? 1 : 0);
-      bavliLengths[amud] = rawShapes.bavli.chapters[idx] ?? 0;
+    if (rawShapes.bavli) {
+      for (const amud of getTractateSectionIds('bavli', tractate)) {
+        const m = amud.match(/^(\d+)([ab])$/)!;
+        const idx = (Number(m[1]) - 1) * 2 + (m[2] === 'b' ? 1 : 0);
+        bavliLengths[amud] = rawShapes.bavli.chapters[idx] ?? 0;
+      }
     }
     const yerushalmiLengths: Record<string, number> = {};
     rawShapes.yerushalmi.chapters.forEach((halArr, cIdx) => {

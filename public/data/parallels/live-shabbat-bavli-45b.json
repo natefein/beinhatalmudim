@@ -1,5 +1,67 @@
 [
   {
+    "id": "p-shabbat-45b.1_11--jerusalem-talmud-beitzah-4.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "45b",
+      "startSegment": 1,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 45b:1-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "4:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Beitzah 4:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.1.5",
+    "reverseId": "p-jerusalem-talmud-beitzah-4.1.5--shabbat-45b.1_11",
+    "snippetId": null
+  },
+  {
+    "id": "p-shabbat-45b.1_11--jerusalem-talmud-beitzah-5.8.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "45b",
+      "startSegment": 1,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 45b:1-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "5:8",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 5:8:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.5.8.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-5.8.2--shabbat-45b.1_11",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-45b.1_11--jerusalem-talmud-shabbat-3.7.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -105,13 +167,12 @@
       "canonicalRef": "Shabbat 45b:3-4"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 40b",
+      "sectionId": "40b",
       "startSegment": 2,
       "endSegment": 3,
-      "canonicalRef": "Beitzah 40b:2-3",
-      "heRef": "ביצה מ׳ ב:ב׳-ג׳"
+      "canonicalRef": "Beitzah 40b:2-3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -123,8 +184,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.40b.2-3",
-    "reverseId": null,
-    "snippetId": "Beitzah 40b:2-3",
+    "reverseId": "p-beitzah-40b.2_3--shabbat-45b.3_4",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

@@ -71,13 +71,12 @@
       "canonicalRef": "Yoma 2b:12"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Chagigah",
-      "sectionId": "Chagigah 17a",
+      "sectionId": "17a",
       "startSegment": 7,
       "endSegment": 7,
-      "canonicalRef": "Chagigah 17a:7",
-      "heRef": "חגיגה י״ז א:ז׳"
+      "canonicalRef": "Chagigah 17a:7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,9 +88,71 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Chagigah.17a.7",
-    "reverseId": null,
-    "snippetId": "Chagigah 17a:7",
+    "reverseId": "p-chagigah-17a.7--yoma-2b.12",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-2b.12--jerusalem-talmud-chagigah-1.6.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "2b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Yoma 2b:12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "1:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Chagigah 1:6:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.1.6.3",
+    "reverseId": "p-jerusalem-talmud-chagigah-1.6.3--yoma-2b.12",
+    "snippetId": null
+  },
+  {
+    "id": "p-yoma-2b.12--jerusalem-talmud-moed-katan-3.5.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "2b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Yoma 2b:12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Moed Katan",
+      "sectionId": "3:5",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Jerusalem Talmud Moed Katan 3:5:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.3.5.14",
+    "reverseId": "p-jerusalem-talmud-moed-katan-3.5.14--yoma-2b.12",
+    "snippetId": null
   },
   {
     "id": "p-yoma-2b.12--jerusalem-talmud-sukkah-5.7.2_3",

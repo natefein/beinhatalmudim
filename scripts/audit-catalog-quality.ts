@@ -483,7 +483,7 @@ class OfflineTextStore {
 
 /** Parse a parallel filename into { tractate, talmud, sectionId }. */
 function parseParallelFilename(file: string): { tractate: TractateId; talmud: Talmud; sectionId: string } | null {
-  const liveM = file.match(/^live-([a-z]+)-(bavli|yerushalmi)-(.+)\.json$/);
+  const liveM = file.match(/^live-([a-z-]+)-(bavli|yerushalmi)-(.+)\.json$/);
   if (liveM) {
     const tid = liveM[1]!;
     if (!isTractateId(tid)) return null;
@@ -1607,7 +1607,7 @@ function main() {
   md.push('# Cross-Catalog Data Quality & Segment-Alignment Audit (D-034 Pass 1)');
   md.push('');
   md.push(
-    `Offline audit across all **${totalParallels.toLocaleString()}** parallel entries in **${files.length.toLocaleString()}** files across all **8** live tractates (zero network calls; completed in **${(elapsedMs / 1000).toFixed(2)}s**).`,
+    `Offline audit across all **${totalParallels.toLocaleString()}** parallel entries in **${files.length.toLocaleString()}** files across all **${TRACTATES.length}** live tractates (zero network calls; completed in **${(elapsedMs / 1000).toFixed(2)}s**).`,
   );
   md.push('');
 

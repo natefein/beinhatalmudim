@@ -127,6 +127,37 @@
     "snippetId": "Kohelet Rabbah 7:2:2"
   },
   {
+    "id": "p-shabbat-95a.1_8--jerusalem-talmud-beitzah-1.12.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "95a",
+      "startSegment": 1,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 95a:1-8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "1:12",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Beitzah 1:12:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.12.3",
+    "reverseId": "p-jerusalem-talmud-beitzah-1.12.3--shabbat-95a.1_8",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-95a.1_8--jerusalem-talmud-shabbat-15.3.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -354,13 +385,12 @@
       "canonicalRef": "Shabbat 95a:2"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 33b",
+      "sectionId": "33b",
       "startSegment": 7,
       "endSegment": 8,
-      "canonicalRef": "Beitzah 33b:7-8",
-      "heRef": "ביצה ל״ג ב:ז׳"
+      "canonicalRef": "Beitzah 33b:7-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -372,8 +402,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.33b.7-8",
-    "reverseId": null,
-    "snippetId": "Beitzah 33b:7-8",
+    "reverseId": "p-beitzah-33b.7_8--shabbat-95a.2",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

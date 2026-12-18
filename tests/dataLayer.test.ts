@@ -4,7 +4,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 
-import { TRACTATES } from '../src/app/tractates';
+import { TRACTATES, type TractateId, hasTalmud } from '../src/app/tractates';
 import { ParallelService } from '../src/core/parallelService';
 import { COVERAGE_FILE } from '../src/core/paths';
 import { parseRef, rangesOverlap } from '../src/core/refRange';
@@ -216,8 +216,9 @@ describe('refRange helpers', () => {
     // + 1,565 additional baseline parallel files across all 7 live catalog tractates (D-030; 1,628 live files total),
     // + 1 Pesachim section added by Tosefta Kifshutah pilot (D-032; 1,629 live files total),
     // + 1 coverage.json auto-generated coverage report (D-033),
-    // + 8 pre-baked static Tosefta Berakhot (Lieberman) snippet files for Berakhot TK (D-032).
-    expect(builtFiles().size).toBe(2881);
+    // + 8 pre-baked static Tosefta Berakhot (Lieberman) snippet files for Berakhot TK (D-032),
+    // + 407 live parallel files for the 5 remaining Seder Moed tractates (shekalim, beitzah, rosh-hashanah, moed-katan, chagigah; D-035, incl. 1 section added by TK).
+    expect(builtFiles().size).toBe(3288);
   });
 });
 
@@ -250,10 +251,12 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
       expect(catSum).toBe(tr.totalParallels);
       expect(srcSum).toBe(tr.totalParallels);
       expect(tr.sources.baseline.active).toBe(true);
-      expect(tr.sources.mesoratHashas.active).toBe(true);
+      expect(tr.sources.mesoratHashas.active).toBe(hasTalmud(tr.id as TractateId, 'bavli'));
     }
 
-    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(8);
+    expect(fromRepo!.totals.tractatesLive).toBe(13);
+    expect(fromRepo!.totals.bySource.mesoratHashas.tractates).toBe(12);
+    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(13);
     expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(1);
     expect(fromRepo!.totals.bySource.yefehEinayim.entries).toBeGreaterThan(100);
   });

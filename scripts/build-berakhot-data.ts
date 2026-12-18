@@ -616,7 +616,7 @@ export function buildCoverageReport(files: Map<string, unknown>): CoverageReport
     if (!path.startsWith('parallels/') || !path.endsWith('.json') || !Array.isArray(value)) continue;
     const entries = value as ParallelEntry[];
     if (path.startsWith('parallels/live-')) {
-      const m = path.match(/^parallels\/live-([a-z]+)-(?:bavli|yerushalmi)-/);
+      const m = path.match(/^parallels\/live-([a-z-]+)-(?:bavli|yerushalmi)-/);
       const id = m?.[1] as TractateId | undefined;
       if (id && byTractate.has(id)) byTractate.get(id)!.push(...entries);
     } else if (path.startsWith('parallels/bavli-') || path.startsWith('parallels/yerushalmi-')) {

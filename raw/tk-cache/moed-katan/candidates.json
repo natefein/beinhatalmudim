@@ -1,0 +1,4694 @@
+{
+  "summary": {
+    "tractate": "moed-katan",
+    "tkBook": "Tosefta Kifshutah on Moed Katan",
+    "toseftaBook": "Tosefta Moed Katan (Lieberman)",
+    "totalDhComments": 89,
+    "rawLinks": {
+      "sameTractateBavli": 63,
+      "sameTractateYerushalmi": 19,
+      "proseYerushalmiTotal": 25,
+      "proseYerushalmiNewBeyondLinks": 8,
+      "crossCatalogBavli": 16,
+      "crossCatalogYerushalmi": 4,
+      "crossCatalogBreakdown": {
+        "bavli:beitzah": 2,
+        "bavli:eruvin": 2,
+        "bavli:pesachim": 3,
+        "bavli:rosh-hashanah": 1,
+        "bavli:shabbat": 6,
+        "bavli:taanit": 2,
+        "yerushalmi:beitzah": 1,
+        "yerushalmi:pesachim": 1,
+        "yerushalmi:shekalim": 1,
+        "yerushalmi:taanit": 1
+      },
+      "nonCatalogTalmud": 33
+    },
+    "baselineContext": {
+      "existingToseftaEntries": 75,
+      "existingBavliJtEntries": 164
+    },
+    "deduplicatedCandidates": {
+      "total": 81,
+      "alreadyInBaseline": 26,
+      "alreadyInBaselineSefaria": 26,
+      "alreadyInBaselineYefehEinayim": 0,
+      "alreadyInBaselineExact": 10,
+      "alreadyInBaselineSameChapter": 16,
+      "netNew": 55,
+      "netNewBavli": 36,
+      "netNewYerushalmi": 19,
+      "netNewProseYerushalmiOnly": 7,
+      "acceptedTosefta": 17,
+      "acceptedBavli": 10,
+      "acceptedYerushalmi": 7,
+      "acceptedSnapped": 2,
+      "acceptedSnappedRescued": 1
+    },
+    "netNewBuckets": {
+      "high": 13,
+      "medium": 15,
+      "low": 27,
+      "withParallelMarkers": 41
+    },
+    "twoHopBavliYerushalmi": {
+      "total": 27,
+      "alreadyInBaseline": 12,
+      "alreadyInBaselineSefaria": 12,
+      "alreadyInBaselineYefehEinayim": 0,
+      "netNew": 15,
+      "netNewHigh": 1,
+      "netNewMedium": 1,
+      "netNewLow": 13,
+      "acceptedPairs": 1
+    },
+    "toseftaLiebermanEnglish": {
+      "totalHalakhot": 29,
+      "englishHalakhot": 0,
+      "coveragePct": 0,
+      "heEditions": [
+        "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001 (CC-BY)"
+      ],
+      "enEditions": [],
+      "availableEnVersions": []
+    }
+  },
+  "candidates": [
+    {
+      "key": "bavli|19b|13-13|2:6",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 19b:13",
+      "sectionId": "19b",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 82,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:6",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ו׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.4,
+        "lcsCommon": 16,
+        "phraseWords": 14,
+        "phraseOverlap": 0.5,
+        "rawDiffOverlap": 0.5,
+        "compositeScore": 82,
+        "talmudSnippet": "…אֵיתִיבֵיהּ: הַקּוֹבֵר אֶת מֵתוֹ שְׁנֵי יָמִים קוֹדֶם…",
+        "toseftaSnippet": "הקובר את מתו שני ימים קודם הרגל,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|7a|13-13|1:8",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 7a:13",
+      "sectionId": "7a",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "segment",
+      "snappedFrom": 12,
+      "snappedDelta": 1,
+      "preSnapScore": 57,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:8:1",
+        "Tosefta Kifshutah on Moed Katan 1:8:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "וכן בבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 1:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.348,
+        "lcsCommon": 13,
+        "phraseWords": 12,
+        "phraseOverlap": 0.545,
+        "rawDiffOverlap": 0.414,
+        "compositeScore": 81,
+        "talmudSnippet": "…אוֹמֵר: רוֹאִין אֶת הַנְּגָעִים לְהָקֵל, אֲבָל לֹא…",
+        "toseftaSnippet": "רואין את הנגעים להקל, אבל לא להחמיר…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|6b|15-15|1:5",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 6b:15",
+      "sectionId": "6b",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 79,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 1:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.324,
+        "lcsCommon": 13,
+        "phraseWords": 12,
+        "phraseOverlap": 0.444,
+        "rawDiffOverlap": 0.593,
+        "compositeScore": 79,
+        "talmudSnippet": "…וּמַחְרִיבִין חוֹרֵי נְמָלִים. כֵּיצַד מַחְרִיבִין? רַבָּן שִׁמְעוֹן…",
+        "toseftaSnippet": "מחריבין חורי נמלים במועד. כיצד מחריבין, רבן…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|20a|2-2|2:7",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 20a:2",
+      "sectionId": "20a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 78,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:7",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ז׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:7:1",
+        "Tosefta Kifshutah on Moed Katan 2:7:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.324,
+        "lcsCommon": 15,
+        "phraseWords": 12,
+        "phraseOverlap": 0.429,
+        "rawDiffOverlap": 0.429,
+        "compositeScore": 78,
+        "talmudSnippet": "…בְּסוֹף הָרֶגֶל — מוֹנֶה שִׁבְעָה אַחַר הָרֶגֶל,…",
+        "toseftaSnippet": "…מתוך הרגל, מונה שבעה אחר הרגל, ארבעה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|20a|6-6|2:9",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 20a:6",
+      "sectionId": "20a",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 77,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:9",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ט׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:9:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.204,
+        "lcsCommon": 11,
+        "phraseWords": 11,
+        "phraseOverlap": 0.478,
+        "rawDiffOverlap": 0.44,
+        "compositeScore": 77,
+        "talmudSnippet": "…קִיֵּים כְּפִיַּית הַמִּטָּה שְׁלֹשָׁה יָמִים קוֹדֶם הָרֶגֶל…",
+        "toseftaSnippet": "…שקיים כפיית המטה שלשה ימים קודם לרגל,…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|2a|12-12|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 2a:12",
+      "sectionId": "2a",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 75,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Moed Katan 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 15,
+        "jaccard": 0.203,
+        "lcsCommon": 18,
+        "phraseWords": 15,
+        "phraseOverlap": 0.366,
+        "rawDiffOverlap": 0.293,
+        "compositeScore": 75,
+        "talmudSnippet": "…— מַשְׁקִין מִמֶּנּוּ אֲפִילּוּ שְׂדֵה בֵּית הַבַּעַל,…",
+        "toseftaSnippet": "…כתחלה משקין ממנו שדה בית הבעל דברי…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|12a|9-9|2:11",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 12a:9",
+      "sectionId": "12a",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 74,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:11:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:11:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.188,
+        "lcsCommon": 12,
+        "phraseWords": 10,
+        "phraseOverlap": 0.476,
+        "rawDiffOverlap": 0.4,
+        "compositeScore": 74,
+        "talmudSnippet": "…זָכָר בִּשְׁבִיל שֶׁלֹּא תִּצְטַנֵּן, וּשְׁאָר כׇּל הַבְּהֵמוֹת…",
+        "toseftaSnippet": "…אותה בשביל שלא תצטנן, ושאר כל הבהמות…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|20a|4-4|2:7",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 20a:4",
+      "sectionId": "20a",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 73,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:7",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ז׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:7:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:7:2",
+        "Tosefta Kifshutah on Moed Katan 2:7:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 15,
+        "jaccard": 0.333,
+        "lcsCommon": 12,
+        "phraseWords": 12,
+        "phraseOverlap": 0.324,
+        "rawDiffOverlap": 0.324,
+        "compositeScore": 73,
+        "talmudSnippet": "…הָרֶגֶל, ומְלַאכְתּוֹ נַעֲשֵׂית עַל יְדֵי אֲחֵרִים, וַעֲבָדָיו…",
+        "toseftaSnippet": "…הרבים, ומלאכתו נעשית על ידי אחרים. עבדיו…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|12b|3-3|1:11",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 12b:3",
+      "sectionId": "12b",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": 1,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:11:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 1:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.368,
+        "lcsCommon": 14,
+        "phraseWords": 11,
+        "phraseOverlap": 0.393,
+        "rawDiffOverlap": 0.393,
+        "compositeScore": 73,
+        "talmudSnippet": "…אֵין לוֹ מַה יֹּאכַל, קוֹצֵר וּמְעַמֵּר וְדָשׁ…",
+        "toseftaSnippet": "…אין לו מה יאכל, קוצר, מעמר ודש,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|2-2|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:1:2",
+      "sectionId": "1:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 68,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:1:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:1:3"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Moed Katan (Lieberman) 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.117,
+        "lcsCommon": 26,
+        "phraseWords": 21,
+        "phraseOverlap": 0.216,
+        "rawDiffOverlap": 0.216,
+        "compositeScore": 68,
+        "talmudSnippet": "…שֶׁיָּצָא כַּתְּחִילָּה מַשְׁקִין מִמֶּנּוּ אֲפִילוּ שְׂדֵה בֵית…",
+        "toseftaSnippet": "…היוצא כתחלה משקין ממנו שדה בית הבעל…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:2|5-5|2:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:2:5",
+      "sectionId": "1:2",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 65,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:11:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:11:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Moed Katan (Lieberman) 2:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 15,
+        "jaccard": 0.195,
+        "lcsCommon": 15,
+        "phraseWords": 11,
+        "phraseOverlap": 0.239,
+        "rawDiffOverlap": 0.239,
+        "compositeScore": 65,
+        "talmudSnippet": "…הַסּוֹטָה וְשׂוֹרְפִין אֶת הַפָּרָה וְעוֹרְפִין עֶגְלָה עֲרוּפָה…",
+        "toseftaSnippet": "…קנסות ושורפין את הפרה ועורפין את העגלה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:5|3-10|2:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 3:5:3-10",
+      "sectionId": "3:5",
+      "startSeg": 3,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 63,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:6",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ו׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:6:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:6:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.034,
+        "lcsCommon": 15,
+        "phraseWords": 9,
+        "phraseOverlap": 0.321,
+        "rawDiffOverlap": 0.321,
+        "compositeScore": 63,
+        "talmudSnippet": "…לְשִׁבְעָה. הַקּוֹבֵר אֶת מֵתוֹ שְׁלֹשֶׁת יָמִים קוֹדֶם…",
+        "toseftaSnippet": "הקובר את מתו שני ימים קודם הרגל,…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:4|4-4|1:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 2:4:4",
+      "sectionId": "2:4",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 62,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:11:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:11:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Moed Katan (Lieberman) 1:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.273,
+        "lcsCommon": 9,
+        "phraseWords": 8,
+        "phraseOverlap": 0.4,
+        "rawDiffOverlap": 0.4,
+        "compositeScore": 62,
+        "talmudSnippet": "…שֶׁאֵין לוֹ מַה יֹאכַל קוֹצֵר וּמְעַמֵּר וְדָשׁ…",
+        "toseftaSnippet": "…אין לו מה יאכל, קוצר, מעמר ודש,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:4|2-2|2:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 3:4:2",
+      "sectionId": "3:4",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 60,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.258,
+        "lcsCommon": 7,
+        "phraseWords": 7,
+        "phraseOverlap": 0.467,
+        "rawDiffOverlap": 0.467,
+        "compositeScore": 60,
+        "talmudSnippet": "…יִמְנֶה. וּמְקַבְּלִין קִיבּוֹלֶת בַּמּוֹעֵד לַעֲשֹוֹתָהּ לְאַחַר הַמּוֹעֵד.…",
+        "toseftaSnippet": "ומקבלין קיבולת במועד למוצאי מועד, ובלבד שלא…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|11a|1-1|1:12",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 11a:1",
+      "sectionId": "11a",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 53,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:12:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:12:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.172,
+        "lcsCommon": 6,
+        "phraseWords": 6,
+        "phraseOverlap": 0.333,
+        "rawDiffOverlap": 0.333,
+        "compositeScore": 53,
+        "talmudSnippet": "…וְלוֹקְחִים בְּהֵמָה, עֲבָדִים וּשְׁפָחוֹת, בָּתִּים, שָׂדוֹת וּכְרָמִים,…",
+        "toseftaSnippet": "…וכרמים, בהמה, עבדים ושפחות, מפני שהוא כמציל…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|25a|2-2|2:17",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 25a:2",
+      "sectionId": "25a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 50,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:17",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:י״ז",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:17:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:17:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בבבלי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.222,
+        "lcsCommon": 10,
+        "phraseWords": 6,
+        "phraseOverlap": 0.273,
+        "rawDiffOverlap": 0.273,
+        "compositeScore": 50,
+        "talmudSnippet": "…הַכֹּל קוֹרְעִין עָלָיו, וְהַכֹּל חוֹלְצִין עָלָיו, וְהַכֹּל…",
+        "toseftaSnippet": "…הכל קורעין, והכל חולצין, והכל סופדין, והכל…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:5|5-5|2:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 3:5:5",
+      "sectionId": "3:5",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 49,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:7",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ז׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:7:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ג ה\"ה"
+      ],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 15,
+        "jaccard": 0.176,
+        "lcsCommon": 12,
+        "phraseWords": 7,
+        "phraseOverlap": 0.189,
+        "rawDiffOverlap": 0.189,
+        "compositeScore": 49,
+        "talmudSnippet": "…בְּתוֹךְ הָרֶגֶל מוֹנֶה שִׁבְעָה לְאַחַר הָרֶגֶל. שְׁלֹשָׁה…",
+        "toseftaSnippet": "…מתוך הרגל, מונה שבעה אחר הרגל, ארבעה…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|20a|7-7|2:9",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 20a:7",
+      "sectionId": "20a",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": 8,
+      "snappedDelta": -1,
+      "preSnapScore": 31,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:9",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ט׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:9:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.18,
+        "lcsCommon": 8,
+        "phraseWords": 6,
+        "phraseOverlap": 0.261,
+        "rawDiffOverlap": 0.231,
+        "compositeScore": 48,
+        "talmudSnippet": "…אוֹמְרִים: שְׁלֹשָׁה יָמִים, וּבֵית הִלֵּל אוֹמְרִים: אֲפִילּוּ…",
+        "toseftaSnippet": "…או' שלשה ימים, ובית הלל אומ' אפי'…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:5|1-1|1:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:5:1",
+      "sectionId": "1:5",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 46,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:8:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:8:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"א ה\"ה"
+      ],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.184,
+        "lcsCommon": 9,
+        "phraseWords": 7,
+        "phraseOverlap": 0.219,
+        "rawDiffOverlap": 0.219,
+        "compositeScore": 46,
+        "talmudSnippet": "…אוֹמֵר רוֹאִין אֶת הַנְּגָעִים לְהָקֵל אֲבָל לֹא…",
+        "toseftaSnippet": "רואין את הנגעים להקל, אבל לא להחמיר…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:5|3-10|2:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 3:5:3-10",
+      "sectionId": "3:5",
+      "startSeg": 3,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 46,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:8:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.035,
+        "lcsCommon": 12,
+        "phraseWords": 6,
+        "phraseOverlap": 0.2,
+        "rawDiffOverlap": 0.2,
+        "compositeScore": 46,
+        "talmudSnippet": "…שְׁמוֹנַת יָמִים קוֹדֶם לָרֶגֶל בָּטְלוּ מִמֶּנּוּ גְּזֵירַת…",
+        "toseftaSnippet": "שמנה ימים קודם לרגל, מספר בערב הרגל,…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:5|5-5|2:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 3:5:5",
+      "sectionId": "3:5",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:9",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ט׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:9:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"ה"
+      ],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.162,
+        "lcsCommon": 10,
+        "phraseWords": 7,
+        "phraseOverlap": 0.109,
+        "rawDiffOverlap": 0.109,
+        "compositeScore": 45,
+        "talmudSnippet": "…שְׁלֹשֶׁת יָמִים קוֹדֶם לָרֶגֶל בָּטְלוּ מִמֶּנּוּ גְּזֵירַת…",
+        "toseftaSnippet": "…שלשה ימים קודם לרגל, לא יכפה אחר…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|18b|13-13|1:10",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 18b:13",
+      "sectionId": "18b",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:10",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:10:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:10:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.115,
+        "lcsCommon": 3,
+        "phraseWords": 3,
+        "phraseOverlap": 0.6,
+        "rawDiffOverlap": 0.6,
+        "compositeScore": 45,
+        "talmudSnippet": "אֶלָּא: שֶׁמָּא יִקְדְּמֶנּוּ אַחֵר בְּרַחֲמִים.",
+        "toseftaSnippet": "…מתיר, שמא יקדמנו אחר. ממאנין ומגרשין וחולצין…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|10b|3-3|2:11",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 10b:3",
+      "sectionId": "10b",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 44,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:11:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.087,
+        "lcsCommon": 6,
+        "phraseWords": 6,
+        "phraseOverlap": 0.286,
+        "rawDiffOverlap": 0.261,
+        "compositeScore": 44,
+        "talmudSnippet": "…לָךְ: מַקִּיזִין דָּם לַבְּהֵמָה, וְאֵין מוֹנְעִין רְפוּאָה…",
+        "toseftaSnippet": "מקיזין דם לבהמה, לחיה, ולעופות, ואין מונעין…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:4|4-4|1:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:4:4",
+      "sectionId": "1:4",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 41,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:4:1",
+        "Tosefta Kifshutah on Moed Katan 1:4:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובירושלמי",
+        "וכן בבבלי",
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan (Lieberman) 1:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.151,
+        "lcsCommon": 6,
+        "phraseWords": 6,
+        "phraseOverlap": 0.162,
+        "rawDiffOverlap": 0.195,
+        "compositeScore": 41,
+        "talmudSnippet": "…בִּמְצוּדָה. שֶׁלֹּא כְדַרְכּוֹ. תּוֹחֵב בַּשְּׁפוּד וּמַכֶּה בַקַּרְדּוֹם…",
+        "toseftaSnippet": "…לבן שלא כדרכו, תוהב בשפוד ומכה בקרדום,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|12a|7-7|2:5",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 12a:7",
+      "sectionId": "12a",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 41,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.265,
+        "lcsCommon": 7,
+        "phraseWords": 4,
+        "phraseOverlap": 0.267,
+        "rawDiffOverlap": 0.267,
+        "compositeScore": 41,
+        "talmudSnippet": "…מְקַבְּלִין קִיבּוֹלֶת בַּמּוֹעֵד לַעֲשׂוֹתָהּ לְאַחַר הַמּוֹעֵד, וּבִלְבַד…",
+        "toseftaSnippet": "ומקבלין קיבולת במועד למוצאי מועד, ובלבד שלא…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:1|15-15|2:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 3:1:15",
+      "sectionId": "3:1",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 40,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:3"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ג ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.095,
+        "lcsCommon": 13,
+        "phraseWords": 6,
+        "phraseOverlap": 0.087,
+        "rawDiffOverlap": 0.087,
+        "compositeScore": 40,
+        "talmudSnippet": "תַּנֵּי. כָּל אֵילּוּ שֶׁאָמְרוּ. מְגַלְּחִין בַּמּוֹעֵד. מוּתָּרִין…",
+        "toseftaSnippet": "כל אילו שאמרו מכבסין במועד מותר לכבס…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|17b|17-17|2:2",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 17b:17",
+      "sectionId": "17b",
+      "startSeg": 17,
+      "endSeg": 17,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 40,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.17,
+        "lcsCommon": 9,
+        "phraseWords": 4,
+        "phraseOverlap": 0.25,
+        "rawDiffOverlap": 0.222,
+        "compositeScore": 40,
+        "talmudSnippet": "…בַּמּוֹעֵד, כָּךְ אָסוּר לִיטּוֹל צִפּוֹרְנַיִם בַּמּוֹעֵד, דִּבְרֵי…",
+        "toseftaSnippet": "…לספר, כך אסור ליטול צפרנים דברי ר'…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|7a|3-3|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 7a:3",
+      "sectionId": "7a",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 39,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:4:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.195,
+        "lcsCommon": 9,
+        "phraseWords": 5,
+        "phraseOverlap": 0.185,
+        "rawDiffOverlap": 0.152,
+        "compositeScore": 39,
+        "talmudSnippet": "…אֲבָל בִּשְׂדֵה לָבָן הַסְּמוּכָה לִשְׂדֵה הָאִילָן —…",
+        "toseftaSnippet": "…ולא בשדה הסמוכה לשדה בית האילן."
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|27b|7-7|2:17",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 27b:7",
+      "sectionId": "27b",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 37,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:17",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:י״ז",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:17:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:17:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:9"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.087,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.333,
+        "rawDiffOverlap": 0.308,
+        "compositeScore": 37,
+        "talmudSnippet": "…דִּכְתִיב: ״עַל שָׁדַיִם סוֹפְדִים״. טִיפּוּחַ בַּיָּד. קִילּוּס…",
+        "toseftaSnippet": "…שנ' על שדים סופדים. טיפוח, בידים, קילוס,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:4|4-4|1:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:4:4",
+      "sectionId": "1:4",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 36,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Moed Katan (Lieberman) 1:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.238,
+        "lcsCommon": 8,
+        "phraseWords": 4,
+        "phraseOverlap": 0.148,
+        "rawDiffOverlap": 0.296,
+        "compositeScore": 36,
+        "talmudSnippet": "…עוֹשֶׂה. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר. נוֹטֵל…",
+        "toseftaSnippet": "…מחריבין, רבן שמעון בן גמליאל אומ' נוטל…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|7a|2-2|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 7a:2",
+      "sectionId": "7a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 33,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:4:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 1:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.167,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.167,
+        "rawDiffOverlap": 0.138,
+        "compositeScore": 33,
+        "talmudSnippet": "…כֵּיצַד שֶׁלֹּא כְּדַרְכּוֹ? נוֹעֵץ שַׁפּוּד וּמַכֶּה בְּקוּרְדּוֹם…",
+        "toseftaSnippet": "…לבן שלא כדרכו, תוהב בשפוד ומכה בקרדום,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|14b|10-10|2:11",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 14b:10",
+      "sectionId": "14b",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 32,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:11:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:11:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.071,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.2,
+        "rawDiffOverlap": 0.174,
+        "compositeScore": 32,
+        "talmudSnippet": "…שְׁמַע: דָּנִין דִּינֵי נְפָשׁוֹת וְדִינֵי מַכּוֹת וְדִינֵי…",
+        "toseftaSnippet": "…המוקדשין. דנין דיני נפשות ודיני ממונות ודיני…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|5a|8-8|1:3",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 5a:8",
+      "sectionId": "5a",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 32,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:3",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ג׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:3:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:3:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.172,
+        "lcsCommon": 4,
+        "phraseWords": 4,
+        "phraseOverlap": 0.2,
+        "rawDiffOverlap": 0.2,
+        "compositeScore": 32,
+        "talmudSnippet": "וְאֵין חוֹפְרִין בּוֹרוֹת שִׁיחִין וּמְעָרוֹת שֶׁל רַבִּים…",
+        "toseftaSnippet": "אין חופרין בורות שיחין ומערות במועד, אבל…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:7|2-2|2:17",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 3:7:2",
+      "sectionId": "3:7",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 32,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:17",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:י״ז",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:17:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:17:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"ז"
+      ],
+      "parallelMarkers": [
+        "הברייתא בבבלי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.113,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.083,
+        "rawDiffOverlap": 0.083,
+        "compositeScore": 32,
+        "talmudSnippet": "…דְתַנֵּי. חָכָם שֶׁמֵּת [הַכֹּל] קְרוֹבָיו וַאֲפִילוּ קֵרוֹבִים…",
+        "toseftaSnippet": "חכם שמת, הכל קרוביו. הכל קורעין, והכל…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|5a|3-3|1:3",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 5a:3",
+      "sectionId": "5a",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 30,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:3",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ג׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:3:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:3:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Moed Katan 1:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.133,
+        "lcsCommon": 4,
+        "phraseWords": 4,
+        "phraseOverlap": 0.2,
+        "rawDiffOverlap": 0.2,
+        "compositeScore": 30,
+        "talmudSnippet": "…וְאֵין חוֹפְרִין בּוֹרוֹת שִׁיחִין וּמְעָרוֹת שֶׁל רַבִּים,…",
+        "toseftaSnippet": "אין חופרין בורות שיחין ומערות במועד, אבל…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|17b|13-13|2:1",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 17b:13",
+      "sectionId": "17b",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "segment",
+      "snappedFrom": 14,
+      "snappedDelta": -1,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.12,
+        "lcsCommon": 4,
+        "phraseWords": 3,
+        "phraseOverlap": 0.3,
+        "rawDiffOverlap": 0.25,
+        "compositeScore": 30,
+        "talmudSnippet": "…רַבָּנַן: כׇּל אֵלּוּ שֶׁאָמְרוּ מוּתָּרִין לְגַלֵּחַ בַּמּוֹעֵד…",
+        "toseftaSnippet": "כל אילו שאמרו מגלחין במועד, מותר לספר…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|2a|1-1|1:2",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 2a:1",
+      "sectionId": "2a",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 23,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:2:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:2:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בבבלי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.083,
+        "lcsCommon": 4,
+        "phraseWords": 3,
+        "phraseOverlap": 0.13,
+        "rawDiffOverlap": 0.13,
+        "compositeScore": 23,
+        "talmudSnippet": "מַשְׁקִין בֵּית הַשְּׁלָחִין בַּמּוֹעֵד וּבַשְּׁבִיעִית, בֵּין מִמַּעְיָין…",
+        "toseftaSnippet": "…שדה בית השלחין במועד. אילו הן עגיות,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:1|2-7|2:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 3:1:2-7",
+      "sectionId": "3:1",
+      "startSeg": 2,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 23,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.047,
+        "lcsCommon": 8,
+        "phraseWords": 2,
+        "phraseOverlap": 0.029,
+        "rawDiffOverlap": 0.029,
+        "compositeScore": 23,
+        "talmudSnippet": "…וְהַמְנוּדֶּה שֶׁהִתִּירוּ לוֹ חֲכָמִים. מָה אֲנָן קַיָימִין.…",
+        "toseftaSnippet": "…אע\"פ שהתירו לו לכבס לא יוליך כליו…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|27a|4-4|2:9",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 27a:4",
+      "sectionId": "27a",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 22,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:9",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ט׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:9:1",
+        "Tosefta Kifshutah on Moed Katan 2:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.075,
+        "lcsCommon": 6,
+        "phraseWords": 3,
+        "phraseOverlap": 0.088,
+        "rawDiffOverlap": 0.081,
+        "compositeScore": 22,
+        "talmudSnippet": "…שֶׁאֵין לוֹ לֵישֵׁב אֶלָּא יוֹם אֶחָד —…",
+        "toseftaSnippet": "…נשתייר לו אלא יום אחד בלבד. אבל…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|14a|13-13|2:2",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 14a:13",
+      "sectionId": "14a",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 22,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.133,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.069,
+        "rawDiffOverlap": 0.125,
+        "compositeScore": 22,
+        "talmudSnippet": "…רַבִּי: נִרְאִין דִּבְרֵי רַבִּי יְהוּדָה כְּשֶׁיָּצָא שֶׁלֹּא…",
+        "toseftaSnippet": "…ר' נראין דברי ר' יהודה בזמן שלא…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|13b|1-1|2:2",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 13b:1",
+      "sectionId": "13b",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 21,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.063,
+        "lcsCommon": 5,
+        "phraseWords": 3,
+        "phraseOverlap": 0.057,
+        "rawDiffOverlap": 0.057,
+        "compositeScore": 21,
+        "talmudSnippet": "…מְבִיאָן בְּצִנְעָה בְּתוֹךְ בֵּיתוֹ.",
+        "toseftaSnippet": "…הוא בצנעה בתוך ביתו. וכשם שאסור לספר,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:2|2-2|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:2:2",
+      "sectionId": "1:2",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 21,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:1:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:1:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.035,
+        "lcsCommon": 11,
+        "phraseWords": 3,
+        "phraseOverlap": 0.031,
+        "rawDiffOverlap": 0.031,
+        "compositeScore": 21,
+        "talmudSnippet": "…רִבִּי לָעְזָר בֶּן עֲזַרְיָה אָמַר. אֵין זֶבֶל…",
+        "toseftaSnippet": "…ר' לעזר בן עזריה או' אין משקין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:4|5-5|1:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:4:5",
+      "sectionId": "1:4",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 21,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:7:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Moed Katan (Lieberman) 1:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.097,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.069,
+        "rawDiffOverlap": 0.069,
+        "compositeScore": 21,
+        "talmudSnippet": "…הָיָה כוֹתְלוֹ גוֹהֶה סוֹתְרוֹ וּבוֹנֶהוּ. וְיִסְתּוֹר וְלֹא…",
+        "toseftaSnippet": "…שהיה כותלו גוהה לרשות הרבים, סותרו ובונה…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|17b|15-15|2:1",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 17b:15",
+      "sectionId": "17b",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 20,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.053,
+        "lcsCommon": 3,
+        "phraseWords": 3,
+        "phraseOverlap": 0.125,
+        "rawDiffOverlap": 0.12,
+        "compositeScore": 20,
+        "talmudSnippet": "…אִירְיָא כׇּל אֵלּוּ שֶׁאָמְרוּ, אֲפִילּוּ כּוּלֵּי עָלְמָא…",
+        "toseftaSnippet": "כל אילו שאמרו מגלחין במועד, מותר לספר…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|13a|11-11|1:7",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 13a:11",
+      "sectionId": "13a",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 20,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:7:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בבבלי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.139,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.111,
+        "rawDiffOverlap": 0.111,
+        "compositeScore": 20,
+        "talmudSnippet": "…הַגּוֹהֶה לִרְשׁוּת הָרַבִּים — סוֹתֵר וּבוֹנֶה כְּדַרְכּוֹ…",
+        "toseftaSnippet": "…גוהה לרשות הרבים, סותרו ובונה אותו, מפני…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|7a|6-6|1:7",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 7a:6",
+      "sectionId": "7a",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 20,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:7:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בבבלי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.147,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.118,
+        "rawDiffOverlap": 0.118,
+        "compositeScore": 20,
+        "talmudSnippet": "…הַגּוֹחֶה לִרְשׁוּת הָרַבִּים — סוֹתֵר וּבוֹנֶה כְּדַרְכּוֹ…",
+        "toseftaSnippet": "…גוהה לרשות הרבים, סותרו ובונה אותו, מפני…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|19a|11-11|2:8",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 19a:11",
+      "sectionId": "19a",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:8:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.103,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.143,
+        "rawDiffOverlap": 0.143,
+        "compositeScore": 19,
+        "talmudSnippet": "…עֶרֶב הָרֶגֶל — אָסוּר לְגַלֵּחַ אַחַר הָרֶגֶל.",
+        "toseftaSnippet": "…בערב הרגל, אסור לספר עד שיעברו עליו…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|20a|4-4|2:8",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 20a:4",
+      "sectionId": "20a",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 18,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:8:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:8:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.104,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.067,
+        "rawDiffOverlap": 0.067,
+        "compositeScore": 18,
+        "talmudSnippet": "…וְרֶגֶל עוֹלֶה לוֹ. תְּיוּבְתָּא.",
+        "toseftaSnippet": "…שבעה, עולה לו לספירת שלשים."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|18b|9-9|1:10",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 18b:9",
+      "sectionId": "18b",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": 10,
+      "snappedDelta": -1,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:10",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:10:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:10:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 1:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.077,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.1,
+        "rawDiffOverlap": 0.1,
+        "compositeScore": 17,
+        "talmudSnippet": "…לֵיהּ: אֵין נוֹשְׂאִין נָשִׁים בַּמּוֹעֵד, לֹא בְּתוּלוֹת…",
+        "toseftaSnippet": "אין מקדשין נשים במועד, ר' יהודה מתיר,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|19b|12-12|2:8",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 19b:12",
+      "sectionId": "19b",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 16,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:8:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:8:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 2:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.103,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.067,
+        "rawDiffOverlap": 0.067,
+        "compositeScore": 16,
+        "talmudSnippet": "…רֶגֶל עוֹלֶה לוֹ לְמִנְיַן שְׁלֹשִׁים? לְמִנְיַן שִׁבְעָה…",
+        "toseftaSnippet": "…הרגל עולה לו לספירת שבעה, עולה לו…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|12b|2-2|1:2",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 12b:2",
+      "sectionId": "12b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": 3,
+      "snappedDelta": -1,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:2:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:2:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.057,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.061,
+        "rawDiffOverlap": 0.061,
+        "compositeScore": 15,
+        "talmudSnippet": "…לַעֲשׂוֹתוֹ בַּמּוֹעֵד, דָּבָר שֶׁאֵינוֹ אָבוּד בַּמּוֹעֵד —…",
+        "toseftaSnippet": "…אותן במועד, דבר שאין אבד אין עושי'…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:1|2-7|1:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 3:1:2-7",
+      "sectionId": "3:1",
+      "startSeg": 2,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:12:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:12:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.042,
+        "lcsCommon": 11,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 15,
+        "talmudSnippet": "…מוּתָּרִין מִפְּנֵי כְבוֹד הַשַּׁבָּת. הָא שְׁאָר כָּל…",
+        "toseftaSnippet": "…ושפחות, מפני שהוא כמציל מידם, וכותב ומעלה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|11b|12-12|2:7",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 11b:12",
+      "sectionId": "11b",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 13,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:7",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ז׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:7:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:7:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.03,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.054,
+        "rawDiffOverlap": 0.054,
+        "compositeScore": 13,
+        "talmudSnippet": "…מוּחְכָּרִין אֵצֶל אֲחֵרִים — הֲרֵי אֵלּוּ יַעֲשׂוּ!",
+        "toseftaSnippet": "…בצנעה אצל אחרים."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|7b|2-2|1:8",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 7b:2",
+      "sectionId": "7b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 9,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:8:1",
+        "Tosefta Kifshutah on Moed Katan 1:8:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "וכן בבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.286,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0.267,
+        "compositeScore": 9,
+        "talmudSnippet": "…רַבִּי: נִרְאִין דִּבְרֵי רַבִּי יוֹסֵי בְּמוּחְלָט, וְדִבְרֵי…",
+        "toseftaSnippet": "…ר' נראין דברי ר' מאיר במוסגר ודברי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:4|3-3|1:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 2:4:3",
+      "sectionId": "2:4",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 9,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:12:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:12:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.06,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 9,
+        "talmudSnippet": "…בָּתִּים מִן הַגּוֹי. אָמַר לֵיהּ. אֵימַת רִבִּי…",
+        "toseftaSnippet": "…לוקחין מן הגוים שדות, בתים, וכרמים, בהמה,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:2|1-1|1:3",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:2:1",
+      "sectionId": "1:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 8,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:3",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ג׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:3:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:3:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.119,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…אוֹמֵר אֵין עוֹשִׂין אֶת הָאַמָּה בַּתְּחִילָּה בַּמּוֹעֵד…",
+        "toseftaSnippet": "אין חופרין בורות שיחין ומערות במועד, אבל…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:3|2-2|1:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:3:2",
+      "sectionId": "1:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 8,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:2:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.041,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…אֶלָּא דָבָר שֶׁהוּא אָבֵד וּבִלְבַד דָּבָר שֶׁאֵינוֹ…",
+        "toseftaSnippet": "…במועד, דבר שאין אבד אין עושי' אותו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|14a|11-11|2:2",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 14a:11",
+      "sectionId": "14a",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.053,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…כְּרַבִּי יְהוּדָה, דְּתַנְיָא, רַבִּי יְהוּדָה אוֹמֵר: הַבָּא…",
+        "toseftaSnippet": "…ר' יהודה, ור' יוסה מתיר. וכן היה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|9b|13-13|1:9",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 9b:13",
+      "sectionId": "9b",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:9:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:9:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Moed Katan 1:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.079,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…שֶׁמְּצֵירָה הִיא עַכְשָׁיו — שְׂמֵחָה הִיא לְאַחַר…",
+        "toseftaSnippet": "…זו היא נברכה וזו היא בקיע. מודה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:3|4-4|1:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 2:3:4",
+      "sectionId": "2:3",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:2:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:2:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.043,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…מָמָל. אִילּוּ הָיָה לִי מִי שֶׁיִימָנֶה עִמִּי…",
+        "toseftaSnippet": "…במועד. אילו הן עגיות, אילו בדידין שבעיקרי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:4|2-2|2:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 2:4:2",
+      "sectionId": "2:4",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי ה\"ד,"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.041,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…אַתְּ לוֹ שֶׁלֹּא יִבְנֶה אַף הוּא אֵינוֹ…",
+        "toseftaSnippet": "…שהתירו לו לכבס לא יוליך כליו לכובס,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:5|2-2|1:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 2:5:2",
+      "sectionId": "2:5",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:11:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:11:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי ספ\"ב,"
+      ],
+      "parallelMarkers": [
+        "וכן בבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.045,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…יְאַבֵּד דָּבָר מְמוּעָט וְאַל יְאַבֵּד דָּבָר מְרובֶּה.…",
+        "toseftaSnippet": "…במועד. דבר האבד עושין אותו במועד, דבר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|14b|5-5|1:2",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 14b:5",
+      "sectionId": "14b",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:2:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.043,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…כׇּל אֵלּוּ שֶׁאָמְרוּ מוּתָּר לְגַלֵּחַ בַּמּוֹעֵד —…",
+        "toseftaSnippet": "…במועד. אילו הן עגיות, אילו בדידין שבעיקרי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|8b|5-5|1:9",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 8b:5",
+      "sectionId": "8b",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.061,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…יְהוּדָה: זוֹ בָּקִיעַ. וְהָתַנְיָא: הַנִּבְרֶכֶת וְהַבָּקִיעַ! אָמַר…",
+        "toseftaSnippet": "…בה. זו היא נברכה וזו היא בקיע.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|10b|4-4|1:10",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 10b:4",
+      "sectionId": "10b",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:10",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:10:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:10:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.026,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…מַעֲשֵׂה אוּמָּן הוּא.",
+        "toseftaSnippet": "…יעשם אומן."
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|17b|6-6|2:1",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 17b:6",
+      "sectionId": "17b",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.025,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…הַאי אָבֵל הֵיכִי דָמֵי? אִילֵּימָא שֶׁחָל שְׁמִינִי…",
+        "toseftaSnippet": "…של אבל. אע\"פ שהתירו לו לספר, לא…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|18a|14-14|1:9",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 18a:14",
+      "sectionId": "18a",
+      "startSeg": 14,
+      "endSeg": 14,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.028,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…מְכַבְּסִין בַּמּוֹעֵד, הַבָּא מִמְּדִינַת הַיָּם. אָמַר רַב…",
+        "toseftaSnippet": "…אותו במועד."
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|2a|4-4|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 2a:4",
+      "sectionId": "2a",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.015,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…— מַשְׁקִין, מִמַּעְיָין שֶׁלֹּא יָצָא בַּתְּחִילָּה, דְּלָא…",
+        "toseftaSnippet": "…כתחלה משקין ממנו שדה בית הבעל דברי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|7a|2-2|1:3",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 7a:2",
+      "sectionId": "7a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:3",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ג׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:3:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:3:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Moed Katan 1:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.027,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "רַבִּי יְהוּדָה אוֹמֵר: מִשְּׂדֵה הָאִילָן כְּדַרְכּוֹ, וּמִשְּׂדֵה…",
+        "toseftaSnippet": "…ר' יהודה במועד, ודברי חכמים בשביעית."
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:7|6-6|1:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:7:6",
+      "sectionId": "1:7",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:9:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:9:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.015,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…אֲבָל בַּסִּיד שֶׁהִיא מַתָּרָתוֹ לְאַחַר הַמּוֹעֵד דִּבְרֵי…",
+        "toseftaSnippet": "…יוסה בסיד שיכול לגמרו שסדין אותו במועד."
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|10b|11-11|1:12",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 10b:11",
+      "sectionId": "10b",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:12:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:12:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "וְאָמַר רָבָא: הָנֵי תַּמְרֵי תוּחְלָנִי, מִיגְזְרִינְהוּ —…",
+        "toseftaSnippet": "(פ\"ב בכי\"ע) לוקחין מן הגוים שדות, בתים,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|17b|7-7|2:1",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 17b:7",
+      "sectionId": "17b",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "אִיבְּעִי לֵיהּ לְגַלּוֹחֵי עֶרֶב שַׁבָּת, דְּאָמַר רַב…",
+        "toseftaSnippet": "כל אילו שאמרו מגלחין במועד, מותר לספר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|18b|2-2|2:2",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 18b:2",
+      "sectionId": "18b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…יַמָּהּ שֶׁל טְבֶרְיָה, דְּמַפְּקִי לַהּ מְשִׁיכְלֵי דְּמָנֵי…",
+        "toseftaSnippet": "…יום של אבל. אע\"פ שהתירו לו לכבס…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|22b|8-8|2:17",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 22b:8",
+      "sectionId": "22b",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:17",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) ב׳:י״ז",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:17:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:17:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "אָמַר רַבָּה בַּר בַּר חָנָה: וּלְשִׂמְחַת מְרֵיעוּת.…",
+        "toseftaSnippet": "חכם שמת, הכל קרוביו. הכל קורעין, והכל…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|5a|2-2|1:7",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 5a:2",
+      "sectionId": "5a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:7:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "אָמַר רַבִּי יַעֲקֹב אָמַר רַבִּי יוֹחָנָן: לֹא…",
+        "toseftaSnippet": "מי שהיה כותלו גוהה לרשות הרבים, סותרו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|6a|11-11|1:10",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 6a:11",
+      "sectionId": "6a",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:10",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:10:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:10:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "בַּחֲמִשָּׁה עָשָׂר בּוֹ קוֹרִין אֶת הַמְּגִילָּה בַּכְּרַכִּים,…",
+        "toseftaSnippet": "אין מקדשין נשים במועד, ר' יהודה מתיר,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|7a|4-4|1:7",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 7a:4",
+      "sectionId": "7a",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:7:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "וּמְקָרִין אֶת הַפִּירְצָה בַּמּוֹעֵד. כֵּיצַד מְקָרִין? רַב…",
+        "toseftaSnippet": "מי שהיה כותלו גוהה לרשות הרבים, סותרו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|7b|1-1|1:8",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 7b:1",
+      "sectionId": "7b",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:8:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:8:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "בְּהֶסְגֵּר שֵׁנִי. מָר סָבַר: בְּכֹהֵן תַּלְיָא מִילְּתָא.…",
+        "toseftaSnippet": "רואין את הנגעים להקל, אבל לא להחמיר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|8b|4-4|1:9",
+      "talmud": "bavli",
+      "talmudRef": "Moed Katan 8b:4",
+      "sectionId": "8b",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:9:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "אֲבָל מְחַנְּכִין אֶת הַכּוּכִין. כֵּיצַד מְחַנְּכִין? אָמַר…",
+        "toseftaSnippet": "אי זהו חנוך הקברות, מרחיב בה ומאריך…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:6|4-4|1:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 1:6:4",
+      "sectionId": "1:6",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "וְאָרוֹן עִם הַמֵּת בֶּחָצֵר. הָדָא דַתְּ אָמַר…",
+        "toseftaSnippet": "אי זהו חנוך הקברות, מרחיב בה ומאריך…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:2|2-2|1:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Moed Katan 2:2:2",
+      "sectionId": "2:2",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא מועד קטן (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:11:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:11:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…אָסוּר. מָה אֲנָן קַיָימִין. אִם בְּשֶׁהִגִּיעַ זְמַנּוֹ…",
+        "toseftaSnippet": "…לו מה יאכל, קוצר, מעמר ודש, ובלבד…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ],
+  "twoHop": [
+    {
+      "key": "Moed Katan 7a:13 <> Jerusalem Talmud Moed Katan 1:5:1",
+      "bavliRef": "Moed Katan 7a:13",
+      "bavliSectionId": "7a",
+      "bavliStart": 13,
+      "bavliEnd": 13,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:5:1",
+      "yerushalmiSectionId": "1:5",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:8",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:8:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:8:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.273,
+        "lcsCommon": 13,
+        "phraseWords": 11,
+        "phraseOverlap": 0.5,
+        "rawDiffOverlap": 0.483,
+        "compositeScore": 77,
+        "talmudSnippet": "…תַּנְיָא, רַבִּי מֵאִיר אוֹמֵר: רוֹאִין אֶת הַנְּגָעִים…",
+        "toseftaSnippet": "משנה: רִבִּי מֵאִיר אוֹמֵר רוֹאִין אֶת הַנְּגָעִים…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Moed Katan 12a:7 <> Jerusalem Talmud Moed Katan 3:4:2",
+      "bavliRef": "Moed Katan 12a:7",
+      "bavliSectionId": "12a",
+      "bavliStart": 7,
+      "bavliEnd": 7,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 3:4:2",
+      "yerushalmiSectionId": "3:4",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:5",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:5:1"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.256,
+        "lcsCommon": 15,
+        "phraseWords": 13,
+        "phraseOverlap": 0.325,
+        "rawDiffOverlap": 0.325,
+        "compositeScore": 73,
+        "talmudSnippet": "…מְקַבְּלִין קִיבּוֹלֶת בַּמּוֹעֵד לַעֲשׂוֹתָהּ לְאַחַר הַמּוֹעֵד, וּבַמּוֹעֵד…",
+        "toseftaSnippet": "…וּמְקַבְּלִין קִיבּוֹלֶת בַּמּוֹעֵד לַעֲשֹוֹתָהּ לְאַחַר הַמּוֹעֵד. וְאֵין…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "Moed Katan 20a:2 <> Jerusalem Talmud Moed Katan 3:5:5",
+      "bavliRef": "Moed Katan 20a:2",
+      "bavliSectionId": "20a",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 3:5:5",
+      "yerushalmiSectionId": "3:5",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:7",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:7:1"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.163,
+        "lcsCommon": 14,
+        "phraseWords": 8,
+        "phraseOverlap": 0.286,
+        "rawDiffOverlap": 0.286,
+        "compositeScore": 57,
+        "talmudSnippet": "…שְׁלֹשָׁה יָמִים בְּסוֹף הָרֶגֶל — מוֹנֶה שִׁבְעָה…",
+        "toseftaSnippet": "…שְׁלֹשֶׁת יָמִים בְּתוֹךְ הָרֶגֶל מוֹנֶה שִׁבְעָה לְאַחַר…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "Moed Katan 19a:11 <> Jerusalem Talmud Moed Katan 3:5:3-10",
+      "bavliRef": "Moed Katan 19a:11",
+      "bavliSectionId": "19a",
+      "bavliStart": 11,
+      "bavliEnd": 11,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 3:5:3-10",
+      "yerushalmiSectionId": "3:5",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 10,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:8",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:8:1"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.022,
+        "lcsCommon": 10,
+        "phraseWords": 6,
+        "phraseOverlap": 0.429,
+        "rawDiffOverlap": 0.429,
+        "compositeScore": 54,
+        "talmudSnippet": "…שֶׁאִם לֹא גִּילַּח עֶרֶב הָרֶגֶל — אָסוּר…",
+        "toseftaSnippet": "…אִם לֹא גִילַּח עֶרֶב הָרֶגֶל אַל יְגַלַּח…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "Moed Katan 14a:11 <> Jerusalem Talmud Moed Katan 3:1:2-7",
+      "bavliRef": "Moed Katan 14a:11",
+      "bavliSectionId": "14a",
+      "bavliStart": 11,
+      "bavliEnd": 11,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 3:1:2-7",
+      "yerushalmiSectionId": "3:1",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 7,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:4"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.027,
+        "lcsCommon": 7,
+        "phraseWords": 5,
+        "phraseOverlap": 0.333,
+        "rawDiffOverlap": 0.263,
+        "compositeScore": 48,
+        "talmudSnippet": "…אוֹמֵר: הַבָּא מִמְּדִינַת הַיָּם — לֹא יְגַלֵּחַ,…",
+        "toseftaSnippet": "…יוּדָה. הַבָּא מִמְּדִינַת הַיָּם אָסוּר לוֹ לְגַלֵּחַ.…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "Moed Katan 7a:4 <> Jerusalem Talmud Moed Katan 1:4:5",
+      "bavliRef": "Moed Katan 7a:4",
+      "bavliSectionId": "7a",
+      "bavliStart": 4,
+      "bavliEnd": 4,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:4:5",
+      "yerushalmiSectionId": "1:4",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:7",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:7:3"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.05,
+        "lcsCommon": 4,
+        "phraseWords": 4,
+        "phraseOverlap": 0.5,
+        "rawDiffOverlap": 0.364,
+        "compositeScore": 44,
+        "talmudSnippet": "וּמְקָרִין אֶת הַפִּירְצָה בַּמּוֹעֵד. כֵּיצַד מְקָרִין? רַב…",
+        "toseftaSnippet": "וּמְקָרִין אֶת הַפִּרְצָה בַּמּוֹעֵד. אֶבֶן עַל גַּבֶּי…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "Moed Katan 20a:6 <> Jerusalem Talmud Moed Katan 3:5:5",
+      "bavliRef": "Moed Katan 20a:6",
+      "bavliSectionId": "20a",
+      "bavliStart": 6,
+      "bavliEnd": 6,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 3:5:5",
+      "yerushalmiSectionId": "3:5",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:9",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:9:1"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.08,
+        "lcsCommon": 7,
+        "phraseWords": 4,
+        "phraseOverlap": 0.174,
+        "rawDiffOverlap": 0.16,
+        "compositeScore": 33,
+        "talmudSnippet": "…שְׁלֹשָׁה יָמִים קוֹדֶם הָרֶגֶל — אֵינוֹ צָרִיךְ…",
+        "toseftaSnippet": "…שְׁלֹשֶׁת יָמִים קוֹדֶם לָרֶגֶל בָּטְלוּ מִמֶּנּוּ גְּזֵירַת…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Moed Katan 7a:2 <> Jerusalem Talmud Moed Katan 1:4:4",
+      "bavliRef": "Moed Katan 7a:2",
+      "bavliSectionId": "7a",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:4:4",
+      "yerushalmiSectionId": "1:4",
+      "yerushalmiStart": 4,
+      "yerushalmiEnd": 4,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:4",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:4:1"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.12,
+        "lcsCommon": 6,
+        "phraseWords": 4,
+        "phraseOverlap": 0.167,
+        "rawDiffOverlap": 0.138,
+        "compositeScore": 31,
+        "talmudSnippet": "…כֵּיצַד שֶׁלֹּא כְּדַרְכּוֹ? נוֹעֵץ שַׁפּוּד וּמַכֶּה בְּקוּרְדּוֹם…",
+        "toseftaSnippet": "…בִּמְצוּדָה. שֶׁלֹּא כְדַרְכּוֹ. תּוֹחֵב בַּשְּׁפוּד וּמַכֶּה בַקַּרְדּוֹם…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Moed Katan 14b:10 <> Jerusalem Talmud Moed Katan 1:2:5",
+      "bavliRef": "Moed Katan 14b:10",
+      "bavliSectionId": "14b",
+      "bavliStart": 10,
+      "bavliEnd": 10,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:2:5",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:11",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:11:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:11:6"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.122,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.1,
+        "rawDiffOverlap": 0.087,
+        "compositeScore": 21,
+        "talmudSnippet": "…שְׁמַע: דָּנִין דִּינֵי נְפָשׁוֹת וְדִינֵי מַכּוֹת וְדִינֵי…",
+        "toseftaSnippet": "…הָרַבִּים. דָּנִין דִּינֵי מָמוֹנוֹת וְדִינֵי נְפָשׁוֹת דִּינֵי…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Moed Katan 9b:13 <> Jerusalem Talmud Moed Katan 1:7:6",
+      "bavliRef": "Moed Katan 9b:13",
+      "bavliSectionId": "9b",
+      "bavliStart": 13,
+      "bavliEnd": 13,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:7:6",
+      "yerushalmiSectionId": "1:7",
+      "yerushalmiStart": 6,
+      "yerushalmiEnd": 6,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:9",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:9:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:9:3"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.097,
+        "lcsCommon": 7,
+        "phraseWords": 2,
+        "phraseOverlap": 0.071,
+        "rawDiffOverlap": 0.143,
+        "compositeScore": 20,
+        "talmudSnippet": "רַבִּי יְהוּדָה אוֹמֵר: לֹא תָּסוּד. תַּנְיָא, רַבִּי…",
+        "toseftaSnippet": "רִבִּי יְהוּדָה אוֹמֵר לֹא תָּסוּד מִפְּנֵי שֶׁהוּא…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Moed Katan 27a:4 <> Jerusalem Talmud Moed Katan 3:5:5",
+      "bavliRef": "Moed Katan 27a:4",
+      "bavliSectionId": "27a",
+      "bavliStart": 4,
+      "bavliEnd": 4,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 3:5:5",
+      "yerushalmiSectionId": "3:5",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:9",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:9:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.063,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.059,
+        "rawDiffOverlap": 0.054,
+        "compositeScore": 19,
+        "talmudSnippet": "…אֶלָּא יוֹם אֶחָד — חוֹזֵר וְכוֹפֶה.",
+        "toseftaSnippet": "…וִדִכְוָותָהּ. יוֹם אֶחָד לִפְנֵי הָרֶגֶל בָּטְלוּ מִמֶּנּוּ…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Moed Katan 20a:7 <> Jerusalem Talmud Moed Katan 3:5:5",
+      "bavliRef": "Moed Katan 20a:7",
+      "bavliSectionId": "20a",
+      "bavliStart": 7,
+      "bavliEnd": 7,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 3:5:5",
+      "yerushalmiSectionId": "3:5",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:9",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:9:1"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.048,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.087,
+        "rawDiffOverlap": 0.154,
+        "compositeScore": 17,
+        "talmudSnippet": "אָמַר רַבִּי אֶלְעָזָר בְּרַבִּי שִׁמְעוֹן: הֵן הֵן…",
+        "toseftaSnippet": "…שְׁלֹשִׁים. אָמַר רִבִּי יוֹסֵי. אַשְׁכְּחוֹן תַּלְתִּין קוֹדְמִין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Moed Katan 6b:15 <> Jerusalem Talmud Moed Katan 1:4:4",
+      "bavliRef": "Moed Katan 6b:15",
+      "bavliSectionId": "6b",
+      "bavliStart": 15,
+      "bavliEnd": 15,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:4:4",
+      "yerushalmiSectionId": "1:4",
+      "yerushalmiStart": 4,
+      "yerushalmiEnd": 4,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:5",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:5:1"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.151,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0.143,
+        "compositeScore": 12,
+        "talmudSnippet": "…מַחְרִיבִין? רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: מֵבִיא…",
+        "toseftaSnippet": "…עוֹשֶׂה. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר. נוֹטֵל…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 25a:2 <> Jerusalem Talmud Moed Katan 3:7:2",
+      "bavliRef": "Moed Katan 25a:2",
+      "bavliSectionId": "25a",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 3:7:2",
+      "yerushalmiSectionId": "3:7",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:17",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:17:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:17:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.123,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 11,
+        "talmudSnippet": "…הַכֹּל קוֹרְעִין עָלָיו, וְהַכֹּל חוֹלְצִין עָלָיו, וְהַכֹּל…",
+        "toseftaSnippet": "…אֵין קוֹרְעִין וְלֹא חוֹלְצִין וְאֵין מַבְרִין אֶלָּא…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 14b:5 <> Jerusalem Talmud Moed Katan 1:3:2",
+      "bavliRef": "Moed Katan 14b:5",
+      "bavliSectionId": "14b",
+      "bavliStart": 5,
+      "bavliEnd": 5,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:3:2",
+      "yerushalmiSectionId": "1:3",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:2",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:2:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.05,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "אָמַר רַב פִּנְחָס, אַף אֲנַן נָמֵי תְּנֵינָא:…",
+        "toseftaSnippet": "…מָנָא אָמַר לָהּ סְתָם. רִבִּי אָבוּן בְּשֵׁם…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 17b:17 <> Jerusalem Talmud Moed Katan 3:1:15",
+      "bavliRef": "Moed Katan 17b:17",
+      "bavliSectionId": "17b",
+      "bavliStart": 17,
+      "bavliEnd": 17,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 3:1:15",
+      "yerushalmiSectionId": "3:1",
+      "yerushalmiStart": 15,
+      "yerushalmiEnd": 15,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:3"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.064,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…כְּשֵׁם שֶׁאָמְרוּ אָסוּר לְגַלֵּחַ בַּמּוֹעֵד, כָּךְ אָסוּר…",
+        "toseftaSnippet": "…אֵילּוּ שֶׁאָמְרוּ. מְגַלְּחִין בַּמּוֹעֵד. מוּתָּרִין לְגַלֵּחַ בְּתוֹךְ…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 11a:1 <> Jerusalem Talmud Moed Katan 2:4:3",
+      "bavliRef": "Moed Katan 11a:1",
+      "bavliSectionId": "11a",
+      "bavliStart": 1,
+      "bavliEnd": 1,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 2:4:3",
+      "yerushalmiSectionId": "2:4",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:12",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:12:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:12:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.05,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…וּשְׁפָחוֹת, בָּתִּים, שָׂדוֹת וּכְרָמִים, וְכוֹתֵב וּמַעֲלֶה בָּעַרְכָּאוֹת…",
+        "toseftaSnippet": "…לִיקַּח בָּתִּים מִן הַגּוֹי. אָמַר לֵיהּ. אֵימַת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 5a:2 <> Jerusalem Talmud Moed Katan 1:4:5",
+      "bavliRef": "Moed Katan 5a:2",
+      "bavliSectionId": "5a",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:4:5",
+      "yerushalmiSectionId": "1:4",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:7",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:7:3"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.047,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0.1,
+        "compositeScore": 5,
+        "talmudSnippet": "…אָמַר רַבִּי יוֹחָנָן: לֹא שָׁנוּ אֶלָּא שֶׁאֵין…",
+        "toseftaSnippet": "…בְשֵׁם רִבִּי יוֹחָנָן. הִתִּירוּ סוֹפוֹ מִפְּנֵי תְחִילָּתוֹ.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 7a:3 <> Jerusalem Talmud Moed Katan 1:4:4",
+      "bavliRef": "Moed Katan 7a:3",
+      "bavliSectionId": "7a",
+      "bavliStart": 3,
+      "bavliEnd": 3,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:4:4",
+      "yerushalmiSectionId": "1:4",
+      "yerushalmiStart": 4,
+      "yerushalmiEnd": 4,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:4",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:4:2"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.057,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0.061,
+        "compositeScore": 5,
+        "talmudSnippet": "…רַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר: כְּשֶׁאָמְרוּ מִשְּׂדֵה…",
+        "toseftaSnippet": "…רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר. נוֹטֵל מֵאֵילּוּ…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 14a:11 <> Jerusalem Talmud Moed Katan 2:4:2",
+      "bavliRef": "Moed Katan 14a:11",
+      "bavliSectionId": "14a",
+      "bavliStart": 11,
+      "bavliEnd": 11,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 2:4:2",
+      "yerushalmiSectionId": "2:4",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 2:2",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 2:2:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 2:2:4"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.05,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…דְּתַנְיָא, רַבִּי יְהוּדָה אוֹמֵר: הַבָּא מִמְּדִינַת הַיָּם…",
+        "toseftaSnippet": "…יִבְנֶה. רִבִּי חֲנַנְיָה בְשֵׁם רִבִּי יוֹחָנָן. הִתִּירוּ…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 7b:2 <> Jerusalem Talmud Moed Katan 1:5:1",
+      "bavliRef": "Moed Katan 7b:2",
+      "bavliSectionId": "7b",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:5:1",
+      "yerushalmiSectionId": "1:5",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:8",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:8:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:8:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.056,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0.267,
+        "compositeScore": 3,
+        "talmudSnippet": "…מָר, אָמַר רַבִּי: נִרְאִין דִּבְרֵי רַבִּי יוֹסֵי…",
+        "toseftaSnippet": "…וְעוֹד אָמַר רִבִּי מֵאִיר מְלַקֵּט אָדָם עַצְמוֹת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 18a:14 <> Jerusalem Talmud Moed Katan 1:6:4",
+      "bavliRef": "Moed Katan 18a:14",
+      "bavliSectionId": "18a",
+      "bavliStart": 14,
+      "bavliEnd": 14,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:6:4",
+      "yerushalmiSectionId": "1:6",
+      "yerushalmiStart": 4,
+      "yerushalmiEnd": 4,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:9",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:9:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.019,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…אַסִּי אָמַר רַבִּי יוֹחָנָן: מִי שֶׁאֵין לוֹ…",
+        "toseftaSnippet": "…דַתְּ אָמַר בְּמֶת שֶׁאֵינוֹ מְפוּרְסָם. אֲבָל בְּמֵת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 5a:8 <> Jerusalem Talmud Moed Katan 1:2:1",
+      "bavliRef": "Moed Katan 5a:8",
+      "bavliSectionId": "5a",
+      "bavliStart": 8,
+      "bavliEnd": 8,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:2:1",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:3",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:3:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:3:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.021,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…דְּכִי אֵין יָחִיד צָרִיךְ לָהֶם — אֲפִילּוּ…",
+        "toseftaSnippet": "…אוֹמֵר אֵין עוֹשִׂין אֶת הָאַמָּה בַּתְּחִילָּה בַּמּוֹעֵד…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 8b:5 <> Jerusalem Talmud Moed Katan 1:6:4",
+      "bavliRef": "Moed Katan 8b:5",
+      "bavliSectionId": "8b",
+      "bavliStart": 5,
+      "bavliEnd": 5,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:6:4",
+      "yerushalmiSectionId": "1:6",
+      "yerushalmiStart": 4,
+      "yerushalmiEnd": 4,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:9",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:9:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.019,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…נִבְרֶכֶת? אָמַר רַב יְהוּדָה: זוֹ בָּקִיעַ. וְהָתַנְיָא:…",
+        "toseftaSnippet": "…דַתְּ אָמַר בְּמֶת שֶׁאֵינוֹ מְפוּרְסָם. אֲבָל בְּמֵת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 10b:11 <> Jerusalem Talmud Moed Katan 2:4:3",
+      "bavliRef": "Moed Katan 10b:11",
+      "bavliSectionId": "10b",
+      "bavliStart": 11,
+      "bavliEnd": 11,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 2:4:3",
+      "yerushalmiSectionId": "2:4",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:12",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:12:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:12:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…פָּפָּא אָמַר: כֵּיוָן דְּמַתְלְעִי — כִּפְרַקְמַטְיָא הָאָבֵד…",
+        "toseftaSnippet": "…הַגּוֹי. אָמַר לֵיהּ. אֵימַת רִבִּי שָׁאַל. בַּשַּׁבָּת.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 5a:3 <> Jerusalem Talmud Moed Katan 1:2:1",
+      "bavliRef": "Moed Katan 5a:3",
+      "bavliSectionId": "5a",
+      "bavliStart": 3,
+      "bavliEnd": 3,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:2:1",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:3",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:3:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:3:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "וְכִי רַבִּים צְרִיכִין לָהֶם מִי שְׁרֵי? וְהָתַנְיָא:…",
+        "toseftaSnippet": "משנה: רִבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר אֵין…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Moed Katan 7b:1 <> Jerusalem Talmud Moed Katan 1:5:1",
+      "bavliRef": "Moed Katan 7b:1",
+      "bavliSectionId": "7b",
+      "bavliStart": 1,
+      "bavliEnd": 1,
+      "yerushalmiRef": "Jerusalem Talmud Moed Katan 1:5:1",
+      "yerushalmiSectionId": "1:5",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Moed Katan (Lieberman) 1:8",
+      "primaryTkRef": "Tosefta Kifshutah on Moed Katan 1:8:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Moed Katan 1:8:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…— אָמַר לֵיהּ ״טָהוֹר״, וְאִי טָמֵא —…",
+        "toseftaSnippet": "…מֵאִיר אוֹמֵר רוֹאִין אֶת הַנְּגָעִים לְהָקֵל אֲבָל…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ]
+}

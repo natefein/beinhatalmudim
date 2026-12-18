@@ -172,7 +172,7 @@ function AboutEn({ t, counts: c }: { t: Messages; counts: Counts }) {
           A comparative reader for studying Talmud Bavli and Talmud Yerushalmi side by side alongside their parallels in the Mishnah, the Tosefta, and the Midrashim (Midrash Halakhah and Midrash Aggadah), with a <em>Mesoret HaShas</em>-style margin rail, a Hebrew-only / bilingual toggle, and offline Hebrew word-level <strong>Diff</strong>.
         </li>
         <li>
-          <strong>Current coverage (8 tractates):</strong> <em>Berakhot</em> has full curated static coverage—{c.amudim} Bavli amudim ({c.bavliLines} lines) and {c.halakhot} Yerushalmi halakhot ({c.yerLines} lines)—including all seven reviewed <em>Yefeh Einayim</em> batches across 2a–64a. Seven additional tractates (<em>Shabbat</em>, <em>Eruvin</em>, <em>Pesachim</em>, <em>Yoma</em>, <em>Sukkah</em>, <em>Megillah</em>, and <em>Ta’anit</em>) feature live bilingual texts from Sefaria with precomputed baseline parallels across all four categories and bidirectional <em>Mesoret HaShas</em> links across the catalog.
+          <strong>Current coverage (13 tractates — <em>Berakhot</em> &amp; all 12 tractates of <em>Seder Moed</em>):</strong> <em>Berakhot</em> has full curated static coverage—{c.amudim} Bavli amudim ({c.bavliLines} lines) and {c.halakhot} Yerushalmi halakhot ({c.yerLines} lines)—including all seven reviewed <em>Yefeh Einayim</em> batches across 2a–64a. All twelve tractates of <em>Seder Moed</em> (<em>Shabbat</em>, <em>Eruvin</em>, <em>Pesachim</em>, Yerushalmi-only <em>Shekalim</em>, <em>Yoma</em>, <em>Sukkah</em>, <em>Beitzah</em>, <em>Rosh Hashanah</em>, <em>Ta’anit</em>, <em>Megillah</em>, <em>Moed Katan</em>, and <em>Chagigah</em>) feature live bilingual texts from Sefaria with precomputed baseline parallels across all four categories and bidirectional <em>Mesoret HaShas</em> links across all twelve Bavli tractates.
         </li>
       </Section>
 
@@ -181,7 +181,7 @@ function AboutEn({ t, counts: c }: { t: Messages; counts: Counts }) {
           <strong>Sefaria’s open link graph:</strong> We begin from Sefaria’s structured connections across Shared Mishnah, direct Bavli↔Yerushalmi links, Tosefta, and Midrash—filtering out later commentaries and halakhic codes, and deduplicating overlapping Tosefta editions (such as Lieberman and Vilna).
         </li>
         <li>
-          <strong>Classical rabbinic cross-reference traditions:</strong> We mine traditional parallel indices—including <em>Mesoret HaShas</em> (within and across Bavli tractates), <em>Yefeh Einayim</em> (R’ Aryeh Leib Yellin, mapped across <em>Berakhot</em> with its <em>dibbur hamatchil</em> and notes), and <em>Tosefta Kifshutah</em> (R’ Saul Lieberman, active across all eight catalog tractates—<em>Berakhot</em> and all seven live <em>Seder Moed</em> tractates—with direct provenance links)—to uncover parallels missing from automated link graphs.
+          <strong>Classical rabbinic cross-reference traditions:</strong> We mine traditional parallel indices—including <em>Mesoret HaShas</em> (within and across Bavli tractates), <em>Yefeh Einayim</em> (R’ Aryeh Leib Yellin, mapped across <em>Berakhot</em> with its <em>dibbur hamatchil</em> and notes), and <em>Tosefta Kifshutah</em> (R’ Saul Lieberman, active across all thirteen catalog tractates—<em>Berakhot</em> and all twelve tractates of <em>Seder Moed</em>—with direct provenance links)—to uncover parallels missing from automated link graphs.
         </li>
         <li>
           <strong>Offline alignment and verification:</strong> All parallel indexes are precomputed offline with segment-level clamping (anchoring Mishnah blocks precisely rather than whole chapters, and excluding <em>hadran</em> dividers), Hebrew verbal-overlap scoring (ignoring <em>nikud</em> and <em>ktiv malei / chaser</em> spelling), and manual review for mined scholarly references, so parallels open directly to the matching passage with word-level Hebrew diffing.
@@ -212,7 +212,7 @@ function AboutHe({ t, counts: c }: { t: Messages; counts: Counts }) {
           קורא השוואתי ללימוד תלמוד בבלי ותלמוד ירושלמי זה לצד זה, יחד עם מקבילותיהם במשנה, בתוספתא ובמדרשים (מדרשי הלכה ומדרשי אגדה) — עם פס שוליים בסגנון <strong>מסורת הש״ס</strong>, מעבר בין עברית בלבד לדו־לשוני, וכלי <strong>השוואה</strong> מילולית בעברית.
         </li>
         <li>
-          <strong>היקף הכיסוי כיום (8 מסכתות):</strong> למסכת ברכות יש כיסוי מובחר ומלא — {c.amudim} עמודים בבבלי ({c.bavliLines} שורות) ו־{c.halakhot} הלכות בירושלמי ({c.yerLines} שורות) — כולל כל שבע המנות המבוקרות מתוך ״יפה עיניים״ על פני ב׳ ע״א–ס״ד ע״א. שבע מסכתות נוספות (שבת, עירובין, פסחים, יומא, סוכה, מגילה ותענית) כוללות טקסט דו־לשוני חי מספריא, מקבילות בסיס מחושבות מראש בכל ארבע הקטגוריות, וקישורי <strong>מסורת הש״ס</strong> דו־כיווניים בין מסכתות הקטלוג.
+          <strong>היקף הכיסוי כיום (13 מסכתות — ברכות וכל 12 מסכתות סדר מועד):</strong> למסכת ברכות יש כיסוי מובחר ומלא — {c.amudim} עמודים בבבלי ({c.bavliLines} שורות) ו־{c.halakhot} הלכות בירושלמי ({c.yerLines} שורות) — כולל כל שבע המנות המבוקרות מתוך ״יפה עיניים״ על פני ב׳ ע״א–ס״ד ע״א. כל שתים־עשרה מסכתות סדר מועד (שבת, עירובין, פסחים, שקלים בירושלמי בלבד, יומא, סוכה, ביצה, ראש השנה, תענית, מגילה, מועד קטן וחגיגה) כוללות טקסט דו־לשוני חי מספריא, מקבילות בסיס מחושבות מראש בכל ארבע הקטגוריות, וקישורי <strong>מסורת הש״ס</strong> דו־כיווניים בכל שתים־עשרה מסכתות הבבלי שבקטלוג.
         </li>
       </Section>
 
@@ -221,7 +221,7 @@ function AboutHe({ t, counts: c }: { t: Messages; counts: Counts }) {
           <strong>גרף הקישורים הפתוח של ספריא:</strong> אנו מתחילים מן הקישורים המובנים של ספריא למשנה משותפת, למקבילות ישירות בין הבבלי לירושלמי, לתוספתא ולמדרש — תוך סינון פרשנים מאוחרים וספרי הלכה וניפוי כפילויות בין מהדורות תוספתא חופפות (כגון ליברמן מול וילנה).
         </li>
         <li>
-          <strong>מסורות ההפניות הקלאסיות של חז״ל והפרשנים:</strong> אנו ממפים ספרי הפניות מסורתיים — בהם <strong>מסורת הש״ס</strong> (בתוך מסכתות הבבלי וביניהן), ״יפה עיניים״ לרבי אריה לייב ילין (ממופה על פני ברכות עם הדיבור המתחיל וההערות), ו״תוספתא כפשוטה״ לרבי שאול ליברמן (פעיל בכל שמונה מסכתות הקטלוג — ברכות וכל שבע מסכתות סדר מועד הזמינות — עם קישורי מקור ישירים) — כדי לחשוף מקבילות שאינן מופיעות בקישורים אוטומטיים.
+          <strong>מסורות ההפניות הקלאסיות של חז״ל והפרשנים:</strong> אנו ממפים ספרי הפניות מסורתיים — בהם <strong>מסורת הש״ס</strong> (בתוך מסכתות הבבלי וביניהן), ״יפה עיניים״ לרבי אריה לייב ילין (ממופה על פני ברכות עם הדיבור המתחיל וההערות), ו״תוספתא כפשוטה״ לרבי שאול ליברמן (פעיל בכל שלוש־עשרה מסכתות הקטלוג — ברכות וכל שתים־עשרה מסכתות סדר מועד — עם קישורי מקור ישירים) — כדי לחשוף מקבילות שאינן מופיעות בקישורים אוטומטיים.
         </li>
         <li>
           <strong>יישור ואימות מראש:</strong> כל מפתחות המקבילות מחושבים מראש ברמת השורה (כולל מיקוד מדויק בקטעי משנה ולא בפרקים שלמים והוצאת שורות ״הדרן״), ניקוד חפיפה מילולית בעברית המתעלם מניקוד ומכתיב מלא וחסר, וביקורת ידנית להפניות פרשניות — כך שכל מקבילה נפתחת ישירות אל הקטע התואם עם השוואת מילים בעברית.

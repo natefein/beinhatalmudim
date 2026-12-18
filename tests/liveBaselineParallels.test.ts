@@ -6,7 +6,7 @@
 
 import { describe, expect, it } from 'vitest';
 
-import { TRACTATES, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
+import { TRACTATES, hasTalmud, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
 import { ParallelService } from '../src/core/parallelService';
 import { liveParallelsFile, parallelsFile } from '../src/core/paths';
 import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
@@ -31,16 +31,24 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
     }
   }
 
-  it('produces precomputed parallel files for both Bavli and Yerushalmi across all 7 live tractates', () => {
+  it('produces precomputed parallel files for every available Talmud across all 12 live Seder Moed tractates (incl. Yerushalmi-only Shekalim)', () => {
+    expect(LIVE_TRACTATES).toHaveLength(12);
     for (const tractate of LIVE_TRACTATES) {
       const bavliFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-bavli-`));
       const jtFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-yerushalmi-`));
-      expect(bavliFiles.length, `${tractate} bavli`).toBeGreaterThan(20);
+      if (hasTalmud(tractate, 'bavli')) {
+        expect(bavliFiles.length, `${tractate} bavli`).toBeGreaterThan(20);
+      } else {
+        expect(bavliFiles.length, `${tractate} bavli (Yerushalmi-only)`).toBe(0);
+      }
       expect(jtFiles.length, `${tractate} yerushalmi`).toBeGreaterThan(15);
 
       const tractateEntries = [...bavliFiles, ...jtFiles].flatMap((p) => liveParallelEntries.get(p)!);
       const cats = new Set(tractateEntries.map((e) => e.category));
-      expect(cats, tractate).toEqual(new Set(['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash']));
+      const expectedCats = hasTalmud(tractate, 'bavli')
+        ? new Set(['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash'])
+        : new Set(['direct-talmud', 'tosefta', 'midrash']);
+      expect(cats, tractate).toEqual(expectedCats);
     }
   });
 
@@ -118,12 +126,12 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
     expect((await service.getReverse(reverse!))?.id).toBe(shared!.id);
   });
 
-  it('preserves all 73 D-029 bidirectional Berakhot <-> live7 Mesoret HaShas pairs', () => {
+  it('preserves all 81 bidirectional Berakhot <-> live Seder Moed Mesoret HaShas pairs (73 from D-029 + 8 from D-035)', () => {
     const berakhotCross = [...allEntriesById.values()]
       .filter(({ file, entry }) => !file.startsWith('parallels/live-') && entry.provenance === 'mesorat-hashas' && entry.targetRef.corpus === 'bavli-other')
       .map(({ entry }) => entry);
     const bidirectional = berakhotCross.filter((e) => e.reverseId !== null);
-    expect(bidirectional).toHaveLength(73);
+    expect(bidirectional).toHaveLength(81);
     for (const fwd of bidirectional) {
       const rev = allEntriesById.get(fwd.reverseId!);
       expect(rev, fwd.id).toBeDefined();

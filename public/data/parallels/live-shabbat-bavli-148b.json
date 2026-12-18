@@ -65,6 +65,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-shabbat-148b.17--jerusalem-talmud-beitzah-5.2.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "148b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Shabbat 148b:17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "5:2",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Jerusalem Talmud Beitzah 5:2:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.5.2.13",
+    "reverseId": "p-jerusalem-talmud-beitzah-5.2.13--shabbat-148b.17",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-148b.18--beitzah-36b.11_12",
     "sourceRef": {
       "corpus": "bavli",
@@ -75,13 +106,12 @@
       "canonicalRef": "Shabbat 148b:18"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 36b",
+      "sectionId": "36b",
       "startSegment": 11,
       "endSegment": 12,
-      "canonicalRef": "Beitzah 36b:11-12",
-      "heRef": "ביצה ל״ו ב:י״א-י״ב"
+      "canonicalRef": "Beitzah 36b:11-12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -93,8 +123,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.36b.11-12",
-    "reverseId": null,
-    "snippetId": "Beitzah 36b:11-12",
+    "reverseId": "p-beitzah-36b.11_12--shabbat-148b.18",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

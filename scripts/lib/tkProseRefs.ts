@@ -56,7 +56,20 @@ export function extractProseYerushalmiRefs(
   const chCounts = meta.yerushalmiHalakhotPerChapter;
   const maxCh = chCounts.length;
   const selfHe = meta.heBook;
-  const otherNames = OTHER_TRACTATE_NAMES.filter((n) => n !== selfHe);
+  const selfAliases =
+    tractate === 'yoma'
+      ? [selfHe, 'כיפורים', 'כפורים']
+      : tractate === 'taanit'
+        ? [selfHe, 'תעניות']
+        : tractate === 'beitzah'
+          ? [selfHe, 'יום טוב', 'יו"ט', 'יו״ט']
+          : tractate === 'rosh-hashanah'
+            ? [selfHe, 'ר"ה', 'ר״ה']
+            : tractate === 'moed-katan'
+              ? [selfHe, 'מו"ק', 'מו״ק']
+              : [selfHe];
+  const selfSet = new Set(selfAliases);
+  const otherNames = OTHER_TRACTATE_NAMES.filter((n) => !selfSet.has(n));
 
   const text = stripNikud(plainText(rawHe));
   const out: ProseYerushalmiHit[] = [];
@@ -87,14 +100,8 @@ export function extractProseYerushalmiRefs(
       continue;
     }
 
-    // Strip optional self-tractate name (incl. Yoma's "כיפורים"/"כפורים" and Ta'anit's "תעניות" aliases) or "כאן" / "שלנו"
-    const selfAliases =
-      tractate === 'yoma'
-        ? [selfHe, 'כיפורים', 'כפורים']
-        : tractate === 'taanit'
-          ? [selfHe, 'תעניות']
-          : [selfHe];
-    const selfPattern = selfAliases.map((a) => `ב?${a}`).join('|');
+    // Strip optional self-tractate name or "כאן" / "שלנו"
+    const selfPattern = selfAliases.map((a) => `ב?${a.replace(/"/g, '["״]')}`).join('|');
     const cleaned = win
       .replace(new RegExp(`^\\s*(?:מסכת\\s+)?(?:${selfPattern}|כאן|שלנו|דידן|הכא)\\s*`), ' ')
       .trim();

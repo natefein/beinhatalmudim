@@ -33,6 +33,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-pesachim-18b.1_17--jerusalem-talmud-chagigah-3.2.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "18b",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Pesachim 18b:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "3:2",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Chagigah 3:2:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.3.2.8",
+    "reverseId": "p-jerusalem-talmud-chagigah-3.2.8--pesachim-18b.1_17",
+    "snippetId": null
+  },
+  {
     "id": "p-pesachim-18b.14_15--tosefta-chagigah-3.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -75,13 +106,12 @@
       "canonicalRef": "Pesachim 18b:14-16"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Chagigah",
-      "sectionId": "Chagigah 24a",
+      "sectionId": "24a",
       "startSegment": 5,
       "endSegment": 5,
-      "canonicalRef": "Chagigah 24a:5",
-      "heRef": "חגיגה כ״ד א:ה׳"
+      "canonicalRef": "Chagigah 24a:5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -93,8 +123,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Chagigah.24a.5",
-    "reverseId": null,
-    "snippetId": "Chagigah 24a:5",
+    "reverseId": "p-chagigah-24a.5--pesachim-18b.14_16",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

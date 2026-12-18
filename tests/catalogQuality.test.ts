@@ -1,5 +1,5 @@
 // Automated regression invariants for D-034 (Cross-Catalog Data Quality & Segment-Alignment Remediation).
-// Runs strictly offline against the in-memory build across all 8 catalog tractates.
+// Runs strictly offline against the in-memory build across all 13 catalog tractates.
 
 import { describe, expect, it } from 'vitest';
 
@@ -37,7 +37,7 @@ describe('Cross-catalog data quality & segment alignment (D-034)', () => {
     entryByFileAndId.set(path, new Map(list.map((e) => [e.id, e])));
   }
 
-  it('maintains 100% bidirectional reverseId symmetry across all 8 tractates (including Eruvin 51b <-> JT 4:8:3)', () => {
+  it('maintains 100% bidirectional reverseId symmetry across all 13 tractates (including Eruvin 51b <-> JT 4:8:3)', () => {
     const missingReverse: string[] = [];
     const brokenReverse: string[] = [];
 
@@ -106,7 +106,7 @@ describe('Cross-catalog data quality & segment alignment (D-034)', () => {
     expect(jt48?.reverseId).toBe(eruvin51b?.id);
   });
 
-  it('has 0 exact or ±1 adjacent Standard-vs-Lieberman Tosefta collisions across all 8 tractates', () => {
+  it('has 0 exact or ±1 adjacent Standard-vs-Lieberman Tosefta collisions across all 13 tractates', () => {
     const exactCollisions: string[] = [];
     const adjacentCollisions: string[] = [];
 

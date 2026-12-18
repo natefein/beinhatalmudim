@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-eruvin-13b.1_17--jerusalem-talmud-beitzah-5.2.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "13b",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Eruvin 13b:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "5:2",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Beitzah 5:2:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.5.2.9",
+    "reverseId": "p-jerusalem-talmud-beitzah-5.2.9--eruvin-13b.1_17",
+    "snippetId": null
+  },
+  {
     "id": "p-eruvin-13b.1_17--jerusalem-talmud-sukkah-2.8.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -107,13 +138,12 @@
       "canonicalRef": "Eruvin 13b:10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Chagigah",
-      "sectionId": "Chagigah 3b",
+      "sectionId": "3b",
       "startSegment": 3,
       "endSegment": 4,
-      "canonicalRef": "Chagigah 3b:3-4",
-      "heRef": "חגיגה ג׳ ב:ג׳-ד׳"
+      "canonicalRef": "Chagigah 3b:3-4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -125,8 +155,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Chagigah.3b.3-4",
-    "reverseId": null,
-    "snippetId": "Chagigah 3b:3-4",
+    "reverseId": "p-chagigah-3b.3_4--eruvin-13b.10",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

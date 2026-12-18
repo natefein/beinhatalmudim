@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-pesachim-56b.1_10--jerusalem-talmud-beitzah-3.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "56b",
+      "startSegment": 1,
+      "endSegment": 10,
+      "canonicalRef": "Pesachim 56b:1-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "3:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 3:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.3.3.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-3.3.2--pesachim-56b.1_10",
+    "snippetId": null
+  },
+  {
     "id": "p-pesachim-56b.1_10--jerusalem-talmud-pesachim-4.9.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -141,13 +172,12 @@
       "canonicalRef": "Pesachim 56b:4-5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 6b",
+      "sectionId": "6b",
       "startSegment": 1,
       "endSegment": 2,
-      "canonicalRef": "Beitzah 6b:1-2",
-      "heRef": "ביצה ו׳ ב:א׳-ב׳"
+      "canonicalRef": "Beitzah 6b:1-2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -159,8 +189,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.6b.1-2",
-    "reverseId": null,
-    "snippetId": "Beitzah 6b:1-2",
+    "reverseId": "p-beitzah-6b.1_2--pesachim-56b.4_5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

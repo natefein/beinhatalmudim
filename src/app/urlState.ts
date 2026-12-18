@@ -8,7 +8,7 @@
 import { useCallback, useEffect, useState } from 'react';
 
 import { CATEGORY_ORDER, type ParallelCategory, type Talmud } from '../core/types';
-import { ACTIVE_TRACTATE, type TractateId, isTractateId } from './tractates';
+import { ACTIVE_TRACTATE, type TractateId, defaultSectionForTractate, hasTalmud, isTractateId } from './tractates';
 
 export type LineRange = [number, number];
 
@@ -72,12 +72,26 @@ export function parseLocation(pathname: string, search: string): ReaderLocation 
   let tractate: TractateId;
   let rawSection: string;
 
-  const canonical = pathname.match(/^\/(bavli|yerushalmi)\/([a-z]+)\/([^/]+)\/?$/);
+  const canonical = pathname.match(/^\/(bavli|yerushalmi)\/([a-z-]+)\/([^/]+)\/?$/);
   if (canonical) {
     if (!isTractateId(canonical[2]!)) return null;
     talmud = canonical[1] as Talmud;
     tractate = canonical[2];
     rawSection = canonical[3]!;
+    // Single-Talmud tractate normalization (e.g. /bavli/shekalim/2a -> /yerushalmi/shekalim/1:1, D-035)
+    if (!hasTalmud(tractate, talmud)) {
+      const def = defaultSectionForTractate(tractate);
+      return {
+        talmud: def.talmud,
+        tractate,
+        sectionId: def.sectionId,
+        span: null,
+        parallel: null,
+        cat: null,
+        highlight: null,
+        compare: null,
+      };
+    }
   } else {
     const legacy = pathname.match(/^\/(bavli|yerushalmi)\/([^/]+)\/?$/);
     if (!legacy) return null;
@@ -139,7 +153,8 @@ export function useReaderLocation() {
       }
       const parsed = parseLocation(path, window.location.search);
       if (parsed) {
-        if (isLegacyBerakhotPath(path)) {
+        const canonicalPath = `/${parsed.talmud}/${parsed.tractate}/${parsed.sectionId}`;
+        if (isLegacyBerakhotPath(path) || path.replace(/\/$/, '') !== canonicalPath) {
           window.history.replaceState(window.history.state, '', formatLocation(parsed));
         }
         return;

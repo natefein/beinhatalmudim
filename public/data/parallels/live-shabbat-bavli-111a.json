@@ -105,13 +105,12 @@
       "canonicalRef": "Shabbat 111a:3-8"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 18b",
+      "sectionId": "18b",
       "startSegment": 4,
       "endSegment": 7,
-      "canonicalRef": "Beitzah 18b:4-7",
-      "heRef": "ביצה י״ח ב:ה׳"
+      "canonicalRef": "Beitzah 18b:4-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -123,8 +122,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.18b.4-7",
-    "reverseId": null,
-    "snippetId": "Beitzah 18b:4-7",
+    "reverseId": "p-beitzah-18b.4_7--shabbat-111a.3_8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-111a.3_8--beitzah-18b.5_7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "111a",
+      "startSegment": 3,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 111a:3-8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "18b",
+      "startSegment": 5,
+      "endSegment": 7,
+      "canonicalRef": "Beitzah 18b:5-7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.18b.5-7",
+    "reverseId": "p-beitzah-18b.5_7--shabbat-111a.3_8",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

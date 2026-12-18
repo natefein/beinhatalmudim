@@ -6,7 +6,7 @@
 //   - other tractate         -> a companion snippet (target lines + 1 line of context each side, same amud),
 //                               William Davidson Hebrew + English from raw/mh-cache/ (CC-BY-NC, D-010)
 
-import { isCuratedTractate, tractateIdForBookTitle } from '../../src/app/tractates';
+import { hasTalmud, isCuratedTractate, tractateIdForBookTitle } from '../../src/app/tractates';
 import type { ExternalSnippet, ParallelEntry, RefRange } from '../../src/core/types';
 import { type MesoratRawLink, clusterBavliLinks, isOption1, type Cluster } from '../lib/mesoratClusters';
 import { parallelId, parseTalmudRef, sefariaUrl, splitIntoPieces } from '../refs';
@@ -97,7 +97,7 @@ export class MesoratHashasStrategy implements BuildStrategy {
       // Bidirectional Mesoret HaShas for the 7 live non-Berakhot catalog tractates (D-029).
       // The remaining 83 cross-tractate Bavli links stay one-way with reverseId: null.
       const targetTractate = tractateIdForBookTitle(target.book);
-      if (targetTractate && !isCuratedTractate(targetTractate)) {
+      if (targetTractate && !isCuratedTractate(targetTractate) && hasTalmud(targetTractate, 'bavli')) {
         const targetAmud = target.sectionId.split(' ').at(-1)!;
         const revSource: RefRange = {
           corpus: 'bavli',

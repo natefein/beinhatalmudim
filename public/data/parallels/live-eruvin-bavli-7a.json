@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-eruvin-7a.1_17--jerusalem-talmud-rosh-hashanah-1.2.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "7a",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Eruvin 7a:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Rosh Hashanah",
+      "sectionId": "1:2",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Rosh Hashanah 1:2:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.1.2.6",
+    "reverseId": "p-jerusalem-talmud-rosh-hashanah-1.2.6--eruvin-7a.1_17",
+    "snippetId": null
+  },
+  {
     "id": "p-eruvin-7a.4_5--bava-kamma-30b.19",
     "sourceRef": {
       "corpus": "bavli",
@@ -73,9 +104,9 @@
       "canonicalRef": "Eruvin 7a:10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Rosh Hashanah",
-      "sectionId": "Rosh Hashanah 14a",
+      "sectionId": "14a",
       "startSegment": 11,
       "endSegment": 11,
       "canonicalRef": "Rosh Hashanah 14a:11"
@@ -90,8 +121,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.14a.11",
-    "reverseId": null,
-    "snippetId": "Rosh Hashanah 14a:11",
+    "reverseId": "p-rosh-hashanah-14a.11--eruvin-7a.10",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

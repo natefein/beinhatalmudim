@@ -5,7 +5,21 @@
 import { hebrewNumeral } from '../core/hebrewNumerals';
 import type { SectionSummary, Talmud } from '../core/types';
 
-export const TRACTATES = ['berakhot', 'shabbat', 'eruvin', 'pesachim', 'yoma', 'sukkah', 'megillah', 'taanit'] as const;
+export const TRACTATES = [
+  'berakhot',
+  'shabbat',
+  'eruvin',
+  'pesachim',
+  'shekalim',
+  'yoma',
+  'sukkah',
+  'beitzah',
+  'rosh-hashanah',
+  'taanit',
+  'megillah',
+  'moed-katan',
+  'chagigah',
+] as const;
 export type TractateId = (typeof TRACTATES)[number];
 
 /** Default tractate (and the first curated tractate with precomputed parallels). */
@@ -30,9 +44,9 @@ export interface TractateMeta {
   mishnahBook: string;
   /** Hebrew tractate name (e.g. "ברכות"). */
   heBook: string;
-  /** Last Bavli amud (all 8 tractates start at 2a). */
-  bavliLastAmud: string;
-  /** Halakha count per chapter, verified against Sefaria /api/shape/Jerusalem_Talmud_<Book>. */
+  /** Last Bavli amud (starting at 2a), or null for Yerushalmi-only tractates (e.g. Shekalim, D-035). */
+  bavliLastAmud: string | null;
+  /** Halakha count per chapter, verified against Sefaria /api/shape/Jerusalem_Talmud_<Book> ([] for Bavli-only tractates). */
   yerushalmiHalakhotPerChapter: readonly number[];
 }
 
@@ -69,6 +83,14 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     bavliLastAmud: '121b',
     yerushalmiHalakhotPerChapter: [8, 7, 8, 9, 10, 6, 13, 8, 10, 7],
   },
+  shekalim: {
+    bavliBook: 'Shekalim',
+    yerushalmiBook: 'Jerusalem Talmud Shekalim',
+    mishnahBook: 'Mishnah Shekalim',
+    heBook: 'שקלים',
+    bavliLastAmud: null,
+    yerushalmiHalakhotPerChapter: [4, 5, 3, 5, 4, 4, 3, 4],
+  },
   yoma: {
     bavliBook: 'Yoma',
     yerushalmiBook: 'Jerusalem Talmud Yoma',
@@ -85,13 +107,21 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     bavliLastAmud: '56b',
     yerushalmiHalakhotPerChapter: [12, 10, 12, 7, 8],
   },
-  megillah: {
-    bavliBook: 'Megillah',
-    yerushalmiBook: 'Jerusalem Talmud Megillah',
-    mishnahBook: 'Mishnah Megillah',
-    heBook: 'מגילה',
-    bavliLastAmud: '32a',
-    yerushalmiHalakhotPerChapter: [12, 7, 7, 12],
+  beitzah: {
+    bavliBook: 'Beitzah',
+    yerushalmiBook: 'Jerusalem Talmud Beitzah',
+    mishnahBook: 'Mishnah Beitzah',
+    heBook: 'ביצה',
+    bavliLastAmud: '40b',
+    yerushalmiHalakhotPerChapter: [12, 10, 9, 7, 8],
+  },
+  'rosh-hashanah': {
+    bavliBook: 'Rosh Hashanah',
+    yerushalmiBook: 'Jerusalem Talmud Rosh Hashanah',
+    mishnahBook: 'Mishnah Rosh Hashanah',
+    heBook: 'ראש השנה',
+    bavliLastAmud: '35a',
+    yerushalmiHalakhotPerChapter: [8, 8, 10, 10],
   },
   taanit: {
     bavliBook: 'Taanit',
@@ -101,7 +131,56 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     bavliLastAmud: '31a',
     yerushalmiHalakhotPerChapter: [8, 14, 11, 7],
   },
+  megillah: {
+    bavliBook: 'Megillah',
+    yerushalmiBook: 'Jerusalem Talmud Megillah',
+    mishnahBook: 'Mishnah Megillah',
+    heBook: 'מגילה',
+    bavliLastAmud: '32a',
+    yerushalmiHalakhotPerChapter: [12, 7, 7, 12],
+  },
+  'moed-katan': {
+    bavliBook: 'Moed Katan',
+    yerushalmiBook: 'Jerusalem Talmud Moed Katan',
+    mishnahBook: 'Mishnah Moed Katan',
+    heBook: 'מועד קטן',
+    bavliLastAmud: '29a',
+    yerushalmiHalakhotPerChapter: [10, 5, 9],
+  },
+  chagigah: {
+    bavliBook: 'Chagigah',
+    yerushalmiBook: 'Jerusalem Talmud Chagigah',
+    mishnahBook: 'Mishnah Chagigah',
+    heBook: 'חגיגה',
+    bavliLastAmud: '27a',
+    yerushalmiHalakhotPerChapter: [8, 7, 8],
+  },
 };
+
+/** Whether a catalog tractate has Gemara in the given Talmud (handles Yerushalmi-only Shekalim and future Bavli-only Kodashim, D-035). */
+export function hasTalmud(tractate: TractateId, talmud: Talmud): boolean {
+  const meta = TRACTATE_META[tractate];
+  return talmud === 'bavli' ? meta.bavliLastAmud !== null : meta.yerushalmiHalakhotPerChapter.length > 0;
+}
+
+/** Default Talmud to open for a tractate (Bavli when present, otherwise Yerushalmi). */
+export function defaultTalmudForTractate(tractate: TractateId): Talmud {
+  return hasTalmud(tractate, 'bavli') ? 'bavli' : 'yerushalmi';
+}
+
+/** Resolves a valid (talmud, first sectionId) pair for a tractate, falling back to its available Talmud when needed. */
+export function defaultSectionForTractate(
+  tractate: TractateId,
+  preferredTalmud?: Talmud,
+): { talmud: Talmud; sectionId: string } {
+  const talmud = preferredTalmud && hasTalmud(tractate, preferredTalmud) ? preferredTalmud : defaultTalmudForTractate(tractate);
+  return { talmud, sectionId: firstSectionId(talmud, tractate) };
+}
+
+/** Catalog tractates available in the given Talmud. */
+export function tractatesForTalmud(talmud: Talmud): TractateId[] {
+  return TRACTATES.filter((id) => hasTalmud(id, talmud));
+}
 
 const sectionIdCache = new Map<string, string[]>();
 
@@ -113,6 +192,10 @@ export function getTractateSectionIds(talmud: Talmud, tractate: TractateId): str
   const meta = TRACTATE_META[tractate];
   const ids: string[] = [];
   if (talmud === 'bavli') {
+    if (!meta.bavliLastAmud) {
+      sectionIdCache.set(key, ids);
+      return ids;
+    }
     const m = meta.bavliLastAmud.match(/^(\d+)([ab])$/);
     const lastDaf = m ? Number(m[1]) : 2;
     const lastSide = m?.[2] ?? 'a';
@@ -159,13 +242,15 @@ export function firstSectionId(talmud: Talmud, _tractate: TractateId = ACTIVE_TR
 }
 
 const BOOK_TITLE_TO_TRACTATE = new Map<string, TractateId>(
-  TRACTATES.flatMap((id) => [
-    [TRACTATE_META[id].bavliBook, id] as const,
-    [TRACTATE_META[id].yerushalmiBook, id] as const,
-  ]),
+  TRACTATES.flatMap((id) => {
+    const pairs: (readonly [string, TractateId])[] = [];
+    if (hasTalmud(id, 'bavli')) pairs.push([TRACTATE_META[id].bavliBook, id]);
+    if (hasTalmud(id, 'yerushalmi')) pairs.push([TRACTATE_META[id].yerushalmiBook, id]);
+    return pairs;
+  }),
 );
 
-/** Maps a Sefaria book title (e.g. "Shabbat", "Taanit", "Berakhot") to its catalog TractateId, or null if outside the 8-tractate picker. */
+/** Maps a Sefaria book title (e.g. "Shabbat", "Jerusalem Talmud Shekalim") to its catalog TractateId, or null if outside the catalog. */
 export function tractateIdForBookTitle(book: string): TractateId | null {
   return BOOK_TITLE_TO_TRACTATE.get(book.trim()) ?? null;
 }

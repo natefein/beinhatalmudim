@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-shabbat-138a.1_16--jerusalem-talmud-beitzah-1.10.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "138a",
+      "startSegment": 1,
+      "endSegment": 16,
+      "canonicalRef": "Shabbat 138a:1-16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "1:10",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Beitzah 1:10:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.10.5",
+    "reverseId": "p-jerusalem-talmud-beitzah-1.10.5--shabbat-138a.1_16",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-138a.1_16--jerusalem-talmud-shabbat-20.1.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -166,13 +197,12 @@
       "canonicalRef": "Shabbat 138a:8-9"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Moed Katan",
-      "sectionId": "Moed Katan 2b",
+      "sectionId": "2b",
       "startSegment": 3,
       "endSegment": 4,
-      "canonicalRef": "Moed Katan 2b:3-4",
-      "heRef": "מועד קטן ב׳ ב:ג׳-ד׳"
+      "canonicalRef": "Moed Katan 2b:3-4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -184,8 +214,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Moed_Katan.2b.3-4",
-    "reverseId": null,
-    "snippetId": "Moed Katan 2b:3-4",
+    "reverseId": "p-moed-katan-2b.3_4--shabbat-138a.8_9",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

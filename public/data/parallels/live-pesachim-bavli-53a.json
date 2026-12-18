@@ -329,13 +329,12 @@
       "canonicalRef": "Pesachim 53a:14"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 23a",
+      "sectionId": "23a",
       "startSegment": 6,
       "endSegment": 7,
-      "canonicalRef": "Beitzah 23a:6-7",
-      "heRef": "ביצה כ״ג א:ו׳-ז׳"
+      "canonicalRef": "Beitzah 23a:6-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -347,9 +346,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.23a.6-7",
-    "reverseId": null,
-    "snippetId": "Beitzah 23a:6-7",
+    "reverseId": "p-beitzah-23a.6_7--pesachim-53a.14",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-53a.14--jerusalem-talmud-moed-katan-3.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "53a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Pesachim 53a:14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Moed Katan",
+      "sectionId": "3:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Moed Katan 3:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.3.1.9",
+    "reverseId": "p-jerusalem-talmud-moed-katan-3.1.9--pesachim-53a.14",
+    "snippetId": null
   },
   {
     "id": "p-pesachim-53a.14--jerusalem-talmud-pesachim-7.1.8",

@@ -64,6 +64,68 @@
     "snippetId": "Tosefta Shabbat 15:8"
   },
   {
+    "id": "p-shabbat-142b.1_20--jerusalem-talmud-beitzah-1.10.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "142b",
+      "startSegment": 1,
+      "endSegment": 20,
+      "canonicalRef": "Shabbat 142b:1-20"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "1:10",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Beitzah 1:10:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.10.3",
+    "reverseId": "p-jerusalem-talmud-beitzah-1.10.3--shabbat-142b.1_20",
+    "snippetId": null
+  },
+  {
+    "id": "p-shabbat-142b.1_20--jerusalem-talmud-beitzah-1.6.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "142b",
+      "startSegment": 1,
+      "endSegment": 20,
+      "canonicalRef": "Shabbat 142b:1-20"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "1:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Beitzah 1:6:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.6.3",
+    "reverseId": "p-jerusalem-talmud-beitzah-1.6.3--shabbat-142b.1_20",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-142b.1_20--jerusalem-talmud-shabbat-16.2.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -199,13 +261,12 @@
       "canonicalRef": "Shabbat 142b:19"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 33a",
+      "sectionId": "33a",
       "startSegment": 7,
       "endSegment": 7,
-      "canonicalRef": "Beitzah 33a:7",
-      "heRef": "ביצה ל״ג א:ז׳"
+      "canonicalRef": "Beitzah 33a:7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -217,8 +278,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.33a.7",
-    "reverseId": null,
-    "snippetId": "Beitzah 33a:7",
+    "reverseId": "p-beitzah-33a.7--shabbat-142b.19",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

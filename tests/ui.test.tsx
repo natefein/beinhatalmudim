@@ -325,21 +325,33 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(sourcesSec.textContent).toContain('Direct Talmud Parallels');
     expect(sourcesSec.textContent).toContain('Bavli ↔ Yerushalmi and Bavli ↔ Bavli');
     expect(sourcesSec.textContent).toContain('Tosefta Kifshutah');
-    expect(sourcesSec.textContent).toContain('Live across all 8 catalog tractates');
-    expect(sourcesSec.textContent).toContain('8/8');
+    expect(sourcesSec.textContent).toContain('Live across all 13 catalog tractates');
+    expect(sourcesSec.textContent).toContain('13/13');
+    expect(sourcesSec.textContent).toContain('across all 12 Bavli catalog tractates');
     expect(sourcesSec.textContent).toContain('Yefeh Einayim');
     expect(sourcesSec.textContent).toContain('Additional Classical Indices');
 
     const matrixSec = screen.getByRole('region', { name: 'Live Tractate Coverage' });
     expect(within(matrixSec).getByRole('link', { name: /Berakhot/ }).getAttribute('href')).toBe('/bavli/berakhot/2a');
     expect(within(matrixSec).getByRole('link', { name: /Sukkah/ }).getAttribute('href')).toBe('/bavli/sukkah/2a');
+    const shekalimLink = within(matrixSec).getByRole('link', { name: /Shekalim/ });
+    expect(shekalimLink.getAttribute('href')).toBe('/yerushalmi/shekalim/1:1');
+    // Shekalim's Mesoret HaShas cell renders '—' while TK shows its active checkmark + count
+    const shekalimCells = [...shekalimLink.closest('tr')!.querySelectorAll('td')];
+    expect(shekalimCells[2]!.textContent).toBe('—');
+    expect(shekalimCells[3]!.textContent).toContain('✓');
+    expect(within(matrixSec).getByRole('link', { name: /Rosh Hashanah/ }).getAttribute('href')).toBe('/bavli/rosh-hashanah/2a');
 
     const shasSec = screen.getByRole('region', { name: 'Full Shas Checklist' });
     expect(shasSec.textContent).toContain('Seder Zeraim');
+    expect(shasSec.textContent).toContain('Seder Moed');
+    expect(shasSec.textContent).toContain('12 / 12');
     expect(shasSec.textContent).toContain('Seder Tohorot');
     // Live tractates are clickable links; upcoming tractates are plain text (not links)
     expect(within(shasSec).getByRole('link', { name: /Berakhot/ }).getAttribute('href')).toBe('/bavli/berakhot/2a');
     expect(within(shasSec).getByRole('link', { name: /Pesachim/ }).getAttribute('href')).toBe('/bavli/pesachim/2a');
+    expect(within(shasSec).getByRole('link', { name: /Shekalim/ }).getAttribute('href')).toBe('/yerushalmi/shekalim/1:1');
+    expect(within(shasSec).getByRole('link', { name: /Moed Katan/ }).getAttribute('href')).toBe('/bavli/moed-katan/2a');
     expect(within(shasSec).queryByRole('link', { name: /Sanhedrin/ })).toBeNull();
     expect(shasSec.textContent).toContain('Sanhedrin');
     expect(shasSec.textContent).toContain('Niddah');
@@ -375,7 +387,9 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(main.getAttribute('dir')).toBe('rtl');
     expect(main.textContent).toContain('מאגרי מקבילות ומקורות קלאסיים');
     expect(main.textContent).toContain('מקבילות תלמוד ישירות');
-    expect(main.textContent).toContain('פעיל בכל 8 מסכתות הקטלוג');
+    expect(main.textContent).toContain('פעיל בכל 13 מסכתות הקטלוג');
+    expect(main.textContent).toContain('בכל 12 מסכתות הבבלי שבקטלוג');
+    expect(main.textContent).toContain('12 / 12');
     expect(main.textContent).toContain('רשימת מסכתות הש״ס המלאה');
     expect(main.textContent).toContain('סדר זרעים');
     expect(main.textContent).toContain('יכולות הקורא');
@@ -855,13 +869,41 @@ describe('About dialog contact link', () => {
 
 // ---------------------------------------------------------------- tractate + daf/halakha pickers (D-024, D-028)
 describe('Tractate and daf / halakha pickers', () => {
-  const ALL_EN = ['Berakhot', 'Shabbat', 'Eruvin', 'Pesachim', 'Yoma', 'Sukkah', 'Megillah', "Ta'anit"];
-  const ALL_HE = ['ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'מגילה', 'תענית'];
+  const ALL_EN = [
+    'Berakhot',
+    'Shabbat',
+    'Eruvin',
+    'Pesachim',
+    'Shekalim',
+    'Yoma',
+    'Sukkah',
+    'Beitzah',
+    'Rosh Hashanah',
+    "Ta'anit",
+    'Megillah',
+    'Moed Katan',
+    'Chagigah',
+  ];
+  const ALL_HE = [
+    'ברכות',
+    'שבת',
+    'עירובין',
+    'פסחים',
+    'שקלים',
+    'יומא',
+    'סוכה',
+    'ביצה',
+    'ראש השנה',
+    'תענית',
+    'מגילה',
+    'מועד קטן',
+    'חגיגה',
+  ];
   const bar = () => within(document.querySelector('header')!);
   const select = (name: string) => bar().getByRole('combobox', { name }) as HTMLSelectElement;
   const optionTexts = (s: HTMLSelectElement) => [...s.options].map((o) => o.textContent);
 
-  it('English: all 8 tractates are enabled with Berakhot active by default', async () => {
+  it('English: all 13 tractates are enabled with Berakhot active by default', async () => {
     renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     const t = select('Tractate');
@@ -871,7 +913,7 @@ describe('Tractate and daf / halakha pickers', () => {
     [...t.options].forEach((o) => expect(o.disabled).toBe(false));
   });
 
-  it('Hebrew: all 8 tractates are enabled in Hebrew with ברכות active', async () => {
+  it('Hebrew: all 13 tractates are enabled in Hebrew with ברכות active', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
     renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
@@ -1477,5 +1519,147 @@ describe('Live catalog baseline parallels in the reader (D-030)', () => {
       expect(a!.textContent).not.toMatch(/[A-Za-z]/);
       expect(a!.getAttribute('href')).toBe('https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.10.1');
     });
+  });
+});
+
+// ---------------------------------------------------------------- D-035: Seder Moed 12/12 + single-Talmud Shekalim + hyphenated routes
+describe('Seder Moed 12/12: single-Talmud Shekalim & hyphenated tractate routes (D-035)', () => {
+  const mockLiveFetch = () =>
+    vi.fn(async (input: RequestInfo | URL) => {
+      const url = String(input);
+      if (url.includes('Jerusalem%20Talmud%20Shekalim%201%3A1')) {
+        return new Response(
+          JSON.stringify({
+            ref: 'Jerusalem Talmud Shekalim 1:1',
+            heRef: 'ירושלמי שקלים א׳:א׳',
+            versions: [
+              {
+                language: 'he',
+                versionTitle: 'The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015',
+                license: 'CC-BY',
+                text: ['משנה: באחד באדר משמיעין על השקלים ועל הכלאים', 'הלכה: באחד באדר משמיעין על השקלים'],
+              },
+              {
+                language: 'en',
+                versionTitle: 'The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015',
+                license: 'CC-BY',
+                text: ['MISHNAH: On the first of Adar one announces about the shekels.', 'HALAKHAH: On the first of Adar...'],
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      if (url.includes('Rosh%20Hashanah%202a') || url.includes('Moed%20Katan%202a') || url.includes('Jerusalem%20Talmud%20Rosh%20Hashanah%201%3A1')) {
+        const isJt = url.includes('Jerusalem%20Talmud');
+        const isMk = url.includes('Moed%20Katan');
+        return new Response(
+          JSON.stringify({
+            ref: isJt ? 'Jerusalem Talmud Rosh Hashanah 1:1' : isMk ? 'Moed Katan 2a' : 'Rosh Hashanah 2a',
+            versions: [
+              {
+                language: 'he',
+                versionTitle: isJt
+                  ? 'The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015'
+                  : 'William Davidson Edition - Vocalized Aramaic',
+                license: isJt ? 'CC-BY' : 'CC-BY-NC',
+                text: ['מתני׳ ארבעה ראשי שנים הם', 'גמ׳ לשטרות מאי היא'],
+              },
+              {
+                language: 'en',
+                versionTitle: isJt
+                  ? 'The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015'
+                  : 'William Davidson Edition - English',
+                license: isJt ? 'CC-BY' : 'CC-BY-NC',
+                text: ['MISHNA: There are four New Years.', 'GEMARA: Regarding documents, what is it?'],
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      return new Response('Not found', { status: 404 });
+    });
+
+  it('normalizes /bavli/shekalim/2a -> /yerushalmi/shekalim/1:1 and disables the Bavli toggle in TopBar', async () => {
+    const fetchFn = mockLiveFetch();
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+
+    window.history.replaceState(null, '', '/bavli/shekalim/2a');
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+
+    await screen.findByRole('heading', { name: 'Yerushalmi Shekalim 1:1' });
+    await waitFor(() => expect(path()).toBe('/yerushalmi/shekalim/1:1'));
+
+    const header = document.querySelector('header')!;
+    const bavliBtn = within(header).getByRole('button', { name: 'Bavli' }) as HTMLButtonElement;
+    const jtBtn = within(header).getByRole('button', { name: 'Yerushalmi' }) as HTMLButtonElement;
+    expect(bavliBtn.disabled).toBe(true);
+    expect(bavliBtn.title).toBe('No Bavli Gemara for Shekalim');
+    expect(jtBtn.disabled).toBe(false);
+    expect(jtBtn.getAttribute('aria-pressed')).toBe('true');
+  });
+
+  it('auto-switches HomeScreen to Yerushalmi when Shekalim is chosen, and back to Berakhot when Bavli is clicked', async () => {
+    const fetchFn = mockLiveFetch();
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+
+    window.history.replaceState(null, '', '/');
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+
+    const tractateSel = screen.getByLabelText('Tractate') as HTMLSelectElement;
+    fireEvent.change(tractateSel, { target: { value: 'shekalim' } });
+
+    expect(screen.getByRole('button', { name: 'Yerushalmi' }).getAttribute('aria-pressed')).toBe('true');
+    expect((screen.getByLabelText('Chapter & Halakhah') as HTMLSelectElement).value).toBe('1:1');
+
+    // Clicking Bavli while Shekalim is active falls back smoothly to Berakhot 2a
+    fireEvent.click(screen.getByRole('button', { name: 'Bavli' }));
+    expect(tractateSel.value).toBe('berakhot');
+    expect((screen.getByLabelText('Daf') as HTMLSelectElement).value).toBe('2a');
+
+    // Selecting Shekalim again and submitting opens /yerushalmi/shekalim/1:1
+    fireEvent.change(tractateSel, { target: { value: 'shekalim' } });
+    fireEvent.click(screen.getByRole('button', { name: /Open/ }));
+    await screen.findByRole('heading', { name: 'Yerushalmi Shekalim 1:1' });
+    expect(path()).toBe('/yerushalmi/shekalim/1:1');
+  });
+
+  it('routes and renders hyphenated multi-word tractates (/bavli/rosh-hashanah/2a, /bavli/moed-katan/2a, /yerushalmi/rosh-hashanah/1:1)', async () => {
+    const fetchFn = mockLiveFetch();
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+
+    for (const [route, heading] of [
+      ['/bavli/rosh-hashanah/2a', 'Rosh Hashanah 2a'],
+      ['/bavli/moed-katan/2a', 'Moed Katan 2a'],
+      ['/yerushalmi/rosh-hashanah/1:1', 'Yerushalmi Rosh Hashanah 1:1'],
+    ] as const) {
+      cleanup();
+      window.history.replaceState(null, '', route);
+      render(
+        <DataProvider repo={repo}>
+          <App />
+        </DataProvider>,
+      );
+      await screen.findByRole('heading', { name: heading });
+      expect(path()).toBe(route);
+    }
   });
 });

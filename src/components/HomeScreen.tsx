@@ -5,7 +5,15 @@
 import { type MouseEvent, useState } from 'react';
 
 import { type UiLang, sectionPickerLabel, useI18n } from '../app/i18n';
-import { ACTIVE_TRACTATE, TRACTATES, type TractateId, firstSectionId, getTractateSectionIds } from '../app/tractates';
+import {
+  ACTIVE_TRACTATE,
+  TRACTATES,
+  type TractateId,
+  defaultSectionForTractate,
+  firstSectionId,
+  getTractateSectionIds,
+  hasTalmud,
+} from '../app/tractates';
 import type { Talmud } from '../core/types';
 
 interface HomeScreenProps {
@@ -54,12 +62,16 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onOpenUpdates, onSetUiL
   const handleTalmudChange = (next: Talmud) => {
     if (next === talmud) return;
     setTalmud(next);
-    setSectionId(firstSectionId(next, tractate));
+    const nextTractate = hasTalmud(tractate, next) ? tractate : ACTIVE_TRACTATE;
+    setTractate(nextTractate);
+    setSectionId(firstSectionId(next, nextTractate));
   };
 
   const handleTractateChange = (next: TractateId) => {
+    const def = defaultSectionForTractate(next, talmud);
     setTractate(next);
-    setSectionId(firstSectionId(talmud, next));
+    setTalmud(def.talmud);
+    setSectionId(def.sectionId);
   };
 
   return (
@@ -170,11 +182,19 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onOpenUpdates, onSetUiL
                   onChange={(e) => handleTractateChange(e.target.value as TractateId)}
                   className={`${selectBase} font-medium`}
                 >
-                  {TRACTATES.map((id) => (
-                    <option key={id} value={id}>
-                      {t.tractateName[id]}
-                    </option>
-                  ))}
+                  {TRACTATES.map((id) => {
+                    const onlySuffix = !hasTalmud(id, 'bavli')
+                      ? ` (${t.updatesTalmudOnly.yerushalmi})`
+                      : !hasTalmud(id, 'yerushalmi')
+                        ? ` (${t.updatesTalmudOnly.bavli})`
+                        : '';
+                    return (
+                      <option key={id} value={id}>
+                        {t.tractateName[id]}
+                        {onlySuffix}
+                      </option>
+                    );
+                  })}
                 </select>
                 <SelectChevron />
               </div>

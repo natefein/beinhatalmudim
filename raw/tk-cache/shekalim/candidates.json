@@ -1,0 +1,1675 @@
+{
+  "summary": {
+    "tractate": "shekalim",
+    "tkBook": "Tosefta Kifshutah on Shekalim",
+    "toseftaBook": "Tosefta Shekalim (Lieberman)",
+    "totalDhComments": 255,
+    "rawLinks": {
+      "sameTractateBavli": 0,
+      "sameTractateYerushalmi": 22,
+      "proseYerushalmiTotal": 31,
+      "proseYerushalmiNewBeyondLinks": 15,
+      "crossCatalogBavli": 43,
+      "crossCatalogYerushalmi": 10,
+      "crossCatalogBreakdown": {
+        "bavli:beitzah": 1,
+        "bavli:berakhot": 2,
+        "bavli:eruvin": 3,
+        "bavli:megillah": 1,
+        "bavli:moed-katan": 10,
+        "bavli:pesachim": 4,
+        "bavli:rosh-hashanah": 5,
+        "bavli:shabbat": 1,
+        "bavli:sukkah": 1,
+        "bavli:taanit": 1,
+        "bavli:yoma": 14,
+        "yerushalmi:beitzah": 1,
+        "yerushalmi:berakhot": 3,
+        "yerushalmi:chagigah": 1,
+        "yerushalmi:moed-katan": 1,
+        "yerushalmi:rosh-hashanah": 1,
+        "yerushalmi:shabbat": 1,
+        "yerushalmi:sukkah": 1,
+        "yerushalmi:yoma": 1
+      },
+      "nonCatalogTalmud": 125
+    },
+    "baselineContext": {
+      "existingToseftaEntries": 82,
+      "existingBavliJtEntries": 0
+    },
+    "deduplicatedCandidates": {
+      "total": 34,
+      "alreadyInBaseline": 13,
+      "alreadyInBaselineSefaria": 13,
+      "alreadyInBaselineYefehEinayim": 0,
+      "alreadyInBaselineExact": 11,
+      "alreadyInBaselineSameChapter": 2,
+      "netNew": 21,
+      "netNewBavli": 0,
+      "netNewYerushalmi": 21,
+      "netNewProseYerushalmiOnly": 7,
+      "acceptedTosefta": 3,
+      "acceptedBavli": 0,
+      "acceptedYerushalmi": 3,
+      "acceptedSnapped": 1,
+      "acceptedSnappedRescued": 1
+    },
+    "netNewBuckets": {
+      "high": 3,
+      "medium": 4,
+      "low": 14,
+      "withParallelMarkers": 14
+    },
+    "twoHopBavliYerushalmi": {
+      "total": 0,
+      "alreadyInBaseline": 0,
+      "alreadyInBaselineSefaria": 0,
+      "alreadyInBaselineYefehEinayim": 0,
+      "netNew": 0,
+      "netNewHigh": 0,
+      "netNewMedium": 0,
+      "netNewLow": 0,
+      "acceptedPairs": 0
+    },
+    "toseftaLiebermanEnglish": {
+      "totalHalakhot": 57,
+      "englishHalakhot": 57,
+      "coveragePct": 100,
+      "heEditions": [
+        "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001 (CC-BY)"
+      ],
+      "enEditions": [
+        "Sefaria Community Translation (CC0)"
+      ],
+      "availableEnVersions": [
+        "Sefaria Community Translation (CC0)"
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "key": "yerushalmi|7:2|1-1|3:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 7:2:1",
+      "sectionId": "7:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 3:9",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ג׳:ט׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 3:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 3:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.321,
+        "lcsCommon": 19,
+        "phraseWords": 19,
+        "phraseOverlap": 0.463,
+        "rawDiffOverlap": 0.463,
+        "compositeScore": 80,
+        "talmudSnippet": "משנה: מָעוֹת שֶׁנִּמְצְאוּ לִפְנֵי סוֹחֲרֵי בְּהֵמָה לְעוֹלָם…",
+        "toseftaSnippet": "מעות שנמצאו לפני סוחרי בהמה לעולם מעשר,…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|6:1|3-3|2:18",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 6:1:3",
+      "sectionId": "6:1",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 79,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:18",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:י״ח",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 18,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:18:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:18:1",
+        "Tosefta Kifshutah on Shekalim 2:18:5"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ו ה\"א",
+        "בירושלמי פ\"ו ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "וכן בבבלי",
+        "וכן בירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 2:18"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 29,
+        "jaccard": 0.392,
+        "lcsCommon": 35,
+        "phraseWords": 30,
+        "phraseOverlap": 0.435,
+        "rawDiffOverlap": 0.471,
+        "compositeScore": 79,
+        "talmudSnippet": "…וְכֵן הוּא אוֹמֵר. וְלִתְשׁוּבַת הַשָּׁנָה שָׁלַח הַמֶּלֶךְ…",
+        "toseftaSnippet": "…הרי הוא אומ' ולתשובת השנה שלח המלך…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:4|2-2|2:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 4:4:2",
+      "sectionId": "4:4",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 76,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:8:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ד ה\"ד"
+      ],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 2:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.146,
+        "lcsCommon": 14,
+        "phraseWords": 12,
+        "phraseOverlap": 0.387,
+        "rawDiffOverlap": 0.324,
+        "compositeScore": 76,
+        "talmudSnippet": "…עַזַּאי. שָׁאֵין הַהֶקְדֵּשׁ מִתְחַלֵּל עַל הַמְּלָאכָה אֶלֵּא…",
+        "toseftaSnippet": "…זוז, שאין הקדש מתחלל על המלאכה אלא…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:4|1-1|1:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 1:4:1",
+      "sectionId": "1:4",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 67,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 1:8:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 1:8:7"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי ספ\"א,"
+      ],
+      "parallelMarkers": [
+        "הברייתא בירושלמי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 1:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 22,
+        "jaccard": 0.172,
+        "lcsCommon": 24,
+        "phraseWords": 19,
+        "phraseOverlap": 0.202,
+        "rawDiffOverlap": 0.2,
+        "compositeScore": 67,
+        "talmudSnippet": "…נָתַן סֶלַע לִיטּוֹל שֶׁקֶל חַיָיב שְׁנֵי קוֹלָּבּוֹנוֹת:…",
+        "toseftaSnippet": "…הנותן סלע ונוטל שקל חייב שני קילבונות…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|5:1|1-6|2:14",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 5:1:1-6",
+      "sectionId": "5:1",
+      "startSeg": 1,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 66,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:14",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:י״ד",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:14:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:14:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.042,
+        "lcsCommon": 20,
+        "phraseWords": 11,
+        "phraseOverlap": 0.289,
+        "rawDiffOverlap": 0.289,
+        "compositeScore": 66,
+        "talmudSnippet": "משנה: אֵילּוּ הֵן הַמְמוּנִּין שֶׁהָיוּ בַּמִּקְדָּשׁ. יוֹחָנָן…",
+        "toseftaSnippet": "אילו הן הממונין שהיו במקדש, יוחנן בן…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|15-15|1:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 1:1:15",
+      "sectionId": "1:1",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 59,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 1:5:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 1:5:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 1:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.203,
+        "lcsCommon": 12,
+        "phraseWords": 9,
+        "phraseOverlap": 0.243,
+        "rawDiffOverlap": 0.237,
+        "compositeScore": 59,
+        "talmudSnippet": "…פִּי שֶׁאֵין מְקַיְימִין כֵּן הַמַּאֲהִיל עָלֶיהָ טָמֵא.…",
+        "toseftaSnippet": "…אע\"פ שאין מקיימין כן, המאהיל עליה טהור.…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:5|3-3|1:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 2:5:3",
+      "sectionId": "2:5",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 59,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 1:12:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 1:12:9"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 1:12"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.2,
+        "lcsCommon": 15,
+        "phraseWords": 9,
+        "phraseOverlap": 0.25,
+        "rawDiffOverlap": 0.25,
+        "compositeScore": 59,
+        "talmudSnippet": "…רִבִּי נָתָן. מוֹתַר הַמֵּת יִבְנֶה לוֹ נֶפֶשׁ…",
+        "toseftaSnippet": "…ר' נתן אומ' מותר המת בונין לו…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:2|1-1|2:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 3:2:1",
+      "sectionId": "3:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:2:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ג ה\"ב"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.129,
+        "lcsCommon": 11,
+        "phraseWords": 7,
+        "phraseOverlap": 0.1,
+        "rawDiffOverlap": 0.095,
+        "compositeScore": 45,
+        "talmudSnippet": "…וְאוֹמֵר וּמְצָא חֵן וְשֵׂכֶל טוֹב בְּעֵינֵי אֱלֹהִים…",
+        "toseftaSnippet": "…ואומ' ומצא חן ושכל טוב בעיני אלים…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:2|2-2|2:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 3:2:2",
+      "sectionId": "3:2",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 40,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:1:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:1:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ג ה\"ב"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 2:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.123,
+        "lcsCommon": 6,
+        "phraseWords": 6,
+        "phraseOverlap": 0.105,
+        "rawDiffOverlap": 0.105,
+        "compositeScore": 40,
+        "talmudSnippet": "…עֲלֵיהֶן אֲלֶ״ף בֵּי״ת גִּימֶ״ל. מִפְּנֵי מַה כָתוּב…",
+        "toseftaSnippet": "…הקופות אלף, בית, גימל, מפני שמתחילין ומוציאין…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:4|5-5|1:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 1:4:5",
+      "sectionId": "1:4",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 38,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 1:7:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 1:7:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 1:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.058,
+        "lcsCommon": 9,
+        "phraseWords": 6,
+        "phraseOverlap": 0.128,
+        "rawDiffOverlap": 0.128,
+        "compositeScore": 38,
+        "talmudSnippet": "…יוֹחָנָן. אֵין מְקַבְּלִין מֵהֶן הֶקְדֵּשׁ נְדָבָה לְבֶדֶק…",
+        "toseftaSnippet": "…בלבד. אין מקבלין מהן נדבה להקדיש בדק…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:1|3-3|2:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 2:1:3",
+      "sectionId": "2:1",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 32,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:5:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:5:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 2:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.097,
+        "lcsCommon": 9,
+        "phraseWords": 5,
+        "phraseOverlap": 0.088,
+        "rawDiffOverlap": 0.083,
+        "compositeScore": 32,
+        "talmudSnippet": "…עַל הַגָּבוּי וְעַל הֶעָתִיד לְהִיגָּבוֹת. בְּרַם כְּמָאן…",
+        "toseftaSnippet": "…ועל הגבוי, ועל העתיד לגבות דברי ר'…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:2|3-3|1:3",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 1:2:3",
+      "sectionId": "1:2",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 27,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 1:3",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) א׳:ג׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 1:3:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 1:3:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 1:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.043,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.133,
+        "rawDiffOverlap": 0.125,
+        "compositeScore": 27,
+        "talmudSnippet": "…שֶׁהֶבְקֵר בֵּית דִּין הֶבְקֵר. כָּתוּב וְכֹל אֲשֶׁר…",
+        "toseftaSnippet": "…שלוחי בית דין יוצאין ומפקירין את הכלאים,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:4|7-7|3:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 6:4:7",
+      "sectionId": "6:4",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 25,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 3:7",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ג׳:ז׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 3:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 3:7:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 3:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.101,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.118,
+        "rawDiffOverlap": 0.118,
+        "compositeScore": 25,
+        "talmudSnippet": "שִׁשָּׁה לִנְדָבָה. חִזְקִיָּה אָמַר. כְּנֶגֶד שִׁשָּׁה בָתֵּי…",
+        "toseftaSnippet": "ששה לנדבה. כנגד מותר חטאות, ואשמות, ומותר…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|4:1|2-3|2:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 4:1:2-3",
+      "sectionId": "4:1",
+      "startSeg": 2,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 23,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:7",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ז׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:7:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:7:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.041,
+        "lcsCommon": 8,
+        "phraseWords": 2,
+        "phraseOverlap": 0.087,
+        "rawDiffOverlap": 0.087,
+        "compositeScore": 23,
+        "talmudSnippet": "…אֶלָּא מִן הֶחָדָשׁ וּמִן הָאָרֶץ. רִבִּי חוּנָה…",
+        "toseftaSnippet": "…קריבין מן החדש, ואם לאו, קריבין מן…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|4:3|2-2|2:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 4:3:2",
+      "sectionId": "4:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 23,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:6",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ו׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:6:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:6:1",
+        "Tosefta Kifshutah on Shekalim 2:6:5"
+      ],
+      "sources": [
+        "prose-yerushalmi",
+        "tk-links"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ד ה\"ג"
+      ],
+      "parallelMarkers": [
+        "הברייתא בבבלי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.085,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.021,
+        "rawDiffOverlap": 0.019,
+        "compositeScore": 23,
+        "talmudSnippet": "…וּבְמַעֲשֶׂה לֶחֶם הַפָּנִים. אָמַר רִבִּי שְׁמוּאֵל בַּר…",
+        "toseftaSnippet": "…מעשה לחם הפנים, בית אבטינס היו עושין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|4:3|3-3|2:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 4:3:3",
+      "sectionId": "4:3",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 20,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:6",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ו׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:6:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:6:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.045,
+        "lcsCommon": 7,
+        "phraseWords": 2,
+        "phraseOverlap": 0.019,
+        "rawDiffOverlap": 0.019,
+        "compositeScore": 20,
+        "talmudSnippet": "…בָאָה מִתְּרוּמַת הַלִּישְׁכָּה. אָמַר רִבִּי יוֹסֵי בֵּירִבִּי…",
+        "toseftaSnippet": "…שכרן מתרומת הלשכה. הסירות והיעים והמזמרות והמזרקות,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:1|2-2|2:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 3:1:2",
+      "sectionId": "3:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 2:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.053,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.118,
+        "rawDiffOverlap": 0.1,
+        "compositeScore": 17,
+        "talmudSnippet": "…בִשְׁלֹשִׁים יוֹם קוֹדֶם לַמּוֹעֵד שֶׁדּוֹרְשִׁין בְּהִלְכוֹתָיו.]",
+        "toseftaSnippet": "…עשר יום קודם לרגל. למה כותבין על…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:1|5-5|1:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 2:1:5",
+      "sectionId": "2:1",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 16,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 1:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 1:9:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.064,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.083,
+        "rawDiffOverlap": 0.083,
+        "compositeScore": 16,
+        "talmudSnippet": "הִפְרִישׁ שִׁקְלוֹ וְאָבַד. רִבִּי יוֹחָנָן אָמַר. חַיּיָּב…",
+        "toseftaSnippet": "המפריש שקלו ואבד והפריש אחר תחתיו, ולא…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:2|2-2|2:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 2:2:2",
+      "sectionId": "2:2",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 11,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:5:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:5:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.074,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 11,
+        "talmudSnippet": "…דְּרִבִּי שִׁמְעוֹן אוֹמֵר. מִיַּד הָיָה מְקַבֵּל מָעוֹתָיו.…",
+        "toseftaSnippet": "…ר' שמעון בן לעזר אומ' לא היו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:1|1-1|2:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 6:1:1",
+      "sectionId": "6:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 9,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:15",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ט״ו",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:15:10",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:15:10"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ו ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.055,
+        "lcsCommon": 6,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 9,
+        "talmudSnippet": "משנה: שְׁלֹשָׁה עָשָׂר שׁוֹפָרוֹת שְׁלֹשָׁה עָשָׂר שֻׁלְחָנוֹת…",
+        "toseftaSnippet": "שלשה גזברין מה הן עושין, בהן היו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:3|4-4|2:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 6:3:4",
+      "sectionId": "6:3",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 9,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:15",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ט״ו",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:15:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:15:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ו ה\"ג"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.037,
+        "lcsCommon": 7,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 9,
+        "talmudSnippet": "…וַיַּעַשׂ אֶת מְנוֹרוֹת הַזָּהָב עֶשֶׂר כְּמִשְׁפָּטוֹ. אּין…",
+        "toseftaSnippet": "…פודין את הערכין ואת החרמין ואת ההקדשות…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|5:3|1-1|2:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 5:3:1",
+      "sectionId": "5:3",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 8,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:15",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ט״ו",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:15:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:15:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.036,
+        "lcsCommon": 7,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…חֲמִשָּׁה הָיוּ וַאֲרָמִית כָּתוּב עֲלֵיהֶן עֵגֶל דָכָר…",
+        "toseftaSnippet": "…בהן היו פודין את הערכין ואת החרמין…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|4:3|2-2|2:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 4:3:2",
+      "sectionId": "4:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:5:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:5:5",
+        "Tosefta Kifshutah on Shekalim 2:5:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.037,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…מִתָחַלֵּל עַל הַהֶקְדֵּשׁ. כֵּיצַד הוּא עוֹשֶׂה. אָמַר…",
+        "toseftaSnippet": "תורמין על המשכון, ועל הגבוי, ועל העתיד…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:5|7-7|1:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 2:5:7",
+      "sectionId": "2:5",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 1:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 1:9:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי ספ\"ב,"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.022,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…לְךָ וְלֹא יָמִים חֲסֵרִים. כְּלוּם שְׁלֹמֹה בִנְךָ…",
+        "toseftaSnippet": "…תחתיו, ולא הספיק להקריב עד שנמצא הראשון,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:4|7-7|3:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 6:4:7",
+      "sectionId": "6:4",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 3:8",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ג׳:ח׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 3:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 3:8:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 3:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.023,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "שִׁשָּׁה לִנְדָבָה. חִזְקִיָּה אָמַר. כְּנֶגֶד שִׁשָּׁה בָתֵּי…",
+        "toseftaSnippet": "…זו לנדבה, סלע זו לנדבה, מביא ונותן…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|7:1|2-2|2:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 7:1:2",
+      "sectionId": "7:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:11:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:11:3"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ז ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.024,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…לְשִׂיֵּרֵי הַלִּשְׁכָּה. אִית דְּבָעֵי מֵימַר. מֶחֱצָה לְמֶחֱצָה…",
+        "toseftaSnippet": "…את הלשכה. כל מי שמכר להן יינות…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:2|1-1|2:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 2:2:1",
+      "sectionId": "2:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:1:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:1:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.015,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…וּשְׁקָלוֹ עַל יְדֵי עַצְמוֹ אִם נִתְרְמָה הַתְּרוּמָה…",
+        "toseftaSnippet": "…כותבין על הקופות אלף, בית, גימל, מפני…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:3|2-2|2:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 3:3:2",
+      "sectionId": "3:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:1:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:1:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.014,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…מֵהֶן עַל חֲבֵירוֹ שֶׁמָּא לֹא פָטַר חֲבֵירוֹ.…",
+        "toseftaSnippet": "…כותבין על הקופות אלף, בית, גימל, מפני…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|8:4|1-1|3:14",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 8:4:1",
+      "sectionId": "8:4",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 3:14",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ג׳:י״ד",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 3:14:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 3:14:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Shekalim (Lieberman) 3:24"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.014,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…נוֹהֲגִין אֶלָּא בִּפְנֵי הַבַּיִת. אֲבָל מַעְשַׂר דָּגָן…",
+        "toseftaSnippet": "…אחד, אלא זו שמוציאין אותה מבפנים היתה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:3|4-4|1:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 1:3:4",
+      "sectionId": "1:3",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 1:8:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 1:8:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בירושלמי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…דַּעֲבַר עַל פִּקּוּדַיָיא יִתֵּן. מָאן דַאֲמַר כָּל…",
+        "toseftaSnippet": "…ששקלו על ידי יתומים, הרי אלו חייבין…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|5:2|1-1|2:14",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 5:2:1",
+      "sectionId": "5:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:14",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:י״ד",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:14:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:14:5"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ה ה\"ב"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…שְׂרָרָה עַל הַצִּבּוּר בְּמָמוֹן פָּחוּת מִשְּׁנַיִם. חוּץ…",
+        "toseftaSnippet": "…גודגדא על נעילת שערים, בן טוטפת על…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:3|3-3|3:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 6:3:3",
+      "sectionId": "6:3",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 3:7",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ג׳:ז׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 3:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 3:7:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "עֲשָׂרָה שׁוּלְחָנוֹת עָשָׂה שְׁלֹמֹה. וַיַּעַשׂ שׁוּלְחָנוֹת עֲשָׂרָה…",
+        "toseftaSnippet": "ששה לנדבה. כנגד מותר חטאות, ואשמות, ומותר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|7:1|1-1|1:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 7:1:1",
+      "sectionId": "7:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 1:10",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) א׳:י׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 1:10:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 1:10:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…שֵׁנִי. זֶה הַכְּלָל הוֹלְכִין אַחַר הַקָּרוֹב מֶחֱצָה…",
+        "toseftaSnippet": "…הרי זה מעל. המוציא שקלו מחברו, הרי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|7:3|10-10|2:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Shekalim 7:3:10",
+      "sectionId": "7:3",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Shekalim (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא שקלים (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Shekalim 2:11:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Shekalim 2:11:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…מְסַפֵּק אֶת הַפְּסוּלוֹת וְאֵת הָאוֹבְדוֹת.",
+        "toseftaSnippet": "…משערין את הלשכה. כל מי שמכר להן…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ],
+  "twoHop": []
+}

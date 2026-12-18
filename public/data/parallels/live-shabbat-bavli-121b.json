@@ -42,13 +42,12 @@
       "canonicalRef": "Shabbat 121b:1-2"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Beitzah",
-      "sectionId": "Beitzah 39a",
+      "sectionId": "39a",
       "startSegment": 13,
       "endSegment": 13,
-      "canonicalRef": "Beitzah 39a:13",
-      "heRef": "ביצה ל״ט א:י״ג"
+      "canonicalRef": "Beitzah 39a:13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -60,9 +59,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.39a.13",
-    "reverseId": null,
-    "snippetId": "Beitzah 39a:13",
+    "reverseId": "p-beitzah-39a.13--shabbat-121b.1_2",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-121b.1_11--jerusalem-talmud-beitzah-5.1.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "121b",
+      "startSegment": 1,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 121b:1-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "5:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Beitzah 5:1:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.5.1.8",
+    "reverseId": "p-jerusalem-talmud-beitzah-5.1.8--shabbat-121b.1_11",
+    "snippetId": null
   },
   {
     "id": "p-shabbat-121b.1_11--jerusalem-talmud-shabbat-16.8.3",

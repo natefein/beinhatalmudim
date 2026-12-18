@@ -1,0 +1,5699 @@
+{
+  "summary": {
+    "tractate": "rosh-hashanah",
+    "tkBook": "Tosefta Kifshutah on Rosh Hashanah",
+    "toseftaBook": "Tosefta Rosh Hashanah (Lieberman)",
+    "totalDhComments": 155,
+    "rawLinks": {
+      "sameTractateBavli": 82,
+      "sameTractateYerushalmi": 11,
+      "proseYerushalmiTotal": 30,
+      "proseYerushalmiNewBeyondLinks": 21,
+      "crossCatalogBavli": 13,
+      "crossCatalogYerushalmi": 4,
+      "crossCatalogBreakdown": {
+        "bavli:beitzah": 3,
+        "bavli:berakhot": 1,
+        "bavli:eruvin": 2,
+        "bavli:megillah": 2,
+        "bavli:pesachim": 1,
+        "bavli:shabbat": 2,
+        "bavli:sukkah": 2,
+        "yerushalmi:beitzah": 1,
+        "yerushalmi:berakhot": 2,
+        "yerushalmi:pesachim": 1
+      },
+      "nonCatalogTalmud": 27
+    },
+    "baselineContext": {
+      "existingToseftaEntries": 141,
+      "existingBavliJtEntries": 158
+    },
+    "deduplicatedCandidates": {
+      "total": 94,
+      "alreadyInBaseline": 33,
+      "alreadyInBaselineSefaria": 33,
+      "alreadyInBaselineYefehEinayim": 0,
+      "alreadyInBaselineExact": 19,
+      "alreadyInBaselineSameChapter": 14,
+      "netNew": 61,
+      "netNewBavli": 46,
+      "netNewYerushalmi": 15,
+      "netNewProseYerushalmiOnly": 10,
+      "acceptedTosefta": 34,
+      "acceptedBavli": 25,
+      "acceptedYerushalmi": 9,
+      "acceptedSnapped": 9,
+      "acceptedSnappedRescued": 5
+    },
+    "netNewBuckets": {
+      "high": 26,
+      "medium": 21,
+      "low": 14,
+      "withParallelMarkers": 46
+    },
+    "twoHopBavliYerushalmi": {
+      "total": 39,
+      "alreadyInBaseline": 8,
+      "alreadyInBaselineSefaria": 8,
+      "alreadyInBaselineYefehEinayim": 0,
+      "netNew": 31,
+      "netNewHigh": 8,
+      "netNewMedium": 8,
+      "netNewLow": 15,
+      "acceptedPairs": 8
+    },
+    "toseftaLiebermanEnglish": {
+      "totalHalakhot": 36,
+      "englishHalakhot": 36,
+      "coveragePct": 100,
+      "heEditions": [
+        "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001 (CC-BY)"
+      ],
+      "enEditions": [
+        "Sefaria Community Translation (CC0)"
+      ],
+      "availableEnVersions": [
+        "Sefaria Community Translation (CC0)"
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "key": "bavli|2b|3-3|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 2b:3",
+      "sectionId": "2b",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 99,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.375,
+        "lcsCommon": 28,
+        "phraseWords": 26,
+        "phraseOverlap": 0.839,
+        "rawDiffOverlap": 0.788,
+        "compositeScore": 99,
+        "talmudSnippet": "…רַבָּנַן: מֵת בַּאֲדָר וְעָמַד אַחֵר תַּחְתָּיו בַּאֲדָר…",
+        "toseftaSnippet": "…למלכים, מת באדר, ועמד אחר תחתיו באדר,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:2|1-1|2:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 4:2:1",
+      "sectionId": "4:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 56,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 18,
+        "jaccard": 0.6,
+        "lcsCommon": 21,
+        "phraseWords": 21,
+        "phraseOverlap": 0.808,
+        "rawDiffOverlap": 0.808,
+        "compositeScore": 97,
+        "talmudSnippet": "…לָבוֹא תּוֹקְעִין בָּהּ. וּבְיַבְנֶה לֹא הָיוּ תוֹקְעִין…",
+        "toseftaSnippet": "…בתוכה תוקעין בה, וביבנה לא היו תוקעין…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|27b|4-4|2:4",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 27b:4",
+      "sectionId": "27b",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 97,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ד׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:1",
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:5",
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 15,
+        "jaccard": 0.366,
+        "lcsCommon": 21,
+        "phraseWords": 20,
+        "phraseOverlap": 0.8,
+        "rawDiffOverlap": 0.8,
+        "compositeScore": 97,
+        "talmudSnippet": "…וּסְתָמוֹ, אִם מְעַכֵּב אֶת הַתְּקִיעָה — פָּסוּל,…",
+        "toseftaSnippet": "…במינו, אם מעכב את התקיעה פסול, ואם…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|29a|10-10|2:5",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 29a:10",
+      "sectionId": "29a",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 94,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:5:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:5:8"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.22,
+        "lcsCommon": 28,
+        "phraseWords": 25,
+        "phraseOverlap": 0.735,
+        "rawDiffOverlap": 0.735,
+        "compositeScore": 94,
+        "talmudSnippet": "…לֹא אֶת שֶׁאֵינוֹ מִינוֹ. מִי שֶׁחֶצְיוֹ עֶבֶד…",
+        "toseftaSnippet": "…ולא את שאינו מינו, מי שחציו עבד…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|29a|9-9|2:5",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 29a:9",
+      "sectionId": "29a",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 94,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 2:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.241,
+        "lcsCommon": 15,
+        "phraseWords": 14,
+        "phraseOverlap": 0.737,
+        "rawDiffOverlap": 0.667,
+        "compositeScore": 94,
+        "talmudSnippet": "…רַבָּנַן: הַכֹּל חַיָּיבִין בִּתְקִיעַת שׁוֹפָר. כֹּהֲנִים וּלְוִיִּם…",
+        "toseftaSnippet": "…בכי\"ע) הכל חייבין בתקיעת שופר, כהנים לוים…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|16a|6-6|1:13",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 16a:6",
+      "sectionId": "16a",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 90,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:13",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ג",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:13:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:13:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 1:12"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 22,
+        "jaccard": 0.595,
+        "lcsCommon": 31,
+        "phraseWords": 29,
+        "phraseOverlap": 0.659,
+        "rawDiffOverlap": 0.58,
+        "compositeScore": 90,
+        "talmudSnippet": "…נֶחְתָּם כׇּל אֶחָד וְאֶחָד בִּזְמַנּוֹ: בַּפֶּסַח —…",
+        "toseftaSnippet": "…של כל אחד ואחד נחתם בזמנו, בפסח…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:6|3-3|2:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 4:6:3",
+      "sectionId": "4:6",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 88,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:11:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:11:2",
+        "Tosefta Kifshutah on Rosh Hashanah 2:11:4",
+        "Tosefta Kifshutah on Rosh Hashanah 2:11:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "וכן בבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 2:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 20,
+        "jaccard": 0.426,
+        "lcsCommon": 25,
+        "phraseWords": 21,
+        "phraseOverlap": 0.618,
+        "rawDiffOverlap": 0.615,
+        "compositeScore": 88,
+        "talmudSnippet": "…שֶׁלְרִבִּי יוֹחָנָן בֶּן בְּרוֹקָה. וְאָמַר כְדִבְרֵי רִבִּי…",
+        "toseftaSnippet": "…ר' יוחנן בן ברוקה ואמ' כדברי ר'…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|25a|16-16|1:18",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 25a:16",
+      "sectionId": "25a",
+      "startSeg": 16,
+      "endSeg": 16,
+      "refGranularity": "segment",
+      "snappedFrom": 15,
+      "snappedDelta": 1,
+      "preSnapScore": 21,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:18",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ח",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 18,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:18:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:18:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 1:17"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.153,
+        "lcsCommon": 25,
+        "phraseWords": 25,
+        "phraseOverlap": 0.595,
+        "rawDiffOverlap": 0.556,
+        "compositeScore": 87,
+        "talmudSnippet": "…הָעָם ה׳ אֲשֶׁר עָשָׂה אֶת מֹשֶׁה וְאֶת…",
+        "toseftaSnippet": "…אומ' ה' אשר עשה את משה ואת…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|12a|10-10|1:9",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 12a:10",
+      "sectionId": "12a",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 86,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:9:1",
+        "Tosefta Kifshutah on Rosh Hashanah 1:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 1:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.205,
+        "lcsCommon": 9,
+        "phraseWords": 9,
+        "phraseOverlap": 0.818,
+        "rawDiffOverlap": 0.692,
+        "compositeScore": 86,
+        "talmudSnippet": "…רַבָּנַן: לִיקֵּט יָרָק עֶרֶב רֹאשׁ הַשָּׁנָה עַד…",
+        "toseftaSnippet": "…לירקות, ליקט ירק בערב ראש השנה עד…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|32a|8-8|2:10",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32a:8",
+      "sectionId": "32a",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 85,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:10",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:10:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:10:1",
+        "Tosefta Kifshutah on Rosh Hashanah 2:10:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 2:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.5,
+        "lcsCommon": 18,
+        "phraseWords": 16,
+        "phraseOverlap": 0.552,
+        "rawDiffOverlap": 0.533,
+        "compositeScore": 85,
+        "talmudSnippet": "…מְלָאכָה; ״זִכְרוֹן״ — אֵלּוּ זִכְרוֹנוֹת; ״תְּרוּעָה״ —…",
+        "toseftaSnippet": "…אלא זכרון, אילו זכרונות, תרועה אילו שופרות,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|7b|3-3|1:5",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 7b:3",
+      "sectionId": "7b",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 84,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.425,
+        "lcsCommon": 18,
+        "phraseWords": 17,
+        "phraseOverlap": 0.548,
+        "rawDiffOverlap": 0.516,
+        "compositeScore": 84,
+        "talmudSnippet": "…מוֹנֶה שְׁנֵים עָשָׂר חוֹדֶשׁ מִיּוֹם לְיוֹם. וְאִם…",
+        "toseftaSnippet": "…הימנו שנים עשר חדש מיום ליום, אם…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|24a|10-10|2:9",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 24a:10",
+      "sectionId": "24a",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": 9,
+      "snappedDelta": 1,
+      "preSnapScore": 32,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:9",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ט׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 2:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.184,
+        "lcsCommon": 11,
+        "phraseWords": 10,
+        "phraseOverlap": 0.714,
+        "rawDiffOverlap": 0.667,
+        "compositeScore": 84,
+        "talmudSnippet": "…בְּרַבִּי צָדוֹק אוֹמֵר: אִם לֹא נִרְאָה בִּזְמַנּוֹ…",
+        "toseftaSnippet": "…בר' צדוק אומ' אם לא נראה בזמנו…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|32b|10-10|2:13",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32b:10",
+      "sectionId": "32b",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": 11,
+      "snappedDelta": -1,
+      "preSnapScore": 65,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:13:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:13:6",
+        "Tosefta Kifshutah on Rosh Hashanah 2:13:8"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.206,
+        "lcsCommon": 16,
+        "phraseWords": 12,
+        "phraseOverlap": 0.522,
+        "rawDiffOverlap": 0.429,
+        "compositeScore": 83,
+        "talmudSnippet": "זִכְרוֹן שֶׁיֵּשׁ בּוֹ תְּרוּעָה — כְּגוֹן: ״שַׁבָּתוֹן…",
+        "toseftaSnippet": "…עמהן. זכרון שיש עמו תרועה, כגון זכרון…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|34b|2-2|2:15",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 34b:2",
+      "sectionId": "34b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 82,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:15",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ט״ו",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:15:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:15:3",
+        "Tosefta Kifshutah on Rosh Hashanah 2:15:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "והיא היא"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 2:12"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.295,
+        "lcsCommon": 16,
+        "phraseWords": 13,
+        "phraseOverlap": 0.5,
+        "rawDiffOverlap": 0.481,
+        "compositeScore": 82,
+        "talmudSnippet": "…— לֹא יָצָא. תְּקִיעָה מִזֶּה וּתְרוּעָה מִזֶּה…",
+        "toseftaSnippet": "…אחת, לא יצא. שמע תקיעה מזה, ותרועה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|34b|14-14|2:18",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 34b:14",
+      "sectionId": "34b",
+      "startSeg": 14,
+      "endSeg": 14,
+      "refGranularity": "segment",
+      "snappedFrom": 13,
+      "snappedDelta": 1,
+      "preSnapScore": 26,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:18",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״ח",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 18,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:18:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:18:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.356,
+        "lcsCommon": 19,
+        "phraseWords": 13,
+        "phraseOverlap": 0.481,
+        "rawDiffOverlap": 0.448,
+        "compositeScore": 81,
+        "talmudSnippet": "…יוֹרֵד לִפְנֵי הַתֵּיבָה? אָמְרוּ לוֹ: כְּדֵי לְהוֹצִיא…",
+        "toseftaSnippet": "…אותו לפני התיבה, אמרו לו כדי להוציא…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|7-7|1:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 1:1:7",
+      "sectionId": "1:1",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 79,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:2:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 23,
+        "jaccard": 0.215,
+        "lcsCommon": 36,
+        "phraseWords": 31,
+        "phraseOverlap": 0.431,
+        "rawDiffOverlap": 0.438,
+        "compositeScore": 79,
+        "talmudSnippet": "…בְּמוֹעֲדֵיכֶם. אֵינוֹ עוֹבֵר עָלָיו מִשֵּׁם בַּל תְּאַחֵר…",
+        "toseftaSnippet": "…המקדיש אינו עובר משם בל תאחר עד…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|12b|6-6|1:10",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 12b:6",
+      "sectionId": "12b",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 79,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:10",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:10:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:10:1",
+        "Tosefta Kifshutah on Rosh Hashanah 1:10:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:10"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 15,
+        "jaccard": 0.395,
+        "lcsCommon": 16,
+        "phraseWords": 13,
+        "phraseOverlap": 0.433,
+        "rawDiffOverlap": 0.433,
+        "compositeScore": 79,
+        "talmudSnippet": "…מוֹנֶה שְׁנֵים עָשָׂר חוֹדֶשׁ מִיּוֹם לְיוֹם. וְאִם…",
+        "toseftaSnippet": "…הימנו שנים עשר חדש מיום ליום, אם…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|32a|12-12|2:11",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32a:12",
+      "sectionId": "32a",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 79,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:11:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:11:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.268,
+        "lcsCommon": 9,
+        "phraseWords": 8,
+        "phraseOverlap": 0.727,
+        "rawDiffOverlap": 0.688,
+        "compositeScore": 79,
+        "talmudSnippet": "…אוֹמְרָהּ. מַה מָצִינוּ בְּכׇל מָקוֹם בָּאֶמְצַע —…",
+        "toseftaSnippet": "…אומ' מה מצינו בכל מקום אומרה אמצעית,…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|15-15|1:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 1:1:15",
+      "sectionId": "1:1",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 78,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:6",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ו׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:6:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:6:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 21,
+        "jaccard": 0.174,
+        "lcsCommon": 27,
+        "phraseWords": 23,
+        "phraseOverlap": 0.426,
+        "rawDiffOverlap": 0.426,
+        "compositeScore": 78,
+        "talmudSnippet": "…אוֹמֵר. בְּאֶחָד בֶּאֱלוּל רֹאשׁ הַשָּׁנָה לְמַעְשַׂר בְּהֵמָה.…",
+        "toseftaSnippet": "באחד באלול ראש השנה למעשר בהמה, ר'…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|32b|12-12|2:13",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32b:12",
+      "sectionId": "32b",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 78,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:13:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:13:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.179,
+        "lcsCommon": 13,
+        "phraseWords": 10,
+        "phraseOverlap": 0.556,
+        "rawDiffOverlap": 0.435,
+        "compositeScore": 78,
+        "talmudSnippet": "…— כְּגוֹן: ״יוֹם תְּרוּעָה יִהְיֶה לָכֶם״ —…",
+        "toseftaSnippet": "…זכרון, כגון יום תרועה יהיה לכם, ר'…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|22b|7-7|1:15",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 22b:7",
+      "sectionId": "22b",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 77,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:15",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ט״ו",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:15:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:15:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.174,
+        "lcsCommon": 15,
+        "phraseWords": 12,
+        "phraseOverlap": 0.4,
+        "rawDiffOverlap": 0.375,
+        "compositeScore": 77,
+        "talmudSnippet": "בָּרִאשׁוֹנָה הָיוּ מְקַבְּלִין עֵדוּת הַחֹדֶשׁ מִכׇּל אָדָם…",
+        "toseftaSnippet": "בראשונה היו מקבלין עדות החדש מכל אדם,…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:1|7-7|1:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 2:1:7",
+      "sectionId": "2:1",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 75,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:15",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ט״ו",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:15:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:15:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:15"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 36,
+        "jaccard": 0.255,
+        "lcsCommon": 38,
+        "phraseWords": 35,
+        "phraseOverlap": 0.357,
+        "rawDiffOverlap": 0.357,
+        "compositeScore": 75,
+        "talmudSnippet": "…וְאָמַר. עוֹלֶה הָיִיתִי בְּמַעֲלֶה אֲדוּמִים וּרְאִיתִיו רָבוּץ…",
+        "toseftaSnippet": "…ואמ' עולה הייתי במעלה אדומים, וראיתיו רבוץ…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|32a|13-13|2:11",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32a:13",
+      "sectionId": "32a",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "segment",
+      "snappedFrom": 14,
+      "snappedDelta": -1,
+      "preSnapScore": 49,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:11:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:11:2",
+        "Tosefta Kifshutah on Rosh Hashanah 2:11:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 2:9"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.308,
+        "lcsCommon": 22,
+        "phraseWords": 16,
+        "phraseOverlap": 0.364,
+        "rawDiffOverlap": 0.442,
+        "compositeScore": 75,
+        "talmudSnippet": "…כְּרַבִּי עֲקִיבָא. אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל:…",
+        "toseftaSnippet": "…ר' עקיבא, ואמ' רבן שמעון בן גמליאל…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|24a|14-14|2:9",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 24a:14",
+      "sectionId": "24a",
+      "startSeg": 14,
+      "endSeg": 14,
+      "refGranularity": "segment",
+      "snappedFrom": 15,
+      "snappedDelta": -1,
+      "preSnapScore": 23,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:9",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ט׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.115,
+        "lcsCommon": 12,
+        "phraseWords": 11,
+        "phraseOverlap": 0.55,
+        "rawDiffOverlap": 0.478,
+        "compositeScore": 75,
+        "talmudSnippet": "…בְּרַבִּי צָדוֹק אוֹמֵר: אִם לֹא נִרְאָה בִּזְמַנּוֹ…",
+        "toseftaSnippet": "…בר' צדוק אומ' אם לא נראה בזמנו…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|16a|15-15|1:12",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 16a:15",
+      "sectionId": "16a",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "segment",
+      "snappedFrom": 14,
+      "snappedDelta": 1,
+      "preSnapScore": 42,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:12:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:12:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 1:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.159,
+        "lcsCommon": 14,
+        "phraseWords": 12,
+        "phraseOverlap": 0.316,
+        "rawDiffOverlap": 0.308,
+        "compositeScore": 73,
+        "talmudSnippet": "…הַשָּׁנָה מַלְכִיּוֹת זִכְרוֹנוֹת וְשׁוֹפָרוֹת. מַלְכִיּוֹת — כְּדֵי…",
+        "toseftaSnippet": "…לפניו מלכיות זכרונות ושופרות, מלכיות, כדי שתמליכוהו…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:6|1-1|2:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 3:6:1",
+      "sectionId": "3:6",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 53,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ד׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.196,
+        "lcsCommon": 12,
+        "phraseWords": 9,
+        "phraseOverlap": 0.474,
+        "rawDiffOverlap": 0.474,
+        "compositeScore": 69,
+        "talmudSnippet": "…וּסְתָמוֹ אִם עִיכֵּב אֶת הַתְּקִיעָה פָּסוּל. וְאִם…",
+        "toseftaSnippet": "…במינו, אם מעכב את התקיעה פסול, ואם…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:7|2-2|2:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 3:7:2",
+      "sectionId": "3:7",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 67,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ד׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 2:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 15,
+        "jaccard": 0.238,
+        "lcsCommon": 15,
+        "phraseWords": 12,
+        "phraseOverlap": 0.2,
+        "rawDiffOverlap": 0.182,
+        "compositeScore": 67,
+        "talmudSnippet": "…(נֹאמַר) [וְתָקַע]. אִם קוֹל הַפְּנִימִי שָׁמַע יָצָא.…",
+        "toseftaSnippet": "…זה ותקע, אם קול הפנימי שמע יצא,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:5|1-1|2:3",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 3:5:1",
+      "sectionId": "3:5",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 67,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:3",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ג׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:3:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:3:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ג ה\"ה"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.216,
+        "lcsCommon": 8,
+        "phraseWords": 8,
+        "phraseOverlap": 0.533,
+        "rawDiffOverlap": 0.444,
+        "compositeScore": 67,
+        "talmudSnippet": "…אוֹמֵר בְּרֹאשׁ הַשָּׁנָה תּוֹקְעִין בְּשֶׁל זְכָרִים וּבַיּוֹבֵל…",
+        "toseftaSnippet": "…אומ' בראש השנה תוקעין בשל זכרים, וביובל…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:3|3-3|2:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 3:3:3",
+      "sectionId": "3:3",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 66,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ד׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:3",
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:5"
+      ],
+      "sources": [
+        "tk-links",
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"ג"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 2:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.17,
+        "lcsCommon": 11,
+        "phraseWords": 9,
+        "phraseOverlap": 0.45,
+        "rawDiffOverlap": 0.45,
+        "compositeScore": 66,
+        "talmudSnippet": "…זָהָב. צִּיפָּהוּ זָהָב מִבִּפְנִים פָּסוּל. מִבַּחוּץ כָּשֵׁר.…",
+        "toseftaSnippet": "…כשר, צפהו מבפנים, פסול, מבחוץ, כשר, צפהו…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:5|1-1|1:17",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 2:5:1",
+      "sectionId": "2:5",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 65,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:10",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:10"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ב ה\"ה"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.117,
+        "lcsCommon": 12,
+        "phraseWords": 10,
+        "phraseOverlap": 0.303,
+        "rawDiffOverlap": 0.27,
+        "compositeScore": 65,
+        "talmudSnippet": "…אֶלְעָזָר בֵּי רַבִּי צָדוֹק אוֹמֵר אִם לֹא…",
+        "toseftaSnippet": "…לעזר בי ר' צדוק אומ' אם לא…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|32b|5-5|2:13",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32b:5",
+      "sectionId": "32b",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 61,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:13:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:13:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 2:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.147,
+        "lcsCommon": 9,
+        "phraseWords": 7,
+        "phraseOverlap": 0.438,
+        "rawDiffOverlap": 0.476,
+        "compositeScore": 61,
+        "talmudSnippet": "…הֵן כְּזִכְרוֹנוֹת, כְּגוֹן: ״וַה׳ פָּקַד אֶת שָׂרָה״,…",
+        "toseftaSnippet": "פקדונות כזכרונות, שנ' וה' פקד את שרה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|26b|9-9|2:3",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 26b:9",
+      "sectionId": "26b",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": 10,
+      "snappedDelta": -1,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:3",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ג׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:3:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:3:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.189,
+        "lcsCommon": 7,
+        "phraseWords": 7,
+        "phraseOverlap": 0.5,
+        "rawDiffOverlap": 0.412,
+        "compositeScore": 60,
+        "talmudSnippet": "…אוֹמֵר: בְּרֹאשׁ הַשָּׁנָה תּוֹקְעִין בְּשֶׁל זְכָרִים וּבַיּוֹבְלוֹת…",
+        "toseftaSnippet": "…אומ' בראש השנה תוקעין בשל זכרים, וביובל…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:10|1-1|2:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 4:10:1",
+      "sectionId": "4:10",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 59,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:15",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ט״ו",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:15:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:15:7"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ד ה\"י"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.167,
+        "lcsCommon": 15,
+        "phraseWords": 10,
+        "phraseOverlap": 0.185,
+        "rawDiffOverlap": 0.175,
+        "compositeScore": 59,
+        "talmudSnippet": "משנה: סֵדֶר תְּקִיעוֹת שָׁלשׁ שֶׁל שָׁלשׁ שָׁלשׁ.…",
+        "toseftaSnippet": "סדר תקיעות, שלש של שלש שלש, שש…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:7|1-1|2:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 3:7:1",
+      "sectionId": "3:7",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 59,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:6",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ו׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.167,
+        "lcsCommon": 9,
+        "phraseWords": 8,
+        "phraseOverlap": 0.444,
+        "rawDiffOverlap": 0.444,
+        "compositeScore": 59,
+        "talmudSnippet": "…מְגִילָּה אִם כִּוֵּין לִבּוֹ יָצָא. וְאִם לָאו…",
+        "toseftaSnippet": "…תלמידו, אם כיון לבו יצא, ואם לאו…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:2|5-5|1:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 1:2:5",
+      "sectionId": "1:2",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 56,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:9:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "הירושלמי פ\"א ה\"ב"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:9"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.184,
+        "lcsCommon": 9,
+        "phraseWords": 7,
+        "phraseOverlap": 0.35,
+        "rawDiffOverlap": 0.35,
+        "compositeScore": 56,
+        "talmudSnippet": "…עֶרֶב רֹאשׁ הַשָּׁנָה עַד שֶׁלֹּא חֲשֵׁיכָה וְגוֹי…",
+        "toseftaSnippet": "…בערב ראש השנה עד שלא בא השמש,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|30a|14-14|2:8",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 30a:14",
+      "sectionId": "30a",
+      "startSeg": 14,
+      "endSeg": 14,
+      "refGranularity": "segment",
+      "snappedFrom": 15,
+      "snappedDelta": -1,
+      "preSnapScore": 16,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.161,
+        "lcsCommon": 6,
+        "phraseWords": 6,
+        "phraseOverlap": 0.5,
+        "rawDiffOverlap": 0.5,
+        "compositeScore": 54,
+        "talmudSnippet": "וְעוֹד זֹאת הָיְתָה יְרוּשָׁלַיִם יְתֵירָה עַל יַבְנֶה…",
+        "toseftaSnippet": "ועוד זאת היתה בירושלם יתירה על יבנה,…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|27b|7-7|2:4",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 27b:7",
+      "sectionId": "27b",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 52,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ד׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 2:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.217,
+        "lcsCommon": 11,
+        "phraseWords": 7,
+        "phraseOverlap": 0.259,
+        "rawDiffOverlap": 0.219,
+        "compositeScore": 52,
+        "talmudSnippet": "…שֶׁלֹּא בְּמִינוֹ — פָּסוּל. נִיקַּב וּסְתָמוֹ, בֵּין…",
+        "toseftaSnippet": "…אפי' במינו, פסול. ניקב וסתמו, אפי' במינו,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|24a|14-14|1:17",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 24a:14",
+      "sectionId": "24a",
+      "startSeg": 14,
+      "endSeg": 14,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 51,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:11",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:11"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.062,
+        "lcsCommon": 9,
+        "phraseWords": 7,
+        "phraseOverlap": 0.35,
+        "rawDiffOverlap": 0.217,
+        "compositeScore": 51,
+        "talmudSnippet": "…לֹא נִרְאָה בִּזְמַנּוֹ — אֵין מְקַדְּשִׁין אוֹתוֹ.…",
+        "toseftaSnippet": "…לא נראה בזמנו אין מקדשין אותו, שכבר…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|19b|9-9|1:14",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 19b:9",
+      "sectionId": "19b",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 50,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:14",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ד",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:14:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:14:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:14"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.261,
+        "lcsCommon": 8,
+        "phraseWords": 6,
+        "phraseOverlap": 0.4,
+        "rawDiffOverlap": 0.4,
+        "compositeScore": 50,
+        "talmudSnippet": "…יוֹצְאִין אַף עַל אֲדָר הַשֵּׁנִי מִפְּנֵי הַפּוּרִים.",
+        "toseftaSnippet": "…יוצאין אף על אדר השני, מפני הפורים."
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|7a|3-3|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 7a:3",
+      "sectionId": "7a",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 50,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.265,
+        "lcsCommon": 8,
+        "phraseWords": 5,
+        "phraseOverlap": 0.385,
+        "rawDiffOverlap": 0.333,
+        "compositeScore": 50,
+        "talmudSnippet": "…הַשָּׁנָה לָחֳדָשִׁים, וּלְעִיבּוּרִין, וְלִתְרוּמַת שְׁקָלִים. וְיֵשׁ אוֹמְרִים:…",
+        "toseftaSnippet": "…ולרגלים לחדשים ולתרומת שקלים, ויש או', אף…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|27b|10-10|2:4",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 27b:10",
+      "sectionId": "27b",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": 11,
+      "snappedDelta": -1,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ד׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי",
+        "בבבלי כאן",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.157,
+        "lcsCommon": 11,
+        "phraseWords": 7,
+        "phraseOverlap": 0.259,
+        "rawDiffOverlap": 0.259,
+        "compositeScore": 49,
+        "talmudSnippet": "צִיפָּהוּ זָהָב, מִבִּפְנִים — פָּסוּל. מִבַּחוּץ, אִם…",
+        "toseftaSnippet": "…כשר, צפהו מבפנים, פסול, מבחוץ, כשר, צפהו…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|32a|14-14|2:11",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32a:14",
+      "sectionId": "32a",
+      "startSeg": 14,
+      "endSeg": 14,
+      "refGranularity": "segment",
+      "snappedFrom": 15,
+      "snappedDelta": -1,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:11:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:11:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 2:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.132,
+        "lcsCommon": 7,
+        "phraseWords": 7,
+        "phraseOverlap": 0.28,
+        "rawDiffOverlap": 0.194,
+        "compositeScore": 49,
+        "talmudSnippet": "…וְרַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: קְדוּשַּׁת הַיּוֹם…",
+        "toseftaSnippet": "…ר' שמעון בן גמליאל אומ' קדושת היום…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|7b|7-7|1:6",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 7b:7",
+      "sectionId": "7b",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 49,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:6",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ו׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.194,
+        "lcsCommon": 8,
+        "phraseWords": 6,
+        "phraseOverlap": 0.375,
+        "rawDiffOverlap": 0.3,
+        "compositeScore": 49,
+        "talmudSnippet": "בְּאֶחָד בֶּאֱלוּל רֹאשׁ הַשָּׁנָה לְמַעְשַׂר בְּהֵמָה. מַנִּי…",
+        "toseftaSnippet": "באחד באלול ראש השנה למעשר בהמה, ר'…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|30a|2-2|2:8",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 30a:2",
+      "sectionId": "30a",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.216,
+        "lcsCommon": 9,
+        "phraseWords": 6,
+        "phraseOverlap": 0.231,
+        "rawDiffOverlap": 0.231,
+        "compositeScore": 45,
+        "talmudSnippet": "…רָבָא: וְעוֹד זֹאת הָיְתָה יְרוּשָׁלַיִם יְתֵירָה עַל…",
+        "toseftaSnippet": "ועוד זאת היתה בירושלם יתירה על יבנה,…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|5-5|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 1:1:5",
+      "sectionId": "1:1",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 44,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:1",
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:3"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"א ה\"א",
+        "בירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "הברייתא בבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.055,
+        "lcsCommon": 9,
+        "phraseWords": 7,
+        "phraseOverlap": 0.149,
+        "rawDiffOverlap": 0.149,
+        "compositeScore": 44,
+        "talmudSnippet": "כֵּיצַד לַמְּלָכִים. מֵת בְּאָדָר וְעָמַד מֶלֶךְ בְּאָדָר.…",
+        "toseftaSnippet": "…בתים. כיצד למלכים, מת באדר, ועמד אחר…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:3|7-7|1:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 1:3:7",
+      "sectionId": "1:3",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 44,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:12:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:12:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "וירושלמי פ\"א ה\"ג"
+      ],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.099,
+        "lcsCommon": 18,
+        "phraseWords": 7,
+        "phraseOverlap": 0.092,
+        "rawDiffOverlap": 0.092,
+        "compositeScore": 44,
+        "talmudSnippet": "…הַתְּבוּאָה. הֲבֵא חִיטִּים בִּיכּוּרִים בָּעֲצֶרֶת שֶׁיִּתְבָּרְכוּ לְפָנֶיךְ…",
+        "toseftaSnippet": "…תבואה, הבא חטים בכורים בעצרת, שהוא פרק…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|28b|4-4|2:6",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 28b:4",
+      "sectionId": "28b",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 44,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:6",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ו׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 2:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.133,
+        "lcsCommon": 7,
+        "phraseWords": 6,
+        "phraseOverlap": 0.333,
+        "rawDiffOverlap": 0.333,
+        "compositeScore": 44,
+        "talmudSnippet": "…מְגִילָּה, אִם כִּוֵּון לִבּוֹ — יָצָא, וְאִם…",
+        "toseftaSnippet": "…תלמידו, אם כיון לבו יצא, ואם לאו…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|24a|4-4|1:17",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 24a:4",
+      "sectionId": "24a",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 43,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:7",
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:8",
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:10"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah 1:16"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.08,
+        "lcsCommon": 10,
+        "phraseWords": 5,
+        "phraseOverlap": 0.278,
+        "rawDiffOverlap": 0.208,
+        "compositeScore": 43,
+        "talmudSnippet": "…אוֹמֵר גָּבוֹהַּ שְׁתֵּי מַרְדְּעוֹת, וְאֶחָד אוֹמֵר שָׁלֹשׁ…",
+        "toseftaSnippet": "…ראיתיו גבוה שתי מדרעות, ואחד אומ' שלשה,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|18a|13-13|1:11",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 18a:13",
+      "sectionId": "18a",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 42,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:11:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.15,
+        "lcsCommon": 7,
+        "phraseWords": 6,
+        "phraseOverlap": 0.231,
+        "rawDiffOverlap": 0.194,
+        "compositeScore": 42,
+        "talmudSnippet": "בְּרֹאשׁ הַשָּׁנָה כׇּל בָּאֵי הָעוֹלָם עוֹבְרִין לְפָנָיו…",
+        "toseftaSnippet": "בראש השנה כל באי עולם עוברין לפניו…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|21b|4-4|1:17",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 21b:4",
+      "sectionId": "21b",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 42,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:1",
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:12"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.059,
+        "lcsCommon": 7,
+        "phraseWords": 5,
+        "phraseOverlap": 0.313,
+        "rawDiffOverlap": 0.294,
+        "compositeScore": 42,
+        "talmudSnippet": "…תִּשְׁרִי, עַד שֶׁיִּשְׁמְעוּ מִפִּי בֵּית דִּין: ״מְקוּדָּשׁ״.",
+        "toseftaSnippet": "…בסוריה עד שישמעו מפי בית דין למחר."
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|2a|1-1|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 2a:1",
+      "sectionId": "2a",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 42,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.152,
+        "lcsCommon": 4,
+        "phraseWords": 4,
+        "phraseOverlap": 0.4,
+        "rawDiffOverlap": 0.4,
+        "compositeScore": 42,
+        "talmudSnippet": "…— רֹאשׁ הַשָּׁנָה לַמְּלָכִים וְלָרְגָלִים.",
+        "toseftaSnippet": "ניסן ראש השנה למלכים ולרגלים לחדשים ולתרומת…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|30a|9-9|2:8",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 30a:9",
+      "sectionId": "30a",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 39,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.104,
+        "lcsCommon": 7,
+        "phraseWords": 6,
+        "phraseOverlap": 0.214,
+        "rawDiffOverlap": 0.214,
+        "compositeScore": 39,
+        "talmudSnippet": "…הַשָּׁנָה לֹא הָיוּ תּוֹקְעִין אֶלָּא בְּבֵית דִּין…",
+        "toseftaSnippet": "…וביבנה לא היו תוקעין אלא בבית דין…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "bavli|8b|2-2|1:11",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 8b:2",
+      "sectionId": "8b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 39,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:11:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:11:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.098,
+        "lcsCommon": 7,
+        "phraseWords": 6,
+        "phraseOverlap": 0.24,
+        "rawDiffOverlap": 0.222,
+        "compositeScore": 39,
+        "talmudSnippet": "…רַבָּנַן: ״כִּי חֹק לְיִשְׂרָאֵל הוּא מִשְׁפָּט לֵאלֹהֵי…",
+        "toseftaSnippet": "…ואו' כי חק לישראל הוא וגו', אם…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:1|1-1|1:16",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 2:1:1",
+      "sectionId": "2:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 37,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:16",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ט״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 16,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:16:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:16:1",
+        "Tosefta Kifshutah on Rosh Hashanah 1:16:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "בירושלמי כאן",
+        "וכן בירושלמי",
+        "והיא היא"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.119,
+        "lcsCommon": 6,
+        "phraseWords": 5,
+        "phraseOverlap": 0.238,
+        "rawDiffOverlap": 0.238,
+        "compositeScore": 37,
+        "talmudSnippet": "משנה: אִם אֵינָן מַכִּירִין אוֹתוֹ מְשַׁלְּחִין עִמּוֹ…",
+        "toseftaSnippet": "…בכי\"ע) אם אינן מכירין אותו, משלחין עדיו…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|33a|5-5|2:16",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 33a:5",
+      "sectionId": "33a",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 34,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:16",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ט״ז",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 16,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:16:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:16:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.2,
+        "lcsCommon": 6,
+        "phraseWords": 4,
+        "phraseOverlap": 0.25,
+        "rawDiffOverlap": 0.25,
+        "compositeScore": 34,
+        "talmudSnippet": "…אֵין מְעַכְּבִין לֹא אֶת הַנָּשִׁים וְלֹא אֶת…",
+        "toseftaSnippet": "…ואין מעכבין את הנשים ואת הקטנים מלתקוע…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|32b|14-14|2:12",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32b:14",
+      "sectionId": "32b",
+      "startSeg": 14,
+      "endSeg": 14,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 33,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:12",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״ב",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:12:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:12:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.121,
+        "lcsCommon": 7,
+        "phraseWords": 4,
+        "phraseOverlap": 0.138,
+        "rawDiffOverlap": 0.111,
+        "compositeScore": 33,
+        "talmudSnippet": "…קָאָמַר: מַתְחִיל בַּתּוֹרָה וּמַשְׁלִים בְּנָבִיא. רַבִּי יוֹסֵי…",
+        "toseftaSnippet": "…פורענות. מתחיל בתורה ומשלים בנביא, ר' יוסה…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|7a|20-20|1:4",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 7a:20",
+      "sectionId": "7a",
+      "startSeg": 20,
+      "endSeg": 20,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 33,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:4:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.171,
+        "lcsCommon": 7,
+        "phraseWords": 4,
+        "phraseOverlap": 0.19,
+        "rawDiffOverlap": 0.19,
+        "compositeScore": 33,
+        "talmudSnippet": "…הָכִי: קׇרְבְּנוֹת צִבּוּר הַבָּאִין בְּאֶחָד בְּנִיסָן —…",
+        "toseftaSnippet": "…כל קרבנות צבור קריבין באחד בניסן, אם…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|32b|13-13|2:12",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32b:13",
+      "sectionId": "32b",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 32,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:12",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״ב",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:12:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:12:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.1,
+        "lcsCommon": 7,
+        "phraseWords": 4,
+        "phraseOverlap": 0.182,
+        "rawDiffOverlap": 0.143,
+        "compositeScore": 32,
+        "talmudSnippet": "מַתְחִיל בַּתּוֹרָה וּמַשְׁלִים בְּנָבִיא, רַבִּי יוֹסֵי אוֹמֵר:…",
+        "toseftaSnippet": "…פורענות. מתחיל בתורה ומשלים בנביא, ר' יוסה…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|28a|6-6|2:6",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 28a:6",
+      "sectionId": "28a",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 30,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:6",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ו׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.107,
+        "lcsCommon": 6,
+        "phraseWords": 4,
+        "phraseOverlap": 0.222,
+        "rawDiffOverlap": 0.222,
+        "compositeScore": 30,
+        "talmudSnippet": "…— יָצָא, וְאִם קוֹל הֲבָרָה שָׁמַע —…",
+        "toseftaSnippet": "…לבו יצא, ואם לאו לא יצא."
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|4:7|3-3|2:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 4:7:3",
+      "sectionId": "4:7",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 30,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:13:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:13:8"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.093,
+        "lcsCommon": 11,
+        "phraseWords": 4,
+        "phraseOverlap": 0.052,
+        "rawDiffOverlap": 0.058,
+        "compositeScore": 30,
+        "talmudSnippet": "…דִּבְרֵי רִבִּי יְהוּדָה. רִבִּי יוֹסֵי אוֹמֵר. אֵינָן…",
+        "toseftaSnippet": "…הזכרונות, רבי יהודה אומר לא היה אומרן…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|22b|2-2|1:16",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 22b:2",
+      "sectionId": "22b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": 1,
+      "snappedDelta": 1,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:16",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ט״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 16,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:16:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:16:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.086,
+        "lcsCommon": 4,
+        "phraseWords": 4,
+        "phraseOverlap": 0.19,
+        "rawDiffOverlap": 0.19,
+        "compositeScore": 28,
+        "talmudSnippet": "…— ״אִם אֵינָן מַכִּירִין אוֹתוֹ״, מַאי ״אוֹתוֹ״?…",
+        "toseftaSnippet": "…בכי\"ע) אם אינן מכירין אותו, משלחין עדיו…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|32b|17-17|2:13",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32b:17",
+      "sectionId": "32b",
+      "startSeg": 17,
+      "endSeg": 17,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 25,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:13:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:13:9"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.082,
+        "lcsCommon": 5,
+        "phraseWords": 3,
+        "phraseOverlap": 0.103,
+        "rawDiffOverlap": 0.077,
+        "compositeScore": 25,
+        "talmudSnippet": "…יוֹסֵי. רַבִּי יְהוּדָה אוֹמֵר: אֵינָהּ מַלְכוּת. ״אַתָּה…",
+        "toseftaSnippet": "…הזכרונות, רבי יהודה אומר לא היה אומרן…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|8a|10-10|1:7",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 8a:10",
+      "sectionId": "8a",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 25,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:7:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.1,
+        "lcsCommon": 3,
+        "phraseWords": 3,
+        "phraseOverlap": 0.2,
+        "rawDiffOverlap": 0.167,
+        "compositeScore": 25,
+        "talmudSnippet": "…בְּתִשְׁרִי רֹאשׁ הַשָּׁנָה לַשָּׁנִים. לְמַאי הִלְכְתָא? אָמַר…",
+        "toseftaSnippet": "תשרי ראש השנה לשנים ולשמטין וליובלות לנטיעה…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|32a|21-21|2:12",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32a:21",
+      "sectionId": "32a",
+      "startSeg": 21,
+      "endSeg": 21,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 25,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:12",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״ב",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:12:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:12:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 2:12"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.138,
+        "lcsCommon": 7,
+        "phraseWords": 2,
+        "phraseOverlap": 0.118,
+        "rawDiffOverlap": 0.105,
+        "compositeScore": 25,
+        "talmudSnippet": "…דְּתַנְיָא: אֵין פּוֹחֲתִין מֵעֲשָׂרָה מַלְכִיּוֹת, מֵעֲשָׂרָה זִכְרוֹנוֹת,…",
+        "toseftaSnippet": "אין פוחתין מעשר מלכיות ומעשרה זכרונות ומעשרה…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|12a|6-6|1:7",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 12a:6",
+      "sectionId": "12a",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 23,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:7:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:7:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.13,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.222,
+        "rawDiffOverlap": 0.2,
+        "compositeScore": 23,
+        "talmudSnippet": "…לַיְּרָקוֹת וְלַמַּעַשְׂרוֹת וְלַנְּדָרִים. לַיְּרָקוֹת מַאי נִינְהוּ? מַעֲשֵׂר…",
+        "toseftaSnippet": "…ולירקות ולמעשרות ולנדרים. כיצד לשנים לשמטין וליובלות,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:1|2-2|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 1:1:2",
+      "sectionId": "1:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 23,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.051,
+        "lcsCommon": 9,
+        "phraseWords": 2,
+        "phraseOverlap": 0.043,
+        "rawDiffOverlap": 0.043,
+        "compositeScore": 23,
+        "talmudSnippet": "…לְרַבּוֹת לַמְּלָכִים וְלִרְגָלִים. וְיַרְבֶּה לַשָּׁנִים וְלַשְּׁמִיטִּים וְלַיּוֹבְילוֹת…",
+        "toseftaSnippet": "…השנה למלכים ולרגלים לחדשים ולתרומת שקלים, ויש…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:1|8-8|1:17",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 2:1:8",
+      "sectionId": "2:1",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 23,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:1",
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ב ה\"א",
+        "ובירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "הברייתא בבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:17"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.09,
+        "lcsCommon": 12,
+        "phraseWords": 2,
+        "phraseOverlap": 0.013,
+        "rawDiffOverlap": 0.013,
+        "compositeScore": 23,
+        "talmudSnippet": "…נִמְלְכוּ בֵית דִּין לְעַבְּרוֹ וְהֵן מִתְקַלְקְלִין.",
+        "toseftaSnippet": "…מפי בית דין למחר."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|22b|15-15|1:17",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 22b:15",
+      "sectionId": "22b",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 22,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:1",
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:4",
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "הברייתא בבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:17"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.05,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.154,
+        "rawDiffOverlap": 0.133,
+        "compositeScore": 22,
+        "talmudSnippet": "…— לְאוֹר עִיבּוּרוֹ.",
+        "toseftaSnippet": "…החדש, לאור עיבורו. כיצד, חל להיות ערב…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|32b|3-3|2:12",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32b:3",
+      "sectionId": "32b",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 20,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:12",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י״ב",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:12:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:12:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.051,
+        "lcsCommon": 7,
+        "phraseWords": 3,
+        "phraseOverlap": 0.065,
+        "rawDiffOverlap": 0.064,
+        "compositeScore": 20,
+        "talmudSnippet": "…מַלְכוּת זִכָּרוֹן וְשׁוֹפָר שֶׁל פּוּרְעָנוּת שֶׁל נׇכְרִים,…",
+        "toseftaSnippet": "…מזכירין זכרון ומלכות ושופר של פורענות. מתחיל…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|4:1|1-1|2:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "sectionId": "4:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 20,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ד ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.111,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.071,
+        "rawDiffOverlap": 0.071,
+        "compositeScore": 20,
+        "talmudSnippet": "…שֶׁיְּהוּ תוֹקְעִין אֶלָּא בְיַבְנֶה בִּלְבָד. אָ‍מְרוּ לוֹ…",
+        "toseftaSnippet": "…היו תוקעין אלא בבית דין בלבד."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|27a|1-1|2:4",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 27a:1",
+      "sectionId": "27a",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ד׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.098,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.08,
+        "rawDiffOverlap": 0.077,
+        "compositeScore": 19,
+        "talmudSnippet": "…בִּמְקוֹם הַנָּחַת פִּיו — כָּשֵׁר! אֲמַר אַבָּיֵי:…",
+        "toseftaSnippet": "…מקום הנחת פיו, או שהוסיף עליו כל…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|29b|7-7|2:16",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 29b:7",
+      "sectionId": "29b",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 18,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:16",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ט״ז",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 16,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:16:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:16:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.088,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.125,
+        "rawDiffOverlap": 0.125,
+        "compositeScore": 18,
+        "talmudSnippet": "…— בְּיוֹם טוֹב שֶׁחָל לִהְיוֹת בַּחוֹל.",
+        "toseftaSnippet": "…לומ' ביום טוב."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|31b|3-3|2:8",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 31b:3",
+      "sectionId": "31b",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 18,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.093,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.095,
+        "rawDiffOverlap": 0.077,
+        "compositeScore": 18,
+        "talmudSnippet": "…קׇרְחָה: וְעוֹד זֹאת הִתְקִין רַבָּן יוֹחָנָן בֶּן…",
+        "toseftaSnippet": "ועוד זאת היתה בירושלם יתירה על יבנה,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|25b|11-11|2:1",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 25b:11",
+      "sectionId": "25b",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.025,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.167,
+        "rawDiffOverlap": 0.154,
+        "compositeScore": 17,
+        "talmudSnippet": "…שֶׁחָשֵׁיכָה הֲרֵי זֶה מְעוּבָּר — לְמָה לִי…",
+        "toseftaSnippet": "…זוממין, הרי זה מקודש, קדשוהו בלילה, אינו…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:1|2-2|1:17",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 3:1:2",
+      "sectionId": "3:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:5"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "הירושלמי פ\"ג ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.02,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.133,
+        "rawDiffOverlap": 0.133,
+        "compositeScore": 17,
+        "talmudSnippet": "…אוֹ בֵית דִּין אוֹ כָל יִשְׂרָאֵל.",
+        "toseftaSnippet": "…מפי בית דין למחר."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|24a|11-11|1:11",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 24a:11",
+      "sectionId": "24a",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 16,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:11:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:11:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.049,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.111,
+        "rawDiffOverlap": 0.063,
+        "compositeScore": 16,
+        "talmudSnippet": "…שֶׁרֹאשׁ בֵּית דִּין אוֹמֵר ״מְקוּדָּשׁ״.",
+        "toseftaSnippet": "…קדשוהו בית דין הדין נכנס לפניו, ואם…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|7a|12-12|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 7a:12",
+      "sectionId": "7a",
+      "startSeg": 12,
+      "endSeg": 12,
+      "refGranularity": "segment",
+      "snappedFrom": 13,
+      "snappedDelta": -1,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.06,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.063,
+        "rawDiffOverlap": 0.063,
+        "compositeScore": 15,
+        "talmudSnippet": "…לִפְנֵי רֹאשׁ הַשָּׁנָה, וְאִם עִיבְּרוּהָ — אֵינָהּ…",
+        "toseftaSnippet": "ניסן ראש השנה למלכים ולרגלים לחדשים ולתרומת…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:1|11-11|1:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 1:1:11",
+      "sectionId": "1:1",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 13,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:5:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:5:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי ה\"א,"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.016,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.065,
+        "rawDiffOverlap": 0,
+        "compositeScore": 13,
+        "talmudSnippet": "…שִׁבְעָה אֵין אוֹמֵר לוֹ. הֲבֵא. מִיכָּן וְאֵילָךְ…",
+        "toseftaSnippet": "…באדר, אין לו אלא עד אחד בניסן."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "bavli|32a|4-4|2:10",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 32a:4",
+      "sectionId": "32a",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 11,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:10",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:י׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:10:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:10:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.167,
+        "lcsCommon": 6,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 11,
+        "talmudSnippet": "אָמַר לוֹ רַבִּי עֲקִיבָא: אִם אֵינוֹ תּוֹקֵעַ…",
+        "toseftaSnippet": "…אמ' לו ר' עקיבא מפני מה לא…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:2|3-3|1:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 1:2:3",
+      "sectionId": "1:2",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 11,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:11:1",
+        "Tosefta Kifshutah on Rosh Hashanah 1:11:3"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"א ה\"ב",
+        "בירושלמי פ\"א ה\"ב"
+      ],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.091,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 11,
+        "talmudSnippet": "…חָדְשֵׁי הַשָּׁנָה שָׁוִין לֹא יְהֵא חוֹדֶשׁ אֶחָד…",
+        "toseftaSnippet": "בראש השנה כל באי עולם עוברין לפניו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|20a|19-19|2:2",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 20a:19",
+      "sectionId": "20a",
+      "startSeg": 19,
+      "endSeg": 19,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:2:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.108,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…אוֹמְרִים: אֵין בֵּין עֲצֶרֶת לַעֲצֶרֶת וְאֵין בֵּין…",
+        "toseftaSnippet": "…יום, אין לו אלא יום אחד בלבד."
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|34b|6-6|2:15",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 34b:6",
+      "sectionId": "34b",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:15",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ט״ו",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:15:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:15:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.089,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…רַבָּנַן: תְּקִיעוֹת — אֵין מְעַכְּבוֹת זוֹ אֶת…",
+        "toseftaSnippet": "סדר תקיעות, שלש של שלש שלש, שש…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|25a|10-10|2:1",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 25a:10",
+      "sectionId": "25a",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:1:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:1:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.044,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…רֹאשׁ חֹדֶשׁ, וּבִקְּשׁוּ בֵּית דִּין לְקַדְּשׁוֹ. אָמַר…",
+        "toseftaSnippet": "…ת\"ל חודש, אין פחות משלשים."
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|25a|14-14|2:1",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 25a:14",
+      "sectionId": "25a",
+      "startSeg": 14,
+      "endSeg": 14,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:1:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:1:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.054,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…אֲפִילּוּ שׁוֹגְגִין, ״אַתֶּם״ — אֲפִילּוּ מְזִידִין, ״אַתֶּם״…",
+        "toseftaSnippet": "…אנוסין שוגגין מזידין ומוטעין, הרי זה מקודש,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|33b|2-2|2:6",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 33b:2",
+      "sectionId": "33b",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:6",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ו׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.077,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…רָבָא: הַתּוֹקֵעַ לָשִׁיר — יָצָא. דִּלְמָא תּוֹקֵעַ…",
+        "toseftaSnippet": "התוקע ומתעסק, והתוקע ומתלמד, והמלמד את בנו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|34a|21-21|2:15",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 34a:21",
+      "sectionId": "34a",
+      "startSeg": 21,
+      "endSeg": 21,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:15",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ט״ו",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:15:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:15:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.034,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…תְּרוּעָה בֵּין שְׁבָרִים לִתְקִיעָה! דַּהֲדַר עָבֵיד תְּקִיעָה…",
+        "toseftaSnippet": "…וברכות, בין שהקדים תקיעות לברכות ובין שהקדים…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|4:1|1-1|2:16",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "sectionId": "4:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:16",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ט״ז",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 16,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:16:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:16:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ד ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.043,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…לִהְיוֹת בַּשַּׁבָּת בַּמִּקְדָּשׁ הָיוּ תוֹקְעִין אֲבָל לֹא…",
+        "toseftaSnippet": "…לתקוע בשבת, ואין מעכבין את הנשים ואת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|3a|14-14|1:1",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 3a:14",
+      "sectionId": "3a",
+      "startSeg": 14,
+      "endSeg": 14,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.02,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…בְּחֹדֶשׁ נִיסָן שְׁנַת עֶשְׂרִים לְאַרְתַּחְשַׁסְתְּא וְגוֹ׳״.",
+        "toseftaSnippet": "ניסן ראש השנה למלכים ולרגלים לחדשים ולתרומת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|6a|6-6|1:2",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 6a:6",
+      "sectionId": "6a",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:2:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.018,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…מִ״לֹּא תְאַחֵר לְשַׁלְּמוֹ״ נָפְקָא!",
+        "toseftaSnippet": "…בל תאחר עד שיעברו עליו רגלי שנה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:2|4-4|1:17",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Rosh Hashanah 2:2:4",
+      "sectionId": "2:2",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:17"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.009,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…וְגָדוֹר. אָמַר רַב חוּנָה. כַּד סַלְקִינָן לְהָכָא…",
+        "toseftaSnippet": "…לא אמר כלום, לאחריה, דבריו קיימין. לצפונה,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|19b|5-5|1:17",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 19b:5",
+      "sectionId": "19b",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:י״ז",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…כָּהֲנָא אָמַר רַב: מִימוֹת עֶזְרָא וְאֵילָךְ לֹא…",
+        "toseftaSnippet": "…לא אמר כלום, לאחריה, דבריו קיימין. לצפונה,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|31a|19-19|2:8",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 31a:19",
+      "sectionId": "31a",
+      "startSeg": 19,
+      "endSeg": 19,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "וּכְנֶגְדָּן גָּלְתָה סַנְהֶדְרִין, מִגְּמָרָא: מִלִּשְׁכַּת הַגָּזִית לַחֲנוּת,…",
+        "toseftaSnippet": "ועוד זאת היתה בירושלם יתירה על יבנה,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|34a|6-6|2:3",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 34a:6",
+      "sectionId": "34a",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:3",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) ב׳:ג׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:3:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:3:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…עַצְמָהּ, אוֹ אֵינוֹ אֶלָּא תְּקִיעָה וּתְרוּעָה אַחַת…",
+        "toseftaSnippet": "…וחכמים או' שלש, על כל מטה ומטה.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "bavli|8a|15-15|1:3",
+      "talmud": "bavli",
+      "talmudRef": "Rosh Hashanah 8a:15",
+      "sectionId": "8a",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:3",
+      "toseftaHeRef": "תוספתא ראש השנה (ליברמן) א׳:ג׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:3:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:3:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Rosh Hashanah (Lieberman) 1:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "וְאִיבָּעֵית אֵימָא: רַב חִסְדָּא כְּרַבִּי זֵירָא מַתְנֵי…",
+        "toseftaSnippet": "כיצד לחדשים, אע\"פ שנ' בחדש הראשון ובחדש…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ],
+  "twoHop": [
+    {
+      "key": "Rosh Hashanah 28b:4 <> Jerusalem Talmud Rosh Hashanah 3:7:1",
+      "bavliRef": "Rosh Hashanah 28b:4",
+      "bavliSectionId": "28b",
+      "bavliStart": 4,
+      "bavliEnd": 4,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:7:1",
+      "yerushalmiSectionId": "3:7",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:6",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:6:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.486,
+        "lcsCommon": 25,
+        "phraseWords": 23,
+        "phraseOverlap": 0.697,
+        "rawDiffOverlap": 0.697,
+        "compositeScore": 92,
+        "talmudSnippet": "…הָיָה עוֹבֵר אֲחוֹרֵי בֵּית הַכְּנֶסֶת, אוֹ שֶׁהָיָה…",
+        "toseftaSnippet": "…שֶׁהָיָה עוֹבֵר אֲחוֹרֵי בֵית הַכְּנֶסֶת אוֹ שֶׁהָיָה…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 28a:6 <> Jerusalem Talmud Rosh Hashanah 3:7:1",
+      "bavliRef": "Rosh Hashanah 28a:6",
+      "bavliSectionId": "28a",
+      "bavliStart": 6,
+      "bavliEnd": 6,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:7:1",
+      "yerushalmiSectionId": "3:7",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:6",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:6:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.289,
+        "lcsCommon": 20,
+        "phraseWords": 20,
+        "phraseOverlap": 0.69,
+        "rawDiffOverlap": 0.69,
+        "compositeScore": 91,
+        "talmudSnippet": "…שְׁמַע: הַתּוֹקֵעַ לְתוֹךְ הַבּוֹר אוֹ לְתוֹךְ הַדּוּת…",
+        "toseftaSnippet": "משנה: הַתּוֹקֵעַ לְתוֹךְ הַבּוֹר אוֹ לְתוֹךְ הַדּוּת…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 27b:4 <> Jerusalem Talmud Rosh Hashanah 3:7:2",
+      "bavliRef": "Rosh Hashanah 27b:4",
+      "bavliSectionId": "27b",
+      "bavliStart": 4,
+      "bavliEnd": 4,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:7:2",
+      "yerushalmiSectionId": "3:7",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:6"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.2,
+        "lcsCommon": 14,
+        "phraseWords": 13,
+        "phraseOverlap": 0.52,
+        "rawDiffOverlap": 0.52,
+        "compositeScore": 82,
+        "talmudSnippet": "…שׁוֹפָר, אִם קוֹל פְּנִימִי שָׁמַע — יָצָא,…",
+        "toseftaSnippet": "…[וְתָקַע]. אִם קוֹל הַפְּנִימִי שָׁמַע יָצָא. אִם…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 32a:13 <> Jerusalem Talmud Rosh Hashanah 4:6:3",
+      "bavliRef": "Rosh Hashanah 32a:13",
+      "bavliSectionId": "32a",
+      "bavliStart": 13,
+      "bavliEnd": 13,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:6:3",
+      "yerushalmiSectionId": "4:6",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:11",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:11:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:11:2",
+        "Tosefta Kifshutah on Rosh Hashanah 2:11:6"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.41,
+        "lcsCommon": 19,
+        "phraseWords": 12,
+        "phraseOverlap": 0.353,
+        "rawDiffOverlap": 0.462,
+        "compositeScore": 75,
+        "talmudSnippet": "…עֲקִיבָא. אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל: כָּךְ…",
+        "toseftaSnippet": "…עֲקִיבָה. אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל. כָּךְ…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 27b:4 <> Jerusalem Talmud Rosh Hashanah 3:6:1",
+      "bavliRef": "Rosh Hashanah 27b:4",
+      "bavliSectionId": "27b",
+      "bavliStart": 4,
+      "bavliEnd": 4,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:6:1",
+      "yerushalmiSectionId": "3:6",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.348,
+        "lcsCommon": 9,
+        "phraseWords": 9,
+        "phraseOverlap": 0.474,
+        "rawDiffOverlap": 0.474,
+        "compositeScore": 67,
+        "talmudSnippet": "נִיקַּב וּסְתָמוֹ, אִם מְעַכֵּב אֶת הַתְּקִיעָה —…",
+        "toseftaSnippet": "…פָּסוּל. נִיקַּב וּסְתָמוֹ אִם עִיכֵּב אֶת הַתְּקִיעָה…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 31b:3 <> Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "bavliRef": "Rosh Hashanah 31b:3",
+      "bavliSectionId": "31b",
+      "bavliStart": 3,
+      "bavliEnd": 3,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "yerushalmiSectionId": "4:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.213,
+        "lcsCommon": 8,
+        "phraseWords": 7,
+        "phraseOverlap": 0.333,
+        "rawDiffOverlap": 0.346,
+        "compositeScore": 56,
+        "talmudSnippet": "…זֹאת הִתְקִין רַבָּן יוֹחָנָן בֶּן זַכַּאי, שֶׁאֲפִילּוּ…",
+        "toseftaSnippet": "…לֹא הִתְקִין רַבָּן יוֹחָנָן בֶּן זַכַּאי שֶׁיְּהוּ…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 12a:10 <> Jerusalem Talmud Rosh Hashanah 1:2:5",
+      "bavliRef": "Rosh Hashanah 12a:10",
+      "bavliSectionId": "12a",
+      "bavliStart": 10,
+      "bavliEnd": 10,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:2:5",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:9",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:9:2"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.24,
+        "lcsCommon": 6,
+        "phraseWords": 5,
+        "phraseOverlap": 0.455,
+        "rawDiffOverlap": 0.385,
+        "compositeScore": 49,
+        "talmudSnippet": "…יָרָק עֶרֶב רֹאשׁ הַשָּׁנָה עַד שֶׁלֹּא תָּבֹא…",
+        "toseftaSnippet": "…יִשְׂרָאֵל עֶרֶב רֹאשׁ הַשָּׁנָה עַד שֶׁלֹּא חֲשֵׁיכָה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 27b:7 <> Jerusalem Talmud Rosh Hashanah 3:6:1",
+      "bavliRef": "Rosh Hashanah 27b:7",
+      "bavliSectionId": "27b",
+      "bavliStart": 7,
+      "bavliEnd": 7,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:6:1",
+      "yerushalmiSectionId": "3:6",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.292,
+        "lcsCommon": 8,
+        "phraseWords": 6,
+        "phraseOverlap": 0.316,
+        "rawDiffOverlap": 0.316,
+        "compositeScore": 47,
+        "talmudSnippet": "דִּיבֵּק שִׁבְרֵי שׁוֹפָרוֹת — פָּסוּל. תָּנוּ רַבָּנַן:…",
+        "toseftaSnippet": "…פָּסוּל. דִּיבֵּק שִׁיבְרֵי שׁוֹפָרוֹת פָּסוּל. נִיקַּב וּסְתָמוֹ…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 30a:2 <> Jerusalem Talmud Rosh Hashanah 4:2:1",
+      "bavliRef": "Rosh Hashanah 30a:2",
+      "bavliSectionId": "30a",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:2:1",
+      "yerushalmiSectionId": "4:2",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.229,
+        "lcsCommon": 9,
+        "phraseWords": 6,
+        "phraseOverlap": 0.231,
+        "rawDiffOverlap": 0.231,
+        "compositeScore": 45,
+        "talmudSnippet": "…רָבָא: וְעוֹד זֹאת הָיְתָה יְרוּשָׁלַיִם יְתֵירָה עַל…",
+        "toseftaSnippet": "משנה: וְעוֹד זֹאת הָ‍יְתָה יְרוּשָׁלִַם יְתֵרָה עַל…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 30a:9 <> Jerusalem Talmud Rosh Hashanah 4:2:1",
+      "bavliRef": "Rosh Hashanah 30a:9",
+      "bavliSectionId": "30a",
+      "bavliStart": 9,
+      "bavliEnd": 9,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:2:1",
+      "yerushalmiSectionId": "4:2",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.109,
+        "lcsCommon": 7,
+        "phraseWords": 6,
+        "phraseOverlap": 0.231,
+        "rawDiffOverlap": 0.231,
+        "compositeScore": 40,
+        "talmudSnippet": "…הַשָּׁנָה לֹא הָיוּ תּוֹקְעִין אֶלָּא בְּבֵית דִּין…",
+        "toseftaSnippet": "…וּבְיַבְנֶה לֹא הָיוּ תוֹקְעִין אֶלָּא בְּבֵית דִּין…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 16a:15 <> Jerusalem Talmud Rosh Hashanah 1:3:7",
+      "bavliRef": "Rosh Hashanah 16a:15",
+      "bavliSectionId": "16a",
+      "bavliStart": 15,
+      "bavliEnd": 15,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:3:7",
+      "yerushalmiSectionId": "1:3",
+      "yerushalmiStart": 7,
+      "yerushalmiEnd": 7,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:12",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:12:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:12:2"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.079,
+        "lcsCommon": 11,
+        "phraseWords": 5,
+        "phraseOverlap": 0.132,
+        "rawDiffOverlap": 0.128,
+        "compositeScore": 39,
+        "talmudSnippet": "…אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא: נַסְּכוּ לְפָנַי מַיִם…",
+        "toseftaSnippet": "…מַה הַקַּדוֹשׁ בָּרוּךְ הוּא עוֹשֶׂה. מְפַזְּרָן לְיַמִּים…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "Rosh Hashanah 2b:3 <> Jerusalem Talmud Rosh Hashanah 1:1:5",
+      "bavliRef": "Rosh Hashanah 2b:3",
+      "bavliSectionId": "2b",
+      "bavliStart": 3,
+      "bavliEnd": 3,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:1:5",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:3"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.044,
+        "lcsCommon": 7,
+        "phraseWords": 5,
+        "phraseOverlap": 0.161,
+        "rawDiffOverlap": 0.152,
+        "compositeScore": 35,
+        "talmudSnippet": "…רַבָּנַן: מֵת בַּאֲדָר וְעָמַד אַחֵר תַּחְתָּיו בַּאֲדָר…",
+        "toseftaSnippet": "…לַמְּלָכִים. מֵת בְּאָדָר וְעָמַד מֶלֶךְ בְּאָדָר. נִמְנֵית…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 22b:2 <> Jerusalem Talmud Rosh Hashanah 2:1:1",
+      "bavliRef": "Rosh Hashanah 22b:2",
+      "bavliSectionId": "22b",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 2:1:1",
+      "yerushalmiSectionId": "2:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:16",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:16:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:16:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.114,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.121,
+        "rawDiffOverlap": 0.121,
+        "compositeScore": 28,
+        "talmudSnippet": "…— ״אִם אֵינָן מַכִּירִין אוֹתוֹ״, מַאי ״אוֹתוֹ״?…",
+        "toseftaSnippet": "משנה: אִם אֵינָן מַכִּירִין אוֹתוֹ מְשַׁלְּחִין עִמּוֹ…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 22b:7 <> Jerusalem Talmud Rosh Hashanah 2:1:7",
+      "bavliRef": "Rosh Hashanah 22b:7",
+      "bavliSectionId": "22b",
+      "bavliStart": 7,
+      "bavliEnd": 7,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 2:1:7",
+      "yerushalmiSectionId": "2:1",
+      "yerushalmiStart": 7,
+      "yerushalmiEnd": 7,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:15",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:15:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:15:2"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.067,
+        "lcsCommon": 5,
+        "phraseWords": 3,
+        "phraseOverlap": 0.1,
+        "rawDiffOverlap": 0.094,
+        "compositeScore": 28,
+        "talmudSnippet": "…בַּיְיתּוֹסִין לְהַטְעוֹת אֶת חֲכָמִים, שָׂכְרוּ שְׁנֵי בְּנֵי…",
+        "toseftaSnippet": "…מְבַקְּשִׁין לְהַטְעוֹת אֶת חֲכָמִים. אָמַרְתִּי. מוֹטָּב שֶׁאֵלֵךְ…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 29b:7 <> Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "bavliRef": "Rosh Hashanah 29b:7",
+      "bavliSectionId": "29b",
+      "bavliStart": 7,
+      "bavliEnd": 7,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "yerushalmiSectionId": "4:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:16",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:16:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:16:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.113,
+        "lcsCommon": 5,
+        "phraseWords": 3,
+        "phraseOverlap": 0.103,
+        "rawDiffOverlap": 0.073,
+        "compositeScore": 25,
+        "talmudSnippet": "…טוֹב שֶׁחָל לִהְיוֹת בַּשַּׁבָּת, כָּאן — בְּיוֹם…",
+        "toseftaSnippet": "…הַשָּׁנָה שֶׁחָל לִהְיוֹת בַּשַּׁבָּת בַּמִּקְדָּשׁ הָיוּ תוֹקְעִין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 6a:6 <> Jerusalem Talmud Rosh Hashanah 1:1:7",
+      "bavliRef": "Rosh Hashanah 6a:6",
+      "bavliSectionId": "6a",
+      "bavliStart": 6,
+      "bavliEnd": 6,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:1:7",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 7,
+      "yerushalmiEnd": 7,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:2",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:2:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.049,
+        "lcsCommon": 6,
+        "phraseWords": 3,
+        "phraseOverlap": 0.125,
+        "rawDiffOverlap": 0.12,
+        "compositeScore": 24,
+        "talmudSnippet": "…מִ״וּבָאתָ שָּׁמָּה ... וַהֲבֵאתֶם שָׁמָּה״ נָפְקָא! ״תִּשְׁמוֹר״…",
+        "toseftaSnippet": "…וּבָאתָ שָּׁמָּה וַהֲבֵאתֶם שָׁמָּה. אִם לְהַתִּיר כְּבָר…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 21b:4 <> Jerusalem Talmud Rosh Hashanah 2:1:8",
+      "bavliRef": "Rosh Hashanah 21b:4",
+      "bavliSectionId": "21b",
+      "bavliStart": 4,
+      "bavliEnd": 4,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 2:1:8",
+      "yerushalmiSectionId": "2:1",
+      "yerushalmiStart": 8,
+      "yerushalmiEnd": 8,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.069,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.125,
+        "rawDiffOverlap": 0.118,
+        "compositeScore": 22,
+        "talmudSnippet": "…כּוּלָּן יוֹצְאִין מִבָּעֶרֶב — עַל נִיסָן וְעַל…",
+        "toseftaSnippet": "…שֶׁיְּהוּ יוֹצְאִין עָלָיו מִבָּעֶרֶב בְּחֶזְקַת שֶׁנִּתְקַדֵּשׁ. אָמַר…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 22b:15 <> Jerusalem Talmud Rosh Hashanah 2:1:8",
+      "bavliRef": "Rosh Hashanah 22b:15",
+      "bavliSectionId": "22b",
+      "bavliStart": 15,
+      "bavliEnd": 15,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 2:1:8",
+      "yerushalmiSectionId": "2:1",
+      "yerushalmiStart": 8,
+      "yerushalmiEnd": 8,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:1",
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:4"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.046,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.154,
+        "rawDiffOverlap": 0.133,
+        "compositeScore": 21,
+        "talmudSnippet": "…רַבָּנַן: אֵין מַשִּׂיאִין מַשּׂוּאוֹת אֶלָּא עַל הַחֹדֶשׁ…",
+        "toseftaSnippet": "…יָ‍דְעִין. אֵין מַשִּׂיאִין לֵילֵי זְמַנּוֹ אֶלָּא לֵילֵי…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 30a:9 <> Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "bavliRef": "Rosh Hashanah 30a:9",
+      "bavliSectionId": "30a",
+      "bavliStart": 9,
+      "bavliEnd": 9,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "yerushalmiSectionId": "4:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.105,
+        "lcsCommon": 8,
+        "phraseWords": 2,
+        "phraseOverlap": 0.04,
+        "rawDiffOverlap": 0.04,
+        "compositeScore": 18,
+        "talmudSnippet": "…הָיוּ תּוֹקְעִין אֶלָּא בְּבֵית דִּין שֶׁקִּידְּשׁוּ בּוֹ…",
+        "toseftaSnippet": "…שֶׁיְּהוּ תוֹקְעִין אֶלָּא בְיַבְנֶה בִּלְבָד. אָ‍מְרוּ לוֹ…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 31b:3 <> Jerusalem Talmud Rosh Hashanah 4:2:1",
+      "bavliRef": "Rosh Hashanah 31b:3",
+      "bavliSectionId": "31b",
+      "bavliStart": 3,
+      "bavliEnd": 3,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:2:1",
+      "yerushalmiSectionId": "4:2",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.098,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.095,
+        "rawDiffOverlap": 0.077,
+        "compositeScore": 18,
+        "talmudSnippet": "…קׇרְחָה: וְעוֹד זֹאת הִתְקִין רַבָּן יוֹחָנָן בֶּן…",
+        "toseftaSnippet": "משנה: וְעוֹד זֹאת הָ‍יְתָה יְרוּשָׁלִַם יְתֵרָה עַל…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 3a:14 <> Jerusalem Talmud Rosh Hashanah 1:1:5",
+      "bavliRef": "Rosh Hashanah 3a:14",
+      "bavliSectionId": "3a",
+      "bavliStart": 14,
+      "bavliEnd": 14,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:1:5",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.035,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.067,
+        "rawDiffOverlap": 0.061,
+        "compositeScore": 18,
+        "talmudSnippet": "…עֶשְׂרִים וְגוֹ׳״, וּכְתִיב: ״וַיְהִי בְּחֹדֶשׁ נִיסָן שְׁנַת…",
+        "toseftaSnippet": "…שָׁנָה וגו׳. וּכְתִיב בְּחֶבְרוֹן מָלַךְ עַל יְהוּדָה…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 33b:2 <> Jerusalem Talmud Rosh Hashanah 3:7:1",
+      "bavliRef": "Rosh Hashanah 33b:2",
+      "bavliSectionId": "33b",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:7:1",
+      "yerushalmiSectionId": "3:7",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:6",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:6:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.045,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.091,
+        "rawDiffOverlap": 0.087,
+        "compositeScore": 15,
+        "talmudSnippet": "וְהַמִּתְעַסֵּק לֹא יָצָא. הָא תּוֹקֵעַ לָשִׁיר —…",
+        "toseftaSnippet": "…שָׁמַע לֹא יָצָא. וְכֵן מִי שֶׁהָיָה עוֹבֵר…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "Rosh Hashanah 7a:12 <> Jerusalem Talmud Rosh Hashanah 1:1:2",
+      "bavliRef": "Rosh Hashanah 7a:12",
+      "bavliSectionId": "7a",
+      "bavliStart": 12,
+      "bavliEnd": 12,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:1:2",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.034,
+        "lcsCommon": 6,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 9,
+        "talmudSnippet": "…כֵּן, אֵין מְעַבְּרִין אֶלָּא אֲדָר.",
+        "toseftaSnippet": "…שֶׁבַּחֳדָשִׁים אֵין מוֹנִין אֶלָּא מִנִּיסָן אַף שֵׁינִי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 18a:13 <> Jerusalem Talmud Rosh Hashanah 1:2:3",
+      "bavliRef": "Rosh Hashanah 18a:13",
+      "bavliSectionId": "18a",
+      "bavliStart": 13,
+      "bavliEnd": 13,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:2:3",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:11",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:11:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.04,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…הַשָּׁנָה כׇּל בָּאֵי הָעוֹלָם עוֹבְרִין לְפָנָיו כִּבְנֵי…",
+        "toseftaSnippet": "…שֶׁיְּהוּ כָּל חָדְשֵׁי הַשָּׁנָה שָׁוִין לֹא יְהֵא…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 30a:2 <> Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "bavliRef": "Rosh Hashanah 30a:2",
+      "bavliSectionId": "30a",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "yerushalmiSectionId": "4:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.058,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…דְּבִירוּשָׁלַיִם תּוֹקְעִין יְחִידִין, וּבְיַבְנֶה אֵין תּוֹקְעִין יְחִידִין.",
+        "toseftaSnippet": "…הָיוּ תוֹקְעִין אֲבָל לֹא בַמְּדִינָה. מְשֶּׁחָרַב בֵּית…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 32b:10 <> Jerusalem Talmud Rosh Hashanah 4:7:3",
+      "bavliRef": "Rosh Hashanah 32b:10",
+      "bavliSectionId": "32b",
+      "bavliStart": 10,
+      "bavliEnd": 10,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:7:3",
+      "yerushalmiSectionId": "4:7",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:13",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:13:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:13:8"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.051,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0.143,
+        "compositeScore": 5,
+        "talmudSnippet": "…הַשּׁוֹפָרוֹת, דִּבְרֵי רַבִּי יוֹסֵי. רַבִּי יְהוּדָה אוֹמֵר:…",
+        "toseftaSnippet": "…מַלְכִיּוֹת. דִּבְרֵי רִבִּי יְהוּדָה. רִבִּי יוֹסֵי אוֹמֵר.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 7a:3 <> Jerusalem Talmud Rosh Hashanah 1:1:2",
+      "bavliRef": "Rosh Hashanah 7a:3",
+      "bavliSectionId": "7a",
+      "bavliStart": 3,
+      "bavliEnd": 3,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:1:2",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.018,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…בְּנִיסָן רֹאשׁ הַשָּׁנָה לָחֳדָשִׁים, וּלְעִיבּוּרִין, וְלִתְרוּמַת שְׁקָלִים.…",
+        "toseftaSnippet": "…לָכֶם רֹאשׁ חֳדָשִׁים. לָכֶם הוּא רֹאשׁ וְאֵינוֹ…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 24a:11 <> Jerusalem Talmud Rosh Hashanah 1:2:3",
+      "bavliRef": "Rosh Hashanah 24a:11",
+      "bavliSectionId": "24a",
+      "bavliStart": 11,
+      "bavliEnd": 11,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:2:3",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:11",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:11:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:11:3"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.027,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…אָמַר רַבִּי יוֹסֵי בֶּן שָׁאוּל אָמַר רַבִּי:…",
+        "toseftaSnippet": "…וגו׳. רִבִּי יוֹנָה וְרִבִּי יוֹסֵה תְּרֵיהוֹן בְּשֵׁם…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 27b:4 <> Jerusalem Talmud Rosh Hashanah 3:3:3",
+      "bavliRef": "Rosh Hashanah 27b:4",
+      "bavliSectionId": "27b",
+      "bavliStart": 4,
+      "bavliEnd": 4,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:3:3",
+      "yerushalmiSectionId": "3:3",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.069,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…— פָּסוּל, וְאִם לָאו — כָּשֵׁר. נָתַן…",
+        "toseftaSnippet": "…מִבִּפְנִים פָּסוּל. מִבַּחוּץ כָּשֵׁר. צִּיפָּהוּ מְקוֹם הַנָּחַת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 27b:7 <> Jerusalem Talmud Rosh Hashanah 3:3:3",
+      "bavliRef": "Rosh Hashanah 27b:7",
+      "bavliSectionId": "27b",
+      "bavliStart": 7,
+      "bavliEnd": 7,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:3:3",
+      "yerushalmiSectionId": "3:3",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:4",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:4:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.069,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…— פָּסוּל. רַבִּי נָתָן אוֹמֵר: בְּמִינוֹ —…",
+        "toseftaSnippet": "…מִבִּפְנִים פָּסוּל. מִבַּחוּץ כָּשֵׁר. צִּיפָּהוּ מְקוֹם הַנָּחַת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 2a:1 <> Jerusalem Talmud Rosh Hashanah 1:1:5",
+      "bavliRef": "Rosh Hashanah 2a:1",
+      "bavliSectionId": "2a",
+      "bavliStart": 1,
+      "bavliEnd": 1,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:1:5",
+      "yerushalmiSectionId": "1:1",
+      "yerushalmiStart": 5,
+      "yerushalmiEnd": 5,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:1",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:1:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.015,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…הַשָּׁנָה לַמְּלָכִים וְלָרְגָלִים.",
+        "toseftaSnippet": "כֵּיצַד לַמְּלָכִים. מֵת בְּאָדָר וְעָמַד מֶלֶךְ בְּאָדָר.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 33a:5 <> Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "bavliRef": "Rosh Hashanah 33a:5",
+      "bavliSectionId": "33a",
+      "bavliStart": 5,
+      "bavliEnd": 5,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "yerushalmiSectionId": "4:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:16",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:16:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:16:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.02,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…בְּיוֹם טוֹב! אֲמַר אַבָּיֵי, לָא קַשְׁיָא: הָא…",
+        "toseftaSnippet": "…יוֹם טוֹב שֶׁל רֹאשׁ הַשָּׁנָה שֶׁחָל לִהְיוֹת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 34a:6 <> Jerusalem Talmud Rosh Hashanah 3:5:1",
+      "bavliRef": "Rosh Hashanah 34a:6",
+      "bavliSectionId": "34a",
+      "bavliStart": 6,
+      "bavliEnd": 6,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:5:1",
+      "yerushalmiSectionId": "3:5",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:3",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:3:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:3:2"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.026,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…בִּגְזֵירָה שָׁוָה מִמִּדְבָּר, דְּתַנְיָא: ״וּתְקַעְתֶּם תְּרוּעָה״ —…",
+        "toseftaSnippet": "משנה: שָׁוֶה הַיּוֹבֵל לְרֹאשׁ הַשָּׁנָה לַתְּקִיעָה וְלַבְּרָכוֹת.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 8b:2 <> Jerusalem Talmud Rosh Hashanah 1:2:3",
+      "bavliRef": "Rosh Hashanah 8b:2",
+      "bavliSectionId": "8b",
+      "bavliStart": 2,
+      "bavliEnd": 2,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 1:2:3",
+      "yerushalmiSectionId": "1:2",
+      "yerushalmiStart": 3,
+      "yerushalmiEnd": 3,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:11",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:11:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:11:3"
+      ],
+      "alreadyInBaseline": true,
+      "baselineCategories": [
+        "direct-talmud"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.013,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…שֶׁאֵין בֵּית דִּין שֶׁל מַעְלָה נִכְנָסִין לַדִּין…",
+        "toseftaSnippet": "…כְּדִבְרֵי בֵית שַׁמַּי. בֵּית הִלֵּל אוֹמְרִים בַּחֲמִשָּׁה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 19b:5 <> Jerusalem Talmud Rosh Hashanah 3:1:2",
+      "bavliRef": "Rosh Hashanah 19b:5",
+      "bavliSectionId": "19b",
+      "bavliStart": 5,
+      "bavliEnd": 5,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:1:2",
+      "yerushalmiSectionId": "3:1",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "וְכִי תֵּימָא דִּלְמָא עַבְּרוּהּ לֶאֱלוּל, וְהָאָמַר רַבִּי…",
+        "toseftaSnippet": "הלכה: רָאוּהוּ בֵית דִּין וְכָל יִשְׂרָאֵל כול׳.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 22b:15 <> Jerusalem Talmud Rosh Hashanah 3:1:2",
+      "bavliRef": "Rosh Hashanah 22b:15",
+      "bavliSectionId": "22b",
+      "bavliStart": 15,
+      "bavliEnd": 15,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 3:1:2",
+      "yerushalmiSectionId": "3:1",
+      "yerushalmiStart": 2,
+      "yerushalmiEnd": 2,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:5"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "תָּנוּ רַבָּנַן: אֵין מַשִּׂיאִין מַשּׂוּאוֹת אֶלָּא עַל…",
+        "toseftaSnippet": "הלכה: רָאוּהוּ בֵית דִּין וְכָל יִשְׂרָאֵל כול׳.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 24a:4 <> Jerusalem Talmud Rosh Hashanah 2:5:1",
+      "bavliRef": "Rosh Hashanah 24a:4",
+      "bavliSectionId": "24a",
+      "bavliStart": 4,
+      "bavliEnd": 4,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 2:5:1",
+      "yerushalmiSectionId": "2:5",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 1:17:10",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 1:17:10"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…אֶחָד אוֹמֵר שָׁלֹשׁ, וְאֶחָד אוֹמֵר חָמֵשׁ —…",
+        "toseftaSnippet": "…דִּין אוֹמֵר מְקוּדָּשׁ וְכָל הָעָם עוֹנִין אַחֲרָיו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 31a:19 <> Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "bavliRef": "Rosh Hashanah 31a:19",
+      "bavliSectionId": "31a",
+      "bavliStart": 19,
+      "bavliEnd": 19,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:1:1",
+      "yerushalmiSectionId": "4:1",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "וּכְנֶגְדָּן גָּלְתָה סַנְהֶדְרִין, מִגְּמָרָא: מִלִּשְׁכַּת הַגָּזִית לַחֲנוּת,…",
+        "toseftaSnippet": "משנה: יוֹם טוֹב שֶׁל רֹאשׁ הַשָּׁנָה שֶׁחָל…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "Rosh Hashanah 31a:19 <> Jerusalem Talmud Rosh Hashanah 4:2:1",
+      "bavliRef": "Rosh Hashanah 31a:19",
+      "bavliSectionId": "31a",
+      "bavliStart": 19,
+      "bavliEnd": 19,
+      "yerushalmiRef": "Jerusalem Talmud Rosh Hashanah 4:2:1",
+      "yerushalmiSectionId": "4:2",
+      "yerushalmiStart": 1,
+      "yerushalmiEnd": 1,
+      "toseftaRef": "Tosefta Rosh Hashanah (Lieberman) 2:8",
+      "primaryTkRef": "Tosefta Kifshutah on Rosh Hashanah 2:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Rosh Hashanah 2:8:1"
+      ],
+      "alreadyInBaseline": false,
+      "baselineCategories": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "וּכְנֶגְדָּן גָּלְתָה סַנְהֶדְרִין, מִגְּמָרָא: מִלִּשְׁכַּת הַגָּזִית לַחֲנוּת,…",
+        "toseftaSnippet": "משנה: וְעוֹד זֹאת הָ‍יְתָה יְרוּשָׁלִַם יְתֵרָה עַל…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ]
+}

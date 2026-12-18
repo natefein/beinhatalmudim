@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-shabbat-105b.1_12--jerusalem-talmud-moed-katan-3.7.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "105b",
+      "startSegment": 1,
+      "endSegment": 12,
+      "canonicalRef": "Shabbat 105b:1-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Moed Katan",
+      "sectionId": "3:7",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Jerusalem Talmud Moed Katan 3:7:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.3.7.15",
+    "reverseId": "p-jerusalem-talmud-moed-katan-3.7.15--shabbat-105b.1_12",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-105b.1_12--jerusalem-talmud-shabbat-2.5.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -137,13 +168,12 @@
       "canonicalRef": "Shabbat 105b:4-6"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Moed Katan",
-      "sectionId": "Moed Katan 25a",
+      "sectionId": "25a",
       "startSegment": 1,
       "endSegment": 6,
-      "canonicalRef": "Moed Katan 25a:1-6",
-      "heRef": "מועד קטן כ״ה א:א׳-ו׳"
+      "canonicalRef": "Moed Katan 25a:1-6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -155,8 +185,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Moed_Katan.25a.1-6",
-    "reverseId": null,
-    "snippetId": "Moed Katan 25a:1-6",
+    "reverseId": "p-moed-katan-25a.1_6--shabbat-105b.4_6",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

@@ -31,6 +31,37 @@
     "snippetId": null
   },
   {
+    "id": "p-megillah-29b.1_29--jerusalem-talmud-shekalim-1.1.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "29b",
+      "startSegment": 1,
+      "endSegment": 29,
+      "canonicalRef": "Megillah 29b:1-29"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "1:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Shekalim 1:1:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.1.1.7",
+    "reverseId": "p-jerusalem-talmud-shekalim-1.1.7--megillah-29b.1_29",
+    "snippetId": null
+  },
+  {
     "id": "p-megillah-29b.2_3--rosh-hashanah-7a.17",
     "sourceRef": {
       "corpus": "bavli",
@@ -41,13 +72,12 @@
       "canonicalRef": "Megillah 29b:2-3"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Rosh Hashanah",
-      "sectionId": "Rosh Hashanah 7a",
+      "sectionId": "7a",
       "startSegment": 17,
       "endSegment": 17,
-      "canonicalRef": "Rosh Hashanah 7a:17",
-      "heRef": "ראש השנה ז׳ א:י״ז"
+      "canonicalRef": "Rosh Hashanah 7a:17"
     },
     "category": "direct-talmud",
     "sources": [
@@ -59,8 +89,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.7a.17",
-    "reverseId": null,
-    "snippetId": "Rosh Hashanah 7a:17",
+    "reverseId": "p-rosh-hashanah-7a.17--megillah-29b.2_3",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

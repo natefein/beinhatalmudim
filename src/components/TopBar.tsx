@@ -7,7 +7,7 @@
 
 import { FILTERABLE } from '../app/categories';
 import { type UiLang, sectionPickerLabel, useI18n } from '../app/i18n';
-import { TRACTATES, type TractateId, isAvailableTractate } from '../app/tractates';
+import { TRACTATES, type TractateId, hasTalmud, isAvailableTractate } from '../app/tractates';
 import type { DisplayMode } from '../app/preferences';
 import type { DataManifest, ParallelCategory, Section, SectionSummary, Talmud } from '../core/types';
 import { CategoryBadge } from './CategoryBadge';
@@ -34,7 +34,8 @@ interface TopBarProps {
 }
 
 /** Bavli / Yerushalmi: the one solid control (primary navigation). */
-const solidBtn = 'min-h-9 px-3 text-sm transition-colors aria-pressed:bg-ink aria-pressed:text-white hover:bg-chrome aria-pressed:hover:bg-ink';
+const solidBtn =
+  'min-h-9 px-3 text-sm transition-colors aria-pressed:bg-ink aria-pressed:text-white hover:bg-chrome aria-pressed:hover:bg-ink disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent';
 /** Text display mode: soft track with a white chip for the active option. */
 const trackBtn =
   'min-h-8 rounded-full px-3 text-[13px] text-ink-soft transition-colors hover:text-ink aria-pressed:bg-white aria-pressed:text-ink aria-pressed:shadow-[0_1px_2px_rgb(0_0_0/0.12),0_0_0_1px_rgb(0_0_0/0.06)]';
@@ -89,24 +90,35 @@ export function TopBar(props: TopBarProps) {
       </div>
 
       <div role="group" aria-label={t.talmudGroup} className="flex overflow-hidden rounded-md border border-rule">
-        {(['bavli', 'yerushalmi'] as const).map((c) => (
-          <button key={c} type="button" className={solidBtn} aria-pressed={talmud === c} onClick={() => props.onSwitchTalmud(c)}>
-            {t.talmudName[c]}
-          </button>
-        ))}
+        {(['bavli', 'yerushalmi'] as const).map((c) => {
+          const available = hasTalmud(tractate, c);
+          return (
+            <button
+              key={c}
+              type="button"
+              className={solidBtn}
+              aria-pressed={talmud === c}
+              disabled={!available}
+              title={!available ? t.talmudUnavailable(t.talmudName[c], t.tractateName[tractate]) : undefined}
+              onClick={() => available && props.onSwitchTalmud(c)}
+            >
+              {t.talmudName[c]}
+            </button>
+          );
+        })}
       </div>
 
       {/* Location cluster: tractate | ← daf/halakha → in one bordered control. Physical left borders, not
           divide-x: Tailwind's dividers are logical and land on the wrong side of the dir="rtl" selects. */}
       <div role="group" aria-label={t.location} className="flex items-stretch overflow-hidden rounded-md border border-rule bg-white [&>*+*]:border-l [&>*+*]:border-rule">
-        {/* Tractate (D-024, D-028): all 8 tractates enabled (Berakhot static + 7 live via Sefaria v3). */}
+        {/* Tractate (D-024, D-028, D-035): Berakhot static + all 12 Seder Moed tractates live via Sefaria v3. */}
         <select
           aria-label={t.tractate}
           title={t.tractate}
           value={tractate}
           onChange={(e) => props.onSwitchTractate(e.target.value as TractateId)}
           dir={rtl}
-          className={`${clusterSelect} w-[6.75rem] font-medium`}
+          className={`${clusterSelect} w-[7.5rem] font-medium`}
         >
           {TRACTATES.map((id) => (
             <option key={id} value={id} disabled={!isAvailableTractate(id)}>

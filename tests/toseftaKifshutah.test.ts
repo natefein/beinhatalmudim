@@ -1,7 +1,8 @@
-// Offline data-integrity & provenance tests for D-032: Tosefta Kifshutah across all 8 catalog tractates.
+// Offline data-integrity & provenance tests for D-032 / D-035: Tosefta Kifshutah across all 13 catalog tractates.
 // Verifies:
 //   - Net-new Tosefta Kifshutah parallels exist across curated Berakhot (parallels/{bavli,yerushalmi}-*.json)
-//     and all 7 live Moed tractates (parallels/live-<tractate>-*.json) in both `tosefta` and bidirectional `direct-talmud`.
+//     and all 12 live Seder Moed tractates (parallels/live-<tractate>-*.json) in both `tosefta` and bidirectional `direct-talmud`
+//     (with Yerushalmi-only `shekalim` carrying Yerushalmi -> Lieberman Tosefta entries and 0 Bavli / two-hop entries).
 //   - Every Berakhot TK Tosefta entry resolves to a pre-baked static snippet in public/data/snippets/.
 //   - 100% of TK entries carry structured provenanceRef + provenanceUrl, pure-Hebrew heRef on Tosefta,
 //     and zero commentary prose fields.
@@ -21,17 +22,22 @@ import { MemoryLiveCache, SefariaLiveClient } from '../src/lib/sefariaLiveClient
 import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
 
 const ACTIVE_TK_TRACTATES = [
-  { id: 'berakhot', book: 'Berakhot', curated: true, minTosefta: 28, minDirect: 2 },
-  { id: 'pesachim', book: 'Pesachim', curated: false, minTosefta: 90, minDirect: 30 },
-  { id: 'shabbat', book: 'Shabbat', curated: false, minTosefta: 140, minDirect: 24 },
-  { id: 'eruvin', book: 'Eruvin', curated: false, minTosefta: 110, minDirect: 36 },
-  { id: 'yoma', book: 'Yoma', curated: false, minTosefta: 55, minDirect: 28 },
-  { id: 'sukkah', book: 'Sukkah', curated: false, minTosefta: 18, minDirect: 2 },
-  { id: 'megillah', book: 'Megillah', curated: false, minTosefta: 20, minDirect: 2 },
-  { id: 'taanit', book: 'Taanit', curated: false, minTosefta: 32, minDirect: 6 },
+  { id: 'berakhot', book: 'Berakhot', curated: true, hasBavli: true, minTosefta: 28, minDirect: 2 },
+  { id: 'shabbat', book: 'Shabbat', curated: false, hasBavli: true, minTosefta: 140, minDirect: 24 },
+  { id: 'eruvin', book: 'Eruvin', curated: false, hasBavli: true, minTosefta: 110, minDirect: 36 },
+  { id: 'pesachim', book: 'Pesachim', curated: false, hasBavli: true, minTosefta: 90, minDirect: 30 },
+  { id: 'shekalim', book: 'Shekalim', curated: false, hasBavli: false, minTosefta: 3, minDirect: 0 },
+  { id: 'yoma', book: 'Yoma', curated: false, hasBavli: true, minTosefta: 55, minDirect: 28 },
+  { id: 'sukkah', book: 'Sukkah', curated: false, hasBavli: true, minTosefta: 18, minDirect: 2 },
+  { id: 'beitzah', book: 'Beitzah', curated: false, hasBavli: true, minTosefta: 55, minDirect: 24 },
+  { id: 'rosh-hashanah', book: 'Rosh Hashanah', curated: false, hasBavli: true, minTosefta: 30, minDirect: 14 },
+  { id: 'taanit', book: 'Taanit', curated: false, hasBavli: true, minTosefta: 32, minDirect: 6 },
+  { id: 'megillah', book: 'Megillah', curated: false, hasBavli: true, minTosefta: 20, minDirect: 2 },
+  { id: 'moed-katan', book: 'Moed Katan', curated: false, hasBavli: true, minTosefta: 15, minDirect: 2 },
+  { id: 'chagigah', book: 'Chagigah', curated: false, hasBavli: true, minTosefta: 15, minDirect: 10 },
 ] as const;
 
-describe('Tosefta Kifshutah parallels — all 8 catalog tractates (D-032)', () => {
+describe('Tosefta Kifshutah parallels — all 13 catalog tractates (D-032, D-035)', () => {
   const files = builtFiles();
   const tkByTractate = new Map<string, ParallelEntry[]>(ACTIVE_TK_TRACTATES.map((t) => [t.id, []]));
   const otherTk: ParallelEntry[] = [];
@@ -62,21 +68,25 @@ describe('Tosefta Kifshutah parallels — all 8 catalog tractates (D-032)', () =
       const direct = list.filter((e) => e.category === 'direct-talmud');
 
       expect(tosefta.length, `${t.id} tosefta`).toBeGreaterThanOrEqual(t.minTosefta);
-      expect(tosefta.some((e) => e.sourceRef.corpus === 'bavli'), `${t.id} bavli tosefta`).toBe(true);
+      expect(tosefta.some((e) => e.sourceRef.corpus === 'bavli'), `${t.id} bavli tosefta`).toBe(t.hasBavli);
       expect(tosefta.some((e) => e.sourceRef.corpus === 'yerushalmi'), `${t.id} jt tosefta`).toBe(true);
 
-      expect(direct.length, `${t.id} direct`).toBeGreaterThanOrEqual(t.minDirect);
-      expect(direct.length % 2, `${t.id} direct even`).toBe(0);
-      expect(direct.filter((e) => e.sourceRef.corpus === 'bavli').length, `${t.id} symmetric counts`).toBe(
-        direct.filter((e) => e.sourceRef.corpus === 'yerushalmi').length,
-      );
+      if (t.hasBavli) {
+        expect(direct.length, `${t.id} direct`).toBeGreaterThanOrEqual(t.minDirect);
+        expect(direct.length % 2, `${t.id} direct even`).toBe(0);
+        expect(direct.filter((e) => e.sourceRef.corpus === 'bavli').length, `${t.id} symmetric counts`).toBe(
+          direct.filter((e) => e.sourceRef.corpus === 'yerushalmi').length,
+        );
+      } else {
+        expect(direct.length, `${t.id} direct (Yerushalmi-only)`).toBe(0);
+      }
     }
   });
 
   it('gives 100% of TK entries structured provenanceRef + provenanceUrl, pure Hebrew heRef on Tosefta, and zero commentary prose', () => {
     for (const t of ACTIVE_TK_TRACTATES) {
       const refRe = new RegExp(`^Tosefta Kifshutah on ${t.book} \\d+:\\d+:\\d+$`);
-      const urlRe = new RegExp(`^https:\\/\\/www\\.sefaria\\.org\\/Tosefta_Kifshutah_on_${t.book}\\.\\d+\\.\\d+\\.\\d+$`);
+      const urlRe = new RegExp(`^https:\\/\\/www\\.sefaria\\.org\\/Tosefta_Kifshutah_on_${t.book.replace(/ /g, '_')}\\.\\d+\\.\\d+\\.\\d+$`);
       for (const e of tkByTractate.get(t.id)!) {
         expect(e.provenance).toBe('tosefta-kifshutah');
         expect(e.provenanceRef, e.id).toMatch(refRe);
@@ -117,6 +127,7 @@ describe('Tosefta Kifshutah parallels — all 8 catalog tractates (D-032)', () =
         expect(rev!.entry.targetRef.canonicalRef).toBe(e.sourceRef.canonicalRef);
       }
 
+      if (!t.hasBavli) continue;
       const sample = direct.find((e) => e.sourceRef.corpus === 'bavli')!;
       const revResolved = await service.getReverse(sample);
       expect(revResolved?.id).toBe(sample.reverseId);
@@ -141,6 +152,11 @@ describe('Tosefta Kifshutah parallels — all 8 catalog tractates (D-032)', () =
     const taa28a = JSON.parse(files.get(liveParallelsFile('taanit', 'bavli', '28a'))!) as ParallelEntry[];
     const ber41a = JSON.parse(files.get(parallelsFile('bavli', '41a'))!) as ParallelEntry[];
     const berJt81 = JSON.parse(files.get(parallelsFile('yerushalmi', '8:1'))!) as ParallelEntry[];
+    const shekJt72 = JSON.parse(files.get(liveParallelsFile('shekalim', 'yerushalmi', '7:2'))!) as ParallelEntry[];
+    const beit12b = JSON.parse(files.get(liveParallelsFile('beitzah', 'bavli', '12b'))!) as ParallelEntry[];
+    const rh34b = JSON.parse(files.get(liveParallelsFile('rosh-hashanah', 'bavli', '34b'))!) as ParallelEntry[];
+    const mk17b = JSON.parse(files.get(liveParallelsFile('moed-katan', 'bavli', '17b'))!) as ParallelEntry[];
+    const chag8a = JSON.parse(files.get(liveParallelsFile('chagigah', 'bavli', '8a'))!) as ParallelEntry[];
 
     expect(
       p80a.some(
@@ -272,6 +288,46 @@ describe('Tosefta Kifshutah parallels — all 8 catalog tractates (D-032)', () =
           e.targetRef.canonicalRef === 'Tosefta Berakhot (Lieberman) 5:25',
       ),
     ).toBe(true);
+    expect(
+      shekJt72.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Jerusalem Talmud Shekalim 7:2:1' &&
+          e.targetRef.canonicalRef === 'Tosefta Shekalim (Lieberman) 3:9',
+      ),
+    ).toBe(true);
+    expect(
+      beit12b.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Beitzah 12b:8' &&
+          e.targetRef.canonicalRef === 'Tosefta Beitzah (Lieberman) 1:12',
+      ),
+    ).toBe(true);
+    expect(
+      rh34b.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Rosh Hashanah 34b:14' &&
+          e.targetRef.canonicalRef === 'Tosefta Rosh Hashanah (Lieberman) 2:18',
+      ),
+    ).toBe(true);
+    expect(
+      mk17b.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Moed Katan 17b:13' &&
+          e.targetRef.canonicalRef === 'Tosefta Moed Katan (Lieberman) 2:1',
+      ),
+    ).toBe(true);
+    expect(
+      chag8a.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Chagigah 8a:5' &&
+          e.targetRef.canonicalRef === 'Tosefta Chagigah (Lieberman) 1:4',
+      ),
+    ).toBe(true);
   });
 
   it('formats localized EN and pure-Hebrew HE provenance credits with chapter:halakha', () => {
@@ -330,5 +386,40 @@ describe('Tosefta Kifshutah parallels — all 8 catalog tractates (D-032)', () =
     const berHe = provenanceCreditLabel(berSample, 'he')!;
     expect(berHe).toBe('עפ״י תוספתא כפשוטה ג׳:ז׳');
     expect(berHe).not.toMatch(/[A-Za-z]/);
+
+    const shekSample = tkByTractate.get('shekalim')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Shekalim 3:9:2')!;
+    expect(shekSample).toBeDefined();
+    expect(provenanceCreditLabel(shekSample, 'en')).toBe('via Tosefta Kifshutah 3:9');
+    const shekHe = provenanceCreditLabel(shekSample, 'he')!;
+    expect(shekHe).toBe('עפ״י תוספתא כפשוטה ג׳:ט׳');
+    expect(shekHe).not.toMatch(/[A-Za-z]/);
+
+    const beitSample = tkByTractate.get('beitzah')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Beitzah 1:12:1')!;
+    expect(beitSample).toBeDefined();
+    expect(provenanceCreditLabel(beitSample, 'en')).toBe('via Tosefta Kifshutah 1:12');
+    const beitHe = provenanceCreditLabel(beitSample, 'he')!;
+    expect(beitHe).toBe('עפ״י תוספתא כפשוטה א׳:י״ב');
+    expect(beitHe).not.toMatch(/[A-Za-z]/);
+
+    const rhSample = tkByTractate.get('rosh-hashanah')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Rosh Hashanah 2:18:3')!;
+    expect(rhSample).toBeDefined();
+    expect(provenanceCreditLabel(rhSample, 'en')).toBe('via Tosefta Kifshutah 2:18');
+    const rhHe = provenanceCreditLabel(rhSample, 'he')!;
+    expect(rhHe).toBe('עפ״י תוספתא כפשוטה ב׳:י״ח');
+    expect(rhHe).not.toMatch(/[A-Za-z]/);
+
+    const mkSample = tkByTractate.get('moed-katan')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Moed Katan 2:1:1')!;
+    expect(mkSample).toBeDefined();
+    expect(provenanceCreditLabel(mkSample, 'en')).toBe('via Tosefta Kifshutah 2:1');
+    const mkHe = provenanceCreditLabel(mkSample, 'he')!;
+    expect(mkHe).toBe('עפ״י תוספתא כפשוטה ב׳:א׳');
+    expect(mkHe).not.toMatch(/[A-Za-z]/);
+
+    const chagSample = tkByTractate.get('chagigah')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Chagigah 1:4:11')!;
+    expect(chagSample).toBeDefined();
+    expect(provenanceCreditLabel(chagSample, 'en')).toBe('via Tosefta Kifshutah 1:4');
+    const chagHe = provenanceCreditLabel(chagSample, 'he')!;
+    expect(chagHe).toBe('עפ״י תוספתא כפשוטה א׳:ד׳');
+    expect(chagHe).not.toMatch(/[A-Za-z]/);
   });
 });

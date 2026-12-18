@@ -5,7 +5,14 @@ import { describe, expect, it } from 'vitest';
 
 import { MESSAGES, citationLabel, corpusKickerFor, hebrewSectionTitle, sectionPickerLabel, talmudRefLabel } from '../src/app/i18n';
 import { SHAS_CATALOG, TOTAL_SHAS_TRACTATES } from '../src/app/shasCatalog';
-import { ACTIVE_TRACTATE, TRACTATES, isAvailableTractate, isCuratedTractate } from '../src/app/tractates';
+import {
+  ACTIVE_TRACTATE,
+  TRACTATES,
+  defaultSectionForTractate,
+  hasTalmud,
+  isAvailableTractate,
+  isCuratedTractate,
+} from '../src/app/tractates';
 import { hebrewNumeral } from '../src/core/hebrewNumerals';
 import type { ParallelEntry } from '../src/core/types';
 import { builtFiles } from './helpers/inMemoryData';
@@ -26,6 +33,7 @@ const SAMPLES: Record<string, unknown[][]> = {
   companionEditions: [[7]],
   snapshotExported: [['2026']],
   comingSoon: [['X']],
+  talmudUnavailable: [['X', 'X']],
   notInTractate: [['X']],
   goToSection: [['X']],
   updatesStatOfShas: [[48]],
@@ -121,15 +129,49 @@ describe('Hebrew citations in the built data', () => {
   });
 });
 
-describe('Tractate picker (D-024, D-028)', () => {
-  it('enables all 8 tractates (Berakhot curated, 7 live) and names every tractate in both languages', () => {
+describe('Tractate picker (D-024, D-028, D-035)', () => {
+  it('enables all 13 tractates (Berakhot curated + all 12 Seder Moed live) and names every tractate in both languages', () => {
     expect(ACTIVE_TRACTATE).toBe('berakhot');
     expect(TRACTATES.filter(isCuratedTractate)).toEqual(['berakhot']);
     expect(TRACTATES.filter(isAvailableTractate)).toEqual([...TRACTATES]);
-    expect(TRACTATES).toEqual(['berakhot', 'shabbat', 'eruvin', 'pesachim', 'yoma', 'sukkah', 'megillah', 'taanit']);
+    expect(TRACTATES).toEqual([
+      'berakhot',
+      'shabbat',
+      'eruvin',
+      'pesachim',
+      'shekalim',
+      'yoma',
+      'sukkah',
+      'beitzah',
+      'rosh-hashanah',
+      'taanit',
+      'megillah',
+      'moed-katan',
+      'chagigah',
+    ]);
     expect(Object.keys(MESSAGES.en.tractateName)).toEqual([...TRACTATES]);
     expect(Object.keys(MESSAGES.he.tractateName)).toEqual([...TRACTATES]);
-    expect(Object.values(MESSAGES.he.tractateName)).toEqual(['ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'מגילה', 'תענית']);
+    expect(Object.values(MESSAGES.he.tractateName)).toEqual([
+      'ברכות',
+      'שבת',
+      'עירובין',
+      'פסחים',
+      'שקלים',
+      'יומא',
+      'סוכה',
+      'ביצה',
+      'ראש השנה',
+      'תענית',
+      'מגילה',
+      'מועד קטן',
+      'חגיגה',
+    ]);
+    // Single-Talmud helpers (D-035: Shekalim is Yerushalmi-only)
+    expect(hasTalmud('shekalim', 'bavli')).toBe(false);
+    expect(hasTalmud('shekalim', 'yerushalmi')).toBe(true);
+    expect(defaultSectionForTractate('shekalim')).toEqual({ talmud: 'yerushalmi', sectionId: '1:1' });
+    expect(defaultSectionForTractate('shekalim', 'bavli')).toEqual({ talmud: 'yerushalmi', sectionId: '1:1' });
+    expect(defaultSectionForTractate('rosh-hashanah')).toEqual({ talmud: 'bavli', sectionId: '2a' });
   });
 
   it('labels upcoming tractates and the section pickers', () => {

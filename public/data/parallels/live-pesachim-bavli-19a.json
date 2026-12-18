@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-pesachim-19a.1_9--jerusalem-talmud-chagigah-3.2.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "19a",
+      "startSegment": 1,
+      "endSegment": 9,
+      "canonicalRef": "Pesachim 19a:1-9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "3:2",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Chagigah 3:2:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.3.2.8",
+    "reverseId": "p-jerusalem-talmud-chagigah-3.2.8--pesachim-18b.1_17",
+    "snippetId": null
+  },
+  {
     "id": "p-pesachim-19a.5--chagigah-20b.10_11",
     "sourceRef": {
       "corpus": "bavli",
@@ -10,13 +41,12 @@
       "canonicalRef": "Pesachim 19a:5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Chagigah",
-      "sectionId": "Chagigah 20b",
+      "sectionId": "20b",
       "startSegment": 10,
       "endSegment": 11,
-      "canonicalRef": "Chagigah 20b:10-11",
-      "heRef": "חגיגה כ׳ ב:י׳-י״א"
+      "canonicalRef": "Chagigah 20b:10-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -28,8 +58,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Chagigah.20b.10-11",
-    "reverseId": null,
-    "snippetId": "Chagigah 20b:10-11",
+    "reverseId": "p-chagigah-20b.10_11--pesachim-19a.5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

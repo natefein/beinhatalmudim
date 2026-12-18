@@ -7,7 +7,7 @@ import type { MouseEvent } from 'react';
 
 import { type UiLang, formatNumber, useI18n } from '../app/i18n';
 import { SHAS_CATALOG, TOTAL_SHAS_TRACTATES } from '../app/shasCatalog';
-import { TRACTATES, TRACTATE_META, type TractateId, isCuratedTractate, isTractateId } from '../app/tractates';
+import { TRACTATES, TRACTATE_META, type TractateId, defaultSectionForTractate, hasTalmud, isCuratedTractate, isTractateId } from '../app/tractates';
 import type { CoverageReport, Talmud } from '../core/types';
 
 interface UpdatesPageProps {
@@ -89,15 +89,21 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenTractate, onOpe
 
   const liveTractateCount = coverage?.totals.tractatesLive ?? TRACTATES.length;
   const liveIds = new Set<string>(coverage ? coverage.tractates.map((tr) => tr.id) : TRACTATES);
+  const bavliTractateCount = (coverage ? coverage.tractates.map((tr) => tr.id) : TRACTATES).filter(
+    (id) => isTractateId(id) && hasTalmud(id, 'bavli'),
+  ).length;
   const totalParallels = coverage?.totals.totalParallels ?? null;
   const byCategory = coverage?.totals.byCategory;
   const bySource = coverage?.totals.bySource;
 
+  const mhActive = bySource?.mesoratHashas.tractates ?? 0;
   const tkActive = bySource?.toseftaKifshutah.tractates ?? 0;
   const tkEntries = bySource?.toseftaKifshutah.entries ?? 0;
   const yeActive = bySource?.yefehEinayim.tractates ?? 0;
   const yeEntries = bySource?.yefehEinayim.entries ?? 0;
 
+  const mhStatus: ItemStatus =
+    !bySource || (mhActive >= bavliTractateCount && bavliTractateCount > 0) ? 'done' : mhActive > 0 ? 'in-progress' : 'planned';
   const tkStatus: ItemStatus = tkActive >= liveTractateCount && liveTractateCount > 0 ? 'done' : tkActive > 0 ? 'in-progress' : 'planned';
   const yeStatus: ItemStatus = yeActive >= liveTractateCount && liveTractateCount > 0 ? 'done' : yeActive > 0 ? 'in-progress' : 'planned';
 
@@ -138,9 +144,9 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenTractate, onOpe
     },
     {
       key: 'mesorat-hashas',
-      status: 'done',
+      status: mhStatus,
       title: t.updatesSourceMesoratTitle,
-      desc: t.updatesSourceMesoratDesc(countOrDash(bySource?.mesoratHashas.entries), liveTractateCount),
+      desc: t.updatesSourceMesoratDesc(countOrDash(bySource?.mesoratHashas.entries), bavliTractateCount),
       countBadge: bySource ? fmt(bySource.mesoratHashas.entries) : undefined,
     },
     {
@@ -186,7 +192,8 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenTractate, onOpe
   const handleTractateClick = (e: MouseEvent<HTMLAnchorElement>, id: TractateId) => {
     if (!isPlainLeftClick(e)) return;
     e.preventDefault();
-    onOpenTractate('bavli', id, '2a');
+    const def = defaultSectionForTractate(id);
+    onOpenTractate(def.talmud, id, def.sectionId);
   };
 
   const matrixRows = coverage
@@ -380,18 +387,23 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenTractate, onOpe
                     <tr key={row.id} className="transition-colors hover:bg-chrome/60">
                       <td className="py-2.5 pe-3 ps-2">
                         {id ? (
-                          <a
-                            href={`/bavli/${id}/2a`}
-                            onClick={(e) => handleTractateClick(e, id)}
-                            className="inline-flex items-baseline gap-2 font-medium text-ink underline decoration-rule underline-offset-4 hover:decoration-ink"
-                          >
-                            <span className={he ? 'font-hebrew text-base' : ''}>{label}</span>
-                            {!he && heBook && (
-                              <span dir="rtl" lang="he" className="font-hebrew text-sm font-normal text-muted">
-                                {heBook}
-                              </span>
-                            )}
-                          </a>
+                          (() => {
+                            const def = defaultSectionForTractate(id);
+                            return (
+                              <a
+                                href={`/${def.talmud}/${id}/${def.sectionId}`}
+                                onClick={(e) => handleTractateClick(e, id)}
+                                className="inline-flex items-baseline gap-2 font-medium text-ink underline decoration-rule underline-offset-4 hover:decoration-ink"
+                              >
+                                <span className={he ? 'font-hebrew text-base' : ''}>{label}</span>
+                                {!he && heBook && (
+                                  <span dir="rtl" lang="he" className="font-hebrew text-sm font-normal text-muted">
+                                    {heBook}
+                                  </span>
+                                )}
+                              </a>
+                            );
+                          })()
                         ) : (
                           <span className="font-medium text-ink">{label}</span>
                         )}
@@ -472,18 +484,23 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenTractate, onOpe
                               </span>
                             )}
                             {isLive && tr.catalogId ? (
-                              <a
-                                href={`/bavli/${tr.catalogId}/2a`}
-                                onClick={(e) => handleTractateClick(e, tr.catalogId!)}
-                                className="inline-flex min-w-0 items-baseline gap-1.5 font-medium text-ink underline decoration-rule underline-offset-4 hover:decoration-ink"
-                              >
-                                <span className={he ? 'font-hebrew text-base' : ''}>{he ? tr.he : tr.en}</span>
-                                {!he && (
-                                  <span dir="rtl" lang="he" className="font-hebrew text-sm font-normal text-muted">
-                                    {tr.he}
-                                  </span>
-                                )}
-                              </a>
+                              (() => {
+                                const def = defaultSectionForTractate(tr.catalogId);
+                                return (
+                                  <a
+                                    href={`/${def.talmud}/${tr.catalogId}/${def.sectionId}`}
+                                    onClick={(e) => handleTractateClick(e, tr.catalogId!)}
+                                    className="inline-flex min-w-0 items-baseline gap-1.5 font-medium text-ink underline decoration-rule underline-offset-4 hover:decoration-ink"
+                                  >
+                                    <span className={he ? 'font-hebrew text-base' : ''}>{he ? tr.he : tr.en}</span>
+                                    {!he && (
+                                      <span dir="rtl" lang="he" className="font-hebrew text-sm font-normal text-muted">
+                                        {tr.he}
+                                      </span>
+                                    )}
+                                  </a>
+                                );
+                              })()
                             ) : (
                               <span className="inline-flex min-w-0 items-baseline gap-1.5 text-muted">
                                 <span className={he ? 'font-hebrew text-base' : ''}>{he ? tr.he : tr.en}</span>

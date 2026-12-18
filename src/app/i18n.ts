@@ -92,6 +92,7 @@ export interface Messages {
   location: string;
   tractate: string;
   tractateName: Record<TractateId, string>;
+  talmudUnavailable: (talmud: string, tractate: string) => string;
   comingSoon: (name: string) => string;
   /** Accessible name / tooltip of the section picker: amud (Bavli) or halakha (Yerushalmi). */
   sectionPicker: Record<Talmud, string>;
@@ -232,7 +233,7 @@ const en: Messages = {
     `${count} baseline Midrash parallels live across all ${tractates} catalog tractates; deeper Midrash Halakhah and Aggadah mining planned.`,
   updatesSourceMesoratTitle: 'Mesoret HaShas',
   updatesSourceMesoratDesc: (count, tractates) =>
-    `${count} within-tractate and cross-tractate Bavli parallels live across all ${tractates} catalog tractates.`,
+    `${count} within-tractate and cross-tractate Bavli parallels live across all ${tractates} Bavli catalog tractates.`,
   updatesSourceTkTitle: 'Tosefta Kifshutah',
   updatesSourceTkDesc: (count, active, total) =>
     active >= total && total > 0
@@ -267,11 +268,17 @@ const en: Messages = {
     shabbat: 'Shabbat',
     eruvin: 'Eruvin',
     pesachim: 'Pesachim',
+    shekalim: 'Shekalim',
     yoma: 'Yoma',
     sukkah: 'Sukkah',
-    megillah: 'Megillah',
+    beitzah: 'Beitzah',
+    'rosh-hashanah': 'Rosh Hashanah',
     taanit: "Ta'anit",
+    megillah: 'Megillah',
+    'moed-katan': 'Moed Katan',
+    chagigah: 'Chagigah',
   },
+  talmudUnavailable: (talmud, tractate) => `No ${talmud} Gemara for ${tractate}`,
   comingSoon: (name) => `${name} (Coming soon)`,
   sectionPicker: { bavli: 'Go to daf and amud', yerushalmi: 'Go to chapter and halakha' },
   showParallels: 'Show parallels',
@@ -412,7 +419,7 @@ const he: Messages = {
     `${count} מקבילות מדרש בסיסיות פעילות בכל ${tractates} מסכתות הקטלוג; מיפוי עמוק יותר של מדרשי הלכה ואגדה בתכנון.`,
   updatesSourceMesoratTitle: 'מסורת הש״ס',
   updatesSourceMesoratDesc: (count, tractates) =>
-    `${count} מקבילות בתוך מסכתות הבבלי וביניהן פעילות בכל ${tractates} מסכתות הקטלוג.`,
+    `${count} מקבילות בתוך מסכתות הבבלי וביניהן פעילות בכל ${tractates} מסכתות הבבלי שבקטלוג.`,
   updatesSourceTkTitle: 'תוספתא כפשוטה',
   updatesSourceTkDesc: (count, active, total) =>
     active >= total && total > 0
@@ -446,11 +453,17 @@ const he: Messages = {
     shabbat: 'שבת',
     eruvin: 'עירובין',
     pesachim: 'פסחים',
+    shekalim: 'שקלים',
     yoma: 'יומא',
     sukkah: 'סוכה',
-    megillah: 'מגילה',
+    beitzah: 'ביצה',
+    'rosh-hashanah': 'ראש השנה',
     taanit: 'תענית',
+    megillah: 'מגילה',
+    'moed-katan': 'מועד קטן',
+    chagigah: 'חגיגה',
   },
+  talmudUnavailable: (talmud, tractate) => `אין גמרא ${talmud} למסכת ${tractate}`,
   comingSoon: (name) => `${name} (בקרוב)`,
   sectionPicker: { bavli: 'מעבר לדף ולעמוד', yerushalmi: 'מעבר לפרק ולהלכה' },
   showParallels: 'הצגת מקבילות',
