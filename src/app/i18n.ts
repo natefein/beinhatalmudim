@@ -9,7 +9,7 @@
 import { createContext, useContext } from 'react';
 
 import { hebrewNumeral } from '../core/hebrewNumerals';
-import type { ParallelCategory, ParallelEntry, Provenance, Talmud } from '../core/types';
+import type { ConnectionCorpus, ParallelCategory, ParallelEntry, Provenance, Talmud } from '../core/types';
 import { targetTalmud } from './categories';
 import { type TractateId, tractateIdForBookTitle } from './tractates';
 
@@ -26,8 +26,44 @@ export interface Messages {
   homeSectionLabel: Record<Talmud, string>;
   homeOpen: string;
   homeUpdatesCta: string;
+  homeConnectionsCta: string;
   updatesLink: string;
+  connectionsLink: string;
   aboutUpdatesLink: string;
+  aboutConnectionsLink: string;
+  // connections explorer (D-037)
+  connectionsTitle: string;
+  connectionsSubtitle: string;
+  connectionsLoading: string;
+  connectionsStatVisible: string;
+  connectionsStatBooks: string;
+  connectionsStatWithin: string;
+  connectionsStatCross: string;
+  connectionsFilterCategory: string;
+  connectionsFilterProvenance: string;
+  connectionsFilterScope: string;
+  connectionsFilterBook: string;
+  connectionsAll: string;
+  connectionsAllBooks: string;
+  connectionsScopeWithin: string;
+  connectionsScopeCross: string;
+  connectionsProvBaseline: string;
+  connectionsProvMesorat: string;
+  connectionsProvTk: string;
+  connectionsProvYe: string;
+  connectionsReset: string;
+  connectionsCorpusName: Record<ConnectionCorpus, string>;
+  connectionsRingAria: string;
+  connectionsTopHeading: string;
+  connectionsPartnersHeading: string;
+  connectionsWithinBadge: string;
+  connectionsSelfLoopLabel: string;
+  connectionsOpenReader: string;
+  connectionsSample: string;
+  connectionsClearSelection: string;
+  connectionsNoMatches: string;
+  connectionsVisibleCount: (count: string) => string;
+  connectionsCrossShasNote: (omitted: string) => string;
   updatesTitle: string;
   updatesSubtitle: string;
   updatesLoading: string;
@@ -187,8 +223,50 @@ const en: Messages = {
   homeSectionLabel: { bavli: 'Daf', yerushalmi: 'Chapter & Halakhah' },
   homeOpen: 'Open',
   homeUpdatesCta: 'See what we’ve built & what’s coming next',
+  homeConnectionsCta: 'Connections Map',
   updatesLink: 'Updates',
+  connectionsLink: 'Connections',
   aboutUpdatesLink: 'View full progress checklist & roadmap',
+  aboutConnectionsLink: 'Explore the book-level Connections Map',
+  connectionsTitle: 'Connections Across the Rabbinic Corpus',
+  connectionsSubtitle:
+    'Macro book-level map of deduplicated parallel connections across Talmud Bavli, Talmud Yerushalmi, Tosefta, and Midrash—including within-tractate links and self-parallels.',
+  connectionsLoading: 'Loading connections map…',
+  connectionsStatVisible: 'Visible connections',
+  connectionsStatBooks: 'Active books',
+  connectionsStatWithin: 'Within masechet',
+  connectionsStatCross: 'Cross-book bridges',
+  connectionsFilterCategory: 'Category',
+  connectionsFilterProvenance: 'Source',
+  connectionsFilterScope: 'Scope',
+  connectionsFilterBook: 'Book',
+  connectionsAll: 'All',
+  connectionsAllBooks: 'All books',
+  connectionsScopeWithin: 'Within masechet',
+  connectionsScopeCross: 'Across books',
+  connectionsProvBaseline: 'Baseline',
+  connectionsProvMesorat: 'Mesoret HaShas',
+  connectionsProvTk: 'Tosefta Kifshutah',
+  connectionsProvYe: 'Yefeh Einayim',
+  connectionsReset: 'Reset filters',
+  connectionsCorpusName: {
+    bavli: 'Bavli',
+    yerushalmi: 'Yerushalmi',
+    tosefta: 'Tosefta',
+    midrash: 'Midrash',
+  },
+  connectionsRingAria: 'Macro book-level connections ring across Bavli, Yerushalmi, Tosefta, and Midrash',
+  connectionsTopHeading: 'Top connected pairs',
+  connectionsPartnersHeading: 'Connected books',
+  connectionsWithinBadge: 'Within masechet',
+  connectionsSelfLoopLabel: 'Within-book self-parallels',
+  connectionsOpenReader: 'Open in Reader',
+  connectionsSample: 'Sample',
+  connectionsClearSelection: 'Clear selection',
+  connectionsNoMatches: 'No connections match the active filters.',
+  connectionsVisibleCount: (count) => `${count} connections`,
+  connectionsCrossShasNote: (omitted) =>
+    `Shows all 12 live Bavli books, all 23 live Yerushalmi books, and every cited Tosefta and Midrash work (${omitted} one-way links to tractates not yet in the catalog are excluded until those Sedarim go live).`,
   updatesTitle: 'Updates & Roadmap',
   updatesSubtitle:
     'Everything already live in Bein haTalmudim, and our checklist toward mapping every parallel across Bavli, Yerushalmi, Mishnah, Tosefta, and the Midrashim.',
@@ -383,8 +461,50 @@ const he: Messages = {
   homeSectionLabel: { bavli: 'דף', yerushalmi: 'פרק והלכה' },
   homeOpen: 'פתח',
   homeUpdatesCta: 'ראו מה כבר בנינו ומה בתכנון',
+  homeConnectionsCta: 'מפת הקשרים',
   updatesLink: 'עדכונים',
+  connectionsLink: 'מפת הקשרים',
   aboutUpdatesLink: 'לרשימת ההתקדמות ומפת הדרכים המלאה',
+  aboutConnectionsLink: 'למפת הקשרים בין ספרי חז״ל',
+  connectionsTitle: 'מפת הקשרים בין ספרי חז״ל',
+  connectionsSubtitle:
+    'מבט־על ברמת הספר של הקשרים הממופים (ללא ספירה כפולה) בין תלמוד בבלי, תלמוד ירושלמי, תוספתא ומדרש — כולל קשרים בתוך המסכת ומקבילות פנימיות.',
+  connectionsLoading: 'טוען את מפת הקשרים…',
+  connectionsStatVisible: 'קשרים מוצגים',
+  connectionsStatBooks: 'ספרים פעילים',
+  connectionsStatWithin: 'בתוך המסכת',
+  connectionsStatCross: 'גשרים בין ספרים',
+  connectionsFilterCategory: 'קטגוריה',
+  connectionsFilterProvenance: 'מקור',
+  connectionsFilterScope: 'היקף',
+  connectionsFilterBook: 'ספר',
+  connectionsAll: 'הכול',
+  connectionsAllBooks: 'כל הספרים',
+  connectionsScopeWithin: 'בתוך המסכת',
+  connectionsScopeCross: 'בין ספרים שונים',
+  connectionsProvBaseline: 'בסיס',
+  connectionsProvMesorat: 'מסורת הש״ס',
+  connectionsProvTk: 'תוספתא כפשוטה',
+  connectionsProvYe: 'יפה עיניים',
+  connectionsReset: 'איפוס מסננים',
+  connectionsCorpusName: {
+    bavli: 'בבלי',
+    yerushalmi: 'ירושלמי',
+    tosefta: 'תוספתא',
+    midrash: 'מדרש',
+  },
+  connectionsRingAria: 'מעגל קשרים ברמת הספר בין בבלי, ירושלמי, תוספתא ומדרש',
+  connectionsTopHeading: 'הזוגות המקושרים ביותר',
+  connectionsPartnersHeading: 'ספרים מקושרים',
+  connectionsWithinBadge: 'בתוך המסכת',
+  connectionsSelfLoopLabel: 'מקבילות פנימיות בתוך המסכת',
+  connectionsOpenReader: 'פתח בקורא',
+  connectionsSample: 'דוגמה',
+  connectionsClearSelection: 'נקה בחירה',
+  connectionsNoMatches: 'אין קשרים התואמים את המסננים שנבחרו.',
+  connectionsVisibleCount: (count) => `${count} קשרים`,
+  connectionsCrossShasNote: (omitted) =>
+    `מציג את כל 12 מסכתות הבבלי ו־23 מסכתות הירושלמי הזמינות, יחד עם כל ספרי התוספתא והמדרש המקושרים (${omitted} הפניות חד־כיווניות למסכתות שטרם נוספו לקטלוג יופיעו עם הרחבת הסדרים).`,
   updatesTitle: 'עדכונים ומפת דרכים',
   updatesSubtitle:
     'כל מה שכבר פועל בבין התלמודים, ורשימת היעדים למיפוי כל המקבילות בין הבבלי, הירושלמי, המשנה, התוספתא והמדרשים.',

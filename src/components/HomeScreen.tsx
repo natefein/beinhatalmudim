@@ -20,6 +20,7 @@ interface HomeScreenProps {
   onOpenSection: (talmud: Talmud, tractate: TractateId, sectionId: string) => void;
   onOpenAbout: () => void;
   onOpenUpdates: () => void;
+  onOpenConnections: () => void;
   onSetUiLang: (lang: UiLang) => void;
 }
 
@@ -48,7 +49,7 @@ function SelectChevron() {
   );
 }
 
-export function HomeScreen({ onOpenSection, onOpenAbout, onOpenUpdates, onSetUiLang }: HomeScreenProps) {
+export function HomeScreen({ onOpenSection, onOpenAbout, onOpenUpdates, onOpenConnections, onSetUiLang }: HomeScreenProps) {
   const [talmud, setTalmud] = useState<Talmud>('bavli');
   const [tractate, setTractate] = useState<TractateId>(ACTIVE_TRACTATE);
   const [sectionId, setSectionId] = useState<string>(() => firstSectionId('bavli', ACTIVE_TRACTATE));
@@ -233,8 +234,8 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onOpenUpdates, onSetUiL
           </button>
         </form>
 
-        {/* Quiet, inviting link to the /updates progress checklist & roadmap (D-033) */}
-        <div dir={dir} className="mt-6 border-t border-rule pt-5 text-center">
+        {/* Quiet, inviting links to /updates and /connections (D-033, D-037) */}
+        <div dir={dir} className="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 border-t border-rule pt-5 text-center">
           <a
             href="/updates"
             onClick={(e: MouseEvent<HTMLAnchorElement>) => {
@@ -246,6 +247,22 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onOpenUpdates, onSetUiL
             className="inline-flex items-center gap-1.5 text-sm font-medium text-ink-soft underline decoration-rule underline-offset-4 transition-colors hover:text-ink hover:decoration-ink-soft"
           >
             <span>{t.homeUpdatesCta}</span>
+            <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
+          </a>
+          <span aria-hidden className="text-rule">
+            ·
+          </span>
+          <a
+            href="/connections"
+            onClick={(e: MouseEvent<HTMLAnchorElement>) => {
+              if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                e.preventDefault();
+                onOpenConnections();
+              }
+            }}
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-ink-soft underline decoration-rule underline-offset-4 transition-colors hover:text-ink hover:decoration-ink-soft"
+          >
+            <span>{t.homeConnectionsCta}</span>
             <span aria-hidden>{dir === 'rtl' ? '←' : '→'}</span>
           </a>
         </div>

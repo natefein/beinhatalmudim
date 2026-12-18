@@ -55,14 +55,18 @@ export const isHomePath = (pathname: string): boolean => pathname === '/' || pat
 
 export const isUpdatesPath = (pathname: string): boolean => /^\/updates\/?$/.test(pathname);
 
+export const isConnectionsPath = (pathname: string): boolean => /^\/connections\/?$/.test(pathname);
+
 export type AppRoute =
   | { view: 'home' }
   | { view: 'updates' }
+  | { view: 'connections' }
   | { view: 'reader'; loc: ReaderLocation };
 
 export function parseRoute(pathname: string, search: string): AppRoute | null {
   if (isHomePath(pathname)) return { view: 'home' };
   if (isUpdatesPath(pathname)) return { view: 'updates' };
+  if (isConnectionsPath(pathname)) return { view: 'connections' };
   const loc = parseLocation(pathname, search);
   return loc ? { view: 'reader', loc } : null;
 }
@@ -151,6 +155,10 @@ export function useReaderLocation() {
         if (path !== '/updates') window.history.replaceState(window.history.state, '', '/updates');
         return;
       }
+      if (isConnectionsPath(path)) {
+        if (path !== '/connections') window.history.replaceState(window.history.state, '', '/connections');
+        return;
+      }
       const parsed = parseLocation(path, window.location.search);
       if (parsed) {
         const canonicalPath = `/${parsed.talmud}/${parsed.tractate}/${parsed.sectionId}`;
@@ -190,15 +198,31 @@ export function useReaderLocation() {
     setRoute({ view: 'updates' });
   }, []);
 
+  const navigateConnections = useCallback((opts: { replace?: boolean } = {}) => {
+    if (opts.replace) window.history.replaceState(null, '', '/connections');
+    else window.history.pushState(null, '', '/connections');
+    setRoute({ view: 'connections' });
+  }, []);
+
+  const navigateReaderPath = useCallback((readerUrl: string) => {
+    const u = new URL(readerUrl, 'https://beinhatalmudim.local');
+    const parsed = parseLocation(u.pathname, u.search);
+    if (!parsed) return;
+    navigate(parsed);
+  }, [navigate]);
+
   const loc = route.view === 'reader' ? route.loc : null;
   return {
     route,
     loc,
     isHome: route.view === 'home',
     isUpdates: route.view === 'updates',
+    isConnections: route.view === 'connections',
     navigate,
     navigateHome,
     navigateUpdates,
+    navigateConnections,
+    navigateReaderPath,
   };
 }
 

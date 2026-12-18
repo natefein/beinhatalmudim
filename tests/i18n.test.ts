@@ -47,6 +47,8 @@ const SAMPLES: Record<string, unknown[][]> = {
   updatesSourceMesoratDesc: [['2,007', 8]],
   updatesSourceTkDesc: [['603', 5, 8], ['703', 8, 8]],
   updatesSourceYeDesc: [['150', 1, 8]],
+  connectionsVisibleCount: [['13,447']],
+  connectionsCrossShasNote: [['1,128']],
 };
 
 /** Every leaf string of a message bundle, calling functions with their sample arguments. */

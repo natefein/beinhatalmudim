@@ -24,11 +24,13 @@ export function AttributionFooter({
   section,
   onOpenAbout,
   onOpenUpdates,
+  onOpenConnections,
 }: {
   manifest: DataManifest | undefined;
   section?: Section | null;
   onOpenAbout?: () => void;
   onOpenUpdates?: () => void;
+  onOpenConnections?: () => void;
 }) {
   const { t, lang, dir } = useI18n();
 
@@ -82,6 +84,24 @@ export function AttributionFooter({
                 className="underline decoration-rule underline-offset-2 hover:text-ink-soft"
               >
                 {t.updatesLink}
+              </a>
+            </>
+          )}
+          {onOpenConnections && (
+            <>
+              {' '}
+              ·{' '}
+              <a
+                href="/connections"
+                onClick={(e) => {
+                  if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    onOpenConnections();
+                  }
+                }}
+                className="underline decoration-rule underline-offset-2 hover:text-ink-soft"
+              >
+                {t.connectionsLink}
               </a>
             </>
           )}
@@ -164,6 +184,24 @@ export function AttributionFooter({
               className="underline decoration-rule underline-offset-2 hover:text-ink-soft"
             >
               {t.updatesLink}
+            </a>
+          </>
+        )}
+        {onOpenConnections && (
+          <>
+            {' '}
+            ·{' '}
+            <a
+              href="/connections"
+              onClick={(e) => {
+                if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                  e.preventDefault();
+                  onOpenConnections();
+                }
+              }}
+              className="underline decoration-rule underline-offset-2 hover:text-ink-soft"
+            >
+              {t.connectionsLink}
             </a>
           </>
         )}

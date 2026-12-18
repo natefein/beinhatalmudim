@@ -9,7 +9,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { TRACTATES, type TractateId, getTractateSectionIds, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
-import { COVERAGE_FILE, MANIFEST_FILE, liveParallelsFile, parallelsFile, sectionFile, snippetFile } from '../src/core/paths';
+import { CONNECTIONS_FILE, COVERAGE_FILE, MANIFEST_FILE, liveParallelsFile, parallelsFile, sectionFile, snippetFile } from '../src/core/paths';
 import {
   CATEGORY_ORDER,
   MERGE_PRIORITY,
@@ -33,6 +33,7 @@ import {
   applyGatedSnapRescue,
   deduplicateAdjacentToseftaEditions,
 } from './lib/catalogRemediation';
+import { buildConnectionsGraph } from './lib/connectionsGraph';
 import { type RawTextResponse, RawStore, pickVersion } from './rawStore';
 import { type TalmudCorpus, amudSortKey, parallelId, segmentRefs, yerushalmiHebrewTitle } from './refs';
 import { IGNORED_ENGLISH_VERSIONS, SNIPPET_MAX_SEGMENTS, SNIPPET_TRUNCATE_TO } from './strategies/companionCommon';
@@ -604,6 +605,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   };
   files.set(MANIFEST_FILE, manifest);
   files.set(COVERAGE_FILE, buildCoverageReport(files, opts.rawDir));
+  files.set(CONNECTIONS_FILE, buildConnectionsGraph(files));
 
   return { files, sections: { bavli, yerushalmi }, entries, liveEntries, snippets, counts, flags: notes.flags };
 }
@@ -702,7 +704,7 @@ export function writeData(result: BuildResult, outDir: string): void {
   for (const [rel, data] of result.files) {
     const full = join(outDir, rel);
     mkdirSync(dirname(full), { recursive: true });
-    writeFileSync(full, serialize(data));
+    writeFileSync(full, rel === CONNECTIONS_FILE ? `${JSON.stringify(data)}\n` : serialize(data));
   }
 }
 

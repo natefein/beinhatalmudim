@@ -5,7 +5,7 @@
 
 import { type TractateId, getTractateSectionSummaries, isAvailableTractate, isCuratedTractate } from '../../app/tractates';
 import type { SefariaLiveClient } from '../../lib/sefariaLiveClient';
-import type { CoverageReport, DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
+import type { ConnectionsGraph, CoverageReport, DataManifest, ExternalSnippet, ParallelEntry, Section, SectionSummary, Talmud } from '../types';
 import type { SnippetOptions, TextRepository } from './repository.interface';
 import type { StaticJsonRepository } from './staticJsonRepository';
 
@@ -56,5 +56,9 @@ export class HybridTextRepository implements TextRepository {
 
   getCoverage(): Promise<CoverageReport | null> {
     return this.staticRepo.getCoverage();
+  }
+
+  getConnections(): Promise<ConnectionsGraph | null> {
+    return this.staticRepo.getConnections();
   }
 }

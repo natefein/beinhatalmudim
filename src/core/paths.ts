@@ -29,3 +29,6 @@ export const MANIFEST_FILE = 'manifest.json';
 
 /** Build-time coverage summary across all catalog tractates (D-033). */
 export const COVERAGE_FILE = 'coverage.json';
+
+/** Build-time macro book-level connections graph across all 4 corpora (D-037). */
+export const CONNECTIONS_FILE = 'connections.json';

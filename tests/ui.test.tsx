@@ -1754,3 +1754,111 @@ describe('Seder Moed 12/12: single-Talmud Shekalim & hyphenated tractate routes 
     }
   });
 });
+
+// ---------------------------------------------------------------- D-037: Macro Book-Level Connections Explorer (/connections)
+describe('ConnectionsPage at /connections (D-037)', () => {
+  it('stays network-free on /, navigates to /connections fetching only connections.json, and normalizes /connections/', async () => {
+    const loader = vi.fn(inMemoryLoader());
+    const repo = new StaticJsonRepository(loader);
+    window.history.replaceState(null, '', '/');
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+
+    // Home screen stays 100% network-free and exposes the Connections Map link
+    expect(loader).not.toHaveBeenCalled();
+    const link = screen.getByRole('link', { name: /Connections Map/ });
+    expect(link.getAttribute('href')).toBe('/connections');
+
+    fireEvent.click(link);
+    await screen.findByRole('heading', { name: 'Connections Across the Rabbinic Corpus' });
+    expect(path()).toBe('/connections');
+    expect(document.querySelector('header')).toBeNull(); // no Reader TopBar on /connections
+    await waitFor(() => expect(screen.getByTestId('stat-visible').textContent).not.toBe('—'));
+    expect(loader.mock.calls.map((c) => c[0])).toEqual(['connections.json']);
+
+    // Trailing slash /connections/ normalizes via replaceState to /connections
+    cleanup();
+    window.history.replaceState(null, '', '/connections/');
+    render(
+      <DataProvider repo={new StaticJsonRepository(inMemoryLoader())}>
+        <App />
+      </DataProvider>,
+    );
+    await screen.findByRole('heading', { name: 'Connections Across the Rabbinic Corpus' });
+    expect(path()).toBe('/connections');
+  });
+
+  it('filters dynamically by Category, Provenance, Scope, and Book selection, and navigates into the reader', async () => {
+    renderAt('/connections');
+    await screen.findByRole('heading', { name: 'Connections Across the Rabbinic Corpus' });
+    await waitFor(() => expect(screen.getByTestId('stat-visible').textContent).not.toBe('—'));
+
+    const parseNum = (id: string) => Number(screen.getByTestId(id).textContent!.replace(/,/g, ''));
+    const totalAll = parseNum('stat-visible');
+    const withinAll = parseNum('stat-within');
+    const crossAll = parseNum('stat-cross');
+    expect(totalAll).toBeGreaterThan(10000);
+    expect(withinAll + crossAll).toBe(totalAll);
+
+    // SVG ring renders all 4 corpora and within-book self-loop petals
+    const svg = screen.getByRole('img', { name: 'Macro book-level connections ring across Bavli, Yerushalmi, Tosefta, and Midrash' });
+    expect(svg.querySelector('path[data-self-loop="bavli:berakhot"]')).toBeTruthy();
+    expect(svg.querySelector('g[data-node-id="bavli:berakhot"]')).toBeTruthy();
+
+    // Filter by Scope: Within masechet
+    const scopeGroup = screen.getByRole('group', { name: 'Scope' });
+    fireEvent.click(within(scopeGroup).getByRole('button', { name: 'Within masechet' }));
+    expect(parseNum('stat-visible')).toBe(withinAll);
+    expect(parseNum('stat-cross')).toBe(0);
+
+    // Filter by Scope: Across books
+    fireEvent.click(within(scopeGroup).getByRole('button', { name: 'Across books' }));
+    expect(parseNum('stat-visible')).toBe(crossAll);
+    expect(parseNum('stat-within')).toBe(0);
+
+    // Combine Category: Tosefta + Provenance: Tosefta Kifshutah (after resetting scope to All)
+    fireEvent.click(within(scopeGroup).getByRole('button', { name: 'All' }));
+    const catGroup = screen.getByRole('group', { name: 'Category' });
+    const provGroup = screen.getByRole('group', { name: 'Source' });
+    fireEvent.click(within(catGroup).getByRole('button', { name: 'Tosefta' }));
+    const toseftaAll = parseNum('stat-visible');
+    expect(toseftaAll).toBeGreaterThan(0);
+    expect(toseftaAll).toBeLessThan(totalAll);
+
+    fireEvent.click(within(provGroup).getByRole('button', { name: 'Tosefta Kifshutah' }));
+    const toseftaTk = parseNum('stat-visible');
+    expect(toseftaTk).toBeGreaterThan(0);
+    expect(toseftaTk).toBeLessThan(toseftaAll);
+
+    // Reset restores full totals
+    fireEvent.click(screen.getByRole('button', { name: 'Reset filters' }));
+    expect(parseNum('stat-visible')).toBe(totalAll);
+
+    // Select Bavli Berakhot on the ring -> shows within-book self-parallels and Open in Reader link
+    fireEvent.click(svg.querySelector('g[data-node-id="bavli:berakhot"]')!);
+    const inspector = screen.getByRole('region', { name: 'Bavli Berakhot' });
+    expect(within(inspector).getByText('Within-book self-parallels')).toBeTruthy();
+    const openLink = within(inspector).getByRole('link', { name: /Open in Reader/ });
+    expect(openLink.getAttribute('href')).toBe('/bavli/berakhot/2a');
+
+    // Clicking Open in Reader navigates straight into the reader
+    fireEvent.click(openLink);
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    expect(path()).toBe('/bavli/berakhot/2a');
+  });
+
+  it('renders pure Hebrew RTL content on /connections with zero Latin characters', async () => {
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/connections');
+    await screen.findByRole('heading', { name: 'מפת הקשרים בין ספרי חז״ל' });
+    await waitFor(() => expect(screen.getByTestId('stat-visible').textContent).not.toBe('—'));
+
+    const main = screen.getByRole('main');
+    expect(main.getAttribute('dir')).toBe('rtl');
+    expect(main.getAttribute('lang')).toBe('he');
+    expect(main.textContent).not.toMatch(/[A-Za-z]/);
+  });
+});

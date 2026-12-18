@@ -2,7 +2,7 @@
 
 Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
-System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 22 live Seder Zeraim & Seder Moed tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah across all 23 catalog tractates, public progress checklist & updates page at `/updates`, cross-catalog data quality & segment-alignment remediation, and single-Talmud corpus support for all 11 Yerushalmi-only tractates; D-026–D-036). Current status and the active queue live in `TASKS.md`.
+System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 22 live Seder Zeraim & Seder Moed tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah across all 23 catalog tractates, public progress checklist & updates page at `/updates`, cross-catalog data quality & segment-alignment remediation, single-Talmud corpus support for all 11 Yerushalmi-only tractates, and macro book-level Connections Explorer at `/connections`; D-026–D-037). Current status and the active queue live in `TASKS.md`.
 
 ## 1. Tech Stack
 
@@ -60,7 +60,8 @@ yefeh-einayim/
 │   │   ├── mesoratClusters.ts           # Pure clustering + Option 1 rule, shared by audit and build
 │   │   ├── hebrewScoring.ts             # Content-word / phrase-overlap helpers for resolvers & TK miner
 │   │   ├── tkProseRefs.ts               # Hebrew prose Yerushalmi citation parser & parallel-marker detector for TK (D-032)
-│   │   └── catalogRemediation.ts        # Offline D-034 Tier 1 (adjacent Tosefta dedup, MH intro guard) & Tier 2 (±1 snap-rescue)
+│   │   ├── catalogRemediation.ts        # Offline D-034 Tier 1 (adjacent Tosefta dedup, MH intro guard) & Tier 2 (±1 snap-rescue)
+│   │   └── connectionsGraph.ts          # Offline macro book-level 4-corpus ConnectionsGraph generator for connections.json (D-037)
 │   └── strategies/                      # Build-time Strategy Pattern modules
 │       ├── strategy.interface.ts
 │       ├── talmudPairs.ts               # Shared: one Talmud pair -> entries both ways + reverse ids (+ provenance)
@@ -77,6 +78,7 @@ yefeh-einayim/
 │   └── data/
 │       ├── manifest.json                # Section lists, edition metadata, licenses, export date
 │       ├── coverage.json                # Auto-generated build-time coverage totals across all catalog tractates for /updates (D-033)
+│       ├── connections.json             # Auto-generated macro book-level 4-corpus connections graph for /connections (D-037)
 │       ├── bavli/                       # One JSON file per amud (2a.json, 2b.json, ...)
 │       ├── yerushalmi/                  # One JSON file per halakha (1-1.json, 1-2.json, ...)
 │       ├── parallels/                   # Precomputed parallel indexes: bavli-2a.json, yerushalmi-1-1.json, and live-<tractate>-<talmud>-<section>.json (D-029, D-030)
@@ -97,8 +99,8 @@ yefeh-einayim/
 │   │   │   └── hybridTextRepository.ts  # Composes StaticJsonRepository (curated) + SefariaLiveClient (live, D-028)
 │   │   └── parallelService.ts           # Reads precomputed parallel indexes & hydrates target passages; HIDDEN_PROVENANCE switch
 │   ├── app/                             # UI wiring (no rendering of text)
-│   │   ├── DataProvider.tsx             # Wires HybridTextRepository + ParallelService; useSection/useMarginSpans/useTractateSections/useCoverage
-│   │   ├── urlState.ts                  # Routes: `/`, `/updates`, `/<talmud>/<tractate>/<section>`, legacy Berakhot normalization, reserved ?compare= (D-028, D-031, D-033)
+│   │   ├── DataProvider.tsx             # Wires HybridTextRepository + ParallelService; useSection/useMarginSpans/useTractateSections/useCoverage/useConnections
+│   │   ├── urlState.ts                  # Routes: `/`, `/updates`, `/connections`, `/<talmud>/<tractate>/<section>`, legacy Berakhot normalization, reserved ?compare= (D-028, D-031, D-033, D-037)
 │   │   ├── preferences.ts               # localStorage display mode, hidden categories, interface language (D-018, D-022)
 │   │   ├── i18n.ts                      # English/Hebrew UI dictionary, useI18n(), tractate-aware location + citation labels (D-022, D-028)
 │   │   ├── tractates.ts                 # 23-tractate catalog (11/11 Zeraim + 12/12 Moed), curated set, single-Talmud helpers, verified section shapes (D-024, D-028, D-035, D-036)
@@ -111,8 +113,9 @@ yefeh-einayim/
 │   │   ├── SafeHtml.tsx                 # The only HTML renderer (dompurify: b, i, em, strong, br); SafeDiffHtml for diff marks
 │   │   ├── CategoryBadge.tsx            # Shape + Hebrew letter badge
 │   │   ├── SectionNotes.tsx             # Whole-section pills / "No mapped parallels" note
-│   │   ├── HomeScreen.tsx               # Dedicated Home Screen at `/` unified with Reader design system, single dynamic form & `/updates` link (D-031, D-033)
+│   │   ├── HomeScreen.tsx               # Dedicated Home Screen at `/` unified with Reader design system, single dynamic form & `/updates` + `/connections` links (D-031, D-033, D-037)
 │   │   ├── UpdatesPage.tsx              # Public Progress Checklist & Roadmap at `/updates` driven by coverage.json & shasCatalog.ts (D-033)
+│   │   ├── ConnectionsPage.tsx          # Macro Book-Level Connections Explorer at `/connections` (pure SVG 4-corpus ring + inspector; D-037)
 │   │   ├── TopBar.tsx                   # Clickable brand home link, Talmud switcher, dynamic location picker, Prev/Next, icon filters, display toggle, ע / E switch, tractate picker (D-024, D-031)
 │   │   ├── ReaderPane.tsx               # Primary reading column with Mesoret HaShas margin rail
 │   │   ├── MarginRail.tsx               # Source icons + vertical span brackets (44px mobile tap targets)
@@ -189,6 +192,7 @@ export interface TextRepository {
   getSnippet(snippetId: string, opts?: SnippetOptions): Promise<ExternalSnippet | null>;
   getSectionsForTractate?(talmud: 'bavli' | 'yerushalmi', tractate: TractateId): Promise<SectionSummary[]>;
   getCoverage?(): Promise<CoverageReport | null>;
+  getConnections?(): Promise<ConnectionsGraph | null>;
 }
 ```
 

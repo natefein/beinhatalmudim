@@ -14,6 +14,7 @@ interface UpdatesPageProps {
   coverage: CoverageReport | null | undefined;
   loading: boolean;
   onGoHome: () => void;
+  onOpenConnections: () => void;
   onOpenTractate: (talmud: Talmud, tractate: TractateId, sectionId: string) => void;
   onOpenAbout: () => void;
   onSetUiLang: (lang: UiLang) => void;
@@ -82,7 +83,7 @@ function SectionHeading({ id, title, note, hebrew }: { id: string; title: string
   );
 }
 
-export function UpdatesPage({ coverage, loading, onGoHome, onOpenTractate, onOpenAbout, onSetUiLang }: UpdatesPageProps) {
+export function UpdatesPage({ coverage, loading, onGoHome, onOpenConnections, onOpenTractate, onOpenAbout, onSetUiLang }: UpdatesPageProps) {
   const { t, lang, dir } = useI18n();
   const he = lang === 'he';
   const fmt = (n: number) => formatNumber(n, lang);
@@ -213,19 +214,36 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenTractate, onOpe
 
   return (
     <div className="flex min-h-full flex-col bg-page text-ink" dir="ltr" lang={lang}>
-      {/* Minimal top row: back to Home + quiet ע · E toggle (no Reader TopBar). */}
+      {/* Minimal top row: back to Home + Connections link + quiet ע · E toggle (no Reader TopBar). */}
       <nav aria-label={t.goHome} className="mx-auto flex w-full max-w-3xl shrink-0 items-center justify-between px-5 pt-3.5 sm:px-6">
-        <a
-          href="/"
-          dir={dir}
-          onClick={handleHomeClick}
-          className="inline-flex min-h-9 items-center gap-1.5 rounded px-1 text-sm font-medium text-ink-soft transition-colors hover:text-ink"
-        >
-          <span aria-hidden>{he ? '→' : '←'}</span>
-          <span className={he ? 'font-hebrew text-base font-semibold text-ink' : 'font-sans font-semibold tracking-tight text-ink'}>
-            {t.brand}
+        <div className="flex items-center gap-3">
+          <a
+            href="/"
+            dir={dir}
+            onClick={handleHomeClick}
+            className="inline-flex min-h-9 items-center gap-1.5 rounded px-1 text-sm font-medium text-ink-soft transition-colors hover:text-ink"
+          >
+            <span aria-hidden>{he ? '→' : '←'}</span>
+            <span className={he ? 'font-hebrew text-base font-semibold text-ink' : 'font-sans font-semibold tracking-tight text-ink'}>
+              {t.brand}
+            </span>
+          </a>
+          <span aria-hidden className="text-rule">
+            ·
           </span>
-        </a>
+          <a
+            href="/connections"
+            dir={dir}
+            onClick={(e) => {
+              if (!isPlainLeftClick(e)) return;
+              e.preventDefault();
+              onOpenConnections();
+            }}
+            className="inline-flex min-h-9 items-center rounded px-1 text-sm font-medium text-ink-soft underline decoration-rule underline-offset-4 transition-colors hover:text-ink hover:decoration-ink-soft"
+          >
+            {t.connectionsLink}
+          </a>
+        </div>
 
         <div role="group" aria-label={t.uiLanguage} title={t.uiLanguage} className="flex items-center">
           <button

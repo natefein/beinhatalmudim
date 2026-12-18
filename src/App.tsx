@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 
 import { CATEGORY_META } from './app/categories';
-import { useCoverage, useManifest, useMarginSpans, useSection, useTractateSections } from './app/DataProvider';
+import { useConnections, useCoverage, useManifest, useMarginSpans, useSection, useTractateSections } from './app/DataProvider';
 import { MESSAGES, type UiLang, UiLangContext, talmudRefLabel } from './app/i18n';
 import { useParallelDiff } from './app/parallelDiff';
 import { type DisplayMode, useDisplayMode, useHiddenCategories, useUiLang } from './app/preferences';
@@ -14,6 +14,7 @@ import { type ReaderLocation, openedCompanionHere, useReaderLocation } from './a
 import { AboutDialog } from './components/AboutDialog';
 import { AttributionFooter } from './components/AttributionFooter';
 import { CompanionPane, useSelectedEntry } from './components/CompanionPane';
+import { ConnectionsPage } from './components/ConnectionsPage';
 import { HomeScreen } from './components/HomeScreen';
 import { useResolved } from './components/ParallelCard';
 import { ReaderPane } from './components/ReaderPane';
@@ -32,14 +33,16 @@ const cleared = (loc: ReaderLocation): ReaderLocation => ({
 });
 
 export function App() {
-  const { route, navigate, navigateHome, navigateUpdates } = useReaderLocation();
+  const { route, navigate, navigateHome, navigateUpdates, navigateConnections, navigateReaderPath } = useReaderLocation();
   const [uiLang, setUiLang] = useUiLang();
   const [aboutOpen, setAboutOpen] = useState(false);
   const openAbout = useCallback(() => setAboutOpen(true), []);
   const closeAbout = useCallback(() => setAboutOpen(false), []);
-  // Keep `/` at zero network requests: load manifest only in reader/About, and coverage.json only on `/updates` (D-031, D-033).
+  // Keep `/` at zero network requests: load manifest only in reader/About, coverage.json only on `/updates`,
+  // and connections.json only on `/connections` (D-031, D-033, D-037).
   const manifest = useManifest(route.view === 'reader' || aboutOpen);
   const coverage = useCoverage(route.view === 'updates');
+  const connections = useConnections(route.view === 'connections');
 
   useEffect(() => {
     document.documentElement.lang = uiLang;
@@ -61,6 +64,7 @@ export function App() {
           setUiLang={setUiLang}
           onOpenAbout={openAbout}
           onOpenUpdates={() => navigateUpdates()}
+          onOpenConnections={() => navigateConnections()}
           onGoHome={() => navigateHome()}
           navigate={navigate}
         />
@@ -69,7 +73,18 @@ export function App() {
           coverage={coverage.data}
           loading={coverage.loading}
           onGoHome={() => navigateHome()}
+          onOpenConnections={() => navigateConnections()}
           onOpenTractate={openSection}
+          onOpenAbout={openAbout}
+          onSetUiLang={setUiLang}
+        />
+      ) : route.view === 'connections' ? (
+        <ConnectionsPage
+          graph={connections.data}
+          loading={connections.loading}
+          onGoHome={() => navigateHome()}
+          onOpenUpdates={() => navigateUpdates()}
+          onOpenReaderPath={navigateReaderPath}
           onOpenAbout={openAbout}
           onSetUiLang={setUiLang}
         />
@@ -78,10 +93,17 @@ export function App() {
           onOpenSection={openSection}
           onOpenAbout={openAbout}
           onOpenUpdates={() => navigateUpdates()}
+          onOpenConnections={() => navigateConnections()}
           onSetUiLang={setUiLang}
         />
       )}
-      <AboutDialog open={aboutOpen} onClose={closeAbout} manifest={manifest.data} onOpenUpdates={() => navigateUpdates()} />
+      <AboutDialog
+        open={aboutOpen}
+        onClose={closeAbout}
+        manifest={manifest.data}
+        onOpenUpdates={() => navigateUpdates()}
+        onOpenConnections={() => navigateConnections()}
+      />
     </UiLangContext.Provider>
   );
 }
@@ -93,6 +115,7 @@ function Reader({
   setUiLang,
   onOpenAbout,
   onOpenUpdates,
+  onOpenConnections,
   onGoHome,
   navigate,
 }: {
@@ -102,6 +125,7 @@ function Reader({
   setUiLang: (l: UiLang) => void;
   onOpenAbout: () => void;
   onOpenUpdates: () => void;
+  onOpenConnections: () => void;
   onGoHome: () => void;
   navigate: ReturnType<typeof useReaderLocation>['navigate'];
 }) {
@@ -322,7 +346,15 @@ function Reader({
               compact={!desktop}
               onOpen={openSpan}
               onNavigateSection={(id) => navigateSection(id)}
-              footer={<AttributionFooter manifest={manifest} section={section.data} onOpenAbout={onOpenAbout} onOpenUpdates={onOpenUpdates} />}
+              footer={
+                <AttributionFooter
+                  manifest={manifest}
+                  section={section.data}
+                  onOpenAbout={onOpenAbout}
+                  onOpenUpdates={onOpenUpdates}
+                  onOpenConnections={onOpenConnections}
+                />
+              }
               heMarks={diff && !diff.lowOverlap ? diff.primary : null}
             />
           )}

@@ -6,10 +6,10 @@ import { beforeAll, describe, expect, it, vi } from 'vitest';
 
 import { TRACTATES, type TractateId, hasTalmud } from '../src/app/tractates';
 import { ParallelService } from '../src/core/parallelService';
-import { COVERAGE_FILE } from '../src/core/paths';
+import { CONNECTIONS_FILE, COVERAGE_FILE } from '../src/core/paths';
 import { parseRef, rangesOverlap } from '../src/core/refRange';
 import { type DataLoader, StaticJsonRepository, fetchLoader } from '../src/core/repositories/staticJsonRepository';
-import { CATEGORY_ORDER, type CoverageReport, type DataManifest, type ParallelEntry } from '../src/core/types';
+import { CATEGORY_ORDER, type ConnectionsGraph, type CoverageReport, type DataManifest, type ParallelEntry } from '../src/core/types';
 import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
 
 let repo: StaticJsonRepository;
@@ -218,8 +218,9 @@ describe('refRange helpers', () => {
     // + 1 coverage.json auto-generated coverage report (D-033),
     // + 8 pre-baked static Tosefta Berakhot (Lieberman) snippet files for Berakhot TK (D-032),
     // + 407 live parallel files for the 5 remaining Seder Moed tractates (shekalim, beitzah, rosh-hashanah, moed-katan, chagigah; D-035, incl. 1 section added by TK),
-    // + 327 live parallel files for the 10 remaining Seder Zeraim tractates (peah..bikkurim, Yerushalmi-only; D-036, incl. 7 sections added by TK).
-    expect(builtFiles().size).toBe(3615);
+    // + 327 live parallel files for the 10 remaining Seder Zeraim tractates (peah..bikkurim, Yerushalmi-only; D-036, incl. 7 sections added by TK),
+    // + 1 connections.json macro book-level connections graph (D-037).
+    expect(builtFiles().size).toBe(3616);
   });
 });
 
@@ -260,6 +261,70 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
     expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(23);
     expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(1);
     expect(fromRepo!.totals.bySource.yefehEinayim.entries).toBeGreaterThan(100);
+  });
+});
+
+describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
+  it('exists on disk and in-memory with all 4 corpora, pure Hebrew titles, deduplicated pairs, and within-masechet edges', async () => {
+    const diskPath = resolve(__dirname, '..', 'public', 'data', CONNECTIONS_FILE);
+    expect(existsSync(diskPath)).toBe(true);
+    const fromDisk = JSON.parse(readFileSync(diskPath, 'utf8')) as ConnectionsGraph;
+    const fromRepo = await repo.getConnections();
+    expect(fromRepo).toEqual(fromDisk);
+    expect(fromRepo!.schemaVersion).toBe(1);
+
+    const byCorpus = {
+      bavli: fromRepo!.nodes.filter((n) => n.corpus === 'bavli'),
+      yerushalmi: fromRepo!.nodes.filter((n) => n.corpus === 'yerushalmi'),
+      tosefta: fromRepo!.nodes.filter((n) => n.corpus === 'tosefta'),
+      midrash: fromRepo!.nodes.filter((n) => n.corpus === 'midrash'),
+    };
+    expect(byCorpus.bavli).toHaveLength(12);
+    expect(byCorpus.yerushalmi).toHaveLength(23);
+    expect(byCorpus.tosefta.length).toBeGreaterThan(20);
+    expect(byCorpus.midrash.length).toBeGreaterThan(20);
+
+    // Normalized Tosefta: no duplicate Standard-vs-Lieberman nodes
+    expect(byCorpus.tosefta.some((n) => /\(Lieberman\)/i.test(n.titleEn))).toBe(false);
+
+    // Every book node carries non-empty English and pure-Hebrew titles
+    for (const node of fromRepo!.nodes) {
+      expect(node.titleEn.length).toBeGreaterThan(0);
+      expect(node.titleHe, node.id).toMatch(/[א-ת]/);
+      expect(node.titleHe, node.id).not.toMatch(/[A-Za-z]/);
+    }
+
+    // Deduplicated totals and within-masechet / cross-book accounting
+    expect(fromRepo!.totals.books).toBe(fromRepo!.nodes.length);
+    expect(fromRepo!.edges.length).toBeGreaterThan(1000);
+    expect(fromRepo!.totals.connections).toBe(fromRepo!.totals.withinMasechet + fromRepo!.totals.crossBook);
+    expect(fromRepo!.totals.withinMasechet).toBeGreaterThan(5000);
+    expect(fromRepo!.totals.crossBook).toBeGreaterThan(4000);
+    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(12);
+
+    const edgeById = new Map(fromRepo!.edges.map((e) => [e.id, e]));
+    // 1. Within-book self-loop (Bavli Shabbat <-> Bavli Shabbat, deduplicated from bidirectional entries)
+    const shabbatSelf = edgeById.get('bavli:shabbat--bavli:shabbat');
+    expect(shabbatSelf?.sameTractate).toBe(true);
+    expect(shabbatSelf!.total).toBeGreaterThan(20);
+    // 2. Same-tractate Bavli <-> Yerushalmi
+    const shabbatBvJt = edgeById.get('bavli:shabbat--yerushalmi:shabbat');
+    expect(shabbatBvJt?.sameTractate).toBe(true);
+    expect(shabbatBvJt!.total).toBeGreaterThan(50);
+    // 3. Same-tractate Yerushalmi <-> Tosefta (Zeraim; undirected edge id sorts alphabetically: tosefta < yerushalmi)
+    const sheviitJtTos = edgeById.get('tosefta:sheviit--yerushalmi:sheviit');
+    expect(sheviitJtTos?.sameTractate).toBe(true);
+    expect(sheviitJtTos!.total).toBeGreaterThan(50);
+
+    // Every edge has valid category/provenance sums and a valid reader sample path
+    for (const e of fromRepo!.edges) {
+      expect(e.total).toBeGreaterThan(0);
+      const catSum = e.byCategory.sharedMishnah + e.byCategory.directTalmud + e.byCategory.tosefta + e.byCategory.midrash;
+      const provSum = e.byProvenance.baseline + e.byProvenance.mesoratHashas + e.byProvenance.toseftaKifshutah + e.byProvenance.yefehEinayim;
+      expect(catSum, e.id).toBe(e.total);
+      expect(provSum, e.id).toBe(e.total);
+      expect(e.sampleReaderPath, e.id).toMatch(/^\/(bavli|yerushalmi)\/[a-z-]+\//);
+    }
   });
 });
 

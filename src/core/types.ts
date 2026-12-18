@@ -228,3 +228,51 @@ export interface CoverageReport {
     };
   };
 }
+
+export type ConnectionCorpus = 'bavli' | 'yerushalmi' | 'tosefta' | 'midrash';
+export type ConnectionProvenanceKey = 'baseline' | 'mesoratHashas' | 'toseftaKifshutah' | 'yefehEinayim';
+export type ConnectionCategoryKey = 'sharedMishnah' | 'directTalmud' | 'tosefta' | 'midrash';
+
+export interface ConnectionBookNode {
+  /** Canonical node ID, e.g. "bavli:berakhot", "yerushalmi:sheviit", "tosefta:shabbat", "midrash:sifra". */
+  id: string;
+  corpus: ConnectionCorpus;
+  /** Matching catalog TractateId for in-catalog Bavli/Yerushalmi and matching Tosefta tractates; null otherwise. */
+  tractateId: string | null;
+  titleEn: string;
+  /** Pure Hebrew book title (zero Latin characters). */
+  titleHe: string;
+  /** Default reader route for in-catalog Bavli/Yerushalmi books (e.g. "/bavli/shabbat/2a"); null for companion books. */
+  readerPath: string | null;
+}
+
+export interface ConnectionBookEdge {
+  /** Deterministic sorted edge key "<nodeA>--<nodeB>" (supports source === target for within-book self-parallels). */
+  id: string;
+  source: string;
+  target: string;
+  /** True for internal self-loops, same-tractate Bavli <-> JT, and same-tractate Talmud -> Tosefta. */
+  sameTractate: boolean;
+  /** Deduplicated unique parallel count (bidirectional pairs counted once). */
+  total: number;
+  byCategory: Record<ConnectionCategoryKey, number>;
+  byProvenance: Record<ConnectionProvenanceKey, number>;
+  /** Exact sparse counts keyed by "<categoryKey>:<provenanceKey>", present only when an edge spans multiple categories and provenances. */
+  byCell?: Partial<Record<`${ConnectionCategoryKey}:${ConnectionProvenanceKey}`, number>>;
+  /** Deep link into the comparative reader opening a representative parallel on this edge. */
+  sampleReaderPath: string;
+}
+
+/** Precomputed macro book-level connections graph across all 4 corpora (D-037). */
+export interface ConnectionsGraph {
+  schemaVersion: 1;
+  nodes: ConnectionBookNode[];
+  edges: ConnectionBookEdge[];
+  totals: {
+    books: number;
+    connections: number;
+    withinMasechet: number;
+    crossBook: number;
+    omittedOutOfCatalogTalmud: number;
+  };
+}
