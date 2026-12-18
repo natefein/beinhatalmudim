@@ -1,0 +1,626 @@
+{
+  "summary": {
+    "tractate": "challah",
+    "tkBook": "Tosefta Kifshutah on Challah",
+    "toseftaBook": "Tosefta Challah (Lieberman)",
+    "totalDhComments": 109,
+    "rawLinks": {
+      "sameTractateBavli": 0,
+      "sameTractateYerushalmi": 8,
+      "proseYerushalmiTotal": 11,
+      "proseYerushalmiNewBeyondLinks": 5,
+      "crossCatalogBavli": 15,
+      "crossCatalogYerushalmi": 4,
+      "crossCatalogBreakdown": {
+        "bavli:berakhot": 1,
+        "bavli:eruvin": 1,
+        "bavli:pesachim": 10,
+        "bavli:sukkah": 3,
+        "yerushalmi:demai": 1,
+        "yerushalmi:orlah": 1,
+        "yerushalmi:shabbat": 1,
+        "yerushalmi:terumot": 1
+      },
+      "nonCatalogTalmud": 16
+    },
+    "baselineContext": {
+      "existingToseftaEntries": 59,
+      "existingBavliJtEntries": 0
+    },
+    "deduplicatedCandidates": {
+      "total": 12,
+      "alreadyInBaseline": 1,
+      "alreadyInBaselineSefaria": 1,
+      "alreadyInBaselineYefehEinayim": 0,
+      "alreadyInBaselineExact": 1,
+      "alreadyInBaselineSameChapter": 0,
+      "netNew": 11,
+      "netNewBavli": 0,
+      "netNewYerushalmi": 11,
+      "netNewProseYerushalmiOnly": 4,
+      "acceptedTosefta": 4,
+      "acceptedBavli": 0,
+      "acceptedYerushalmi": 4,
+      "acceptedSnapped": 1,
+      "acceptedSnappedRescued": 0
+    },
+    "netNewBuckets": {
+      "high": 2,
+      "medium": 6,
+      "low": 3,
+      "withParallelMarkers": 8
+    },
+    "twoHopBavliYerushalmi": {
+      "total": 0,
+      "alreadyInBaseline": 0,
+      "alreadyInBaselineSefaria": 0,
+      "alreadyInBaselineYefehEinayim": 0,
+      "netNew": 0,
+      "netNewHigh": 0,
+      "netNewMedium": 0,
+      "netNewLow": 0,
+      "acceptedPairs": 0
+    },
+    "toseftaLiebermanEnglish": {
+      "totalHalakhot": 24,
+      "englishHalakhot": 24,
+      "coveragePct": 100,
+      "heEditions": [
+        "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001 (CC-BY)"
+      ],
+      "enEditions": [
+        "Sefaria Community Translation (CC0)"
+      ],
+      "availableEnVersions": [
+        "Sefaria Community Translation (CC0)"
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "key": "yerushalmi|3:5|1-1|2:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 3:5:1",
+      "sectionId": "3:5",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 76,
+      "toseftaRef": "Tosefta Challah (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 2:2:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 2:2:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.12,
+        "lcsCommon": 10,
+        "phraseWords": 10,
+        "phraseOverlap": 0.526,
+        "rawDiffOverlap": 0.526,
+        "compositeScore": 76,
+        "talmudSnippet": "…בַפֶּסַח. הַנּוֹטֵל שְׂאוֹר מֵעִיסָּה שֶׁלֹּא הוּרְמָה חַלָּתָהּ…",
+        "toseftaSnippet": "הנוטל שאר מעיסה שלא הורמה חלתה, הרי…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:2|1-1|1:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 3:2:1",
+      "sectionId": "3:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 48,
+      "toseftaRef": "Tosefta Challah (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 1:11:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 1:11:9",
+        "Tosefta Kifshutah on Challah 1:11:11"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "הברייתא בבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.186,
+        "lcsCommon": 14,
+        "phraseWords": 9,
+        "phraseOverlap": 0.391,
+        "rawDiffOverlap": 0.391,
+        "compositeScore": 66,
+        "talmudSnippet": "…וּמִשֶּׁגִּלְגְּלָה חַיֶיבֶת. נוֹלַד לָהּ סָפֵק טוּמְאָה עַד…",
+        "toseftaSnippet": "…כזית, חייבת בחלה. נולד לעיסה ספק טומאה…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:1|3-3|1:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 3:1:3",
+      "sectionId": "3:1",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 31,
+      "toseftaRef": "Tosefta Challah (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 1:9:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 1:9:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.136,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.167,
+        "rawDiffOverlap": 0.167,
+        "compositeScore": 31,
+        "talmudSnippet": "…שֶׁאֵינוֹ יָכוֹל לַעֲשׂוֹת עִיסָּתוֹ בְטָהֳרָה מִפְּנֵי שֶׁאֵינוֹ…",
+        "toseftaSnippet": "…שאין יכול לעשות עיסתו בטהרה, יעשנה קבין…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:1|6-6|2:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 3:1:6",
+      "sectionId": "3:1",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 29,
+      "toseftaRef": "Tosefta Challah (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 2:5:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 2:5:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.048,
+        "lcsCommon": 7,
+        "phraseWords": 4,
+        "phraseOverlap": 0.125,
+        "rawDiffOverlap": 0.08,
+        "compositeScore": 29,
+        "talmudSnippet": "…תַּמָּן הַנּוֹטֵל חַלָּה מִן הַקַּב רִבִּי עֲקִיבָה…",
+        "toseftaSnippet": "…יעקב הנוטל חלה מן הקב, למה הוא…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:1|8-8|2:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 3:1:8",
+      "sectionId": "3:1",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 27,
+      "toseftaRef": "Tosefta Challah (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 2:5:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 2:5:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.071,
+        "lcsCommon": 12,
+        "phraseWords": 3,
+        "phraseOverlap": 0.03,
+        "rawDiffOverlap": 0.026,
+        "compositeScore": 27,
+        "talmudSnippet": "…אַתְּ חוּץ מִן הַטָּמֵא שֶׁבָּהּ נִמְצָא טֵבֵל…",
+        "toseftaSnippet": "…חלה, חוץ מן הטמא שיש בו. חטים…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:3|9-9|1:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 2:3:9",
+      "sectionId": "2:3",
+      "startSeg": 9,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": 8,
+      "snappedDelta": 1,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Challah (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 1:11:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 1:11:9"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "הברייתא בבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.062,
+        "lcsCommon": 6,
+        "phraseWords": 2,
+        "phraseOverlap": 0.025,
+        "rawDiffOverlap": 0.025,
+        "compositeScore": 23,
+        "talmudSnippet": "…נִיטְמָא עַד שֶׁלֹּא קִיפֶּה וְעַד שֶׁלֹּא שִׁילֶּה…",
+        "toseftaSnippet": "…טומאה עד שלא גלגלה, תעשה בטומאה, משגלגלה…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:1|4-4|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 1:1:4",
+      "sectionId": "1:1",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Challah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 1:1:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Challah (Lieberman) 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.103,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.087,
+        "rawDiffOverlap": 0.208,
+        "compositeScore": 17,
+        "talmudSnippet": "…רִבִּי יוֹחָנָן בֶּן נוּרִי קְרָמִית חַיֶיבֶת בַּחַלָּה.…",
+        "toseftaSnippet": "ר' יוחנן בן נורי או' אף הקרמית…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:1|4-4|1:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 2:1:4",
+      "sectionId": "2:1",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Challah (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 1:12:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 1:12:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.065,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.049,
+        "rawDiffOverlap": 0.048,
+        "compositeScore": 15,
+        "talmudSnippet": "…אִם קִירְמוּ פָנֶיהָ מִן הַחוּט וְלִפְנִים חַיֶיבֶת.…",
+        "toseftaSnippet": "…שלא קרמו פניה חייבת משקרמו פניה פטור'…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:1|1-1|2:3",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 1:1:1",
+      "sectionId": "1:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 13,
+      "toseftaRef": "Tosefta Challah (Lieberman) 2:3",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) ב׳:ג׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 2:3:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 2:3:3"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.042,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.051,
+        "rawDiffOverlap": 0.051,
+        "compositeScore": 13,
+        "talmudSnippet": "…וְהַשִּׁיפוֹן הֲרֵי אֵלּוּ חַיָיבִין בַּחַלָּה. וּמִצְטָרְפִין זֶה…",
+        "toseftaSnippet": "…באמצע, הרי אילו מצטרפין. הוסיפו עליהן, קב…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:5|1-1|1:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 3:5:1",
+      "sectionId": "3:5",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 8,
+      "toseftaRef": "Tosefta Challah (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 1:12:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 1:12:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"ה"
+      ],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.051,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…הָעוֹשֶׂה עִיסָּה מִן הַחִיטִּים וּמִן הָאוֹרֶז אִם…",
+        "toseftaSnippet": "…לו עיסה נעשית, עד שלא קרמו פניה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|4:5|3-3|2:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 4:5:3",
+      "sectionId": "4:5",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 8,
+      "toseftaRef": "Tosefta Challah (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 2:5:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 2:5:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.036,
+        "lcsCommon": 6,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…שִׁמְעוֹן בֶּן כַּהֲנָא שׁוֹתֶה יַיִן שֶׁלְתְּרוּמָה בְּעַכּוֹ…",
+        "toseftaSnippet": "…אליעזר בן יעקב הנוטל חלה מן הקב,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|4:4|1-1|2:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Challah 4:4:1",
+      "sectionId": "4:4",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Challah (Lieberman) 2:4",
+      "toseftaHeRef": "תוספתא חלה (ליברמן) ב׳:ד׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Challah 2:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Challah 2:4:5"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ד ה\"ד"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.017,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…שֶׁלְאוּר אֵין לָהּ שִׁיעוּר וְשֶׁלְכֹּהֵן יֵשׁ לָהּ…",
+        "toseftaSnippet": "…באמצע, אין מצטרפין. קב חטין וקב שעורין…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ],
+  "twoHop": []
+}

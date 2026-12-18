@@ -1,0 +1,3818 @@
+{
+  "summary": {
+    "tractate": "demai",
+    "tkBook": "Tosefta Kifshutah on Demai",
+    "toseftaBook": "Tosefta Demai (Lieberman)",
+    "totalDhComments": 698,
+    "rawLinks": {
+      "sameTractateBavli": 0,
+      "sameTractateYerushalmi": 77,
+      "proseYerushalmiTotal": 56,
+      "proseYerushalmiNewBeyondLinks": 16,
+      "crossCatalogBavli": 35,
+      "crossCatalogYerushalmi": 19,
+      "crossCatalogBreakdown": {
+        "bavli:berakhot": 7,
+        "bavli:chagigah": 3,
+        "bavli:eruvin": 4,
+        "bavli:pesachim": 6,
+        "bavli:shabbat": 5,
+        "bavli:sukkah": 3,
+        "bavli:yoma": 7,
+        "yerushalmi:berakhot": 1,
+        "yerushalmi:challah": 2,
+        "yerushalmi:maasrot": 1,
+        "yerushalmi:orlah": 2,
+        "yerushalmi:peah": 3,
+        "yerushalmi:shabbat": 2,
+        "yerushalmi:shekalim": 2,
+        "yerushalmi:sheviit": 4,
+        "yerushalmi:terumot": 2
+      },
+      "nonCatalogTalmud": 131
+    },
+    "baselineContext": {
+      "existingToseftaEntries": 167,
+      "existingBavliJtEntries": 0
+    },
+    "deduplicatedCandidates": {
+      "total": 81,
+      "alreadyInBaseline": 42,
+      "alreadyInBaselineSefaria": 42,
+      "alreadyInBaselineYefehEinayim": 0,
+      "alreadyInBaselineExact": 15,
+      "alreadyInBaselineSameChapter": 27,
+      "netNew": 39,
+      "netNewBavli": 0,
+      "netNewYerushalmi": 39,
+      "netNewProseYerushalmiOnly": 7,
+      "acceptedTosefta": 8,
+      "acceptedBavli": 0,
+      "acceptedYerushalmi": 8,
+      "acceptedSnapped": 4,
+      "acceptedSnappedRescued": 3
+    },
+    "netNewBuckets": {
+      "high": 7,
+      "medium": 10,
+      "low": 22,
+      "withParallelMarkers": 17
+    },
+    "twoHopBavliYerushalmi": {
+      "total": 0,
+      "alreadyInBaseline": 0,
+      "alreadyInBaselineSefaria": 0,
+      "alreadyInBaselineYefehEinayim": 0,
+      "netNew": 0,
+      "netNewHigh": 0,
+      "netNewMedium": 0,
+      "netNewLow": 0,
+      "acceptedPairs": 0
+    },
+    "toseftaLiebermanEnglish": {
+      "totalHalakhot": 180,
+      "englishHalakhot": 0,
+      "coveragePct": 0,
+      "heEditions": [
+        "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001 (CC-BY)"
+      ],
+      "enEditions": [],
+      "availableEnVersions": []
+    }
+  },
+  "candidates": [
+    {
+      "key": "yerushalmi|2:2|1-1|2:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:2:1",
+      "sectionId": "2:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 95,
+      "toseftaRef": "Tosefta Demai (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 2:2:10",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 2:2:10"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 19,
+        "jaccard": 0.322,
+        "lcsCommon": 30,
+        "phraseWords": 28,
+        "phraseOverlap": 0.757,
+        "rawDiffOverlap": 0.7,
+        "compositeScore": 95,
+        "talmudSnippet": "…לִהְיוֹת נֶאֱמָן מְעַשֵּׂר אֶת שֶׁהוּא אוֹכֵל וְאֶת…",
+        "toseftaSnippet": "…להיות נאמן, מעשר את שהוא אוכל, ואת…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:3|7-7|3:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:3:7",
+      "sectionId": "2:3",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 93,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:4",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:ד׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:4:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:4:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 3:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.7,
+        "lcsCommon": 16,
+        "phraseWords": 16,
+        "phraseOverlap": 0.727,
+        "rawDiffOverlap": 0.727,
+        "compositeScore": 93,
+        "talmudSnippet": "בָּרִאשׁוֹנָה הָיוּ אוֹמְרִים חָבֵר שֶנַּעֲשֶׂה גַּבַּיי דּוֹחִין…",
+        "toseftaSnippet": "בראשונה היו או' חבר שנעשה גבוי דוחין…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|5:2|2-2|5:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 5:2:2",
+      "sectionId": "5:2",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 90,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:6",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:ו׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 5:9"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 33,
+        "jaccard": 0.471,
+        "lcsCommon": 47,
+        "phraseWords": 45,
+        "phraseOverlap": 0.662,
+        "rawDiffOverlap": 0.652,
+        "compositeScore": 90,
+        "talmudSnippet": "…תַּנִּי הָרוֹצֶה לְהַפְרִישׁ תְּרוּמָה וּתְרוּמַת מַעֲשֵׂר וְחַלָּה…",
+        "toseftaSnippet": "הרוצה להפריש תרומה ותרומת מעשר וחלה כאחד,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:1|8-8|4:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:1:8",
+      "sectionId": "2:1",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 88,
+      "toseftaRef": "Tosefta Demai (Lieberman) 4:11",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ד׳:י״א",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 4:11:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 4:11:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירוש' פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 4:8",
+        "Tosefta Demai 4:9"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.4,
+        "lcsCommon": 14,
+        "phraseWords": 13,
+        "phraseOverlap": 0.619,
+        "rawDiffOverlap": 0.619,
+        "compositeScore": 88,
+        "talmudSnippet": "הַפֵּירוֹת לֹא הִילְּכוּ בָהֶן לֹא אַחַר הָרֵיחַ…",
+        "toseftaSnippet": "פירות, לא הלכו חכמים בהן לא אחר…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:2|6-6|3:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:2:6",
+      "sectionId": "2:2",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 86,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:9",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:ט׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:9:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:9:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 3:12"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.246,
+        "lcsCommon": 23,
+        "phraseWords": 22,
+        "phraseOverlap": 0.579,
+        "rawDiffOverlap": 0.579,
+        "compositeScore": 86,
+        "talmudSnippet": "…אָמְרוּ הֲרֵי הוּא כְדָר עִם הַנָּחָשׁ בִּכְפִיפָה.…",
+        "toseftaSnippet": "…שאמרו הרי הוא כשרוי עם הנחש בכפיפה.…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|6:1|5-5|7:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:1:5",
+      "sectionId": "6:1",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 84,
+      "toseftaRef": "Tosefta Demai (Lieberman) 7:11",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ז׳:י״א",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 7:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 7:11:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ו ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 7:12"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.112,
+        "lcsCommon": 14,
+        "phraseWords": 12,
+        "phraseOverlap": 0.545,
+        "rawDiffOverlap": 0.545,
+        "compositeScore": 84,
+        "talmudSnippet": "…בְקַבָּלָה לְגוֹי וּלְכוּתִי וּלְמִי שֶׁאֵינוֹ נֶאֱמָן עַל…",
+        "toseftaSnippet": "…קבלה לגוי, ולכותי, ולמי שאינו נאמן על…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|6:8|10-10|6:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:8:10",
+      "sectionId": "6:8",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 82,
+      "toseftaRef": "Tosefta Demai (Lieberman) 6:4",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ו׳:ד׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 6:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 6:4:1",
+        "Tosefta Kifshutah on Demai 6:4:4"
+      ],
+      "sources": [
+        "tk-links",
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי ספ\"ו"
+      ],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 6:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.467,
+        "lcsCommon": 22,
+        "phraseWords": 18,
+        "phraseOverlap": 0.5,
+        "rawDiffOverlap": 0.526,
+        "compositeScore": 82,
+        "talmudSnippet": "…לָאוֹצָר אֶלָּא אוֹמֵר הוּא לוֹ פָּרְשֵׁנִי מִן…",
+        "toseftaSnippet": "…האוצר, אלא אומר לו פטריני מן האוצר.…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:4|7-7|1:14",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:4:7",
+      "sectionId": "3:4",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 80,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:14",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:י״ד",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:14:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:14:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 1:14"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.367,
+        "lcsCommon": 12,
+        "phraseWords": 11,
+        "phraseOverlap": 0.524,
+        "rawDiffOverlap": 0.5,
+        "compositeScore": 80,
+        "talmudSnippet": "…רִבִּי יְהוֹשֻׁעַ בֶּן קָבֻסַּיי כָּל יָמַי הָיִיתִי…",
+        "toseftaSnippet": "…ר' יהושע בן קבוסאי כל ימיי הייתי…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|7:5|1-1|8:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 7:5:1",
+      "sectionId": "7:5",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:9",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:ט׳",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 18,
+        "jaccard": 0.375,
+        "lcsCommon": 24,
+        "phraseWords": 18,
+        "phraseOverlap": 0.419,
+        "rawDiffOverlap": 0.419,
+        "compositeScore": 78,
+        "talmudSnippet": "…הָיוּ דְמַאי אוֹמֵר מַה שֶׁאֲנִי עָתִיד לְהַפְרִישׁ…",
+        "toseftaSnippet": "היו דמאי, אומ' מה שאני עתיד להפריש…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|7:1|2-2|8:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 7:1:2",
+      "sectionId": "7:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 77,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:8",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:ח׳",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:8:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:8:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.192,
+        "lcsCommon": 12,
+        "phraseWords": 12,
+        "phraseOverlap": 0.4,
+        "rawDiffOverlap": 0.387,
+        "compositeScore": 77,
+        "talmudSnippet": "…תַּמָּן הָיוּ לוֹ תְאֵנִים שֶׁל טֵבֵל בְּתוֹךְ…",
+        "toseftaSnippet": "היו לו תאינים של טבל בתוך ביתו…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:1|1-1|5:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 4:1:1",
+      "sectionId": "4:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 46,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:1",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:א׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:1:2",
+        "Tosefta Kifshutah on Demai 5:1:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.362,
+        "lcsCommon": 23,
+        "phraseWords": 21,
+        "phraseOverlap": 0.389,
+        "rawDiffOverlap": 0.389,
+        "compositeScore": 76,
+        "talmudSnippet": "משנה: הַלּוֹקֵחַ פֵּירוֹת מִמִּי שֶׁאֵינוֹ נֶאֱמָן עַל…",
+        "toseftaSnippet": "הלוקח פירות ממי שאין נאמן על המעשרות…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:3|20-20|1:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:3:20",
+      "sectionId": "1:3",
+      "startSeg": 20,
+      "endSeg": 20,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 76,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:10",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:י׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:10:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:10:1",
+        "Tosefta Kifshutah on Demai 1:10:4",
+        "Tosefta Kifshutah on Demai 1:10:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 1:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.277,
+        "lcsCommon": 18,
+        "phraseWords": 13,
+        "phraseOverlap": 0.371,
+        "rawDiffOverlap": 0.371,
+        "compositeScore": 76,
+        "talmudSnippet": "הַלּוֹקֵחַ מִן הַחֲמֶרֶת בְּצוֹר וּמִן הַמְגוֹרֶת בְּצִידָן…",
+        "toseftaSnippet": "הלוקח מן החמרת בצור, ומן המוגירות בצידן,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:3|4-4|2:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:3:4",
+      "sectionId": "2:3",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 75,
+      "toseftaRef": "Tosefta Demai (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 2:13:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 2:13:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 2:9"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.206,
+        "lcsCommon": 17,
+        "phraseWords": 14,
+        "phraseOverlap": 0.359,
+        "rawDiffOverlap": 0.359,
+        "compositeScore": 75,
+        "talmudSnippet": "…חָכָם אֲבָל חָכָם שֶׁיָּשַׁב בִּישִׁיבָה אֵינוֹ צָרִיךְ…",
+        "toseftaSnippet": "…עליו, אבל חכם היושב בישיבה, אין צריך…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:4|7-7|8:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:4:7",
+      "sectionId": "1:4",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 75,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:15",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:ט״ו",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:15:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:15:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 8:12"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.139,
+        "lcsCommon": 13,
+        "phraseWords": 12,
+        "phraseOverlap": 0.353,
+        "rawDiffOverlap": 0.353,
+        "compositeScore": 75,
+        "talmudSnippet": "…פְלִיגָא הָיוּ לְפָנָיו שְׁתֵּי כַּלְכָּלוֹת שֶׁל טֵבֵל.…",
+        "toseftaSnippet": "היו לפניו שתי כלכלות של טבל, בזו…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:5|4-4|5:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 4:5:4",
+      "sectionId": "4:5",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 71,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:5",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:ה׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:5:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:5:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 5:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.177,
+        "lcsCommon": 21,
+        "phraseWords": 15,
+        "phraseOverlap": 0.283,
+        "rawDiffOverlap": 0.254,
+        "compositeScore": 71,
+        "talmudSnippet": "…סִיעוֹת שֶׁל בְּנֵי אָדָם אָמַר מִי כָּאן…",
+        "toseftaSnippet": "…סיעה של בני אדם, ואמ' מי כן…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|6:1|7-7|6:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:1:7",
+      "sectionId": "6:1",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 67,
+      "toseftaRef": "Tosefta Demai (Lieberman) 6:5",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ו׳:ה׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 6:5:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 6:5:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 6:6",
+        "Tosefta Demai 6:11",
+        "Tosefta Demai 6:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.182,
+        "lcsCommon": 23,
+        "phraseWords": 18,
+        "phraseOverlap": 0.205,
+        "rawDiffOverlap": 0.205,
+        "compositeScore": 67,
+        "talmudSnippet": "…אֲחֶרֶת בֵּין מֵאוֹתוֹ הַמִּין בֵּין מִמִּין אַחֵר…",
+        "toseftaSnippet": "…לו, בין מאותו המין בין ממין אחר,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|7:8|3-3|8:22",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 7:8:3",
+      "sectionId": "7:8",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 67,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:22",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:כ״ב",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 22,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:22:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:22:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 8:16"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 19,
+        "jaccard": 0.152,
+        "lcsCommon": 24,
+        "phraseWords": 18,
+        "phraseOverlap": 0.209,
+        "rawDiffOverlap": 0.207,
+        "compositeScore": 67,
+        "talmudSnippet": "…לְפָנָיו שְׁתֵּי חָבִיּוֹת אַחַת שֶׁל מַעֲשֵׂר טֵבֵל…",
+        "toseftaSnippet": "…לו שתי חביות, אחת של מעשר טבל…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|8-8|1:3",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:1:8",
+      "sectionId": "1:1",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 63,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:3",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:ג׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:3:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:3:1",
+        "Tosefta Kifshutah on Demai 1:3:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 1:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.4,
+        "lcsCommon": 14,
+        "phraseWords": 9,
+        "phraseOverlap": 0.333,
+        "rawDiffOverlap": 0.393,
+        "compositeScore": 63,
+        "talmudSnippet": "…הַמְּסוּיָיפוֹת מִשֶּׁיְּקַפְּלוּ הַמִּקְצוֹעוֹת. רִבִּי לְעַיי אָמַר מִשּׁוּם…",
+        "toseftaSnippet": "…הסייפות משיקפלו המקצעות. ר' לעיי או' משם…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:5|3-3|5:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 4:5:3",
+      "sectionId": "4:5",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 59,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:2",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:ב׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:2:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:2:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ד ה\"ה"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 5:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 15,
+        "jaccard": 0.123,
+        "lcsCommon": 17,
+        "phraseWords": 11,
+        "phraseOverlap": 0.115,
+        "rawDiffOverlap": 0.102,
+        "compositeScore": 59,
+        "talmudSnippet": "…אוֹמֵר הֶחָשׁוּד עַל הַדָּבָר לֹא דָנוֹ וְלֹא…",
+        "toseftaSnippet": "…שאמרו החשוד על הדבר לא דנו ולא…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:3|6-24|1:24",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:3:6-24",
+      "sectionId": "1:3",
+      "startSeg": 6,
+      "endSeg": 24,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 59,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:24",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:כ״ד",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 24,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:24:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:24:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 1:18",
+        "Tosefta Demai 1:4",
+        "Tosefta Demai 1:8",
+        "Tosefta Demai 1:20",
+        "Tosefta Demai (Lieberman) 1:28"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 19,
+        "jaccard": 0.038,
+        "lcsCommon": 19,
+        "phraseWords": 10,
+        "phraseOverlap": 0.189,
+        "rawDiffOverlap": 0.189,
+        "compositeScore": 59,
+        "talmudSnippet": "…בִּדְמַאי וְאֵין צוֹרֶךְ לוֹמַר בְּוַדַּאי הֵן עַצְמָן…",
+        "toseftaSnippet": "…בדמיי, ואין צריך לומר בודאי. הן עצמן…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:3|6-24|1:28",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:3:6-24",
+      "sectionId": "1:3",
+      "startSeg": 6,
+      "endSeg": 24,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 54,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:28",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:כ״ח",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 28,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:28:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:28:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 1:28"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.024,
+        "lcsCommon": 11,
+        "phraseWords": 8,
+        "phraseOverlap": 0.216,
+        "rawDiffOverlap": 0.211,
+        "compositeScore": 54,
+        "talmudSnippet": "…אוֹ לְמַעֲשֵׂר שֵׁנִי שֶׁלָּהֶן מַה שֶׁעָשָׂה עָשׂוּי.…",
+        "toseftaSnippet": "…שם למעשר שני שלהן, מה שעשה עשוי."
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:6|2-2|4:31",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:6:2",
+      "sectionId": "3:6",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 54,
+      "toseftaRef": "Tosefta Demai (Lieberman) 4:31",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ד׳:ל״א",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 31,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 4:31:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 4:31:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 4:31"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.28,
+        "lcsCommon": 15,
+        "phraseWords": 8,
+        "phraseOverlap": 0.211,
+        "rawDiffOverlap": 0.25,
+        "compositeScore": 54,
+        "talmudSnippet": "…אֵימָתַי בִּזְמָן שֶׁנָּתַן לָהּ שְׂאוֹר וְתַבְלִין. אֲבָל…",
+        "toseftaSnippet": "…אמורים בזמן שנתן להן שאר ותבלין, לא…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:4|3-3|4:22",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:4:3",
+      "sectionId": "3:4",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 52,
+      "toseftaRef": "Tosefta Demai (Lieberman) 4:22",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ד׳:כ״ב",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 22,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 4:22:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 4:22:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 4:22"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.104,
+        "lcsCommon": 14,
+        "phraseWords": 9,
+        "phraseOverlap": 0.113,
+        "rawDiffOverlap": 0.113,
+        "compositeScore": 52,
+        "talmudSnippet": "…אֲחֵרִים מְתוּקָּנִין תַּחְתֵּיהֶן. אִם אַתְּ מַאֲמִינוֹ שֶׁנָּטַל…",
+        "toseftaSnippet": "…תחתיהם, מתוקנין תחתיהם, אם את מאמינו שנטל,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:3|24-24|1:28",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:3:24",
+      "sectionId": "1:3",
+      "startSeg": 24,
+      "endSeg": 24,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 51,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:28",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:כ״ח",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 28,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:28:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:28:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 1:28"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.089,
+        "lcsCommon": 8,
+        "phraseWords": 8,
+        "phraseOverlap": 0.216,
+        "rawDiffOverlap": 0.211,
+        "compositeScore": 51,
+        "talmudSnippet": "…אוֹ לְמַעֲשֵׂר שֵׁנִי שֶׁלָּהֶן מַה שֶׁעָשָׂה עָשׂוּי.…",
+        "toseftaSnippet": "…שם למעשר שני שלהן, מה שעשה עשוי."
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|6:7|2-2|6:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:7:2",
+      "sectionId": "6:7",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 51,
+      "toseftaRef": "Tosefta Demai (Lieberman) 6:10",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ו׳:י׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 6:10:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 6:10:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 6:13"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.12,
+        "lcsCommon": 10,
+        "phraseWords": 7,
+        "phraseOverlap": 0.226,
+        "rawDiffOverlap": 0.226,
+        "compositeScore": 51,
+        "talmudSnippet": "…זָרָה וַאֲנִי מָעוֹת אַתָּה יַיִן נֶסֶךְ וַאֲנִי…",
+        "toseftaSnippet": "…חיטין ואני שעורים, אתה יין ואני פירות,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:3|22-22|1:28",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:3:22",
+      "sectionId": "1:3",
+      "startSeg": 22,
+      "endSeg": 22,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 49,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:28",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:כ״ח",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 28,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:28:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:28:1",
+        "Tosefta Kifshutah on Demai 1:28:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 1:20"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.132,
+        "lcsCommon": 9,
+        "phraseWords": 8,
+        "phraseOverlap": 0.216,
+        "rawDiffOverlap": 0.211,
+        "compositeScore": 49,
+        "talmudSnippet": "…אוֹ לְמַעֲשֵׂר שֵׁנִי שֶׁלָּהֶן מַה שֶׁעָשָׂה עָשׂוּי…",
+        "toseftaSnippet": "…שם למעשר שני שלהן, מה שעשה עשוי."
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:1|8-8|3:16",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:1:8",
+      "sectionId": "3:1",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 49,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:16",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:ט״ז",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 16,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:16:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:16:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 3:21"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.207,
+        "lcsCommon": 10,
+        "phraseWords": 6,
+        "phraseOverlap": 0.261,
+        "rawDiffOverlap": 0.261,
+        "compositeScore": 49,
+        "talmudSnippet": "…שֶׁמַּכְרִיזִין בְּחוֹל. אֲבָל גּוֹבִין בְּצִינְעָה וְנוֹתְנִין לְתוֹךְ…",
+        "toseftaSnippet": "…ומכריזין בחול, אבל בצנעה גובין בתוך חיקן…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:1|10-10|5:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 4:1:10",
+      "sectionId": "4:1",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 48,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:2",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:ב׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:2:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:2:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 5:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.101,
+        "lcsCommon": 12,
+        "phraseWords": 8,
+        "phraseOverlap": 0.105,
+        "rawDiffOverlap": 0.092,
+        "compositeScore": 48,
+        "talmudSnippet": "…זֶה שׁוֹאֲלוֹ וְאוֹכֵל עַל פִּיו. לֹא בְדָא…",
+        "toseftaSnippet": "…בחול שאלו ואוכל על פיו. יתר על…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:2|7-7|3:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:2:7",
+      "sectionId": "2:2",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 47,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:7",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:ז׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:7:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ב ה\"ב"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 3:9"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.172,
+        "lcsCommon": 11,
+        "phraseWords": 7,
+        "phraseOverlap": 0.156,
+        "rawDiffOverlap": 0.156,
+        "compositeScore": 47,
+        "talmudSnippet": "…מֵיסַב. בְּנוֹ מֵיסַב אֶצְלוֹ צָרִיךְ לְעַשֵּׂר עַל…",
+        "toseftaSnippet": "…היה בנו מוסב אצלו, מעשר עליו. אחר,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:1|8-8|3:17",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:1:8",
+      "sectionId": "3:1",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 46,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:17",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:י״ז",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:17:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:17:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 3:21"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.16,
+        "lcsCommon": 11,
+        "phraseWords": 7,
+        "phraseOverlap": 0.135,
+        "rawDiffOverlap": 0.135,
+        "compositeScore": 46,
+        "talmudSnippet": "…בַּחֲצֵרוֹת שֶׁל אוֹכְלֵי שְׁבִיעִית. נָתְנוּ לָהֶן פַּת…",
+        "toseftaSnippet": "…פתחיהן של אוכלי שביעית דברי ר' מאיר.…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:3|6-6|3:14",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:3:6",
+      "sectionId": "3:3",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:14",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:י״ד",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:14:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:14:4",
+        "Tosefta Kifshutah on Demai 3:14:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 3:14"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.17,
+        "lcsCommon": 14,
+        "phraseWords": 7,
+        "phraseOverlap": 0.109,
+        "rawDiffOverlap": 0.172,
+        "compositeScore": 45,
+        "talmudSnippet": "…לִי זֶה בָּא בְיָדִי מִקֵּיסָרִין. וְלָמַדְתִּי בוֹ…",
+        "toseftaSnippet": "…ואמ' זה בא בידי מקיסרי. ולמדתי ממנו…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:5|1-1|3:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:5:1",
+      "sectionId": "2:5",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:12",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:י״ב",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:12:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:12:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.154,
+        "lcsCommon": 7,
+        "phraseWords": 6,
+        "phraseOverlap": 0.154,
+        "rawDiffOverlap": 0.133,
+        "compositeScore": 44,
+        "talmudSnippet": "…סַלֵּי תְאֵינִים וְסַלֵּי עֲנָבִים וְקוּפּוֹת שֶׁל יֶרֶק…",
+        "toseftaSnippet": "…ו)סלי תאנים וסלי ענבים וקופות של ירק.…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:2|4-4|2:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:2:4",
+      "sectionId": "2:2",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 41,
+      "toseftaRef": "Tosefta Demai (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 2:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 2:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 2:3",
+        "Tosefta Demai 2:4",
+        "Tosefta Demai 2:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.119,
+        "lcsCommon": 10,
+        "phraseWords": 6,
+        "phraseOverlap": 0.167,
+        "rawDiffOverlap": 0.167,
+        "compositeScore": 41,
+        "talmudSnippet": "…נֶאֱמָן חוּץ מִדָּבָר אֶחָד אֵין מְקַבְּלִין אוֹתוֹ…",
+        "toseftaSnippet": "…חבירות חוץ מדבר אחד, אין מקבלין אותו.…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:2|1-1|5:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 4:2:1",
+      "sectionId": "4:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:1",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:א׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:1:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:1:5",
+        "Tosefta Kifshutah on Demai 5:1:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.151,
+        "lcsCommon": 9,
+        "phraseWords": 6,
+        "phraseOverlap": 0.15,
+        "rawDiffOverlap": 0.15,
+        "compositeScore": 41,
+        "talmudSnippet": "…הֲנִיָיה לֹא יֹאכַל עַד שֶׁיְּעַשֵּׂר.",
+        "toseftaSnippet": "…שבת לא יאכל עד שיעשר."
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:4|3-3|3:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:4:3",
+      "sectionId": "2:4",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 39,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:13",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:י״ג",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:13:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:13:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 3:14",
+        "Tosefta Demai 3:15"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.065,
+        "lcsCommon": 7,
+        "phraseWords": 6,
+        "phraseOverlap": 0.188,
+        "rawDiffOverlap": 0.188,
+        "compositeScore": 39,
+        "talmudSnippet": "…אָמַר לֹא הִתִּירוּ לִמְכּוֹר דְּמַאי אֶלָּא לְסִיטוֹן…",
+        "toseftaSnippet": "לא התירו למכור דמיי אלא לסיטון בלבד.…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:2|4-4|2:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:2:4",
+      "sectionId": "2:2",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": 5,
+      "snappedDelta": -1,
+      "preSnapScore": 16,
+      "toseftaRef": "Tosefta Demai (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 2:2:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 2:2:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 2:3",
+        "Tosefta Demai 2:4",
+        "Tosefta Demai 2:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.093,
+        "lcsCommon": 8,
+        "phraseWords": 6,
+        "phraseOverlap": 0.073,
+        "rawDiffOverlap": 0.073,
+        "compositeScore": 38,
+        "talmudSnippet": "…לוֹ עַל עַצְמוֹ אֵינוֹ נֶאֱמָן כֵּיצַד יְהֵא…",
+        "toseftaSnippet": "…מאיר על עצמו אינו נאמן, יהא נאמן…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|6:8|1-1|8:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:8:1",
+      "sectionId": "6:8",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 38,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:1",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:א׳",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.211,
+        "lcsCommon": 9,
+        "phraseWords": 5,
+        "phraseOverlap": 0.179,
+        "rawDiffOverlap": 0.172,
+        "compositeScore": 38,
+        "talmudSnippet": "משנה: עַם הָאָרֶץ שֶׁאָמַר לְחָבֵר קַח לִי…",
+        "toseftaSnippet": "עם הארץ שאמ' לחבר תן לי אגודת…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|11-11|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:1:11",
+      "sectionId": "1:1",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 33,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:1:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:1:5",
+        "Tosefta Kifshutah on Demai 1:1:7"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי ה\"א",
+        "(ירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן",
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.099,
+        "lcsCommon": 9,
+        "phraseWords": 4,
+        "phraseOverlap": 0.085,
+        "rawDiffOverlap": 0.085,
+        "compositeScore": 33,
+        "talmudSnippet": "…יוּדָה הַנּוֹבְלוֹת הַנִּמְכָּרוֹת עִם הַתְּמָרִים הֲרֵי אֵלּוּ…",
+        "toseftaSnippet": "…או' הנובלות שנמכרות עם התמרים חייבות. וחכמים…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|5:1|2-2|1:28",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 5:1:2",
+      "sectionId": "5:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 31,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:28",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:כ״ח",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 28,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:28:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:28:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 1:28"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.07,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.108,
+        "rawDiffOverlap": 0.184,
+        "compositeScore": 31,
+        "talmudSnippet": "…רִבִּי שִׁמְעוֹן בֶּן יְהוּדָה אוֹמֵר מִשּׁוּם רִבִּי…",
+        "toseftaSnippet": "…ר' שמעון בן יהודה או' משם ר'…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:1|8-8|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:1:8",
+      "sectionId": "1:1",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 29,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:1:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:1:2",
+        "Tosefta Kifshutah on Demai 1:1:8"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.167,
+        "lcsCommon": 6,
+        "phraseWords": 3,
+        "phraseOverlap": 0.065,
+        "rawDiffOverlap": 0.064,
+        "compositeScore": 29,
+        "talmudSnippet": "…אֵילּוּ חַיָיבוֹת מִפְּנֵי שֶׁהֵן בְּחֶזְקַת מִשְׁתַּמְּרוֹת.",
+        "toseftaSnippet": "…שבציפורין חייבות, מפני שהן משתמרות. ר' יוסי…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|7:7|4-4|8:17",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 7:7:4",
+      "sectionId": "7:7",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 28,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:17",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:י״ז",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 17,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:17:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:17:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.07,
+        "lcsCommon": 4,
+        "phraseWords": 3,
+        "phraseOverlap": 0.25,
+        "rawDiffOverlap": 0.2,
+        "compositeScore": 28,
+        "talmudSnippet": "…זְמַן שֶׁהַטֵּבֵל מְרוּבָּה עַל הַמַּעֲשֵׂר מַעֲשֵׂר לֹא…",
+        "toseftaSnippet": "…בין שהטבל מרובה על החולין בין שהחולין…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:3|6-6|2:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:3:6",
+      "sectionId": "2:3",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 27,
+      "toseftaRef": "Tosefta Demai (Lieberman) 2:11",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ב׳:י״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 2:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 2:11:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 2:9"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.133,
+        "lcsCommon": 4,
+        "phraseWords": 3,
+        "phraseOverlap": 0.214,
+        "rawDiffOverlap": 0.176,
+        "compositeScore": 27,
+        "talmudSnippet": "…מְקָרְיבִן לִכְנָפַיִם וְאַחַר כָּךְ מְלַמְּדִין לְטָהֳרוֹת. אָמַר…",
+        "toseftaSnippet": "ומקבלין לכנפים ואחר כך מקבלין לטהרות. אם…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:3|6-24|1:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:3:6-24",
+      "sectionId": "1:3",
+      "startSeg": 6,
+      "endSeg": 24,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 24,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:4:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai 1:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 15,
+        "jaccard": 0.03,
+        "lcsCommon": 8,
+        "phraseWords": 2,
+        "phraseOverlap": 0.034,
+        "rawDiffOverlap": 0.034,
+        "compositeScore": 24,
+        "talmudSnippet": "…הַדְּמַאי. כְּזִיב עַצְמָהּ מַה הִיא. תַּנִּי גְּזִיב…",
+        "toseftaSnippet": "כזיב עצמה פטורה מן דמיי. חזקת ארץ…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:4|6-6|4:25",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:4:6",
+      "sectionId": "3:4",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 23,
+      "toseftaRef": "Tosefta Demai (Lieberman) 4:25",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ד׳:כ״ה",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 25,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 4:25:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 4:25:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 4:25"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.062,
+        "lcsCommon": 3,
+        "phraseWords": 3,
+        "phraseOverlap": 0.12,
+        "rawDiffOverlap": 0.115,
+        "compositeScore": 23,
+        "talmudSnippet": "…טַרְפוֹן עָשׂוּ פֵּירוֹת יִשְׂרָאֵל זֶה כְפֵירוֹת כּוּתִי…",
+        "toseftaSnippet": "…או' עשו פירות ישראל את פירות הגוי…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|5:2|6-6|8:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 5:2:6",
+      "sectionId": "5:2",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 23,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:12",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:י״ב",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:12:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:12:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.081,
+        "lcsCommon": 4,
+        "phraseWords": 3,
+        "phraseOverlap": 0.15,
+        "rawDiffOverlap": 0.15,
+        "compositeScore": 23,
+        "talmudSnippet": "…תְּנַיי בֵּית דִּין. הוּא לִכְשֶׁיִּפָּדֶה מַעֲשֵׂר שֵׁנִי…",
+        "toseftaSnippet": "…תנאי בית דין הוא."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|4:3|7-7|5:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 4:3:7",
+      "sectionId": "4:3",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:2",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:ב׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:2:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.034,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.154,
+        "rawDiffOverlap": 0.154,
+        "compositeScore": 19,
+        "talmudSnippet": "…צְבוּעָה מִפְּנֵי שֶׁהוּא טוֹעֲנוֹ טַעֲנַת חִנָּם.",
+        "toseftaSnippet": "…נאמן, מפני שהוא כמשבח מקחו. אבל אמ'…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:3|1-1|7:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:3:1",
+      "sectionId": "6:3",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Demai (Lieberman) 7:5",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ז׳:ה׳",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 7:5:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 7:5:3"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "(ירוש' פ\"ו ה\"ג"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.156,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.091,
+        "rawDiffOverlap": 0.091,
+        "compositeScore": 19,
+        "talmudSnippet": "משנה: יִשְׂרָאֵל שֶׁקִּיבֵּל מִכֹּהֵן וּמִלֵּוִי הַמַּעְשְׂרוֹת לִבְעָלִים.…",
+        "toseftaSnippet": "ישראל שקיבל שדה מכהן, ואמ' לו על…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:8|6-6|8:3",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:8:6",
+      "sectionId": "6:8",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:3",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:ג׳",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:3:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:3:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai 8:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.088,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.095,
+        "rawDiffOverlap": 0.095,
+        "compositeScore": 19,
+        "talmudSnippet": "…נָתַן אַחַת יְתֵירָה רִבִּי יוּדָה אוֹמֵר שֶׁל…",
+        "toseftaSnippet": "…לו אחת יתירה, ר' יהוד' אומ', לשליח.…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|7:8|2-2|5:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 7:8:2",
+      "sectionId": "7:8",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:12",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:י״ב",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:12:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:12:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.054,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.182,
+        "rawDiffOverlap": 0.167,
+        "compositeScore": 19,
+        "talmudSnippet": "…חֶצְיָין מִמָּקוֹם אַחֵר.",
+        "toseftaSnippet": "…פרנסה ממקום אחר מוציא לפי חשבון, ואם…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:1|5-5|6:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:1:5",
+      "sectionId": "6:1",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Demai (Lieberman) 6:11",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ו׳:י״א",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 6:11:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 6:11:3"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ו ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 6:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.024,
+        "lcsCommon": 5,
+        "phraseWords": 3,
+        "phraseOverlap": 0.04,
+        "rawDiffOverlap": 0.04,
+        "compositeScore": 17,
+        "talmudSnippet": "…הַמַּעְשְׂרוֹת צָרִיךְ לְעַשֵּׂר עַל יָדָיו. עַד כְּדוֹן…",
+        "toseftaSnippet": "…שיתפו צריך לעשר על הכל. זה שהביא…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:1|10-10|1:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:1:10",
+      "sectionId": "2:1",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:11:1",
+        "Tosefta Kifshutah on Demai 1:11:3"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ב ה\"א",
+        "בירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.051,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.111,
+        "rawDiffOverlap": 0.071,
+        "compositeScore": 17,
+        "talmudSnippet": "…בָּאִין מֵהַר הַמֶּלֶךְ. רִבִּי חִיָיא בַּר אָדָא…",
+        "toseftaSnippet": "…שחזקתן מהר המלך, עכשיו רבותינו אמרו כל…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:3|1-1|5:20",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:3:1",
+      "sectionId": "6:3",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:20",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:כ׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 20,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:20:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:20:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.043,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.087,
+        "rawDiffOverlap": 0,
+        "compositeScore": 17,
+        "talmudSnippet": "משנה: יִשְׂרָאֵל שֶׁקִּיבֵּל מִכֹּהֵן וּמִלֵּוִי הַמַּעְשְׂרוֹת לִבְעָלִים.…",
+        "toseftaSnippet": "…בני ישראל לא תחללו, כבר הן חולין,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:3|1-1|7:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:3:1",
+      "sectionId": "6:3",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Demai (Lieberman) 7:1",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ז׳:א׳",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 7:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 7:1:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ו ה\"ג"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.121,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.087,
+        "rawDiffOverlap": 0.077,
+        "compositeScore": 17,
+        "talmudSnippet": "משנה: יִשְׂרָאֵל שֶׁקִּיבֵּל מִכֹּהֵן וּמִלֵּוִי הַמַּעְשְׂרוֹת לִבְעָלִים.…",
+        "toseftaSnippet": "ישראל שקיבל שדהו מישראל, וכהן מכהן, ולוי…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:4|3-3|4:26",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:4:3",
+      "sectionId": "3:4",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 16,
+      "toseftaRef": "Tosefta Demai (Lieberman) 4:26",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ד׳:כ״ו",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 26,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 4:26:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 4:26:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 4:22",
+        "Tosefta Demai (Lieberman) 4:24"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.048,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.053,
+        "rawDiffOverlap": 0.047,
+        "compositeScore": 16,
+        "talmudSnippet": "…אֲפִילוּ עַם הָאָרֶץ לֹא יְהֵא נֶאֱמָן. אִם…",
+        "toseftaSnippet": "…ביד עם הארץ וביד כותי, אינו חושש…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:1|3-3|3:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:1:3",
+      "sectionId": "3:1",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:15",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:ט״ו",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:15:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:15:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 3:15"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.052,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.065,
+        "rawDiffOverlap": 0.061,
+        "compositeScore": 15,
+        "talmudSnippet": "תַּנִּי צָרִיךְ לְהוֹדִיעַ. עַל דַּעְתֵּיהּ דְּרִבִּי יוֹנָה…",
+        "toseftaSnippet": "…דמיי, צריך להודיע, שכל דבר שהוא דמיי…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:4|1-1|6:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:4:1",
+      "sectionId": "6:4",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Demai (Lieberman) 6:6",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ו׳:ו׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 6:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 6:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.051,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.095,
+        "rawDiffOverlap": 0.083,
+        "compositeScore": 15,
+        "talmudSnippet": "…אוֹמֵר יִשְׂרָאֵל שֶׁקִּיבֵּל מִכֹּהֵן וּמִלֵּוִי זֵתִים לַשֶּׁמֶן…",
+        "toseftaSnippet": "ישראל שקיבל מחבירו שדהו לקצור כשהוא שבלין,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:4|3-3|4:30",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:4:3",
+      "sectionId": "3:4",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Demai (Lieberman) 4:30",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ד׳:ל׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 30,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 4:30:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 4:30:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 4:22",
+        "Tosefta Demai (Lieberman) 4:24"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.121,
+        "lcsCommon": 7,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 15,
+        "talmudSnippet": "…אִם אֵין אַתְּ מַאֲמִינוֹ שֶׁנָּטַל אַל תַּאֲמִינֵהוּ…",
+        "toseftaSnippet": "…והוא אין מאמינו על מעשרות, והביא לו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:1|20-20|4:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:1:20",
+      "sectionId": "2:1",
+      "startSeg": 20,
+      "endSeg": 20,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 13,
+      "toseftaRef": "Tosefta Demai (Lieberman) 4:13",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ד׳:י״ג",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 4:13:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 4:13:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.029,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.05,
+        "rawDiffOverlap": 0.045,
+        "compositeScore": 13,
+        "talmudSnippet": "…מַשּׂוּי אֶחָד שֶׁל צִימּוּקִין אֶלָּא כֵן אָמַר…",
+        "toseftaSnippet": "…גורן אחד של פול במירון, ובאו ושאלו…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:2|11-11|6:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:2:11",
+      "sectionId": "6:2",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 12,
+      "toseftaRef": "Tosefta Demai (Lieberman) 6:2",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ו׳:ב׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 6:2:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 6:2:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.086,
+        "lcsCommon": 7,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 12,
+        "talmudSnippet": "…אֵין לוֹ בְּמַעְשְׂרוֹת. חָזַר וּלְקָחָהּ מִמֶּנּוּ. תַּנִּי…",
+        "toseftaSnippet": "…ונותן לו. ר' שמעון או' תורם ונותן…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:1|1-2|3:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:1:1-2",
+      "sectionId": "3:1",
+      "startSeg": 1,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 9,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:5",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:ה׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:5:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:5:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.052,
+        "lcsCommon": 6,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 9,
+        "talmudSnippet": "…שֶׁאֵינוֹ מְעוּשָּׂר לִמְעוּשָּׂר נִמְצְאוּ כָּל אָדָם אוֹכְלִין…",
+        "toseftaSnippet": "…ענבים, מעשר ונותן לו, ואין נותן לו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|7:1|1-7|8:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 7:1:1-7",
+      "sectionId": "7:1",
+      "startSeg": 1,
+      "endSeg": 7,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 8,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:10",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:י׳",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:10:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:10:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.024,
+        "lcsCommon": 6,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…בְּוַדַּאי לֹא. מַתְנִיתָא אָמַר אֲפִילוּ בְּוַדַּאי זוֹ…",
+        "toseftaSnippet": "לא יטיף אדם שמן לא לתוך נר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|7:1|1-1|2:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 7:1:1",
+      "sectionId": "7:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Demai (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 2:2:11",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 2:2:11"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "וירושלמי פ\"ז ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.051,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…הַמַּזְמִין אֶת חֲבֵירוֹ שֶׁיֹּאכַל אֶצְלוֹ וְהוּא אֵינוֹ…",
+        "toseftaSnippet": "…מעשר את שהוא אוכל, ואת שהוא מוכר,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:2|4-4|3:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:2:4",
+      "sectionId": "2:2",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:10",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:י׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:10:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:10:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.034,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…יוֹחָנָן לֹא אָמַר רִבִּי יוּדָה אֶלָּא בְסוֹף…",
+        "toseftaSnippet": "הנחתומין לא חייבו אותן חכמים להפריש אלא…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:1|6-6|1:22",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:1:6",
+      "sectionId": "3:1",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:22",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:כ״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 22,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:22:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:22:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.061,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…רוֹפֵא אָסוּר. בְּיִשְׂרָאֵל אֲבָל בִּבְנֵי נֹחַ אֲפִילוּ…",
+        "toseftaSnippet": "…בודיי אסור, ובדמיי מותר. נפל על גבי…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:3|4-4|3:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:3:4",
+      "sectionId": "3:3",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Demai (Lieberman) 3:13",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ג׳:י״ג",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 3:13:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 3:13:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.07,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…דְמַאי לֹא יִשְׁלַח לַחֲבֵירוֹ דְמַאי. מִידָּה דַקָּה…",
+        "toseftaSnippet": "לא התירו למכור דמיי אלא לסיטון בלבד.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:4|1-1|4:25",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:4:1",
+      "sectionId": "3:4",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Demai (Lieberman) 4:25",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ד׳:כ״ה",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 25,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 4:25:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 4:25:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.091,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…דְּמַאי. הַמַּפְקִיד פֵּירוֹתָיו אֶצֶל הַכּוּתִי וְאֶצֶל עַם…",
+        "toseftaSnippet": "המפקיד פירות אצל הגוי, הרי זה חושש…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:1|4-4|6:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:1:4",
+      "sectionId": "6:1",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Demai (Lieberman) 6:2",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ו׳:ב׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 6:2:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 6:2:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Demai (Lieberman) 6:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.088,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…הַשּׂוֹכֵר בְּמָעוֹת הַמְקַבֵּל לְמֶחֱצָה לִשְׁלִישׁ וְלִרְבִיעַ.",
+        "toseftaSnippet": "…שוכר במעות, חוכר בפירות. החוכר שדה מן…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|7:1|4-4|8:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 7:1:4",
+      "sectionId": "7:1",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:12",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:י״ב",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:12:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:12:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.051,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…בְּיֶרֶק. וְאִם בְּשֶׁאֵין לוֹ תְּנַאי לֹא עָלָיו…",
+        "toseftaSnippet": "…ומעשר, ואמ' הריני כמה שאמ' זה, דבריו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:1|4-4|1:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:1:4",
+      "sectionId": "1:1",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:4:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.038,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…פָּטוּר מִן הַדְּמַאי. שַׁנְיָיא הִיא מִגְּזִיב לְהַלָּן…",
+        "toseftaSnippet": "…פטורה מן דמיי. חזקת ארץ ישראל חייב…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:4|3-3|6:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:4:3",
+      "sectionId": "2:4",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Demai (Lieberman) 6:10",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ו׳:י׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 6:10:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 6:10:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.021,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…אוֹ עַל פֶּתַח חֲנוּתוֹ. אֲבָל אִם הָיָה…",
+        "toseftaSnippet": "…נאמן על המעשרות שלקחו פירות שירשו או…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:1|1-1|2:23",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:1:1",
+      "sectionId": "3:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Demai (Lieberman) 2:23",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ב׳:כ״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 23,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 2:23:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 2:23:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "הירושלמי פ\"ג ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.04,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…גַּמְלִיאֵל הָיָה מַאֲכִיל אֶת פּוֹעֲלִין דְּמַאי. גַּבָּאֵי…",
+        "toseftaSnippet": "היה נדור מן הככר, ואמ' לו תן…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:4|2-2|1:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 3:4:2",
+      "sectionId": "3:4",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:12:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:12:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.033,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…הַטָּחוֹן אִם הוּחְזָק עַם הָאָרֶץ לִהְיוֹת טוֹחֵן…",
+        "toseftaSnippet": "…לתוכו, אם רוב גוים ודאי, ואם רוב…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|5:8|11-11|5:25",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 5:8:11",
+      "sectionId": "5:8",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:25",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:כ״ה",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 25,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:25:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:25:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.077,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…זְעִירָא עָצִיץ עָשׂוּ אוֹתוֹ סָפֵק. וְהָתַנֵּינָן עָצִיץ…",
+        "toseftaSnippet": "עציץ נקוב חייב במעשר ותרומתו אינה מדמעת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:3|2-2|7:14",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:3:2",
+      "sectionId": "6:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Demai (Lieberman) 7:14",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ז׳:י״ד",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 7:14:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 7:14:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.039,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…אִילּוּ כֹהֵן טָמֵא שֶׁהָיָה שׁוּתָף עִם כֹּהֵן…",
+        "toseftaSnippet": "כהן שמכר שדה לישראל נאמן על מנת…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:3|2-2|7:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:3:2",
+      "sectionId": "6:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Demai (Lieberman) 7:15",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ז׳:ט״ו",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 7:15:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 7:15:8"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.024,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "הלכה: עַל דַּעְתֵּיהּ דְּרִבִּי יִשְׁמָעֵאל אִילּוּ כֹהֵן…",
+        "toseftaSnippet": "…לו על מנת שהמעשר שלי ארבע וחמש…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:5|6-6|6:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 6:5:6",
+      "sectionId": "6:5",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Demai (Lieberman) 6:2",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ו׳:ב׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 6:2:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 6:2:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירוש' פ\"ו ה\"ה"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.032,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…הַמְּעַשֵּׂר מְעַשֵּׂר אֶת שֶׁלּוֹ וַדַּאי וְחוֹלְקוֹ בְכָל…",
+        "toseftaSnippet": "…הגוי, מעשר ונותן לו. ר' שמעון או'…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:2|4-4|1:28",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 1:2:4",
+      "sectionId": "1:2",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:28",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:כ״ח",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 28,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:28:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:28:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.013,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…מַעֲשֵׂר שֵׁנִי שֶׁל דְּמַאי שֶׁיַּפְרִישׁ עָלָיו חוֹמֶשׁ…",
+        "toseftaSnippet": "…למעשר שני שלהן, מה שעשה עשוי."
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:5|2-2|5:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 2:5:2",
+      "sectionId": "2:5",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:11",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:י״א",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:11:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:11:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.017,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…גַסָּה מִן הַהִין וּלְמַטָּן מִידָּה דַקָּה. נִימָן…",
+        "toseftaSnippet": "הלוקח מן חנוני וחזר ולקח ממנו שניה,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|4:1|2-2|1:28",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 4:1:2",
+      "sectionId": "4:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Demai (Lieberman) 1:28",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) א׳:כ״ח",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 28,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 1:28:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 1:28:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "הלכה: חֲבֵרָיָא בְשֵׁם רִבִּי יוֹחָנָן מִפְּנֵי כְבוֹד…",
+        "toseftaSnippet": "תשלומי תרומה וחומשה, וחומש חומשה, מותר העומר,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|5:2|6-6|8:14",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 5:2:6",
+      "sectionId": "5:2",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Demai (Lieberman) 8:14",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ח׳:י״ד",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 8:14:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 8:14:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "מַהוּ תְּנַיי בֵּית דִּין. אָמַר רִבִּי יוֹחָנָן…",
+        "toseftaSnippet": "קרא שם לשולי חבית, לא ישתה מפיה.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|5:7|2-2|5:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Demai 5:7:2",
+      "sectionId": "5:7",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Demai (Lieberman) 5:10",
+      "toseftaHeRef": "תוספתא דמאי (ליברמן) ה׳:י׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Demai 5:10:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Demai 5:10:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "הלכה: אָמַר רִבִּי יוֹנָה כֵּינִי מַתְנִיתָא אֵין…",
+        "toseftaSnippet": "הלוקח מן הפלטר, מעשר מכל דפוס ודפוס.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ],
+  "twoHop": []
+}

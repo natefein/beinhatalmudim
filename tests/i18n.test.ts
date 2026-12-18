@@ -129,13 +129,23 @@ describe('Hebrew citations in the built data', () => {
   });
 });
 
-describe('Tractate picker (D-024, D-028, D-035)', () => {
-  it('enables all 13 tractates (Berakhot curated + all 12 Seder Moed live) and names every tractate in both languages', () => {
+describe('Tractate picker (D-024, D-028, D-035, D-036)', () => {
+  it('enables all 23 tractates (11/11 Seder Zeraim + 12/12 Seder Moed) and names every tractate in both languages', () => {
     expect(ACTIVE_TRACTATE).toBe('berakhot');
     expect(TRACTATES.filter(isCuratedTractate)).toEqual(['berakhot']);
     expect(TRACTATES.filter(isAvailableTractate)).toEqual([...TRACTATES]);
     expect(TRACTATES).toEqual([
       'berakhot',
+      'peah',
+      'demai',
+      'kilayim',
+      'sheviit',
+      'terumot',
+      'maasrot',
+      'maaser-sheni',
+      'challah',
+      'orlah',
+      'bikkurim',
       'shabbat',
       'eruvin',
       'pesachim',
@@ -153,6 +163,16 @@ describe('Tractate picker (D-024, D-028, D-035)', () => {
     expect(Object.keys(MESSAGES.he.tractateName)).toEqual([...TRACTATES]);
     expect(Object.values(MESSAGES.he.tractateName)).toEqual([
       'ברכות',
+      'פאה',
+      'דמאי',
+      'כלאים',
+      'שביעית',
+      'תרומות',
+      'מעשרות',
+      'מעשר שני',
+      'חלה',
+      'ערלה',
+      'ביכורים',
       'שבת',
       'עירובין',
       'פסחים',
@@ -166,11 +186,13 @@ describe('Tractate picker (D-024, D-028, D-035)', () => {
       'מועד קטן',
       'חגיגה',
     ]);
-    // Single-Talmud helpers (D-035: Shekalim is Yerushalmi-only)
-    expect(hasTalmud('shekalim', 'bavli')).toBe(false);
-    expect(hasTalmud('shekalim', 'yerushalmi')).toBe(true);
-    expect(defaultSectionForTractate('shekalim')).toEqual({ talmud: 'yerushalmi', sectionId: '1:1' });
-    expect(defaultSectionForTractate('shekalim', 'bavli')).toEqual({ talmud: 'yerushalmi', sectionId: '1:1' });
+    // Single-Talmud helpers (D-035 Shekalim + D-036 10 Seder Zeraim Yerushalmi-only tractates)
+    for (const jtOnly of ['peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot', 'maaser-sheni', 'challah', 'orlah', 'bikkurim', 'shekalim'] as const) {
+      expect(hasTalmud(jtOnly, 'bavli'), jtOnly).toBe(false);
+      expect(hasTalmud(jtOnly, 'yerushalmi'), jtOnly).toBe(true);
+      expect(defaultSectionForTractate(jtOnly)).toEqual({ talmud: 'yerushalmi', sectionId: '1:1' });
+      expect(defaultSectionForTractate(jtOnly, 'bavli')).toEqual({ talmud: 'yerushalmi', sectionId: '1:1' });
+    }
     expect(defaultSectionForTractate('rosh-hashanah')).toEqual({ talmud: 'bavli', sectionId: '2a' });
   });
 

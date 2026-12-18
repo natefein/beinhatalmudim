@@ -41,6 +41,16 @@ export const TK_TWO_HOP_ALT_PHRASE_OVERLAP = 0.2;
 
 export const TK_BOOK_TITLE: Record<TractateId, { tk: string; tosefta: string }> = {
   berakhot: { tk: 'Tosefta Kifshutah on Berakhot', tosefta: 'Tosefta Berakhot (Lieberman)' },
+  peah: { tk: 'Tosefta Kifshutah on Peah', tosefta: 'Tosefta Peah (Lieberman)' },
+  demai: { tk: 'Tosefta Kifshutah on Demai', tosefta: 'Tosefta Demai (Lieberman)' },
+  kilayim: { tk: 'Tosefta Kifshutah on Kilayim', tosefta: 'Tosefta Kilayim (Lieberman)' },
+  sheviit: { tk: 'Tosefta Kifshutah on Sheviit', tosefta: 'Tosefta Sheviit (Lieberman)' },
+  terumot: { tk: 'Tosefta Kifshutah on Terumot', tosefta: 'Tosefta Terumot (Lieberman)' },
+  maasrot: { tk: 'Tosefta Kifshutah on Maasrot', tosefta: 'Tosefta Maasrot (Lieberman)' },
+  'maaser-sheni': { tk: 'Tosefta Kifshutah on Maaser Sheni', tosefta: 'Tosefta Maaser Sheni (Lieberman)' },
+  challah: { tk: 'Tosefta Kifshutah on Challah', tosefta: 'Tosefta Challah (Lieberman)' },
+  orlah: { tk: 'Tosefta Kifshutah on Orlah', tosefta: 'Tosefta Orlah (Lieberman)' },
+  bikkurim: { tk: 'Tosefta Kifshutah on Bikkurim', tosefta: 'Tosefta Bikkurim (Lieberman)' },
   shabbat: { tk: 'Tosefta Kifshutah on Shabbat', tosefta: 'Tosefta Shabbat (Lieberman)' },
   eruvin: { tk: 'Tosefta Kifshutah on Eruvin', tosefta: 'Tosefta Eruvin (Lieberman)' },
   pesachim: { tk: 'Tosefta Kifshutah on Pesachim', tosefta: 'Tosefta Pesachim (Lieberman)' },

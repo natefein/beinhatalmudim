@@ -4,7 +4,7 @@
 //
 // Usage: npm run build:data
 
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -603,13 +603,13 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     counts,
   };
   files.set(MANIFEST_FILE, manifest);
-  files.set(COVERAGE_FILE, buildCoverageReport(files));
+  files.set(COVERAGE_FILE, buildCoverageReport(files, opts.rawDir));
 
   return { files, sections: { bavli, yerushalmi }, entries, liveEntries, snippets, counts, flags: notes.flags };
 }
 
 /** Auto-generates public/data/coverage.json by scanning the built parallel files (D-033). Deterministic (no timestamps). */
-export function buildCoverageReport(files: Map<string, unknown>): CoverageReport {
+export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string): CoverageReport {
   const byTractate = new Map<TractateId, ParallelEntry[]>(TRACTATES.map((id) => [id, []]));
 
   for (const [path, value] of files) {
@@ -647,6 +647,7 @@ export function buildCoverageReport(files: Map<string, unknown>): CoverageReport
       else if (e.provenance === 'yefeh-einayim') yefehEinayim++;
     }
 
+    const tkMined = rawDir ? existsSync(join(rawDir, 'tk-cache', id, 'tk-shape.json')) : false;
     return {
       id,
       mode: isCuratedTractate(id) ? 'curated' : 'live',
@@ -655,7 +656,7 @@ export function buildCoverageReport(files: Map<string, unknown>): CoverageReport
       sources: {
         baseline: { active: baseline > 0, count: baseline },
         mesoratHashas: { active: mesoratHashas > 0, count: mesoratHashas },
-        toseftaKifshutah: { active: toseftaKifshutah > 0, count: toseftaKifshutah },
+        toseftaKifshutah: { active: toseftaKifshutah > 0 || tkMined, count: toseftaKifshutah },
         yefehEinayim: { active: yefehEinayim > 0, count: yefehEinayim },
       },
     };

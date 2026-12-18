@@ -1,0 +1,588 @@
+{
+  "summary": {
+    "tractate": "bikkurim",
+    "tkBook": "Tosefta Kifshutah on Bikkurim",
+    "toseftaBook": "Tosefta Bikkurim (Lieberman)",
+    "totalDhComments": 127,
+    "rawLinks": {
+      "sameTractateBavli": 0,
+      "sameTractateYerushalmi": 8,
+      "proseYerushalmiTotal": 10,
+      "proseYerushalmiNewBeyondLinks": 3,
+      "crossCatalogBavli": 15,
+      "crossCatalogYerushalmi": 7,
+      "crossCatalogBreakdown": {
+        "bavli:chagigah": 1,
+        "bavli:eruvin": 2,
+        "bavli:megillah": 1,
+        "bavli:moed-katan": 2,
+        "bavli:pesachim": 4,
+        "bavli:sukkah": 2,
+        "bavli:taanit": 1,
+        "bavli:yoma": 2,
+        "yerushalmi:challah": 1,
+        "yerushalmi:demai": 1,
+        "yerushalmi:peah": 1,
+        "yerushalmi:pesachim": 1,
+        "yerushalmi:sheviit": 1,
+        "yerushalmi:terumot": 1,
+        "yerushalmi:yoma": 1
+      },
+      "nonCatalogTalmud": 63
+    },
+    "baselineContext": {
+      "existingToseftaEntries": 29,
+      "existingBavliJtEntries": 0
+    },
+    "deduplicatedCandidates": {
+      "total": 11,
+      "alreadyInBaseline": 2,
+      "alreadyInBaselineSefaria": 2,
+      "alreadyInBaselineYefehEinayim": 0,
+      "alreadyInBaselineExact": 0,
+      "alreadyInBaselineSameChapter": 2,
+      "netNew": 9,
+      "netNewBavli": 0,
+      "netNewYerushalmi": 9,
+      "netNewProseYerushalmiOnly": 2,
+      "acceptedTosefta": 1,
+      "acceptedBavli": 0,
+      "acceptedYerushalmi": 1,
+      "acceptedSnapped": 0,
+      "acceptedSnappedRescued": 0
+    },
+    "netNewBuckets": {
+      "high": 1,
+      "medium": 1,
+      "low": 7,
+      "withParallelMarkers": 8
+    },
+    "twoHopBavliYerushalmi": {
+      "total": 0,
+      "alreadyInBaseline": 0,
+      "alreadyInBaselineSefaria": 0,
+      "alreadyInBaselineYefehEinayim": 0,
+      "netNew": 0,
+      "netNewHigh": 0,
+      "netNewMedium": 0,
+      "netNewLow": 0,
+      "acceptedPairs": 0
+    },
+    "toseftaLiebermanEnglish": {
+      "totalHalakhot": 23,
+      "englishHalakhot": 23,
+      "coveragePct": 100,
+      "heEditions": [
+        "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001 (CC-BY)"
+      ],
+      "enEditions": [
+        "Sefaria Community Translation (CC0)"
+      ],
+      "availableEnVersions": [
+        "Sefaria Community Translation (CC0)"
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "key": "yerushalmi|1:3|7-7|1:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 1:3:7",
+      "sectionId": "1:3",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 77,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 1:5:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 1:5:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Bikkurim 1:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.324,
+        "lcsCommon": 11,
+        "phraseWords": 9,
+        "phraseOverlap": 0.6,
+        "rawDiffOverlap": 0.6,
+        "compositeScore": 77,
+        "talmudSnippet": "תַּנֵּי רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר אֵין…",
+        "toseftaSnippet": "…חומש. רבן שמעון בן גמליאל או' אין…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:2|10-10|1:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 2:2:10",
+      "sectionId": "2:2",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 65,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 1:6",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) א׳:ו׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 1:6:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 1:6:7"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ב ה\"ב"
+      ],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Bikkurim 1:10"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.142,
+        "lcsCommon": 17,
+        "phraseWords": 12,
+        "phraseOverlap": 0.15,
+        "rawDiffOverlap": 0.15,
+        "compositeScore": 65,
+        "talmudSnippet": "…אוֹסֵר דָּמָיו וְעֵירוּבָיו וְקַנְקָנָיו וְסָפֵק עֵירוּבוֹ כָּל…",
+        "toseftaSnippet": "…ואוסר דמיו, ועירובו וספק עירובו כל שהוא,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:2|3-3|2:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 3:2:3",
+      "sectionId": "3:2",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 42,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 2:8:11",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 2:8:11"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.043,
+        "lcsCommon": 4,
+        "phraseWords": 3,
+        "phraseOverlap": 0.5,
+        "rawDiffOverlap": 0.273,
+        "compositeScore": 42,
+        "talmudSnippet": "…שָׁאוּל מִפְּנֵי אוֹהֶל טוּמְאָה.",
+        "toseftaSnippet": "…לבתים, מפני אהל טומאה. וטעונין עולה ושלמים.…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:1|2-2|1:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 3:1:2",
+      "sectionId": "3:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 1:7:13",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 1:7:13"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.038,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.034,
+        "rawDiffOverlap": 0.034,
+        "compositeScore": 15,
+        "talmudSnippet": "…דְּרִבִּי שִׁמְעוֹן מַה בִּשְׁעַת הֲבָאָה פֶּרִי אַף…",
+        "toseftaSnippet": "…ר' שמעון מה למעשר שני טעון בעור…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:3|8-8|2:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 3:3:8",
+      "sectionId": "3:3",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 8,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 2:8:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 2:8:6"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"ג"
+      ],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.036,
+        "lcsCommon": 6,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…כַּמָּה אָדָם צָרִיךְ לַעֲמוֹד מִפְּנֵי זָקֵן. שִׁמְעוֹן…",
+        "toseftaSnippet": "…יורד אדם לתוך שדהו ורואה תאינה שבכרה,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:7|3-3|2:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 1:7:3",
+      "sectionId": "1:7",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 2:13:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 2:13:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.067,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…כְּעִיטּוּר הַבִּיכּוּרִים חַיָיבִין בִּדְמַאי.",
+        "toseftaSnippet": "…[ועיטור הביכורים חייב בדמאי, ואין צריך לומר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:8|1-1|1:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 1:8:1",
+      "sectionId": "1:8",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 1:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 1:2:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"א ה\"ח"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.041,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…אֵילּוּ קוֹרִין וּמְבִיאִין וְקוֹרִין מִן הָעֲצֶרֶת וְעַד…",
+        "toseftaSnippet": "…ולא קורין, בני קיני חתן משה מביאין…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:1|2-2|1:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 3:1:2",
+      "sectionId": "3:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 1:6",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) א׳:ו׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 1:6:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 1:6:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.037,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…מְדַמְּעִין אֵין חַיָיב עֲלֵיהֶן חוֹמֶשׁ וְאֵין לוֹקִין…",
+        "toseftaSnippet": "…שהתרומה אין ניטלת אלא מן המוקף, ואין…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:1|2-2|2:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 3:1:2",
+      "sectionId": "3:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 2:13:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 2:13:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.06,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…אֶת הַבִּיכּוּרִין כול׳. עַל דַּעְתֵּיהּ דְּרִבִּי שִׁמְעוֹן…",
+        "toseftaSnippet": "תוספת הבכורין נאכלת בטהרה, ופטורה מן הודאי,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:3|6-6|2:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 2:3:6",
+      "sectionId": "2:3",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 2:8:13",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 2:8:13"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.01,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "וּטְעוּנִין קָרְבָּן. נֶאֱמַר כָּאן שִׂמְחָה וְנֶאֱמַר לְהַלָּן…",
+        "toseftaSnippet": "…טומאה. וטעונין עולה ושלמים. לא היו מתעסקין…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:8|3-3|2:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Bikkurim 1:8:3",
+      "sectionId": "1:8",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Bikkurim (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא ביכורים (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Bikkurim 2:13:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Bikkurim 2:13:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "תַּנֵּי אֲשֶׁר נְתַתָּהּ לִי. לּא שֶׁנָּטַלְתִּי לִי…",
+        "toseftaSnippet": "תוספת הבכורין נאכלת בטהרה, ופטורה מן הודאי,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ],
+  "twoHop": []
+}

@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-yoma-22b.1_21--jerusalem-talmud-peah-1.1.47",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "22b",
+      "startSegment": 1,
+      "endSegment": 21,
+      "canonicalRef": "Yoma 22b:1-21"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Peah",
+      "sectionId": "1:1",
+      "startSegment": 47,
+      "endSegment": 47,
+      "canonicalRef": "Jerusalem Talmud Peah 1:1:47"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Peah.1.1.47",
+    "reverseId": "p-jerusalem-talmud-peah-1.1.47--yoma-22b.1_21",
+    "snippetId": null
+  },
+  {
     "id": "p-yoma-22b.5--sifrei-bamidbar-131.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -192,5 +223,36 @@
     "reverseId": "p-shabbat-56a.13_14--yoma-22b.15",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-22b.17--jerusalem-talmud-bikkurim-3.3.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "22b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Yoma 22b:17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bikkurim",
+      "sectionId": "3:3",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Bikkurim 3:3:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bikkurim.3.3.16",
+    "reverseId": "p-jerusalem-talmud-bikkurim-3.3.16--yoma-22b.17",
+    "snippetId": null
   }
 ]

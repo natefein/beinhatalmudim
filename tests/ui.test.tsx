@@ -325,14 +325,16 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(sourcesSec.textContent).toContain('Direct Talmud Parallels');
     expect(sourcesSec.textContent).toContain('Bavli ↔ Yerushalmi and Bavli ↔ Bavli');
     expect(sourcesSec.textContent).toContain('Tosefta Kifshutah');
-    expect(sourcesSec.textContent).toContain('Live across all 13 catalog tractates');
-    expect(sourcesSec.textContent).toContain('13/13');
+    expect(sourcesSec.textContent).toContain('Live across all 23 catalog tractates');
+    expect(sourcesSec.textContent).toContain('23/23');
     expect(sourcesSec.textContent).toContain('across all 12 Bavli catalog tractates');
     expect(sourcesSec.textContent).toContain('Yefeh Einayim');
     expect(sourcesSec.textContent).toContain('Additional Classical Indices');
 
     const matrixSec = screen.getByRole('region', { name: 'Live Tractate Coverage' });
     expect(within(matrixSec).getByRole('link', { name: /Berakhot/ }).getAttribute('href')).toBe('/bavli/berakhot/2a');
+    expect(within(matrixSec).getByRole('link', { name: /Peah/ }).getAttribute('href')).toBe('/yerushalmi/peah/1:1');
+    expect(within(matrixSec).getByRole('link', { name: /Ma'aser Sheni/ }).getAttribute('href')).toBe('/yerushalmi/maaser-sheni/1:1');
     expect(within(matrixSec).getByRole('link', { name: /Sukkah/ }).getAttribute('href')).toBe('/bavli/sukkah/2a');
     const shekalimLink = within(matrixSec).getByRole('link', { name: /Shekalim/ });
     expect(shekalimLink.getAttribute('href')).toBe('/yerushalmi/shekalim/1:1');
@@ -344,6 +346,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
 
     const shasSec = screen.getByRole('region', { name: 'Full Shas Checklist' });
     expect(shasSec.textContent).toContain('Seder Zeraim');
+    expect(shasSec.textContent).toContain('11 / 11');
     expect(shasSec.textContent).toContain('Seder Moed');
     expect(shasSec.textContent).toContain('12 / 12');
     expect(shasSec.textContent).toContain('Seder Tohorot');
@@ -387,8 +390,9 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(main.getAttribute('dir')).toBe('rtl');
     expect(main.textContent).toContain('מאגרי מקבילות ומקורות קלאסיים');
     expect(main.textContent).toContain('מקבילות תלמוד ישירות');
-    expect(main.textContent).toContain('פעיל בכל 13 מסכתות הקטלוג');
+    expect(main.textContent).toContain('פעיל בכל 23 מסכתות הקטלוג');
     expect(main.textContent).toContain('בכל 12 מסכתות הבבלי שבקטלוג');
+    expect(main.textContent).toContain('11 / 11');
     expect(main.textContent).toContain('12 / 12');
     expect(main.textContent).toContain('רשימת מסכתות הש״ס המלאה');
     expect(main.textContent).toContain('סדר זרעים');
@@ -871,6 +875,16 @@ describe('About dialog contact link', () => {
 describe('Tractate and daf / halakha pickers', () => {
   const ALL_EN = [
     'Berakhot',
+    'Peah',
+    'Demai',
+    'Kilayim',
+    "Shevi'it",
+    'Terumot',
+    "Ma'asrot",
+    "Ma'aser Sheni",
+    'Challah',
+    'Orlah',
+    'Bikkurim',
     'Shabbat',
     'Eruvin',
     'Pesachim',
@@ -886,6 +900,16 @@ describe('Tractate and daf / halakha pickers', () => {
   ];
   const ALL_HE = [
     'ברכות',
+    'פאה',
+    'דמאי',
+    'כלאים',
+    'שביעית',
+    'תרומות',
+    'מעשרות',
+    'מעשר שני',
+    'חלה',
+    'ערלה',
+    'ביכורים',
     'שבת',
     'עירובין',
     'פסחים',
@@ -903,7 +927,7 @@ describe('Tractate and daf / halakha pickers', () => {
   const select = (name: string) => bar().getByRole('combobox', { name }) as HTMLSelectElement;
   const optionTexts = (s: HTMLSelectElement) => [...s.options].map((o) => o.textContent);
 
-  it('English: all 13 tractates are enabled with Berakhot active by default', async () => {
+  it('English: all 23 tractates are enabled with Berakhot active by default', async () => {
     renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     const t = select('Tractate');
@@ -913,7 +937,7 @@ describe('Tractate and daf / halakha pickers', () => {
     [...t.options].forEach((o) => expect(o.disabled).toBe(false));
   });
 
-  it('Hebrew: all 13 tractates are enabled in Hebrew with ברכות active', async () => {
+  it('Hebrew: all 23 tractates are enabled in Hebrew with ברכות active', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
     renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
@@ -1650,6 +1674,73 @@ describe('Seder Moed 12/12: single-Talmud Shekalim & hyphenated tractate routes 
       ['/bavli/rosh-hashanah/2a', 'Rosh Hashanah 2a'],
       ['/bavli/moed-katan/2a', 'Moed Katan 2a'],
       ['/yerushalmi/rosh-hashanah/1:1', 'Yerushalmi Rosh Hashanah 1:1'],
+    ] as const) {
+      cleanup();
+      window.history.replaceState(null, '', route);
+      render(
+        <DataProvider repo={repo}>
+          <App />
+        </DataProvider>,
+      );
+      await screen.findByRole('heading', { name: heading });
+      expect(path()).toBe(route);
+    }
+  });
+
+  it('routes Yerushalmi-only Zeraim tractates (peah, sheviit, bikkurim, hyphenated maaser-sheni) and normalizes /bavli/maaser-sheni/2a (D-036)', async () => {
+    const fetchFn = vi.fn(async (input: RequestInfo | URL) => {
+      const url = String(input);
+      const match = url.match(/Jerusalem%20Talmud%20([A-Za-z%20]+)%201%3A1/);
+      if (match) {
+        const book = decodeURIComponent(match[1]!);
+        return new Response(
+          JSON.stringify({
+            ref: `Jerusalem Talmud ${book} 1:1`,
+            versions: [
+              {
+                language: 'he',
+                versionTitle: 'The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015',
+                license: 'CC-BY',
+                text: ['משנה: אלו דברים שאין להם שיעור', 'הלכה: אלו דברים'],
+              },
+              {
+                language: 'en',
+                versionTitle: 'The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015',
+                license: 'CC-BY',
+                text: ['MISHNAH: These are things without measure.', 'HALAKHAH: These are things.'],
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      return new Response('Not found', { status: 404 });
+    });
+
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+
+    // 1. /bavli/maaser-sheni/2a normalizes to /yerushalmi/maaser-sheni/1:1 with Bavli toggle disabled
+    window.history.replaceState(null, '', '/bavli/maaser-sheni/2a');
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+    await screen.findByRole('heading', { name: 'Yerushalmi Maaser Sheni 1:1' });
+    await waitFor(() => expect(path()).toBe('/yerushalmi/maaser-sheni/1:1'));
+    const header = document.querySelector('header')!;
+    const bavliBtn = within(header).getByRole('button', { name: 'Bavli' }) as HTMLButtonElement;
+    expect(bavliBtn.disabled).toBe(true);
+    expect(bavliBtn.title).toBe("No Bavli Gemara for Ma'aser Sheni");
+
+    // 2. Direct routes for peah, sheviit, and bikkurim render cleanly
+    for (const [route, heading] of [
+      ['/yerushalmi/peah/1:1', 'Yerushalmi Peah 1:1'],
+      ['/yerushalmi/sheviit/1:1', 'Yerushalmi Sheviit 1:1'],
+      ['/yerushalmi/bikkurim/1:1', 'Yerushalmi Bikkurim 1:1'],
     ] as const) {
       cleanup();
       window.history.replaceState(null, '', route);

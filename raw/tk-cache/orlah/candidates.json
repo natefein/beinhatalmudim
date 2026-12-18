@@ -1,0 +1,304 @@
+{
+  "summary": {
+    "tractate": "orlah",
+    "tkBook": "Tosefta Kifshutah on Orlah",
+    "toseftaBook": "Tosefta Orlah (Lieberman)",
+    "totalDhComments": 40,
+    "rawLinks": {
+      "sameTractateBavli": 0,
+      "sameTractateYerushalmi": 4,
+      "proseYerushalmiTotal": 5,
+      "proseYerushalmiNewBeyondLinks": 2,
+      "crossCatalogBavli": 6,
+      "crossCatalogYerushalmi": 0,
+      "crossCatalogBreakdown": {
+        "bavli:berakhot": 1,
+        "bavli:pesachim": 5
+      },
+      "nonCatalogTalmud": 9
+    },
+    "baselineContext": {
+      "existingToseftaEntries": 30,
+      "existingBavliJtEntries": 0
+    },
+    "deduplicatedCandidates": {
+      "total": 5,
+      "alreadyInBaseline": 2,
+      "alreadyInBaselineSefaria": 2,
+      "alreadyInBaselineYefehEinayim": 0,
+      "alreadyInBaselineExact": 2,
+      "alreadyInBaselineSameChapter": 0,
+      "netNew": 3,
+      "netNewBavli": 0,
+      "netNewYerushalmi": 3,
+      "netNewProseYerushalmiOnly": 1,
+      "acceptedTosefta": 0,
+      "acceptedBavli": 0,
+      "acceptedYerushalmi": 0,
+      "acceptedSnapped": 0,
+      "acceptedSnappedRescued": 0
+    },
+    "netNewBuckets": {
+      "high": 0,
+      "medium": 3,
+      "low": 0,
+      "withParallelMarkers": 2
+    },
+    "twoHopBavliYerushalmi": {
+      "total": 0,
+      "alreadyInBaseline": 0,
+      "alreadyInBaselineSefaria": 0,
+      "alreadyInBaselineYefehEinayim": 0,
+      "netNew": 0,
+      "netNewHigh": 0,
+      "netNewMedium": 0,
+      "netNewLow": 0,
+      "acceptedPairs": 0
+    },
+    "toseftaLiebermanEnglish": {
+      "totalHalakhot": 8,
+      "englishHalakhot": 8,
+      "coveragePct": 100,
+      "heEditions": [
+        "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001 (CC-BY)"
+      ],
+      "enEditions": [
+        "Sefaria Community Translation (CC0)"
+      ],
+      "availableEnVersions": [
+        "Sefaria Community Translation (CC0)"
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "key": "yerushalmi|1:1|2-9|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Orlah 1:1:2-9",
+      "sectionId": "1:1",
+      "startSeg": 2,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 72,
+      "toseftaRef": "Tosefta Orlah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא ערלה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Orlah 1:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Orlah 1:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Orlah (Lieberman) 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 25,
+        "jaccard": 0.12,
+        "lcsCommon": 21,
+        "phraseWords": 14,
+        "phraseOverlap": 0.292,
+        "rawDiffOverlap": 0.375,
+        "compositeScore": 72,
+        "talmudSnippet": "…בַּמֶּה דְּבָרִים אֲמוּרִים בִּזְמָן שֶׁנָּטַע לִסְיָיג וּלְקוֹרוֹת…",
+        "toseftaSnippet": "…במי דברים אמורים בזמן שנטע לסיג, ולקורות,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:3|2-2|1:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Orlah 3:3:2",
+      "sectionId": "3:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 41,
+      "toseftaRef": "Tosefta Orlah (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא ערלה (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Orlah 1:7:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Orlah 1:7:2",
+        "Tosefta Kifshutah on Orlah 1:7:3"
+      ],
+      "sources": [
+        "tk-links",
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ג ה\"ג"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Orlah (Lieberman) 1:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.122,
+        "lcsCommon": 7,
+        "phraseWords": 6,
+        "phraseOverlap": 0.214,
+        "rawDiffOverlap": 0.214,
+        "compositeScore": 41,
+        "talmudSnippet": "…הִיא. אִם חָדָשׁ יוּתָּץ. אִם יָשָׁן יוּצָּן.…",
+        "toseftaSnippet": "…ערלה, אם חדש יותץ, אם ישן יוצן.…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:1|1-1|1:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Orlah 3:1:1",
+      "sectionId": "3:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Orlah (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא ערלה (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Orlah 1:5:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Orlah 1:5:6"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ג ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.063,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.111,
+        "rawDiffOverlap": 0.111,
+        "compositeScore": 17,
+        "talmudSnippet": "…יַעֲלֶה בְּאֶחָד וּמָאתַיִם.",
+        "toseftaSnippet": "…עולין באחד ומאתים, צובע בהן בלול והולכין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:2|1-1|1:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Orlah 3:2:1",
+      "sectionId": "3:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 16,
+      "toseftaRef": "Tosefta Orlah (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא ערלה (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Orlah 1:5:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Orlah 1:5:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.066,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.053,
+        "rawDiffOverlap": 0.049,
+        "compositeScore": 16,
+        "talmudSnippet": "…יַעֲלֶה בְאֶחָד וּמָאתַיִם. הָאוֹרֵג מְלֹא הַסִּיט מִצֶּמֶר…",
+        "toseftaSnippet": "…עולין באחד ומאתים, צובע בהן בלול והולכין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:2|5-5|1:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Orlah 3:2:5",
+      "sectionId": "3:2",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 14,
+      "toseftaRef": "Tosefta Orlah (Lieberman) 1:6",
+      "toseftaHeRef": "תוספתא ערלה (ליברמן) א׳:ו׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Orlah 1:6:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Orlah 1:6:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.024,
+        "lcsCommon": 2,
+        "phraseWords": 2,
+        "phraseOverlap": 0.1,
+        "rawDiffOverlap": 0.1,
+        "compositeScore": 14,
+        "talmudSnippet": "…מְקַדְּשִׁין כָּל שֶׁהֵן. רִבִּי יוֹסֵי בְשֵׁם רִבִּי…",
+        "toseftaSnippet": "…אסורין כל שהן. ר' יוסה או' בעלי…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    }
+  ],
+  "twoHop": []
+}

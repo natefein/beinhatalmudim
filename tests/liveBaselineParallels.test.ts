@@ -31,8 +31,8 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
     }
   }
 
-  it('produces precomputed parallel files for every available Talmud across all 12 live Seder Moed tractates (incl. Yerushalmi-only Shekalim)', () => {
-    expect(LIVE_TRACTATES).toHaveLength(12);
+  it('produces precomputed parallel files for every available Talmud across all 22 live catalog tractates (10 Zeraim + 12 Moed)', () => {
+    expect(LIVE_TRACTATES).toHaveLength(22);
     for (const tractate of LIVE_TRACTATES) {
       const bavliFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-bavli-`));
       const jtFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-yerushalmi-`));

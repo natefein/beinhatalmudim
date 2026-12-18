@@ -15,12 +15,22 @@ interface ToseftaKey {
   chapter: number;
 }
 
+const TOSEFTA_TRACTATE_ALIASES: Record<string, string> = {
+  maaserot: 'maasrot',
+  hallah: 'challah',
+  bikurim: 'bikkurim',
+  kippurim: 'yoma',
+  taaniyot: 'taanit',
+  yomtov: 'beitzah',
+};
+
 /** "Tosefta Ta'anit 2:4" and "Tosefta Taanit (Lieberman) 2:4" -> same tractate key "taanit". */
 export function parseToseftaRef(ref: string): ToseftaKey | null {
   const m = ref.match(/^Tosefta (.+?)( \(Lieberman\))? (\d+)(?::|$|-)/);
   if (!m) return null;
+  const rawKey = m[1]!.toLowerCase().replace(/[^a-z]/g, '');
   return {
-    tractate: m[1]!.toLowerCase().replace(/[^a-z]/g, ''),
+    tractate: TOSEFTA_TRACTATE_ALIASES[rawKey] ?? rawKey,
     lieberman: Boolean(m[2]),
     chapter: Number(m[3]),
   };

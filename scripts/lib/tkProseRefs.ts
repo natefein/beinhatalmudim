@@ -26,7 +26,7 @@ export function parseHebrewNumber(raw: string): number | null {
 
 /** Other tractate names that indicate a Yerushalmi citation is NOT to the current tractate. */
 const OTHER_TRACTATE_NAMES = [
-  'ברכות', 'פאה', 'דמאי', 'כלאים', 'שביעית', 'תרומות', 'מעשרות', 'מעשר שני', 'חלה', 'ערלה', 'בכורים', 'ביכורים',
+  'ברכות', 'פאה', 'דמאי', 'כלאים', 'כלאיים', 'שביעית', 'תרומות', 'מעשרות', 'מעשר שני', 'מע"ש', 'מע״ש', 'חלה', 'ערלה', 'בכורים', 'ביכורים',
   'שבת', 'עירובין', 'ערובין', 'פסחים', 'שקלים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'ר"ה', 'ר״ה', 'תענית', 'מגילה',
   'מועד קטן', 'מו"ק', 'מו״ק', 'חגיגה', 'יבמות', 'כתובות', 'נדרים', 'נזיר', 'סוטה', 'גיטין', 'גטין', 'קידושין', 'קדושין',
   'בבא קמא', 'ב"ק', 'ב״ק', 'בבא מציעא', 'ב"מ', 'ב״מ', 'בבא בתרא', 'ב"ב', 'ב״ב', 'סנהדרין', 'מכות', 'שבועות', 'עבודה זרה', 'ע"ז', 'ע״ז', 'הוריות', 'נדה', 'נידה',
@@ -67,7 +67,13 @@ export function extractProseYerushalmiRefs(
             ? [selfHe, 'ר"ה', 'ר״ה']
             : tractate === 'moed-katan'
               ? [selfHe, 'מו"ק', 'מו״ק']
-              : [selfHe];
+              : tractate === 'kilayim'
+                ? [selfHe, 'כלאיים']
+                : tractate === 'maaser-sheni'
+                  ? [selfHe, 'מע"ש', 'מע״ש']
+                  : tractate === 'bikkurim'
+                    ? [selfHe, 'בכורים']
+                    : [selfHe];
   const selfSet = new Set(selfAliases);
   const otherNames = OTHER_TRACTATE_NAMES.filter((n) => !selfSet.has(n));
 
@@ -75,7 +81,7 @@ export function extractProseYerushalmiRefs(
   const out: ProseYerushalmiHit[] = [];
   const seen = new Set<string>();
 
-  const YER_RE = /(?:^|[\s([,;:.–—-])(?:ו?ב?ה?מ?ירושלמי|ו?ב?ירו['׳״])(?=\s|$|[.,:;)\]])/g;
+  const YER_RE = /(?:^|[\s([,;:.–—-])(?:ו?ב?ה?מ?ירושלמי|ו?ב?ירוש?['׳״])(?=\s|$|[.,:;)\]])/g;
 
   const push = (ch: number, hal: number, matchedText: string) => {
     if (ch < 1 || ch > maxCh) return;

@@ -1,0 +1,2796 @@
+{
+  "summary": {
+    "tractate": "terumot",
+    "tkBook": "Tosefta Kifshutah on Terumot",
+    "toseftaBook": "Tosefta Terumot (Lieberman)",
+    "totalDhComments": 939,
+    "rawLinks": {
+      "sameTractateBavli": 0,
+      "sameTractateYerushalmi": 37,
+      "proseYerushalmiTotal": 45,
+      "proseYerushalmiNewBeyondLinks": 28,
+      "crossCatalogBavli": 99,
+      "crossCatalogYerushalmi": 59,
+      "crossCatalogBreakdown": {
+        "bavli:beitzah": 10,
+        "bavli:berakhot": 14,
+        "bavli:chagigah": 5,
+        "bavli:eruvin": 9,
+        "bavli:megillah": 1,
+        "bavli:moed-katan": 1,
+        "bavli:pesachim": 28,
+        "bavli:rosh-hashanah": 1,
+        "bavli:shabbat": 21,
+        "bavli:sukkah": 6,
+        "bavli:yoma": 3,
+        "yerushalmi:challah": 6,
+        "yerushalmi:demai": 14,
+        "yerushalmi:eruvin": 1,
+        "yerushalmi:kilayim": 3,
+        "yerushalmi:maasrot": 1,
+        "yerushalmi:moed-katan": 2,
+        "yerushalmi:orlah": 10,
+        "yerushalmi:peah": 3,
+        "yerushalmi:pesachim": 1,
+        "yerushalmi:shabbat": 5,
+        "yerushalmi:shekalim": 1,
+        "yerushalmi:sheviit": 7,
+        "yerushalmi:sukkah": 3,
+        "yerushalmi:taanit": 1,
+        "yerushalmi:yoma": 1
+      },
+      "nonCatalogTalmud": 266
+    },
+    "baselineContext": {
+      "existingToseftaEntries": 172,
+      "existingBavliJtEntries": 0
+    },
+    "deduplicatedCandidates": {
+      "total": 58,
+      "alreadyInBaseline": 25,
+      "alreadyInBaselineSefaria": 25,
+      "alreadyInBaselineYefehEinayim": 0,
+      "alreadyInBaselineExact": 15,
+      "alreadyInBaselineSameChapter": 10,
+      "netNew": 33,
+      "netNewBavli": 0,
+      "netNewYerushalmi": 33,
+      "netNewProseYerushalmiOnly": 18,
+      "acceptedTosefta": 11,
+      "acceptedBavli": 0,
+      "acceptedYerushalmi": 11,
+      "acceptedSnapped": 5,
+      "acceptedSnappedRescued": 3
+    },
+    "netNewBuckets": {
+      "high": 7,
+      "medium": 7,
+      "low": 19,
+      "withParallelMarkers": 20
+    },
+    "twoHopBavliYerushalmi": {
+      "total": 0,
+      "alreadyInBaseline": 0,
+      "alreadyInBaselineSefaria": 0,
+      "alreadyInBaselineYefehEinayim": 0,
+      "netNew": 0,
+      "netNewHigh": 0,
+      "netNewMedium": 0,
+      "netNewLow": 0,
+      "acceptedPairs": 0
+    },
+    "toseftaLiebermanEnglish": {
+      "totalHalakhot": 172,
+      "englishHalakhot": 0,
+      "coveragePct": 0,
+      "heEditions": [
+        "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001 (CC-BY)"
+      ],
+      "enEditions": [],
+      "availableEnVersions": []
+    }
+  },
+  "candidates": [
+    {
+      "key": "yerushalmi|1:1|13-13|1:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 1:1:13",
+      "sectionId": "1:1",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 90,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 1:4",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) א׳:ד׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 1:4:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 1:4:5"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירוש' ה\"א"
+      ],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "וכן בירושלמי",
+        "והיא היא",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot 1:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.188,
+        "lcsCommon": 16,
+        "phraseWords": 15,
+        "phraseOverlap": 0.652,
+        "rawDiffOverlap": 0.652,
+        "compositeScore": 90,
+        "talmudSnippet": "…דְתַנֵּי קָטָן שֶׁהִנִּיחוֹ אָבִיו בְּמִקְשָׁה וְהָיָה תוֹרֵם…",
+        "toseftaSnippet": "…או' קטן שהיניחו אביו במקשה, הוא תורם…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:4|5-5|3:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 1:4:5",
+      "sectionId": "1:4",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": 4,
+      "snappedDelta": 1,
+      "preSnapScore": 33,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 3:4",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ג׳:ד׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 3:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 3:4:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Terumot 3:3"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.194,
+        "lcsCommon": 28,
+        "phraseWords": 26,
+        "phraseOverlap": 0.591,
+        "rawDiffOverlap": 0.553,
+        "compositeScore": 87,
+        "talmudSnippet": "…מַתְנִיתָא מוֹדֵד אָדָם אֶת טִיבְלוֹ וּמַכְנִיסָהּ לְתוֹךְ…",
+        "toseftaSnippet": "…או' מודיד אדן את טבלו ומכניסו לתוך…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:2|1-1|2:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 2:2:1",
+      "sectionId": "2:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 35,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 2:4",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ב׳:ד׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 2:4:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 2:4:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot 2:4"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.161,
+        "lcsCommon": 15,
+        "phraseWords": 13,
+        "phraseOverlap": 0.542,
+        "rawDiffOverlap": 0.542,
+        "compositeScore": 83,
+        "talmudSnippet": "משנה: אֵין תּוֹרְמִין מִמִּין עַל שֶׁאֵינוֹ מִינוֹ…",
+        "toseftaSnippet": "אין תורמין ממין על שאינו מינו, אבל…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|11:3|3-3|9:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 11:3:3",
+      "sectionId": "11:3",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 79,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 9:9",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ט׳:ט׳",
+      "toseftaChapter": 9,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 9:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 9:9:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Terumot 9:10"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 24,
+        "jaccard": 0.393,
+        "lcsCommon": 61,
+        "phraseWords": 50,
+        "phraseOverlap": 0.435,
+        "rawDiffOverlap": 0.435,
+        "compositeScore": 79,
+        "talmudSnippet": "…טְמֵאוֹת שֶׁלֹּא יֵיעָשׂוּ. וְעַל מַה נֶחְלְקוּ עַל…",
+        "toseftaSnippet": "…טמאין שלא ייעשו, על מה נחלקו על…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|10-10|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 1:1:10",
+      "sectionId": "1:1",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 78,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 1:1:1",
+        "Tosefta Kifshutah on Terumot 1:1:2",
+        "Tosefta Kifshutah on Terumot 1:1:9"
+      ],
+      "sources": [
+        "tk-links",
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "ובבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 22,
+        "jaccard": 0.262,
+        "lcsCommon": 27,
+        "phraseWords": 22,
+        "phraseOverlap": 0.415,
+        "rawDiffOverlap": 0.361,
+        "compositeScore": 78,
+        "talmudSnippet": "…מִפְּנֵי שֶׁהַטָּהֳרוֹת אֵינָן צְרִיכוֹת מַחֲשָׁבָה וְנַעֲשׂוֹת עַל…",
+        "toseftaSnippet": "…ראיה, שהטהרות אין צריכות מחשבה, ונעשות על…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:5|2-2|4:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:5:2",
+      "sectionId": "3:5",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 73,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 4:13",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ד׳:י״ג",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 4:13:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 4:13:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי ספ\"ג,"
+      ],
+      "parallelMarkers": [
+        "הברייתא בירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot (Lieberman) 4:13"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.242,
+        "lcsCommon": 29,
+        "phraseWords": 24,
+        "phraseOverlap": 0.324,
+        "rawDiffOverlap": 0.391,
+        "compositeScore": 73,
+        "talmudSnippet": "…לְהַפְרִישׁ אֶלָּא מַעֲשֵׂר רִאשׁוֹן בִּלְבַד. הוֹצִיא לָהֶן…",
+        "toseftaSnippet": "…בו אלא מעשר ראשון בלבד. הוציא מעשר…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|11:1|2-2|9:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 11:1:2",
+      "sectionId": "11:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 73,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 9:7",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ט׳:ז׳",
+      "toseftaChapter": 9,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 9:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 9:7:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot 9:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.262,
+        "lcsCommon": 17,
+        "phraseWords": 14,
+        "phraseOverlap": 0.311,
+        "rawDiffOverlap": 0.311,
+        "compositeScore": 73,
+        "talmudSnippet": "…תַּנֵּי נוֹתֵן דְּבֵילָה וּגְרוֹגְרוֹת לְתוֹךְ הַמּוּרִיֵּיס כְּדֶרֶךְ…",
+        "toseftaSnippet": "נותן אדם דבילה וגרוגרות לתוך המורייס, כדרך…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:1|13-13|3:18",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 2:1:13",
+      "sectionId": "2:1",
+      "startSeg": 13,
+      "endSeg": 13,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 69,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 3:18",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ג׳:י״ח",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 18,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 3:18:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 3:18:8"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Terumot 3:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 31,
+        "jaccard": 0.19,
+        "lcsCommon": 30,
+        "phraseWords": 28,
+        "phraseOverlap": 0.233,
+        "rawDiffOverlap": 0.23,
+        "compositeScore": 69,
+        "talmudSnippet": "…רוֹצֶה לְתוֹרְמָן בְּטָהֳרָה מֵבִיא מַשְׁפֵּךְ שֶׁאֵין בְּפִיו…",
+        "toseftaSnippet": "…ומבקש לתורמן בטהרה, מביא משפיך שאין בפיו…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:3|2-2|5:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 4:3:2",
+      "sectionId": "4:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 69,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 5:8",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ה׳:ח׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 5:8:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 5:8:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot 5:8"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 20,
+        "jaccard": 0.189,
+        "lcsCommon": 22,
+        "phraseWords": 18,
+        "phraseOverlap": 0.231,
+        "rawDiffOverlap": 0.22,
+        "compositeScore": 69,
+        "talmudSnippet": "…כְּתִיב וּמִמַּחֲצִית בְּנֵי יִשְׂרָאֵל תִּקַּח אֶחָד אָחוּז…",
+        "toseftaSnippet": "…שנ' וממחצית בני ישראל תקח אחד אחוז…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:5|3-9|3:14",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 1:5:3-9",
+      "sectionId": "1:5",
+      "startSeg": 3,
+      "endSeg": 9,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 68,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 3:14",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ג׳:י״ד",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 3:14:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 3:14:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot 3:14"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 29,
+        "jaccard": 0.119,
+        "lcsCommon": 37,
+        "phraseWords": 21,
+        "phraseOverlap": 0.223,
+        "rawDiffOverlap": 0.223,
+        "compositeScore": 68,
+        "talmudSnippet": "…דְתַנֵּי חָזַר וְעָשָׂה זֵתִים רִאשׁוֹן שֶׁמֶן וַעֲנָבִים…",
+        "toseftaSnippet": "…שם. חזר ועשה זתים הראשונה שמן, וענבים…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|5:2|1-1|6:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 5:2:1",
+      "sectionId": "5:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 38,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 6:4",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ו׳:ד׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 6:4:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 6:4:6",
+        "Tosefta Kifshutah on Terumot 6:4:11"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 29,
+        "jaccard": 0.218,
+        "lcsCommon": 41,
+        "phraseWords": 30,
+        "phraseOverlap": 0.207,
+        "rawDiffOverlap": 0.195,
+        "compositeScore": 67,
+        "talmudSnippet": "משנה: סְאָה תְרוּמָה טְמֵאָה שֶׁנָּפְלָה לְמֵאָה סְאָה…",
+        "toseftaSnippet": "סאה תרומה טמיאה שנפלה למאה סאה תרומה…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|8:4|11-11|7:20",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 8:4:11",
+      "sectionId": "8:4",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 67,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:20",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:כ׳",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 20,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:20:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:20:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Terumot 7:23"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 27,
+        "jaccard": 0.206,
+        "lcsCommon": 26,
+        "phraseWords": 20,
+        "phraseOverlap": 0.194,
+        "rawDiffOverlap": 0.194,
+        "compositeScore": 67,
+        "talmudSnippet": "…אוֹתוֹ וְאִם לָאו הֲרֵי אָנוּ הוֹרְגִין אֶת…",
+        "toseftaSnippet": "…ונהרגהו, ואם לאו הרי אנו הורגין את…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|8:3|13-29|7:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 8:3:13-29",
+      "sectionId": "8:3",
+      "startSeg": 13,
+      "endSeg": 29,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 66,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:13",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:י״ג",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:13:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:13:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot (Lieberman) 7:13"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 37,
+        "jaccard": 0.074,
+        "lcsCommon": 29,
+        "phraseWords": 17,
+        "phraseOverlap": 0.173,
+        "rawDiffOverlap": 0.214,
+        "compositeScore": 66,
+        "talmudSnippet": "…מוּתָּר מִפְּנֵי שֶׁאֵירֶס נָחָשׁ כַּלֵּה בְּאוּר. רִבִּי…",
+        "toseftaSnippet": "…מותרת, מפני שארס של נחש כלה באור.…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:1|3-3|3:19",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 2:1:3",
+      "sectionId": "2:1",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 66,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 3:19",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ג׳:י״ט",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 19,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 3:19:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 3:19:3",
+        "Tosefta Kifshutah on Terumot 3:19:5",
+        "Tosefta Kifshutah on Terumot 3:19:6"
+      ],
+      "sources": [
+        "prose-yerushalmi",
+        "tk-links"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "הברייתא בבבלי",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot 3:19"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.143,
+        "lcsCommon": 16,
+        "phraseWords": 12,
+        "phraseOverlap": 0.171,
+        "rawDiffOverlap": 0.171,
+        "compositeScore": 66,
+        "talmudSnippet": "…נִיטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא. מְנַיִין רִבִּי…",
+        "toseftaSnippet": "…לא מן הטהור על הטמא. ר' נחמיה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:1|1-1|3:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 2:1:1",
+      "sectionId": "2:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 3:7",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ג׳:ז׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 3:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 3:7:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.151,
+        "lcsCommon": 24,
+        "phraseWords": 15,
+        "phraseOverlap": 0.121,
+        "rawDiffOverlap": 0.121,
+        "compositeScore": 63,
+        "talmudSnippet": "…תּוֹרְמִין מִן הַטָּהוֹר עַל הַטָּמֵא. אֵין תּוֹרְמִין…",
+        "toseftaSnippet": "…תורם מן הטהור שבו על הטמא שבו.…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:1|3-3|4:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 4:1:3",
+      "sectionId": "4:1",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 56,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 4:15",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ד׳:ט״ו",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 4:15:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 4:15:6"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ד ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.077,
+        "lcsCommon": 15,
+        "phraseWords": 12,
+        "phraseOverlap": 0.162,
+        "rawDiffOverlap": 0.162,
+        "compositeScore": 56,
+        "talmudSnippet": "…מִּמֶּנּוּ עַל מָקוֹם אַחֶר. בְּשָׁעָה שֶׁהוּא מוֹצִיא…",
+        "toseftaSnippet": "…תרומה על מקום אחר, עושה. נטלה תרומתה,…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|5:1|1-1|6:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 5:1:1",
+      "sectionId": "5:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 34,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 6:1",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ו׳:א׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 6:1:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 6:1:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 18,
+        "jaccard": 0.191,
+        "lcsCommon": 16,
+        "phraseWords": 9,
+        "phraseOverlap": 0.101,
+        "rawDiffOverlap": 0.101,
+        "compositeScore": 52,
+        "talmudSnippet": "משנה: סְאָה תְרוּמָה טְמֵאָה שֶׁנָּפְלָה לְפָחוֹת מִמֵּאָה…",
+        "toseftaSnippet": "סאה תרומה שנפלה לפחות ממאה חולין, הרי…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|8:3|17-17|7:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 8:3:17",
+      "sectionId": "8:3",
+      "startSeg": 17,
+      "endSeg": 17,
+      "refGranularity": "segment",
+      "snappedFrom": 18,
+      "snappedDelta": -1,
+      "preSnapScore": 31,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:13",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:י״ג",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:13:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:13:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Terumot 7:15"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 13,
+        "jaccard": 0.118,
+        "lcsCommon": 9,
+        "phraseWords": 8,
+        "phraseOverlap": 0.092,
+        "rawDiffOverlap": 0.083,
+        "compositeScore": 48,
+        "talmudSnippet": "…מוּתָּר מִפְּנֵי שֶׁאֵירֶס נָחָשׁ כַּלֵּה בְּאוּר. רִבִּי…",
+        "toseftaSnippet": "…מותרת, מפני שארס של נחש כלה באור.…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:1|3-3|4:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:1:3",
+      "sectionId": "3:1",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 47,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 4:5",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ד׳:ה׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 4:5:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 4:5:6"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ג ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot 4:5"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.121,
+        "lcsCommon": 8,
+        "phraseWords": 7,
+        "phraseOverlap": 0.212,
+        "rawDiffOverlap": 0.194,
+        "compositeScore": 47,
+        "talmudSnippet": "…יוֹסֵי אֵין לָךְ מַר בְּקִישׁוּת אֶלָּא תוֹכוֹ.…",
+        "toseftaSnippet": "…או' אין לך מר בקישות אלא פנימי…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|6:1|5-5|7:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 6:1:5",
+      "sectionId": "6:1",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:8",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:ח׳",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:8:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:8:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירוש' פ\"ו ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.078,
+        "lcsCommon": 10,
+        "phraseWords": 8,
+        "phraseOverlap": 0.157,
+        "rawDiffOverlap": 0.129,
+        "compositeScore": 45,
+        "talmudSnippet": "…תְּרוּמָה מְשַׁלֵּם אֶת הַקֶּרֶן וְאֵינוֹ מְשַׁלֵּם אֶת…",
+        "toseftaSnippet": "…אכלה, משלם את הקרן ואינו משלם את…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:3|5-5|4:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 2:3:5",
+      "sectionId": "2:3",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 4:6",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ד׳:ו׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 4:6:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 4:6:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot 4:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.185,
+        "lcsCommon": 9,
+        "phraseWords": 6,
+        "phraseOverlap": 0.176,
+        "rawDiffOverlap": 0.2,
+        "compositeScore": 45,
+        "talmudSnippet": "…יוֹסֵי מִשּׁוּם אָבִיו תּוֹרְמִין מִן הַיַּיִן עַל…",
+        "toseftaSnippet": "…אומ' משם אביו תורמין יין על חומץ,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:2|2-2|2:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 2:2:2",
+      "sectionId": "2:2",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 44,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 2:5",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ב׳:ה׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 2:5:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 2:5:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.083,
+        "lcsCommon": 9,
+        "phraseWords": 7,
+        "phraseOverlap": 0.241,
+        "rawDiffOverlap": 0.233,
+        "compositeScore": 44,
+        "talmudSnippet": "…מְעַשְּׂרִין מִזֶּה עַל זֶה. דּוּ אָמַר מַה…",
+        "toseftaSnippet": "…ומעשרין מזה על זה. ר' יצחק אומ'…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|5:1|1-1|6:3",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 5:1:1",
+      "sectionId": "5:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 24,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 6:3",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ו׳:ג׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 6:3:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 6:3:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "וכן בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.104,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.364,
+        "rawDiffOverlap": 0.364,
+        "compositeScore": 43,
+        "talmudSnippet": "משנה: סְאָה תְרוּמָה טְמֵאָה שֶׁנָּפְלָה לְפָחוֹת מִמֵּאָה…",
+        "toseftaSnippet": "סאה תרומה שנפלה למאה שביעית, הרי אילו…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|8:3|18-18|7:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 8:3:18",
+      "sectionId": "8:3",
+      "startSeg": 18,
+      "endSeg": 18,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 34,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:11",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:י״א",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:11:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ח ה\"ג"
+      ],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Terumot 7:16"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.055,
+        "lcsCommon": 9,
+        "phraseWords": 6,
+        "phraseOverlap": 0.08,
+        "rawDiffOverlap": 0.08,
+        "compositeScore": 34,
+        "talmudSnippet": "…הֲבָל הֲרֵי אֶלּוּ מוּתָּרִין. אֲבָל מַיִם הַמְּגוּלִּין…",
+        "toseftaSnippet": "…ושבחומץ הרי אילו מותרין. אם סינן, הרי…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:1|6-6|7:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 6:1:6",
+      "sectionId": "6:1",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 33,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:7",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:ז׳",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:7:1",
+        "Tosefta Kifshutah on Terumot 7:7:9"
+      ],
+      "sources": [
+        "tk-links",
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ו ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot (Lieberman) 7:7"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.159,
+        "lcsCommon": 11,
+        "phraseWords": 4,
+        "phraseOverlap": 0.077,
+        "rawDiffOverlap": 0.07,
+        "compositeScore": 33,
+        "talmudSnippet": "…הַטָּהוֹר בֵּין בְּשׁוֹגֵג בֵּין בְּמֵזִיד מַה שֶׁעָשָׂה…",
+        "toseftaSnippet": "…או' בין בשוגג בין במזיד תשלומיו תשלומין,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|4:3|4-4|5:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 4:3:4",
+      "sectionId": "4:3",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": 5,
+      "snappedDelta": -1,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 5:6",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ה׳:ו׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 5:6:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 5:6:9"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.096,
+        "lcsCommon": 6,
+        "phraseWords": 3,
+        "phraseOverlap": 0.2,
+        "rawDiffOverlap": 0.15,
+        "compositeScore": 31,
+        "talmudSnippet": "…תָּרַם וְעָלָה בְיָדוֹ מֵחֲמִשִּׁים וְעַד שִשִּׁים תְּרוּמָה…",
+        "toseftaSnippet": "…מששים, ועלה בידו מחמשים, מארבעים, משלשים, מעשרים,…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:1|10-10|3:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 2:1:10",
+      "sectionId": "2:1",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 30,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 3:10",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ג׳:י׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 3:10:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 3:10:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ובירושלמי פ\"ב ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.048,
+        "lcsCommon": 6,
+        "phraseWords": 5,
+        "phraseOverlap": 0.152,
+        "rawDiffOverlap": 0.152,
+        "compositeScore": 30,
+        "talmudSnippet": "…אֵין תּוֹרְמִין וּמְעַשְּׂרִין מִזֶּה עַל זֶה.",
+        "toseftaSnippet": "…אחת, תורמין ומעשרין מזה על זה."
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|10:5|5-5|8:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 10:5:5",
+      "sectionId": "10:5",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 30,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 8:9",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ח׳:ט׳",
+      "toseftaChapter": 8,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 8:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 8:9:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.102,
+        "lcsCommon": 6,
+        "phraseWords": 4,
+        "phraseOverlap": 0.143,
+        "rawDiffOverlap": 0.143,
+        "compositeScore": 30,
+        "talmudSnippet": "…כֵן בְּמַה דְבָרִים אֲמוּרִים בִּזְמַן שֶׁשּׁוֹלֶה רִאשׁוֹן…",
+        "toseftaSnippet": "…שמעון במה דברים אמורים בזמן ששקעה, אבל…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:3|5-5|4:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 2:3:5",
+      "sectionId": "2:3",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 30,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 4:7",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ד׳:ז׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 4:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 4:7:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Terumot 4:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.115,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.103,
+        "rawDiffOverlap": 0.103,
+        "compositeScore": 30,
+        "talmudSnippet": "…אוֹמֵר יַיִן וְחוֹמֶץ שְׁנֵי מִינִין אֵין תּוֹרְמִין…",
+        "toseftaSnippet": "…או' יין וחומץ שני מינין, וחכמים או'…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:1|8-8|5:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 6:1:8",
+      "sectionId": "6:1",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 29,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 5:8",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ה׳:ח׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 5:8:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 5:8:8"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ו ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.06,
+        "lcsCommon": 7,
+        "phraseWords": 4,
+        "phraseOverlap": 0.129,
+        "rawDiffOverlap": 0.129,
+        "compositeScore": 29,
+        "talmudSnippet": "תַּנֵּי תַּשְׁלוּמֵי תְרוּמָה אֵין מְשַׁלְּמִין מֵהֶן קֶרֶן…",
+        "toseftaSnippet": "…או' תשלומי תרומה, חומשה, וחומש חומשה, הרי…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:1|4-4|4:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:1:4",
+      "sectionId": "3:1",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 24,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 4:6",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ד׳:ו׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 4:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 4:6:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot (Lieberman) 4:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.092,
+        "lcsCommon": 6,
+        "phraseWords": 3,
+        "phraseOverlap": 0.088,
+        "rawDiffOverlap": 0.086,
+        "compositeScore": 24,
+        "talmudSnippet": "…וְנִמְצֵאת מְגוּלָּה. אֲבַטִּיחַ וְנִמְצָא נָקוּר תְּרוּמָה וְיַחְזוֹר…",
+        "toseftaSnippet": "…ונמצא מגולה, אבטיח ונמצא נקוד, תרומה יחזור…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:5|2-2|4:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:5:2",
+      "sectionId": "3:5",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 22,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 4:9",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ד׳:ט׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 4:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 4:9:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Terumot (Lieberman) 4:13"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.073,
+        "lcsCommon": 4,
+        "phraseWords": 3,
+        "phraseOverlap": 0.111,
+        "rawDiffOverlap": 0.148,
+        "compositeScore": 22,
+        "talmudSnippet": "…רִבִּי. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר אֵינוֹ…",
+        "toseftaSnippet": "…כי. רבן שמעון בן גמליאל או' נוטל…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:1|4-4|4:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:1:4",
+      "sectionId": "3:1",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": 5,
+      "snappedDelta": -1,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 4:7",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ד׳:ז׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 4:7:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 4:7:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Terumot (Lieberman) 4:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.103,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.051,
+        "rawDiffOverlap": 0.051,
+        "compositeScore": 20,
+        "talmudSnippet": "…תְּרוּמָה וְיַחְזוֹר וְיִתְרוֹם. רִבִּי יוּדָן בַּר פָּזִי…",
+        "toseftaSnippet": "…תרומה ויחזור ויתרום דברי ר', שר' או'…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:1|1-1|7:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 6:1:1",
+      "sectionId": "6:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:4",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:ד׳",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:4:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:4:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.088,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.051,
+        "rawDiffOverlap": 0.051,
+        "compositeScore": 19,
+        "talmudSnippet": "…מְשַׁלֵּם תְּרוּמָה אֶלָּא חוּלִין מְתוּקָּנִין וְהֵן נַעֲשִׂין…",
+        "toseftaSnippet": "…נותנין תרומה אלא לכהן חבר, כך אין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:3|1-1|7:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 6:3:1",
+      "sectionId": "6:3",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 18,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:10",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:י׳",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:10:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:10:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי ספ\"ו,"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.09,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.044,
+        "rawDiffOverlap": 0.044,
+        "compositeScore": 18,
+        "talmudSnippet": "…אוֹמֵר אֵין מְשַׁלְּמִין אֶלָּא מִמִּין עַל מִינוֹ.…",
+        "toseftaSnippet": "…או' אין משלמין מהן, שאין משלמין מדבר…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:3|11-11|1:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:3:11",
+      "sectionId": "3:3",
+      "startSeg": 11,
+      "endSeg": 11,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 16,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 1:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 1:7:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"ג"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.049,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.125,
+        "rawDiffOverlap": 0.125,
+        "compositeScore": 16,
+        "talmudSnippet": "…עוֹבֵר אֶלָּא עַל סֵדֶר.",
+        "toseftaSnippet": "…מעשר, אלא על חלקו בלבד. פועל שתרם…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|2:2|1-1|6:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 2:2:1",
+      "sectionId": "2:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 8,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 6:4",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ו׳:ד׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 6:4:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 6:4:8",
+        "Tosefta Kifshutah on Terumot 6:4:9"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירוש' פ\"ב ה\"ב",
+        "ירוש' פ\"ב ה\"ב"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.04,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…תְּרוּמָתוֹ תְרוּמָה. כָּל מִין חִטִּים אֶחָד. כָּל…",
+        "toseftaSnippet": "סאה תרומה טמיאה שנפלה למאה סאה תרומה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|5:3|5-5|7:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 5:3:5",
+      "sectionId": "5:3",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 8,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:10",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:י׳",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:10:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:10:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירוש' פ\"ה ה\"ג"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.06,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…לְטַמֵּא אֶת הַטָּהוֹר. אָמַר רִבִּי אָבָּא בַּר…",
+        "toseftaSnippet": "האוכל את הטבל, משלם מן הלקט מן…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|8:4|3-3|7:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 8:4:3",
+      "sectionId": "8:4",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 8,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:10",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:י׳",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:10:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:10:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "הירושלמי פ\"ח ה\"ד"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.038,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 8,
+        "talmudSnippet": "…וְעוֹד מִן הָדָא וַאֲנָא חֲמִי רַבָּנִין אָתָא…",
+        "toseftaSnippet": "…משלם מן הלקט מן השכחה ומן הפאה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|11:5|1-1|10:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 11:5:1",
+      "sectionId": "11:5",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 10:12",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) י׳:י״ב",
+      "toseftaChapter": 10,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 10:12:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 10:12:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.056,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…כַּרְשִׁינֵי תְרוּמָה. מַדְלִיקִין שֶׁמֶן שְׂרֵיפָה בְּבָתֵּי כְּנֵיסִיּוֹת…",
+        "toseftaSnippet": "…של תרומה, ראשון ושיני אסור, ושלישי מותר.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:3|5-5|9:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 2:3:5",
+      "sectionId": "2:3",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 9:15",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ט׳:ט״ו",
+      "toseftaChapter": 9,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 9:15:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 9:15:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירוש' פ\"ב ה\"ג"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.063,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…אוֹמֵר יַיִן וְחוֹמֶץ שְׁנֵי מִינִין אֵין תּוֹרְמִין…",
+        "toseftaSnippet": "יין של תרומה אין עושין אותו אלנתית,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:1|4-4|7:16",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:1:4",
+      "sectionId": "3:1",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:16",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:ט״ז",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 16,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:16:13",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:16:13"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ג ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.036,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…רִבִּי שִׁמְעוֹן בְּשֵׁם רִבִּי יְהוֹשֻׁעַ בֶּן לֵוִי…",
+        "toseftaSnippet": "…ר' שמעון בן מנסיא או' זורק את…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|4:8|8-8|5:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 4:8:8",
+      "sectionId": "4:8",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 5:13",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ה׳:י״ג",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 5:13:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 5:13:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot (Lieberman) 5:13"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.063,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "תַּנֵּי בָּלוּל מַעֲלֶה וּשְׁאֵינוֹ בָלוּל אֵינוֹ מַעֲלֶה.…",
+        "toseftaSnippet": "…בין בלול ובין שאינו בלול, [כך טמאה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:2|1-1|6:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 6:2:1",
+      "sectionId": "6:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 6:4",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ו׳:ד׳",
+      "toseftaChapter": 6,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 6:4:11",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 6:4:11"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי ה\"ב"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.03,
+        "lcsCommon": 7,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…אוֹרְחָיו תְּרוּמָה הוּא מְשַׁלֵּם אֶת הַקֶּרֶן וְהֵן…",
+        "toseftaSnippet": "סאה תרומה טמיאה שנפלה למאה סאה תרומה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|1:1|15-15|5:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 1:1:15",
+      "sectionId": "1:1",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 5:7",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ה׳:ז׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 5:7:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 5:7:5"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.035,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…תְּרוּמָתוֹ תְרוּמָה. וְאִין תַּעַבְדִּינֵיהּ כְּתוֹרֵם אֶת שֶׁל…",
+        "toseftaSnippet": "…גידולי תרומה, ועירובי תרומה, ותרומה שנטמאת בשגגה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:1|4-4|7:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:1:4",
+      "sectionId": "3:1",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:1",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:א׳",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.045,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…וְנִמְצֵאת מְגוּלָּה. אֲבַטִּיחַ וְנִמְצָא נָקוּר תְּרוּמָה וְיַחְזוֹר…",
+        "toseftaSnippet": "…יין מגולה, משלם קרן וחומש. נזיר ששתה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:4|2-2|3:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:4:2",
+      "sectionId": "3:4",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 3:12",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ג׳:י״ב",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 3:12:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 3:12:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"ד"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.052,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "הלכה: תַּמָּן תַּנִּינָן בֵּית שַׁמַּאי אוֹמְרִים הֶקְדֵּשׁ…",
+        "toseftaSnippet": "…יהודה הלכה כדברי בית שמיי, אלא שנהגו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|4:8|8-8|5:14",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 4:8:8",
+      "sectionId": "4:8",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 5:14",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ה׳:י״ד",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 5:14:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 5:14:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Terumot (Lieberman) 5:14"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.045,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…אֲגוּדוֹת שֶׁל יָרָק שֶׁנָּפְלָה אַחַת לְתוֹכָוֹ וְחֶצְיָיהּ…",
+        "toseftaSnippet": "קישות של תרומה שנתערבה במאה קישות של…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:1|7-7|9:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 6:1:7",
+      "sectionId": "6:1",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 9:10",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ט׳:י׳",
+      "toseftaChapter": 9,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 9:10:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 9:10:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ו ה\"א"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.035,
+        "lcsCommon": 6,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…תַּשְׁלוּמֵי תְרוּמָה הֲרֵי הֵן כִּתְרוּמָה לְכָל דָּבָר…",
+        "toseftaSnippet": "תרומה ניתנה לאכילה ולשתייה ולסיכה, לאכל דבר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:2|8-8|4:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:2:8",
+      "sectionId": "3:2",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 4:13",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ד׳:י״ג",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 4:13:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 4:13:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.025,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…מִיַּד. אֶלָּא כָאן בְּיַיִן וְכָאן בְּשֶׁמֶן. וְלֹא…",
+        "toseftaSnippet": "…בה אלא תרומה גדולה בלבד. הוציא מעשר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|9:1|5-5|2:14",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 9:1:5",
+      "sectionId": "9:1",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 2:14",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ב׳:י״ד",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 14,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 2:14:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 2:14:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.069,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…מִפֵּירוֹת שֶׁלֹּא הֵבִיאוּ שְׁלִישׁ לֹא קָדְשׁוּ.",
+        "toseftaSnippet": "…התבואה שלא הביא' שליש. כיצד יודע אם…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:4|3-3|3:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 3:4:3",
+      "sectionId": "3:4",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 3:13",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ג׳:י״ג",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 3:13:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 3:13:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ג ה\"ד"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.015,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…מוֹצִיא אֶת הַגּוֹמֵר בַּלֵּב. תַּלְמוּד לוֹמַר לְבַטֵּא.…",
+        "toseftaSnippet": "…תורמין את הזתים, משיטענו. ור' שמעון או'…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|4:1|1-1|5:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 4:1:1",
+      "sectionId": "4:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 5:1",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ה׳:א׳",
+      "toseftaChapter": 5,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 5:1:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 5:1:9"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.02,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…מִקְצָת תְּרוּמָה וּמַעְשְׂרוֹת וּמוֹצִיא מִמֶּנּוּ תְרוּמָה עָלָיו…",
+        "toseftaSnippet": "…כאן תרומה, עד כאן תרומה דברי ר'.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|5:3|3-3|7:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 5:3:3",
+      "sectionId": "5:3",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:11",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:י״א",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:11:6",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:11:6"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ה ה\"ג"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.013,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…וּמַתִּיר. עַל דַּעְתְּהוֹן דְּרַבָּנִין אֵינוֹ טוֹחֵן וּמַתִּיר.",
+        "toseftaSnippet": "…והמברך על החמה הרי זה דרך אחרת."
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:1|5-5|9:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 6:1:5",
+      "sectionId": "6:1",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 9:11",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ט׳:י״א",
+      "toseftaChapter": 9,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 9:11:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 9:11:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירוש' פ\"ו ה\"א"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.024,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…מְשַׁלֵּם אֶת הַקֶּרֶן וְאֵינוֹ מְשַׁלֵּם אֶת הַחוֹמֶשׁ.…",
+        "toseftaSnippet": "…יגמע את החומץ ופולט, אבל מגמע ובולע.…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|10:1|3-3|9:3",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 10:1:3",
+      "sectionId": "10:1",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 9:3",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ט׳:ג׳",
+      "toseftaChapter": 9,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 9:3:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 9:3:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "מַתְנִיתִין בְּבָצָל שֶׁל חוּלִין שֶׁנְּתָנוֹ לְתוֹךְ עֲדָשִׁין…",
+        "toseftaSnippet": "אילו הן מיני חוסית, הלוף והשום והבצלים…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|4:2|3-3|2:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 4:2:3",
+      "sectionId": "4:2",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 2:8",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ב׳:ח׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 2:8:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 2:8:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "פְּשִׁיטָא הָדָא מִילְתָא נִשְׂרְפוּ הַפֵּירוֹת הַתְּרוּמָה בְטֵילָה.…",
+        "toseftaSnippet": "כיוצא בו, מי שהיה בא בדרך, והיתה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|8:1|15-15|7:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Terumot 8:1:15",
+      "sectionId": "8:1",
+      "startSeg": 15,
+      "endSeg": 15,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Terumot (Lieberman) 7:12",
+      "toseftaHeRef": "תוספתא תרומות (ליברמן) ז׳:י״ב",
+      "toseftaChapter": 7,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Terumot 7:12:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Terumot 7:12:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Terumot (Lieberman) 7:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "דַּם שֶׁעַל הַכִּכָּר גּוֹרְדוֹ וְאוֹכְלוֹ. וְאִם הָיָה…",
+        "toseftaSnippet": "הציר והחומץ והמורייס והשמן והדבש מותרין משום…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ],
+  "twoHop": []
+}

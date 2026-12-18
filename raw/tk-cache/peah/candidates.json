@@ -1,0 +1,2311 @@
+{
+  "summary": {
+    "tractate": "peah",
+    "tkBook": "Tosefta Kifshutah on Peah",
+    "toseftaBook": "Tosefta Peah (Lieberman)",
+    "totalDhComments": 311,
+    "rawLinks": {
+      "sameTractateBavli": 0,
+      "sameTractateYerushalmi": 44,
+      "proseYerushalmiTotal": 22,
+      "proseYerushalmiNewBeyondLinks": 9,
+      "crossCatalogBavli": 29,
+      "crossCatalogYerushalmi": 10,
+      "crossCatalogBreakdown": {
+        "bavli:beitzah": 3,
+        "bavli:berakhot": 2,
+        "bavli:eruvin": 3,
+        "bavli:megillah": 2,
+        "bavli:moed-katan": 2,
+        "bavli:pesachim": 6,
+        "bavli:rosh-hashanah": 1,
+        "bavli:shabbat": 8,
+        "bavli:sukkah": 1,
+        "bavli:yoma": 1,
+        "yerushalmi:demai": 1,
+        "yerushalmi:eruvin": 1,
+        "yerushalmi:maasrot": 3,
+        "yerushalmi:rosh-hashanah": 1,
+        "yerushalmi:sheviit": 4
+      },
+      "nonCatalogTalmud": 121
+    },
+    "baselineContext": {
+      "existingToseftaEntries": 89,
+      "existingBavliJtEntries": 0
+    },
+    "deduplicatedCandidates": {
+      "total": 49,
+      "alreadyInBaseline": 15,
+      "alreadyInBaselineSefaria": 15,
+      "alreadyInBaselineYefehEinayim": 0,
+      "alreadyInBaselineExact": 10,
+      "alreadyInBaselineSameChapter": 5,
+      "netNew": 34,
+      "netNewBavli": 0,
+      "netNewYerushalmi": 34,
+      "netNewProseYerushalmiOnly": 5,
+      "acceptedTosefta": 9,
+      "acceptedBavli": 0,
+      "acceptedYerushalmi": 9,
+      "acceptedSnapped": 4,
+      "acceptedSnappedRescued": 4
+    },
+    "netNewBuckets": {
+      "high": 7,
+      "medium": 10,
+      "low": 17,
+      "withParallelMarkers": 25
+    },
+    "twoHopBavliYerushalmi": {
+      "total": 0,
+      "alreadyInBaseline": 0,
+      "alreadyInBaselineSefaria": 0,
+      "alreadyInBaselineYefehEinayim": 0,
+      "netNew": 0,
+      "netNewHigh": 0,
+      "netNewMedium": 0,
+      "netNewLow": 0,
+      "acceptedPairs": 0
+    },
+    "toseftaLiebermanEnglish": {
+      "totalHalakhot": 71,
+      "englishHalakhot": 0,
+      "coveragePct": 0,
+      "heEditions": [
+        "The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001 (CC-BY)"
+      ],
+      "enEditions": [],
+      "availableEnVersions": []
+    }
+  },
+  "candidates": [
+    {
+      "key": "yerushalmi|3:8|1-1|1:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 3:8:1",
+      "sectionId": "3:8",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:13",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:י״ג",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:13:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:13:2",
+        "Tosefta Kifshutah on Peah 1:13:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.32,
+        "lcsCommon": 22,
+        "phraseWords": 20,
+        "phraseOverlap": 0.667,
+        "rawDiffOverlap": 0.571,
+        "compositeScore": 90,
+        "talmudSnippet": "משנה: הַכּוֹתֵב נְכָסָיו לְעַבְדּוֹ יָצָא בֶּן חוֹרִין.…",
+        "toseftaSnippet": "הכותב נכסיו לעבדו יצא בן חורין, שייר…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:3|1-1|1:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 1:3:1",
+      "sectionId": "1:3",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 11,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:5",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:ה׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:5:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:5:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.315,
+        "lcsCommon": 16,
+        "phraseWords": 15,
+        "phraseOverlap": 0.652,
+        "rawDiffOverlap": 0.548,
+        "compositeScore": 90,
+        "talmudSnippet": "…וּבִלְבַד שֶׁיִּתֵּן בַּסּוֹף כְּשֵׁיעוּר. רִבִּי יְהוּדָה אוֹמֵר…",
+        "toseftaSnippet": "…וצריך שיתן בסוף כשיעור. ר' יהודה או'…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|5:3|2-2|2:20",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 5:3:2",
+      "sectionId": "5:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": 1,
+      "snappedDelta": 1,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Peah (Lieberman) 2:20",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ב׳:כ׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 20,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 2:20:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 2:20:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 2:20"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 17,
+        "jaccard": 0.486,
+        "lcsCommon": 25,
+        "phraseWords": 20,
+        "phraseOverlap": 0.571,
+        "rawDiffOverlap": 0.526,
+        "compositeScore": 86,
+        "talmudSnippet": "…לְתוֹכָהּ אִם הֶזֵּיקוֹ מְרוּבָּה עַל שֶׁל עָנִי…",
+        "toseftaSnippet": "…לתוכו, אם היה הזיקו מרובה על של…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:3|6-6|1:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 4:3:6",
+      "sectionId": "4:3",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 81,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:6",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:ו׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 1:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 40,
+        "jaccard": 0.388,
+        "lcsCommon": 58,
+        "phraseWords": 54,
+        "phraseOverlap": 0.478,
+        "rawDiffOverlap": 0.491,
+        "compositeScore": 81,
+        "talmudSnippet": "…מִפְּנֵי בִיטּוּל עֲנִיִים כֵּיצַד שֶׁלֹּא יְהוּ עֲנִיִים…",
+        "toseftaSnippet": "…ומפני בטל עניים כיצד, שלא יהו עניים…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:1|1-11|1:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 2:1:1-11",
+      "sectionId": "2:1",
+      "startSeg": 1,
+      "endSeg": 11,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 81,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:8:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:8:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Peah 1:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 34,
+        "jaccard": 0.154,
+        "lcsCommon": 37,
+        "phraseWords": 32,
+        "phraseOverlap": 0.485,
+        "rawDiffOverlap": 0.485,
+        "compositeScore": 81,
+        "talmudSnippet": "…וְאֵילּוּ מַפְסִיקִין לְפֵיאָה הַנַּחַל וְהַשְּׁלוּלִית וְדֶרֶךְ הַיָּחִיד…",
+        "toseftaSnippet": "אילו מפסיקין לפיאה, הנחל, והשלולית, דרך היחיד,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|38-38|1:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 1:1:38",
+      "sectionId": "1:1",
+      "startSeg": 38,
+      "endSeg": 38,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 75,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:2",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:ב׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:2:1",
+        "Tosefta Kifshutah on Peah 1:2:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"א ה\"א"
+      ],
+      "parallelMarkers": [
+        "וכן בירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 1:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.17,
+        "lcsCommon": 15,
+        "phraseWords": 14,
+        "phraseOverlap": 0.35,
+        "rawDiffOverlap": 0.35,
+        "compositeScore": 75,
+        "talmudSnippet": "…אַרְבָּעָה דְּבָרִים שֶׁהֵן נִפְרָעִין מִן הָאָדָם בָּעוֹלָם…",
+        "toseftaSnippet": "…אילו דברים נפרעין מן אדם בעולם הזה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|7:7|2-2|3:15",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 7:7:2",
+      "sectionId": "7:7",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": 3,
+      "snappedDelta": -1,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:15",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:ט״ו",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 15,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:15:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:15:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Peah 3:21"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 12,
+        "jaccard": 0.14,
+        "lcsCommon": 10,
+        "phraseWords": 10,
+        "phraseOverlap": 0.455,
+        "rawDiffOverlap": 0.455,
+        "compositeScore": 73,
+        "talmudSnippet": "…דְתַנִּי הַנּוֹטֵעַ כֶּרֶם לְהֶקְדֵּשׁ פָּטוּר מִן הָעָרְלָה…",
+        "toseftaSnippet": "הנוטע כרם להקדש, פטור מן הערלה ומן…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|5:6|2-2|3:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 5:6:2",
+      "sectionId": "5:6",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 70,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:1",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:א׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:1:11",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:1:11"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 3:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 16,
+        "jaccard": 0.151,
+        "lcsCommon": 15,
+        "phraseWords": 12,
+        "phraseOverlap": 0.267,
+        "rawDiffOverlap": 0.283,
+        "compositeScore": 70,
+        "talmudSnippet": "…אֵינוֹ שִׁכְחָה עַד שֶׁיִּשְׁכְּחוּהוּ כָּל אָדָם.",
+        "toseftaSnippet": "…אין שכחה עד שישכחוהו כל אדם. ר'…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|6:2|4-4|3:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 6:2:4",
+      "sectionId": "6:2",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 69,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:2",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:ב׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:2:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:2:1",
+        "Tosefta Kifshutah on Peah 3:2:6"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 3:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 28,
+        "jaccard": 0.389,
+        "lcsCommon": 33,
+        "phraseWords": 20,
+        "phraseOverlap": 0.244,
+        "rawDiffOverlap": 0.293,
+        "compositeScore": 69,
+        "talmudSnippet": "…אֵינוֹ שִׁכְחָה מִפְּנֵי שֶׁזָּכָה בוֹ. וּבֵית הִלֵּל…",
+        "toseftaSnippet": "…אין שכחה, מפני שזכה בו. ובית הלל…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|4:2|1-1|2:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 4:2:1",
+      "sectionId": "4:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": -1,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Peah (Lieberman) 2:1",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ב׳:א׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 2:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 2:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.31,
+        "lcsCommon": 10,
+        "phraseWords": 9,
+        "phraseOverlap": 0.474,
+        "rawDiffOverlap": 0.474,
+        "compositeScore": 69,
+        "talmudSnippet": "משנה: נָטַל מִקְּצַת הַפֵּיאָה וְזָרַק עַל הַשְּׁאָר…",
+        "toseftaSnippet": "נטל מקצת פאה וזרק על השאר, אין…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:2|4-4|1:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 2:2:4",
+      "sectionId": "2:2",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 67,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:9",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:ט׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 1:9"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 11,
+        "jaccard": 0.172,
+        "lcsCommon": 14,
+        "phraseWords": 11,
+        "phraseOverlap": 0.268,
+        "rawDiffOverlap": 0.268,
+        "compositeScore": 67,
+        "talmudSnippet": "…מַדְרֵיגוֹת שֶׁהֵן גְּבוֹהוֹת עֲשָׂרָה טְפָחִים נוֹתֵן פֵּיאָה…",
+        "toseftaSnippet": "…המדרגות שהן גבוהות עשרה טפחים, נותן פאה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|2:1|10-10|1:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 2:1:10",
+      "sectionId": "2:1",
+      "startSeg": 10,
+      "endSeg": 10,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 62,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:8:10",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:8:10"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Peah 1:11"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 14,
+        "jaccard": 0.146,
+        "lcsCommon": 16,
+        "phraseWords": 11,
+        "phraseOverlap": 0.167,
+        "rawDiffOverlap": 0.167,
+        "compositeScore": 62,
+        "talmudSnippet": "…אָכְלָהּ גּוֹבַיי קִירְסְמוּהָ נְמָלִים שִׁבַּרְתָּהּ הָרוּחַ אוֹ…",
+        "toseftaSnippet": "…אכלה גוביי, קירסמוה נמלים, שברתה הרוח או…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|7:2|1-1|3:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 7:2:1",
+      "sectionId": "7:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 57,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:10",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:י׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:10:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:10:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.188,
+        "lcsCommon": 10,
+        "phraseWords": 8,
+        "phraseOverlap": 0.308,
+        "rawDiffOverlap": 0.308,
+        "compositeScore": 57,
+        "talmudSnippet": "…סְאָתַיִם וּשְׁכָחוֹ אֵינוֹ שִׁכְחָה. בְּמַה דְּבָרִים אֲמוּרִים…",
+        "toseftaSnippet": "…מלבנין, ושכחו, אין שכחה. במה דברים אמורים…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:1|5-5|1:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 1:1:5",
+      "sectionId": "1:1",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 55,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:1",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:א׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:1:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 1:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.151,
+        "lcsCommon": 9,
+        "phraseWords": 8,
+        "phraseOverlap": 0.308,
+        "rawDiffOverlap": 0.308,
+        "compositeScore": 55,
+        "talmudSnippet": "…דְּפֵּיאָה יֵשׁ לָהּ שֵׁיעוּר מִלְּמַטָּן וְאֵין לָהּ…",
+        "toseftaSnippet": "…הפיאה יש לה שיעור מלמטה ואין לה…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|8:3|2-2|4:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 8:3:2",
+      "sectionId": "8:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 54,
+      "toseftaRef": "Tosefta Peah (Lieberman) 4:1",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ד׳:א׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 4:1:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 4:1:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ח ה\"ג"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 4:1"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.127,
+        "lcsCommon": 11,
+        "phraseWords": 9,
+        "phraseOverlap": 0.209,
+        "rawDiffOverlap": 0.209,
+        "compositeScore": 54,
+        "talmudSnippet": "…עָנִי נֶאֱמָן לוֹמַר יַיִן זֶה שֶׁל עוֹלֵלוֹת…",
+        "toseftaSnippet": "…העוללות, נאמן עני לומר יין זה עוללות…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|3:8|3-3|1:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 3:8:3",
+      "sectionId": "3:8",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 47,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:13",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:י״ג",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:13:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:13:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.106,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.5,
+        "rawDiffOverlap": 0.364,
+        "compositeScore": 47,
+        "talmudSnippet": "…אָמַר שְׂפָתַיִם יִשָּׁק מֵשִׁיב דְּבָרִים נְכוֹחִים.",
+        "toseftaSnippet": "…אמ' שפתים ישק [משיב] דברים נכוחים."
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|7:2|5-5|3:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 7:2:5",
+      "sectionId": "7:2",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 46,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:9",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:ט׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:9:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 10,
+        "jaccard": 0.294,
+        "lcsCommon": 11,
+        "phraseWords": 6,
+        "phraseOverlap": 0.2,
+        "rawDiffOverlap": 0.2,
+        "compositeScore": 46,
+        "talmudSnippet": "…קַדְמִיָיתָא כָּל זַיִת שֶׁיֵּשׁ לוֹ שֵׁם בַּשָּׂדֶה…",
+        "toseftaSnippet": "כל הזית שיש לו [שם] בשדה, כזית…"
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|8:1|3-3|2:18",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 8:1:3",
+      "sectionId": "8:1",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": 2,
+      "snappedDelta": 1,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Peah (Lieberman) 2:18",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ב׳:י״ח",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 18,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 2:18:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 2:18:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.125,
+        "lcsCommon": 8,
+        "phraseWords": 7,
+        "phraseOverlap": 0.194,
+        "rawDiffOverlap": 0.194,
+        "compositeScore": 45,
+        "talmudSnippet": "…מַקְפִּידִין עֲלֵיהֶן הֲרֶי הֵן שֶׁל בַּעַל הַבַּיִת.…",
+        "toseftaSnippet": "…מקפיד עליהן, הרי אילו של בעל הבית."
+      },
+      "accepted": true,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|7:2|4-4|3:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 7:2:4",
+      "sectionId": "7:2",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 45,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:10",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:י׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:10:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:10:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 3:10"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 8,
+        "jaccard": 0.186,
+        "lcsCommon": 8,
+        "phraseWords": 6,
+        "phraseOverlap": 0.231,
+        "rawDiffOverlap": 0.231,
+        "compositeScore": 45,
+        "talmudSnippet": "…דְּתַנִּי בְּמַה דְבָרִים אֲמוּרִים [בִּזְמָן שֶׁאֵינוֹ] מַכִּירוֹ.…",
+        "toseftaSnippet": "…שכחה. במה דברים אמורים בזמן שאין מכירו,…"
+      },
+      "accepted": false,
+      "bucket": "high"
+    },
+    {
+      "key": "yerushalmi|1:5|7-7|2:13",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 1:5:7",
+      "sectionId": "1:5",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 36,
+      "toseftaRef": "Tosefta Peah (Lieberman) 2:13",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ב׳:י״ג",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 13,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 2:13:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 2:13:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 9,
+        "jaccard": 0.096,
+        "lcsCommon": 8,
+        "phraseWords": 5,
+        "phraseOverlap": 0.1,
+        "rawDiffOverlap": 0.096,
+        "compositeScore": 36,
+        "talmudSnippet": "…דְּרִבִּי. לֶקֶט שִׁכְחָה וּפֵיאָה אֵינָן טוֹבְלִין בְּמַעְשֵׂר…",
+        "toseftaSnippet": "…בתבואה, לקט שכחה ופאה. שתים באילן, שכחה…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|7:1|1-1|3:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 7:1:1",
+      "sectionId": "7:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 32,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:10",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:י׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:10:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:10:2"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי רפ\"ז"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.125,
+        "lcsCommon": 5,
+        "phraseWords": 4,
+        "phraseOverlap": 0.154,
+        "rawDiffOverlap": 0.154,
+        "compositeScore": 32,
+        "talmudSnippet": "…בְשַׁעְתּוֹ וּשְכָחוֹ אֵינוֹ שִׁכְחָה. בְּמַה דְבָרִים אֲמוּרִים…",
+        "toseftaSnippet": "…מלבנין, ושכחו, אין שכחה. במה דברים אמורים…"
+      },
+      "accepted": true,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|4:2|6-6|2:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 4:2:6",
+      "sectionId": "4:2",
+      "startSeg": 6,
+      "endSeg": 6,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 28,
+      "toseftaRef": "Tosefta Peah (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 2:2:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 2:2:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": true,
+      "baselineMatch": "exact",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 2:2"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.091,
+        "lcsCommon": 10,
+        "phraseWords": 4,
+        "phraseOverlap": 0.108,
+        "rawDiffOverlap": 0.108,
+        "compositeScore": 28,
+        "talmudSnippet": "…שְׁנַיִם שֶׁהָיוּ מִתְכַּתְּשִׁין עַל הָעוֹמֶר וּבָא עָנִי…",
+        "toseftaSnippet": "…עניים שהיו מתכשין על העמור, ובא עני…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:5|7-7|1:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 1:5:7",
+      "sectionId": "1:5",
+      "startSeg": 7,
+      "endSeg": 7,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 20,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:7:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:7:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.078,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.047,
+        "rawDiffOverlap": 0.047,
+        "compositeScore": 20,
+        "talmudSnippet": "…שֶׁהֵן פְּטוּרוֹת מִן הַמַּעֲשֵׂר. עַל מַה נֶחְלְקוּ…",
+        "toseftaSnippet": "…תמרה פטורות מן הפאה, שאין ראשון ממתין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:6|4-4|3:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 6:6:4",
+      "sectionId": "6:6",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 19,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:7",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:ז׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:7:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:7:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירוש' פ\"ו ה\"ו"
+      ],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 3:6"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.105,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.065,
+        "rawDiffOverlap": 0.065,
+        "compositeScore": 19,
+        "talmudSnippet": "…הֶעָנִי בּוֹ וּשְׁכָחוֹ אֵין דִין שֶׁיַּצִּיל. מִדִּבְרֵי…",
+        "toseftaSnippet": "…שיש בו סאתים ושכחו, אין זו שכחה,…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|1:4|5-5|1:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 1:4:5",
+      "sectionId": "1:4",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 18,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:11:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.088,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.125,
+        "rawDiffOverlap": 0.125,
+        "compositeScore": 18,
+        "talmudSnippet": "…יְהֵא פָּטוּר מִן הַפֵּיאָה. הוֹי צוֹרֶךְ הוּא…",
+        "toseftaSnippet": "…שדהו, פטור מן הלקט ומן השכחה ומן…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|4:6|8-8|2:2",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 4:6:8",
+      "sectionId": "4:6",
+      "startSeg": 8,
+      "endSeg": 8,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 18,
+      "toseftaRef": "Tosefta Peah (Lieberman) 2:2",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ב׳:ב׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 2,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 2:2:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 2:2:4"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "(בירושלמי פ\"ד ה\"ו"
+      ],
+      "parallelMarkers": [
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.1,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.1,
+        "rawDiffOverlap": 0.08,
+        "compositeScore": 18,
+        "talmudSnippet": "…אֲבָל בַּעַל הַבַּיִת עָנִי מִתּוֹךְ שֶׁרָאוּי לִיטוֹל…",
+        "toseftaSnippet": "בעל הבית שנתן פאה לעניים, ובא עני…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|5:5|1-1|3:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 5:5:1",
+      "sectionId": "5:5",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 18,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:1",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:א׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:1:3",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:1:3"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 6,
+        "jaccard": 0.051,
+        "lcsCommon": 8,
+        "phraseWords": 2,
+        "phraseOverlap": 0.041,
+        "rawDiffOverlap": 0.041,
+        "compositeScore": 18,
+        "talmudSnippet": "…שֶׁיְּלַקֵּט בְּנוֹ אַחֲרָיו. וּמִי שֶׁאֵינוּ מֵנִיחַ אֶת…",
+        "toseftaSnippet": "…ילקט בנו אחריו. ר' יוסי או' ילקט…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:2|2-2|1:7",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 3:2:2",
+      "sectionId": "3:2",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:7",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:ז׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 7,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:7:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:7:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": true,
+      "baselineMatch": "same-chapter",
+      "baselineRefs": [
+        "Tosefta Peah (Lieberman) 1:9"
+      ],
+      "baselineProvenances": [
+        "sefaria"
+      ],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.057,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.047,
+        "rawDiffOverlap": 0.047,
+        "compositeScore": 17,
+        "talmudSnippet": "…פָּטוּר מִן הַפֵּיאָה. וְחִיטִּין לֹא לִזְרִיעָה הֵן.…",
+        "toseftaSnippet": "…פטורות מן הפאה, שאין ראשון ממתין לאחרון.…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|4:1|1-1|2:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 4:1:1",
+      "sectionId": "4:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Peah (Lieberman) 2:12",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ב׳:י״ב",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 2:12:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 2:12:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.082,
+        "lcsCommon": 4,
+        "phraseWords": 2,
+        "phraseOverlap": 0.074,
+        "rawDiffOverlap": 0.071,
+        "compositeScore": 17,
+        "talmudSnippet": "…וּבְדֶקֶל בַּעַל הַבַּיִת מוֹרִיד וּמְחַלֵּק לָעֲנִיִים. רִבִּי…",
+        "toseftaSnippet": "בעל הבית שנתן פאה לעניים, אין רשיי…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|7:7|5-5|3:16",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 7:7:5",
+      "sectionId": "7:7",
+      "startSeg": 5,
+      "endSeg": 5,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 17,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:16",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:ט״ז",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 16,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:16:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:16:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 5,
+        "jaccard": 0.072,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.043,
+        "rawDiffOverlap": 0.043,
+        "compositeScore": 17,
+        "talmudSnippet": "…שֶׁאַתְּ יָכוֹל לִפְשׁוֹט יָדָךְ לִיטְּלוֹ אֵינוֹ שִׁכְחָה.…",
+        "toseftaSnippet": "…שאין יכול לפשוט את ידו וליטלה, בעריסין…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|3:3|1-1|1:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 3:3:1",
+      "sectionId": "3:3",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 15,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:10",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:י׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:10:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:10:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.041,
+        "lcsCommon": 3,
+        "phraseWords": 2,
+        "phraseOverlap": 0.091,
+        "rawDiffOverlap": 0.08,
+        "compositeScore": 15,
+        "talmudSnippet": "…מֵאֶחָד עַל הַכֹּל.",
+        "toseftaSnippet": "…המשואר על הכל."
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|5:2|2-2|3:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 5:2:2",
+      "sectionId": "5:2",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 13,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:5",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:ה׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:5:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:5:9"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.032,
+        "lcsCommon": 5,
+        "phraseWords": 2,
+        "phraseOverlap": 0.033,
+        "rawDiffOverlap": 0.03,
+        "compositeScore": 13,
+        "talmudSnippet": "…הִיא קָמָה שֶׁהִיא מַצֶּלֶת אֶת הַקָּמָה. אָמַר…",
+        "toseftaSnippet": "…אמרו קמה מצלת את העומר, בזמן שלא…"
+      },
+      "accepted": false,
+      "bucket": "medium"
+    },
+    {
+      "key": "yerushalmi|6:7|3-3|3:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 6:7:3",
+      "sectionId": "6:7",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 11,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:5",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:ה׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:5:11",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:5:11"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 7,
+        "jaccard": 0.062,
+        "lcsCommon": 6,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 11,
+        "talmudSnippet": "…קָמָה אֵין אָנוּ יוֹדְעִין שֶׁהַגָּדִישׁ בִּכְלָל. וּמַה…",
+        "toseftaSnippet": "…שלש אין שכחה. שני עמרין המובדלין זה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|5:2|4-4|3:4",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 5:2:4",
+      "sectionId": "5:2",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:4",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:ד׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 4,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:4:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:4:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "וכן בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.061,
+        "lcsCommon": 5,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…הַשְּׁלִישִׁי וְשָׁכַח אֶת הָרְבִיעִי. אִית תְּנָיֵי תַּנִּי…",
+        "toseftaSnippet": "…ועימר ושכח אחד מהן אין שכחה עד…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|7:4|2-2|4:10",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 7:4:2",
+      "sectionId": "7:4",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 6,
+      "toseftaRef": "Tosefta Peah (Lieberman) 4:10",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ד׳:י׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 10,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 4:10:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 4:10:9"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירושלמי פ\"ז ה\"ד"
+      ],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 4,
+        "jaccard": 0.04,
+        "lcsCommon": 4,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 6,
+        "talmudSnippet": "…מֵידַל בְּתוֹךְ שֶׁלּוֹ כָּךְ הוּא מֵידַל בְּתוֹךְ…",
+        "toseftaSnippet": "…להאכילו בתוך פיו מאכילין אותו בתוך פיו,…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|2:3|1-1|1:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 2:3:1",
+      "sectionId": "2:3",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 5,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:6",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:ו׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:6:7",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:6:7"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "והיא היא",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 3,
+        "jaccard": 0.028,
+        "lcsCommon": 6,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 5,
+        "talmudSnippet": "…מַפְסִיק אֶלָּא נוֹתֵן פֵּיאָה לַכֹּל. וְלֶחָרוּבִין כָּל…",
+        "toseftaSnippet": "…פיאה אלא בסוף. מפני גזל העניים, ומפני…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|5:7|2-2|3:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 5:7:2",
+      "sectionId": "5:7",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:1",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:א׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:1:9",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:1:9"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "הברייתא בבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.017,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…שֶׁאֵין אַחֲרָיו קְצִיר. אַף עוֹמֶר שֶׁאֵין אַחֲרָיו…",
+        "toseftaSnippet": "…בנו אחריו. ר' יוסי או' ילקט בנו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|7:4|3-3|3:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 7:4:3",
+      "sectionId": "7:4",
+      "startSeg": 3,
+      "endSeg": 3,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:11",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:י״א",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:11:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:11:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.029,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…כָּךְ נוֹטְלָן וּמֵנִיחָן עַל הַגֶּדֶר וְהֶעָנִי בָּא…",
+        "toseftaSnippet": "…עשירין נוטלין את האשכולות ועניים נוטלין את…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|8:1|1-1|3:5",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 8:1:1",
+      "sectionId": "8:1",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:5",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:ה׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 5,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:5:8",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:5:8"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "בירושלמי פ\"ח ה\"א"
+      ],
+      "parallelMarkers": [
+        "וכן בירושלמי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.021,
+        "lcsCommon": 3,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…מֵאֵימָתַי כָּל אָדָם מוּתָּרִים בְּלֶקֶט מִשֶּׁיֵּלְכוּ הַנְּמוּשׁוֹת.…",
+        "toseftaSnippet": "…או', כל שבאת רשות עני לאמצע, כגון…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|8:7|4-4|4:9",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 8:7:4",
+      "sectionId": "8:7",
+      "startSeg": 4,
+      "endSeg": 4,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 3,
+      "toseftaRef": "Tosefta Peah (Lieberman) 4:9",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ד׳:ט׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 9,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 4:9:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 4:9:1",
+        "Tosefta Kifshutah on Peah 4:9:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי",
+        "בירושלמי כאן"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 2,
+        "jaccard": 0.036,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 3,
+        "talmudSnippet": "…שֶׁלָּקַח לְעָנִי בֶּן טוֹבִים סוּס אֶחָד לְהִתְעַמֵּל…",
+        "toseftaSnippet": "…קופה לעניי אותה העיר. אם שהא שם…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:2|1-1|1:8",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 3:2:1",
+      "sectionId": "3:2",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:8",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:ח׳",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 8,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:8:5",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:8:5"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.014,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…עַל הַכֹּל.",
+        "toseftaSnippet": "…בהמה, הכל מודים שאם חרש מפסיק ואם…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:3|1-1|1:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 3:3:1",
+      "sectionId": "3:3",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:11:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.031,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…יוֹסֵי פּוֹטֵר. מַלְבְּנוֹת הַבְּצָלִים שֶׁבֵּין הַיֶּרֶק רִבִּי…",
+        "toseftaSnippet": "…שדהו, פטור מן הלקט ומן השכחה ומן…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|3:7|17-17|1:12",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 3:7:17",
+      "sectionId": "3:7",
+      "startSeg": 17,
+      "endSeg": 17,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:12",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:י״ב",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 12,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:12:4",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:12:4"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.02,
+        "lcsCommon": 2,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…דְּרִבִּי יוֹסֵי בֶּן חֲנִינָא לֹא סוֹף דָּבָר…",
+        "toseftaSnippet": "…ר' יוסי במה דברים אמורים בזמן שקבלה…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|5:1|2-2|2:3",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 5:1:2",
+      "sectionId": "5:1",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Peah (Lieberman) 2:3",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ב׳:ג׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 2:3:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 2:3:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.021,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…בָּאָרֶץ הֲרֵי הוּא שֶׁל עֲנִיִים. רִבִּי אַבָּהוּ…",
+        "toseftaSnippet": "…קופותיהן, הרי אילו מעבירין אותן."
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|8:2|2-2|4:1",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 8:2:2",
+      "sectionId": "8:2",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 2,
+      "toseftaRef": "Tosefta Peah (Lieberman) 4:1",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ד׳:א׳",
+      "toseftaChapter": 4,
+      "toseftaHalakha": 1,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 4:1:2",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 4:1:2"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 1,
+        "jaccard": 0.019,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 2,
+        "talmudSnippet": "…עַד מָקוֹם שֶׁדַּרְכּוֹ לֵילֵךְ וְלָבִיא בוֹ בִיּוֹם.…",
+        "toseftaSnippet": "…או' מקום שדורכין את העוללות, נאמן עני…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|4:7|2-2|1:11",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 4:7:2",
+      "sectionId": "4:7",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Peah (Lieberman) 1:11",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) א׳:י״א",
+      "toseftaChapter": 1,
+      "toseftaHalakha": 11,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 1:11:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 1:11:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "וכן בבבלי",
+        "וכן בירושלמי",
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…לֹא כָל הַקּוֹצֵר בְּיָדוֹ. וְדִכְוָותֵיהּ פֶּרֶט כַּרְמְךָ…",
+        "toseftaSnippet": "…אפי' כל שדהו, פטור מן הלקט ומן…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:7|1-1|2:21",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 6:7:1",
+      "sectionId": "6:7",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "section",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Peah (Lieberman) 2:21",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ב׳:כ״א",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 21,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 2:21:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 2:21:1"
+      ],
+      "sources": [
+        "prose-yerushalmi"
+      ],
+      "proseMatches": [
+        "ירוש' פ\"ו ה\"ז"
+      ],
+      "parallelMarkers": [
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "משנה: תְּבוּאָה שֶׁנִּיתְּנָה לְשַׁחַת אוֹ לַאֲלוּמָה וְכֵן…",
+        "toseftaSnippet": "השובלין שבקשין ושבשדות הרי אילו של בעל…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|6:7|1-1|3:6",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 6:7:1",
+      "sectionId": "6:7",
+      "startSeg": 1,
+      "endSeg": 1,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Peah (Lieberman) 3:6",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ג׳:ו׳",
+      "toseftaChapter": 3,
+      "toseftaHalakha": 6,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 3:6:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 3:6:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 1,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "…לְשַׁחַת אוֹ לַאֲלוּמָה וְכֵן בְּאִיגּוּדֵי הַשּׁוּם וַאֲגוּדַת…",
+        "toseftaSnippet": "…גמליאל או' כשם שהקמה מצלת את העומר…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    },
+    {
+      "key": "yerushalmi|7:3|2-2|2:3",
+      "talmud": "yerushalmi",
+      "talmudRef": "Jerusalem Talmud Peah 7:3:2",
+      "sectionId": "7:3",
+      "startSeg": 2,
+      "endSeg": 2,
+      "refGranularity": "segment",
+      "snappedFrom": null,
+      "snappedDelta": null,
+      "preSnapScore": 0,
+      "toseftaRef": "Tosefta Peah (Lieberman) 2:3",
+      "toseftaHeRef": "תוספתא פאה (ליברמן) ב׳:ג׳",
+      "toseftaChapter": 2,
+      "toseftaHalakha": 3,
+      "primaryTkRef": "Tosefta Kifshutah on Peah 2:3:1",
+      "tkRefs": [
+        "Tosefta Kifshutah on Peah 2:3:1"
+      ],
+      "sources": [
+        "tk-links"
+      ],
+      "proseMatches": [],
+      "parallelMarkers": [
+        "ובבבלי",
+        "ובירושלמי"
+      ],
+      "alreadyInBaseline": false,
+      "baselineMatch": "none",
+      "baselineRefs": [],
+      "baselineProvenances": [],
+      "metrics": {
+        "sharedContentTokens": 0,
+        "jaccard": 0,
+        "lcsCommon": 0,
+        "phraseWords": 0,
+        "phraseOverlap": 0,
+        "rawDiffOverlap": 0,
+        "compositeScore": 0,
+        "talmudSnippet": "הלכה: הָדָא אָמְרָה פֶּרֶט בִּנְשִׁירָתוֹ קָדֵשׁ. לֵית…",
+        "toseftaSnippet": "פועלין שהיו קוצרין בתוך קופותיהן, הרי אילו…"
+      },
+      "accepted": false,
+      "bucket": "low"
+    }
+  ],
+  "twoHop": []
+}

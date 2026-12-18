@@ -227,7 +227,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
     expect(result.counts['provenance.mesorat-hashas.direct-talmud']).toBe(190);
     expect(result.counts['provenance.yefeh-einayim.direct-talmud']).toBe(56);
     expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(94);
-    expect(result.counts['provenance.tosefta-kifshutah.tosefta']).toBe(31);
+    expect(result.counts['provenance.tosefta-kifshutah.tosefta']).toBe(32);
     expect(result.counts['provenance.tosefta-kifshutah.direct-talmud']).toBe(2);
   });
 
@@ -247,7 +247,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
         expect(hidden.filter((e) => e.provenance)).toEqual([]);
       }
     }
-    expect(curated).toBe(190 + 150 + 33);
+    expect(curated).toBe(190 + 150 + 34);
     const yer = await service.getParallelsCovering('yerushalmi', '2:8', 6, 7);
     expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(true);
   });
