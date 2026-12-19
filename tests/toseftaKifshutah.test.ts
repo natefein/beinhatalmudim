@@ -46,9 +46,11 @@ const ACTIVE_TK_TRACTATES = [
   { id: 'megillah', book: 'Megillah', curated: false, hasBavli: true, minTosefta: 20, minDirect: 2 },
   { id: 'moed-katan', book: 'Moed Katan', curated: false, hasBavli: true, minTosefta: 15, minDirect: 2 },
   { id: 'chagigah', book: 'Chagigah', curated: false, hasBavli: true, minTosefta: 15, minDirect: 10 },
+  { id: 'yevamot', book: 'Yevamot', curated: false, hasBavli: true, minTosefta: 110, minDirect: 20 },
+  { id: 'ketubot', book: 'Ketubot', curated: false, hasBavli: true, minTosefta: 85, minDirect: 30 },
 ] as const;
 
-describe('Tosefta Kifshutah parallels — all 23 catalog tractates (D-032, D-035, D-036)', () => {
+describe('Tosefta Kifshutah parallels — all 25 catalog tractates (D-032, D-035, D-036, D-038)', () => {
   const files = builtFiles();
   const tkByTractate = new Map<string, ParallelEntry[]>(ACTIVE_TK_TRACTATES.map((t) => [t.id, []]));
   const otherTk: ParallelEntry[] = [];
@@ -172,6 +174,8 @@ describe('Tosefta Kifshutah parallels — all 23 catalog tractates (D-032, D-035
     const shevJt15 = JSON.parse(files.get(liveParallelsFile('sheviit', 'yerushalmi', '1:5'))!) as ParallelEntry[];
     const msJt41 = JSON.parse(files.get(liveParallelsFile('maaser-sheni', 'yerushalmi', '4:1'))!) as ParallelEntry[];
     const bikJt32 = JSON.parse(files.get(liveParallelsFile('bikkurim', 'yerushalmi', '3:2'))!) as ParallelEntry[];
+    const yevJt156 = JSON.parse(files.get(liveParallelsFile('yevamot', 'yerushalmi', '15:6'))!) as ParallelEntry[];
+    const ketJt28 = JSON.parse(files.get(liveParallelsFile('ketubot', 'yerushalmi', '2:8'))!) as ParallelEntry[];
 
     expect(
       p80a.some(
@@ -375,6 +379,22 @@ describe('Tosefta Kifshutah parallels — all 23 catalog tractates (D-032, D-035
           e.targetRef.canonicalRef === 'Tosefta Bikkurim (Lieberman) 2:8',
       ),
     ).toBe(true);
+    expect(
+      yevJt156.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Jerusalem Talmud Yevamot 15:6:1' &&
+          e.targetRef.canonicalRef === 'Tosefta Yevamot (Lieberman) 14:1',
+      ),
+    ).toBe(true);
+    expect(
+      ketJt28.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Jerusalem Talmud Ketubot 2:8:1' &&
+          e.targetRef.canonicalRef === 'Tosefta Ketubot (Lieberman) 2:3',
+      ),
+    ).toBe(true);
   });
 
   it('formats localized EN and pure-Hebrew HE provenance credits with chapter:halakha', () => {
@@ -489,5 +509,19 @@ describe('Tosefta Kifshutah parallels — all 23 catalog tractates (D-032, D-035
     const bikHe = provenanceCreditLabel(bikSample, 'he')!;
     expect(bikHe).toBe('עפ״י תוספתא כפשוטה ב׳:ח׳');
     expect(bikHe).not.toMatch(/[A-Za-z]/);
+
+    const yevSample = tkByTractate.get('yevamot')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Yevamot 14:1:5')!;
+    expect(yevSample).toBeDefined();
+    expect(provenanceCreditLabel(yevSample, 'en')).toBe('via Tosefta Kifshutah 14:1');
+    const yevHe = provenanceCreditLabel(yevSample, 'he')!;
+    expect(yevHe).toBe('עפ״י תוספתא כפשוטה י״ד:א׳');
+    expect(yevHe).not.toMatch(/[A-Za-z]/);
+
+    const ketSample = tkByTractate.get('ketubot')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Ketubot 2:3:11')!;
+    expect(ketSample).toBeDefined();
+    expect(provenanceCreditLabel(ketSample, 'en')).toBe('via Tosefta Kifshutah 2:3');
+    const ketHe = provenanceCreditLabel(ketSample, 'he')!;
+    expect(ketHe).toBe('עפ״י תוספתא כפשוטה ב׳:ג׳');
+    expect(ketHe).not.toMatch(/[A-Za-z]/);
   });
 });

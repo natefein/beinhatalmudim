@@ -15,9 +15,9 @@ const jsonResponse = (body: unknown, status = 200) =>
 
 describe('HybridTextRepository (D-028)', () => {
   beforeAll(() => {
-    // Warm the lazy in-memory buildData() snapshot once outside individual 5s test timeouts.
+    // Warm the lazy in-memory buildData() snapshot once outside individual test timeouts.
     inMemoryLoader();
-  }, 15_000);
+  });
 
   it('routes Berakhot strictly to StaticJsonRepository with precomputed parallels and zero live API calls', async () => {
     const fetchFn = vi.fn(async () => jsonResponse({}));

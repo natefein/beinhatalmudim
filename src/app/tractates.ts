@@ -29,6 +29,8 @@ export const TRACTATES = [
   'megillah',
   'moed-katan',
   'chagigah',
+  'yevamot',
+  'ketubot',
 ] as const;
 export type TractateId = (typeof TRACTATES)[number];
 
@@ -244,6 +246,22 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'חגיגה',
     bavliLastAmud: '27a',
     yerushalmiHalakhotPerChapter: [8, 7, 8],
+  },
+  yevamot: {
+    bavliBook: 'Yevamot',
+    yerushalmiBook: 'Jerusalem Talmud Yevamot',
+    mishnahBook: 'Mishnah Yevamot',
+    heBook: 'יבמות',
+    bavliLastAmud: '122b',
+    yerushalmiHalakhotPerChapter: [6, 12, 12, 16, 8, 6, 8, 6, 8, 8, 7, 6, 14, 7, 10, 9],
+  },
+  ketubot: {
+    bavliBook: 'Ketubot',
+    yerushalmiBook: 'Jerusalem Talmud Ketubot',
+    mishnahBook: 'Mishnah Ketubot',
+    heBook: 'כתובות',
+    bavliLastAmud: '112b',
+    yerushalmiHalakhotPerChapter: [10, 10, 10, 14, 11, 7, 9, 11, 10, 6, 7, 5, 11],
   },
 };
 

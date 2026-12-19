@@ -31,8 +31,8 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
     }
   }
 
-  it('produces precomputed parallel files for every available Talmud across all 22 live catalog tractates (10 Zeraim + 12 Moed)', () => {
-    expect(LIVE_TRACTATES).toHaveLength(22);
+  it('produces precomputed parallel files for every available Talmud across all 24 live catalog tractates (10 Zeraim + 12 Moed + 2 Nashim)', () => {
+    expect(LIVE_TRACTATES).toHaveLength(24);
     for (const tractate of LIVE_TRACTATES) {
       const bavliFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-bavli-`));
       const jtFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-yerushalmi-`));
@@ -126,12 +126,12 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
     expect((await service.getReverse(reverse!))?.id).toBe(shared!.id);
   });
 
-  it('preserves all 81 bidirectional Berakhot <-> live Seder Moed Mesoret HaShas pairs (73 from D-029 + 8 from D-035)', () => {
+  it('preserves all 86 bidirectional Berakhot <-> live catalog Mesoret HaShas pairs (73 D-029 + 8 D-035 + 5 D-038)', () => {
     const berakhotCross = [...allEntriesById.values()]
       .filter(({ file, entry }) => !file.startsWith('parallels/live-') && entry.provenance === 'mesorat-hashas' && entry.targetRef.corpus === 'bavli-other')
       .map(({ entry }) => entry);
     const bidirectional = berakhotCross.filter((e) => e.reverseId !== null);
-    expect(bidirectional).toHaveLength(81);
+    expect(bidirectional).toHaveLength(86);
     for (const fwd of bidirectional) {
       const rev = allEntriesById.get(fwd.reverseId!);
       expect(rev, fwd.id).toBeDefined();

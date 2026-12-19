@@ -2,7 +2,7 @@
 
 Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
-System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 22 live Seder Zeraim & Seder Moed tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah across all 23 catalog tractates, public progress checklist & updates page at `/updates`, cross-catalog data quality & segment-alignment remediation, single-Talmud corpus support for all 11 Yerushalmi-only tractates, and macro book-level Connections Explorer at `/connections`; D-026–D-037). Current status and the active queue live in `TASKS.md`.
+System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 24 live Seder Zeraim, Seder Moed & Seder Nashim Batch 1 tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah across all 25 catalog tractates, public progress checklist & updates page at `/updates`, cross-catalog data quality & segment-alignment remediation, single-Talmud corpus support for all 11 Yerushalmi-only tractates, and macro book-level Connections Explorer at `/connections`; D-026–D-038). Current status and the active queue live in `TASKS.md`.
 
 ## 1. Tech Stack
 
@@ -37,8 +37,8 @@ yefeh-einayim/
 │   ├── mesorat-hashas.audit.json / .md  # Read-only Mesoret HaShas audit report
 │   ├── mh-cache/                        # Other-tractate amudim, William Davidson Hebrew (.json) + English (.en.json)
 │   ├── ye-cache/                        # Yefeh Einayim resolver cache; texts/ = Midrash sections the snapshot lacks
-│   ├── live-tractates/<tractate>/       # Offline Sefaria link & shape snapshots for all 22 live Zeraim & Moed tractates (D-030, D-035, D-036)
-│   └── tk-cache/<tractate>/             # Offline Tosefta Kifshutah snapshots & audit reports (all 23 catalog tractates; D-032, D-035, D-036)
+│   ├── live-tractates/<tractate>/       # Offline Sefaria link & shape snapshots for all 24 live Zeraim, Moed & Nashim Batch 1 tractates (D-030, D-035, D-036, D-038)
+│   └── tk-cache/<tractate>/             # Offline Tosefta Kifshutah snapshots & audit reports (all 25 catalog tractates; D-032, D-035, D-036, D-038)
 ├── scripts/
 │   ├── check-berakhot.mjs               # Milestone 0 data audit script (counts, coverage, raw snapshot)
 │   ├── build-berakhot-data.ts           # Orchestrates build-time strategies + live baseline parallels -> outputs public/data/
@@ -103,7 +103,7 @@ yefeh-einayim/
 │   │   ├── urlState.ts                  # Routes: `/`, `/updates`, `/connections`, `/<talmud>/<tractate>/<section>`, legacy Berakhot normalization, reserved ?compare= (D-028, D-031, D-033, D-037)
 │   │   ├── preferences.ts               # localStorage display mode, hidden categories, interface language (D-018, D-022)
 │   │   ├── i18n.ts                      # English/Hebrew UI dictionary, useI18n(), tractate-aware location + citation labels (D-022, D-028)
-│   │   ├── tractates.ts                 # 23-tractate catalog (11/11 Zeraim + 12/12 Moed), curated set, single-Talmud helpers, verified section shapes (D-024, D-028, D-035, D-036)
+│   │   ├── tractates.ts                 # 25-tractate catalog (11/11 Zeraim + 12/12 Moed + 2/7 Nashim), curated set, single-Talmud helpers, verified section shapes (D-024, D-028, D-035, D-036, D-038)
 │   │   ├── shasCatalog.ts               # Complete 6-Seder / 48-tractate Bavli & Yerushalmi catalog for /updates roadmap checklist (D-033)
 │   │   ├── categories.ts                # Badge shapes, colours, Hebrew glyphs incl. target-aware ב/י (names live in i18n.ts)
 │   │   ├── scrollAnchor.ts              # Keeps the visible line in place on Bilingual/Hebrew toggle
@@ -144,8 +144,8 @@ yefeh-einayim/
     ├── sanitizeSefariaText.test.ts      # Pure Sefaria HTML sanitizer, Hadran & live Mishnah marker inference (D-028)
     ├── sefariaLiveClient.test.ts        # Live v3 parsing, Google Translate filter, IndexedDB cache/fallback (D-028)
     ├── hybridRepository.test.ts         # Static Berakhot vs live tractate routing, snippet fallback & D-005 zero-link-fetch guarantee (D-028–D-030)
-    ├── liveBaselineParallels.test.ts    # Offline verification of all 22 live tractates' baseline parallels & zero dangling reverseIds (D-030, D-035, D-036)
-    ├── toseftaKifshutah.test.ts         # Offline verification of TK parallels, clickable provenance & zero prose across all 23 tractates (D-032, D-035, D-036)
+    ├── liveBaselineParallels.test.ts    # Offline verification of all 24 live tractates' baseline parallels & zero dangling reverseIds (D-030, D-035, D-036, D-038)
+    ├── toseftaKifshutah.test.ts         # Offline verification of TK parallels, clickable provenance & zero prose across all 25 tractates (D-032, D-035, D-036, D-038)
     ├── catalogQuality.test.ts           # Cross-catalog symmetry, 0 exact/±1 Tosefta collisions, MH stub & Tier 2 snap-rescue invariants (D-034)
     └── pipeline.test.ts                 # Range normalization, deduplication, footnote stripping, and boundary checks
 ```
@@ -170,7 +170,7 @@ Rather than running heavy link-discovery logic in the browser, all parallel sour
 
   - Phase 2 strategies emit into the four existing categories and tag each entry with `provenance` (how the link was found); Sefaria-graph entries omit it.
 
-  - MesoratHashasStrategy (`direct-talmud`, provenance `mesorat-hashas`): Bavli-to-Bavli parallel sugyot (Option 1 clusters from scripts/lib/mesoratClusters.ts). Within-Berakhot clusters become pivotable pairs; other tractates become `bavli-other` companion snippets (target lines whole + 1 line of context, William Davidson Hebrew/English from raw/mh-cache/). For the 81 pairs targeting the 11 live Bavli Seder Moed catalog tractates (`Shabbat`, `Eruvin`, `Pesachim`, `Yoma`, `Sukkah`, `Beitzah`, `Rosh Hashanah`, `Taanit`, `Megillah`, `Moed Katan`, `Chagigah`), the build also emits precomputed reverse entries (`parallels/live-<tractate>-bavli-<amud>.json`, 71 sections) and sets `reverseId` on both directions so readers can pivot in-app (D-029, D-035); the remaining 75 cross-tractate links stay one-way (`reverseId: null`).
+  - MesoratHashasStrategy (`direct-talmud`, provenance `mesorat-hashas`): Bavli-to-Bavli parallel sugyot (Option 1 clusters from scripts/lib/mesoratClusters.ts). Within-Berakhot clusters become pivotable pairs; other tractates become `bavli-other` companion snippets (target lines whole + 1 line of context, William Davidson Hebrew/English from raw/mh-cache/). For the 86 pairs targeting the 13 live Bavli catalog tractates (`Shabbat`, `Eruvin`, `Pesachim`, `Yoma`, `Sukkah`, `Beitzah`, `Rosh Hashanah`, `Taanit`, `Megillah`, `Moed Katan`, `Chagigah`, `Yevamot`, `Ketubot`), the build also emits precomputed reverse entries (`parallels/live-<tractate>-bavli-<amud>.json`, 75 sections) and sets `reverseId` on both directions so readers can pivot in-app (D-029, D-035, D-038); the remaining 70 cross-tractate links stay one-way (`reverseId: null`).
 
   - YefehEinayimStrategy (provenance `yefeh-einayim`): Reads human-approved raw/berakhot-*.approved.json batches, keeps sourceAnchor (dibbur hamatchil) and note, files Midrash targets under `midrash` as companion snippets and Yerushalmi targets under `direct-talmud` as pivotable pairs (reverse Yerushalmi -> Bavli links computed at build time).
 

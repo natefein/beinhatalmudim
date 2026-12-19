@@ -1,0 +1,99 @@
+[
+  {
+    "id": "p-ketubot-26b.4_5--sanhedrin-30a.20_21",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "26b",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Ketubot 26b:4-5"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sanhedrin",
+      "sectionId": "Sanhedrin 30a",
+      "startSegment": 20,
+      "endSegment": 21,
+      "canonicalRef": "Sanhedrin 30a:20-21",
+      "heRef": "סנהדרין ל׳ א:כ׳-כ״א"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.30a.20-21",
+    "reverseId": null,
+    "snippetId": "Sanhedrin 30a:20-21",
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-ketubot-26b.4_5--tosefta-sanhedrin-5.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "26b",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Ketubot 26b:4-5"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Sanhedrin",
+      "sectionId": "Tosefta Sanhedrin 5",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Tosefta Sanhedrin 5:6",
+      "heRef": "תוספתא סנהדרין ה׳:ו׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Sanhedrin.5.6",
+    "reverseId": null,
+    "snippetId": "Tosefta Sanhedrin 5:6"
+  },
+  {
+    "id": "p-ketubot-26b.6--jerusalem-talmud-ketubot-2.9.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "26b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Ketubot 26b:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "2:9",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Ketubot 2:9:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Ketubot 2:9",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.9.1",
+    "reverseId": "p-jerusalem-talmud-ketubot-2.9.1--ketubot-26b.6",
+    "snippetId": null
+  }
+]

@@ -63,7 +63,7 @@ export interface Messages {
   connectionsClearSelection: string;
   connectionsNoMatches: string;
   connectionsVisibleCount: (count: string) => string;
-  connectionsCrossShasNote: (omitted: string) => string;
+  connectionsCrossShasNote: (bavliCount: string, yerushalmiCount: string, omitted: string) => string;
   updatesTitle: string;
   updatesSubtitle: string;
   updatesLoading: string;
@@ -265,8 +265,8 @@ const en: Messages = {
   connectionsClearSelection: 'Clear selection',
   connectionsNoMatches: 'No connections match the active filters.',
   connectionsVisibleCount: (count) => `${count} connections`,
-  connectionsCrossShasNote: (omitted) =>
-    `Shows all 12 live Bavli books, all 23 live Yerushalmi books, and every cited Tosefta and Midrash work (${omitted} one-way links to tractates not yet in the catalog are excluded until those Sedarim go live).`,
+  connectionsCrossShasNote: (bavliCount, yerushalmiCount, omitted) =>
+    `Shows all ${bavliCount} live Bavli books, all ${yerushalmiCount} live Yerushalmi books, and every cited Tosefta and Midrash work (${omitted} one-way links to tractates not yet in the catalog are excluded until those Sedarim go live).`,
   updatesTitle: 'Updates & Roadmap',
   updatesSubtitle:
     'Everything already live in Bein haTalmudim, and our checklist toward mapping every parallel across Bavli, Yerushalmi, Mishnah, Tosefta, and the Midrashim.',
@@ -365,6 +365,8 @@ const en: Messages = {
     megillah: 'Megillah',
     'moed-katan': 'Moed Katan',
     chagigah: 'Chagigah',
+    yevamot: 'Yevamot',
+    ketubot: 'Ketubot',
   },
   talmudUnavailable: (talmud, tractate) => `No ${talmud} Gemara for ${tractate}`,
   comingSoon: (name) => `${name} (Coming soon)`,
@@ -503,8 +505,8 @@ const he: Messages = {
   connectionsClearSelection: 'נקה בחירה',
   connectionsNoMatches: 'אין קשרים התואמים את המסננים שנבחרו.',
   connectionsVisibleCount: (count) => `${count} קשרים`,
-  connectionsCrossShasNote: (omitted) =>
-    `מציג את כל 12 מסכתות הבבלי ו־23 מסכתות הירושלמי הזמינות, יחד עם כל ספרי התוספתא והמדרש המקושרים (${omitted} הפניות חד־כיווניות למסכתות שטרם נוספו לקטלוג יופיעו עם הרחבת הסדרים).`,
+  connectionsCrossShasNote: (bavliCount, yerushalmiCount, omitted) =>
+    `מציג את כל ${bavliCount} מסכתות הבבלי ו־${yerushalmiCount} מסכתות הירושלמי הזמינות, יחד עם כל ספרי התוספתא והמדרש המקושרים (${omitted} הפניות חד־כיווניות למסכתות שטרם נוספו לקטלוג יופיעו עם הרחבת הסדרים).`,
   updatesTitle: 'עדכונים ומפת דרכים',
   updatesSubtitle:
     'כל מה שכבר פועל בבין התלמודים, ורשימת היעדים למיפוי כל המקבילות בין הבבלי, הירושלמי, המשנה, התוספתא והמדרשים.',
@@ -602,6 +604,8 @@ const he: Messages = {
     megillah: 'מגילה',
     'moed-katan': 'מועד קטן',
     chagigah: 'חגיגה',
+    yevamot: 'יבמות',
+    ketubot: 'כתובות',
   },
   talmudUnavailable: (talmud, tractate) => `אין גמרא ${talmud} למסכת ${tractate}`,
   comingSoon: (name) => `${name} (בקרוב)`,

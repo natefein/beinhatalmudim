@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p-ketubot-44a.2_3--ketubot-89b.18_20",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "44a",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Ketubot 44a:2-3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "89b",
+      "startSegment": 18,
+      "endSegment": 20,
+      "canonicalRef": "Ketubot 89b:18-20"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.89b.18-20",
+    "reverseId": "p-ketubot-89b.18_20--ketubot-44a.2_3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-ketubot-44a.11_13--jerusalem-talmud-ketubot-4.4.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "44a",
+      "startSegment": 11,
+      "endSegment": 13,
+      "canonicalRef": "Ketubot 44a:11-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "4:4",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Ketubot 4:4:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Ketubot 4:3",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.4.4.1",
+    "reverseId": "p-jerusalem-talmud-ketubot-4.4.1--ketubot-44a.11_13",
+    "snippetId": null
+  }
+]

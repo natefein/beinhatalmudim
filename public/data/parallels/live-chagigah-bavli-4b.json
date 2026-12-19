@@ -62,6 +62,37 @@
     "snippetId": null
   },
   {
+    "id": "p-chagigah-4b.1_12--jerusalem-talmud-yevamot-8.1.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "4b",
+      "startSegment": 1,
+      "endSegment": 12,
+      "canonicalRef": "Chagigah 4b:1-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "8:1",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Jerusalem Talmud Yevamot 8:1:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.8.1.15",
+    "reverseId": "p-jerusalem-talmud-yevamot-8.1.15--chagigah-4b.1_12",
+    "snippetId": null
+  },
+  {
     "id": "p-chagigah-4b.2--niddah-46a.22_23",
     "sourceRef": {
       "corpus": "bavli",
@@ -105,13 +136,12 @@
       "canonicalRef": "Chagigah 4b:3-4"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Yevamot",
-      "sectionId": "Yevamot 74a",
+      "sectionId": "74a",
       "startSegment": 8,
       "endSegment": 9,
-      "canonicalRef": "Yevamot 74a:8-9",
-      "heRef": "יבמות ע״ד א:ח׳-ט׳"
+      "canonicalRef": "Yevamot 74a:8-9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -123,8 +153,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Yevamot.74a.8-9",
-    "reverseId": null,
-    "snippetId": "Yevamot 74a:8-9",
+    "reverseId": "p-yevamot-74a.8_9--chagigah-4b.3_4",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

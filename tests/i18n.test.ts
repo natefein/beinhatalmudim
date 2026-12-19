@@ -48,7 +48,7 @@ const SAMPLES: Record<string, unknown[][]> = {
   updatesSourceTkDesc: [['603', 5, 8], ['703', 8, 8]],
   updatesSourceYeDesc: [['150', 1, 8]],
   connectionsVisibleCount: [['13,447']],
-  connectionsCrossShasNote: [['1,128']],
+  connectionsCrossShasNote: [['14', '25', '1,000']],
 };
 
 /** Every leaf string of a message bundle, calling functions with their sample arguments. */
@@ -160,6 +160,8 @@ describe('Tractate picker (D-024, D-028, D-035, D-036)', () => {
       'megillah',
       'moed-katan',
       'chagigah',
+      'yevamot',
+      'ketubot',
     ]);
     expect(Object.keys(MESSAGES.en.tractateName)).toEqual([...TRACTATES]);
     expect(Object.keys(MESSAGES.he.tractateName)).toEqual([...TRACTATES]);
@@ -187,6 +189,8 @@ describe('Tractate picker (D-024, D-028, D-035, D-036)', () => {
       'מגילה',
       'מועד קטן',
       'חגיגה',
+      'יבמות',
+      'כתובות',
     ]);
     // Single-Talmud helpers (D-035 Shekalim + D-036 10 Seder Zeraim Yerushalmi-only tractates)
     for (const jtOnly of ['peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot', 'maaser-sheni', 'challah', 'orlah', 'bikkurim', 'shekalim'] as const) {

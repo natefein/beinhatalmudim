@@ -1,0 +1,97 @@
+[
+  {
+    "id": "p-ketubot-16b.1_12--jerusalem-talmud-ketubot-9.9.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "16b",
+      "startSegment": 1,
+      "endSegment": 12,
+      "canonicalRef": "Ketubot 16b:1-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "9:9",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Ketubot 9:9:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.9.9.2",
+    "reverseId": "p-jerusalem-talmud-ketubot-9.9.2--ketubot-16b.1_12",
+    "snippetId": null
+  },
+  {
+    "id": "p-ketubot-16b.4--jerusalem-talmud-ketubot-2.1.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "16b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Ketubot 16b:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "2:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Ketubot 2:1:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.1.7",
+    "reverseId": "p-jerusalem-talmud-ketubot-2.1.7--ketubot-16b.4",
+    "snippetId": null
+  },
+  {
+    "id": "p-ketubot-16b.8--gittin-76b.10_11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "16b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Ketubot 16b:8"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Gittin",
+      "sectionId": "Gittin 76b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Gittin 76b:10-11",
+      "heRef": "גיטין ע״ו ב:י׳-י״א"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Gittin.76b.10-11",
+    "reverseId": null,
+    "snippetId": "Gittin 76b:10-11",
+    "provenance": "mesorat-hashas"
+  }
+]

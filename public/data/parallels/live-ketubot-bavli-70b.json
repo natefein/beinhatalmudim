@@ -1,0 +1,102 @@
+[
+  {
+    "id": "p-ketubot-70b.10--tosefta-ketubot-lieberman-7.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "70b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Ketubot 70b:10"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Ketubot (Lieberman)",
+      "sectionId": "Tosefta Ketubot (Lieberman) 7",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Tosefta Ketubot (Lieberman) 7:1",
+      "heRef": "תוספתא כתובות (ליברמן) ז׳:א׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "tosefta kifshutah"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Ketubot_(Lieberman).7.1",
+    "reverseId": null,
+    "snippetId": "Tosefta Ketubot (Lieberman) 7:1",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Ketubot 7:1:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.7.1.1"
+  },
+  {
+    "id": "p-ketubot-70b.11--tosefta-gittin-4.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "70b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Ketubot 70b:11"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Gittin",
+      "sectionId": "Tosefta Gittin 4",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Tosefta Gittin 4:5",
+      "heRef": "תוספתא גיטין ד׳:ה׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Gittin.4.5",
+    "reverseId": null,
+    "snippetId": "Tosefta Gittin 4:5"
+  },
+  {
+    "id": "p-ketubot-70b.11_12--gittin-70b.9_10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "70b",
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Ketubot 70b:11-12"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Gittin",
+      "sectionId": "Gittin 70b",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Gittin 70b:9-10",
+      "heRef": "גיטין ע׳ ב:ט׳-י׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Gittin.70b.9-10",
+    "reverseId": null,
+    "snippetId": "Gittin 70b:9-10",
+    "provenance": "mesorat-hashas"
+  }
+]

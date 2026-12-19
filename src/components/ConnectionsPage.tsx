@@ -742,7 +742,11 @@ export function ConnectionsPage({
 
               {graph && graph.totals.omittedOutOfCatalogTalmud > 0 && (
                 <p className="mt-3 border-t border-rule/70 pt-2.5 text-center text-[11px] leading-relaxed text-muted">
-                  {t.connectionsCrossShasNote(fmt(graph.totals.omittedOutOfCatalogTalmud))}
+                  {t.connectionsCrossShasNote(
+                    fmt(layout.grouped.bavli.length),
+                    fmt(layout.grouped.yerushalmi.length),
+                    fmt(graph.totals.omittedOutOfCatalogTalmud),
+                  )}
                 </p>
               )}
             </div>

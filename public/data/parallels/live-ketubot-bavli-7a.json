@@ -1,0 +1,98 @@
+[
+  {
+    "id": "p-ketubot-7a.1--tosefta-eduyot-1.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "7a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Ketubot 7a:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Eduyot",
+      "sectionId": "Tosefta Eduyot 1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Tosefta Eduyot 1:7",
+      "heRef": "תוספתא עדויות א׳:ז׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Eduyot.1.7",
+    "reverseId": null,
+    "snippetId": "Tosefta Eduyot 1:7"
+  },
+  {
+    "id": "p-ketubot-7a.1_16--jerusalem-talmud-ketubot-1.1.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "7a",
+      "startSegment": 1,
+      "endSegment": 16,
+      "canonicalRef": "Ketubot 7a:1-16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "1:1",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Ketubot 1:1:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.1.1.12",
+    "reverseId": "p-jerusalem-talmud-ketubot-1.1.12--ketubot-7a.1_16",
+    "snippetId": null
+  },
+  {
+    "id": "p-ketubot-7a.10--chullin-45b.10_11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "7a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Ketubot 7a:10"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Chullin",
+      "sectionId": "Chullin 45b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Chullin 45b:10-11",
+      "heRef": "חולין מ״ה ב:י׳-י״א"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.45b.10-11",
+    "reverseId": null,
+    "snippetId": "Chullin 45b:10-11",
+    "provenance": "mesorat-hashas"
+  }
+]

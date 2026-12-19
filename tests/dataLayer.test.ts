@@ -219,8 +219,9 @@ describe('refRange helpers', () => {
     // + 8 pre-baked static Tosefta Berakhot (Lieberman) snippet files for Berakhot TK (D-032),
     // + 407 live parallel files for the 5 remaining Seder Moed tractates (shekalim, beitzah, rosh-hashanah, moed-katan, chagigah; D-035, incl. 1 section added by TK),
     // + 327 live parallel files for the 10 remaining Seder Zeraim tractates (peah..bikkurim, Yerushalmi-only; D-036, incl. 7 sections added by TK),
-    // + 1 connections.json macro book-level connections graph (D-037).
-    expect(builtFiles().size).toBe(3616);
+    // + 1 connections.json macro book-level connections graph (D-037),
+    // + 722 live parallel files for Yevamot and Ketubot (Seder Nashim Batch 1 Pass 1; D-038).
+    expect(builtFiles().size).toBe(4338);
   });
 });
 
@@ -256,9 +257,9 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
       expect(tr.sources.mesoratHashas.active).toBe(hasTalmud(tr.id as TractateId, 'bavli'));
     }
 
-    expect(fromRepo!.totals.tractatesLive).toBe(23);
-    expect(fromRepo!.totals.bySource.mesoratHashas.tractates).toBe(12);
-    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(23);
+    expect(fromRepo!.totals.tractatesLive).toBe(25);
+    expect(fromRepo!.totals.bySource.mesoratHashas.tractates).toBe(14);
+    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(25);
     expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(1);
     expect(fromRepo!.totals.bySource.yefehEinayim.entries).toBeGreaterThan(100);
   });
@@ -279,8 +280,8 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       tosefta: fromRepo!.nodes.filter((n) => n.corpus === 'tosefta'),
       midrash: fromRepo!.nodes.filter((n) => n.corpus === 'midrash'),
     };
-    expect(byCorpus.bavli).toHaveLength(12);
-    expect(byCorpus.yerushalmi).toHaveLength(23);
+    expect(byCorpus.bavli).toHaveLength(14);
+    expect(byCorpus.yerushalmi).toHaveLength(25);
     expect(byCorpus.tosefta.length).toBeGreaterThan(20);
     expect(byCorpus.midrash.length).toBeGreaterThan(20);
 
@@ -300,17 +301,29 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(fromRepo!.totals.connections).toBe(fromRepo!.totals.withinMasechet + fromRepo!.totals.crossBook);
     expect(fromRepo!.totals.withinMasechet).toBeGreaterThan(5000);
     expect(fromRepo!.totals.crossBook).toBeGreaterThan(4000);
-    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(12);
+    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(14);
 
     const edgeById = new Map(fromRepo!.edges.map((e) => [e.id, e]));
-    // 1. Within-book self-loop (Bavli Shabbat <-> Bavli Shabbat, deduplicated from bidirectional entries)
+    // 1. Within-book self-loops (Bavli Shabbat <-> Bavli Shabbat, Bavli Yevamot <-> Bavli Yevamot)
     const shabbatSelf = edgeById.get('bavli:shabbat--bavli:shabbat');
     expect(shabbatSelf?.sameTractate).toBe(true);
     expect(shabbatSelf!.total).toBeGreaterThan(20);
-    // 2. Same-tractate Bavli <-> Yerushalmi
+    const yevamotSelf = edgeById.get('bavli:yevamot--bavli:yevamot');
+    expect(yevamotSelf?.sameTractate).toBe(true);
+    expect(yevamotSelf!.total).toBeGreaterThan(20);
+    // 2. Same-tractate Bavli <-> Yerushalmi (Moed & Nashim)
     const shabbatBvJt = edgeById.get('bavli:shabbat--yerushalmi:shabbat');
     expect(shabbatBvJt?.sameTractate).toBe(true);
     expect(shabbatBvJt!.total).toBeGreaterThan(50);
+    const yevamotBvJt = edgeById.get('bavli:yevamot--yerushalmi:yevamot');
+    expect(yevamotBvJt?.sameTractate).toBe(true);
+    expect(yevamotBvJt!.total).toBeGreaterThan(200);
+    expect(yevamotBvJt!.byProvenance.toseftaKifshutah).toBeGreaterThan(0);
+    const ketubotBvJt = edgeById.get('bavli:ketubot--yerushalmi:ketubot');
+    expect(ketubotBvJt?.sameTractate).toBe(true);
+    expect(ketubotBvJt!.byProvenance.toseftaKifshutah).toBeGreaterThan(0);
+    expect(edgeById.get('bavli:yevamot--tosefta:yevamot')!.byProvenance.toseftaKifshutah).toBeGreaterThan(50);
+    expect(edgeById.get('bavli:ketubot--tosefta:ketubot')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
     // 3. Same-tractate Yerushalmi <-> Tosefta (Zeraim; undirected edge id sorts alphabetically: tosefta < yerushalmi)
     const sheviitJtTos = edgeById.get('tosefta:sheviit--yerushalmi:sheviit');
     expect(sheviitJtTos?.sameTractate).toBe(true);
