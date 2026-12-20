@@ -107,7 +107,7 @@ yefeh-einayim/
 │   │   ├── preferences.ts               # localStorage display mode, hidden categories, interface language (D-018, D-022)
 │   │   ├── i18n.ts                      # English/Hebrew UI dictionary, useI18n(), tractate-aware location + citation labels (D-022, D-028)
 │   │   ├── tractates.ts                 # 48-tractate Shas catalog (11/11 Zeraim + 12/12 Moed + 7/7 Nashim + 8/8 Nezikin + 9/9 Kodashim + 1/1 Tohorot), curated set, single-Talmud (Yerushalmi-only & Bavli-only), bavliFirstAmud (Tamid 25b) & Lieberman TK boundary helpers, verified section shapes (D-024–D-043)
-│   │   ├── homePreview.ts               # Bundled Home preview data: verified Hebrew, diff runs, translations, amud counts, reader paths (zero network on `/`, D-044)
+│   │   ├── homePreview.ts               # Bundled Home preview data for Berakhot 30a: verbatim Hebrew excerpts, per-view diff runs, translations, sources, amud counts, real parallel ids & reader paths (zero network on `/`, D-044, D-045)
 │   │   ├── shasCatalog.ts               # Complete 6-Seder / 48-tractate Bavli & Yerushalmi catalog for /updates roadmap checklist (D-033)
 │   │   ├── categories.ts                # Badge shapes, colours, Hebrew glyphs incl. target-aware ב/י (names live in i18n.ts)
 │   │   ├── scrollAnchor.ts              # Keeps the visible line in place on Bilingual/Hebrew toggle
@@ -119,8 +119,8 @@ yefeh-einayim/
 │   │   ├── ProvenanceBadges.tsx         # Single "via …" credit & multi-source corroboration badges with clickable TK links (D-027, D-032, D-041)
 │   │   ├── SectionNotes.tsx             # Whole-section pills / "No mapped parallels" note
 │   │   ├── HomeScreen.tsx               # Home Screen at `/`: dark ink band (brand, nav, headline, one-row Talmud-filtered picker), reader preview, famous passages, Sefaria footer (D-031, D-033, D-037, D-044)
-│   │   ├── HomePreviewCard.tsx          # Working static preview of the reader on `/`: Kiddushin 29a:10 beside Yerushalmi 1:7 or Tosefta (Lieberman) 1:11, Bilingual / Hebrew / Diff (D-044)
-│   │   ├── UpdatesPage.tsx              # Public Progress Checklist & Roadmap at `/updates` driven by coverage.json & shasCatalog.ts (D-033)
+│   │   ├── HomePreviewCard.tsx          # Working static preview of the reader on `/`: Berakhot 30a:9 beside Yerushalmi 4:5, Tosefta 3:16 or Shir HaShirim Rabbah 4:4:8, or the Shared Mishnah 30a:17; every rail row live, source line per parallel, Bilingual / Hebrew / Diff (D-044, D-045)
+│   │   ├── UpdatesPage.tsx              # Updates & Roadmap at `/updates`: stat strip, What’s live / Coming next, collapsible Coverage by Seder; reads coverage.json & shasCatalog.ts (D-033, D-045)
 │   │   ├── ConnectionsPage.tsx          # Macro Book-Level Connections Explorer at `/connections` (pure SVG 4-corpus ring + inspector; D-037)
 │   │   ├── TopBar.tsx                   # Clickable brand home link, Talmud switcher, dynamic location picker, Prev/Next, icon filters, display toggle, ע / E switch, tractate picker (D-024, D-031)
 │   │   ├── ReaderPane.tsx               # Primary reading column with Mesoret HaShas margin rail
@@ -141,6 +141,7 @@ yefeh-einayim/
     ├── goldenSet.test.ts                # Validates the 15 golden entries through repository + service
     ├── dataLayer.test.ts                # StaticJsonRepository + ParallelService contract tests
     ├── hebrewDiff.test.ts               # Diff normalization, leading-waw/orthographic rules, Moed Katan 7b:6-7 vs Tosefta Negaim 8:7, Berakhot pairs, low-overlap guard (D-020, D-039)
+    ├── homePreview.test.ts              # Home preview vs built Berakhot 30a data: real ids, spans, sources, counts, verbatim Hebrew excerpts (D-045)
     ├── i18n.test.ts                     # Dictionary completeness, no English in Hebrew strings, numerals, Hebrew citations
     ├── ui.test.tsx                      # Reader behaviour in jsdom (RTL, rail, pills, pivot, drawer, prefs, footer)
     ├── uiBoundary.test.ts               # Components never fetch / reach Sefaria / bypass SafeHtml

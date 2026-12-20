@@ -37,7 +37,7 @@ function SefariaHeader({ t }: { t: Messages }) {
         rel="noopener noreferrer"
         className="inline-flex shrink-0 items-center rounded border border-zinc-200 bg-white p-0.5 transition-opacity hover:opacity-90"
       >
-        <img src="/assets/sefaria-badge.png" alt={t.sefariaBadgeAlt} width={462} height={240} className="h-5 w-auto rounded-[2px]" />
+        <img src="/assets/sefaria-badge.png" alt={t.sefariaBadgeAlt} width={462} height={240} className="h-9 w-auto rounded-[3px]" />
       </a>
     </div>
   );

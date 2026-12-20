@@ -1,6 +1,6 @@
 // Dedicated Home Screen at `/` (D-031, redesigned in D-044):
 // a dark ink band (brand, quiet nav, headline and a one-row passage picker) over a working preview of the
-// reader (HomePreviewCard: Kiddushin 29a beside its Yerushalmi or Tosefta parallel), famous-passage shortcuts,
+// reader (HomePreviewCard: Berakhot 30a:9 beside its Yerushalmi, Tosefta or Midrash parallel, or the amud's Shared Mishnah), famous-passage shortcuts,
 // and the Sefaria attribution footer. No Reader TopBar chrome and zero network requests on `/`.
 
 import { type MouseEvent, useState } from 'react';
@@ -285,7 +285,7 @@ export function HomeScreen({ onOpenSection, onOpenReaderPath, onOpenAbout, onOpe
             rel="noopener noreferrer"
             className="inline-flex shrink-0 items-center rounded border border-zinc-200 bg-white p-0.5 transition-opacity hover:opacity-90"
           >
-            <img src="/assets/sefaria-badge.png" alt={t.sefariaBadgeAlt} width={462} height={240} className="h-5 w-auto rounded-[2px]" />
+            <img src="/assets/sefaria-badge.png" alt={t.sefariaBadgeAlt} width={462} height={240} className="h-9 w-auto rounded-[3px]" />
           </a>
         </div>
       </footer>

@@ -342,73 +342,83 @@ describe('UpdatesPage at /updates (D-033)', () => {
     await waitFor(() => expect(loader).toHaveBeenCalledWith('coverage.json'));
     expect(loader.mock.calls.map((c) => c[0])).toEqual(['coverage.json']);
 
-    // All 4 major sections render with live data
-    const sourcesSec = screen.getByRole('region', { name: 'Parallel Corpora & Classical Sources' });
-    expect(sourcesSec.textContent).toContain('Mishnah Parallels');
-    expect(sourcesSec.textContent).toContain('Direct Talmud Parallels');
-    expect(sourcesSec.textContent).toContain('Bavli ↔ Yerushalmi and Bavli ↔ Bavli');
-    expect(sourcesSec.textContent).toContain('Tosefta Kifshutah');
-    expect(sourcesSec.textContent).toContain('Complete across all 33 published Lieberman tractates');
-    expect(sourcesSec.textContent).toContain('33/33');
-    expect(sourcesSec.textContent).toContain('across all 37 Bavli catalog tractates');
-    expect(sourcesSec.textContent).toContain('Yefeh Einayim');
-    expect(sourcesSec.textContent).toContain('Additional Classical Indices');
+    // Stat strip (D-045): 48 / 48 Shas, total parallels, TK 33 / 33, YE 1 / 48
+    const main = screen.getByRole('main');
+    await waitFor(() => expect(main.textContent).toContain('33 / 33'));
+    expect(main.textContent).toContain('48 / 48');
+    expect(main.textContent).toContain('Shas complete');
+    expect(main.textContent).toContain('1 / 48');
 
-    const matrixSec = screen.getByRole('region', { name: 'Live Tractate Coverage' });
-    expect(within(matrixSec).getByRole('link', { name: /Berakhot/ }).getAttribute('href')).toBe('/bavli/berakhot/2a');
-    expect(within(matrixSec).getByRole('link', { name: /Peah/ }).getAttribute('href')).toBe('/yerushalmi/peah/1:1');
-    expect(within(matrixSec).getByRole('link', { name: /Ma'aser Sheni/ }).getAttribute('href')).toBe('/yerushalmi/maaser-sheni/1:1');
-    expect(within(matrixSec).getByRole('link', { name: /Sukkah/ }).getAttribute('href')).toBe('/bavli/sukkah/2a');
-    const shekalimLink = within(matrixSec).getByRole('link', { name: /Shekalim/ });
+    // What's live: 4 categories + 3 classical indices
+    const liveSec = screen.getByRole('region', { name: 'What’s live' });
+    for (const label of ['Shared Mishnah', 'Talmud', 'Tosefta', 'Midrash', 'Mesoret HaShas', 'Tosefta Kifshutah', 'Yefeh Einayim']) {
+      expect(liveSec.textContent).toContain(label);
+    }
+    expect(liveSec.textContent).toContain('37 / 37');
+    expect(liveSec.textContent).toContain('33 / 33');
+    expect(liveSec.textContent).toContain('1 / 48');
+
+    // Coming next: exactly three roadmap bullets, no search, no completed checkboxes
+    const nextSec = screen.getByRole('region', { name: 'Coming next' });
+    expect(within(nextSec).getAllByRole('listitem')).toHaveLength(3);
+    expect(nextSec.textContent).toContain('Expanding Yefeh Einayim beyond Berakhot (1/48 → full Shas)');
+    expect(nextSec.textContent).toContain('Deeper Midrash Halakhah and Aggadah parallel mining');
+    expect(nextSec.textContent).toContain('Masoret HaTosefta, Mareh HaPanim, Gilyon HaShas');
+    expect(main.textContent).not.toContain('search');
+    expect(main.textContent).not.toContain('✓');
+
+    // The old stacks are gone
+    for (const old of ['Parallel Corpora & Classical Sources', 'Live Tractate Coverage', 'Full Shas Checklist', 'Reader Features']) {
+      expect(screen.queryByRole('region', { name: old })).toBeNull();
+    }
+
+    // Coverage by Seder: six accordions, collapsed by default
+    const covSec = screen.getByRole('region', { name: 'Coverage by Seder' });
+    const sederButtons = within(covSec)
+      .getAllByRole('button')
+      .filter((b) => b.hasAttribute('aria-controls'));
+    expect(sederButtons).toHaveLength(6);
+    expect(sederButtons.every((b) => b.getAttribute('aria-expanded') === 'false')).toBe(true);
+    expect(within(covSec).queryAllByRole('link')).toHaveLength(0);
+    for (const [name, count] of [
+      ['Seder Zeraim', '11 / 11'],
+      ['Seder Moed', '12 / 12'],
+      ['Seder Nashim', '7 / 7'],
+      ['Seder Nezikin', '8 / 8'],
+      ['Seder Kodashim', '9 / 9'],
+      ['Seder Tohorot', '1 / 1'],
+    ] as const) {
+      const btn = within(covSec).getByRole('button', { name: new RegExp(name) });
+      expect(btn.textContent).toContain(count);
+      expect(btn.textContent).toMatch(/[\d,]+ parallels/);
+    }
+
+    // Expanding one Seder shows its compact table with reader links and Talmud-only notes
+    fireEvent.click(within(covSec).getByRole('button', { name: /Seder Moed/ }));
+    expect(within(covSec).getByRole('button', { name: /Seder Moed/ }).getAttribute('aria-expanded')).toBe('true');
+    const shekalimLink = within(covSec).getByRole('link', { name: /Shekalim/ });
     expect(shekalimLink.getAttribute('href')).toBe('/yerushalmi/shekalim/1:1');
-    // Shekalim's Mesoret HaShas cell renders '—' while TK shows its active checkmark + count
     const shekalimCells = [...shekalimLink.closest('tr')!.querySelectorAll('td')];
-    expect(shekalimCells[2]!.textContent).toBe('—');
-    expect(shekalimCells[3]!.textContent).toContain('✓');
-    expect(within(matrixSec).getByRole('link', { name: /Rosh Hashanah/ }).getAttribute('href')).toBe('/bavli/rosh-hashanah/2a');
+    expect(shekalimCells[0]!.textContent).toContain('Yerushalmi only');
+    expect(shekalimCells[2]!.textContent).toBe('—'); // no Mesoret HaShas on a Yerushalmi-only tractate
+    expect(shekalimCells[3]!.textContent).toMatch(/\d/); // Tosefta Kifshutah count
+    expect(within(covSec).getByRole('link', { name: /Sukkah/ }).getAttribute('href')).toBe('/bavli/sukkah/2a');
+    expect(within(covSec).getByRole('link', { name: /Rosh Hashanah/ }).getAttribute('href')).toBe('/bavli/rosh-hashanah/2a');
+    expect(within(covSec).getAllByRole('link')).toHaveLength(12);
 
-    const shasSec = screen.getByRole('region', { name: 'Full Shas Checklist' });
-    expect(shasSec.textContent).toContain('Seder Zeraim');
-    expect(shasSec.textContent).toContain('11 / 11');
-    expect(shasSec.textContent).toContain('Seder Moed');
-    expect(shasSec.textContent).toContain('12 / 12');
-    expect(shasSec.textContent).toContain('Seder Nashim');
-    expect(shasSec.textContent).toContain('7 / 7');
-    expect(shasSec.textContent).toContain('Seder Nezikin');
-    expect(shasSec.textContent).toContain('8 / 8');
-    expect(shasSec.textContent).toContain('9 / 9');
-    expect(shasSec.textContent).toContain('1 / 1');
-    expect(shasSec.textContent).not.toContain('3 / 8');
-    expect(shasSec.textContent).toContain('Seder Tohorot');
-    // Live tractates are clickable links; upcoming tractates are plain text (not links)
-    expect(within(shasSec).getByRole('link', { name: /Berakhot/ }).getAttribute('href')).toBe('/bavli/berakhot/2a');
-    expect(within(shasSec).getByRole('link', { name: /Pesachim/ }).getAttribute('href')).toBe('/bavli/pesachim/2a');
-    expect(within(shasSec).getByRole('link', { name: /Shekalim/ }).getAttribute('href')).toBe('/yerushalmi/shekalim/1:1');
-    expect(within(shasSec).getByRole('link', { name: /Moed Katan/ }).getAttribute('href')).toBe('/bavli/moed-katan/2a');
-    expect(within(shasSec).getByRole('link', { name: /Yevamot/ }).getAttribute('href')).toBe('/bavli/yevamot/2a');
-    expect(within(shasSec).getByRole('link', { name: /Ketubot/ }).getAttribute('href')).toBe('/bavli/ketubot/2a');
-    expect(within(shasSec).getByRole('link', { name: /Nedarim/ }).getAttribute('href')).toBe('/bavli/nedarim/2a');
-    expect(within(shasSec).getByRole('link', { name: /Nazir/ }).getAttribute('href')).toBe('/bavli/nazir/2a');
-    expect(within(shasSec).getByRole('link', { name: /Sotah/ }).getAttribute('href')).toBe('/bavli/sotah/2a');
-    expect(within(shasSec).getByRole('link', { name: /Gittin/ }).getAttribute('href')).toBe('/bavli/gittin/2a');
-    expect(within(shasSec).getByRole('link', { name: /Kiddushin/ }).getAttribute('href')).toBe('/bavli/kiddushin/2a');
-    expect(within(shasSec).getByRole('link', { name: /Bava Kamma/ }).getAttribute('href')).toBe('/bavli/bava-kamma/2a');
-    expect(within(shasSec).getByRole('link', { name: /Bava Metzia/ }).getAttribute('href')).toBe('/bavli/bava-metzia/2a');
-    expect(within(shasSec).getByRole('link', { name: /Sanhedrin/ }).getAttribute('href')).toBe('/bavli/sanhedrin/2a');
-    expect(within(shasSec).getByRole('link', { name: /Avodah Zarah/ }).getAttribute('href')).toBe('/bavli/avodah-zarah/2a');
-    expect(within(shasSec).getByRole('link', { name: /Horayot/ }).getAttribute('href')).toBe('/bavli/horayot/2a');
-    expect(within(shasSec).getByRole('link', { name: /Bava Batra/ }).getAttribute('href')).toBe('/bavli/bava-batra/2a');
-    // 48 / 48 Shas (D-043): every tractate is a live link, including Bavli-only Kodashim, Tamid (25b) and Niddah
-    expect(within(shasSec).getByRole('link', { name: /Zevachim/ }).getAttribute('href')).toBe('/bavli/zevachim/2a');
-    expect(within(shasSec).getByRole('link', { name: /Tamid/ }).getAttribute('href')).toBe('/bavli/tamid/25b');
-    expect(within(shasSec).getByRole('link', { name: /Niddah/ }).getAttribute('href')).toBe('/bavli/niddah/2a');
-    expect(within(shasSec).getAllByRole('link')).toHaveLength(48);
-    expect(shasSec.textContent).toContain('Niddah');
-
-    const featuresSec = screen.getByRole('region', { name: 'Reader Features' });
-    expect(featuresSec.textContent).toContain('Word-level Hebrew diffing');
-    expect(featuresSec.textContent).toContain('clickable Tosefta Kifshutah citations');
-    expect(featuresSec.textContent).toContain('Full-text & quick-jump reference search');
+    // Expand all → all 48 tractates link into the reader (Bavli-only Kodashim, Tamid 25b, Niddah)
+    fireEvent.click(within(covSec).getByRole('button', { name: 'Expand all' }));
+    expect(within(covSec).getAllByRole('link')).toHaveLength(48);
+    expect(within(covSec).getByRole('link', { name: /Berakhot/ }).getAttribute('href')).toBe('/bavli/berakhot/2a');
+    expect(within(covSec).getByRole('link', { name: /Peah/ }).getAttribute('href')).toBe('/yerushalmi/peah/1:1');
+    expect(within(covSec).getByRole('link', { name: /Ma'aser Sheni/ }).getAttribute('href')).toBe('/yerushalmi/maaser-sheni/1:1');
+    expect(within(covSec).getByRole('link', { name: /Bava Batra/ }).getAttribute('href')).toBe('/bavli/bava-batra/2a');
+    expect(within(covSec).getByRole('link', { name: /Zevachim/ }).getAttribute('href')).toBe('/bavli/zevachim/2a');
+    expect(within(covSec).getByRole('link', { name: /Zevachim/ }).closest('td')!.textContent).toContain('Bavli only');
+    expect(within(covSec).getByRole('link', { name: /Tamid/ }).getAttribute('href')).toBe('/bavli/tamid/25b');
+    expect(within(covSec).getByRole('link', { name: /Niddah/ }).getAttribute('href')).toBe('/bavli/niddah/2a');
+    fireEvent.click(within(covSec).getByRole('button', { name: 'Collapse all' }));
+    expect(within(covSec).queryAllByRole('link')).toHaveLength(0);
 
     // Clicking ← Bein haTalmudim returns cleanly to `/`
     fireEvent.click(screen.getByRole('link', { name: /Bein haTalmudim/ }));
@@ -419,8 +429,9 @@ describe('UpdatesPage at /updates (D-033)', () => {
   it('jumps straight into the reader when clicking a live tractate on /updates, and normalizes /updates/', async () => {
     renderAt('/updates/');
     await waitFor(() => expect(path()).toBe('/updates'));
-    const shasSec = await screen.findByRole('region', { name: 'Full Shas Checklist' });
-    fireEvent.click(within(shasSec).getByRole('link', { name: /Berakhot/ }));
+    const covSec = await screen.findByRole('region', { name: 'Coverage by Seder' });
+    fireEvent.click(within(covSec).getByRole('button', { name: /Seder Zeraim/ }));
+    fireEvent.click(within(covSec).getByRole('link', { name: /Berakhot/ }));
     await waitFor(() => expect(path()).toBe('/bavli/berakhot/2a'));
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
   });
@@ -434,19 +445,22 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(h1).toBeTruthy();
     const main = screen.getByRole('main');
     expect(main.getAttribute('dir')).toBe('rtl');
-    expect(main.textContent).toContain('מאגרי מקבילות ומקורות קלאסיים');
-    expect(main.textContent).toContain('מקבילות תלמוד ישירות');
-    expect(main.textContent).toContain('מושלם בכל 33 מסכתות תוספתא כפשוטה שפרסם רבי שאול ליברמן');
-    expect(main.textContent).toContain('בכל 37 מסכתות הבבלי שבקטלוג');
+    expect(main.textContent).toContain('מה כבר זמין');
+    expect(main.textContent).toContain('משנה משותפת');
+    expect(main.textContent).toContain('מסורת הש״ס');
     expect(main.textContent).toContain('הש״ס הושלם');
+    expect(main.textContent).toContain('בקרוב');
+    expect(main.textContent).toContain('הרחבת יפה עיניים מעבר למסכת ברכות');
+    expect(main.textContent).toContain('כיסוי לפי סדר');
+    expect(main.textContent).toContain('סדר זרעים');
     expect(main.textContent).toContain('11 / 11');
     expect(main.textContent).toContain('12 / 12');
     expect(main.textContent).toContain('7 / 7');
     expect(main.textContent).toContain('8 / 8');
-    expect(main.textContent).toContain('רשימת מסכתות הש״ס המלאה');
-    expect(main.textContent).toContain('סדר זרעים');
-    expect(main.textContent).toContain('יכולות הקורא');
-    expect(main.textContent).toContain('קישורים ישירים לתוספתא כפשוטה');
+    fireEvent.click(screen.getByRole('button', { name: 'פתח הכול' }));
+    expect(within(main).getAllByRole('link')).toHaveLength(48);
+    expect(main.textContent).toContain('ירושלמי בלבד');
+    expect(main.textContent).toContain('בבלי בלבד');
     expect(main.textContent).not.toMatch(/[A-Za-z]/);
   });
 });
@@ -2326,12 +2340,86 @@ describe('HomeScreen tractate dropdown lists only tractates in the selected Talm
   });
 });
 
-// ---------------------------------------------------------------- D-044: Home Screen reader preview (Kiddushin 29a)
-describe('Home Screen reader preview (D-044)', () => {
+// ---------------------------------------------------------------- D-044 / D-045: Home Screen reader preview (Berakhot 30a)
+describe('Home Screen reader preview (D-045: Berakhot 30a)', () => {
   const preview = () => document.querySelector('[data-home-preview]') as HTMLElement;
-  const companionHeading = () => within(preview()).getByText(/^(Talmud · Yerushalmi Kiddushin 1:7|Tosefta · Tosefta Kiddushin \(Lieberman\) 1:11)$/);
+  const rail = () => within(preview()).getByRole('complementary', { name: 'On this amud' });
+  const heading = (text: string) => within(preview()).getByText(text);
+  const source = () => preview().querySelector('[data-preview-source]')!.textContent;
+  /** Button text without the badge's Hebrew glyph (the SVG letter is aria-hidden). */
+  const label = (b: HTMLElement) => b.getAttribute('aria-label') ?? (b.textContent ?? '').replace(/[\u0590-\u05FF]/g, '');
+  const marks = (sel: string) => [...preview().querySelectorAll(`${sel} .diff-word`)].map((n) => n.textContent);
 
-  it('shows Kiddushin 29a with its Yerushalmi parallel by default, with zero network requests on `/`', () => {
+  const VIEWS = [
+    {
+      view: 'yerushalmi',
+      rail: 'Talmud 6',
+      pill: 'Yerushalmi 4:5',
+      margin: 'Show the Talmud parallel',
+      heading: 'Talmud · Yerushalmi Berakhot 4:5:4–5',
+      source: 'Source: Yefeh Einayim',
+      line: 'line 9',
+      href: '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--y-4.5.4_5&cat=direct-talmud',
+      readerCitation: 'Yerushalmi Berakhot 4:5:4-5',
+      english: /turn their faces towards the Temple Mount/,
+    },
+    {
+      view: 'tosefta',
+      rail: 'Tosefta 5',
+      pill: 'Tosefta 3:16',
+      margin: 'Show the Tosefta parallel',
+      heading: 'Tosefta · Tosefta Berakhot 3:16',
+      source: 'Source: Sefaria links (Mesoret HaShas)',
+      line: 'line 9',
+      href: '/bavli/berakhot/30a?span=9&parallel=p-b-30a.8_9--tosefta-berakhot-3.16&cat=tosefta',
+      readerCitation: 'Tosefta Berakhot 3:16',
+      english: /Those standing in Jerusalem pray toward the Temple/,
+    },
+    {
+      view: 'midrash',
+      rail: 'Midrash 2',
+      pill: 'Shir HaShirim Rabbah',
+      margin: 'Show the Midrash parallel',
+      heading: 'Midrash · Shir HaShirim Rabbah 4:4:8',
+      source: 'Source: Sefaria links (Mesoret HaShas)',
+      line: 'line 9',
+      href: '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--shir-hashirim-rabbah-4.4.8&cat=midrash',
+      readerCitation: 'Shir HaShirim Rabbah 4:4:8',
+      english: /a mound \[tel\] toward which all mouths \[piyot\] pray/,
+    },
+    {
+      view: 'mishnah',
+      rail: 'Shared Mishnah 1',
+      pill: 'Yerushalmi 4:6',
+      margin: 'Show the Mishnah parallel',
+      heading: 'Shared Mishnah · Yerushalmi Berakhot 4:6:1',
+      source: 'Source: Sefaria links (Mishnah in Talmud) · Mishnah Berakhot 4:7',
+      line: 'line 17',
+      href: '/bavli/berakhot/30a?span=17&parallel=p-b-30a.17--y-4.6.1&cat=shared-mishnah',
+      readerCitation: 'Yerushalmi Berakhot 4:6:1',
+      english: /Musaph prayer is said only in an organized community/,
+    },
+  ] as const;
+
+  const expectView = (v: (typeof VIEWS)[number]) => {
+    expect(preview().getAttribute('data-view')).toBe(v.view);
+    expect(heading(v.heading)).toBeTruthy();
+    expect(source()).toBe(v.source);
+    expect(preview().textContent).toContain(`Berakhot 30a · ${v.line}`);
+    expect(within(preview()).getByText(v.english)).toBeTruthy();
+    // Exactly one rail row, one pill and one margin icon are pressed, and they all name this view
+    const pressed = within(preview())
+      .getAllByRole('button')
+      .filter((b) => b.getAttribute('aria-pressed') === 'true' && !['Bilingual', 'Diff'].includes(b.textContent ?? ''));
+    expect(pressed.map(label)).toEqual([v.margin, v.pill, v.rail.replace(/ (\d+)$/, '$1')]);
+    // Diff marks on both sides
+    expect(marks('[data-preview-primary]').length).toBeGreaterThan(0);
+    expect(marks('[data-preview-parallel]').length).toBeGreaterThan(0);
+    // Deep link into the reader with the real Berakhot 30a parallel id
+    expect(within(preview()).getByRole('link', { name: /Open Berakhot 30a with this parallel/ }).getAttribute('href')).toBe(v.href);
+  };
+
+  it('shows Berakhot 30a:9 beside Yerushalmi 4:5 by default, with zero network requests on `/`', () => {
     const loader = vi.fn(async () => {
       throw new Error('no requests on /');
     });
@@ -2342,75 +2430,105 @@ describe('Home Screen reader preview (D-044)', () => {
       </DataProvider>,
     );
     expect(loader).not.toHaveBeenCalled();
-    expect(preview().getAttribute('aria-label')).toBe('A preview of the reader: Kiddushin 29a beside its parallels');
-    expect(within(preview()).getByText('Bavli · Kiddushin 29a')).toBeTruthy();
-    expect(companionHeading().textContent).toBe('Talmud · Yerushalmi Kiddushin 1:7');
-    expect(within(preview()).getByRole('button', { name: 'Yerushalmi 1:7' }).getAttribute('aria-pressed')).toBe('true');
-    // Hebrew in SBL Hebrew blocks with explicit RTL; English translations on by default in the English UI
+    expect(preview().getAttribute('aria-label')).toBe('A preview of the reader: Berakhot 30a beside its parallels');
+    expect(within(preview()).getByText('Bavli · Berakhot 30a')).toBeTruthy();
+    expectView(VIEWS[0]);
+    // Hebrew in SBL Hebrew blocks with explicit RTL
     const he = preview().querySelectorAll('p[lang="he"]');
     expect(he.length).toBe(2);
     he.forEach((p) => {
       expect(p.getAttribute('dir')).toBe('rtl');
       expect(p.className).toContain('he-text');
     });
-    expect(within(preview()).getByText(/Rabbi Akiva says/)).toBeTruthy();
-    // Diff marks: trade/wife order + "in water" + "some say" (vs Yerushalmi) on the Bavli, three on the Yerushalmi
-    expect([...preview().querySelectorAll('.diff-word')].map((n) => n.textContent)).toEqual([
-      'וּלְהַשִּׂיאוֹ אִשָּׁה, וּלְלַמְּדוֹ אוּמָּנוּת',
-      'וְיֵשׁ אוֹמְרִים',
-      'בַּמַּיִם',
-      'וּלְלַמְּדוֹ אוֹמָנוּת לְהַשִּׂיאוֹ אִשָּׁה',
-      'רִבִּי עֲקִיבָה אוֹמֵר',
-      'עַל פְּנֵי הַמַּיִם',
+    // Heart vs. face, Temple vs. Temple Mount, the ark-cover step and "pray toward one place"
+    expect(marks('[data-preview-primary]')).toEqual([
+      'יְכַוֵּין אֶת לִבּוֹ',
+      'יְכַוֵּין אֶת לִבּוֹ',
+      'יְכַוֵּין אֶת לִבּוֹ',
+      'בֵּית הַמִּקְדָּשׁ',
+      'בְּבֵית הַמִּקְדָּשׁ',
+      'יְכַוֵּין אֶת לִבּוֹ',
+      'הָיָה עוֹמֵד בְּבֵית קׇדְשֵׁי הַקֳּדָשִׁים — יְכַוֵּין אֶת לִבּוֹ כְּנֶגֶד בֵּית הַכַּפּוֹרֶת',
+      'מְכַוְּונִין אֶת לִבָּם',
     ]);
-    // Rail counts are the amud's precomputed parallels
-    const rail = within(preview()).getByRole('complementary', { name: 'On this amud' });
-    expect(within(rail).getByRole('button', { name: 'Talmud 3' }).getAttribute('aria-pressed')).toBe('true');
-    expect(within(rail).getByRole('button', { name: 'Tosefta 2' }).getAttribute('aria-pressed')).toBe('false');
-    expect(rail.textContent).toContain('Shared Mishnah1');
-    expect(rail.textContent).toContain('Midrash2');
+    expect(marks('[data-preview-parallel]')).toEqual([
+      'הוֹפְכִין אֶת פְּנֵיהֶן',
+      'הוֹפְכִין אֶת פְּנֵיהֶן',
+      'הוֹפְכִין פְּנֵיהֶן',
+      'הַר הַבַּיִת',
+      'בְּהַר הַבַּיִת',
+      'הוֹפְכִין פְּנֵיהֶן',
+      'מִתְפַּלְלִין אֶל',
+    ]);
+    // Rail counts are the amud's 14 precomputed parallels, and every row is a live button
+    expect(within(rail()).getAllByRole('button').map(label)).toEqual(['Shared Mishnah1', 'Talmud6', 'Tosefta5', 'Midrash2']);
   });
 
-  it('switches the whole card to the Tosefta from the pill, the rail row, or the Bavli margin icon, and back', () => {
+  it('switches between all four views from the rail, the pills and the margin icons, with no dead buttons', () => {
     renderAt('/');
-    const check = (which: 'y' | 't') => {
-      expect(companionHeading().textContent).toBe(which === 'y' ? 'Talmud · Yerushalmi Kiddushin 1:7' : 'Tosefta · Tosefta Kiddushin (Lieberman) 1:11');
-      expect(within(preview()).getByRole('button', { name: 'Tosefta 1:11' }).getAttribute('aria-pressed')).toBe(which === 't' ? 'true' : 'false');
-      expect(within(preview()).getByRole('button', { name: 'Tosefta 2' }).getAttribute('aria-pressed')).toBe(which === 't' ? 'true' : 'false');
-      expect(within(preview()).getByRole('button', { name: 'Show the Tosefta parallel' }).getAttribute('aria-pressed')).toBe(which === 't' ? 'true' : 'false');
-    };
-    check('y');
-    fireEvent.click(within(preview()).getByRole('button', { name: 'Tosefta 1:11' }));
-    check('t');
-    // Against the Tosefta, "some say" is shared, so only the order and the place of swimming stay marked on the Bavli
-    expect([...preview().querySelectorAll('.diff-word')].map((n) => n.textContent)).toEqual([
-      'וּלְהַשִּׂיאוֹ אִשָּׁה, וּלְלַמְּדוֹ אוּמָּנוּת',
-      'בַּמַּיִם',
-      'וללמדו אומנות, ולהשיאו אשה',
-      'בנהר',
+    const [y, tos, mid, mish] = VIEWS;
+    // Rail rows
+    for (const v of [tos, mid, mish, y]) {
+      fireEvent.click(within(rail()).getByRole('button', { name: v.rail }));
+      expectView(v);
+    }
+    // Pills (the three parallels of line 9)
+    const pills = () => within(within(preview()).getByRole('group', { name: 'Parallel shown' })).getAllByRole('button');
+    expect(pills().map((b) => b.textContent)).toEqual(['Yerushalmi 4:5', 'Tosefta 3:16', 'Shir HaShirim Rabbah']);
+    for (const v of [mid, tos, y]) {
+      fireEvent.click(within(preview()).getByRole('button', { name: v.pill }));
+      expectView(v);
+    }
+    // Margin icons
+    for (const v of [tos, mid, y]) {
+      fireEvent.click(within(preview()).getByRole('button', { name: v.margin }));
+      expectView(v);
+    }
+    // Shared Mishnah swaps the primary line to 30a:17, with its own single pill and margin icon
+    fireEvent.click(within(rail()).getByRole('button', { name: mish.rail }));
+    expectView(mish);
+    expect(pills().map((b) => b.textContent)).toEqual(['Yerushalmi 4:6']);
+    expect(marks('[data-preview-primary]')).toEqual(['שָׁם', 'יָחִיד']);
+    expect(marks('[data-preview-parallel]')).toEqual(['בּוֹ', 'הַיָּחִיד']);
+    expect(within(preview()).queryByText(/Holy of Holies/)).toBeNull();
+    // ... and Talmud / Tosefta / Midrash bring back 30a:9
+    for (const v of [y, mish, tos, mish, mid]) {
+      fireEvent.click(within(rail()).getByRole('button', { name: v.rail }));
+      expectView(v);
+    }
+    // Against the Tosefta only the Jerusalem clause, the ark-cover step and the closing differ on the Bavli side
+    fireEvent.click(within(rail()).getByRole('button', { name: tos.rail }));
+    expect(marks('[data-preview-primary]')).toEqual([
+      'יְכַוֵּין אֶת לִבּוֹ',
+      'הָיָה עוֹמֵד בְּבֵית קׇדְשֵׁי הַקֳּדָשִׁים — יְכַוֵּין אֶת לִבּוֹ כְּנֶגֶד בֵּית הַכַּפּוֹרֶת',
+      'מְכַוְּונִין אֶת לִבָּם',
     ]);
-    fireEvent.click(within(preview()).getByRole('button', { name: 'Talmud 3' }));
-    check('y');
-    fireEvent.click(within(preview()).getByRole('button', { name: 'Show the Tosefta parallel' }));
-    check('t');
-    fireEvent.click(within(preview()).getByRole('button', { name: 'Yerushalmi 1:7' }));
-    check('y');
+    expect(marks('[data-preview-parallel]')).toEqual(['מתפללין', 'מתפללין']);
   });
 
-  it('toggles Diff and Bilingual, and opens the amud with the chosen parallel in the reader', async () => {
+  it('toggles Diff and Bilingual in every view', () => {
     renderAt('/');
-    const diff = within(preview()).getByRole('button', { name: 'Diff' });
-    fireEvent.click(diff);
-    expect(diff.getAttribute('aria-pressed')).toBe('false');
-    expect(preview().querySelectorAll('.diff-word')).toHaveLength(0);
+    fireEvent.click(within(preview()).getByRole('button', { name: 'Diff' }));
     fireEvent.click(within(preview()).getByRole('button', { name: 'עברית' }));
-    expect(within(preview()).queryByText(/Rabbi Akiva says/)).toBeNull();
+    for (const v of VIEWS) {
+      fireEvent.click(within(rail()).getByRole('button', { name: v.rail }));
+      expect(preview().querySelectorAll('.diff-word')).toHaveLength(0);
+      expect(within(preview()).queryByText(v.english)).toBeNull();
+      expect(source()).toBe(v.source);
+    }
+    fireEvent.click(within(preview()).getByRole('button', { name: 'Bilingual' }));
+    expect(within(preview()).getByText(VIEWS[3].english)).toBeTruthy();
+  });
 
-    fireEvent.click(within(preview()).getByRole('button', { name: 'Tosefta 1:11' }));
-    const open = within(preview()).getByRole('link', { name: /Open Kiddushin 29a with this parallel/ });
-    expect(open.getAttribute('href')).toBe('/bavli/kiddushin/29a?span=10&parallel=p-kiddushin-29a.10--tosefta-kiddushin-1.8&cat=tosefta');
-    fireEvent.click(open);
-    await waitFor(() => expect(path()).toBe('/bavli/kiddushin/29a?span=10&parallel=p-kiddushin-29a.10--tosefta-kiddushin-1.8&cat=tosefta'));
+  it.each(VIEWS.map((v) => [v.view, v] as const))('opens Berakhot 30a with the %s parallel selected in the reader', async (_name, v) => {
+    renderAt('/');
+    fireEvent.click(within(rail()).getByRole('button', { name: v.rail }));
+    fireEvent.click(within(preview()).getByRole('link', { name: /Open Berakhot 30a with this parallel/ }));
+    await waitFor(() => expect(path()).toBe(v.href));
+    await screen.findByRole('heading', { name: 'Berakhot 30a' });
+    // The reader's companion opens on exactly this parallel
+    const companion = await screen.findByRole('complementary');
+    expect(await within(companion).findByText(v.readerCitation)).toBeTruthy();
   });
 
   it('opens a famous passage from its card', async () => {
@@ -2422,13 +2540,23 @@ describe('Home Screen reader preview (D-044)', () => {
     expect(path()).toBe('/bavli/berakhot/2a');
   });
 
-  it('renders the preview in pure Hebrew (no English translations) in the Hebrew interface', async () => {
+  it('renders every view in pure Hebrew, with a Hebrew source line, in the Hebrew interface', async () => {
     renderAt('/');
     fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
     await screen.findByRole('heading', { level: 1, name: 'בין התלמודים' });
-    expect(preview().textContent).not.toMatch(/[A-Za-z]/);
-    expect(within(preview()).getByText('תלמוד · ירושלמי קידושין א׳:ז׳')).toBeTruthy();
-    fireEvent.click(within(preview()).getByRole('button', { name: 'תוספתא א׳:י״א' }));
-    expect(within(preview()).getByText('תוספתא · תוספתא קידושין (ליברמן) א׳:י״א')).toBeTruthy();
+    const heRail = () => within(preview()).getByRole('complementary', { name: 'בעמוד זה' });
+    const cases = [
+      ['משנה משותפת 1', 'משנה משותפת · ירושלמי ברכות ד׳:ו׳:א׳', 'מקור: קישורי ספריא (משנה בתלמוד) · משנה ברכות ד׳:ז׳'],
+      ['תלמוד 6', 'תלמוד · ירושלמי ברכות ד׳:ה׳:ד׳–ה׳', 'מקור: יפה עיניים'],
+      ['תוספתא 5', 'תוספתא · תוספתא ברכות ג׳:ט״ז', 'מקור: קישורי ספריא (מסורת הש״ס)'],
+      ['מדרש 2', 'מדרש · שיר השירים רבה ד׳:ד׳:ח׳', 'מקור: קישורי ספריא (מסורת הש״ס)'],
+    ] as const;
+    for (const [row, head, src] of cases) {
+      fireEvent.click(within(heRail()).getByRole('button', { name: row }));
+      expect(within(preview()).getByText(head)).toBeTruthy();
+      expect(source()).toBe(src);
+      expect(preview().textContent).not.toMatch(/[A-Za-z]/);
+    }
   });
 });
+
