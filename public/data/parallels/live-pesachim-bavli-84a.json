@@ -202,13 +202,12 @@
       "canonicalRef": "Pesachim 84a:11-12"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Chullin",
-      "sectionId": "Chullin 77a",
+      "sectionId": "77a",
       "startSegment": 4,
       "endSegment": 5,
-      "canonicalRef": "Chullin 77a:4-5",
-      "heRef": "חולין ע״ז א:ד׳-ה׳"
+      "canonicalRef": "Chullin 77a:4-5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -220,8 +219,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Chullin.77a.4-5",
-    "reverseId": null,
-    "snippetId": "Chullin 77a:4-5",
+    "reverseId": "p-chullin-77a.4_5--pesachim-84a.11_12",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -285,6 +284,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shevuot.3b.10-11",
     "reverseId": "p-shevuot-3b.10_11--pesachim-84a.12_13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-84a.13_14--chullin-82b.19",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "84a",
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Pesachim 84a:13-14"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "82b",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Chullin 82b:19"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.82b.19",
+    "reverseId": "p-chullin-82b.19--pesachim-84a.13_14",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

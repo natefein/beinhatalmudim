@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p-bekhorot-42b.8--tosefta-yevamot-11.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "42b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Bekhorot 42b:8"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yevamot",
+      "sectionId": "Tosefta Yevamot 11",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Tosefta Yevamot 11:1",
+      "heRef": "תוספתא יבמות י״א:א׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yevamot.11.1",
+    "reverseId": null,
+    "snippetId": "Tosefta Yevamot 11:1"
+  },
+  {
+    "id": "p-bekhorot-42b.16_17--yevamot-83b.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "42b",
+      "startSegment": 16,
+      "endSegment": 17,
+      "canonicalRef": "Bekhorot 42b:16-17"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "83b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Yevamot 83b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.83b.7",
+    "reverseId": "p-yevamot-83b.7--bekhorot-42b.16_17",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

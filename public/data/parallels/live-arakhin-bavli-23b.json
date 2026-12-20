@@ -1,0 +1,98 @@
+[
+  {
+    "id": "p-arakhin-23b.8--tosefta-arakhin-4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "23b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Arakhin 23b:8"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Arakhin",
+      "sectionId": "Tosefta Arakhin 4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Tosefta Arakhin 4:3",
+      "heRef": "תוספתא ערכין ד׳:ג׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Arakhin.4.3",
+    "reverseId": null,
+    "snippetId": "Tosefta Arakhin 4:3"
+  },
+  {
+    "id": "p-arakhin-23b.8_9--arakhin-21b.16_17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "23b",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Arakhin 23b:8-9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "21b",
+      "startSegment": 16,
+      "endSegment": 17,
+      "canonicalRef": "Arakhin 21b:16-17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.21b.16-17",
+    "reverseId": "p-arakhin-21b.16_17--arakhin-23b.8_9",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-arakhin-23b.10_11--ketubot-52b.2_3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "23b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Arakhin 23b:10-11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "52b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Ketubot 52b:2-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.52b.2-3",
+    "reverseId": "p-ketubot-52b.2_3--arakhin-23b.10_11",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

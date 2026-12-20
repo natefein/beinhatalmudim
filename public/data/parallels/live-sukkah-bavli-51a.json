@@ -42,13 +42,12 @@
       "canonicalRef": "Sukkah 51a:1-2"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Arakhin",
-      "sectionId": "Arakhin 10a",
+      "sectionId": "10a",
       "startSegment": 4,
       "endSegment": 4,
-      "canonicalRef": "Arakhin 10a:4",
-      "heRef": "ערכין י׳ א:ד׳"
+      "canonicalRef": "Arakhin 10a:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -60,8 +59,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Arakhin.10a.4",
-    "reverseId": null,
-    "snippetId": "Arakhin 10a:4",
+    "reverseId": "p-arakhin-10a.4--sukkah-51a.1_2",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -133,6 +132,38 @@
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.4.14.1"
       }
     ]
+  },
+  {
+    "id": "p-sukkah-51a.2_3--arakhin-11a.2_3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "51a",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Sukkah 51a:2-3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "11a",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Arakhin 11a:2-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.11a.2-3",
+    "reverseId": "p-arakhin-11a.2_3--sukkah-51a.2_3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-sukkah-51a.8--tosefta-sukkah-lieberman-4.14",

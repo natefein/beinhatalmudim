@@ -219,6 +219,38 @@
     "snippetId": "Tosefta Sukkah 1:4"
   },
   {
+    "id": "p-shabbat-22a.5--menachot-41b.6_7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "22a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 22a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "41b",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Menachot 41b:6-7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.41b.6-7",
+    "reverseId": "p-menachot-41b.6_7--shabbat-22a.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-shabbat-22a.5_7--menachot-41b.6_11",
     "sourceRef": {
       "corpus": "bavli",
@@ -229,13 +261,12 @@
       "canonicalRef": "Shabbat 22a:5-7"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Menachot",
-      "sectionId": "Menachot 41b",
+      "sectionId": "41b",
       "startSegment": 6,
       "endSegment": 11,
-      "canonicalRef": "Menachot 41b:6-11",
-      "heRef": "מנחות מ״א ב:י׳"
+      "canonicalRef": "Menachot 41b:6-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -248,8 +279,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Menachot.41b.6-11",
-    "reverseId": null,
-    "snippetId": "Menachot 41b:6-11",
+    "reverseId": "p-menachot-41b.6_11--shabbat-22a.5_7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-22a.6_7--menachot-41b.10_11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "22a",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 22a:6-7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "41b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Menachot 41b:10-11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.41b.10-11",
+    "reverseId": "p-menachot-41b.10_11--shabbat-22a.6_7",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

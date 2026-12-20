@@ -134,6 +134,38 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-gittin-74b.7_9--chullin-74a.11_12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "74b",
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Gittin 74b:7-9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "74a",
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Chullin 74a:11-12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.74a.11-12",
+    "reverseId": "p-chullin-74a.11_12--gittin-74b.7_9",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-gittin-74b.7_9--eruvin-78b.3_5",
     "sourceRef": {
       "corpus": "bavli",
@@ -334,9 +366,9 @@
       "canonicalRef": "Gittin 74b:17-19"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Arakhin",
-      "sectionId": "Arakhin 31b",
+      "sectionId": "31b",
       "startSegment": 18,
       "endSegment": 18,
       "canonicalRef": "Arakhin 31b:18"
@@ -351,8 +383,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Arakhin.31b.18",
-    "reverseId": null,
-    "snippetId": "Arakhin 31b:18",
+    "reverseId": "p-arakhin-31b.18--gittin-74b.17_19",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

@@ -6,7 +6,7 @@
 
 import { describe, expect, it } from 'vitest';
 
-import { TRACTATES, hasTalmud, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
+import { TRACTATES, hasTalmud, isCuratedTractate, tractateIdForBookTitle, getTractateSectionIds } from '../src/app/tractates';
 import { ParallelService } from '../src/core/parallelService';
 import { liveParallelsFile, parallelsFile } from '../src/core/paths';
 import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
@@ -31,23 +31,30 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
     }
   }
 
-  it('produces precomputed parallel files for every available Talmud across all 37 live catalog tractates (10 Zeraim + 12 Moed + 7 Nashim + 8 Nezikin)', () => {
-    expect(LIVE_TRACTATES).toHaveLength(37);
+  it('produces precomputed parallel files for every available Talmud across all 47 live catalog tractates (10 Zeraim + 12 Moed + 7 Nashim + 8 Nezikin + 9 Kodashim + Niddah)', () => {
+    expect(LIVE_TRACTATES).toHaveLength(47);
     for (const tractate of LIVE_TRACTATES) {
       const bavliFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-bavli-`));
       const jtFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-yerushalmi-`));
       if (hasTalmud(tractate, 'bavli')) {
-        expect(bavliFiles.length, `${tractate} bavli`).toBeGreaterThan(20);
+        // Tamid has only 17 amudim (25b–33b, D-043)
+        expect(bavliFiles.length, `${tractate} bavli`).toBeGreaterThan(Math.min(20, Math.floor(getTractateSectionIds('bavli', tractate).length * 0.8)));
       } else {
         expect(bavliFiles.length, `${tractate} bavli (Yerushalmi-only)`).toBe(0);
       }
-      expect(jtFiles.length, `${tractate} yerushalmi`).toBeGreaterThan(15);
+      if (hasTalmud(tractate, 'yerushalmi')) {
+        expect(jtFiles.length, `${tractate} yerushalmi`).toBeGreaterThan(15);
+      } else {
+        expect(jtFiles.length, `${tractate} yerushalmi (Bavli-only Kodashim)`).toBe(0);
+      }
 
       const tractateEntries = [...bavliFiles, ...jtFiles].flatMap((p) => liveParallelEntries.get(p)!);
       const cats = new Set(tractateEntries.map((e) => e.category));
-      const expectedCats = hasTalmud(tractate, 'bavli')
-        ? new Set(['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash'])
-        : new Set(['direct-talmud', 'tosefta', 'midrash']);
+      // Shared Mishnah pairs need both Talmuds (none on Yerushalmi-only Zeraim/Shekalim or Bavli-only Kodashim)
+      const expectedCats =
+        hasTalmud(tractate, 'bavli') && hasTalmud(tractate, 'yerushalmi')
+          ? new Set(['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash'])
+          : new Set(['direct-talmud', 'tosefta', 'midrash']);
       expect(cats, tractate).toEqual(expectedCats);
     }
   });
@@ -126,12 +133,15 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
     expect((await service.getReverse(reverse!))?.id).toBe(shared!.id);
   });
 
-  it('preserves all 136 bidirectional Berakhot <-> live catalog Mesoret HaShas pairs (73 D-029 + 8 D-035 + 5 D-038b1 + 11 D-038b2 + 7 D-038b3 + 10 D-040 + 22 D-042)', () => {
+  it('makes all 156 Berakhot <-> live catalog Mesoret HaShas pairs bidirectional (73 D-029 + 8 D-035 + 5 D-038b1 + 11 D-038b2 + 7 D-038b3 + 10 D-040 + 22 D-042 + 20 D-043)', () => {
     const berakhotCross = [...allEntriesById.values()]
       .filter(({ file, entry }) => !file.startsWith('parallels/live-') && entry.provenance === 'mesorat-hashas' && entry.targetRef.corpus === 'bavli-other')
       .map(({ entry }) => entry);
     const bidirectional = berakhotCross.filter((e) => e.reverseId !== null);
-    expect(bidirectional).toHaveLength(136);
+    expect(bidirectional).toHaveLength(156);
+    // D-043: with 48 / 48 Shas in the catalog, no one-way Berakhot Mesoret HaShas links remain
+    expect(berakhotCross.filter((e) => e.reverseId === null)).toEqual([]);
+    expect(bidirectional.filter((e) => /--(zevachim|menachot|chullin|bekhorot|arakhin|temurah|keritot|meilah|tamid|niddah)-/.test(e.id))).toHaveLength(20);
     // D-042: 22 Berakhot pairs into Sanhedrin–Horayot became pivotable (e.g. Berakhot 10b:9-10 <-> Sanhedrin 12b:8-9)
     const sanh = bidirectional.find((e) => e.id === 'p-b-10b.9_10--sanhedrin-12b.8_9');
     expect(sanh?.reverseId).toBe('p-sanhedrin-12b.8_9--b-10b.9_10');

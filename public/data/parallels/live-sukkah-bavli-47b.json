@@ -63,6 +63,38 @@
     "snippetId": null
   },
   {
+    "id": "p-sukkah-47b.6--menachot-61b.2_3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "47b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Sukkah 47b:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "61b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Menachot 61b:2-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.61b.2-3",
+    "reverseId": "p-menachot-61b.2_3--sukkah-47b.6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-sukkah-47b.7--jerusalem-talmud-bikkurim-2.3.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -104,9 +136,9 @@
       "canonicalRef": "Sukkah 47b:7-9"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Menachot",
-      "sectionId": "Menachot 61a",
+      "sectionId": "61a",
       "startSegment": 15,
       "endSegment": 15,
       "canonicalRef": "Menachot 61a:15"
@@ -121,8 +153,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Menachot.61a.15",
-    "reverseId": null,
-    "snippetId": "Menachot 61a:15",
+    "reverseId": "p-menachot-61a.15--sukkah-47b.7_9",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

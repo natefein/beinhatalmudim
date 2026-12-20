@@ -42,13 +42,12 @@
       "canonicalRef": "Kiddushin 34b:7"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bekhorot",
-      "sectionId": "Bekhorot 49a",
+      "sectionId": "49a",
       "startSegment": 7,
       "endSegment": 8,
-      "canonicalRef": "Bekhorot 49a:7-8",
-      "heRef": "בכורות מ״ט א:ז׳-ח׳"
+      "canonicalRef": "Bekhorot 49a:7-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -60,8 +59,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bekhorot.49a.7-8",
-    "reverseId": null,
-    "snippetId": "Bekhorot 49a:7-8",
+    "reverseId": "p-bekhorot-49a.7_8--kiddushin-34b.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-kiddushin-34b.10_11--zevachim-46a.10_11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "34b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Kiddushin 34b:10-11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "46a",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Zevachim 46a:10-11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.46a.10-11",
+    "reverseId": "p-zevachim-46a.10_11--kiddushin-34b.10_11",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

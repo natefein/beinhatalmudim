@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p-meilah-2a.1_2--tosefta-meilah-1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "2a",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Meilah 2a:1-2"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Meilah",
+      "sectionId": "Tosefta Meilah 1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Tosefta Meilah 1:1",
+      "heRef": "תוספתא מעילה א׳:א׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Meilah.1.1",
+    "reverseId": null,
+    "snippetId": "Tosefta Meilah 1:1"
+  },
+  {
+    "id": "p-meilah-2a.4_6--zevachim-92a.7_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "2a",
+      "startSegment": 4,
+      "endSegment": 6,
+      "canonicalRef": "Meilah 2a:4-6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "92a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Zevachim 92a:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.92a.7-8",
+    "reverseId": "p-zevachim-92a.7_8--meilah-2a.4_6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

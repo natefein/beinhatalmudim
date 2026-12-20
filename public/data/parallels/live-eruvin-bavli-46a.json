@@ -155,6 +155,37 @@
     "snippetId": null
   },
   {
+    "id": "p-eruvin-46a.1_20--jerusalem-talmud-niddah-1.4.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "46a",
+      "startSegment": 1,
+      "endSegment": 20,
+      "canonicalRef": "Eruvin 46a:1-20"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Niddah",
+      "sectionId": "1:4",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Niddah 1:4:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Niddah.1.4.6",
+    "reverseId": "p-jerusalem-talmud-niddah-1.4.6--eruvin-46a.1_20",
+    "snippetId": null
+  },
+  {
     "id": "p-eruvin-46a.2--jerusalem-talmud-beitzah-5.1.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -292,9 +323,9 @@
       "canonicalRef": "Eruvin 46a:12-14"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Niddah",
-      "sectionId": "Niddah 6a",
+      "sectionId": "6a",
       "startSegment": 12,
       "endSegment": 12,
       "canonicalRef": "Niddah 6a:12"
@@ -309,8 +340,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Niddah.6a.12",
-    "reverseId": null,
-    "snippetId": "Niddah 6a:12",
+    "reverseId": "p-niddah-6a.12--eruvin-46a.12_14",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -324,13 +355,12 @@
       "canonicalRef": "Eruvin 46a:12-14"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Niddah",
-      "sectionId": "Niddah 9b",
+      "sectionId": "9b",
       "startSegment": 10,
       "endSegment": 11,
-      "canonicalRef": "Niddah 9b:10-11",
-      "heRef": "נדה ט׳ ב:י׳-י״א"
+      "canonicalRef": "Niddah 9b:10-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -342,8 +372,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Niddah.9b.10-11",
-    "reverseId": null,
-    "snippetId": "Niddah 9b:10-11",
+    "reverseId": "p-niddah-9b.10_11--eruvin-46a.12_14",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

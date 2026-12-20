@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p-tamid-30a.5_6--yoma-25a.9_10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "30a",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Tamid 30a:5-6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "25a",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Yoma 25a:9-10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.25a.9-10",
+    "reverseId": "p-yoma-25a.9_10--tamid-30a.5_6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-tamid-30a.5_6--tosefta-yoma-1.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "30a",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Tamid 30a:5-6"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yoma",
+      "sectionId": "Tosefta Yoma 1",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Tosefta Yoma 1:11",
+      "heRef": "תוספתא יומא א׳:י״א"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma.1.11",
+    "reverseId": null,
+    "snippetId": "Tosefta Yoma 1:11"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "p-chullin-108a.2--tosefta-chullin-8.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "108a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Chullin 108a:2"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Chullin",
+      "sectionId": "Tosefta Chullin 8",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tosefta Chullin 8:2",
+      "heRef": "תוספתא חולין ח׳:ב׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Chullin.8.2",
+    "reverseId": null,
+    "snippetId": "Tosefta Chullin 8:2"
+  },
+  {
+    "id": "p-chullin-108a.6_8--chullin-100a.7_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "108a",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Chullin 108a:6-8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "100a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Chullin 100a:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.100a.7-8",
+    "reverseId": "p-chullin-100a.7_8--chullin-108a.6_8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-108a.8--chullin-100b.1_2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "108a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Chullin 108a:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "100b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Chullin 100b:1-2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.100b.1-2",
+    "reverseId": "p-chullin-100b.1_2--chullin-108a.8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

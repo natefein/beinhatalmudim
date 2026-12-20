@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p-chullin-104a.1--tosefta-nedarim-3.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "104a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Chullin 104a:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Nedarim",
+      "sectionId": "Tosefta Nedarim 3",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Tosefta Nedarim 3:5",
+      "heRef": "תוספתא נדרים ג׳:ה׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Nedarim.3.5",
+    "reverseId": null,
+    "snippetId": "Tosefta Nedarim 3:5"
+  },
+  {
+    "id": "p-chullin-104a.4_5--nedarim-54a.1_2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "104a",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Chullin 104a:4-5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "54a",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Nedarim 54a:1-2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.54a.1-2",
+    "reverseId": "p-nedarim-54a.1_2--chullin-104a.4_5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

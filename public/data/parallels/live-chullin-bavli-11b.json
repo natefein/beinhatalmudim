@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p-chullin-11b.4--tosefta-ketubot-1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "11b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Chullin 11b:4"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Ketubot",
+      "sectionId": "Tosefta Ketubot 1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Tosefta Ketubot 1:9",
+      "heRef": "תוספתא כתובות א׳:ט׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Ketubot.1.9",
+    "reverseId": null,
+    "snippetId": "Tosefta Ketubot 1:9"
+  },
+  {
+    "id": "p-chullin-11b.10_11--bava-kamma-84a.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "11b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Chullin 11b:10-11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "84a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bava Kamma 84a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Kamma.84a.3",
+    "reverseId": "p-bava-kamma-84a.3--chullin-11b.10_11",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

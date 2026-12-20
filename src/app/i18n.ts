@@ -69,7 +69,7 @@ export interface Messages {
   updatesSubtitle: string;
   updatesLoading: string;
   updatesStatTractates: string;
-  updatesStatOfShas: (total: number) => string;
+  updatesStatOfShas: (live: number, total: number) => string;
   updatesStatParallels: string;
   updatesStatCategories: string;
   updatesStatTk: string;
@@ -282,7 +282,7 @@ const en: Messages = {
     'Everything already live in Bein haTalmudim, and our checklist toward mapping every parallel across Bavli, Yerushalmi, Mishnah, Tosefta, and the Midrashim.',
   updatesLoading: 'Loading live coverage counts…',
   updatesStatTractates: 'Tractates live',
-  updatesStatOfShas: (total) => `of ${total} across Shas`,
+  updatesStatOfShas: (live, total) => (live >= total ? `of ${total} · Shas complete` : `of ${total} across Shas`),
   updatesStatParallels: 'Indexed parallels',
   updatesStatCategories: 'across 4 categories',
   updatesStatTk: 'Tosefta Kifshutah',
@@ -390,6 +390,16 @@ const en: Messages = {
     shevuot: 'Shevuot',
     'avodah-zarah': 'Avodah Zarah',
     horayot: 'Horayot',
+    zevachim: 'Zevachim',
+    menachot: 'Menachot',
+    chullin: 'Chullin',
+    bekhorot: 'Bekhorot',
+    arakhin: 'Arakhin',
+    temurah: 'Temurah',
+    keritot: 'Keritot',
+    meilah: "Me'ilah",
+    tamid: 'Tamid',
+    niddah: 'Niddah',
   },
   talmudUnavailable: (talmud, tractate) => `No ${talmud} Gemara for ${tractate}`,
   comingSoon: (name) => `${name} (Coming soon)`,
@@ -551,7 +561,7 @@ const he: Messages = {
     'כל מה שכבר פועל בבין התלמודים, ורשימת היעדים למיפוי כל המקבילות בין הבבלי, הירושלמי, המשנה, התוספתא והמדרשים.',
   updatesLoading: 'טוען נתוני כיסוי עדכניים…',
   updatesStatTractates: 'מסכתות זמינות',
-  updatesStatOfShas: (total) => `מתוך ${total} בש״ס`,
+  updatesStatOfShas: (live, total) => (live >= total ? `מתוך ${total} · הש״ס הושלם` : `מתוך ${total} בש״ס`),
   updatesStatParallels: 'מקבילות ממופות',
   updatesStatCategories: 'ב־4 קטגוריות',
   updatesStatTk: 'תוספתא כפשוטה',
@@ -658,6 +668,16 @@ const he: Messages = {
     shevuot: 'שבועות',
     'avodah-zarah': 'עבודה זרה',
     horayot: 'הוריות',
+    zevachim: 'זבחים',
+    menachot: 'מנחות',
+    chullin: 'חולין',
+    bekhorot: 'בכורות',
+    arakhin: 'ערכין',
+    temurah: 'תמורה',
+    keritot: 'כריתות',
+    meilah: 'מעילה',
+    tamid: 'תמיד',
+    niddah: 'נידה',
   },
   talmudUnavailable: (talmud, tractate) => `אין גמרא ${talmud} למסכת ${tractate}`,
   comingSoon: (name) => `${name} (בקרוב)`,

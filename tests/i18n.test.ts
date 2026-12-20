@@ -38,7 +38,10 @@ const SAMPLES: Record<string, unknown[][]> = {
   talmudUnavailable: [['X', 'X']],
   notInTractate: [['X']],
   goToSection: [['X']],
-  updatesStatOfShas: [[48]],
+  updatesStatOfShas: [
+    [38, 48],
+    [48, 48],
+  ],
   updatesOfLive: [[5, 8]],
   updatesEntriesCount: [['603']],
   updatesSectionShasNote: [[48]],
@@ -134,7 +137,7 @@ describe('Hebrew citations in the built data', () => {
 });
 
 describe('Tractate picker (D-024, D-028, D-035, D-036, D-038, D-040, D-042)', () => {
-  it('enables all 38 tractates (11/11 Zeraim + 12/12 Moed + 7/7 Nashim + 8/8 Nezikin) and names every tractate in both languages', () => {
+  it('enables all 48 Shas tractates (11/11 Zeraim + 12/12 Moed + 7/7 Nashim + 8/8 Nezikin + 9/9 Kodashim + Niddah) and names every tractate in both languages', () => {
     expect(ACTIVE_TRACTATE).toBe('berakhot');
     expect(TRACTATES.filter(isCuratedTractate)).toEqual(['berakhot']);
     expect(TRACTATES.filter(isAvailableTractate)).toEqual([...TRACTATES]);
@@ -177,6 +180,16 @@ describe('Tractate picker (D-024, D-028, D-035, D-036, D-038, D-040, D-042)', ()
       'shevuot',
       'avodah-zarah',
       'horayot',
+      'zevachim',
+      'menachot',
+      'chullin',
+      'bekhorot',
+      'arakhin',
+      'temurah',
+      'keritot',
+      'meilah',
+      'tamid',
+      'niddah',
     ]);
     expect(Object.keys(MESSAGES.en.tractateName)).toEqual([...TRACTATES]);
     expect(Object.keys(MESSAGES.he.tractateName)).toEqual([...TRACTATES]);
@@ -219,6 +232,16 @@ describe('Tractate picker (D-024, D-028, D-035, D-036, D-038, D-040, D-042)', ()
       'שבועות',
       'עבודה זרה',
       'הוריות',
+      'זבחים',
+      'מנחות',
+      'חולין',
+      'בכורות',
+      'ערכין',
+      'תמורה',
+      'כריתות',
+      'מעילה',
+      'תמיד',
+      'נידה',
     ]);
     // Single-Talmud helpers (D-035 Shekalim + D-036 10 Seder Zeraim Yerushalmi-only tractates)
     for (const jtOnly of ['peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot', 'maaser-sheni', 'challah', 'orlah', 'bikkurim', 'shekalim'] as const) {
@@ -234,8 +257,32 @@ describe('Tractate picker (D-024, D-028, D-035, D-036, D-038, D-040, D-042)', ()
     expect(getTractateSectionIds('bavli', 'bava-batra').at(-1)).toBe('176b');
     expect(TRACTATES.filter((id) => hasToseftaKifshutah(id))).toHaveLength(33);
     // D-042: post-Lieberman Seder Nezikin (probed Sefaria shapes); TK boundary stays at 33
-    expect(TRACTATES.filter((id) => !hasToseftaKifshutah(id))).toEqual(['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot']);
-    expect(TRACTATES.filter((id) => hasTalmud(id, 'bavli'))).toHaveLength(27);
+    expect(TRACTATES.filter((id) => !hasToseftaKifshutah(id))).toEqual([
+      'sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot',
+      'zevachim', 'menachot', 'chullin', 'bekhorot', 'arakhin', 'temurah', 'keritot', 'meilah', 'tamid', 'niddah',
+    ]);
+    // 48 / 48 Shas (D-043): 37 Bavli, 39 Yerushalmi
+    expect(TRACTATES).toHaveLength(48);
+    expect(TRACTATES.filter((id) => hasTalmud(id, 'bavli'))).toHaveLength(37);
+    expect(TRACTATES.filter((id) => hasTalmud(id, 'yerushalmi'))).toHaveLength(39);
+    // Bavli-only Seder Kodashim (D-043)
+    for (const bOnly of ['zevachim', 'menachot', 'chullin', 'bekhorot', 'arakhin', 'temurah', 'keritot', 'meilah', 'tamid'] as const) {
+      expect(hasTalmud(bOnly, 'yerushalmi'), bOnly).toBe(false);
+      expect(getTractateSectionIds('yerushalmi', bOnly), bOnly).toEqual([]);
+      expect(defaultSectionForTractate(bOnly, 'yerushalmi').talmud, bOnly).toBe('bavli');
+    }
+    // Tamid opens on 25b (17 amudim)
+    expect(getTractateSectionIds('bavli', 'tamid')).toHaveLength(17);
+    expect(getTractateSectionIds('bavli', 'tamid')[0]).toBe('25b');
+    expect(getTractateSectionIds('bavli', 'tamid').at(-1)).toBe('33b');
+    expect(defaultSectionForTractate('tamid')).toEqual({ talmud: 'bavli', sectionId: '25b' });
+    expect(getTractateSectionIds('bavli', 'zevachim').at(-1)).toBe('120b');
+    expect(getTractateSectionIds('bavli', 'chullin').at(-1)).toBe('142a');
+    expect(getTractateSectionIds('bavli', 'meilah').at(-1)).toBe('22a');
+    // Niddah has both Talmuds; Yerushalmi ends at 4:7 (25 halakhot)
+    expect(getTractateSectionIds('bavli', 'niddah').at(-1)).toBe('73a');
+    expect(getTractateSectionIds('yerushalmi', 'niddah')).toHaveLength(25);
+    expect(getTractateSectionIds('yerushalmi', 'niddah').at(-1)).toBe('4:7');
     expect(getTractateSectionIds('bavli', 'sanhedrin').at(-1)).toBe('113b');
     expect(getTractateSectionIds('bavli', 'makkot').at(-1)).toBe('24b');
     expect(getTractateSectionIds('bavli', 'shevuot').at(-1)).toBe('49b');

@@ -254,6 +254,38 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-shevuot-37b.13_14--menachot-28b.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "37b",
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Shevuot 37b:13-14"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "28b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Menachot 28b:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.28b.9",
+    "reverseId": "p-menachot-28b.9--shevuot-37b.13_14",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-shevuot-37b.13_14--shevuot-26a.7_8",
     "sourceRef": {
       "corpus": "bavli",
@@ -484,13 +516,12 @@
       "canonicalRef": "Shevuot 37b:15-16"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bekhorot",
-      "sectionId": "Bekhorot 51a",
+      "sectionId": "51a",
       "startSegment": 13,
       "endSegment": 13,
-      "canonicalRef": "Bekhorot 51a:13",
-      "heRef": "בכורות נ״א א:י״ג"
+      "canonicalRef": "Bekhorot 51a:13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -502,8 +533,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bekhorot.51a.13",
-    "reverseId": null,
-    "snippetId": "Bekhorot 51a:13",
+    "reverseId": "p-bekhorot-51a.13--shevuot-37b.15_16",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

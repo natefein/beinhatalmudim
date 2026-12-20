@@ -164,6 +164,38 @@
     "snippetId": null
   },
   {
+    "id": "p-megillah-26a.4--chullin-29b.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "26a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Megillah 26a:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "29b",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Chullin 29b:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.29b.16",
+    "reverseId": "p-chullin-29b.16--megillah-26a.4",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-megillah-26a.4--jerusalem-talmud-megillah-3.1.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -337,9 +369,9 @@
       "canonicalRef": "Megillah 26a:14"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Zevachim",
-      "sectionId": "Zevachim 53b",
+      "sectionId": "53b",
       "startSegment": 9,
       "endSegment": 9,
       "canonicalRef": "Zevachim 53b:9"
@@ -354,8 +386,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Zevachim.53b.9",
-    "reverseId": null,
-    "snippetId": "Zevachim 53b:9",
+    "reverseId": "p-zevachim-53b.9--megillah-26a.14",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

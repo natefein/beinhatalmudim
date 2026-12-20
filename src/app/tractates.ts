@@ -44,6 +44,16 @@ export const TRACTATES = [
   'shevuot',
   'avodah-zarah',
   'horayot',
+  'zevachim',
+  'menachot',
+  'chullin',
+  'bekhorot',
+  'arakhin',
+  'temurah',
+  'keritot',
+  'meilah',
+  'tamid',
+  'niddah',
 ] as const;
 export type TractateId = (typeof TRACTATES)[number];
 
@@ -57,7 +67,7 @@ export const CURATED_TRACTATES: ReadonlySet<TractateId> = new Set(['berakhot']);
 
 export const isCuratedTractate = (id: TractateId): boolean => CURATED_TRACTATES.has(id);
 
-/** All 38 catalog tractates are enabled in the picker (curated static + live Sefaria v3, D-028, D-042). */
+/** All 48 catalog tractates are enabled in the picker (curated static + live Sefaria v3, D-028, D-042, D-043). */
 export const isAvailableTractate = (_id: TractateId): boolean => true;
 
 export interface TractateMeta {
@@ -69,12 +79,14 @@ export interface TractateMeta {
   mishnahBook: string;
   /** Hebrew tractate name (e.g. "ברכות"). */
   heBook: string;
-  /** Last Bavli amud (starting at 2a), or null for Yerushalmi-only tractates (e.g. Shekalim, D-035). */
+  /** First Bavli amud when the tractate does not open on 2a (Tamid starts on 25b, D-043). Defaults to '2a'. */
+  bavliFirstAmud?: string;
+  /** Last Bavli amud, or null for Yerushalmi-only tractates (e.g. Shekalim, D-035). */
   bavliLastAmud: string | null;
-  /** Halakha count per chapter, verified against Sefaria /api/shape/Jerusalem_Talmud_<Book> ([] for Bavli-only tractates). */
+  /** Halakha count per chapter, verified against Sefaria /api/shape/Jerusalem_Talmud_<Book> ([] for Bavli-only Seder Kodashim, D-043). */
   yerushalmiHalakhotPerChapter: readonly number[];
   /** True for the 33 tractates covered by R' Saul Lieberman's published Tosefta Kifshutah (Zeraim, Moed, Nashim, Bavot; D-040).
-   *  False for the post-Lieberman Nezikin tractates (Sanhedrin–Horayot, D-042). */
+   *  False for the post-Lieberman tractates: Nezikin Sanhedrin–Horayot (D-042), Seder Kodashim and Niddah (D-043). */
   hasToseftaKifshutah: boolean;
 }
 
@@ -421,6 +433,106 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     yerushalmiHalakhotPerChapter: [8, 7, 5],
     hasToseftaKifshutah: false,
   },
+  zevachim: {
+    bavliBook: 'Zevachim',
+    yerushalmiBook: 'Jerusalem Talmud Zevachim',
+    mishnahBook: 'Mishnah Zevachim',
+    heBook: 'זבחים',
+    bavliLastAmud: '120b',
+    // Bavli-only (no Yerushalmi on Seder Kodashim; D-043): empty halakhot list disables the Yerushalmi corpus.
+    yerushalmiHalakhotPerChapter: [],
+    hasToseftaKifshutah: false,
+  },
+  menachot: {
+    bavliBook: 'Menachot',
+    yerushalmiBook: 'Jerusalem Talmud Menachot',
+    mishnahBook: 'Mishnah Menachot',
+    heBook: 'מנחות',
+    bavliLastAmud: '110a',
+    // Bavli-only (no Yerushalmi on Seder Kodashim; D-043): empty halakhot list disables the Yerushalmi corpus.
+    yerushalmiHalakhotPerChapter: [],
+    hasToseftaKifshutah: false,
+  },
+  chullin: {
+    bavliBook: 'Chullin',
+    yerushalmiBook: 'Jerusalem Talmud Chullin',
+    mishnahBook: 'Mishnah Chullin',
+    heBook: 'חולין',
+    bavliLastAmud: '142a',
+    // Bavli-only (no Yerushalmi on Seder Kodashim; D-043): empty halakhot list disables the Yerushalmi corpus.
+    yerushalmiHalakhotPerChapter: [],
+    hasToseftaKifshutah: false,
+  },
+  bekhorot: {
+    bavliBook: 'Bekhorot',
+    yerushalmiBook: 'Jerusalem Talmud Bekhorot',
+    mishnahBook: 'Mishnah Bekhorot',
+    heBook: 'בכורות',
+    bavliLastAmud: '61a',
+    // Bavli-only (no Yerushalmi on Seder Kodashim; D-043): empty halakhot list disables the Yerushalmi corpus.
+    yerushalmiHalakhotPerChapter: [],
+    hasToseftaKifshutah: false,
+  },
+  arakhin: {
+    bavliBook: 'Arakhin',
+    yerushalmiBook: 'Jerusalem Talmud Arakhin',
+    mishnahBook: 'Mishnah Arakhin',
+    heBook: 'ערכין',
+    bavliLastAmud: '34a',
+    // Bavli-only (no Yerushalmi on Seder Kodashim; D-043): empty halakhot list disables the Yerushalmi corpus.
+    yerushalmiHalakhotPerChapter: [],
+    hasToseftaKifshutah: false,
+  },
+  temurah: {
+    bavliBook: 'Temurah',
+    yerushalmiBook: 'Jerusalem Talmud Temurah',
+    mishnahBook: 'Mishnah Temurah',
+    heBook: 'תמורה',
+    bavliLastAmud: '34a',
+    // Bavli-only (no Yerushalmi on Seder Kodashim; D-043): empty halakhot list disables the Yerushalmi corpus.
+    yerushalmiHalakhotPerChapter: [],
+    hasToseftaKifshutah: false,
+  },
+  keritot: {
+    bavliBook: 'Keritot',
+    yerushalmiBook: 'Jerusalem Talmud Keritot',
+    mishnahBook: 'Mishnah Keritot',
+    heBook: 'כריתות',
+    bavliLastAmud: '28b',
+    // Bavli-only (no Yerushalmi on Seder Kodashim; D-043): empty halakhot list disables the Yerushalmi corpus.
+    yerushalmiHalakhotPerChapter: [],
+    hasToseftaKifshutah: false,
+  },
+  meilah: {
+    bavliBook: 'Meilah',
+    yerushalmiBook: 'Jerusalem Talmud Meilah',
+    mishnahBook: 'Mishnah Meilah',
+    heBook: 'מעילה',
+    bavliLastAmud: '22a',
+    // Bavli-only (no Yerushalmi on Seder Kodashim; D-043): empty halakhot list disables the Yerushalmi corpus.
+    yerushalmiHalakhotPerChapter: [],
+    hasToseftaKifshutah: false,
+  },
+  tamid: {
+    bavliBook: 'Tamid',
+    yerushalmiBook: 'Jerusalem Talmud Tamid',
+    mishnahBook: 'Mishnah Tamid',
+    heBook: 'תמיד',
+    bavliFirstAmud: '25b',
+    bavliLastAmud: '33b',
+    // Bavli-only (no Yerushalmi on Seder Kodashim; D-043): empty halakhot list disables the Yerushalmi corpus.
+    yerushalmiHalakhotPerChapter: [],
+    hasToseftaKifshutah: false,
+  },
+  niddah: {
+    bavliBook: 'Niddah',
+    yerushalmiBook: 'Jerusalem Talmud Niddah',
+    mishnahBook: 'Mishnah Niddah',
+    heBook: 'נידה',
+    bavliLastAmud: '73a',
+    yerushalmiHalakhotPerChapter: [6, 7, 5, 7],
+    hasToseftaKifshutah: false,
+  },
 };
 
 /** Whether R' Saul Lieberman published Tosefta Kifshutah on this tractate (33 tractates: Zeraim, Moed, Nashim, Bavot; D-040). */
@@ -467,13 +579,9 @@ export function getTractateSectionIds(talmud: Talmud, tractate: TractateId): str
       sectionIdCache.set(key, ids);
       return ids;
     }
-    const m = meta.bavliLastAmud.match(/^(\d+)([ab])$/);
-    const lastDaf = m ? Number(m[1]) : 2;
-    const lastSide = m?.[2] ?? 'a';
-    for (let d = 2; d <= lastDaf; d++) {
-      ids.push(`${d}a`);
-      if (!(d === lastDaf && lastSide === 'a')) ids.push(`${d}b`);
-    }
+    const first = amudOrdinal(meta.bavliFirstAmud ?? '2a');
+    const last = amudOrdinal(meta.bavliLastAmud);
+    for (let o = first; o <= last; o++) ids.push(amudFromOrdinal(o));
   } else {
     meta.yerushalmiHalakhotPerChapter.forEach((count, idx) => {
       const ch = idx + 1;
@@ -508,8 +616,21 @@ export function getTractateSectionSummaries(talmud: Talmud, tractate: TractateId
   });
 }
 
-export function firstSectionId(talmud: Talmud, _tractate: TractateId = ACTIVE_TRACTATE): string {
-  return talmud === 'bavli' ? '2a' : '1:1';
+/** First section of a tractate: its first Bavli amud ('2a', or e.g. '25b' for Tamid, D-043) or Yerushalmi '1:1'. */
+export function firstSectionId(talmud: Talmud, tractate: TractateId = ACTIVE_TRACTATE): string {
+  return talmud === 'bavli' ? (TRACTATE_META[tractate].bavliFirstAmud ?? '2a') : '1:1';
+}
+
+/** Absolute amud ordinal: '1a' = 0, '1b' = 1, '2a' = 2, … (matches Sefaria's Bavli shape array index). */
+export function amudOrdinal(amud: string): number {
+  const m = amud.match(/^(\d+)([ab])$/);
+  if (!m) return Number.NaN;
+  return (Number(m[1]) - 1) * 2 + (m[2] === 'b' ? 1 : 0);
+}
+
+/** Inverse of amudOrdinal: 2 -> '2a', 49 -> '25b'. */
+export function amudFromOrdinal(ordinal: number): string {
+  return `${Math.floor(ordinal / 2) + 1}${ordinal % 2 === 0 ? 'a' : 'b'}`;
 }
 
 const BOOK_TITLE_TO_TRACTATE = new Map<string, TractateId>(

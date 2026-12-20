@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p-menachot-80a.7--tosefta-meilah-1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "80a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Menachot 80a:7"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Meilah",
+      "sectionId": "Tosefta Meilah 1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tosefta Meilah 1:2",
+      "heRef": "תוספתא מעילה א׳:ב׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Meilah.1.2",
+    "reverseId": null,
+    "snippetId": "Tosefta Meilah 1:2"
+  },
+  {
+    "id": "p-menachot-80a.11_12--pesachim-97b.3_4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "80a",
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Menachot 80a:11-12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "97b",
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Pesachim 97b:3-4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.97b.3-4",
+    "reverseId": "p-pesachim-97b.3_4--menachot-80a.11_12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

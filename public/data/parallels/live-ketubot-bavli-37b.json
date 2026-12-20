@@ -31,6 +31,38 @@
     "snippetId": null
   },
   {
+    "id": "p-ketubot-37b.7_8--chullin-27b.4_5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "37b",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Ketubot 37b:7-8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "27b",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Chullin 27b:4-5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.27b.4-5",
+    "reverseId": "p-chullin-27b.4_5--ketubot-37b.7_8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-ketubot-37b.9_13--arakhin-6b.10_13",
     "sourceRef": {
       "corpus": "bavli",
@@ -41,13 +73,12 @@
       "canonicalRef": "Ketubot 37b:9-13"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Arakhin",
-      "sectionId": "Arakhin 6b",
+      "sectionId": "6b",
       "startSegment": 10,
       "endSegment": 13,
-      "canonicalRef": "Arakhin 6b:10-13",
-      "heRef": "ערכין ו׳ ב:י׳-י״ג"
+      "canonicalRef": "Arakhin 6b:10-13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -59,8 +90,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Arakhin.6b.10-13",
-    "reverseId": null,
-    "snippetId": "Arakhin 6b:10-13",
+    "reverseId": "p-arakhin-6b.10_13--ketubot-37b.9_13",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

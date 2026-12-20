@@ -349,7 +349,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(sourcesSec.textContent).toContain('Tosefta Kifshutah');
     expect(sourcesSec.textContent).toContain('Complete across all 33 published Lieberman tractates');
     expect(sourcesSec.textContent).toContain('33/33');
-    expect(sourcesSec.textContent).toContain('across all 27 Bavli catalog tractates');
+    expect(sourcesSec.textContent).toContain('across all 37 Bavli catalog tractates');
     expect(sourcesSec.textContent).toContain('Yefeh Einayim');
     expect(sourcesSec.textContent).toContain('Additional Classical Indices');
 
@@ -375,6 +375,8 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(shasSec.textContent).toContain('7 / 7');
     expect(shasSec.textContent).toContain('Seder Nezikin');
     expect(shasSec.textContent).toContain('8 / 8');
+    expect(shasSec.textContent).toContain('9 / 9');
+    expect(shasSec.textContent).toContain('1 / 1');
     expect(shasSec.textContent).not.toContain('3 / 8');
     expect(shasSec.textContent).toContain('Seder Tohorot');
     // Live tractates are clickable links; upcoming tractates are plain text (not links)
@@ -395,9 +397,11 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(within(shasSec).getByRole('link', { name: /Avodah Zarah/ }).getAttribute('href')).toBe('/bavli/avodah-zarah/2a');
     expect(within(shasSec).getByRole('link', { name: /Horayot/ }).getAttribute('href')).toBe('/bavli/horayot/2a');
     expect(within(shasSec).getByRole('link', { name: /Bava Batra/ }).getAttribute('href')).toBe('/bavli/bava-batra/2a');
-    // Upcoming tractates (e.g. Zevachim, Seder Kodashim) stay plain text, not links
-    expect(within(shasSec).queryByRole('link', { name: /Zevachim/ })).toBeNull();
-    expect(shasSec.textContent).toContain('Zevachim');
+    // 48 / 48 Shas (D-043): every tractate is a live link, including Bavli-only Kodashim, Tamid (25b) and Niddah
+    expect(within(shasSec).getByRole('link', { name: /Zevachim/ }).getAttribute('href')).toBe('/bavli/zevachim/2a');
+    expect(within(shasSec).getByRole('link', { name: /Tamid/ }).getAttribute('href')).toBe('/bavli/tamid/25b');
+    expect(within(shasSec).getByRole('link', { name: /Niddah/ }).getAttribute('href')).toBe('/bavli/niddah/2a');
+    expect(within(shasSec).getAllByRole('link')).toHaveLength(48);
     expect(shasSec.textContent).toContain('Niddah');
 
     const featuresSec = screen.getByRole('region', { name: 'Reader Features' });
@@ -432,7 +436,8 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(main.textContent).toContain('מאגרי מקבילות ומקורות קלאסיים');
     expect(main.textContent).toContain('מקבילות תלמוד ישירות');
     expect(main.textContent).toContain('מושלם בכל 33 מסכתות תוספתא כפשוטה שפרסם רבי שאול ליברמן');
-    expect(main.textContent).toContain('בכל 27 מסכתות הבבלי שבקטלוג');
+    expect(main.textContent).toContain('בכל 37 מסכתות הבבלי שבקטלוג');
+    expect(main.textContent).toContain('הש״ס הושלם');
     expect(main.textContent).toContain('11 / 11');
     expect(main.textContent).toContain('12 / 12');
     expect(main.textContent).toContain('7 / 7');
@@ -970,6 +975,16 @@ describe('Tractate and daf / halakha pickers', () => {
     'Shevuot',
     'Avodah Zarah',
     'Horayot',
+    'Zevachim',
+    'Menachot',
+    'Chullin',
+    'Bekhorot',
+    'Arakhin',
+    'Temurah',
+    'Keritot',
+    "Me'ilah",
+    'Tamid',
+    'Niddah',
   ];
   const ALL_HE = [
     'ברכות',
@@ -1010,12 +1025,22 @@ describe('Tractate and daf / halakha pickers', () => {
     'שבועות',
     'עבודה זרה',
     'הוריות',
+    'זבחים',
+    'מנחות',
+    'חולין',
+    'בכורות',
+    'ערכין',
+    'תמורה',
+    'כריתות',
+    'מעילה',
+    'תמיד',
+    'נידה',
   ];
   const bar = () => within(document.querySelector('header')!);
   const select = (name: string) => bar().getByRole('combobox', { name }) as HTMLSelectElement;
   const optionTexts = (s: HTMLSelectElement) => [...s.options].map((o) => o.textContent);
 
-  it('English: all 38 tractates are enabled with Berakhot active by default', async () => {
+  it('English: all 48 tractates are enabled with Berakhot active by default', async () => {
     renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     const t = select('Tractate');
@@ -1025,7 +1050,7 @@ describe('Tractate and daf / halakha pickers', () => {
     [...t.options].forEach((o) => expect(o.disabled).toBe(false));
   });
 
-  it('Hebrew: all 38 tractates are enabled in Hebrew with ברכות active', async () => {
+  it('Hebrew: all 48 tractates are enabled in Hebrew with ברכות active', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
     renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
@@ -1185,7 +1210,7 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     await waitFor(() => expect((document.querySelector('[data-companion-header]') as HTMLElement).textContent).toContain('Berakhot 11a:4-7'));
   });
 
-  it('shows a non-catalog Bavli tractate (Chullin) as a snippet with context, Sefaria link and working Diff, and no pivot (D-029, D-042)', async () => {
+  it('shows a Kodashim Bavli parallel (Chullin) as a snippet with context, Sefaria link and working Diff, now pivotable in-app (D-029, D-043)', async () => {
     renderAt('/bavli/berakhot/15a?span=21-22&parallel=p-b-15a.21_22--chullin-15b.11_12&cat=direct-talmud');
     const h = await header();
     await waitFor(() => expect(h.textContent).toContain('Chullin 15b:11-12'));
@@ -1196,7 +1221,8 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     expect(link.getAttribute('href')).toBe('https://www.sefaria.org/Chullin.15b.11-12');
     // target lines plus one muted context line on each side
     await waitFor(() => expect(companion().querySelectorAll('.opacity-55').length).toBe(2));
-    expect(within(companion()).queryByRole('button', { name: /Open as Primary/ })).toBeNull();
+    // With all 48 Shas tractates in the catalog, every Berakhot Mesoret HaShas link pivots in-app (D-043)
+    expect(await within(companion()).findByRole('button', { name: /Open as Primary/ })).toBeTruthy();
 
     const diff = within(h).getByRole('button', { name: 'Diff' });
     fireEvent.click(diff);
@@ -2152,5 +2178,93 @@ describe('Seder Nashim Batch 1: Yevamot & Ketubot routes (D-038)', () => {
       expect((within(header).getByRole('button', { name: 'Bavli' }) as HTMLButtonElement).disabled).toBe(false);
       expect((within(header).getByRole('button', { name: 'Yerushalmi' }) as HTMLButtonElement).disabled).toBe(false);
     }
+  });
+});
+
+// ---------------------------------------------------------------- D-043: Seder Kodashim (Bavli-only), Tamid 25b & Niddah
+describe('48 / 48 Shas: Bavli-only Kodashim, Tamid from 25b & Yerushalmi Niddah (D-043)', () => {
+  const mockLiveFetch = () =>
+    vi.fn(async (input: RequestInfo | URL) => {
+      const url = String(input);
+      const jt = url.match(/Jerusalem%20Talmud%20Niddah%20(\d+)%3A(\d+)/);
+      if (jt) {
+        return new Response(
+          JSON.stringify({
+            ref: `Jerusalem Talmud Niddah ${jt[1]}:${jt[2]}`,
+            versions: [
+              {
+                language: 'he',
+                versionTitle: 'The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015',
+                license: 'CC-BY',
+                text: ['הלכה: שורה ראשונה', 'שורה שנייה'],
+              },
+              {
+                language: 'en',
+                versionTitle: 'The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015',
+                license: 'CC-BY',
+                text: ['HALAKHAH: First line.', 'Second line.'],
+              },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      const bv = url.match(/\/(Zevachim|Tamid|Niddah)%20(\d+[ab])/);
+      if (bv) {
+        return new Response(
+          JSON.stringify({
+            ref: `${bv[1]} ${bv[2]}`,
+            versions: [
+              { language: 'he', versionTitle: 'William Davidson Edition - Vocalized Aramaic', license: 'CC-BY-NC', text: ['מתני׳ שורה ראשונה', 'גמ׳ שורה שנייה'] },
+              { language: 'en', versionTitle: 'William Davidson Edition - English', license: 'CC-BY-NC', text: ['MISHNA: First line.', 'GEMARA: Second line.'] },
+            ],
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      return new Response('Not found', { status: 404 });
+    });
+
+  const renderLive = (route: string) => {
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: mockLiveFetch() as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+    window.history.replaceState(null, '', route);
+    render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+  };
+
+  it('normalizes /yerushalmi/zevachim/1:1 -> /bavli/zevachim/2a and disables the Yerushalmi toggle for Bavli-only Kodashim', async () => {
+    renderLive('/yerushalmi/zevachim/1:1');
+    await screen.findByRole('heading', { name: 'Zevachim 2a' });
+    await waitFor(() => expect(path()).toBe('/bavli/zevachim/2a'));
+    const header = document.querySelector('header')!;
+    const bavliBtn = within(header).getByRole('button', { name: 'Bavli' }) as HTMLButtonElement;
+    const jtBtn = within(header).getByRole('button', { name: 'Yerushalmi' }) as HTMLButtonElement;
+    expect(jtBtn.disabled).toBe(true);
+    expect(bavliBtn.disabled).toBe(false);
+    expect(bavliBtn.getAttribute('aria-pressed')).toBe('true');
+  });
+
+  it('opens Tamid on 25b: /bavli/tamid/2a normalizes to 25b and the daf picker lists only 25b–33b', async () => {
+    renderLive('/bavli/tamid/2a');
+    await screen.findByRole('heading', { name: 'Tamid 25b' });
+    await waitFor(() => expect(path()).toBe('/bavli/tamid/25b'));
+    const daf = within(document.querySelector('header')!).getByRole('combobox', { name: 'Go to daf and amud' }) as HTMLSelectElement;
+    expect(daf.options).toHaveLength(17);
+    expect([daf.options[0]!.textContent, daf.options[16]!.textContent]).toEqual(['Daf 25b', 'Daf 33b']);
+  });
+
+  it('routes /yerushalmi/niddah/4:7 (the last Yerushalmi Niddah halakha) with both Talmud toggles enabled', async () => {
+    renderLive('/yerushalmi/niddah/4:7');
+    await screen.findByRole('heading', { name: 'Yerushalmi Niddah 4:7' });
+    expect(path()).toBe('/yerushalmi/niddah/4:7');
+    const header = document.querySelector('header')!;
+    expect((within(header).getByRole('button', { name: 'Bavli' }) as HTMLButtonElement).disabled).toBe(false);
+    expect((within(header).getByRole('button', { name: 'Yerushalmi' }) as HTMLButtonElement).disabled).toBe(false);
   });
 });

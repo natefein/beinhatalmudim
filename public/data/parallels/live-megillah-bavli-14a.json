@@ -62,6 +62,37 @@
     "snippetId": null
   },
   {
+    "id": "p-megillah-14a.1_22--jerusalem-talmud-niddah-2.7.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "14a",
+      "startSegment": 1,
+      "endSegment": 22,
+      "canonicalRef": "Megillah 14a:1-22"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Niddah",
+      "sectionId": "2:7",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Niddah 2:7:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Niddah.2.7.8",
+    "reverseId": "p-jerusalem-talmud-niddah-2.7.8--megillah-14a.1_22",
+    "snippetId": null
+  },
+  {
     "id": "p-megillah-14a.1_22--jerusalem-talmud-sanhedrin-2.3.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -134,13 +165,12 @@
       "canonicalRef": "Megillah 14a:6-8"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Arakhin",
-      "sectionId": "Arakhin 10b",
+      "sectionId": "10b",
       "startSegment": 6,
       "endSegment": 8,
-      "canonicalRef": "Arakhin 10b:6-8",
-      "heRef": "ערכין י׳ ב:ו׳-ח׳"
+      "canonicalRef": "Arakhin 10b:6-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -152,8 +182,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Arakhin.10b.6-8",
-    "reverseId": null,
-    "snippetId": "Arakhin 10b:6-8",
+    "reverseId": "p-arakhin-10b.6_8--megillah-14a.6_8",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

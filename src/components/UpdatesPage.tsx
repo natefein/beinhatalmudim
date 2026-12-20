@@ -292,7 +292,7 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenConnections, on
                 {t.updatesStatTractates}
               </dt>
               <dd className="mt-1 text-2xl font-bold tracking-tight text-ink tabular-nums">{fmt(liveTractateCount)}</dd>
-              <dd className="mt-0.5 text-xs text-muted">{t.updatesStatOfShas(TOTAL_SHAS_TRACTATES)}</dd>
+              <dd className="mt-0.5 text-xs text-muted">{t.updatesStatOfShas(liveTractateCount, TOTAL_SHAS_TRACTATES)}</dd>
             </div>
             <div className="px-4 py-3.5">
               <dt className={he ? 'text-xs font-medium text-muted' : 'text-[11px] font-medium uppercase tracking-[0.12em] text-muted'}>

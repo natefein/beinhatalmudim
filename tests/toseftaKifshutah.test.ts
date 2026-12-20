@@ -106,14 +106,17 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
     }
   });
 
-  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin tractates carry zero TK entries or attestations (D-042)', () => {
-    const postLieberman = ['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot'] as const;
+  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry zero TK entries or attestations (D-042, D-043)', () => {
+    const postLieberman = [
+      'sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot',
+      'zevachim', 'menachot', 'chullin', 'bekhorot', 'arakhin', 'temurah', 'keritot', 'meilah', 'tamid', 'niddah',
+    ] as const;
     expect(TRACTATES.filter((id) => !hasToseftaKifshutah(id))).toEqual([...postLieberman]);
     expect(ACTIVE_TK_TRACTATES).toHaveLength(33);
     for (const t of postLieberman) {
       expect(ACTIVE_TK_TRACTATES.some((a) => (a.id as string) === t), t).toBe(false);
       const liveFiles = [...files.keys()].filter((p) => p.startsWith(`parallels/live-${t}-`));
-      expect(liveFiles.length, t).toBeGreaterThan(40);
+      expect(liveFiles.length, t).toBeGreaterThan(t === 'tamid' ? 10 : 30);
       for (const p of liveFiles) {
         for (const e of JSON.parse(files.get(p)!) as ParallelEntry[]) {
           expect(e.provenance, e.id).not.toBe('tosefta-kifshutah');

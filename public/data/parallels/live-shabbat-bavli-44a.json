@@ -454,6 +454,38 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-shabbat-44a.5--temurah-13b.10_11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "44a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 44a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "13b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Temurah 13b:10-11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Temurah.13b.10-11",
+    "reverseId": "p-temurah-13b.10_11--shabbat-44a.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-shabbat-44a.6--tosefta-shabbat-lieberman-3.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -499,9 +531,9 @@
       "canonicalRef": "Shabbat 44a:9"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Chullin",
-      "sectionId": "Chullin 14b",
+      "sectionId": "14b",
       "startSegment": 16,
       "endSegment": 16,
       "canonicalRef": "Chullin 14b:16"
@@ -516,8 +548,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Chullin.14b.16",
-    "reverseId": null,
-    "snippetId": "Chullin 14b:16",
+    "reverseId": "p-chullin-14b.16--shabbat-44a.9",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

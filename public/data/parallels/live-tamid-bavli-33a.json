@@ -1,0 +1,64 @@
+[
+  {
+    "id": "p-tamid-33a.2--tamid-28b.1_2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "33a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tamid 33a:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "28b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Tamid 28b:1-2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tamid.28b.1-2",
+    "reverseId": "p-tamid-28b.1_2--tamid-33a.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-tamid-33a.8_9--sifra-emor-section-13-7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "33a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Tamid 33a:8-9"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Emor, Section 13 7",
+      "canonicalRef": "Sifra, Emor, Section 13 7",
+      "heRef": "ספרא, אמור, פרשה יג ז׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Emor,_Section_13.7",
+    "reverseId": null,
+    "snippetId": "Sifra, Emor, Section 13 7"
+  }
+]

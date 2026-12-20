@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p-meilah-8b.2--tosefta-tahorot-1.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "8b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Meilah 8b:2"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Tahorot",
+      "sectionId": "Tosefta Tahorot 1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Tosefta Tahorot 1:3",
+      "heRef": "תוספתא טהרות א׳:ג׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Tahorot.1.3",
+    "reverseId": null,
+    "snippetId": "Tosefta Tahorot 1:3"
+  },
+  {
+    "id": "p-meilah-8b.8_9--zevachim-52a.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "8b",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Meilah 8b:8-9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "52a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Zevachim 52a:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.52a.15",
+    "reverseId": "p-zevachim-52a.15--meilah-8b.8_9",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

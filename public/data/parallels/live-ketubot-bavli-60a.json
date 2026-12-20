@@ -124,6 +124,37 @@
     "snippetId": null
   },
   {
+    "id": "p-ketubot-60a.4--jerusalem-talmud-niddah-1.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "60a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Ketubot 60a:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Niddah",
+      "sectionId": "1:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Niddah 1:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Niddah.1.4.2",
+    "reverseId": "p-jerusalem-talmud-niddah-1.4.2--ketubot-60a.4",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-60a.4--tosefta-gittin-5.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -198,13 +229,12 @@
       "canonicalRef": "Ketubot 60a:5-6"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Keritot",
-      "sectionId": "Keritot 22a",
+      "sectionId": "22a",
       "startSegment": 2,
       "endSegment": 4,
-      "canonicalRef": "Keritot 22a:2-4",
-      "heRef": "כריתות כ״ב א:ב׳"
+      "canonicalRef": "Keritot 22a:2-4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -216,8 +246,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Keritot.22a.2-4",
-    "reverseId": null,
-    "snippetId": "Keritot 22a:2-4",
+    "reverseId": "p-keritot-22a.2_4--ketubot-60a.5_6",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

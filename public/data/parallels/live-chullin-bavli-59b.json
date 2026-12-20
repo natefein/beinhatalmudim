@@ -1,0 +1,67 @@
+[
+  {
+    "id": "p-chullin-59b.1_2--tosefta-chullin-3.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "59b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Chullin 59b:1-2"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Chullin",
+      "sectionId": "Tosefta Chullin 3",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Tosefta Chullin 3:7",
+      "heRef": "תוספתא חולין ג׳:ז׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Chullin.3.7",
+    "reverseId": null,
+    "snippetId": "Tosefta Chullin 3:7"
+  },
+  {
+    "id": "p-chullin-59b.10--b-10a.3_4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "59b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chullin 59b:10",
+      "heRef": "חולין נ״ט ב:י׳"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "10a",
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Berakhot 10a:3-4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.10a.3-4",
+    "reverseId": "p-b-10a.3_4--chullin-59b.10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

@@ -134,13 +134,12 @@
       "canonicalRef": "Gittin 25a:4"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bekhorot",
-      "sectionId": "Bekhorot 52b",
+      "sectionId": "52b",
       "startSegment": 11,
       "endSegment": 12,
-      "canonicalRef": "Bekhorot 52b:11-12",
-      "heRef": "בכורות נ״ב ב:י״א-י״ב"
+      "canonicalRef": "Bekhorot 52b:11-12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -152,8 +151,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bekhorot.52b.11-12",
-    "reverseId": null,
-    "snippetId": "Bekhorot 52b:11-12",
+    "reverseId": "p-bekhorot-52b.11_12--gittin-25a.4",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -186,6 +185,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Pesachim.89a.15-17",
     "reverseId": "p-pesachim-89a.15_17--gittin-25a.8_9",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-gittin-25a.15--meilah-22a.1_3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "25a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Gittin 25a:15"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "22a",
+      "startSegment": 1,
+      "endSegment": 3,
+      "canonicalRef": "Meilah 22a:1-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Meilah.22a.1-3",
+    "reverseId": "p-meilah-22a.1_3--gittin-25a.15",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

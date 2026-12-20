@@ -74,13 +74,12 @@
       "canonicalRef": "Nazir 18a:7"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Keritot",
-      "sectionId": "Keritot 9b",
+      "sectionId": "9b",
       "startSegment": 6,
       "endSegment": 7,
-      "canonicalRef": "Keritot 9b:6-7",
-      "heRef": "כריתות ט׳ ב:ו׳-ז׳"
+      "canonicalRef": "Keritot 9b:6-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -92,8 +91,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Keritot.9b.6-7",
-    "reverseId": null,
-    "snippetId": "Keritot 9b:6-7",
+    "reverseId": "p-keritot-9b.6_7--nazir-18a.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-nazir-18a.7_9--keritot-9b.2_7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "18a",
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Nazir 18a:7-9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "9b",
+      "startSegment": 2,
+      "endSegment": 7,
+      "canonicalRef": "Keritot 9b:2-7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.9b.2-7",
+    "reverseId": "p-keritot-9b.2_7--nazir-18a.7_9",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -142,13 +173,12 @@
       "canonicalRef": "Nazir 18a:8-9"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Keritot",
-      "sectionId": "Keritot 9b",
+      "sectionId": "9b",
       "startSegment": 2,
       "endSegment": 4,
-      "canonicalRef": "Keritot 9b:2-4",
-      "heRef": "כריתות ט׳ ב:ב׳-ד׳"
+      "canonicalRef": "Keritot 9b:2-4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -160,8 +190,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Keritot.9b.2-4",
-    "reverseId": null,
-    "snippetId": "Keritot 9b:2-4",
+    "reverseId": "p-keritot-9b.2_4--nazir-18a.8_9",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

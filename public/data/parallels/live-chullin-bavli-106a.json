@@ -1,0 +1,129 @@
+[
+  {
+    "id": "p-chullin-106a.1--tosefta-yadayim-1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "106a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Chullin 106a:1"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Yadayim",
+      "sectionId": "Tosefta Yadayim 1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tosefta Yadayim 1:2",
+      "heRef": "תוספתא ידים א׳:ב׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Yadayim.1.2",
+    "reverseId": null,
+    "snippetId": "Tosefta Yadayim 1:2"
+  },
+  {
+    "id": "p-chullin-106a.1_17--jerusalem-talmud-chagigah-2.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "106a",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Chullin 106a:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "2:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Chagigah 2:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.2.5.2",
+    "reverseId": "p-jerusalem-talmud-chagigah-2.5.2--chullin-106a.1_17",
+    "snippetId": null
+  },
+  {
+    "id": "p-chullin-106a.1_17--jerusalem-talmud-demai-2.3.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "106a",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Chullin 106a:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Demai",
+      "sectionId": "2:3",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Demai 2:3:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Demai.2.3.6",
+    "reverseId": "p-jerusalem-talmud-demai-2.3.6--chullin-106a.1_17",
+    "snippetId": null
+  },
+  {
+    "id": "p-chullin-106a.15_16--b-45b.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "106a",
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Chullin 106a:15-16",
+      "heRef": "חולין ק״ו א:ט״ו-ט״ז"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "45b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Berakhot 45b:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.45b.15",
+    "reverseId": "p-b-45b.15--chullin-106a.15_16",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

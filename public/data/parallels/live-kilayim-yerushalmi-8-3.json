@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-jerusalem-talmud-kilayim-8.3.1--chullin-79b.1_18",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kilayim",
+      "sectionId": "8:3",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Kilayim 8:3:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "79b",
+      "startSegment": 1,
+      "endSegment": 18,
+      "canonicalRef": "Chullin 79b:1-18"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.79b.1-18",
+    "reverseId": "p-chullin-79b.1_18--jerusalem-talmud-kilayim-8.3.1",
+    "snippetId": null
+  },
+  {
     "id": "p-jerusalem-talmud-kilayim-8.3.2--tosefta-kilayim-lieberman-5.4",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -100,5 +131,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Kilayim_(Lieberman).5.5",
     "reverseId": null,
     "snippetId": "Tosefta Kilayim (Lieberman) 5:5"
+  },
+  {
+    "id": "p-jerusalem-talmud-kilayim-8.3.7--niddah-31a.1_25",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kilayim",
+      "sectionId": "8:3",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Kilayim 8:3:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Niddah",
+      "sectionId": "31a",
+      "startSegment": 1,
+      "endSegment": 25,
+      "canonicalRef": "Niddah 31a:1-25"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Niddah.31a.1-25",
+    "reverseId": "p-niddah-31a.1_25--jerusalem-talmud-kilayim-8.3.7",
+    "snippetId": null
   }
 ]

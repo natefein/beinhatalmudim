@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p-chullin-40a.2--tosefta-chullin-2.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "40a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Chullin 40a:2"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Chullin",
+      "sectionId": "Tosefta Chullin 2",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Tosefta Chullin 2:6",
+      "heRef": "תוספתא חולין ב׳:ו׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Chullin.2.6",
+    "reverseId": null,
+    "snippetId": "Tosefta Chullin 2:6"
+  },
+  {
+    "id": "p-chullin-40a.2_3--avodah-zarah-42b.12_13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "40a",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Chullin 40a:2-3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Avodah Zarah",
+      "sectionId": "42b",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Avodah Zarah 42b:12-13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.42b.12-13",
+    "reverseId": "p-avodah-zarah-42b.12_13--chullin-40a.2_3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

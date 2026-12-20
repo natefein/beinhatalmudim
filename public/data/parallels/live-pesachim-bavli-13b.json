@@ -200,6 +200,38 @@
     "snippetId": "Tosefta Pesachim 5:7"
   },
   {
+    "id": "p-pesachim-13b.10_12--menachot-47a.1_2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "13b",
+      "startSegment": 10,
+      "endSegment": 12,
+      "canonicalRef": "Pesachim 13b:10-12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "47a",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Menachot 47a:1-2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.47a.1-2",
+    "reverseId": "p-menachot-47a.1_2--pesachim-13b.10_12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-pesachim-13b.10_12--menachot-72b.14_16",
     "sourceRef": {
       "corpus": "bavli",
@@ -210,13 +242,12 @@
       "canonicalRef": "Pesachim 13b:10-12"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Menachot",
-      "sectionId": "Menachot 72b",
+      "sectionId": "72b",
       "startSegment": 14,
       "endSegment": 16,
-      "canonicalRef": "Menachot 72b:14-16",
-      "heRef": "מנחות ע״ב ב:י״ד-ט״ז"
+      "canonicalRef": "Menachot 72b:14-16"
     },
     "category": "direct-talmud",
     "sources": [
@@ -228,8 +259,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Menachot.72b.14-16",
-    "reverseId": null,
-    "snippetId": "Menachot 72b:14-16",
+    "reverseId": "p-menachot-72b.14_16--pesachim-13b.10_12",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -275,9 +306,9 @@
       "canonicalRef": "Pesachim 13b:13-14"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Menachot",
-      "sectionId": "Menachot 79a",
+      "sectionId": "79a",
       "startSegment": 20,
       "endSegment": 20,
       "canonicalRef": "Menachot 79a:20"
@@ -292,8 +323,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Menachot.79a.20",
-    "reverseId": null,
-    "snippetId": "Menachot 79a:20",
+    "reverseId": "p-menachot-79a.20--pesachim-13b.13_14",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

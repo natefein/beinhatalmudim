@@ -8,7 +8,7 @@
 import { useCallback, useEffect, useState } from 'react';
 
 import { CATEGORY_ORDER, type ParallelCategory, type Talmud } from '../core/types';
-import { ACTIVE_TRACTATE, type TractateId, defaultSectionForTractate, hasTalmud, isTractateId } from './tractates';
+import { ACTIVE_TRACTATE, type TractateId, amudOrdinal, defaultSectionForTractate, firstSectionId, hasTalmud, isTractateId } from './tractates';
 
 export type LineRange = [number, number];
 
@@ -107,6 +107,14 @@ export function parseLocation(pathname: string, search: string): ReaderLocation 
   const sectionId = decodeURIComponent(rawSection);
   const valid = talmud === 'bavli' ? /^\d+[ab]$/.test(sectionId) : /^\d+:\d+$/.test(sectionId);
   if (!valid) return null;
+
+  // Tractates whose Bavli opens after 2a (Tamid 25b, D-043): earlier amudim normalize to the first amud.
+  if (talmud === 'bavli') {
+    const first = firstSectionId('bavli', tractate);
+    if (amudOrdinal(sectionId) < amudOrdinal(first)) {
+      return { talmud, tractate, sectionId: first, span: null, parallel: null, cat: null, highlight: null, compare: null };
+    }
+  }
 
   const q = new URLSearchParams(search);
   const cat = q.get('cat');

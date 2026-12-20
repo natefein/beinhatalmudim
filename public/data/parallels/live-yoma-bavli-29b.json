@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-yoma-29b.1_2--menachot-100a.12_14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "29b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Yoma 29b:1-2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "100a",
+      "startSegment": 12,
+      "endSegment": 14,
+      "canonicalRef": "Menachot 100a:12-14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.100a.12-14",
+    "reverseId": "p-menachot-100a.12_14--yoma-29b.1_2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-yoma-29b.1_5--menachot-100a.12_18",
     "sourceRef": {
       "corpus": "bavli",
@@ -10,9 +42,9 @@
       "canonicalRef": "Yoma 29b:1-5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Menachot",
-      "sectionId": "Menachot 100a",
+      "sectionId": "100a",
       "startSegment": 12,
       "endSegment": 18,
       "canonicalRef": "Menachot 100a:12-18"
@@ -27,8 +59,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Menachot.100a.12-18",
-    "reverseId": null,
-    "snippetId": "Menachot 100a:12-18",
+    "reverseId": "p-menachot-100a.12_18--yoma-29b.1_5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -74,13 +106,12 @@
       "canonicalRef": "Yoma 29b:3-4"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Menachot",
-      "sectionId": "Menachot 90a",
+      "sectionId": "90a",
       "startSegment": 14,
       "endSegment": 15,
-      "canonicalRef": "Menachot 90a:14-15",
-      "heRef": "מנחות צ׳ א:י״ד-ט״ו"
+      "canonicalRef": "Menachot 90a:14-15"
     },
     "category": "direct-talmud",
     "sources": [
@@ -92,8 +123,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Menachot.90a.14-15",
-    "reverseId": null,
-    "snippetId": "Menachot 90a:14-15",
+    "reverseId": "p-menachot-90a.14_15--yoma-29b.3_4",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-29b.4_5--menachot-100a.17_18",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "29b",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Yoma 29b:4-5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "100a",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Menachot 100a:17-18"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.100a.17-18",
+    "reverseId": "p-menachot-100a.17_18--yoma-29b.4_5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

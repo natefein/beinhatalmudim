@@ -225,8 +225,10 @@ describe('refRange helpers', () => {
     // + 459 live parallel files for Gittin and Kiddushin (Seder Nashim Batch 3; D-038),
     // + 1,017 live parallel files for Bava Kamma, Bava Metzia, and Bava Batra (Seder Nezikin Batch 1, incl. +4 sections added by TK; D-040),
     // + 789 live parallel files for Sanhedrin, Makkot, Shevuot, Avodah Zarah, and Horayot (Seder Nezikin Batch 2; D-042)
-    //   + 6 newly populated cross-Seder sections on existing tractates (D-042).
-    expect(builtFiles().size).toBe(7223);
+    //   + 6 newly populated cross-Seder sections on existing tractates (D-042),
+    // + 1,207 live parallel files for Seder Kodashim (9 Bavli-only tractates) and Niddah, incl. newly populated
+    //   cross-Seder sections on existing tractates (D-043).
+    expect(builtFiles().size).toBe(8430);
   });
 });
 
@@ -262,10 +264,11 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
       expect(tr.sources.mesoratHashas.active).toBe(hasTalmud(tr.id as TractateId, 'bavli'));
     }
 
-    expect(fromRepo!.totals.tractatesLive).toBe(38);
-    expect(fromRepo!.totals.bySource.mesoratHashas.tractates).toBe(27);
-    expect(fromRepo!.totals.bySource.mesoratHashas.applicable).toBe(27);
-    // Lieberman boundary preserved: post-Lieberman Nezikin tractates (Sanhedrin–Horayot) stay outside TK scope (D-042)
+    // 48 / 48 Shas (D-043): every Bavli tractate carries Mesoret HaShas
+    expect(fromRepo!.totals.tractatesLive).toBe(48);
+    expect(fromRepo!.totals.bySource.mesoratHashas.tractates).toBe(37);
+    expect(fromRepo!.totals.bySource.mesoratHashas.applicable).toBe(37);
+    // Lieberman boundary preserved: post-Lieberman Nezikin, Kodashim & Niddah stay outside TK scope (D-042, D-043)
     expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(33);
     expect(fromRepo!.totals.bySource.toseftaKifshutah.applicable).toBe(33);
     expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(1);
@@ -288,8 +291,8 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       tosefta: fromRepo!.nodes.filter((n) => n.corpus === 'tosefta'),
       midrash: fromRepo!.nodes.filter((n) => n.corpus === 'midrash'),
     };
-    expect(byCorpus.bavli).toHaveLength(27);
-    expect(byCorpus.yerushalmi).toHaveLength(38);
+    expect(byCorpus.bavli).toHaveLength(37);
+    expect(byCorpus.yerushalmi).toHaveLength(39);
     expect(byCorpus.tosefta.length).toBeGreaterThan(20);
     expect(byCorpus.midrash.length).toBeGreaterThan(20);
 
@@ -309,9 +312,11 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(fromRepo!.totals.connections).toBe(fromRepo!.totals.withinMasechet + fromRepo!.totals.crossBook);
     expect(fromRepo!.totals.withinMasechet).toBeGreaterThan(5000);
     expect(fromRepo!.totals.crossBook).toBeGreaterThan(4000);
-    // 25 Bavli self-loops: Makkot and Horayot have no within-tractate Mesoret HaShas links (D-042)
-    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(25);
-    expect(edgeIdsWithoutSelfLoop(fromRepo!)).toEqual(['bavli:horayot', 'bavli:makkot']);
+    // 34 Bavli self-loops: Makkot, Horayot and Me'ilah have no within-tractate Mesoret HaShas links (D-042, D-043)
+    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(34);
+    expect(edgeIdsWithoutSelfLoop(fromRepo!)).toEqual(['bavli:horayot', 'bavli:makkot', 'bavli:meilah']);
+    // With all 48 Shas tractates in the catalog, no Talmud reference falls outside it (D-043)
+    expect(fromRepo!.totals.omittedOutOfCatalogTalmud).toBe(0);
 
     const edgeById = new Map(fromRepo!.edges.map((e) => [e.id, e]));
     // 1. Within-book self-loops (Bavli Shabbat <-> Bavli Shabbat, Bavli Yevamot <-> Bavli Yevamot)
@@ -366,6 +371,17 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:berakhot--bavli:sanhedrin')!.byProvenance.mesoratHashas).toBeGreaterThanOrEqual(10);
     for (const e of fromRepo!.edges) {
       if (/(sanhedrin|makkot|shevuot|avodah-zarah|horayot)/.test(e.id)) expect(e.byProvenance.toseftaKifshutah, e.id).toBe(0);
+    }
+    // D-043: Seder Kodashim (Bavli-only) and Niddah (post-Lieberman: zero TK)
+    for (const t of ['zevachim', 'menachot', 'chullin', 'bekhorot', 'arakhin', 'temurah', 'keritot', 'meilah', 'tamid']) {
+      expect(fromRepo!.nodes.some((n) => n.id === `yerushalmi:${t}`), t).toBe(false);
+      expect(fromRepo!.nodes.find((n) => n.id === `bavli:${t}`)?.readerPath, t).toBe(`/bavli/${t}/${t === 'tamid' ? '25b' : '2a'}`);
+    }
+    expect(edgeById.get('bavli:zevachim--bavli:zevachim')!.total).toBeGreaterThan(30);
+    expect(edgeById.get('bavli:menachot--bavli:zevachim')!.byProvenance.mesoratHashas).toBeGreaterThan(50);
+    expect(edgeById.get('bavli:niddah--yerushalmi:niddah')!.total).toBeGreaterThan(100);
+    for (const e of fromRepo!.edges) {
+      if (/(zevachim|menachot|chullin|bekhorot|arakhin|temurah|keritot|meilah|tamid|niddah)/.test(e.id)) expect(e.byProvenance.toseftaKifshutah, e.id).toBe(0);
     }
     // 3. Same-tractate Yerushalmi <-> Tosefta (Zeraim; undirected edge id sorts alphabetically: tosefta < yerushalmi)
     const sheviitJtTos = edgeById.get('tosefta:sheviit--yerushalmi:sheviit');

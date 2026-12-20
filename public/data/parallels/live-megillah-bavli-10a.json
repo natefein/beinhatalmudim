@@ -104,13 +104,12 @@
       "canonicalRef": "Megillah 10a:2-3"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Zevachim",
-      "sectionId": "Zevachim 119a",
+      "sectionId": "119a",
       "startSegment": 11,
       "endSegment": 11,
-      "canonicalRef": "Zevachim 119a:11",
-      "heRef": "זבחים קי״ט א:י״א"
+      "canonicalRef": "Zevachim 119a:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -122,8 +121,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Zevachim.119a.11",
-    "reverseId": null,
-    "snippetId": "Zevachim 119a:11",
+    "reverseId": "p-zevachim-119a.11--megillah-10a.2_3",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -168,13 +167,12 @@
       "canonicalRef": "Megillah 10a:3"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Zevachim",
-      "sectionId": "Zevachim 119a",
+      "sectionId": "119a",
       "startSegment": 3,
       "endSegment": 4,
-      "canonicalRef": "Zevachim 119a:3-4",
-      "heRef": "זבחים קי״ט א:ג׳-ד׳"
+      "canonicalRef": "Zevachim 119a:3-4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -186,8 +184,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Zevachim.119a.3-4",
-    "reverseId": null,
-    "snippetId": "Zevachim 119a:3-4",
+    "reverseId": "p-zevachim-119a.3_4--megillah-10a.3",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -255,6 +253,38 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-megillah-10a.6_8--zevachim-107b.20_23",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "10a",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Megillah 10a:6-8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "107b",
+      "startSegment": 20,
+      "endSegment": 23,
+      "canonicalRef": "Zevachim 107b:20-23"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.107b.20-23",
+    "reverseId": "p-zevachim-107b.20_23--megillah-10a.6_8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-megillah-10a.7--tosefta-eduyot-3.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -317,6 +347,39 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Menachot.11.6",
     "reverseId": null,
     "snippetId": "Tosefta Menachot 11:6"
+  },
+  {
+    "id": "p-megillah-10a.7_10--arakhin-32b.5_6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "10a",
+      "startSegment": 7,
+      "endSegment": 10,
+      "canonicalRef": "Megillah 10a:7-10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "32b",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Arakhin 32b:5-6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas",
+      "reference"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.32b.5-6",
+    "reverseId": "p-arakhin-32b.5_6--megillah-10a.7_10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-megillah-10a.9--sifra-behar-section-4-1",

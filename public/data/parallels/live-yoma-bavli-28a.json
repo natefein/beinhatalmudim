@@ -1,5 +1,38 @@
 [
   {
+    "id": "p-yoma-28a.7_10--menachot-100a.8_11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "28a",
+      "startSegment": 7,
+      "endSegment": 10,
+      "canonicalRef": "Yoma 28a:7-10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "100a",
+      "startSegment": 8,
+      "endSegment": 11,
+      "canonicalRef": "Menachot 100a:8-11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas",
+      "quotation"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.100a.8-11",
+    "reverseId": "p-menachot-100a.8_11--yoma-28a.7_10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-yoma-28a.10--menachot-100a.8_11",
     "sourceRef": {
       "corpus": "bavli",
@@ -10,13 +43,12 @@
       "canonicalRef": "Yoma 28a:10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Menachot",
-      "sectionId": "Menachot 100a",
+      "sectionId": "100a",
       "startSegment": 8,
       "endSegment": 11,
-      "canonicalRef": "Menachot 100a:8-11",
-      "heRef": "מנחות ק׳ א:ח׳"
+      "canonicalRef": "Menachot 100a:8-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -28,8 +60,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Menachot.100a.8-11",
-    "reverseId": null,
-    "snippetId": "Menachot 100a:8-11",
+    "reverseId": "p-menachot-100a.8_11--yoma-28a.10",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -107,13 +139,12 @@
       "canonicalRef": "Yoma 28a:11"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Zevachim",
-      "sectionId": "Zevachim 20b",
+      "sectionId": "20b",
       "startSegment": 11,
       "endSegment": 11,
-      "canonicalRef": "Zevachim 20b:11",
-      "heRef": "זבחים כ׳ ב:י״א"
+      "canonicalRef": "Zevachim 20b:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -125,8 +156,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Zevachim.20b.11",
-    "reverseId": null,
-    "snippetId": "Zevachim 20b:11",
+    "reverseId": "p-zevachim-20b.11--yoma-28a.11",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

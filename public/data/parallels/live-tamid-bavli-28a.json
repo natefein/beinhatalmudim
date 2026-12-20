@@ -1,0 +1,98 @@
+[
+  {
+    "id": "p-tamid-28a.1--sifrei-devarim-145.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "28a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Tamid 28a:1"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Devarim",
+      "sectionId": "Sifrei Devarim 145",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Sifrei Devarim 145:2",
+      "heRef": "ספרי דברים קמ״ה:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Devarim.145.2",
+    "reverseId": null,
+    "snippetId": "Sifrei Devarim 145:2"
+  },
+  {
+    "id": "p-tamid-28a.7_9--yoma-22a.1_3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "28a",
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Tamid 28a:7-9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "22a",
+      "startSegment": 1,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 22a:1-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.22a.1-3",
+    "reverseId": "p-yoma-22a.1_3--tamid-28a.7_9",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-tamid-28a.14--zevachim-21b.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "28a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Tamid 28a:14"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "21b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Zevachim 21b:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.21b.9",
+    "reverseId": "p-zevachim-21b.9--tamid-28a.14",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

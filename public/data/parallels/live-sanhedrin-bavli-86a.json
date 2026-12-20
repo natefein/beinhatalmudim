@@ -156,6 +156,38 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-sanhedrin-86a.13--arakhin-2b.8_9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "86a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Sanhedrin 86a:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "2b",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Arakhin 2b:8-9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.2b.8-9",
+    "reverseId": "p-arakhin-2b.8_9--sanhedrin-86a.13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-sanhedrin-86a.16--sifrei-bamidbar-120.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -198,13 +230,12 @@
       "canonicalRef": "Sanhedrin 86a:17"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Menachot",
-      "sectionId": "Menachot 101a",
+      "sectionId": "101a",
       "startSegment": 2,
       "endSegment": 3,
-      "canonicalRef": "Menachot 101a:2-3",
-      "heRef": "מנחות ק״א א:ב׳-ג׳"
+      "canonicalRef": "Menachot 101a:2-3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -216,8 +247,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Menachot.101a.2-3",
-    "reverseId": null,
-    "snippetId": "Menachot 101a:2-3",
+    "reverseId": "p-menachot-101a.2_3--sanhedrin-86a.17",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -231,13 +262,12 @@
       "canonicalRef": "Sanhedrin 86a:17"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Temurah",
-      "sectionId": "Temurah 32b",
+      "sectionId": "32b",
       "startSegment": 17,
       "endSegment": 18,
-      "canonicalRef": "Temurah 32b:17-18",
-      "heRef": "תמורה ל״ב ב:י״ז-י״ח"
+      "canonicalRef": "Temurah 32b:17-18"
     },
     "category": "direct-talmud",
     "sources": [
@@ -249,8 +279,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Temurah.32b.17-18",
-    "reverseId": null,
-    "snippetId": "Temurah 32b:17-18",
+    "reverseId": "p-temurah-32b.17_18--sanhedrin-86a.17",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]
