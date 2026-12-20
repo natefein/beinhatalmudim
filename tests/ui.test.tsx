@@ -539,16 +539,30 @@ describe('Reader', () => {
     await waitFor(() => expect(path()).toBe('/bavli/berakhot/2b'));
   });
 
-  it('shows a quiet whole-section pill instead of a full-page bracket (34b)', async () => {
+  it('puts a whole-section parallel in the right margin rail beside line 1, never above the text (34b, D-046)', async () => {
     renderAt('/bavli/34b');
-    const pill = await screen.findByRole('button', { name: /Whole-section parallel/ });
-    expect(pill.textContent).toContain('Direct Talmud');
-    // No margin bracket covers every line of the amud.
+    const badge = await waitFor(() => {
+      const b = primary().querySelector<HTMLButtonElement>('button[data-whole="true"]');
+      expect(b).toBeTruthy();
+      return b!;
+    });
+    // In the margin rail, labelled for the whole amud, with no full-page bracket
+    expect(badge.closest('[data-testid="margin-rail"]')).toBeTruthy();
+    expect(badge.getAttribute('aria-label')).toMatch(/for the whole amud$/);
+    expect(primary().querySelector(`[data-bracket="${badge.dataset.span}"]`)).toBeNull();
+    // Nothing clickable in the section header above the text
+    expect(primary().querySelector('header')!.querySelectorAll('button[data-category], button[data-whole]')).toHaveLength(0);
+    expect(screen.queryByText(/Whole-section parallel/)).toBeNull();
+    // Every other bracket is shorter than the amud
     const rows = primary().querySelectorAll('[data-kind]').length;
-    primary().querySelectorAll<HTMLButtonElement>('button[data-span]').forEach((b) => {
+    primary().querySelectorAll<HTMLButtonElement>('button[data-span]:not([data-whole])').forEach((b) => {
       const m = b.dataset.span!.match(/:(\d+)(?:-(\d+))?$/);
       if (m) expect(Number(m[2] ?? m[1]) - Number(m[1]) + 1).toBeLessThan(rows);
     });
+    // Opening it names the whole amud in the companion
+    fireEvent.click(badge);
+    const companion = await screen.findByRole('complementary');
+    await waitFor(() => expect(companion.querySelector('[data-companion-header]')!.textContent).toContain('Berakhot 34b (whole amud)'));
     // and the chapter ends with the hadran divider
     expect(screen.getByRole('separator', { name: 'End of chapter' })).toBeTruthy();
   });
@@ -861,7 +875,8 @@ describe('Interface language (ע / E)', () => {
     const header = (await waitFor(() => document.querySelector<HTMLElement>('[data-companion-header]')))!;
     await waitFor(() => expect(header.textContent).toContain('ירושלמי ברכות ג׳:א׳:כ״ה'));
     // Target-aware label (D-027): a Yerushalmi target reads "parallel in the Yerushalmi".
-    expect(header.textContent).toContain('מקבילה בירושלמי · מתוך ברכות ג׳ ע״ב:א׳–ל״ב');
+    // 3b:1-32 covers the whole amud, so the citation names it (D-046)
+    expect(header.textContent).toContain('מקבילה בירושלמי · מתוך ברכות ג׳ ע״ב (כל העמוד)');
     expect(within(header).getByRole('button', { name: 'סגירת המקבילה' })).toBeTruthy();
     const diff = await within(header).findByRole('button', { name: /השוואה/ });
     expect(diff.getAttribute('title')).toBe('הדגשת המילים השונות בין שני הקטעים בעברית ובארמית');
@@ -1318,7 +1333,7 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     expect(note.getAttribute('dir')).toBe('rtl');
   });
 
-  it('credits Mesoret HaShas in Hebrew, and leaves Sefaria-graph parallels unadorned', async () => {
+  it('credits Mesoret HaShas in Hebrew, and names the Shared Mishnah mapping as the source of a Sefaria-graph pair (D-046)', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
     renderAt('/bavli/2b?span=8-10&parallel=p-b-2b.8_10--megillah-20b.4_5&cat=direct-talmud');
     const h = await header();
@@ -1331,7 +1346,7 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     renderAt('/bavli/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah');
     const plain = await header();
     await waitFor(() => expect(plain.textContent).toContain('Yerushalmi Berakhot 1:1:1'));
-    expect(plain.querySelector('[data-provenance]')).toBeNull();
+    expect(plain.querySelector('[data-provenance="sefaria"]')!.textContent).toBe('· Source: Shared Mishnah mapping');
     expect(document.querySelector('[data-curated-note]')).toBeNull();
   });
 });
@@ -1469,52 +1484,15 @@ describe('Live catalog baseline parallels in the reader (D-030)', () => {
     await screen.findByRole('heading', { name: 'Yerushalmi Sukkah 1:1' });
   });
 
-  it('renders whole-section parallel pills and allFiltered notices without any live status pill in SectionNotes', () => {
-    const onOpen = vi.fn();
-    const wholeSourceRef = {
-      corpus: 'bavli' as const,
-      book: 'Sukkah',
-      sectionId: '2a',
-      canonicalRef: 'Sukkah 2a',
-    };
-    const wholeSpan = {
-      key: 'Sukkah 2a',
-      sourceRef: wholeSourceRef,
-      entries: [
-        {
-          id: 'p-test-whole',
-          sourceRef: wholeSourceRef,
-          targetRef: { corpus: 'yerushalmi' as const, book: 'Jerusalem Talmud Sukkah', sectionId: '1:1', startSegment: 1, endSegment: 1, canonicalRef: 'Jerusalem Talmud Sukkah 1:1:1' },
-          category: 'direct-talmud' as const,
-          sources: ['direct-talmud' as const],
-          linkTypes: ['related passage'],
-          note: null,
-          sourceAnchor: null,
-          sefariaUrl: 'https://www.sefaria.org/Jerusalem_Talmud_Sukkah.1.1.1',
-          reverseId: null,
-          snippetId: null,
-        },
-      ],
-      icons: [{ category: 'direct-talmud' as const, count: 1 }],
-    };
-
-    render(
-      <SectionNotes
-        talmud="bavli"
-        wholeSpans={[wholeSpan]}
-        empty={false}
-        allFiltered={true}
-        activeKey={null}
-        onOpen={onOpen}
-      />,
-    );
-
+  it('renders only quiet text notes in SectionNotes: no parallel buttons and no live status pill (D-046)', () => {
+    const { rerender } = render(<SectionNotes talmud="bavli" empty={false} allFiltered={true} />);
     expect(screen.queryByRole('status')).toBeNull();
-    const wholeBtn = screen.getByRole('button', { name: /Whole-section parallel/ });
-    expect(wholeBtn).toBeTruthy();
-    fireEvent.click(wholeBtn);
-    expect(onOpen).toHaveBeenCalledWith(wholeSpan, 'direct-talmud');
+    expect(screen.queryAllByRole('button')).toHaveLength(0);
     expect(screen.getByText(/hidden by your filters/i)).toBeTruthy();
+    rerender(<SectionNotes talmud="yerushalmi" empty={true} allFiltered={false} />);
+    expect(screen.getByText('No mapped parallels on this halakha')).toBeTruthy();
+    rerender(<SectionNotes talmud="bavli" empty={false} allFiltered={false} />);
+    expect(document.body.textContent).toBe('');
   });
 
   it('shows an outbound Sefaria link in the companion pane when a live snippet truly fails to load (e.g. offline)', async () => {
@@ -1997,7 +1975,7 @@ describe('ConnectionsPage at /connections (D-037)', () => {
     renderAt(url);
     const hEn = await waitFor(() => document.querySelector<HTMLElement>('[data-companion-header]')!);
     await waitFor(() => expect(hEn.querySelector('[data-multi-provenance]')).toBeTruthy());
-    expect(hEn.querySelector('[data-provenance="sefaria"]')?.textContent).toBe('Baseline');
+    expect(hEn.querySelector('[data-provenance="sefaria"]')?.textContent).toMatch(/^Sefaria link index/);
     const tkLinkEn = hEn.querySelector<HTMLAnchorElement>('a[data-provenance="tosefta-kifshutah"]')!;
     expect(tkLinkEn).toBeTruthy();
     expect(tkLinkEn.textContent).toContain('Tosefta Kifshutah 1:11');
@@ -2011,7 +1989,7 @@ describe('ConnectionsPage at /connections (D-037)', () => {
     await waitFor(() => expect(hHe.querySelector('[data-multi-provenance]')).toBeTruthy());
     const multiHe = hHe.querySelector('[data-multi-provenance]')!;
     expect(multiHe.textContent).not.toMatch(/[A-Za-z]/);
-    expect(hHe.querySelector('[data-provenance="sefaria"]')?.textContent).toBe('בסיס');
+    expect(hHe.querySelector('[data-provenance="sefaria"]')?.textContent).toMatch(/^מפתח הקישורים של ספריא/);
     expect(hHe.querySelector('a[data-provenance="tosefta-kifshutah"]')?.textContent).toContain('תוספתא כפשוטה א׳:י״א');
     expect(hHe.querySelector('[data-provenance="yefeh-einayim"]')?.textContent).toBe('יפה עיניים');
   });
@@ -2560,3 +2538,130 @@ describe('Home Screen reader preview (D-045: Berakhot 30a)', () => {
   });
 });
 
+// ---------------------------------------------------------------- D-046: right-margin-only badges & a source on every parallel
+describe('Whole-section parallels in the margin rail, and a source on every parallel (D-046)', () => {
+  const header = () => document.querySelector<HTMLElement>('[data-companion-header]');
+  // The primary pane in either interface language
+  const primary = () => screen.getByRole('main', { name: /^(Primary text|הטקסט הראשי|טקסט ראשי)$/ });
+  const sourceText = async () => {
+    const h = await waitFor(() => {
+      const el = header();
+      expect(el?.querySelector('[data-provenance], [data-multi-provenance]')).toBeTruthy();
+      return el!;
+    });
+    return (h.querySelector('[data-multi-provenance]') ?? h.querySelector('[data-provenance]'))!.textContent!.trim();
+  };
+
+  const liveRepo = () => {
+    const page = (ref: string, he: string[], en: string[], heTitle = 'William Davidson Edition - Vocalized Aramaic') =>
+      new Response(
+        JSON.stringify({
+          ref,
+          versions: [
+            { language: 'he', versionTitle: heTitle, license: 'CC-BY-NC', text: he },
+            { language: 'en', actualLanguage: 'en', versionTitle: 'English', license: 'CC-BY-NC', text: en },
+          ],
+        }),
+        { status: 200, headers: { 'content-type': 'application/json' } },
+      );
+    const fetchFn = vi.fn(async (url: string) => {
+      if (url.includes('Bava%20Metzia%2059b')) {
+        return page('Bava Metzia 59b', Array.from({ length: 16 }, (_, i) => `שורה ${i + 1}`), Array.from({ length: 16 }, (_, i) => `Line ${i + 1}`));
+      }
+      if (url.includes('Jerusalem%20Talmud%20Moed%20Katan%203%3A1')) {
+        return page('Jerusalem Talmud Moed Katan 3:1', ['א', 'ב', 'ג', 'ד', 'רבי אליעזר'], ['a', 'b', 'c', 'd', 'Rebbi Eliezer'], 'Guggenheimer');
+      }
+      return new Response('Not found', { status: 404 });
+    });
+    return new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+  };
+  const renderLive = (url: string) => {
+    window.history.replaceState(null, '', url);
+    return render(
+      <DataProvider repo={liveRepo()}>
+        <App />
+      </DataProvider>,
+    );
+  };
+
+  it.each([
+    ['en', 'Bava Metzia 59b', /Yerushalmi for the whole amud$/, 'Bava Metzia 59b (whole amud)', '· Source: Sefaria link index (related passage)'],
+    ['he', 'בבא מציעא דף נ״ט ע״ב', /לכל העמוד$/, 'בבא מציעא נ״ט ע״ב (כל העמוד)', '· מקור: מפתח הקישורים של ספריא (קטע קשור)'],
+  ] as const)('Bava Metzia 59b (%s): the whole-amud Yerushalmi Moed Katan 3:1:5 parallel sits in the right rail, never on top', async (lang, title, aria, cite, source) => {
+    if (lang === 'he') window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderLive('/bavli/bava-metzia/59b');
+    await screen.findByRole('heading', { name: title });
+    const badge = await waitFor(() => {
+      const b = primary().querySelector<HTMLButtonElement>('button[data-whole="true"][data-category="direct-talmud"]');
+      expect(b).toBeTruthy();
+      return b!;
+    });
+    expect(badge.closest('[data-testid="margin-rail"]')).toBeTruthy();
+    expect(badge.getAttribute('aria-label')).toMatch(aria);
+    expect(badge.dataset.span).toBe('Bava Metzia 59b:1-16');
+    expect(primary().querySelector('[data-bracket="Bava Metzia 59b:1-16"]')).toBeNull();
+    // Nothing above the text: the header holds the title only, no parallel buttons or pills
+    const sectionHeader = primary().querySelector('header')!;
+    expect(sectionHeader.querySelectorAll('button[data-category], [data-whole]')).toHaveLength(0);
+    expect(sectionHeader.textContent).not.toMatch(/Whole-section|מקבילה לכל הקטע/);
+    // The ordinary line-16 Shared Mishnah badge is still in the rail
+    expect(primary().querySelector('button[data-category="shared-mishnah"][data-span="Bava Metzia 59b:16"]')).toBeTruthy();
+
+    fireEvent.click(badge);
+    await waitFor(() => expect(path()).toBe('/bavli/bava-metzia/59b?span=1-16&parallel=p-bava-metzia-59b.1_16--jerusalem-talmud-moed-katan-3.1.5&cat=direct-talmud'));
+    await waitFor(() => expect(header()!.textContent).toContain(cite));
+    expect(await sourceText()).toBe(source);
+  });
+
+  it.each([
+    ['Sefaria-graph Talmud', '/bavli/berakhot/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah', /^· Source: Shared Mishnah mapping$/],
+    ['Mesoret HaShas', '/bavli/2b?span=8-10&parallel=p-b-2b.8_10--megillah-20b.4_5&cat=direct-talmud', /^· via Mesoret HaShas$/],
+    ['Yefeh Einayim', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--y-4.5.4_5&cat=direct-talmud', /^· via Yefeh Einayim$/],
+    ['Sefaria-graph Tosefta', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.8_9--tosefta-berakhot-3.16&cat=tosefta', /^· Source: Sefaria link index \(Mesorat HaShas link\)$/],
+    ['Sefaria-graph Midrash', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--shir-hashirim-rabbah-4.4.8&cat=midrash', /^· Source: Sefaria link index \(Mesorat HaShas link\)$/],
+    ['multi-source (Sefaria + TK + YE)', '/bavli/berakhot/13a?span=1-3&parallel=p-b-13a.1_3--tosefta-berakhot-lieberman-1.11&cat=tosefta', /Sefaria link index.*Tosefta Kifshutah 1:11.*Yefeh Einayim/],
+  ] as const)('shows a source line for a %s parallel', async (_kind, url, expected) => {
+    renderAt(url);
+    expect(await sourceText()).toMatch(expected);
+  });
+
+  it('shows a clickable Tosefta Kifshutah source, and a source on every card in the grouped list, in English and Hebrew', async () => {
+    // A Tosefta Kifshutah-only parallel keeps its clickable Lieberman citation
+    const tkUrl = (() => {
+      for (const [p, text] of builtFiles()) {
+        if (!p.startsWith('parallels/bavli-')) continue;
+        const e = (JSON.parse(text) as { id: string; provenance?: string; alsoAttestedBy?: unknown[]; sourceRef: { sectionId: string; startSegment: number; endSegment: number }; category: string }[]).find(
+          (x) => x.provenance === 'tosefta-kifshutah' && !x.alsoAttestedBy?.length,
+        );
+        if (e) return `/bavli/berakhot/${e.sourceRef.sectionId}?span=${e.sourceRef.startSegment}-${e.sourceRef.endSegment}&parallel=${e.id}&cat=${e.category}`;
+      }
+      throw new Error('no TK-only Berakhot entry');
+    })();
+    renderAt(tkUrl);
+    await waitFor(() => expect(header()?.querySelector('a[data-provenance="tosefta-kifshutah"]')).toBeTruthy());
+    expect(header()!.querySelector('a[data-provenance="tosefta-kifshutah"]')!.textContent).toMatch(/via Tosefta Kifshutah \d+:\d+/);
+    cleanup();
+
+    for (const lang of ['en', 'he'] as const) {
+      window.localStorage.setItem(STORAGE_KEYS.uiLang, JSON.stringify(lang));
+      renderAt('/bavli/berakhot/30a?span=9&cat=direct-talmud');
+      const list = await screen.findByRole('complementary');
+      const cards = await waitFor(() => {
+        const c = [...list.querySelectorAll('.rounded-lg.border')];
+        expect(c.length).toBeGreaterThanOrEqual(2);
+        return c;
+      });
+      for (const c of cards) {
+        const src = c.querySelector('[data-provenance], [data-multi-provenance]');
+        expect(src, c.textContent ?? '').toBeTruthy();
+        expect(src!.textContent!.trim().length).toBeGreaterThan(3);
+        if (lang === 'he') expect(src!.textContent).not.toMatch(/[A-Za-z]/);
+      }
+      cleanup();
+      window.localStorage.clear();
+    }
+  });
+});

@@ -116,15 +116,15 @@ yefeh-einayim/
 │   ├── components/
 │   │   ├── SafeHtml.tsx                 # The only HTML renderer (dompurify: b, i, em, strong, br); SafeDiffHtml for diff marks
 │   │   ├── CategoryBadge.tsx            # Shape + Hebrew letter badge
-│   │   ├── ProvenanceBadges.tsx         # Single "via …" credit & multi-source corroboration badges with clickable TK links (D-027, D-032, D-041)
-│   │   ├── SectionNotes.tsx             # Whole-section pills / "No mapped parallels" note
+│   │   ├── ProvenanceBadges.tsx         # Source line on every parallel: Sefaria link index (+ link type) / Shared Mishnah mapping, "via …" curated credits, multi-source badges with clickable TK links (D-027, D-032, D-041, D-046)
+│   │   ├── SectionNotes.tsx             # Quiet text notes only ("No mapped parallels", "hidden by your filters"); never parallel buttons (D-046)
 │   │   ├── HomeScreen.tsx               # Home Screen at `/`: dark ink band (brand, nav, headline, one-row Talmud-filtered picker), reader preview, famous passages, Sefaria footer (D-031, D-033, D-037, D-044)
 │   │   ├── HomePreviewCard.tsx          # Working static preview of the reader on `/`: Berakhot 30a:9 beside Yerushalmi 4:5, Tosefta 3:16 or Shir HaShirim Rabbah 4:4:8, or the Shared Mishnah 30a:17; every rail row live, source line per parallel, Bilingual / Hebrew / Diff (D-044, D-045)
 │   │   ├── UpdatesPage.tsx              # Updates & Roadmap at `/updates`: stat strip, What’s live / Coming next, collapsible Coverage by Seder; reads coverage.json & shasCatalog.ts (D-033, D-045)
 │   │   ├── ConnectionsPage.tsx          # Macro Book-Level Connections Explorer at `/connections` (pure SVG 4-corpus ring + inspector; D-037)
 │   │   ├── TopBar.tsx                   # Clickable brand home link, Talmud switcher, dynamic location picker, Prev/Next, icon filters, display toggle, ע / E switch, tractate picker (D-024, D-031)
 │   │   ├── ReaderPane.tsx               # Primary reading column with Mesoret HaShas margin rail
-│   │   ├── MarginRail.tsx               # Source icons + vertical span brackets (44px mobile tap targets)
+│   │   ├── MarginRail.tsx               # Source icons + vertical span brackets (44px mobile tap targets); whole-section badges at the top beside line 1, no bracket (D-046)
 │   │   ├── SegmentRow.tsx               # Stacked RTL Hebrew above LTR English with highlight state
 │   │   ├── CompanionPane.tsx            # Right-hand 50/50 split window (desktop) / half-height bottom drawer (mobile); provenance credit + dibbur hamatchil/note
 │   │   ├── ParallelCard.tsx             # Preview card or expanded passage with muted 1-line context + Sefaria link

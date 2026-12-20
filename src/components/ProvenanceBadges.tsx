@@ -1,8 +1,9 @@
-// Provenance credit & multi-source corroboration badges (D-027, D-032, D-041).
-// Plain Sefaria-only entries stay unadorned; single curated entries render the classic quiet "via …" credit;
+// Provenance credit & multi-source corroboration badges (D-027, D-032, D-041, D-046).
+// Every parallel shows where it came from (D-046): plain Sefaria-graph entries read "Source: Sefaria link index (…)"
+// or "Source: Shared Mishnah mapping"; single curated entries keep the classic quiet "via …" credit;
 // multi-source corroborated entries render compact inline badges for every attesting source (with clickable TK links).
 
-import { entryAttestations, useI18n } from '../app/i18n';
+import { entryAttestations, sefariaSourceLabel, useI18n } from '../app/i18n';
 import type { ParallelEntry } from '../core/types';
 
 interface ProvenanceCreditsProps {
@@ -15,15 +16,24 @@ const badgeCls =
   'inline-flex shrink-0 items-center gap-0.5 rounded border border-rule bg-chrome/60 px-1.5 py-0.5 text-[11px] font-normal not-italic leading-tight text-ink-soft';
 
 export function ProvenanceCredits({ entry, placement }: ProvenanceCreditsProps) {
-  const { lang } = useI18n();
+  const { t, lang } = useI18n();
   const list = entryAttestations(entry, lang);
-  if (list.length === 0) return null;
+  const prefix = placement === 'header' ? '· ' : '';
+
+  // Sefaria's link graph only — still name it, with Sefaria's own link type when the record has one (D-046).
+  if (list.length === 0) {
+    return (
+      <span data-provenance="sefaria" className="shrink-0">
+        {prefix}
+        {t.sourcePrefix(sefariaSourceLabel(entry, lang))}
+      </span>
+    );
+  }
 
   // Single curated source — keep the exact classic quiet credit rendering (D-027, D-032).
   if (list.length === 1) {
     const only = list[0]!;
     if (!only.viaLabel) return null;
-    const prefix = placement === 'header' ? '· ' : '';
     const italic = lang === 'he' ? '' : 'italic';
     if (only.source === 'tosefta-kifshutah' && only.url) {
       return (

@@ -3,7 +3,7 @@
 
 import { describe, expect, it } from 'vitest';
 
-import { MESSAGES, citationLabel, corpusKickerFor, hebrewSectionTitle, sectionPickerLabel, talmudRefLabel } from '../src/app/i18n';
+import { MESSAGES, SEFARIA_LINK_TYPES, UNNAMED_LINK_TYPES, citationLabel, corpusKickerFor, entrySources, hebrewSectionTitle, sectionPickerLabel, talmudRefLabel } from '../src/app/i18n';
 import { SHAS_CATALOG, TOTAL_SHAS_TRACTATES } from '../src/app/shasCatalog';
 import {
   ACTIVE_TRACTATE,
@@ -46,6 +46,8 @@ const SAMPLES: Record<string, unknown[][]> = {
   ],
   updatesEntriesCount: [['603']],
   updatesNextYe: [[1, 48]],
+  sourcePrefix: [['X']],
+  wholeSectionRef: [['X', 'amud'], ['X', 'halakha']],
   connectionsVisibleCount: [['13,447']],
   connectionsCrossShasNote: [['14', '25', '1,000']],
 };
@@ -309,5 +311,59 @@ describe('Tractate picker (D-024, D-028, D-035, D-036, D-038, D-040, D-042)', ()
     }
     const mapped = all.map((tr) => tr.catalogId).filter(Boolean);
     expect(new Set(mapped)).toEqual(new Set(TRACTATES));
+  });
+});
+
+// D-046: no parallel in the reader may appear unsourced.
+describe('Every parallel names its source (D-046)', () => {
+  const all: ParallelEntry[] = [...builtFiles()]
+    .filter(([p]) => p.startsWith('parallels/'))
+    .flatMap(([, text]) => JSON.parse(text) as ParallelEntry[]);
+
+  it('maps every built parallel to a non-empty source label in English and in Latin-free Hebrew', () => {
+    expect(all.length).toBeGreaterThan(50_000);
+    const bad: string[] = [];
+    const seen = new Set<string>();
+    for (const e of all) {
+      const en = entrySources(e, 'en');
+      const he = entrySources(e, 'he');
+      if (en.length === 0 || en.length !== he.length) bad.push(`${e.id}: ${en.length}/${he.length}`);
+      for (const s of en) if (!s.shortLabel.trim()) bad.push(`${e.id}: empty EN label`);
+      for (const s of he) {
+        if (!s.shortLabel.trim()) bad.push(`${e.id}: empty HE label`);
+        if (/[A-Za-z]/.test(s.shortLabel)) bad.push(`${e.id}: Latin in HE label ${s.shortLabel}`);
+        seen.add(s.shortLabel);
+      }
+      // A curated primary source always carries its own credit
+      if (e.provenance && e.provenance !== 'sefaria') expect(en[0]!.source).toBe(e.provenance);
+    }
+    expect(bad.slice(0, 10)).toEqual([]);
+    expect(seen.size).toBeGreaterThan(5);
+  });
+
+  it('knows every Sefaria link type in the data, so none is silently dropped from a source line', () => {
+    const known = new Set<string>([...SEFARIA_LINK_TYPES, ...UNNAMED_LINK_TYPES]);
+    const unknown = new Set(all.flatMap((e) => e.linkTypes ?? []).filter((x) => !known.has(x)));
+    expect([...unknown]).toEqual([]);
+  });
+
+  it('labels each kind of source as specified', () => {
+    const find = (pred: (e: ParallelEntry) => boolean) => all.find(pred)!;
+    const sm = find((e) => e.category === 'shared-mishnah' && !e.provenance && !e.alsoAttestedBy?.length);
+    expect(entrySources(sm, 'en').map((s) => s.shortLabel)).toEqual(['Shared Mishnah mapping']);
+    expect(entrySources(sm, 'he').map((s) => s.shortLabel)).toEqual(['התאמת משנה משותפת']);
+    const rp = find((e) => e.category === 'direct-talmud' && !e.provenance && !e.alsoAttestedBy?.length && e.linkTypes.join() === 'related passage');
+    expect(entrySources(rp, 'en')[0]!.shortLabel).toBe('Sefaria link index (related passage)');
+    expect(entrySources(rp, 'he')[0]!.shortLabel).toBe('מפתח הקישורים של ספריא (קטע קשור)');
+    const untyped = find((e) => !e.provenance && !e.alsoAttestedBy?.length && e.linkTypes.join() === '' && e.category !== 'shared-mishnah');
+    expect(entrySources(untyped, 'en')[0]!.shortLabel).toBe('Sefaria link index');
+    const mh = find((e) => e.provenance === 'mesorat-hashas');
+    expect(entrySources(mh, 'en')[0]!.viaLabel).toBe('via Mesoret HaShas');
+    const ye = find((e) => e.provenance === 'yefeh-einayim');
+    expect(entrySources(ye, 'he')[0]!.viaLabel).toBe('עפ״י יפה עיניים');
+    const tk = find((e) => e.provenance === 'tosefta-kifshutah' && !!e.provenanceUrl);
+    expect(entrySources(tk, 'en')[0]!.url).toMatch(/^https:\/\/www\.sefaria\.org\//);
+    const multi = find((e) => !e.provenance && (e.alsoAttestedBy?.length ?? 0) >= 2);
+    expect(entrySources(multi, 'en').map((s) => s.source)).toEqual(['sefaria', ...multi.alsoAttestedBy!.map((a) => a.source)]);
   });
 });

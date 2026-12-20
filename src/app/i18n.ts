@@ -15,6 +15,22 @@ import { type TractateId, tractateIdForBookTitle } from './tractates';
 
 export type UiLang = 'en' | 'he';
 export type CuratedProvenance = Exclude<Provenance, 'sefaria'>;
+
+/** Sefaria link types we name in the source line (D-046). Empty types and our own 'tosefta kifshutah' marker get no qualifier. */
+export const SEFARIA_LINK_TYPES = [
+  'mesorat hashas',
+  'related passage',
+  'related',
+  'mishnah in talmud',
+  'reference',
+  'quotation',
+  'commentary',
+  'midrash',
+  'ein mishpat',
+] as const;
+export type SefariaLinkType = (typeof SEFARIA_LINK_TYPES)[number];
+/** linkTypes values that are not Sefaria link types to name: untyped links and the D-032 Tosefta Kifshutah marker. */
+export const UNNAMED_LINK_TYPES = ['', 'tosefta kifshutah'] as const;
 type Unit = 'amud' | 'halakha';
 
 export interface Messages {
@@ -140,6 +156,14 @@ export interface Messages {
   viaSource: Record<CuratedProvenance, string>;
   /** Short source labels for multi-source provenance badges (D-041). */
   sourceName: Record<Provenance, string>;
+  /** "Source: …" line shown on every parallel (D-046). */
+  sourcePrefix: (label: string) => string;
+  /** Sefaria's link graph, the source of every baseline parallel (D-046). */
+  sefariaLinkIndex: string;
+  /** Shared-Mishnah pairs come from Sefaria's "mishnah in talmud" mapping (D-046). */
+  sharedMishnahMapping: string;
+  /** Readable names for Sefaria's own link types, surfaced after the Sefaria source (D-046). */
+  sefariaLinkType: Record<SefariaLinkType, string>;
   /** "s.v." before a Yefeh Einayim dibbur hamatchil. */
   dibburHamatchil: string;
   sameMishnahIn: Record<Talmud, string>;
@@ -160,8 +184,9 @@ export interface Messages {
   translationUnavailable: string;
   railIcon: (hint: string, count: number, lines: string) => string;
   noParallels: (unit: Unit) => string;
-  wholeSectionParallel: string;
   wholeSectionTitle: (label: string, unit: Unit) => string;
+  /** Companion citation of a parallel that applies to the whole amud / halakha (D-046). */
+  wholeSectionRef: (ref: string, unit: Unit) => string;
   allFiltered: (unit: Unit) => string;
   // companion pane
   parallelPassage: string;
@@ -394,6 +419,20 @@ const en: Messages = {
     'yefeh-einayim': 'Yefeh Einayim',
     'tosefta-kifshutah': 'Tosefta Kifshutah',
   },
+  sourcePrefix: (label) => `Source: ${label}`,
+  sefariaLinkIndex: 'Sefaria link index',
+  sharedMishnahMapping: 'Shared Mishnah mapping',
+  sefariaLinkType: {
+    'mesorat hashas': 'Mesorat HaShas link',
+    'related passage': 'related passage',
+    related: 'related',
+    'mishnah in talmud': 'Mishnah in Talmud',
+    reference: 'reference',
+    quotation: 'quotation',
+    commentary: 'via a commentary',
+    midrash: 'midrash link',
+    'ein mishpat': 'Ein Mishpat',
+  },
   dibburHamatchil: 's.v.',
   sameMishnahIn: { bavli: 'Same Mishnah in the Bavli', yerushalmi: 'Same Mishnah in the Yerushalmi' },
   primaryText: 'Primary text',
@@ -412,8 +451,8 @@ const en: Messages = {
   translationUnavailable: 'Translation unavailable for this segment',
   railIcon: (hint, count, lines) => `${hint}${count > 1 ? ` (${count} passages)` : ''} for ${lines}`,
   noParallels: (u) => `No mapped parallels on this ${u}`,
-  wholeSectionParallel: 'Whole-section parallel',
   wholeSectionTitle: (label, u) => `${label} for the whole ${u}`,
+  wholeSectionRef: (ref, u) => `${ref} (whole ${u})`,
   allFiltered: (u) => `All parallels on this ${u} are hidden by your filters`,
   parallelPassage: 'Parallel passage',
   expandPanel: 'Expand panel',
@@ -646,6 +685,20 @@ const he: Messages = {
     'yefeh-einayim': 'יפה עיניים',
     'tosefta-kifshutah': 'תוספתא כפשוטה',
   },
+  sourcePrefix: (label) => `מקור: ${label}`,
+  sefariaLinkIndex: 'מפתח הקישורים של ספריא',
+  sharedMishnahMapping: 'התאמת משנה משותפת',
+  sefariaLinkType: {
+    'mesorat hashas': 'קישור מסורת הש״ס',
+    'related passage': 'קטע קשור',
+    related: 'קשור',
+    'mishnah in talmud': 'משנה בתלמוד',
+    reference: 'הפניה',
+    quotation: 'ציטוט',
+    commentary: 'דרך פרשן',
+    midrash: 'קישור מדרש',
+    'ein mishpat': 'עין משפט',
+  },
   dibburHamatchil: 'ד״ה',
   sameMishnahIn: { bavli: 'אותה משנה בבבלי', yerushalmi: 'אותה משנה בירושלמי' },
   primaryText: 'הטקסט הראשי',
@@ -664,8 +717,8 @@ const he: Messages = {
   translationUnavailable: 'אין תרגום לקטע זה',
   railIcon: (hint, count, lines) => `${hint}${count > 1 ? ` (${count} קטעים)` : ''} ל־${lines}`,
   noParallels: (u) => `אין מקבילות ממופות ${heUnit(u)}`,
-  wholeSectionParallel: 'מקבילה לכל הקטע',
   wholeSectionTitle: (label, u) => `${label} ${u === 'amud' ? 'לכל העמוד' : 'לכל ההלכה'}`,
+  wholeSectionRef: (ref, u) => `${ref} (${u === 'amud' ? 'כל העמוד' : 'כל ההלכה'})`,
   allFiltered: (u) => `כל המקבילות ${heUnit(u)} מוסתרות על ידי המסננים`,
   parallelPassage: 'קטע מקביל',
   expandPanel: 'הרחבת החלונית',
@@ -849,6 +902,19 @@ export function provenanceCreditLabel(entry: ParallelEntry, lang: UiLang): strin
   return appendProvenanceLocation(MESSAGES[lang].viaSource[prov], entry.provenanceRef, lang);
 }
 
+/**
+ * The honest source of a parallel from Sefaria's link graph (D-046): "Shared Mishnah mapping" for shared-Mishnah pairs,
+ * otherwise "Sefaria link index", qualified by Sefaria's own link type(s) when the record has one.
+ */
+export function sefariaSourceLabel(entry: ParallelEntry, lang: UiLang): string {
+  const t = MESSAGES[lang];
+  if (entry.category === 'shared-mishnah') return t.sharedMishnahMapping;
+  const types = [...new Set(entry.linkTypes ?? [])]
+    .filter((x): x is SefariaLinkType => (SEFARIA_LINK_TYPES as readonly string[]).includes(x))
+    .map((x) => t.sefariaLinkType[x]);
+  return types.length ? `${t.sefariaLinkIndex} (${types.join(', ')})` : t.sefariaLinkIndex;
+}
+
 export interface DisplayAttestation {
   source: Provenance;
   /** Short badge label (used when multiple sources attest the same parallel, D-041). */
@@ -876,7 +942,7 @@ export function entryAttestations(entry: ParallelEntry, lang: UiLang): DisplayAt
   const out: DisplayAttestation[] = [
     {
       source: primary,
-      shortLabel: appendProvenanceLocation(msgs.sourceName[primary], entry.provenanceRef, lang),
+      shortLabel: primary === 'sefaria' ? sefariaSourceLabel(entry, lang) : appendProvenanceLocation(msgs.sourceName[primary], entry.provenanceRef, lang),
       viaLabel: primary === 'sefaria' ? null : appendProvenanceLocation(msgs.viaSource[primary], entry.provenanceRef, lang),
       ...(entry.provenanceRef ? { ref: entry.provenanceRef } : {}),
       ...(entry.provenanceUrl ? { url: entry.provenanceUrl } : {}),
@@ -886,7 +952,7 @@ export function entryAttestations(entry: ParallelEntry, lang: UiLang): DisplayAt
   for (const att of extras) {
     out.push({
       source: att.source,
-      shortLabel: appendProvenanceLocation(msgs.sourceName[att.source], att.ref, lang),
+      shortLabel: att.source === 'sefaria' ? sefariaSourceLabel(entry, lang) : appendProvenanceLocation(msgs.sourceName[att.source], att.ref, lang),
       viaLabel: att.source === 'sefaria' ? null : appendProvenanceLocation(msgs.viaSource[att.source], att.ref, lang),
       ...(att.ref ? { ref: att.ref } : {}),
       ...(att.url ? { url: att.url } : {}),
@@ -895,4 +961,14 @@ export function entryAttestations(entry: ParallelEntry, lang: UiLang): DisplayAt
     });
   }
   return out;
+}
+
+/**
+ * Every source to show for an entry, never empty (D-046): the curated / corroborating attestations of
+ * entryAttestations(), or — for a plain Sefaria-graph parallel — the Sefaria source itself.
+ */
+export function entrySources(entry: ParallelEntry, lang: UiLang): DisplayAttestation[] {
+  const list = entryAttestations(entry, lang);
+  if (list.length) return list;
+  return [{ source: 'sefaria', shortLabel: sefariaSourceLabel(entry, lang), viaLabel: null, isPrimary: true }];
 }

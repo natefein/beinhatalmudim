@@ -3,6 +3,8 @@
 //   - A faint vertical bracket down to the span's last line (multi-line spans only)
 //   - Overlapping spans get side-by-side bracket lanes (max 3, then they share the last lane)
 //   - Only the badges are interactive (<button>, 44px tap target on mobile); text never opens anything.
+//   - Whole-section parallels (every line of the amud / halakha) sit at the top of the rail beside line 1, with no
+//     bracket; parallel badges never appear above the text column (D-046).
 // Positions are measured from the rendered lines and re-measured on resize / display-mode change.
 
 import { type RefObject, useCallback, useEffect, useLayoutEffect, useState } from 'react';
@@ -18,6 +20,9 @@ const ICON_GAP = 4;
 
 interface MarginRailProps {
   spans: MarginSpan[];
+  /** Keys of spans covering the whole section: badge beside line 1, no bracket, "whole amud" label (D-046). */
+  wholeKeys?: ReadonlySet<string>;
+  unit?: 'amud' | 'halakha';
   /** Line elements by 1-based segment index. */
   rowEls: RefObject<Map<number, HTMLElement>>;
   /** The positioned text column the rail lives in. */
@@ -36,10 +41,11 @@ interface Placed {
   lane: number;
 }
 
-function assignLanes(spans: MarginSpan[]): Map<string, number> {
+function assignLanes(spans: MarginSpan[], whole: ReadonlySet<string>): Map<string, number> {
   const laneEnds: number[] = [];
   const lanes = new Map<string, number>();
   for (const s of spans) {
+    if (whole.has(s.key)) continue; // a whole-section span would bracket the entire page
     const start = s.sourceRef.startSegment!;
     const end = s.sourceRef.endSegment!;
     if (end === start) continue; // single lines need no bracket
@@ -51,13 +57,15 @@ function assignLanes(spans: MarginSpan[]): Map<string, number> {
   return lanes;
 }
 
-export function MarginRail({ spans, rowEls, columnRef, layoutKey, activeKey, compact, onOpen }: MarginRailProps) {
+const NO_KEYS: ReadonlySet<string> = new Set();
+
+export function MarginRail({ spans, wholeKeys = NO_KEYS, unit = 'amud', rowEls, columnRef, layoutKey, activeKey, compact, onOpen }: MarginRailProps) {
   const [placed, setPlaced] = useState<Placed[]>([]);
   const { t, lang } = useI18n();
   const iconBox = compact ? 44 : 34;
 
   const measure = useCallback(() => {
-    const lanes = assignLanes(spans);
+    const lanes = assignLanes(spans, wholeKeys);
     const next: Placed[] = [];
     for (const span of spans) {
       const first = rowEls.current?.get(span.sourceRef.startSegment!);
@@ -66,7 +74,7 @@ export function MarginRail({ spans, rowEls, columnRef, layoutKey, activeKey, com
       next.push({ span, top: first.offsetTop, bottom: last.offsetTop + last.offsetHeight, lane: lanes.get(span.key) ?? -1 });
     }
     setPlaced(next);
-  }, [spans, rowEls]);
+  }, [spans, rowEls, wholeKeys]);
 
   // Measure synchronously so badges never flash in the wrong place…
   useLayoutEffect(() => {
@@ -144,7 +152,10 @@ export function MarginRail({ spans, rowEls, columnRef, layoutKey, activeKey, com
           {items.map(({ span, category, count }) => {
             const entries = span.entries.filter((e) => e.category === category);
             const hint = categoryHint(category, entries, lang);
-            const label = t.railIcon(hint, count, spanLinesLabel(entries[0], span.key, lang));
+            const whole = wholeKeys.has(span.key);
+            const label = whole
+              ? t.wholeSectionTitle(count > 1 ? `${hint} (${count})` : hint, unit)
+              : t.railIcon(hint, count, spanLinesLabel(entries[0], span.key, lang));
             const active = activeKey === span.key;
             return (
               <button
@@ -156,6 +167,7 @@ export function MarginRail({ spans, rowEls, columnRef, layoutKey, activeKey, com
                 title={label}
                 data-category={category}
                 data-span={span.key}
+                data-whole={whole ? 'true' : undefined}
                 className="pointer-events-auto relative grid place-items-center rounded-full transition-transform duration-150 hover:scale-110 focus-visible:scale-110"
                 style={{ width: iconBox, height: iconBox, filter: active ? 'none' : undefined }}
               >

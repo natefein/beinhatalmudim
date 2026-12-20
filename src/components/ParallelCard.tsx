@@ -2,7 +2,7 @@
 
 import { CATEGORY_META, glyphFor } from '../app/categories';
 import { useAsync, useData } from '../app/DataProvider';
-import { type Messages, citationLabel, entryAttestations, langOf, useI18n } from '../app/i18n';
+import { type Messages, citationLabel, langOf, useI18n } from '../app/i18n';
 import type { DisplayMode } from '../app/preferences';
 import type { CompanionPassage, ResolvedParallel, TalmudPassage } from '../core/parallelService';
 import type { Edition, ParallelEntry } from '../core/types';
@@ -29,7 +29,6 @@ export function ParallelCard({ entry, mode, onSelect }: { entry: ParallelEntry; 
   const { data } = useResolved(entry);
   const { lang, dir } = useI18n();
   const cite = citationLabel(entry, lang);
-  const hasCredits = entryAttestations(entry, lang).length > 0;
   const first = data?.passage?.kind === 'talmud' ? data.passage.segments[0] : data?.passage?.kind === 'companion' ? data.passage.snippet.segments[0] : undefined;
   return (
     <div className="rounded-lg border border-rule bg-white transition-colors hover:border-ink-soft/40 hover:bg-chrome">
@@ -49,11 +48,10 @@ export function ParallelCard({ entry, mode, onSelect }: { entry: ParallelEntry; 
           </>
         )}
       </button>
-      {hasCredits && (
-        <div dir={dir} className="-mt-1 px-3 pb-2.5 text-xs text-muted">
-          <ProvenanceCredits entry={entry} placement="card" />
-        </div>
-      )}
+      {/* Every parallel names its source (D-046). */}
+      <div dir={dir} className="-mt-1 px-3 pb-2.5 text-xs text-muted">
+        <ProvenanceCredits entry={entry} placement="card" />
+      </div>
     </div>
   );
 }

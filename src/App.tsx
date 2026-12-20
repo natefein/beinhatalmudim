@@ -154,8 +154,8 @@ function Reader({
   const diff = useParallelDiff(diffOn && Boolean(loc.parallel), section.data, loc.span, resolved.data);
   const toggleDiff = useCallback(() => setDiffOn((d) => !d), []);
 
-  // ---- spans: split whole-section spans into pills, apply category filters
-  const { railSpans, wholeSpans, hasParallels, allFiltered } = useMemo(() => {
+  // ---- spans: apply category filters; whole-section spans go to the top of the margin rail, never above the text (D-046)
+  const { railSpans, wholeKeys, hasParallels, allFiltered } = useMemo(() => {
     const all = spans.data ?? [];
     const len = section.data?.segments.length ?? 0;
     const visible = (s: MarginSpan): MarginSpan | null => {
@@ -164,13 +164,12 @@ function Reader({
     };
     const whole = all.filter((s) => s.sourceRef.startSegment === 1 && s.sourceRef.endSegment === len);
     const rest = all.filter((s) => !whole.includes(s));
-    const railSpans = rest.map(visible).filter((s): s is MarginSpan => !!s);
-    const wholeSpans = whole.map(visible).filter((s): s is MarginSpan => !!s);
+    const railSpans = [...whole, ...rest].map(visible).filter((s): s is MarginSpan => !!s);
     return {
       railSpans,
-      wholeSpans,
+      wholeKeys: new Set(whole.map((s) => s.key)) as ReadonlySet<string>,
       hasParallels: all.length > 0 || spans.loading,
-      allFiltered: all.length > 0 && railSpans.length + wholeSpans.length === 0,
+      allFiltered: all.length > 0 && railSpans.length === 0,
     };
   }, [spans.data, spans.loading, section.data, hidden]);
 
@@ -338,7 +337,7 @@ function Reader({
               section={section.data}
               tractate={loc.tractate}
               railSpans={railSpans}
-              wholeSpans={wholeSpans}
+              wholeKeys={wholeKeys}
               hasParallels={hasParallels}
               allFiltered={allFiltered}
               mode={mode}
@@ -382,6 +381,7 @@ function Reader({
                 diffOn={diffOn}
                 onToggleDiff={toggleDiff}
                 diff={diff}
+                sectionLength={section.data?.segments.length}
               />
             )}
           </aside>
@@ -402,6 +402,7 @@ function Reader({
           diffOn={diffOn}
           onToggleDiff={toggleDiff}
           diff={diff}
+          sectionLength={section.data?.segments.length}
         />
       )}
     </div>

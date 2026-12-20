@@ -15,7 +15,7 @@ import { CATEGORY_ORDER, type ParallelCategory, type ParallelEntry } from '../co
 import { CategoryBadge } from './CategoryBadge';
 import { ParallelCard, PassageView } from './ParallelCard';
 import { glyphFor } from '../app/categories';
-import { citationLabel, curatedProvenance, langOf, parallelLabel, talmudRefLabel, useI18n } from '../app/i18n';
+import { MESSAGES, citationLabel, curatedProvenance, langOf, parallelLabel, talmudRefLabel, useI18n } from '../app/i18n';
 import { ProvenanceCredits } from './ProvenanceBadges';
 
 interface CompanionPaneProps {
@@ -34,10 +34,16 @@ interface CompanionPaneProps {
   diffOn: boolean;
   onToggleDiff: () => void;
   diff: ParallelDiff | null;
+  /** Lines in the open section: a span covering all of them is a whole-section parallel (D-046). */
+  sectionLength?: number;
 }
 
-const sourceLabel = (loc: ReaderLocation, lang: 'en' | 'he') =>
-  talmudRefLabel(loc.talmud, loc.sectionId, loc.span, lang, loc.tractate);
+/** "Berakhot 2a:3-5", or "Bava Metzia 59b (whole amud)" when the span covers every line (D-046). */
+const sourceLabel = (loc: ReaderLocation, lang: 'en' | 'he', sectionLength = 0) => {
+  const whole = sectionLength > 0 && loc.span?.[0] === 1 && loc.span[1] === sectionLength;
+  if (!whole) return talmudRefLabel(loc.talmud, loc.sectionId, loc.span, lang, loc.tractate);
+  return MESSAGES[lang].wholeSectionRef(talmudRefLabel(loc.talmud, loc.sectionId, null, lang, loc.tractate), loc.talmud === 'bavli' ? 'amud' : 'halakha');
+};
 
 /** Parallels for exactly the open span (falls back to anything overlapping it). */
 function useSpanGroups(loc: ReaderLocation) {
@@ -223,7 +229,7 @@ export function CompanionPane(props: CompanionPaneProps) {
   const canDiff = Boolean(resolved.data?.passage && loc.span);
   const total = groups.data?.reduce((n, g) => n + g.entries.length, 0) ?? 0;
   const { t, lang, dir } = useI18n();
-  const source = sourceLabel(loc, lang);
+  const source = sourceLabel(loc, lang, props.sectionLength);
 
   // Reset the companion scroll position whenever its content changes.
   useEffect(() => {

@@ -16,7 +16,8 @@ interface ReaderPaneProps {
   section: Section;
   tractate?: TractateId;
   railSpans: MarginSpan[];
-  wholeSpans: MarginSpan[];
+  /** Keys of rail spans that cover the whole section: badges beside line 1, no bracket (D-046). */
+  wholeKeys: ReadonlySet<string>;
   hasParallels: boolean;
   allFiltered: boolean;
   mode: DisplayMode;
@@ -48,7 +49,7 @@ function SectionNav({ section, onNavigate, position }: { section: Section; onNav
 }
 
 export function ReaderPane(props: ReaderPaneProps) {
-  const { section, tractate = 'berakhot', railSpans, wholeSpans, mode, highlight, activeSpanKey, compact, onOpen, onNavigateSection, footer } = props;
+  const { section, tractate = 'berakhot', railSpans, wholeKeys, mode, highlight, activeSpanKey, compact, onOpen, onNavigateSection, footer } = props;
   const rowEls = useRef(new Map<number, HTMLElement>());
   const columnRef = useRef<HTMLDivElement>(null);
   const gutter = railWidth(compact);
@@ -86,14 +87,7 @@ export function ReaderPane(props: ReaderPaneProps) {
           </div>
         )}
         <div className="px-3">
-          <SectionNotes
-            talmud={section.talmud}
-            wholeSpans={wholeSpans}
-            empty={!props.hasParallels}
-            allFiltered={props.allFiltered}
-            activeKey={activeSpanKey}
-            onOpen={onOpen}
-          />
+          <SectionNotes talmud={section.talmud} empty={!props.hasParallels} allFiltered={props.allFiltered} />
         </div>
       </header>
 
@@ -114,6 +108,8 @@ export function ReaderPane(props: ReaderPaneProps) {
         ))}
         <MarginRail
           spans={railSpans}
+          wholeKeys={wholeKeys}
+          unit={section.talmud === 'bavli' ? 'amud' : 'halakha'}
           rowEls={rowEls}
           columnRef={columnRef}
           layoutKey={`${tractate}|${section.talmud}|${section.sectionId}|${mode}`}
