@@ -14,6 +14,8 @@ Before proposing plans or writing code, always read:
 
 - GEMINI.md (parallel operating rules for Google Antigravity / Gemini agents; keep both manuals in sync)
 
+**Five-doc lockstep rule:** `DECISIONS.md`, `TASKS.md`, `ARCHITECTURE.md`, `CLAUDE.md`, and `GEMINI.md` must agree. Every architectural or data-pipeline change updates `TASKS.md` and appends a concise `DECISIONS.md` entry, plus `ARCHITECTURE.md` (and `SPEC.md`), `CLAUDE.md`, and `GEMINI.md` whenever contracts, figures, or boundaries change, **in the same commit as the code**. Routine Yefeh Einayim batches update `TASKS.md` only. A rule added to one agent manual is added to the other in the same commit.
+
 Never silently change scope or violate a logged decision. If you hit a constraint that conflicts with SPEC.md or ARCHITECTURE.md, pause and explain the trade-off in plain language before proceeding.
 
 ## 2. Working Style & Communication
@@ -54,6 +56,10 @@ Never silently change scope or violate a logged decision. If you hit a constrain
 
 - **Dual-Layer Text Cleaning, No Bold Hebrew & Reader Word-Diff Rules (D-012, D-020, D-039):** Clean Hebrew via `cleanHebrewText()` (unwrapping `<b>`/`<strong>` so Hebrew never renders bold — emphasis is reserved strictly for Diff/arrival highlights) and English via `cleanText()` in `src/lib/sanitizeSefariaText.ts` (re-exported by `scripts/cleanText.ts` and used by `src/lib/sefariaLiveClient.ts`), removing footnote tags *together with their inner text*. Also sanitize rendered HTML in the UI with `dompurify` in `SafeHtml.tsx` allowing only `['b', 'i', 'em', 'strong', 'br']` (with `stripBold` on Hebrew `SegmentRow` renders and normal weight CSS on `.he-text b, .he-text strong`). In `src/core/hebrewDiff.ts`, reader diffing (`diffHebrewLines` via `normalizeDiffWord` / `diffTokensMatch` / `alignDiffTokens`) treats leading conjunction `ו-` as equivalent on identical stems (`≥ 2` letters) while preserving genuine spelling/orthographic variants and non-`ו` prefixes as highlighted diffs, using phrase-anchored contiguity-weighted alignment, orphan stop-word guarding, and `±4` local transposition (keeping `normalizeHebrewWord` / `foldMatres` / `lcsMatch` intact for offline scoring).
 
+- **UI & Attribution Invariants (D-031, D-033, D-037, D-040):** The Home Screen at `/` makes **zero network requests** on load (no external fonts, images, or APIs; enforced in `tests/ui.test.tsx`). Hebrew UI strings in `MESSAGES.he` (`src/app/i18n.ts`) and every `titleHe` in `public/data/connections.json` contain **0 Latin `[A-Za-z]` characters** (`tests/i18n.test.ts`, `tests/dataLayer.test.ts`). Preserve the locally bundled `public/assets/sefaria-badge.png` (served as `/assets/sefaria-badge.png`, never hot-linked), the non-affiliation notice, and the `CC-BY` links modification disclosure in `HomeScreen.tsx`, `AttributionFooter.tsx`, and `AboutDialog.tsx` (EN and pure HE).
+
+- **Secret Hygiene (D-040):** Offline Node/TSX fetchers send Sefaria headers only through `scripts/lib/sefariaHeaders.ts` (`sefariaFetchHeaders`), which reads the optional `SEFARIA_API_KEY` from `process.env` or the untracked, gitignored `.env.local` into `x-api-key`. Never print, log, echo, or commit the key or the contents of `.env.local` (check only presence or byte size). The browser `SefariaLiveClient` stays header-free and key-free (no `import.meta.env` secrets, no CORS preflight); nothing under `src/` may read `SEFARIA_API_KEY`.
+
 - **Explicit Directionality:** Keep the outer frame LTR; set dir="rtl" lang="he" explicitly on every Hebrew block. Place primary pane on the left and companion pane on the right explicitly.
 
 - **Scroll Preservation:** Toggling between Bilingual and Hebrew-Only applies to both panes and anchors vertical scroll to the currently visible segment ID.
@@ -67,3 +73,14 @@ Never silently change scope or violate a logged decision. If you hit a constrain
 - Never weaken or delete a failing golden-set test to make a build pass; fix the data pipeline or matching logic instead (or flag a genuinely missing Sefaria link to the user for review).
 
 - Run npm test and confirm all tests pass before marking any milestone complete.
+
+## 7. Verification & Git Hygiene
+
+Before committing or pushing to `main` (Vercel auto-deploys on push):
+
+1. `npm run build:data` (when data or the pipeline may have changed) and confirm `git status public/data` is clean unless a data-pipeline or curated-batch change was intentionally made.
+2. `npm run typecheck`: 0 TypeScript errors.
+3. `npm test`: 100% passing Vitest suite (never skip or weaken failing tests).
+4. `npm run build`: clean production Vite bundle.
+5. **Explicit-path staging only:** stage named paths (e.g. `git add src scripts tests package.json CLAUDE.md GEMINI.md TASKS.md DECISIONS.md ARCHITECTURE.md`, plus `public/data` / `raw/` paths when data intentionally changes). **Never** `git add .`, `git add -A`, or `git commit -a`. Never stage `.env*`, local `.pdf` files, `Yafeh Enyayim/` scans, or `raw/audits/` (all gitignored; keep them that way).
+6. **Dual-remote push:** push `main` to **both** `origin` (`natefein/beinhatalmudim`) and `rabbinate` (`rabbinate/beinhatalmudim`, the remote Vercel deploys from): `git push origin main && git push rabbinate main`. Confirm both remotes match local `main` afterwards.

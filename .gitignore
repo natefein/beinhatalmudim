@@ -3,3 +3,10 @@ dist/
 .DS_Store
 Yafeh Enyayim/
 raw/audits/
+
+# Secrets: SEFARIA_API_KEY lives in .env.local (read by scripts/lib/sefariaHeaders.ts); never commit
+.env
+.env*.local
+
+# Local reference PDFs at the repo root (source scans / notes, not app assets)
+/*.pdf
