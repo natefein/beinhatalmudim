@@ -199,6 +199,11 @@ export interface Messages {
   sourcesAndLicenses: string;
   courtesyOf: string;
   sefaria: string;
+  sefariaBadgeAlt: string;
+  independentProject: string;
+  linksModifiedNotice: string;
+  sefariaUsagePolicy: string;
+  editionLicensesNote: string;
   nonCommercial: string;
   companionEditions: (n: number) => string;
   snapshotExported: (date: string) => string;
@@ -444,6 +449,14 @@ const en: Messages = {
   sourcesAndLicenses: 'Sources and licenses',
   courtesyOf: 'Texts and links courtesy of',
   sefaria: 'Sefaria',
+  sefariaBadgeAlt: 'Powered by Sefaria',
+  independentProject:
+    'Bein haTalmudim is an independent project powered by Sefaria data and APIs; it is not built by, endorsed by, or affiliated with Sefaria.',
+  linksModifiedNotice:
+    'Sefaria’s CC-BY links data has been modified in this catalog (deduplication, normalization, Mesoret HaShas, Tosefta Kifshutah, and build-time span expansion).',
+  sefariaUsagePolicy: 'Sefaria Name & Logo Usage Guidelines',
+  editionLicensesNote:
+    'Individual text editions carry their own licenses (such as CC-BY on Lieberman Tosefta editions, public domain, or unverified/restricted editions).',
   nonCommercial: 'Non-commercial use only.',
   companionEditions: (n) => `Tosefta & Midrash editions (${n})`,
   snapshotExported: (d) => `Snapshot exported ${d}.`,
@@ -689,6 +702,14 @@ const he: Messages = {
   sourcesAndLicenses: 'מקורות ורישיונות',
   courtesyOf: 'הטקסטים והקישורים באדיבות',
   sefaria: 'ספריא (Sefaria)',
+  sefariaBadgeAlt: 'מופעל באמצעות ספריא',
+  independentProject:
+    'בין התלמודים הוא מיזם עצמאי המופעל באמצעות נתוני ספריא וממשקיה; הוא אינו נבנה על ידי ספריא, אינו מאושר על ידה ואינו משויך אליה.',
+  linksModifiedNotice:
+    'נתוני הקישורים של ספריא ברישיון ייחוס פתוח עברו התאמות בקטלוג זה (ניפוי כפילויות, נרמול, שילוב מסורת הש״ס ותוספתא כפשוטה, והרחבת טווחים בזמן הבנייה).',
+  sefariaUsagePolicy: 'הנחיות השימוש בשם ובסמליל של ספריא',
+  editionLicensesNote:
+    'למהדורות הטקסט השונות רישיונות משלהן (כגון רישיון ייחוס פתוח במהדורת ליברמן לתוספתא, נחלת הכלל, או מהדורות בעלות תנאי שימוש מוגבלים או טרם מאומתים).',
   nonCommercial: 'לשימוש לא מסחרי בלבד.',
   companionEditions: (n) => `מהדורות התוספתא והמדרש (${n})`,
   snapshotExported: (d) => `הנתונים נלקחו מספריא בתאריך ${d}.`,

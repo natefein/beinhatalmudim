@@ -179,11 +179,21 @@ describe('scroll anchor', () => {
 
 // ---------------------------------------------------------------- attribution (D-010, D-018)
 describe('AttributionFooter', () => {
-  it('credits Sefaria, the pinned Talmud editions with licenses, and only used companion editions', () => {
+  it('credits Sefaria, renders the local badge, discloses CC-BY link modifications and non-affiliation, and lists only used editions', () => {
     const m = manifest();
     render(<AttributionFooter manifest={m} />);
     const footer = screen.getByRole('contentinfo', { name: 'Sources and licenses' });
     expect(within(footer).getByRole('link', { name: 'Sefaria' }).getAttribute('href')).toBe('https://www.sefaria.org');
+    const badge = within(footer).getByAltText('Powered by Sefaria') as HTMLImageElement;
+    expect(badge.getAttribute('src')).toBe('/assets/sefaria-badge.png');
+    expect(badge.closest('a')?.getAttribute('href')).toBe('https://www.sefaria.org');
+    expect(footer.textContent).toContain('independent project powered by Sefaria data and APIs');
+    expect(footer.textContent).toContain('not built by, endorsed by, or affiliated with Sefaria');
+    expect(footer.textContent).toContain('CC-BY links data has been modified');
+    expect(footer.textContent).toContain('Individual text editions carry their own licenses');
+    expect(within(footer).getByRole('link', { name: 'Sefaria Name & Logo Usage Guidelines' }).getAttribute('href')).toBe(
+      'https://developers.sefaria.org/docs/usage-of-our-name-and-logo',
+    );
     expect(footer.textContent).toContain('William Davidson');
     expect(footer.textContent).toContain('CC-BY-NC');
     expect(footer.textContent).toContain('Guggenheimer');
@@ -214,8 +224,9 @@ describe('HomeScreen', () => {
     expect(document.querySelector('header')).toBeNull();
     expect(screen.queryByRole('button', { name: 'Bilingual' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Tosefta' })).toBeNull();
-    // Zero network / repository requests on `/` initial render
+    // Zero network / repository requests and no eager badge image on `/` initial render
     expect(loader).not.toHaveBeenCalled();
+    expect(document.querySelector('img')).toBeNull();
 
     // Clicking About opens AboutDialog cleanly without changing the URL
     fireEvent.click(screen.getByRole('button', { name: 'About Bein haTalmudim' }));
@@ -695,6 +706,12 @@ describe('About dialog', () => {
     expect(d.textContent).toMatch(/Yefeh Einayim/);
     expect(d.textContent).toMatch(/Tosefta Kifshutah/);
     expect(d.textContent).toMatch(/all parallels between Talmud Bavli and Talmud Yerushalmi/);
+    expect(d.textContent).toContain('independent project powered by Sefaria data and APIs');
+    expect(d.textContent).toContain('CC-BY links data has been modified');
+    expect(within(d).getByAltText('Powered by Sefaria').getAttribute('src')).toBe('/assets/sefaria-badge.png');
+    expect(within(d).getByRole('link', { name: 'Sefaria Name & Logo Usage Guidelines' }).getAttribute('href')).toBe(
+      'https://developers.sefaria.org/docs/usage-of-our-name-and-logo',
+    );
     within(d).getAllByText('בין התלמודים').forEach((el) => {
       expect(el.getAttribute('dir')).toBe('rtl');
       expect(el.getAttribute('lang')).toBe('he');
@@ -836,7 +853,12 @@ describe('Interface language (ע / E)', () => {
     expect(footer.getAttribute('dir')).toBe('rtl');
     expect(footer.getAttribute('lang')).toBe('he');
     expect(footer.textContent).toContain('הטקסטים והקישורים באדיבות');
+    expect(footer.textContent).toContain('מיזם עצמאי המופעל באמצעות נתוני ספריא');
     expect(footer.textContent).toContain('לשימוש לא מסחרי בלבד');
+    expect(within(footer).getByAltText('מופעל באמצעות ספריא').getAttribute('src')).toBe('/assets/sefaria-badge.png');
+    expect(within(footer).getByRole('link', { name: 'הנחיות השימוש בשם ובסמליל של ספריא' }).getAttribute('href')).toBe(
+      'https://developers.sefaria.org/docs/usage-of-our-name-and-logo',
+    );
     // Official edition and license identifiers stay exact, isolated as LTR English.
     const ids = [...footer.querySelectorAll('bdi[lang="en"][dir="ltr"]')].map((e) => e.textContent).join(' ');
     expect(ids).toContain('William Davidson');
@@ -853,7 +875,11 @@ describe('Interface language (ע / E)', () => {
     expect(d.textContent).toContain('58 הלכות בירושלמי (655 שורות)');
     expect(d.textContent).toContain('יפה עיניים');
     expect(d.textContent).toContain('תוספתא כפשוטה');
-    // Hebrew About prose itself contains zero stray Latin letters
+    // Hebrew About prose itself contains zero stray Latin letters, and badge alt is pure Hebrew
+    expect(within(d).getByAltText('מופעל באמצעות ספריא').getAttribute('src')).toBe('/assets/sefaria-badge.png');
+    expect(within(d).getByRole('link', { name: 'הנחיות השימוש בשם ובסמליל של ספריא' }).getAttribute('href')).toBe(
+      'https://developers.sefaria.org/docs/usage-of-our-name-and-logo',
+    );
     expect(d.querySelector('[data-about-body="he"]')!.textContent).not.toMatch(/[A-Za-z]/);
     fireEvent.click(within(d).getByRole('button', { name: 'סגירת חלון האודות' }));
     await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());

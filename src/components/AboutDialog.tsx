@@ -8,6 +8,8 @@ import { type ReactNode, useEffect, useRef } from 'react';
 import { CONTACT_EMAIL, type Messages, formatNumber, useI18n } from '../app/i18n';
 import type { DataManifest } from '../core/types';
 
+const SEFARIA_USAGE_URL = 'https://developers.sefaria.org/docs/usage-of-our-name-and-logo';
+
 interface AboutDialogProps {
   open: boolean;
   onClose: () => void;
@@ -216,9 +218,29 @@ function AboutEn({ t, counts: c }: { t: Messages; counts: Counts }) {
         </li>
       </Section>
 
-      <p className="mt-6 text-xs leading-relaxed text-muted">
-        Texts and links courtesy of Sefaria (including the William Davidson Talmud, Guggenheimer’s Jerusalem Talmud, and companion Tosefta and Midrash editions). Full sources and licenses are listed at the bottom of every page.
-      </p>
+      <div className="mt-6 space-y-2 rounded-lg border border-zinc-200 bg-chrome/40 p-3.5 text-xs leading-relaxed text-muted">
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+          <p className="min-w-0 flex-1">{t.independentProject}</p>
+          <a
+            href="https://www.sefaria.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center rounded border border-zinc-200 bg-white p-0.5 transition-opacity hover:opacity-90"
+          >
+            <img src="/assets/sefaria-badge.png" alt={t.sefariaBadgeAlt} width={462} height={240} className="h-5 w-auto rounded-[2px]" />
+          </a>
+        </div>
+        <p>
+          {t.linksModifiedNotice}{' '}
+          <a href={SEFARIA_USAGE_URL} target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
+            {t.sefariaUsagePolicy}
+          </a>
+          .
+        </p>
+        <p>
+          Texts and links courtesy of Sefaria (including the William Davidson Talmud, Guggenheimer’s Jerusalem Talmud, and companion Tosefta and Midrash editions). {t.editionLicensesNote} Full sources and licenses are listed at the bottom of every page.
+        </p>
+      </div>
     </>
   );
 }
@@ -256,9 +278,29 @@ function AboutHe({ t, counts: c }: { t: Messages; counts: Counts }) {
         </li>
       </Section>
 
-      <p className="mt-6 text-sm leading-relaxed text-muted">
-        הטקסטים והקישורים באדיבות ספריא (ובהם התלמוד הבבלי במהדורת ויליאם דוידסון, הירושלמי בתרגום גוגנהיימר, ומהדורות התוספתא והמדרש). פירוט מלא של המקורות והרישיונות מופיע בתחתית כל עמוד.
-      </p>
+      <div className="mt-6 space-y-2 rounded-lg border border-zinc-200 bg-chrome/40 p-3.5 text-sm leading-relaxed text-muted">
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+          <p className="min-w-0 flex-1">{t.independentProject}</p>
+          <a
+            href="https://www.sefaria.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center rounded border border-zinc-200 bg-white p-0.5 transition-opacity hover:opacity-90"
+          >
+            <img src="/assets/sefaria-badge.png" alt={t.sefariaBadgeAlt} width={462} height={240} className="h-5 w-auto rounded-[2px]" />
+          </a>
+        </div>
+        <p>
+          {t.linksModifiedNotice}{' '}
+          <a href={SEFARIA_USAGE_URL} target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
+            {t.sefariaUsagePolicy}
+          </a>
+          .
+        </p>
+        <p>
+          הטקסטים והקישורים באדיבות ספריא (ובהם התלמוד הבבלי במהדורת ויליאם דוידסון, הירושלמי בתרגום גוגנהיימר, ומהדורות התוספתא והמדרש). {t.editionLicensesNote} פירוט מלא של המקורות והרישיונות מופיע בתחתית כל עמוד.
+        </p>
+      </div>
     </div>
   );
 }

@@ -7,8 +7,10 @@
 
 import type { ReactNode } from 'react';
 
-import { useI18n } from '../app/i18n';
+import { type Messages, useI18n } from '../app/i18n';
 import type { DataManifest, Edition, Section } from '../core/types';
+
+const SEFARIA_USAGE_URL = 'https://developers.sefaria.org/docs/usage-of-our-name-and-logo';
 
 const withLicense = (e: Edition) => (e.license && e.license !== 'unknown' ? `${e.versionTitle} (${e.license})` : e.versionTitle);
 
@@ -18,6 +20,43 @@ const Id = ({ children }: { children: ReactNode }) => (
     {children}
   </bdi>
 );
+
+function SefariaHeader({ t }: { t: Messages }) {
+  return (
+    <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+      <p>
+        {t.courtesyOf}{' '}
+        <a href="https://www.sefaria.org" target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
+          {t.sefaria}
+        </a>
+        . {t.independentProject}
+      </p>
+      <a
+        href="https://www.sefaria.org"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex shrink-0 items-center rounded border border-zinc-200 bg-white p-0.5 transition-opacity hover:opacity-90"
+      >
+        <img src="/assets/sefaria-badge.png" alt={t.sefariaBadgeAlt} width={462} height={240} className="h-5 w-auto rounded-[2px]" />
+      </a>
+    </div>
+  );
+}
+
+function SefariaDisclosures({ t }: { t: Messages }) {
+  return (
+    <div className="mt-2.5 space-y-1">
+      <p>
+        {t.linksModifiedNotice}{' '}
+        <a href={SEFARIA_USAGE_URL} target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
+          {t.sefariaUsagePolicy}
+        </a>
+        .
+      </p>
+      <p>{t.editionLicensesNote}</p>
+    </div>
+  );
+}
 
 export function AttributionFooter({
   manifest,
@@ -47,17 +86,12 @@ export function AttributionFooter({
           : 'Talmud Yerushalmi';
     return (
       <footer dir={dir} lang={lang} className="mt-10 border-t border-rule px-3 pt-5 text-xs leading-relaxed text-muted" aria-label={t.sourcesAndLicenses}>
-        <p>
-          {t.courtesyOf}{' '}
-          <a href="https://www.sefaria.org" target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
-            {t.sefaria}
-          </a>
-          .
-        </p>
+        <SefariaHeader t={t} />
         <p className="mt-1.5">
           <span className="text-ink-soft">{talmudHeading}:</span> <Id>{activeEditions.map(withLicense).join('; ')}</Id>.
           {hasNc ? ` ${t.nonCommercial}` : ''}
         </p>
+        <SefariaDisclosures t={t} />
         <p className="mt-3">
           {t.liveFetchedFromSefaria}
           {onOpenAbout && (
@@ -116,13 +150,7 @@ export function AttributionFooter({
   const date = manifest.snapshot.exportedAt.slice(0, 10);
   return (
     <footer dir={dir} lang={lang} className="mt-10 border-t border-rule px-3 pt-5 text-xs leading-relaxed text-muted" aria-label={t.sourcesAndLicenses}>
-      <p>
-        {t.courtesyOf}{' '}
-        <a href="https://www.sefaria.org" target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-2 hover:text-ink-soft">
-          {t.sefaria}
-        </a>
-        .
-      </p>
+      <SefariaHeader t={t} />
       <p className="mt-1.5">
         <span className="text-ink-soft">{lang === 'he' ? 'תלמוד בבלי' : 'Talmud Bavli'}:</span>{' '}
         <Id>
@@ -152,6 +180,7 @@ export function AttributionFooter({
           </ul>
         </details>
       )}
+      <SefariaDisclosures t={t} />
       <p className="mt-3">
         {lang === 'he' ? (
           <>
