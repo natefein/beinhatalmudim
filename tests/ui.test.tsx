@@ -224,9 +224,15 @@ describe('HomeScreen', () => {
     expect(document.querySelector('header')).toBeNull();
     expect(screen.queryByRole('button', { name: 'Bilingual' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'Tosefta' })).toBeNull();
-    // Zero network / repository requests and no eager badge image on `/` initial render
+    // Zero network / repository requests on `/` initial render; footer renders local Sefaria badge only
     expect(loader).not.toHaveBeenCalled();
-    expect(document.querySelector('img')).toBeNull();
+    const footer = screen.getByRole('contentinfo');
+    const badge = within(footer).getByAltText('Powered by Sefaria');
+    expect(badge.getAttribute('src')).toBe('/assets/sefaria-badge.png');
+    expect(badge.closest('a')?.getAttribute('href')).toBe('https://www.sefaria.org');
+    for (const img of Array.from(document.querySelectorAll('img'))) {
+      expect(img.getAttribute('src')).toMatch(/^\/assets\//);
+    }
 
     // Clicking About opens AboutDialog cleanly without changing the URL
     fireEvent.click(screen.getByRole('button', { name: 'About Bein haTalmudim' }));
@@ -296,8 +302,13 @@ describe('HomeScreen', () => {
     expect(screen.getByLabelText('מסכת')).toBeTruthy();
     expect(screen.getByLabelText('דף')).toBeTruthy();
     expect(screen.getByRole('button', { name: /פתח/ })).toBeTruthy();
-    // Main home surface has zero Latin letters in Hebrew UI mode
+    // Main home surface has zero Latin letters in Hebrew UI mode, and footer shows localized Sefaria badge
     expect(screen.getByRole('main').textContent).not.toMatch(/[A-Za-z]/);
+    const footer = screen.getByRole('contentinfo');
+    expect((footer.textContent ?? '').replace(/\(Sefaria\)/g, '')).not.toMatch(/[A-Za-z]/);
+    const badge = within(footer).getByAltText('מופעל באמצעות ספריא');
+    expect(badge.getAttribute('src')).toBe('/assets/sefaria-badge.png');
+    expect(badge.getAttribute('alt')).not.toMatch(/[A-Za-z]/);
   });
 });
 

@@ -269,11 +269,23 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onOpenUpdates, onOpenCo
       </main>
 
       <footer dir={dir} className="shrink-0 px-4 pb-5 text-center text-xs text-muted">
-        {t.courtesyOf}{' '}
-        <a href="https://www.sefaria.org" target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-4 hover:text-ink">
-          {t.sefaria}
-        </a>
-        .
+        <div className="inline-flex flex-wrap items-center justify-center gap-x-2.5 gap-y-2">
+          <span>
+            {t.courtesyOf}{' '}
+            <a href="https://www.sefaria.org" target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-4 hover:text-ink">
+              {t.sefaria}
+            </a>
+            .
+          </span>
+          <a
+            href="https://www.sefaria.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center rounded border border-zinc-200 bg-white p-0.5 transition-opacity hover:opacity-90"
+          >
+            <img src="/assets/sefaria-badge.png" alt={t.sefariaBadgeAlt} width={462} height={240} className="h-5 w-auto rounded-[2px]" />
+          </a>
+        </div>
       </footer>
     </div>
   );
