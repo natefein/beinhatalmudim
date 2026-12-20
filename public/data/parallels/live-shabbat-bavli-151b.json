@@ -162,6 +162,38 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-151b.7_8--tosefta-shabbat-lieberman-17.19",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 151b:7-8"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 17",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 17:19",
+      "heRef": "תוספתא שבת (ליברמן) י״ז:י״ט"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).17.19",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 17:19"
+  },
+  {
     "id": "p-shabbat-151b.8--tosefta-shabbat-lieberman-15.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -195,38 +227,6 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Shabbat 15:5:2",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.15.5.2"
-  },
-  {
-    "id": "p-shabbat-151b.8--tosefta-shabbat-lieberman-17.19",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "151b",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Shabbat 151b:8"
-    },
-    "targetRef": {
-      "corpus": "tosefta",
-      "book": "Tosefta Shabbat (Lieberman)",
-      "sectionId": "Tosefta Shabbat (Lieberman) 17",
-      "startSegment": 19,
-      "endSegment": 19,
-      "canonicalRef": "Tosefta Shabbat (Lieberman) 17:19",
-      "heRef": "תוספתא שבת (ליברמן) י״ז:י״ט"
-    },
-    "category": "tosefta",
-    "sources": [
-      "tosefta"
-    ],
-    "linkTypes": [
-      "related"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).17.19",
-    "reverseId": null,
-    "snippetId": "Tosefta Shabbat (Lieberman) 17:19"
   },
   {
     "id": "p-shabbat-151b.8--tosefta-shabbat-18.11",
@@ -291,38 +291,6 @@
     "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.19.3",
     "reverseId": null,
     "snippetId": "Bamidbar Rabbah 19:3"
-  },
-  {
-    "id": "p-shabbat-151b.8--bereshit-rabbah-34.12",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "151b",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Shabbat 151b:8"
-    },
-    "targetRef": {
-      "corpus": "midrash",
-      "book": "Bereshit Rabbah",
-      "sectionId": "Bereshit Rabbah 34",
-      "startSegment": 12,
-      "endSegment": 12,
-      "canonicalRef": "Bereshit Rabbah 34:12",
-      "heRef": "בראשית רבה ל״ד:י״ב"
-    },
-    "category": "midrash",
-    "sources": [
-      "midrash"
-    ],
-    "linkTypes": [
-      "mesorat hashas"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.34.12",
-    "reverseId": null,
-    "snippetId": "Bereshit Rabbah 34:12"
   },
   {
     "id": "p-shabbat-151b.8--kohelet-rabbah-5.10.2",
@@ -420,6 +388,38 @@
     "reverseId": null,
     "snippetId": "Kiddushin 82b:3-4",
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-151b.8_9--bereshit-rabbah-34.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 151b:8-9"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 34",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Bereshit Rabbah 34:12",
+      "heRef": "בראשית רבה ל״ד:י״ב"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.34.12",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 34:12"
   },
   {
     "id": "p-shabbat-151b.9--tosefta-shabbat-lieberman-17.19",

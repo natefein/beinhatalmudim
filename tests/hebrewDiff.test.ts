@@ -5,9 +5,12 @@ import { beforeAll, describe, expect, it } from 'vitest';
 
 import {
   LOW_OVERLAP_THRESHOLD,
-  foldMatres,
+  alignDiffTokens,
   diffHebrewLines,
+  diffTokensMatch,
+  foldMatres,
   lcsMatch,
+  normalizeDiffWord,
   normalizeHebrewWord,
   phraseWords,
   tokenizeWords,
@@ -135,7 +138,7 @@ describe('diffHebrewLines on Berakhot', () => {
     sifra = await linesFor('bavli', '2a', 13, 13, 'p-b-2a.13--sifra-emor-chapter-4-8');
     mishnah = await linesFor('bavli', '2a', 1, 5, 'p-b-2a.1_5--y-1.1.1');
     thematic = await linesFor('bavli', '3b', 1, 32, 'p-b-3b.1_32--y-3.1.25');
-    tosefta = await linesFor('bavli', '3b', 11, 11, 'p-b-3b.11--tosefta-berakhot-1.3');
+    tosefta = await linesFor('bavli', '3b', 10, 11, 'p-b-3b.10_11--tosefta-berakhot-1.3');
   });
 
   it('matches vocalized Bavli 2a:13 against the unvocalized Sifra, Emor 4:8', () => {
@@ -175,8 +178,9 @@ describe('diffHebrewLines on Berakhot', () => {
     expect(a.filter(Boolean).length / a.length).toBeLessThan(0.25);
   });
 
-  it('matches the verse across plene/defective spelling in Berakhot 3b:11 vs Tosefta Berakhot 1:3', () => {
-    // compare through the normalizer: stored text may order combining marks differently
+  it('preserves plene/defective spelling differences in Berakhot 3b:10-11 vs Tosefta Berakhot 1:3 while matching shared phrases (D-039)', () => {
+    // Under D-039, reader diff intentionally highlights orthographic/plene-defective variants
+    // (הָאַשְׁמֹרֶת vs האשמורת) while keeping foldMatres intact in normalizeHebrewWord for offline scoring.
     const norms = (lines: string[]) => lines.flatMap(tokenizeWords).map((t) => t.raw);
     const bavli = norms(tosefta.a).find((w) => normalizeHebrewWord(w) === normalizeHebrewWord('הָאַשְׁמֹרֶת'));
     const tos = norms(tosefta.b).find((w) => normalizeHebrewWord(w) === normalizeHebrewWord('האשמורת'));
@@ -185,11 +189,13 @@ describe('diffHebrewLines on Berakhot', () => {
     expect(tos).toBe('האשמורת'); // unvocalized, plene in the Tosefta
     const d = diffHebrewLines(tosefta.a, tosefta.b);
     expect(d.lowOverlap).toBe(false);
-    expect(uniqueWords(d.a)).not.toContain(bavli);
-    expect(uniqueWords(d.b)).not.toContain(tos);
-    // the whole phrase אין תיכונה אלא שיש לפניה ולאחריה is shared, not just the verse
-    const bavliUnique = uniqueWords(d.a).map(normalizeHebrewWord);
-    for (const w of ['לפניה', 'ולאחריה']) expect(bavliUnique).not.toContain(normalizeHebrewWord(w));
+    expect(uniqueWords(d.a)).toContain(bavli);
+    expect(uniqueWords(d.b)).toContain(tos);
+    // Shared running phrases across both split segments (3b:10 + 3b:11) match cleanly
+    const bavliUnique = uniqueWords(d.a).map(normalizeDiffWord);
+    for (const w of ['ארבע', 'משמרות', 'הוי', 'הלילה', 'לפניה', 'ולאחריה']) {
+      expect(bavliUnique).not.toContain(normalizeDiffWord(w));
+    }
   });
 
   it('flags a thematic parallel (Berakhot 3b:1-32 vs Yerushalmi 3:1:25) as low overlap and highlights nothing', () => {
@@ -217,5 +223,102 @@ describe('diffHebrewLines on Berakhot', () => {
     expect(d.overlap).toBe(0);
     expect(d.lowOverlap).toBe(true);
     expect(uniqueWords(d.b)).toEqual([]);
+  });
+});
+
+describe('D-039: phrase-anchored alignment, leading-waw equivalence & local transposition', () => {
+  const MK_7B_6 =
+    'רַבִּי יוֹסֵי בְּרַבִּי יְהוּדָה אוֹמֵר: שִׁבְעָה יְמֵי סְפִירוֹ, קַל וָחוֹמֶר לִימֵי חִלּוּטוֹ.';
+  const MK_7B_7 =
+    'וְאָמַר רַבִּי חִיָּיא, דַּנְתִּי לִפְנֵי רַבִּי: לִימַּדְתָּנוּ רַבֵּינוּ, יוֹתָם לֹא הָיָה לוֹ לְעוּזִּיָּהוּ אֶלָּא בִּימֵי חִלּוּטוֹ, אָמַר לוֹ: אַף אֲנִי כָּךְ אָמַרְתִּי.';
+  const TOS_NEGAIM_8_7 =
+    'מצורע מותר בתשמיש המטה במי גמרו ואסור בימי ספרו רבי יוסי ברבי יהודה אומר אף בימי ספרו אסור ק"ו בימי גמרו. אמר רבי חייא אמרתי לפני רבי שלא היה לו יותם לעוזיה אלא בימי חלוטו אמר לו אף אני כך אמרתי.';
+
+  it('treats leading conjunction ו- as equivalent on identical stems while preserving spelling variants and non-ו prefixes', () => {
+    expect(diffTokensMatch(normalizeDiffWord('וְרַבִּי'), normalizeDiffWord('רבי'))).toBe(true);
+    expect(diffTokensMatch(normalizeDiffWord('וְאָמַר'), normalizeDiffWord('אמר'))).toBe(true);
+    expect(diffTokensMatch(normalizeDiffWord('וורבי'), normalizeDiffWord('ורבי'))).toBe(true);
+    expect(diffTokensMatch(normalizeDiffWord('וּוָתִיקִין'), normalizeDiffWord('ותיקין'))).toBe(true);
+
+    // Genuine orthographic/spelling variants MUST remain distinct
+    expect(diffTokensMatch(normalizeDiffWord('לְעוּזִּיָּהוּ'), normalizeDiffWord('לעוזיה'))).toBe(false);
+    expect(diffTokensMatch(normalizeDiffWord('סְפִירוֹ'), normalizeDiffWord('ספרו'))).toBe(false);
+    expect(diffTokensMatch(normalizeDiffWord('חִיָּיא'), normalizeDiffWord('חיא'))).toBe(false);
+    expect(diffTokensMatch(normalizeDiffWord('דבריהם'), normalizeDiffWord('דבריהן'))).toBe(false);
+
+    // Non-ו prefixes and 1-letter stems MUST remain distinct
+    expect(diffTokensMatch(normalizeDiffWord('שלא'), normalizeDiffWord('לא'))).toBe(false);
+    expect(diffTokensMatch(normalizeDiffWord('דאמר'), normalizeDiffWord('אמר'))).toBe(false);
+    expect(diffTokensMatch(normalizeDiffWord('באמר'), normalizeDiffWord('אמר'))).toBe(false);
+    expect(diffTokensMatch(normalizeDiffWord('וכ'), normalizeDiffWord('כ'))).toBe(false);
+  });
+
+  it('aligns Moed Katan 7b:7 vs Tosefta Negaim 8:7 cleanly without stealing רבי or flagging transposed יותם', () => {
+    const d = diffHebrewLines([MK_7B_7], [TOS_NEGAIM_8_7]);
+    expect(d.lowOverlap).toBe(false);
+
+    const aLine = d.a[0]!;
+    const bLine = d.b[0]!;
+    const aUnique = uniqueWords(d.a).map(normalizeDiffWord);
+    const bUnique = uniqueWords(d.b).map(normalizeDiffWord);
+
+    // 1. "וְאָמַר רַבִּי חִיָּיא" <-> "אמר רבי חייא" all match cleanly (0 highlights)
+    expect(aLine.unique.slice(0, 3)).toEqual([false, false, false]);
+    const bAmarRabiChiyaIdx = bLine.tokens.findIndex(
+      (t, i) =>
+        normalizeDiffWord(t.raw) === 'אמר' &&
+        normalizeDiffWord(bLine.tokens[i + 1]?.raw ?? '') === 'רבי' &&
+        normalizeDiffWord(bLine.tokens[i + 2]?.raw ?? '') === 'חייא',
+    );
+    expect(bAmarRabiChiyaIdx).toBeGreaterThan(10);
+    expect(bLine.unique.slice(bAmarRabiChiyaIdx, bAmarRabiChiyaIdx + 3)).toEqual([false, false, false]);
+
+    // 2. Tosefta's entire unmatched opening (including "רבי יוסי ברבי יהודה אומר") stays 100% highlighted
+    expect(bLine.unique.slice(0, bAmarRabiChiyaIdx).every(Boolean)).toBe(true);
+
+    // 3. Genuine spelling and non-ו prefix variants ARE highlighted on both sides
+    expect(aUnique).toContain(normalizeDiffWord('לעוזיהו'));
+    expect(bUnique).toContain(normalizeDiffWord('לעוזיה'));
+    expect(aUnique).toContain(normalizeDiffWord('לא'));
+    expect(bUnique).toContain(normalizeDiffWord('שלא'));
+    expect(aUnique).toContain(normalizeDiffWord('דנתי'));
+    expect(aUnique).toContain(normalizeDiffWord('לימדתנו'));
+    expect(aUnique).toContain(normalizeDiffWord('רבינו'));
+    // Tosefta's "אמרתי" right after "אמר רבי חייא" is unique, while closing "אף אני כך אמרתי" is shared
+    expect(bLine.unique[bAmarRabiChiyaIdx + 3]).toBe(true);
+    expect(bLine.unique.slice(-9)).toEqual([false, false, false, false, false, false, false, false, false]);
+
+    // 4. Locally transposed "יוֹתָם" <-> "יותם" is paired (NOT highlighted on either side)
+    expect(aUnique).not.toContain(normalizeDiffWord('יותם'));
+    expect(bUnique).not.toContain(normalizeDiffWord('יותם'));
+  });
+
+  it('aligns Moed Katan 7b:6-7 vs Tosefta Negaim 8:7 while highlighting ספירו vs ספרו', () => {
+    const d = diffHebrewLines([MK_7B_6, MK_7B_7], [TOS_NEGAIM_8_7]);
+    expect(d.lowOverlap).toBe(false);
+
+    // First 5 words of 7b:6 ("רַבִּי יוֹסֵי בְּרַבִּי יְהוּדָה אוֹמֵר") match cleanly
+    expect(d.a[0]!.unique.slice(0, 5)).toEqual([false, false, false, false, false]);
+    // Orthographic variant סְפִירוֹ vs ספרו stays highlighted on both sides
+    expect(uniqueWords(d.a).map(normalizeDiffWord)).toContain(normalizeDiffWord('ספירו'));
+    expect(uniqueWords(d.b).map(normalizeDiffWord)).toContain(normalizeDiffWord('ספרו'));
+    // Transposed יותם and phrase ואמר רבי חייא stay clean
+    expect(uniqueWords(d.a).map(normalizeDiffWord)).not.toContain(normalizeDiffWord('יותם'));
+    expect(d.a[1]!.unique.slice(0, 3)).toEqual([false, false, false]);
+  });
+
+  it('prevents isolated singleton stop-words (רבי / אמר) from punching holes across large unmatched gaps', () => {
+    const a = 'רבי שמעון פותח בשאלה חדשה לגמרי בענין אחר אמר רבי חייא לפני רבי אלא בימי חלוטו';
+    const b = 'פתיחה שונה לגמרי רבי אלעזר חולק בדבר נוסף שאינו קשור אמר רבי חייא לפני רבי אלא בימי חלוטו';
+    const aNorms = tokenizeWords(a).map((t) => normalizeDiffWord(t.raw));
+    const bNorms = tokenizeWords(b).map((t) => normalizeDiffWord(t.raw));
+    const aligned = alignDiffTokens(aNorms, bNorms);
+
+    // The stray opening "רבי" (index 0 in A, index 3 in B) is ≥ 6 tokens before "אמר רבי חייא" -> unmatched!
+    expect(aligned.aMatched[0]).toBe(false);
+    expect(aligned.bMatched[3]).toBe(false);
+    // The real shared phrase "אמר רבי חייא לפני רבי אלא בימי חלוטו" matches completely
+    expect(aligned.aMatched.slice(-8).every(Boolean)).toBe(true);
+    expect(aligned.bMatched.slice(-8).every(Boolean)).toBe(true);
   });
 });

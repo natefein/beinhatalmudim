@@ -5,12 +5,13 @@
 //   - Tier 1.2: Adjacent ±1 Standard-vs-Lieberman Tosefta deduplication (D-016 extension)
 //   - Tier 1.4: Mesoret HaShas 1-word intro-header anchor guard ("מֵיתִיבִי:", etc.)
 //   - Tier 2:   Strictly gated ±1 baseline segment snap-rescue (atomic symmetry + static snippet synthesis)
+//   - D-039:    Strictly gated ±1 baseline companion split-baraita span expansion
 
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { TRACTATES, TRACTATE_META, type TractateId, isCuratedTractate, tractateIdForBookTitle } from '../../src/app/tractates';
-import { lcsMatch, phraseWords } from '../../src/core/hebrewDiff';
+import { lcsMatch, phraseWords, tokenizeWords } from '../../src/core/hebrewDiff';
 import { hebrewNumeral } from '../../src/core/hebrewNumerals';
 import type {
   ExternalSnippet,
@@ -98,6 +99,18 @@ function extractV3HebrewSegments(raw: RawV3Text | null): string[] | null {
 const cwCache = new Map<string, Set<string>>();
 const seqCache = new Map<string, string[]>();
 const bigramCache = new Map<string, Set<string>>();
+const normTokCache = new Map<string, string[]>();
+
+function cachedNormTokens(s: string): string[] {
+  let v = normTokCache.get(s);
+  if (!v) {
+    v = tokenizeWords(s)
+      .map((t) => t.norm)
+      .filter(Boolean);
+    normTokCache.set(s, v);
+  }
+  return v;
+}
 
 function cachedContentWords(s: string): Set<string> {
   let v = cwCache.get(s);
@@ -910,5 +923,283 @@ export function applyGatedSnapRescue(params: SnapRescueParams): {
   return {
     berakhotEntries: all.filter((x) => x.pool === 'berakhot').map((x) => x.entry),
     liveEntries: all.filter((x) => x.pool === 'live').map((x) => x.entry),
+  };
+}
+
+// =============================================================================
+// D-039: Conservative Build-Time Split-Baraita ±1 Span Expansion
+// =============================================================================
+
+const EXPAND_MAX_SPAN_LEN = 2; // only narrow (<= 2 seg) baseline companion entries
+const EXPAND_MIN_ADJ_CW = 4; // adjacent segment must be substantive (>= 4 content words)
+const EXPAND_MIN_CUR_SHARED = 3; // current span must already match target (>= 3 CW)
+const EXPAND_MIN_NEW_SHARED = 3; // adjacent segment must add >= 3 new CW from unmatched target portion
+const EXPAND_MIN_NEW_PHRASE_CW = 2; // >= 2 new CW inside contiguous >=2-word phrase runs with target
+const EXPAND_MIN_ADJ_PRECISION = 0.3; // adjacent segment cannot be mostly unrelated Gemara shakla v'tarya
+const EXPAND_MIN_COVERAGE_GAIN = 0.08; // meaningful increase in target content-word coverage
+
+export interface SpanExpansionEval {
+  expand: boolean;
+  newSharedCw: number;
+  newPhraseCw: number;
+  adjPrecision: number;
+  coverageGain: number;
+}
+
+/**
+ * Pure gating predicate for D-039 split-baraita ±1 span expansion.
+ * Evaluates whether adding an adjacent primary segment `adjText` to an already-matching span
+ * `curSrcText` captures a genuinely split portion of companion baraita `tgtText`.
+ */
+export function evaluateSpanExpansion(curSrcText: string, adjText: string, tgtText: string): SpanExpansionEval {
+  const empty: SpanExpansionEval = { expand: false, newSharedCw: 0, newPhraseCw: 0, adjPrecision: 0, coverageGain: 0 };
+  const curClean = curSrcText.trim();
+  const adjClean = adjText.trim();
+  const tgtClean = tgtText.trim();
+  if (!curClean || !adjClean || !tgtClean) return empty;
+
+  const curCw = cachedContentWords(curClean);
+  const adjCw = cachedContentWords(adjClean);
+  const tgtCw = cachedContentWords(tgtClean);
+  if (adjCw.size < EXPAND_MIN_ADJ_CW || tgtCw.size < 4) return empty;
+
+  let curShared = 0;
+  for (const w of curCw) if (tgtCw.has(w)) curShared++;
+  if (curShared < EXPAND_MIN_CUR_SHARED) return empty;
+
+  const newSharedSet = new Set<string>();
+  let adjSharedTotal = 0;
+  for (const w of adjCw) {
+    if (tgtCw.has(w)) {
+      adjSharedTotal++;
+      if (!curCw.has(w)) newSharedSet.add(w);
+    }
+  }
+  const adjPrecision = adjSharedTotal / adjCw.size;
+  const coverageGain = newSharedSet.size / tgtCw.size;
+  if (
+    newSharedSet.size < EXPAND_MIN_NEW_SHARED ||
+    adjPrecision < EXPAND_MIN_ADJ_PRECISION ||
+    coverageGain < EXPAND_MIN_COVERAGE_GAIN
+  ) {
+    return {
+      expand: false,
+      newSharedCw: newSharedSet.size,
+      newPhraseCw: 0,
+      adjPrecision: Number(adjPrecision.toFixed(3)),
+      coverageGain: Number(coverageGain.toFixed(3)),
+    };
+  }
+
+  // Contiguous phrase anchor check between adjText and tgtText (full normalized tokens so
+  // tanna-attribution openings like "רבי יוסי ברבי יהודה אומר" count as real baraita phrases).
+  const adjNorms = cachedNormTokens(adjClean);
+  const tgtNorms = cachedNormTokens(tgtClean);
+  const { pairs } = lcsMatch(adjNorms, tgtNorms);
+  const newInContiguousRuns = new Set<string>();
+  for (let k = 0; k < pairs.length; k++) {
+    const [ai, bj] = pairs[k]!;
+    const prevAdj = k > 0 && pairs[k - 1]![0] === ai - 1 && pairs[k - 1]![1] === bj - 1;
+    const nextAdj = k + 1 < pairs.length && pairs[k + 1]![0] === ai + 1 && pairs[k + 1]![1] === bj + 1;
+    if ((prevAdj || nextAdj) && newSharedSet.has(adjNorms[ai]!)) {
+      newInContiguousRuns.add(adjNorms[ai]!);
+    }
+  }
+
+  const expand = newInContiguousRuns.size >= EXPAND_MIN_NEW_PHRASE_CW;
+  return {
+    expand,
+    newSharedCw: newSharedSet.size,
+    newPhraseCw: newInContiguousRuns.size,
+    adjPrecision: Number(adjPrecision.toFixed(3)),
+    coverageGain: Number(coverageGain.toFixed(3)),
+  };
+}
+
+export interface SpanExpansionParams {
+  berakhotEntries: ParallelEntry[];
+  liveEntries: ParallelEntry[];
+  ctx: BuildContext;
+  berakhotHadran: ReadonlySet<string>;
+  berakhotMishnahLines: ReadonlySet<string>;
+  liveBundles: Map<TractateId, LiveTractateBundle>;
+  lookup: BuildOfflineTextLookup;
+  notes: BuildNotes;
+}
+
+/**
+ * Offline, zero-network ±1 span expansion for split multi-segment companion baraitot (D-039).
+ * Expands narrow (<= 2 seg) baseline `tosefta`/`midrash` entries by 1 segment (`start - 1` or
+ * `end + 1`) when both primary and companion texts are cached offline and `evaluateSpanExpansion`
+ * passes all gates without colliding with Mishnah, Hadran, existing parallels, or D-016 editions.
+ */
+export function applyGatedSpanExpansion(params: SpanExpansionParams): {
+  berakhotEntries: ParallelEntry[];
+  liveEntries: ParallelEntry[];
+  expandedDetails: Array<{ before: string; after: string; target: string; eval: SpanExpansionEval }>;
+} {
+  const {
+    berakhotEntries,
+    liveEntries,
+    ctx,
+    berakhotHadran,
+    berakhotMishnahLines,
+    liveBundles,
+    lookup,
+    notes,
+  } = params;
+
+  const all: Array<{ pool: 'berakhot' | 'live'; entry: ParallelEntry }> = [
+    ...berakhotEntries.map((e) => ({ pool: 'berakhot' as const, entry: { ...e } })),
+    ...liveEntries.map((e) => ({ pool: 'live' as const, entry: { ...e } })),
+  ];
+
+  const keyOf = (srcRef: string, tgtRef: string, cat: string) => `${srcRef}|${tgtRef}|${cat}`;
+  const tosKey = (e: ParallelEntry, seg: number, d: { tractate: string; chapter: number }) =>
+    `${e.sourceRef.corpus}|${e.sourceRef.book}|${e.sourceRef.sectionId}|${seg}|${d.tractate}|${d.chapter}`;
+  const segTargetKey = (e: ParallelEntry, seg: number) =>
+    `${e.sourceRef.corpus}|${e.sourceRef.book}|${e.sourceRef.sectionId}|${seg}|${e.targetRef.canonicalRef}|${e.category}`;
+
+  const existingKeys = new Set<string>();
+  const existingSegTargets = new Set<string>();
+  const existingToseftaEditions = new Map<string, Set<boolean>>();
+  const liveMishnahSegs = new Set<string>(); // "corpus|book|sectionId|seg"
+
+  for (const { entry } of all) {
+    existingKeys.add(keyOf(entry.sourceRef.canonicalRef, entry.targetRef.canonicalRef, entry.category));
+    if (entry.sourceRef.startSegment != null) {
+      const s = entry.sourceRef.startSegment;
+      const eSeg = entry.sourceRef.endSegment ?? s;
+      for (let k = s; k <= eSeg; k++) {
+        existingSegTargets.add(segTargetKey(entry, k));
+        if (entry.category === 'shared-mishnah') {
+          liveMishnahSegs.add(`${entry.sourceRef.corpus}|${entry.sourceRef.book}|${entry.sourceRef.sectionId}|${k}`);
+        }
+        if (entry.category === 'tosefta') {
+          const d = parseToseftaDetail(entry.targetRef.canonicalRef);
+          if (d) {
+            const tk = tosKey(entry, k, d);
+            const set = existingToseftaEditions.get(tk) ?? new Set<boolean>();
+            set.add(d.lieberman);
+            existingToseftaEditions.set(tk, set);
+          }
+        }
+      }
+    }
+  }
+
+  const isHadranSeg = (ref: RefRange, seg: number): boolean => {
+    const tid = tractateIdForRef(ref);
+    if (!tid) return false;
+    const id = `${ref.book} ${ref.sectionId}:${seg}`;
+    if (isCuratedTractate(tid)) return berakhotHadran.has(id);
+    return liveBundles.get(tid)?.hadranLines.has(id) ?? false;
+  };
+
+  const isMishnahSeg = (ref: RefRange, seg: number): boolean => {
+    const tid = tractateIdForRef(ref);
+    if (!tid) return false;
+    if (isCuratedTractate(tid)) return berakhotMishnahLines.has(`${ref.book} ${ref.sectionId}:${seg}`);
+    return liveMishnahSegs.has(`${ref.corpus}|${ref.book}|${ref.sectionId}|${seg}`);
+  };
+
+  const corpusForRef = (ref: RefRange): TalmudCorpus | null => {
+    if (ref.corpus !== 'bavli' && ref.corpus !== 'yerushalmi') return null;
+    const tid = tractateIdForRef(ref);
+    if (!tid) return null;
+    if (isCuratedTractate(tid)) return ctx[ref.corpus];
+    return liveBundles.get(tid)?.[ref.corpus] ?? null;
+  };
+
+  const expandedDetails: Array<{ before: string; after: string; target: string; eval: SpanExpansionEval }> = [];
+
+  for (const item of all) {
+    const e = item.entry;
+    if (!isBaseline(e)) continue;
+    if (e.category !== 'tosefta' && e.category !== 'midrash') continue;
+    if (e.sourceRef.startSegment == null || spanLen(e.sourceRef) > EXPAND_MAX_SPAN_LEN) continue;
+
+    const tid = tractateIdForRef(e.sourceRef);
+    const corp = corpusForRef(e.sourceRef);
+    if (!tid || !corp || (e.sourceRef.corpus !== 'bavli' && e.sourceRef.corpus !== 'yerushalmi')) continue;
+
+    const segs = lookup.getTalmudSegments(tid, e.sourceRef.corpus, e.sourceRef.sectionId);
+    const tgtText = lookup.getSpanText(e.targetRef, e.snippetId);
+    if (!segs || !tgtText) continue;
+
+    const s = e.sourceRef.startSegment;
+    const end = e.sourceRef.endSegment ?? s;
+    if (s < 1 || end > segs.length) continue;
+    const curSrcText = segs.slice(s - 1, end).join(' ').trim();
+    if (!curSrcText) continue;
+
+    let best: { newStart: number; newEnd: number; adjSeg: number; ev: SpanExpansionEval } | null = null;
+
+    const candidates: Array<{ adjSeg: number; newStart: number; newEnd: number }> = [
+      { adjSeg: s - 1, newStart: s - 1, newEnd: end },
+      { adjSeg: end + 1, newStart: s, newEnd: end + 1 },
+    ];
+
+    for (const c of candidates) {
+      if (c.adjSeg < 1 || c.adjSeg > segs.length) continue;
+      if (isHadranSeg(e.sourceRef, c.adjSeg) || isMishnahSeg(e.sourceRef, c.adjSeg)) continue;
+      if (existingSegTargets.has(segTargetKey(e, c.adjSeg))) continue;
+
+      const newCanonical = talmudCanonical(corp, e.sourceRef.sectionId, c.newStart, c.newEnd);
+      if (existingKeys.has(keyOf(newCanonical, e.targetRef.canonicalRef, e.category))) continue;
+
+      // D-016 guard: never expand a Tosefta entry onto a segment holding the OTHER edition for the same chapter
+      if (e.category === 'tosefta') {
+        const td = parseToseftaDetail(e.targetRef.canonicalRef);
+        if (td) {
+          const eds = existingToseftaEditions.get(tosKey(e, c.adjSeg, td));
+          if (eds && eds.has(!td.lieberman)) continue;
+        }
+      }
+
+      const adjText = segs[c.adjSeg - 1]!.trim();
+      const ev = evaluateSpanExpansion(curSrcText, adjText, tgtText);
+      if (!ev.expand) continue;
+
+      if (
+        !best ||
+        ev.newSharedCw > best.ev.newSharedCw ||
+        (ev.newSharedCw === best.ev.newSharedCw && ev.adjPrecision > best.ev.adjPrecision)
+      ) {
+        best = { newStart: c.newStart, newEnd: c.newEnd, adjSeg: c.adjSeg, ev };
+      }
+    }
+
+    if (best) {
+      const before = e.sourceRef.canonicalRef;
+      const newSrc: RefRange = {
+        ...e.sourceRef,
+        startSegment: best.newStart,
+        endSegment: best.newEnd,
+        canonicalRef: talmudCanonical(corp, e.sourceRef.sectionId, best.newStart, best.newEnd),
+      };
+      existingKeys.delete(keyOf(before, e.targetRef.canonicalRef, e.category));
+      e.sourceRef = newSrc;
+      e.id = parallelId(e.sourceRef, e.targetRef);
+      existingKeys.add(keyOf(newSrc.canonicalRef, e.targetRef.canonicalRef, e.category));
+      existingSegTargets.add(segTargetKey(e, best.adjSeg));
+      if (e.category === 'tosefta') {
+        const td = parseToseftaDetail(e.targetRef.canonicalRef);
+        if (td) {
+          const tk = tosKey(e, best.adjSeg, td);
+          const set = existingToseftaEditions.get(tk) ?? new Set<boolean>();
+          set.add(td.lieberman);
+          existingToseftaEditions.set(tk, set);
+        }
+      }
+      notes.count('remediation.spanExpandedCompanion');
+      expandedDetails.push({ before, after: newSrc.canonicalRef, target: e.targetRef.canonicalRef, eval: best.ev });
+    }
+  }
+
+  return {
+    berakhotEntries: all.filter((x) => x.pool === 'berakhot').map((x) => x.entry),
+    liveEntries: all.filter((x) => x.pool === 'live').map((x) => x.entry),
+    expandedDetails,
   };
 }

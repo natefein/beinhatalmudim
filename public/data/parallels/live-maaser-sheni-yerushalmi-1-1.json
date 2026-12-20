@@ -31,14 +31,14 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-maaser-sheni-1.1.2--tosefta-maaser-sheni-lieberman-1.1",
+    "id": "p-jerusalem-talmud-maaser-sheni-1.1.1_2--tosefta-maaser-sheni-lieberman-1.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Maaser Sheni",
       "sectionId": "1:1",
-      "startSegment": 2,
+      "startSegment": 1,
       "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Maaser Sheni 1:1:2"
+      "canonicalRef": "Jerusalem Talmud Maaser Sheni 1:1:1-2"
     },
     "targetRef": {
       "corpus": "tosefta",
@@ -512,38 +512,6 @@
     "snippetId": "Sifrei Bamidbar 118:1"
   },
   {
-    "id": "p-jerusalem-talmud-maaser-sheni-1.1.17--tosefta-maaser-sheni-lieberman-1.4",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Maaser Sheni",
-      "sectionId": "1:1",
-      "startSegment": 17,
-      "endSegment": 17,
-      "canonicalRef": "Jerusalem Talmud Maaser Sheni 1:1:17"
-    },
-    "targetRef": {
-      "corpus": "tosefta",
-      "book": "Tosefta Maaser Sheni (Lieberman)",
-      "sectionId": "Tosefta Maaser Sheni (Lieberman) 1",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Tosefta Maaser Sheni (Lieberman) 1:4",
-      "heRef": "תוספתא מעשר שני (ליברמן) א׳:ד׳"
-    },
-    "category": "tosefta",
-    "sources": [
-      "tosefta"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Tosefta_Maaser_Sheni_(Lieberman).1.4",
-    "reverseId": null,
-    "snippetId": "Tosefta Maaser Sheni (Lieberman) 1:4"
-  },
-  {
     "id": "p-jerusalem-talmud-maaser-sheni-1.1.17--sifrei-devarim-107",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -572,6 +540,38 @@
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Devarim.107",
     "reverseId": null,
     "snippetId": "Sifrei Devarim 107"
+  },
+  {
+    "id": "p-jerusalem-talmud-maaser-sheni-1.1.17_18--tosefta-maaser-sheni-lieberman-1.4",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Maaser Sheni",
+      "sectionId": "1:1",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Jerusalem Talmud Maaser Sheni 1:1:17-18"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Maaser Sheni (Lieberman)",
+      "sectionId": "Tosefta Maaser Sheni (Lieberman) 1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Tosefta Maaser Sheni (Lieberman) 1:4",
+      "heRef": "תוספתא מעשר שני (ליברמן) א׳:ד׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Maaser_Sheni_(Lieberman).1.4",
+    "reverseId": null,
+    "snippetId": "Tosefta Maaser Sheni (Lieberman) 1:4"
   },
   {
     "id": "p-jerusalem-talmud-maaser-sheni-1.1.20--tosefta-maaser-sheni-lieberman-1.5",

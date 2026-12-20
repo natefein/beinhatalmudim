@@ -126,38 +126,6 @@
     "snippetId": "Bereshit Rabbah 56:2"
   },
   {
-    "id": "p-y-2.8.4--kohelet-rabbah-5.11",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "2:8",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Berakhot 2:8:4"
-    },
-    "targetRef": {
-      "corpus": "midrash",
-      "book": "Kohelet Rabbah",
-      "sectionId": "Kohelet Rabbah 5",
-      "startSegment": 11,
-      "endSegment": 11,
-      "canonicalRef": "Kohelet Rabbah 5:11",
-      "heRef": "קוהלת רבה ה׳:י״א"
-    },
-    "category": "midrash",
-    "sources": [
-      "midrash"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.5.11",
-    "reverseId": null,
-    "snippetId": "Kohelet Rabbah 5:11"
-  },
-  {
     "id": "p-y-2.8.4--shir-hashirim-rabbah-1.15.2",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -190,14 +158,46 @@
     "snippetId": "Shir HaShirim Rabbah 1:15:2"
   },
   {
-    "id": "p-y-2.8.4--shir-hashirim-rabbah-6.2",
+    "id": "p-y-2.8.4_5--kohelet-rabbah-5.11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
       "sectionId": "2:8",
       "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Berakhot 2:8:4"
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:8:4-5"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Kohelet Rabbah",
+      "sectionId": "Kohelet Rabbah 5",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Kohelet Rabbah 5:11",
+      "heRef": "קוהלת רבה ה׳:י״א"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.5.11",
+    "reverseId": null,
+    "snippetId": "Kohelet Rabbah 5:11"
+  },
+  {
+    "id": "p-y-2.8.4_5--shir-hashirim-rabbah-6.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:8",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:8:4-5"
     },
     "targetRef": {
       "corpus": "midrash",

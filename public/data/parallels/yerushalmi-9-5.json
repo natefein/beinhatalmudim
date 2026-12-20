@@ -156,38 +156,6 @@
     "snippetId": "Midrash Tanchuma, Yitro 16"
   },
   {
-    "id": "p-y-9.5.2--midrash-tehillim-101.1",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "9:5",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:2"
-    },
-    "targetRef": {
-      "corpus": "midrash",
-      "book": "Midrash Tehillim",
-      "sectionId": "Midrash Tehillim 101",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Midrash Tehillim 101:1",
-      "heRef": "מדרש תהילים ק״א:א׳"
-    },
-    "category": "midrash",
-    "sources": [
-      "midrash"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Midrash_Tehillim.101.1",
-    "reverseId": null,
-    "snippetId": "Midrash Tehillim 101:1"
-  },
-  {
     "id": "p-y-9.5.2--sifrei-devarim-32",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -218,14 +186,46 @@
     "snippetId": "Sifrei Devarim 32"
   },
   {
-    "id": "p-y-9.5.2--vayikra-rabbah-24.2",
+    "id": "p-y-9.5.2_3--midrash-tehillim-101.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
       "sectionId": "9:5",
       "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:2"
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:2-3"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tehillim",
+      "sectionId": "Midrash Tehillim 101",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Midrash Tehillim 101:1",
+      "heRef": "מדרש תהילים ק״א:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tehillim.101.1",
+    "reverseId": null,
+    "snippetId": "Midrash Tehillim 101:1"
+  },
+  {
+    "id": "p-y-9.5.2_3--vayikra-rabbah-24.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:5",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:2-3"
     },
     "targetRef": {
       "corpus": "midrash",

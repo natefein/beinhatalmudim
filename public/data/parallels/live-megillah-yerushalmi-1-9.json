@@ -31,6 +31,38 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-megillah-1.9.1_2--devarim-rabbah-1.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:9",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:9:1-2"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Devarim Rabbah",
+      "sectionId": "Devarim Rabbah 1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Devarim Rabbah 1:1",
+      "heRef": "דברים רבה א׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Devarim_Rabbah.1.1",
+    "reverseId": null,
+    "snippetId": "Devarim Rabbah 1:1"
+  },
+  {
     "id": "p-jerusalem-talmud-megillah-1.9.2--megillah-9b.1_19",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -91,38 +123,6 @@
     "sefariaUrl": "https://www.sefaria.org/Yoma.10a.2",
     "reverseId": "p-yoma-10a.2--jerusalem-talmud-megillah-1.9.2",
     "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-megillah-1.9.2--devarim-rabbah-1.1",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:9",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:9:2"
-    },
-    "targetRef": {
-      "corpus": "midrash",
-      "book": "Devarim Rabbah",
-      "sectionId": "Devarim Rabbah 1",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Devarim Rabbah 1:1",
-      "heRef": "דברים רבה א׳:א׳"
-    },
-    "category": "midrash",
-    "sources": [
-      "midrash"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Devarim_Rabbah.1.1",
-    "reverseId": null,
-    "snippetId": "Devarim Rabbah 1:1"
   },
   {
     "id": "p-jerusalem-talmud-megillah-1.9.2--midrash-tanchuma-buber-noach-24.5",

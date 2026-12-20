@@ -126,38 +126,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-yevamot-12b.3--tosefta-niddah-2.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "12b",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Yevamot 12b:3"
-    },
-    "targetRef": {
-      "corpus": "tosefta",
-      "book": "Tosefta Niddah",
-      "sectionId": "Tosefta Niddah 2",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Tosefta Niddah 2:4",
-      "heRef": "תוספתא נדה ב׳:ד׳"
-    },
-    "category": "tosefta",
-    "sources": [
-      "tosefta"
-    ],
-    "linkTypes": [
-      "mesorat hashas"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Tosefta_Niddah.2.4",
-    "reverseId": null,
-    "snippetId": "Tosefta Niddah 2:4"
-  },
-  {
     "id": "p-yevamot-12b.3_4--yevamot-100b.17_18",
     "sourceRef": {
       "corpus": "bavli",
@@ -188,5 +156,37 @@
     "reverseId": "p-yevamot-100b.17_18--yevamot-12b.3_4",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-12b.3_4--tosefta-niddah-2.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "12b",
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Yevamot 12b:3-4"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Niddah",
+      "sectionId": "Tosefta Niddah 2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Tosefta Niddah 2:4",
+      "heRef": "תוספתא נדה ב׳:ד׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Niddah.2.4",
+    "reverseId": null,
+    "snippetId": "Tosefta Niddah 2:4"
   }
 ]

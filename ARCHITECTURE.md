@@ -2,7 +2,7 @@
 
 Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
-System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 24 live Seder Zeraim, Seder Moed & Seder Nashim Batch 1 tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah across all 25 catalog tractates, public progress checklist & updates page at `/updates`, cross-catalog data quality & segment-alignment remediation, single-Talmud corpus support for all 11 Yerushalmi-only tractates, and macro book-level Connections Explorer at `/connections`; D-026–D-038). Current status and the active queue live in `TASKS.md`.
+System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 24 live Seder Zeraim, Seder Moed & Seder Nashim Batch 1 tractates + live companion snippet hydration, dedicated Home Screen at `/`, Tosefta Kifshutah across all 25 catalog tractates, public progress checklist & updates page at `/updates`, cross-catalog data quality & segment-alignment remediation, single-Talmud corpus support for all 11 Yerushalmi-only tractates, macro book-level Connections Explorer at `/connections`, and phrase-anchored Hebrew word-diff alignment + split-baraita span rescue; D-026–D-039). Current status and the active queue live in `TASKS.md`.
 
 ## 1. Tech Stack
 
@@ -60,7 +60,7 @@ yefeh-einayim/
 │   │   ├── mesoratClusters.ts           # Pure clustering + Option 1 rule, shared by audit and build
 │   │   ├── hebrewScoring.ts             # Content-word / phrase-overlap helpers for resolvers & TK miner
 │   │   ├── tkProseRefs.ts               # Hebrew prose Yerushalmi citation parser & parallel-marker detector for TK (D-032)
-│   │   ├── catalogRemediation.ts        # Offline D-034 Tier 1 (adjacent Tosefta dedup, MH intro guard) & Tier 2 (±1 snap-rescue)
+│   │   ├── catalogRemediation.ts        # Offline D-034 Tier 1 (adjacent Tosefta dedup, MH intro guard), Tier 2 (±1 snap-rescue) & D-039 (±1 split-baraita span expansion)
 │   │   └── connectionsGraph.ts          # Offline macro book-level 4-corpus ConnectionsGraph generator for connections.json (D-037)
 │   └── strategies/                      # Build-time Strategy Pattern modules
 │       ├── strategy.interface.ts
@@ -91,7 +91,7 @@ yefeh-einayim/
 │   │   ├── types.ts                     # Shared TypeScript interfaces (RefRange, ParallelEntry, Section w/ isLive, etc.)
 │   │   ├── paths.ts                     # public/data/ file-naming rules shared by pipeline and repository
 │   │   ├── refRange.ts                  # parseRef() + rangesOverlap() for URLs and golden-set matching
-│   │   ├── hebrewDiff.ts                # Pure Hebrew-aware word LCS diff + phrase-overlap guard (D-020)
+│   │   ├── hebrewDiff.ts                # Pure phrase-anchored Hebrew word diff (leading ו- equiv., orthographic preservation, orphan guard, ±4 transposition; D-020, D-039) + pipeline LCS helpers
 │   │   ├── hebrewNumerals.ts            # Gematria in Sefaria style (א׳, י״א, ט״ו), shared by pipeline and UI (D-022)
 │   │   ├── repositories/
 │   │   │   ├── repository.interface.ts  # Async data-access contract (tractate-aware)
@@ -134,7 +134,7 @@ yefeh-einayim/
     ├── goldenSet.json                   # 15 domain-expert verified parallels + expected lanes / expected-gap status
     ├── goldenSet.test.ts                # Validates the 15 golden entries through repository + service
     ├── dataLayer.test.ts                # StaticJsonRepository + ParallelService contract tests
-    ├── hebrewDiff.test.ts               # Diff normalization, Berakhot reference pairs, low-overlap guard
+    ├── hebrewDiff.test.ts               # Diff normalization, leading-waw/orthographic rules, Moed Katan 7b:6-7 vs Tosefta Negaim 8:7, Berakhot pairs, low-overlap guard (D-020, D-039)
     ├── i18n.test.ts                     # Dictionary completeness, no English in Hebrew strings, numerals, Hebrew citations
     ├── ui.test.tsx                      # Reader behaviour in jsdom (RTL, rail, pills, pivot, drawer, prefs, footer)
     ├── uiBoundary.test.ts               # Components never fetch / reach Sefaria / bypass SafeHtml
@@ -146,7 +146,7 @@ yefeh-einayim/
     ├── hybridRepository.test.ts         # Static Berakhot vs live tractate routing, snippet fallback & D-005 zero-link-fetch guarantee (D-028–D-030)
     ├── liveBaselineParallels.test.ts    # Offline verification of all 24 live tractates' baseline parallels & zero dangling reverseIds (D-030, D-035, D-036, D-038)
     ├── toseftaKifshutah.test.ts         # Offline verification of TK parallels, clickable provenance & zero prose across all 25 tractates (D-032, D-035, D-036, D-038)
-    ├── catalogQuality.test.ts           # Cross-catalog symmetry, 0 exact/±1 Tosefta collisions, MH stub & Tier 2 snap-rescue invariants (D-034)
+    ├── catalogQuality.test.ts           # Cross-catalog symmetry, 0 exact/±1 Tosefta collisions, MH stub, Tier 2 snap-rescue & D-039 split-baraita span expansion invariants (D-034, D-039)
     └── pipeline.test.ts                 # Range normalization, deduplication, footnote stripping, and boundary checks
 ```
 

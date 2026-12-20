@@ -6,6 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { TRACTATES, TRACTATE_META, type TractateId, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
 import { liveParallelsFile, parallelsFile, snippetFile } from '../src/core/paths';
 import type { ExternalSnippet, ParallelEntry, Talmud } from '../src/core/types';
+import { evaluateSpanExpansion } from '../scripts/lib/catalogRemediation';
 import { parseToseftaRef } from '../scripts/strategies/toseftaStrategy';
 import { builtFiles } from './helpers/inMemoryData';
 
@@ -221,10 +222,41 @@ describe('Cross-catalog data quality & segment alignment (D-034)', () => {
     expect(berR66.segments.length).toBeGreaterThan(0);
     expect(berR66.editions.he?.versionTitle).toBeTruthy();
 
+    // D-034 target snap (:26 -> :27) + D-039 split-baraita expansion (8:3:1-2 -> 8:3:1-3 capturing Beit Hillel's second half)
     const jtBer83 = entryByFileAndId
       .get(parallelsFile('yerushalmi', '8:3'))
-      ?.get('p-y-8.3.1_2--tosefta-berakhot-lieberman-5.27');
+      ?.get('p-y-8.3.1_3--tosefta-berakhot-lieberman-5.27');
     expect(jtBer83).toBeDefined();
     expect(files.get(snippetFile('Tosefta Berakhot (Lieberman) 5:27'))).toBeDefined();
+  });
+
+  it('applies conservative D-039 ±1 split-baraita span expansion only on genuine split baraitot', () => {
+    // Pure predicate regression on exact Moed Katan 7b:6-7 vs Tosefta Negaim 8:7 (note: Tosefta Negaim
+    // itself is live-hydrated rather than cached under raw/, so build:data skips it without network calls,
+    // while the predicate proves the gating logic widens 7b:7 -> 7b:6-7 whenever both texts are present).
+    const mk7b6 =
+      'רַבִּי יוֹסֵי בְּרַבִּי יְהוּדָה אוֹמֵר: שִׁבְעָה יְמֵי סְפִירוֹ, קַל וָחוֹמֶר לִימֵי חִלּוּטוֹ.';
+    const mk7b7 =
+      'וְאָמַר רַבִּי חִיָּיא, דַּנְתִּי לִפְנֵי רַבִּי: לִימַּדְתָּנוּ רַבֵּינוּ, יוֹתָם לֹא הָיָה לוֹ לְעוּזִּיָּהוּ אֶלָּא בִּימֵי חִלּוּטוֹ, אָמַר לוֹ: אַף אֲנִי כָּךְ אָמַרְתִּי.';
+    const tosNegaim87 =
+      'מצורע מותר בתשמיש המטה במי גמרו ואסור בימי ספרו רבי יוסי ברבי יהודה אומר אף בימי ספרו אסור ק"ו בימי גמרו. אמר רבי חייא אמרתי לפני רבי שלא היה לו יותם לעוזיה אלא בימי חלוטו אמר לו אף אני כך אמרתי.';
+    const unrelatedGemara =
+      'מַאי טַעְמָא דְּרַבָּנַן, אָמַר רַב הוּנָא מִשּׁוּם דְּכָתוּב בְּתוֹרָה וְיָשַׁב מִחוּץ לְאָהֳלוֹ שִׁבְעַת יָמִים, אָהֳלוֹ זוֹ אִשְׁתּוֹ, שֶׁאֵין מְצוּיִין בְּבֵיתוֹ כְּלָל וְעִיקָּר.';
+
+    const pass = evaluateSpanExpansion(mk7b7, mk7b6, tosNegaim87);
+    expect(pass.expand).toBe(true);
+    expect(pass.newSharedCw).toBeGreaterThanOrEqual(3);
+    expect(pass.newPhraseCw).toBeGreaterThanOrEqual(2);
+
+    const reject = evaluateSpanExpansion(mk7b7, unrelatedGemara, tosNegaim87);
+    expect(reject.expand).toBe(false);
+
+    // Offline build output: curated split baraitot expanded cleanly
+    expect(
+      entryByFileAndId.get(parallelsFile('bavli', '3b'))?.get('p-b-3b.10_11--tosefta-berakhot-1.3'),
+    ).toBeDefined();
+    expect(
+      entryByFileAndId.get(parallelsFile('bavli', '2b'))?.get('p-b-2b.4_5--tosefta-berakhot-1.1'),
+    ).toBeDefined();
   });
 });

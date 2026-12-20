@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-jerusalem-talmud-peah-1.1.2--tosefta-peah-1.1",
+    "id": "p-jerusalem-talmud-peah-1.1.1_2--tosefta-peah-1.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Peah",
       "sectionId": "1:1",
-      "startSegment": 2,
+      "startSegment": 1,
       "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Peah 1:1:2"
+      "canonicalRef": "Jerusalem Talmud Peah 1:1:1-2"
     },
     "targetRef": {
       "corpus": "tosefta",
@@ -1563,38 +1563,6 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-peah-1.1.35--bereshit-rabbah-35.3",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Peah",
-      "sectionId": "1:1",
-      "startSegment": 35,
-      "endSegment": 35,
-      "canonicalRef": "Jerusalem Talmud Peah 1:1:35"
-    },
-    "targetRef": {
-      "corpus": "midrash",
-      "book": "Bereshit Rabbah",
-      "sectionId": "Bereshit Rabbah 35",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Bereshit Rabbah 35:3",
-      "heRef": "בראשית רבה ל״ה:ג׳"
-    },
-    "category": "midrash",
-    "sources": [
-      "midrash"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.35.3",
-    "reverseId": null,
-    "snippetId": "Bereshit Rabbah 35:3"
-  },
-  {
     "id": "p-jerusalem-talmud-peah-1.1.35--midrash-tehillim-1.11",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -1625,6 +1593,38 @@
     "sefariaUrl": "https://www.sefaria.org/Midrash_Tehillim.1.11",
     "reverseId": null,
     "snippetId": "Midrash Tehillim 1:11"
+  },
+  {
+    "id": "p-jerusalem-talmud-peah-1.1.35_36--bereshit-rabbah-35.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Peah",
+      "sectionId": "1:1",
+      "startSegment": 35,
+      "endSegment": 36,
+      "canonicalRef": "Jerusalem Talmud Peah 1:1:35-36"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 35",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bereshit Rabbah 35:3",
+      "heRef": "בראשית רבה ל״ה:ג׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.35.3",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 35:3"
   },
   {
     "id": "p-jerusalem-talmud-peah-1.1.38--tosefta-peah-lieberman-1.2",
@@ -2605,6 +2605,38 @@
     "snippetId": "Midrash Tanchuma Buber, Chukat 7:1"
   },
   {
+    "id": "p-jerusalem-talmud-peah-1.1.46_47--vayikra-rabbah-26.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Peah",
+      "sectionId": "1:1",
+      "startSegment": 46,
+      "endSegment": 47,
+      "canonicalRef": "Jerusalem Talmud Peah 1:1:46-47"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Vayikra Rabbah",
+      "sectionId": "Vayikra Rabbah 26",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Vayikra Rabbah 26:2",
+      "heRef": "ויקרא רבה כ״ו:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.26.2",
+    "reverseId": null,
+    "snippetId": "Vayikra Rabbah 26:2"
+  },
+  {
     "id": "p-jerusalem-talmud-peah-1.1.47--taanit-7b.1_16",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -2919,38 +2951,6 @@
     "sefariaUrl": "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.53.1",
     "reverseId": null,
     "snippetId": "Pirkei DeRabbi Eliezer 53:1"
-  },
-  {
-    "id": "p-jerusalem-talmud-peah-1.1.47--vayikra-rabbah-26.2",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Peah",
-      "sectionId": "1:1",
-      "startSegment": 47,
-      "endSegment": 47,
-      "canonicalRef": "Jerusalem Talmud Peah 1:1:47"
-    },
-    "targetRef": {
-      "corpus": "midrash",
-      "book": "Vayikra Rabbah",
-      "sectionId": "Vayikra Rabbah 26",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Vayikra Rabbah 26:2",
-      "heRef": "ויקרא רבה כ״ו:ב׳"
-    },
-    "category": "midrash",
-    "sources": [
-      "midrash"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.26.2",
-    "reverseId": null,
-    "snippetId": "Vayikra Rabbah 26:2"
   },
   {
     "id": "p-jerusalem-talmud-peah-1.1.49--devarim-rabbah-5",

@@ -255,38 +255,6 @@
     "snippetId": "Tosefta Beitzah 1:16"
   },
   {
-    "id": "p-beitzah-12b.15--tosefta-shabbat-lieberman-14.16",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "12b",
-      "startSegment": 15,
-      "endSegment": 15,
-      "canonicalRef": "Beitzah 12b:15"
-    },
-    "targetRef": {
-      "corpus": "tosefta",
-      "book": "Tosefta Shabbat (Lieberman)",
-      "sectionId": "Tosefta Shabbat (Lieberman) 14",
-      "startSegment": 16,
-      "endSegment": 16,
-      "canonicalRef": "Tosefta Shabbat (Lieberman) 14:16",
-      "heRef": "תוספתא שבת (ליברמן) י״ד:ט״ז"
-    },
-    "category": "tosefta",
-    "sources": [
-      "tosefta"
-    ],
-    "linkTypes": [
-      "related"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).14.16",
-    "reverseId": null,
-    "snippetId": "Tosefta Shabbat (Lieberman) 14:16"
-  },
-  {
     "id": "p-beitzah-12b.15--tosefta-shabbat-15.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -317,5 +285,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.15.14",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 15:14"
+  },
+  {
+    "id": "p-beitzah-12b.15_16--tosefta-shabbat-lieberman-14.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "12b",
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Beitzah 12b:15-16"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Shabbat (Lieberman)",
+      "sectionId": "Tosefta Shabbat (Lieberman) 14",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Tosefta Shabbat (Lieberman) 14:16",
+      "heRef": "תוספתא שבת (ליברמן) י״ד:ט״ז"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).14.16",
+    "reverseId": null,
+    "snippetId": "Tosefta Shabbat (Lieberman) 14:16"
   }
 ]

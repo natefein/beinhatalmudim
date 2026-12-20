@@ -31,6 +31,7 @@ import { buildStaticToseftaSnippet, buildToseftaKifshutahEntries } from './mine-
 import {
   BuildOfflineTextLookup,
   applyGatedSnapRescue,
+  applyGatedSpanExpansion,
   deduplicateAdjacentToseftaEditions,
 } from './lib/catalogRemediation';
 import { buildConnectionsGraph } from './lib/connectionsGraph';
@@ -463,9 +464,10 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   const mergedBerakhot = mergeEntries(allEntries, notes);
   const mergedLive = mergeEntries(allLiveEntries, notes);
 
-  // D-034 offline quality & alignment remediation (zero network calls):
+  // D-034 / D-039 offline quality & alignment remediation (zero network calls):
   //   1. Tier 2 strictly gated ±1 baseline snap-rescue (atomic symmetry + static Berakhot snippet synthesis)
-  //   2. Tier 1.2 adjacent ±1 Standard-vs-Lieberman Tosefta deduplication (D-016 extension)
+  //   2. D-039 strictly gated ±1 baseline split-baraita companion span expansion
+  //   3. Tier 1.2 adjacent ±1 Standard-vs-Lieberman Tosefta deduplication (D-016 extension)
   const remediationLookup = new BuildOfflineTextLookup(opts.rawDir, raw, sectionMaps, snippetMap);
   const snapped = applyGatedSnapRescue({
     berakhotEntries: mergedBerakhot,
@@ -477,8 +479,18 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     lookup: remediationLookup,
     notes,
   });
-  const dedupedBerakhot = deduplicateAdjacentToseftaEditions(snapped.berakhotEntries, remediationLookup, notes);
-  const dedupedLive = deduplicateAdjacentToseftaEditions(snapped.liveEntries, remediationLookup, notes);
+  const expanded = applyGatedSpanExpansion({
+    berakhotEntries: snapped.berakhotEntries,
+    liveEntries: snapped.liveEntries,
+    ctx,
+    berakhotHadran,
+    berakhotMishnahLines: mishnahSegments,
+    liveBundles: liveBaseline.bundles,
+    lookup: remediationLookup,
+    notes,
+  });
+  const dedupedBerakhot = deduplicateAdjacentToseftaEditions(expanded.berakhotEntries, remediationLookup, notes);
+  const dedupedLive = deduplicateAdjacentToseftaEditions(expanded.liveEntries, remediationLookup, notes);
 
   const validated = validate(
     mergeEntries(dedupedBerakhot, notes),

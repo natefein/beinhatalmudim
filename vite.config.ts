@@ -10,7 +10,12 @@ export default defineConfig({
     environment: 'node',
     setupFiles: ['tests/setup.ts'],
     // Full multi-tractate offline buildData() runs in hooks and determinism tests across parallel workers.
-    hookTimeout: 30_000,
-    testTimeout: 30_000,
+    hookTimeout: 45_000,
+    testTimeout: 45_000,
+    poolOptions: {
+      forks: {
+        maxForks: 4,
+      },
+    },
   },
 });

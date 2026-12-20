@@ -93,14 +93,14 @@
     "snippetId": null
   },
   {
-    "id": "p-taanit-16b.4--tosefta-ta-anit-1.10",
+    "id": "p-taanit-16b.4_5--tosefta-ta-anit-1.10",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Taanit",
       "sectionId": "16b",
       "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Taanit 16b:4"
+      "endSegment": 5,
+      "canonicalRef": "Taanit 16b:4-5"
     },
     "targetRef": {
       "corpus": "tosefta",
@@ -287,38 +287,6 @@
     "snippetId": "Tosefta Berakhot 6:28"
   },
   {
-    "id": "p-taanit-16b.6_7--tosefta-ta-anit-1.9",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Taanit",
-      "sectionId": "16b",
-      "startSegment": 6,
-      "endSegment": 7,
-      "canonicalRef": "Taanit 16b:6-7"
-    },
-    "targetRef": {
-      "corpus": "tosefta",
-      "book": "Tosefta Ta'anit",
-      "sectionId": "Tosefta Ta'anit 1",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Tosefta Ta'anit 1:9",
-      "heRef": "תוספתא תענית א׳:ט׳"
-    },
-    "category": "tosefta",
-    "sources": [
-      "tosefta"
-    ],
-    "linkTypes": [
-      "mesorat hashas"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Tosefta_Ta'anit.1.9",
-    "reverseId": null,
-    "snippetId": "Tosefta Ta'anit 1:9"
-  },
-  {
     "id": "p-taanit-16b.6_7--bamidbar-rabbah-11.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -349,6 +317,38 @@
     "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.11.4",
     "reverseId": null,
     "snippetId": "Bamidbar Rabbah 11:4"
+  },
+  {
+    "id": "p-taanit-16b.6_8--tosefta-ta-anit-1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "16b",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Taanit 16b:6-8"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Ta'anit",
+      "sectionId": "Tosefta Ta'anit 1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Tosefta Ta'anit 1:9",
+      "heRef": "תוספתא תענית א׳:ט׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Ta'anit.1.9",
+    "reverseId": null,
+    "snippetId": "Tosefta Ta'anit 1:9"
   },
   {
     "id": "p-taanit-16b.8--tosefta-ta-anit-3.9",

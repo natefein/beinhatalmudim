@@ -251,14 +251,14 @@
     "snippetId": "Bereshit Rabbah 84:16"
   },
   {
-    "id": "p-chagigah-3a.15--tosefta-sotah-7.6",
+    "id": "p-chagigah-3a.15_16--tosefta-sotah-7.6",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Chagigah",
       "sectionId": "3a",
       "startSegment": 15,
-      "endSegment": 15,
-      "canonicalRef": "Chagigah 3a:15"
+      "endSegment": 16,
+      "canonicalRef": "Chagigah 3a:15-16"
     },
     "targetRef": {
       "corpus": "tosefta",
@@ -315,6 +315,38 @@
     "snippetId": "Bamidbar Rabbah 14:4"
   },
   {
+    "id": "p-chagigah-3a.17_18--tosefta-sotah-7.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "3a",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Chagigah 3a:17-18"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Sotah",
+      "sectionId": "Tosefta Sotah 7",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Tosefta Sotah 7:6",
+      "heRef": "תוספתא סוטה ז׳:ו׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah.7.6",
+    "reverseId": null,
+    "snippetId": "Tosefta Sotah 7:6"
+  },
+  {
     "id": "p-chagigah-3a.18--b-6a.21_22",
     "sourceRef": {
       "corpus": "bavli",
@@ -346,37 +378,5 @@
     "reverseId": "p-b-6a.21_22--chagigah-3a.18",
     "snippetId": null,
     "provenance": "mesorat-hashas"
-  },
-  {
-    "id": "p-chagigah-3a.18--tosefta-sotah-7.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Chagigah",
-      "sectionId": "3a",
-      "startSegment": 18,
-      "endSegment": 18,
-      "canonicalRef": "Chagigah 3a:18"
-    },
-    "targetRef": {
-      "corpus": "tosefta",
-      "book": "Tosefta Sotah",
-      "sectionId": "Tosefta Sotah 7",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Tosefta Sotah 7:6",
-      "heRef": "תוספתא סוטה ז׳:ו׳"
-    },
-    "category": "tosefta",
-    "sources": [
-      "tosefta"
-    ],
-    "linkTypes": [
-      "related"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah.7.6",
-    "reverseId": null,
-    "snippetId": "Tosefta Sotah 7:6"
   }
 ]
