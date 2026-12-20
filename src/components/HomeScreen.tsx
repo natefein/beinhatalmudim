@@ -7,12 +7,12 @@ import { type MouseEvent, useState } from 'react';
 import { type UiLang, sectionPickerLabel, useI18n } from '../app/i18n';
 import {
   ACTIVE_TRACTATE,
-  TRACTATES,
   type TractateId,
   defaultSectionForTractate,
   firstSectionId,
   getTractateSectionIds,
   hasTalmud,
+  tractatesForTalmud,
 } from '../app/tractates';
 import type { Talmud } from '../core/types';
 
@@ -59,11 +59,19 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onOpenUpdates, onOpenCo
     lang === 'he' ? 'block text-xs font-medium text-muted' : 'block text-[11px] font-medium uppercase tracking-[0.16em] text-muted';
 
   const sectionIds = getTractateSectionIds(talmud, tractate);
+  // Only tractates with Gemara in the selected Talmud are listed (no Yerushalmi-only Zeraim/Shekalim under Bavli,
+  // no Bavli-only Kodashim under Yerushalmi), so the select never offers an unavailable tractate.
+  const tractateOptions = tractatesForTalmud(talmud);
 
   const handleTalmudChange = (next: Talmud) => {
     if (next === talmud) return;
     setTalmud(next);
-    const nextTractate = hasTalmud(tractate, next) ? tractate : ACTIVE_TRACTATE;
+    // Keep the tractate when it exists in the new Talmud; otherwise fall back to Berakhot (or the first available).
+    const nextTractate = hasTalmud(tractate, next)
+      ? tractate
+      : hasTalmud(ACTIVE_TRACTATE, next)
+        ? ACTIVE_TRACTATE
+        : tractatesForTalmud(next)[0]!;
     setTractate(nextTractate);
     setSectionId(firstSectionId(next, nextTractate));
   };
@@ -183,19 +191,11 @@ export function HomeScreen({ onOpenSection, onOpenAbout, onOpenUpdates, onOpenCo
                   onChange={(e) => handleTractateChange(e.target.value as TractateId)}
                   className={`${selectBase} font-medium`}
                 >
-                  {TRACTATES.map((id) => {
-                    const onlySuffix = !hasTalmud(id, 'bavli')
-                      ? ` (${t.updatesTalmudOnly.yerushalmi})`
-                      : !hasTalmud(id, 'yerushalmi')
-                        ? ` (${t.updatesTalmudOnly.bavli})`
-                        : '';
-                    return (
-                      <option key={id} value={id}>
-                        {t.tractateName[id]}
-                        {onlySuffix}
-                      </option>
-                    );
-                  })}
+                  {tractateOptions.map((id) => (
+                    <option key={id} value={id}>
+                      {t.tractateName[id]}
+                    </option>
+                  ))}
                 </select>
                 <SelectChevron />
               </div>

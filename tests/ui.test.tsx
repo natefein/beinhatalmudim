@@ -8,6 +8,7 @@ import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vite
 import { App } from '../src/App';
 import { DataProvider } from '../src/app/DataProvider';
 import { STORAGE_KEYS } from '../src/app/preferences';
+import { tractatesForTalmud } from '../src/app/tractates';
 import { captureAnchor, restoreAnchor } from '../src/app/scrollAnchor';
 import { DEFAULT_LOCATION, formatLocation, parseLocation } from '../src/app/urlState';
 import { AttributionFooter } from '../src/components/AttributionFooter';
@@ -1745,7 +1746,7 @@ describe('Seder Moed 12/12: single-Talmud Shekalim & hyphenated tractate routes 
     expect(jtBtn.getAttribute('aria-pressed')).toBe('true');
   });
 
-  it('auto-switches HomeScreen to Yerushalmi when Shekalim is chosen, and back to Berakhot when Bavli is clicked', async () => {
+  it('lists Shekalim only under Yerushalmi on the HomeScreen, falls back to Berakhot when Bavli is clicked, and opens /yerushalmi/shekalim/1:1', async () => {
     const fetchFn = mockLiveFetch();
     const repo = new HybridTextRepository(
       new StaticJsonRepository(inMemoryLoader()),
@@ -1760,17 +1761,23 @@ describe('Seder Moed 12/12: single-Talmud Shekalim & hyphenated tractate routes 
     );
 
     const tractateSel = screen.getByLabelText('Tractate') as HTMLSelectElement;
-    fireEvent.change(tractateSel, { target: { value: 'shekalim' } });
+    const values = () => [...tractateSel.options].map((o) => o.value);
+    expect(values()).not.toContain('shekalim');
 
-    expect(screen.getByRole('button', { name: 'Yerushalmi' }).getAttribute('aria-pressed')).toBe('true');
+    fireEvent.click(screen.getByRole('button', { name: 'Yerushalmi' }));
+    expect(values()).toContain('shekalim');
+    fireEvent.change(tractateSel, { target: { value: 'shekalim' } });
+    expect(tractateSel.value).toBe('shekalim');
     expect((screen.getByLabelText('Chapter & Halakhah') as HTMLSelectElement).value).toBe('1:1');
 
-    // Clicking Bavli while Shekalim is active falls back smoothly to Berakhot 2a
+    // Clicking Bavli while Yerushalmi-only Shekalim is selected falls back smoothly to Berakhot 2a
     fireEvent.click(screen.getByRole('button', { name: 'Bavli' }));
     expect(tractateSel.value).toBe('berakhot');
+    expect(values()).not.toContain('shekalim');
     expect((screen.getByLabelText('Daf') as HTMLSelectElement).value).toBe('2a');
 
-    // Selecting Shekalim again and submitting opens /yerushalmi/shekalim/1:1
+    // Back to Yerushalmi, select Shekalim again and submit: opens /yerushalmi/shekalim/1:1
+    fireEvent.click(screen.getByRole('button', { name: 'Yerushalmi' }));
     fireEvent.change(tractateSel, { target: { value: 'shekalim' } });
     fireEvent.click(screen.getByRole('button', { name: /Open/ }));
     await screen.findByRole('heading', { name: 'Yerushalmi Shekalim 1:1' });
@@ -2266,5 +2273,55 @@ describe('48 / 48 Shas: Bavli-only Kodashim, Tamid from 25b & Yerushalmi Niddah 
     const header = document.querySelector('header')!;
     expect((within(header).getByRole('button', { name: 'Bavli' }) as HTMLButtonElement).disabled).toBe(false);
     expect((within(header).getByRole('button', { name: 'Yerushalmi' }) as HTMLButtonElement).disabled).toBe(false);
+  });
+});
+
+// ---------------------------------------------------------------- HomeScreen tractate list filtered by Talmud
+describe('HomeScreen tractate dropdown lists only tractates in the selected Talmud', () => {
+  const tractateValues = () => [...(screen.getByLabelText('Tractate') as HTMLSelectElement).options].map((o) => o.value);
+
+  it('Bavli lists the 37 Bavli tractates (no Peah–Bikkurim or Shekalim) with no single-Talmud suffixes', () => {
+    renderAt('/');
+    expect(tractateValues()).toEqual(tractatesForTalmud('bavli'));
+    expect(tractateValues()).toHaveLength(37);
+    for (const jtOnly of ['peah', 'bikkurim', 'shekalim']) expect(tractateValues()).not.toContain(jtOnly);
+    expect(tractateValues()).toContain('zevachim');
+    expect(tractateValues()).toContain('tamid');
+    const sel = screen.getByLabelText('Tractate') as HTMLSelectElement;
+    for (const o of sel.options) expect(o.textContent).not.toMatch(/only|בלבד/);
+  });
+
+  it('Yerushalmi lists the 39 Yerushalmi tractates (no Zevachim or Tamid) in English and pure Hebrew', () => {
+    renderAt('/');
+    fireEvent.click(screen.getByRole('button', { name: 'Yerushalmi' }));
+    expect(tractateValues()).toEqual(tractatesForTalmud('yerushalmi'));
+    expect(tractateValues()).toHaveLength(39);
+    for (const bOnly of ['zevachim', 'menachot', 'chullin', 'tamid']) expect(tractateValues()).not.toContain(bOnly);
+    expect(tractateValues()).toContain('peah');
+    expect(tractateValues()).toContain('niddah');
+
+    fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
+    const sel = screen.getByLabelText('מסכת') as HTMLSelectElement;
+    expect([...sel.options].map((o) => o.value)).toEqual(tractatesForTalmud('yerushalmi'));
+    for (const o of sel.options) expect(o.textContent, o.value).not.toMatch(/[A-Za-z]/);
+  });
+
+  it('switching to Yerushalmi with Bavli-only Tamid selected falls back to Berakhot 1:1, keeping the select valid', () => {
+    renderAt('/');
+    const sel = screen.getByLabelText('Tractate') as HTMLSelectElement;
+    fireEvent.change(sel, { target: { value: 'tamid' } });
+    expect(sel.value).toBe('tamid');
+    expect((screen.getByLabelText('Daf') as HTMLSelectElement).value).toBe('25b');
+
+    fireEvent.click(screen.getByRole('button', { name: 'Yerushalmi' }));
+    expect(sel.value).toBe('berakhot');
+    expect(tractateValues()).toContain(sel.value);
+    expect((screen.getByLabelText('Chapter & Halakhah') as HTMLSelectElement).value).toBe('1:1');
+
+    // Niddah has both Talmuds, so it survives a corpus switch
+    fireEvent.change(sel, { target: { value: 'niddah' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Bavli' }));
+    expect(sel.value).toBe('niddah');
+    expect((screen.getByLabelText('Daf') as HTMLSelectElement).value).toBe('2a');
   });
 });
