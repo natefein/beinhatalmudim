@@ -336,9 +336,9 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(sourcesSec.textContent).toContain('Direct Talmud Parallels');
     expect(sourcesSec.textContent).toContain('Bavli ↔ Yerushalmi and Bavli ↔ Bavli');
     expect(sourcesSec.textContent).toContain('Tosefta Kifshutah');
-    expect(sourcesSec.textContent).toContain('Live across all 30 catalog tractates');
-    expect(sourcesSec.textContent).toContain('30/30');
-    expect(sourcesSec.textContent).toContain('across all 19 Bavli catalog tractates');
+    expect(sourcesSec.textContent).toContain('Complete across all 33 published Lieberman tractates');
+    expect(sourcesSec.textContent).toContain('33/33');
+    expect(sourcesSec.textContent).toContain('across all 22 Bavli catalog tractates');
     expect(sourcesSec.textContent).toContain('Yefeh Einayim');
     expect(sourcesSec.textContent).toContain('Additional Classical Indices');
 
@@ -362,6 +362,8 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(shasSec.textContent).toContain('12 / 12');
     expect(shasSec.textContent).toContain('Seder Nashim');
     expect(shasSec.textContent).toContain('7 / 7');
+    expect(shasSec.textContent).toContain('Seder Nezikin');
+    expect(shasSec.textContent).toContain('3 / 8');
     expect(shasSec.textContent).toContain('Seder Tohorot');
     // Live tractates are clickable links; upcoming tractates are plain text (not links)
     expect(within(shasSec).getByRole('link', { name: /Berakhot/ }).getAttribute('href')).toBe('/bavli/berakhot/2a');
@@ -375,6 +377,9 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(within(shasSec).getByRole('link', { name: /Sotah/ }).getAttribute('href')).toBe('/bavli/sotah/2a');
     expect(within(shasSec).getByRole('link', { name: /Gittin/ }).getAttribute('href')).toBe('/bavli/gittin/2a');
     expect(within(shasSec).getByRole('link', { name: /Kiddushin/ }).getAttribute('href')).toBe('/bavli/kiddushin/2a');
+    expect(within(shasSec).getByRole('link', { name: /Bava Kamma/ }).getAttribute('href')).toBe('/bavli/bava-kamma/2a');
+    expect(within(shasSec).getByRole('link', { name: /Bava Metzia/ }).getAttribute('href')).toBe('/bavli/bava-metzia/2a');
+    expect(within(shasSec).getByRole('link', { name: /Bava Batra/ }).getAttribute('href')).toBe('/bavli/bava-batra/2a');
     expect(within(shasSec).queryByRole('link', { name: /Sanhedrin/ })).toBeNull();
     expect(shasSec.textContent).toContain('Sanhedrin');
     expect(shasSec.textContent).toContain('Niddah');
@@ -410,11 +415,12 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(main.getAttribute('dir')).toBe('rtl');
     expect(main.textContent).toContain('מאגרי מקבילות ומקורות קלאסיים');
     expect(main.textContent).toContain('מקבילות תלמוד ישירות');
-    expect(main.textContent).toContain('פעיל בכל 30 מסכתות הקטלוג');
-    expect(main.textContent).toContain('בכל 19 מסכתות הבבלי שבקטלוג');
+    expect(main.textContent).toContain('מושלם בכל 33 מסכתות תוספתא כפשוטה שפרסם רבי שאול ליברמן');
+    expect(main.textContent).toContain('בכל 22 מסכתות הבבלי שבקטלוג');
     expect(main.textContent).toContain('11 / 11');
     expect(main.textContent).toContain('12 / 12');
     expect(main.textContent).toContain('7 / 7');
+    expect(main.textContent).toContain('3 / 8');
     expect(main.textContent).toContain('רשימת מסכתות הש״ס המלאה');
     expect(main.textContent).toContain('סדר זרעים');
     expect(main.textContent).toContain('יכולות הקורא');
@@ -940,6 +946,9 @@ describe('Tractate and daf / halakha pickers', () => {
     'Sotah',
     'Gittin',
     'Kiddushin',
+    'Bava Kamma',
+    'Bava Metzia',
+    'Bava Batra',
   ];
   const ALL_HE = [
     'ברכות',
@@ -972,12 +981,15 @@ describe('Tractate and daf / halakha pickers', () => {
     'סוטה',
     'גיטין',
     'קידושין',
+    'בבא קמא',
+    'בבא מציעא',
+    'בבא בתרא',
   ];
   const bar = () => within(document.querySelector('header')!);
   const select = (name: string) => bar().getByRole('combobox', { name }) as HTMLSelectElement;
   const optionTexts = (s: HTMLSelectElement) => [...s.options].map((o) => o.textContent);
 
-  it('English: all 30 tractates are enabled with Berakhot active by default', async () => {
+  it('English: all 33 tractates are enabled with Berakhot active by default', async () => {
     renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     const t = select('Tractate');
@@ -987,7 +999,7 @@ describe('Tractate and daf / halakha pickers', () => {
     [...t.options].forEach((o) => expect(o.disabled).toBe(false));
   });
 
-  it('Hebrew: all 30 tractates are enabled in Hebrew with ברכות active', async () => {
+  it('Hebrew: all 33 tractates are enabled in Hebrew with ברכות active', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
     renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
@@ -1995,9 +2007,9 @@ describe('Seder Nashim Batch 1: Yevamot & Ketubot routes (D-038)', () => {
   it('routes and renders Nedarim, Nazir, and Sotah (Bavli and Yerushalmi) with both Talmud toggles enabled (D-038 Batch 2)', async () => {
     const fetchFn = vi.fn(async (input: RequestInfo | URL) => {
       const url = String(input);
-      const jtMatch = url.match(/Jerusalem%20Talmud%20(Nedarim|Nazir|Sotah|Gittin|Kiddushin)%201%3A1/);
+      const jtMatch = url.match(/Jerusalem%20Talmud%20(Nedarim|Nazir|Sotah|Gittin|Kiddushin|Bava%20Kamma|Bava%20Metzia|Bava%20Batra)%201%3A1/);
       if (jtMatch) {
-        const book = jtMatch[1]!;
+        const book = decodeURIComponent(jtMatch[1]!);
         return new Response(
           JSON.stringify({
             ref: `Jerusalem Talmud ${book} 1:1`,
@@ -2019,12 +2031,13 @@ describe('Seder Nashim Batch 1: Yevamot & Ketubot routes (D-038)', () => {
           { status: 200, headers: { 'content-type': 'application/json' } },
         );
       }
-      const bvMatch = url.match(/(Nedarim|Nazir|Sotah|Gittin|Kiddushin)%202a/);
+      const bvMatch = url.match(/(Nedarim|Nazir|Sotah|Gittin|Kiddushin|Bava%20Kamma|Bava%20Metzia|Bava%20Batra)%20(2a|119a)/);
       if (bvMatch) {
-        const book = bvMatch[1]!;
+        const book = decodeURIComponent(bvMatch[1]!);
+        const amud = bvMatch[2]!;
         return new Response(
           JSON.stringify({
-            ref: `${book} 2a`,
+            ref: `${book} ${amud}`,
             versions: [
               {
                 language: 'he',
@@ -2062,6 +2075,12 @@ describe('Seder Nashim Batch 1: Yevamot & Ketubot routes (D-038)', () => {
       ['/yerushalmi/gittin/1:1', 'Yerushalmi Gittin 1:1'],
       ['/bavli/kiddushin/2a', 'Kiddushin 2a'],
       ['/yerushalmi/kiddushin/1:1', 'Yerushalmi Kiddushin 1:1'],
+      ['/bavli/bava-kamma/2a', 'Bava Kamma 2a'],
+      ['/yerushalmi/bava-kamma/1:1', 'Yerushalmi Bava Kamma 1:1'],
+      ['/bavli/bava-metzia/2a', 'Bava Metzia 2a'],
+      ['/bavli/bava-metzia/119a', 'Bava Metzia 119a'],
+      ['/bavli/bava-batra/2a', 'Bava Batra 2a'],
+      ['/yerushalmi/bava-batra/1:1', 'Yerushalmi Bava Batra 1:1'],
     ] as const) {
       cleanup();
       window.history.replaceState(null, '', route);

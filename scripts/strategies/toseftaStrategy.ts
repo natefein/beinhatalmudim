@@ -27,6 +27,13 @@ const TOSEFTA_TRACTATE_ALIASES: Record<string, string> = {
   nezirut: 'nazir',
   gitin: 'gittin',
   kidushin: 'kiddushin',
+  babakamma: 'bavakamma',
+  bavakama: 'bavakamma',
+  babakama: 'bavakamma',
+  babametzia: 'bavametzia',
+  bavametsia: 'bavametzia',
+  babametsia: 'bavametzia',
+  bababatra: 'bavabatra',
 };
 
 /** "Tosefta Ta'anit 2:4" and "Tosefta Taanit (Lieberman) 2:4" -> same tractate key "taanit". */

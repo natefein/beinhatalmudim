@@ -80,9 +80,9 @@ export const SHAS_CATALOG: readonly SederCatalog[] = [
     en: 'Seder Nezikin',
     he: 'סדר נזיקין',
     tractates: [
-      { key: 'bava-kamma', en: 'Bava Kamma', he: 'בבא קמא', talmuds: 'both' },
-      { key: 'bava-metzia', en: 'Bava Metzia', he: 'בבא מציעא', talmuds: 'both' },
-      { key: 'bava-batra', en: 'Bava Batra', he: 'בבא בתרא', talmuds: 'both' },
+      { key: 'bava-kamma', catalogId: 'bava-kamma', en: 'Bava Kamma', he: 'בבא קמא', talmuds: 'both' },
+      { key: 'bava-metzia', catalogId: 'bava-metzia', en: 'Bava Metzia', he: 'בבא מציעא', talmuds: 'both' },
+      { key: 'bava-batra', catalogId: 'bava-batra', en: 'Bava Batra', he: 'בבא בתרא', talmuds: 'both' },
       { key: 'sanhedrin', en: 'Sanhedrin', he: 'סנהדרין', talmuds: 'both' },
       { key: 'makkot', en: 'Makkot', he: 'מכות', talmuds: 'both' },
       { key: 'shevuot', en: 'Shevuot', he: 'שבועות', talmuds: 'both' },

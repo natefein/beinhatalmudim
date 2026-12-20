@@ -222,8 +222,9 @@ describe('refRange helpers', () => {
     // + 1 connections.json macro book-level connections graph (D-037),
     // + 722 live parallel files for Yevamot and Ketubot (Seder Nashim Batch 1; D-038),
     // + 614 live parallel files for Nedarim, Nazir, and Sotah (Seder Nashim Batch 2, incl. +2 sections added by TK; D-038),
-    // + 459 live parallel files for Gittin and Kiddushin (Seder Nashim Batch 3; D-038).
-    expect(builtFiles().size).toBe(5411);
+    // + 459 live parallel files for Gittin and Kiddushin (Seder Nashim Batch 3; D-038),
+    // + 1,017 live parallel files for Bava Kamma, Bava Metzia, and Bava Batra (Seder Nezikin Batch 1, incl. +4 sections added by TK; D-040).
+    expect(builtFiles().size).toBe(6428);
   });
 });
 
@@ -259,9 +260,11 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
       expect(tr.sources.mesoratHashas.active).toBe(hasTalmud(tr.id as TractateId, 'bavli'));
     }
 
-    expect(fromRepo!.totals.tractatesLive).toBe(30);
-    expect(fromRepo!.totals.bySource.mesoratHashas.tractates).toBe(19);
-    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(30);
+    expect(fromRepo!.totals.tractatesLive).toBe(33);
+    expect(fromRepo!.totals.bySource.mesoratHashas.tractates).toBe(22);
+    expect(fromRepo!.totals.bySource.mesoratHashas.applicable).toBe(22);
+    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(33);
+    expect(fromRepo!.totals.bySource.toseftaKifshutah.applicable).toBe(33);
     expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(1);
     expect(fromRepo!.totals.bySource.yefehEinayim.entries).toBeGreaterThan(100);
   });
@@ -282,8 +285,8 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       tosefta: fromRepo!.nodes.filter((n) => n.corpus === 'tosefta'),
       midrash: fromRepo!.nodes.filter((n) => n.corpus === 'midrash'),
     };
-    expect(byCorpus.bavli).toHaveLength(19);
-    expect(byCorpus.yerushalmi).toHaveLength(30);
+    expect(byCorpus.bavli).toHaveLength(22);
+    expect(byCorpus.yerushalmi).toHaveLength(33);
     expect(byCorpus.tosefta.length).toBeGreaterThan(20);
     expect(byCorpus.midrash.length).toBeGreaterThan(20);
 
@@ -303,7 +306,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(fromRepo!.totals.connections).toBe(fromRepo!.totals.withinMasechet + fromRepo!.totals.crossBook);
     expect(fromRepo!.totals.withinMasechet).toBeGreaterThan(5000);
     expect(fromRepo!.totals.crossBook).toBeGreaterThan(4000);
-    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(19);
+    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(22);
 
     const edgeById = new Map(fromRepo!.edges.map((e) => [e.id, e]));
     // 1. Within-book self-loops (Bavli Shabbat <-> Bavli Shabbat, Bavli Yevamot <-> Bavli Yevamot)
@@ -338,6 +341,15 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:kiddushin--yerushalmi:kiddushin')!.byProvenance.toseftaKifshutah).toBeGreaterThan(0);
     expect(edgeById.get('bavli:kiddushin--tosefta:kiddushin')!.byProvenance.toseftaKifshutah).toBeGreaterThan(20);
     expect(edgeById.get('tosefta:kiddushin--yerushalmi:kiddushin')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
+    expect(edgeById.get('bavli:bava-kamma--yerushalmi:bava-kamma')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
+    expect(edgeById.get('bavli:bava-kamma--tosefta:bava-kamma')!.byProvenance.toseftaKifshutah).toBeGreaterThan(70);
+    expect(edgeById.get('tosefta:bava-kamma--yerushalmi:bava-kamma')!.byProvenance.toseftaKifshutah).toBeGreaterThan(15);
+    expect(edgeById.get('bavli:bava-metzia--yerushalmi:bava-metzia')!.byProvenance.toseftaKifshutah).toBeGreaterThan(0);
+    expect(edgeById.get('bavli:bava-metzia--tosefta:bava-metzia')!.byProvenance.toseftaKifshutah).toBeGreaterThan(60);
+    expect(edgeById.get('tosefta:bava-metzia--yerushalmi:bava-metzia')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
+    expect(edgeById.get('bavli:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(0);
+    expect(edgeById.get('bavli:bava-batra--tosefta:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
+    expect(edgeById.get('tosefta:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
     // 3. Same-tractate Yerushalmi <-> Tosefta (Zeraim; undirected edge id sorts alphabetically: tosefta < yerushalmi)
     const sheviitJtTos = edgeById.get('tosefta:sheviit--yerushalmi:sheviit');
     expect(sheviitJtTos?.sameTractate).toBe(true);

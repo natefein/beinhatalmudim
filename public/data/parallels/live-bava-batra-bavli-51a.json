@@ -1,0 +1,97 @@
+[
+  {
+    "id": "p-bava-batra-51a.6_7--tosefta-bava-batra-2.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "51a",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Bava Batra 51a:6-7"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Bava Batra",
+      "sectionId": "Tosefta Bava Batra 2",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Tosefta Bava Batra 2:5",
+      "heRef": "תוספתא בבא בתרא ב׳:ה׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Bava_Batra.2.5",
+    "reverseId": null,
+    "snippetId": "Tosefta Bava Batra 2:5"
+  },
+  {
+    "id": "p-bava-batra-51a.7_9--jerusalem-talmud-kiddushin-1.5.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "51a",
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Bava Batra 51a:7-9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "1:5",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 1:5:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.5.8",
+    "reverseId": "p-jerusalem-talmud-kiddushin-1.5.8--bava-batra-51a.7_9",
+    "snippetId": null
+  },
+  {
+    "id": "p-bava-batra-51a.7_9--kiddushin-26a.7_9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "51a",
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Bava Batra 51a:7-9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "26a",
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Kiddushin 26a:7-9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.26a.7-9",
+    "reverseId": "p-kiddushin-26a.7_9--bava-batra-51a.7_9",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  }
+]

@@ -10,13 +10,12 @@
       "canonicalRef": "Gittin 47b:1"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bava Batra",
-      "sectionId": "Bava Batra 27b",
+      "sectionId": "27b",
       "startSegment": 3,
       "endSegment": 4,
-      "canonicalRef": "Bava Batra 27b:3-4",
-      "heRef": "בבא בתרא כ״ז ב:ג׳-ד׳"
+      "canonicalRef": "Bava Batra 27b:3-4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -28,8 +27,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Batra.27b.3-4",
-    "reverseId": null,
-    "snippetId": "Bava Batra 27b:3-4",
+    "reverseId": "p-bava-batra-27b.3_4--gittin-47b.1",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -62,6 +61,38 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.4.9.5",
     "reverseId": "p-jerusalem-talmud-gittin-4.9.5--gittin-47b.1_15",
     "snippetId": null
+  },
+  {
+    "id": "p-gittin-47b.8--bava-batra-136b.2_3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "47b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Gittin 47b:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "136b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Bava Batra 136b:2-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Batra.136b.2-3",
+    "reverseId": "p-bava-batra-136b.2_3--gittin-47b.8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-gittin-47b.9--jerusalem-talmud-bikkurim-1.5.7",
@@ -136,9 +167,9 @@
       "canonicalRef": "Gittin 47b:14"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bava Batra",
-      "sectionId": "Bava Batra 81b",
+      "sectionId": "81b",
       "startSegment": 8,
       "endSegment": 8,
       "canonicalRef": "Bava Batra 81b:8"
@@ -153,8 +184,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Batra.81b.8",
-    "reverseId": null,
-    "snippetId": "Bava Batra 81b:8",
+    "reverseId": "p-bava-batra-81b.8--gittin-47b.14",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

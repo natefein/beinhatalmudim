@@ -7,7 +7,7 @@ import type { MouseEvent } from 'react';
 
 import { type UiLang, formatNumber, useI18n } from '../app/i18n';
 import { SHAS_CATALOG, TOTAL_SHAS_TRACTATES } from '../app/shasCatalog';
-import { TRACTATES, TRACTATE_META, type TractateId, defaultSectionForTractate, hasTalmud, isCuratedTractate, isTractateId } from '../app/tractates';
+import { TRACTATES, TRACTATE_META, type TractateId, defaultSectionForTractate, hasTalmud, hasToseftaKifshutah, isCuratedTractate, isTractateId } from '../app/tractates';
 import type { CoverageReport, Talmud } from '../core/types';
 
 interface UpdatesPageProps {
@@ -90,9 +90,13 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenConnections, on
 
   const liveTractateCount = coverage?.totals.tractatesLive ?? TRACTATES.length;
   const liveIds = new Set<string>(coverage ? coverage.tractates.map((tr) => tr.id) : TRACTATES);
-  const bavliTractateCount = (coverage ? coverage.tractates.map((tr) => tr.id) : TRACTATES).filter(
-    (id) => isTractateId(id) && hasTalmud(id, 'bavli'),
-  ).length;
+  const catalogIds = coverage ? coverage.tractates.map((tr) => tr.id) : TRACTATES;
+  const bavliTractateCount =
+    coverage?.totals.bySource.mesoratHashas.applicable ??
+    catalogIds.filter((id) => isTractateId(id) && hasTalmud(id, 'bavli')).length;
+  const tkApplicableCount =
+    coverage?.totals.bySource.toseftaKifshutah.applicable ??
+    catalogIds.filter((id) => isTractateId(id) && hasToseftaKifshutah(id)).length;
   const totalParallels = coverage?.totals.totalParallels ?? null;
   const byCategory = coverage?.totals.byCategory;
   const bySource = coverage?.totals.bySource;
@@ -105,7 +109,7 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenConnections, on
 
   const mhStatus: ItemStatus =
     !bySource || (mhActive >= bavliTractateCount && bavliTractateCount > 0) ? 'done' : mhActive > 0 ? 'in-progress' : 'planned';
-  const tkStatus: ItemStatus = tkActive >= liveTractateCount && liveTractateCount > 0 ? 'done' : tkActive > 0 ? 'in-progress' : 'planned';
+  const tkStatus: ItemStatus = tkActive >= tkApplicableCount && tkApplicableCount > 0 ? 'done' : tkActive > 0 ? 'in-progress' : 'planned';
   const yeStatus: ItemStatus = yeActive >= liveTractateCount && liveTractateCount > 0 ? 'done' : yeActive > 0 ? 'in-progress' : 'planned';
 
   const statusLabel = (s: ItemStatus) =>
@@ -154,8 +158,8 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenConnections, on
       key: 'tosefta-kifshutah',
       status: tkStatus,
       title: t.updatesSourceTkTitle,
-      desc: t.updatesSourceTkDesc(countOrDash(bySource?.toseftaKifshutah.entries), tkActive, liveTractateCount),
-      countBadge: bySource ? `${fmt(tkActive)}/${fmt(liveTractateCount)}` : undefined,
+      desc: t.updatesSourceTkDesc(countOrDash(bySource?.toseftaKifshutah.entries), tkActive, tkApplicableCount),
+      countBadge: bySource ? `${fmt(tkActive)}/${fmt(tkApplicableCount)}` : undefined,
     },
     {
       key: 'yefeh-einayim',
@@ -304,7 +308,7 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenConnections, on
                 {t.updatesStatTk}
               </dt>
               <dd className="mt-1 text-2xl font-bold tracking-tight text-ink tabular-nums">
-                {bySource ? `${fmt(tkActive)} / ${fmt(liveTractateCount)}` : dash}
+                {bySource ? `${fmt(tkActive)} / ${fmt(tkApplicableCount)}` : dash}
               </dd>
               <dd className="mt-0.5 text-xs text-muted">{bySource ? t.updatesEntriesCount(fmt(tkEntries)) : t.updatesLoading}</dd>
             </div>

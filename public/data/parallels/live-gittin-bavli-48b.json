@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-gittin-48b.1_16--jerusalem-talmud-bava-metzia-9.12.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "48b",
+      "startSegment": 1,
+      "endSegment": 16,
+      "canonicalRef": "Gittin 48b:1-16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "9:12",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 9:12:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.9.12.2",
+    "reverseId": "p-jerusalem-talmud-bava-metzia-9.12.2--gittin-48b.1_16",
+    "snippetId": null
+  },
+  {
     "id": "p-gittin-48b.1_16--jerusalem-talmud-gittin-5.1.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -168,13 +199,12 @@
       "canonicalRef": "Gittin 48b:9-10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bava Metzia",
-      "sectionId": "Bava Metzia 14b",
+      "sectionId": "14b",
       "startSegment": 6,
       "endSegment": 6,
-      "canonicalRef": "Bava Metzia 14b:6",
-      "heRef": "בבא מציעא י״ד ב:ו׳"
+      "canonicalRef": "Bava Metzia 14b:6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -186,8 +216,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.14b.6",
-    "reverseId": null,
-    "snippetId": "Bava Metzia 14b:6",
+    "reverseId": "p-bava-metzia-14b.6--gittin-48b.9_10",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -297,13 +327,12 @@
       "canonicalRef": "Gittin 48b:14-16"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bava Kamma",
-      "sectionId": "Bava Kamma 6b",
+      "sectionId": "6b",
       "startSegment": 12,
       "endSegment": 16,
-      "canonicalRef": "Bava Kamma 6b:12-16",
-      "heRef": "בבא קמא ו׳ ב:י״ב-ט״ז"
+      "canonicalRef": "Bava Kamma 6b:12-16"
     },
     "category": "direct-talmud",
     "sources": [
@@ -315,8 +344,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Kamma.6b.12-16",
-    "reverseId": null,
-    "snippetId": "Bava Kamma 6b:12-16",
+    "reverseId": "p-bava-kamma-6b.12_16--gittin-48b.14_16",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

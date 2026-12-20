@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-pesachim-13a.1_17--jerusalem-talmud-bava-metzia-3.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "13a",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Pesachim 13a:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "3:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 3:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.3.4.2",
+    "reverseId": "p-jerusalem-talmud-bava-metzia-3.4.2--pesachim-13a.1_17",
+    "snippetId": null
+  },
+  {
     "id": "p-pesachim-13a.1_17--jerusalem-talmud-pesachim-1.4.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -104,13 +135,12 @@
       "canonicalRef": "Pesachim 13a:13-14"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bava Batra",
-      "sectionId": "Bava Batra 8b",
+      "sectionId": "8b",
       "startSegment": 17,
       "endSegment": 17,
-      "canonicalRef": "Bava Batra 8b:17",
-      "heRef": "בבא בתרא ח׳ ב:י״ז"
+      "canonicalRef": "Bava Batra 8b:17"
     },
     "category": "direct-talmud",
     "sources": [
@@ -122,8 +152,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Batra.8b.17",
-    "reverseId": null,
-    "snippetId": "Bava Batra 8b:17",
+    "reverseId": "p-bava-batra-8b.17--pesachim-13a.13_14",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -137,13 +167,12 @@
       "canonicalRef": "Pesachim 13a:13-14"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bava Metzia",
-      "sectionId": "Bava Metzia 38a",
+      "sectionId": "38a",
       "startSegment": 14,
       "endSegment": 14,
-      "canonicalRef": "Bava Metzia 38a:14",
-      "heRef": "בבא מציעא ל״ח א:י״ד"
+      "canonicalRef": "Bava Metzia 38a:14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -155,8 +184,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.38a.14",
-    "reverseId": null,
-    "snippetId": "Bava Metzia 38a:14",
+    "reverseId": "p-bava-metzia-38a.14--pesachim-13a.13_14",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

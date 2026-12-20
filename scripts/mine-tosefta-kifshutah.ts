@@ -70,6 +70,9 @@ export const TK_BOOK_TITLE: Record<TractateId, { tk: string; tosefta: string }> 
   sotah: { tk: 'Tosefta Kifshutah on Sotah', tosefta: 'Tosefta Sotah (Lieberman)' },
   gittin: { tk: 'Tosefta Kifshutah on Gittin', tosefta: 'Tosefta Gittin (Lieberman)' },
   kiddushin: { tk: 'Tosefta Kifshutah on Kiddushin', tosefta: 'Tosefta Kiddushin (Lieberman)' },
+  'bava-kamma': { tk: 'Tosefta Kifshutah on Bava Kamma', tosefta: 'Tosefta Bava Kamma (Lieberman)' },
+  'bava-metzia': { tk: 'Tosefta Kifshutah on Bava Metzia', tosefta: 'Tosefta Bava Metzia (Lieberman)' },
+  'bava-batra': { tk: 'Tosefta Kifshutah on Bava Batra', tosefta: 'Tosefta Bava Batra (Lieberman)' },
 };
 
 type BaselineMatchKind = 'none' | 'exact' | 'same-chapter';

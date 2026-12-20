@@ -10,6 +10,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { TRACTATE_META, type TractateId, hasTalmud, isCuratedTractate, isTractateId } from '../src/app/tractates';
+import { sefariaFetchHeaders } from './lib/sefariaHeaders';
 import { extractProseYerushalmiRefs } from './lib/tkProseRefs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -61,6 +62,9 @@ const TK_BOOK_TITLE: Record<TractateId, { tk: string; tosefta: string }> = {
   sotah: { tk: 'Tosefta Kifshutah on Sotah', tosefta: 'Tosefta Sotah (Lieberman)' },
   gittin: { tk: 'Tosefta Kifshutah on Gittin', tosefta: 'Tosefta Gittin (Lieberman)' },
   kiddushin: { tk: 'Tosefta Kifshutah on Kiddushin', tosefta: 'Tosefta Kiddushin (Lieberman)' },
+  'bava-kamma': { tk: 'Tosefta Kifshutah on Bava Kamma', tosefta: 'Tosefta Bava Kamma (Lieberman)' },
+  'bava-metzia': { tk: 'Tosefta Kifshutah on Bava Metzia', tosefta: 'Tosefta Bava Metzia (Lieberman)' },
+  'bava-batra': { tk: 'Tosefta Kifshutah on Bava Batra', tosefta: 'Tosefta Bava Batra (Lieberman)' },
 };
 
 export interface TkLinkRecord {
@@ -108,7 +112,7 @@ async function fetchJson(url: string): Promise<unknown> {
     networkCalls++;
     let res: Response;
     try {
-      res = await fetch(url, { headers: { 'User-Agent': 'bein-hatalmudim-tk-pilot/1.0' } });
+      res = await fetch(url, { headers: sefariaFetchHeaders('bein-hatalmudim-tk-pilot/1.0') });
     } catch (err) {
       lastCall = Date.now();
       if (attempt === 5) throw err;

@@ -219,6 +219,39 @@
     "snippetId": "Eikhah Rabbah, Petichta 33"
   },
   {
+    "id": "p-taanit-30b.8_11--bava-batra-121a.6_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "30b",
+      "startSegment": 8,
+      "endSegment": 11,
+      "canonicalRef": "Taanit 30b:8-11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "121a",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Bava Batra 121a:6-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "",
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Batra.121a.6-8",
+    "reverseId": "p-bava-batra-121a.6_8--taanit-30b.8_11",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-taanit-30b.12--bava-batra-121b.1_5",
     "sourceRef": {
       "corpus": "bavli",
@@ -229,13 +262,12 @@
       "canonicalRef": "Taanit 30b:12"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bava Batra",
-      "sectionId": "Bava Batra 121b",
+      "sectionId": "121b",
       "startSegment": 1,
       "endSegment": 5,
-      "canonicalRef": "Bava Batra 121b:1-5",
-      "heRef": "בבא בתרא קכ״א ב:א׳-ה׳"
+      "canonicalRef": "Bava Batra 121b:1-5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -247,8 +279,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Batra.121b.1-5",
-    "reverseId": null,
-    "snippetId": "Bava Batra 121b:1-5",
+    "reverseId": "p-bava-batra-121b.1_5--taanit-30b.12",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

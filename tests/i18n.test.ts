@@ -9,7 +9,9 @@ import {
   ACTIVE_TRACTATE,
   TRACTATES,
   defaultSectionForTractate,
+  getTractateSectionIds,
   hasTalmud,
+  hasToseftaKifshutah,
   isAvailableTractate,
   isCuratedTractate,
 } from '../src/app/tractates';
@@ -132,7 +134,7 @@ describe('Hebrew citations in the built data', () => {
 });
 
 describe('Tractate picker (D-024, D-028, D-035, D-036, D-038)', () => {
-  it('enables all 30 tractates (11/11 Seder Zeraim + 12/12 Seder Moed + 7/7 Seder Nashim) and names every tractate in both languages', () => {
+  it('enables all 33 tractates (11/11 Zeraim + 12/12 Moed + 7/7 Nashim + 3/8 Nezikin) and names every tractate in both languages', () => {
     expect(ACTIVE_TRACTATE).toBe('berakhot');
     expect(TRACTATES.filter(isCuratedTractate)).toEqual(['berakhot']);
     expect(TRACTATES.filter(isAvailableTractate)).toEqual([...TRACTATES]);
@@ -167,6 +169,9 @@ describe('Tractate picker (D-024, D-028, D-035, D-036, D-038)', () => {
       'sotah',
       'gittin',
       'kiddushin',
+      'bava-kamma',
+      'bava-metzia',
+      'bava-batra',
     ]);
     expect(Object.keys(MESSAGES.en.tractateName)).toEqual([...TRACTATES]);
     expect(Object.keys(MESSAGES.he.tractateName)).toEqual([...TRACTATES]);
@@ -201,6 +206,9 @@ describe('Tractate picker (D-024, D-028, D-035, D-036, D-038)', () => {
       'סוטה',
       'גיטין',
       'קידושין',
+      'בבא קמא',
+      'בבא מציעא',
+      'בבא בתרא',
     ]);
     // Single-Talmud helpers (D-035 Shekalim + D-036 10 Seder Zeraim Yerushalmi-only tractates)
     for (const jtOnly of ['peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot', 'maaser-sheni', 'challah', 'orlah', 'bikkurim', 'shekalim'] as const) {
@@ -210,6 +218,11 @@ describe('Tractate picker (D-024, D-028, D-035, D-036, D-038)', () => {
       expect(defaultSectionForTractate(jtOnly, 'bavli')).toEqual({ talmud: 'yerushalmi', sectionId: '1:1' });
     }
     expect(defaultSectionForTractate('rosh-hashanah')).toEqual({ talmud: 'bavli', sectionId: '2a' });
+    // Bava Metzia ends on 119a (235 amudim, not 119b); Lieberman TK covers all 33 tractates through Bava Batra (D-040)
+    expect(getTractateSectionIds('bavli', 'bava-metzia').at(-1)).toBe('119a');
+    expect(getTractateSectionIds('bavli', 'bava-metzia')).toHaveLength(235);
+    expect(getTractateSectionIds('bavli', 'bava-batra').at(-1)).toBe('176b');
+    expect(TRACTATES.filter((id) => hasToseftaKifshutah(id))).toHaveLength(33);
   });
 
   it('labels upcoming tractates and the section pickers', () => {

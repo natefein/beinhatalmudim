@@ -119,13 +119,13 @@ describe('Mesoret HaShas, Option 1 (D-026)', () => {
       expect(e.targetRef.heRef).toMatch(/^[א-ת]/);
     }
 
-    expect(liveBidirectional).toBe(104);
-    expect(oneWayOther).toBe(52);
+    expect(liveBidirectional).toBe(114);
+    expect(oneWayOther).toBe(42);
     expect(
       result.liveEntries.filter((e) => e.provenance === 'mesorat-hashas' && e.targetRef.book === 'Berakhot'),
-    ).toHaveLength(104);
-    expect(result.counts['mesorat.liveReverseEntries']).toBe(104);
-    expect(result.counts['mesorat.liveReverseSections']).toBe(93);
+    ).toHaveLength(114);
+    expect(result.counts['mesorat.liveReverseEntries']).toBe(114);
+    expect(result.counts['mesorat.liveReverseSections']).toBe(102);
   });
 
   it('resolves a bavli-other live-tractate entry and its reverse entry both ways through ParallelService + HybridTextRepository (D-029)', async () => {

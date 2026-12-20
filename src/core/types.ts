@@ -205,6 +205,8 @@ export interface TractateCoverage {
 export interface CoverageTotalsSource {
   tractates: number;
   entries: number;
+  /** Number of live catalog tractates to which this source applies (e.g. Bavli-bearing for MH, Lieberman-published for TK; D-040). */
+  applicable?: number;
 }
 
 /** Auto-generated coverage report across all catalog tractates, emitted by build:data (D-033). */

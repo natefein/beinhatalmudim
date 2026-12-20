@@ -137,13 +137,12 @@
       "canonicalRef": "Sukkah 40a:4-5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bava Kamma",
-      "sectionId": "Bava Kamma 101b",
+      "sectionId": "101b",
       "startSegment": 4,
       "endSegment": 6,
-      "canonicalRef": "Bava Kamma 101b:4-6",
-      "heRef": "בבא קמא ק״א ב:ד׳-ו׳"
+      "canonicalRef": "Bava Kamma 101b:4-6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -155,8 +154,41 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Kamma.101b.4-6",
-    "reverseId": null,
-    "snippetId": "Bava Kamma 101b:4-6",
+    "reverseId": "p-bava-kamma-101b.4_6--sukkah-40a.4_5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-sukkah-40a.6_7--bava-kamma-102a.1_2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "40a",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Sukkah 40a:6-7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "102a",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Bava Kamma 102a:1-2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas",
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Kamma.102a.1-2",
+    "reverseId": "p-bava-kamma-102a.1_2--sukkah-40a.6_7",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

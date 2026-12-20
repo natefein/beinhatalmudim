@@ -26,6 +26,7 @@ import { fileURLToPath } from 'node:url';
 
 import { TRACTATES, TRACTATE_META, type TractateId, getTractateSectionIds, hasTalmud, isCuratedTractate, isTractateId } from '../src/app/tractates';
 import { cleanText, isHadran, plainText, stripNikud } from '../src/lib/sanitizeSefariaText';
+import { sefariaFetchHeaders } from './lib/sefariaHeaders';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const LIVE_RAW = join(ROOT, 'raw', 'live-tractates');
@@ -79,7 +80,7 @@ async function fetchJson(url: string): Promise<unknown> {
     networkCalls++;
     let res: Response;
     try {
-      res = await fetch(url, { headers: { 'User-Agent': 'bein-hatalmudim-live-links/1.0' } });
+      res = await fetch(url, { headers: sefariaFetchHeaders('bein-hatalmudim-live-links/1.0') });
     } catch (err) {
       lastCall = Date.now();
       if (attempt === 5) throw err;

@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-import { TRACTATES, type TractateId, getTractateSectionIds, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
+import { TRACTATES, type TractateId, getTractateSectionIds, hasTalmud, hasToseftaKifshutah, isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
 import { CONNECTIONS_FILE, COVERAGE_FILE, MANIFEST_FILE, liveParallelsFile, parallelsFile, sectionFile, snippetFile } from '../src/core/paths';
 import {
   CATEGORY_ORDER,
@@ -676,10 +676,14 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
     };
   });
 
-  const sumSource = (key: keyof TractateCoverage['sources']) => ({
+  const sumSource = (key: keyof TractateCoverage['sources'], applicable?: number) => ({
     tractates: tractates.filter((t) => t.sources[key].active).length,
     entries: tractates.reduce((acc, t) => acc + t.sources[key].count, 0),
+    ...(applicable !== undefined ? { applicable } : {}),
   });
+
+  const bavliApplicable = TRACTATES.filter((id) => hasTalmud(id, 'bavli')).length;
+  const tkApplicable = TRACTATES.filter((id) => hasToseftaKifshutah(id)).length;
 
   return {
     schemaVersion: 1,
@@ -695,8 +699,8 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
       },
       bySource: {
         baseline: sumSource('baseline'),
-        mesoratHashas: sumSource('mesoratHashas'),
-        toseftaKifshutah: sumSource('toseftaKifshutah'),
+        mesoratHashas: sumSource('mesoratHashas', bavliApplicable),
+        toseftaKifshutah: sumSource('toseftaKifshutah', tkApplicable),
         yefehEinayim: sumSource('yefehEinayim'),
       },
     },

@@ -1,4 +1,4 @@
-// Offline data-integrity & provenance tests for D-032 / D-035 / D-036 / D-038: Tosefta Kifshutah across all 30 catalog tractates.
+// Offline data-integrity & provenance tests for D-032 / D-035 / D-036 / D-038 / D-040: Tosefta Kifshutah across all 33 Lieberman tractates.
 // Verifies:
 //   - Net-new Tosefta Kifshutah parallels exist across curated Berakhot (parallels/{bavli,yerushalmi}-*.json),
 //     all 10 Yerushalmi-only Seder Zeraim tractates (with 1-chapter Orlah audited at 0 net-new beyond baseline),
@@ -53,9 +53,12 @@ const ACTIVE_TK_TRACTATES = [
   { id: 'sotah', book: 'Sotah', curated: false, hasBavli: true, minTosefta: 40, minDirect: 28 },
   { id: 'gittin', book: 'Gittin', curated: false, hasBavli: true, minTosefta: 85, minDirect: 30 },
   { id: 'kiddushin', book: 'Kiddushin', curated: false, hasBavli: true, minTosefta: 35, minDirect: 6 },
+  { id: 'bava-kamma', book: 'Bava Kamma', curated: false, hasBavli: true, minTosefta: 100, minDirect: 24 },
+  { id: 'bava-metzia', book: 'Bava Metzia', curated: false, hasBavli: true, minTosefta: 80, minDirect: 6 },
+  { id: 'bava-batra', book: 'Bava Batra', curated: false, hasBavli: true, minTosefta: 60, minDirect: 8 },
 ] as const;
 
-describe('Tosefta Kifshutah parallels — all 30 catalog tractates (D-032, D-035, D-036, D-038)', () => {
+describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-035, D-036, D-038, D-040)', () => {
   const files = builtFiles();
   const tkByTractate = new Map<string, ParallelEntry[]>(ACTIVE_TK_TRACTATES.map((t) => [t.id, []]));
   const otherTk: ParallelEntry[] = [];
@@ -188,6 +191,12 @@ describe('Tosefta Kifshutah parallels — all 30 catalog tractates (D-032, D-035
     const gitJt27 = JSON.parse(files.get(liveParallelsFile('gittin', 'yerushalmi', '2:7'))!) as ParallelEntry[];
     const kid63a = JSON.parse(files.get(liveParallelsFile('kiddushin', 'bavli', '63a'))!) as ParallelEntry[];
     const kidJt35 = JSON.parse(files.get(liveParallelsFile('kiddushin', 'yerushalmi', '3:5'))!) as ParallelEntry[];
+    const bk103b = JSON.parse(files.get(liveParallelsFile('bava-kamma', 'bavli', '103b'))!) as ParallelEntry[];
+    const bkJt11 = JSON.parse(files.get(liveParallelsFile('bava-kamma', 'yerushalmi', '1:1'))!) as ParallelEntry[];
+    const bm101b = JSON.parse(files.get(liveParallelsFile('bava-metzia', 'bavli', '101b'))!) as ParallelEntry[];
+    const bmJt16 = JSON.parse(files.get(liveParallelsFile('bava-metzia', 'yerushalmi', '1:6'))!) as ParallelEntry[];
+    const bb100a = JSON.parse(files.get(liveParallelsFile('bava-batra', 'bavli', '100a'))!) as ParallelEntry[];
+    const bbJt101 = JSON.parse(files.get(liveParallelsFile('bava-batra', 'yerushalmi', '10:1'))!) as ParallelEntry[];
 
     expect(
       p80a.some(
@@ -463,6 +472,54 @@ describe('Tosefta Kifshutah parallels — all 30 catalog tractates (D-032, D-035
           e.targetRef.canonicalRef === 'Tosefta Kiddushin (Lieberman) 4:9',
       ),
     ).toBe(true);
+    expect(
+      bk103b.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Bava Kamma 103b:6' &&
+          e.targetRef.canonicalRef === 'Tosefta Bava Kamma (Lieberman) 10:11',
+      ),
+    ).toBe(true);
+    expect(
+      bkJt11.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Jerusalem Talmud Bava Kamma 1:1:8' &&
+          e.targetRef.canonicalRef === 'Tosefta Bava Kamma (Lieberman) 1:1',
+      ),
+    ).toBe(true);
+    expect(
+      bm101b.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Bava Metzia 101b:7' &&
+          e.targetRef.canonicalRef === 'Tosefta Bava Metzia (Lieberman) 8:27',
+      ),
+    ).toBe(true);
+    expect(
+      bmJt16.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Jerusalem Talmud Bava Metzia 1:6:2' &&
+          e.targetRef.canonicalRef === 'Tosefta Bava Metzia (Lieberman) 1:5',
+      ),
+    ).toBe(true);
+    expect(
+      bb100a.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Bava Batra 100a:6' &&
+          e.targetRef.canonicalRef === 'Tosefta Bava Batra (Lieberman) 2:11',
+      ),
+    ).toBe(true);
+    expect(
+      bbJt101.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Jerusalem Talmud Bava Batra 10:1:1' &&
+          e.targetRef.canonicalRef === 'Tosefta Bava Batra (Lieberman) 11:1',
+      ),
+    ).toBe(true);
   });
 
   it('formats localized EN and pure-Hebrew HE provenance credits with chapter:halakha', () => {
@@ -626,5 +683,26 @@ describe('Tosefta Kifshutah parallels — all 30 catalog tractates (D-032, D-035
     const kidHe = provenanceCreditLabel(kidSample, 'he')!;
     expect(kidHe).toBe('עפ״י תוספתא כפשוטה ד׳:ט׳');
     expect(kidHe).not.toMatch(/[A-Za-z]/);
+
+    const bkSample = tkByTractate.get('bava-kamma')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Bava Kamma 10:11:6')!;
+    expect(bkSample).toBeDefined();
+    expect(provenanceCreditLabel(bkSample, 'en')).toBe('via Tosefta Kifshutah 10:11');
+    const bkHe = provenanceCreditLabel(bkSample, 'he')!;
+    expect(bkHe).toBe('עפ״י תוספתא כפשוטה י׳:י״א');
+    expect(bkHe).not.toMatch(/[A-Za-z]/);
+
+    const bmSample = tkByTractate.get('bava-metzia')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Bava Metzia 8:27:7')!;
+    expect(bmSample).toBeDefined();
+    expect(provenanceCreditLabel(bmSample, 'en')).toBe('via Tosefta Kifshutah 8:27');
+    const bmHe = provenanceCreditLabel(bmSample, 'he')!;
+    expect(bmHe).toBe('עפ״י תוספתא כפשוטה ח׳:כ״ז');
+    expect(bmHe).not.toMatch(/[A-Za-z]/);
+
+    const bbSample = tkByTractate.get('bava-batra')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Bava Batra 11:1:2')!;
+    expect(bbSample).toBeDefined();
+    expect(provenanceCreditLabel(bbSample, 'en')).toBe('via Tosefta Kifshutah 11:1');
+    const bbHe = provenanceCreditLabel(bbSample, 'he')!;
+    expect(bbHe).toBe('עפ״י תוספתא כפשוטה י״א:א׳');
+    expect(bbHe).not.toMatch(/[A-Za-z]/);
   });
 });

@@ -36,6 +36,9 @@ export const TRACTATES = [
   'sotah',
   'gittin',
   'kiddushin',
+  'bava-kamma',
+  'bava-metzia',
+  'bava-batra',
 ] as const;
 export type TractateId = (typeof TRACTATES)[number];
 
@@ -65,6 +68,8 @@ export interface TractateMeta {
   bavliLastAmud: string | null;
   /** Halakha count per chapter, verified against Sefaria /api/shape/Jerusalem_Talmud_<Book> ([] for Bavli-only tractates). */
   yerushalmiHalakhotPerChapter: readonly number[];
+  /** True for the 33 tractates covered by R' Saul Lieberman's published Tosefta Kifshutah (Zeraim, Moed, Nashim, Bavot; D-040). */
+  hasToseftaKifshutah: boolean;
 }
 
 export const TRACTATE_META: Record<TractateId, TractateMeta> = {
@@ -75,6 +80,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'ברכות',
     bavliLastAmud: '64a',
     yerushalmiHalakhotPerChapter: [6, 9, 6, 6, 5, 8, 5, 8, 5],
+    hasToseftaKifshutah: true,
   },
   peah: {
     bavliBook: 'Peah',
@@ -83,6 +89,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'פאה',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [5, 5, 8, 7, 7, 8, 7, 8],
+    hasToseftaKifshutah: true,
   },
   demai: {
     bavliBook: 'Demai',
@@ -91,6 +98,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'דמאי',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [4, 5, 6, 5, 8, 8, 8],
+    hasToseftaKifshutah: true,
   },
   kilayim: {
     bavliBook: 'Kilayim',
@@ -99,6 +107,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'כלאים',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [9, 8, 6, 6, 7, 4, 6, 4, 6],
+    hasToseftaKifshutah: true,
   },
   sheviit: {
     bavliBook: 'Sheviit',
@@ -107,6 +116,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'שביעית',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [6, 7, 7, 8, 4, 4, 2, 8, 6, 4],
+    hasToseftaKifshutah: true,
   },
   terumot: {
     bavliBook: 'Terumot',
@@ -115,6 +125,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'תרומות',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [5, 3, 5, 8, 3, 3, 3, 4, 3, 6, 5],
+    hasToseftaKifshutah: true,
   },
   maasrot: {
     bavliBook: 'Maasrot',
@@ -123,6 +134,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'מעשרות',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [5, 4, 4, 4, 3],
+    hasToseftaKifshutah: true,
   },
   'maaser-sheni': {
     bavliBook: 'Maaser Sheni',
@@ -131,6 +143,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'מעשר שני',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [3, 4, 6, 6, 5],
+    hasToseftaKifshutah: true,
   },
   challah: {
     bavliBook: 'Challah',
@@ -139,6 +152,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'חלה',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [6, 3, 5, 5],
+    hasToseftaKifshutah: true,
   },
   orlah: {
     bavliBook: 'Orlah',
@@ -147,6 +161,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'ערלה',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [5, 9, 7],
+    hasToseftaKifshutah: true,
   },
   bikkurim: {
     bavliBook: 'Bikkurim',
@@ -155,6 +170,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'ביכורים',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [9, 6, 6],
+    hasToseftaKifshutah: true,
   },
   shabbat: {
     bavliBook: 'Shabbat',
@@ -163,6 +179,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'שבת',
     bavliLastAmud: '157b',
     yerushalmiHalakhotPerChapter: [11, 7, 8, 3, 4, 9, 4, 7, 7, 6, 6, 6, 7, 4, 3, 9, 7, 3, 6, 5, 3, 6, 5, 5],
+    hasToseftaKifshutah: true,
   },
   eruvin: {
     bavliBook: 'Eruvin',
@@ -171,6 +188,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'עירובין',
     bavliLastAmud: '105a',
     yerushalmiHalakhotPerChapter: [10, 8, 10, 10, 8, 10, 10, 9, 5, 14],
+    hasToseftaKifshutah: true,
   },
   pesachim: {
     bavliBook: 'Pesachim',
@@ -179,6 +197,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'פסחים',
     bavliLastAmud: '121b',
     yerushalmiHalakhotPerChapter: [8, 7, 8, 9, 10, 6, 13, 8, 10, 7],
+    hasToseftaKifshutah: true,
   },
   shekalim: {
     bavliBook: 'Shekalim',
@@ -187,6 +206,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'שקלים',
     bavliLastAmud: null,
     yerushalmiHalakhotPerChapter: [4, 5, 3, 5, 4, 4, 3, 4],
+    hasToseftaKifshutah: true,
   },
   yoma: {
     bavliBook: 'Yoma',
@@ -195,6 +215,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'יומא',
     bavliLastAmud: '88a',
     yerushalmiHalakhotPerChapter: [8, 4, 9, 6, 7, 7, 3, 7],
+    hasToseftaKifshutah: true,
   },
   sukkah: {
     bavliBook: 'Sukkah',
@@ -203,6 +224,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'סוכה',
     bavliLastAmud: '56b',
     yerushalmiHalakhotPerChapter: [12, 10, 12, 7, 8],
+    hasToseftaKifshutah: true,
   },
   beitzah: {
     bavliBook: 'Beitzah',
@@ -211,6 +233,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'ביצה',
     bavliLastAmud: '40b',
     yerushalmiHalakhotPerChapter: [12, 10, 9, 7, 8],
+    hasToseftaKifshutah: true,
   },
   'rosh-hashanah': {
     bavliBook: 'Rosh Hashanah',
@@ -219,6 +242,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'ראש השנה',
     bavliLastAmud: '35a',
     yerushalmiHalakhotPerChapter: [8, 8, 10, 10],
+    hasToseftaKifshutah: true,
   },
   taanit: {
     bavliBook: 'Taanit',
@@ -227,6 +251,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'תענית',
     bavliLastAmud: '31a',
     yerushalmiHalakhotPerChapter: [8, 14, 11, 7],
+    hasToseftaKifshutah: true,
   },
   megillah: {
     bavliBook: 'Megillah',
@@ -235,6 +260,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'מגילה',
     bavliLastAmud: '32a',
     yerushalmiHalakhotPerChapter: [12, 7, 7, 12],
+    hasToseftaKifshutah: true,
   },
   'moed-katan': {
     bavliBook: 'Moed Katan',
@@ -243,6 +269,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'מועד קטן',
     bavliLastAmud: '29a',
     yerushalmiHalakhotPerChapter: [10, 5, 9],
+    hasToseftaKifshutah: true,
   },
   chagigah: {
     bavliBook: 'Chagigah',
@@ -251,6 +278,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'חגיגה',
     bavliLastAmud: '27a',
     yerushalmiHalakhotPerChapter: [8, 7, 8],
+    hasToseftaKifshutah: true,
   },
   yevamot: {
     bavliBook: 'Yevamot',
@@ -259,6 +287,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'יבמות',
     bavliLastAmud: '122b',
     yerushalmiHalakhotPerChapter: [6, 12, 12, 16, 8, 6, 8, 6, 8, 8, 7, 6, 14, 7, 10, 9],
+    hasToseftaKifshutah: true,
   },
   ketubot: {
     bavliBook: 'Ketubot',
@@ -267,6 +296,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'כתובות',
     bavliLastAmud: '112b',
     yerushalmiHalakhotPerChapter: [10, 10, 10, 14, 11, 7, 9, 11, 10, 6, 7, 5, 11],
+    hasToseftaKifshutah: true,
   },
   nedarim: {
     bavliBook: 'Nedarim',
@@ -275,6 +305,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'נדרים',
     bavliLastAmud: '91b',
     yerushalmiHalakhotPerChapter: [4, 5, 9, 10, 6, 11, 11, 9, 9, 8, 12],
+    hasToseftaKifshutah: true,
   },
   nazir: {
     bavliBook: 'Nazir',
@@ -283,6 +314,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'נזיר',
     bavliLastAmud: '66b',
     yerushalmiHalakhotPerChapter: [5, 10, 7, 6, 4, 11, 4, 2, 6],
+    hasToseftaKifshutah: true,
   },
   sotah: {
     bavliBook: 'Sotah',
@@ -291,6 +323,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'סוטה',
     bavliLastAmud: '49b',
     yerushalmiHalakhotPerChapter: [10, 6, 8, 5, 6, 4, 8, 10, 16],
+    hasToseftaKifshutah: true,
   },
   gittin: {
     bavliBook: 'Gittin',
@@ -299,6 +332,7 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'גיטין',
     bavliLastAmud: '90b',
     yerushalmiHalakhotPerChapter: [5, 7, 8, 9, 10, 7, 8, 10, 11],
+    hasToseftaKifshutah: true,
   },
   kiddushin: {
     bavliBook: 'Kiddushin',
@@ -307,8 +341,41 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'קידושין',
     bavliLastAmud: '82b',
     yerushalmiHalakhotPerChapter: [9, 9, 13, 12],
+    hasToseftaKifshutah: true,
+  },
+  'bava-kamma': {
+    bavliBook: 'Bava Kamma',
+    yerushalmiBook: 'Jerusalem Talmud Bava Kamma',
+    mishnahBook: 'Mishnah Bava Kamma',
+    heBook: 'בבא קמא',
+    bavliLastAmud: '119b',
+    yerushalmiHalakhotPerChapter: [5, 8, 11, 9, 8, 8, 7, 8, 10, 11],
+    hasToseftaKifshutah: true,
+  },
+  'bava-metzia': {
+    bavliBook: 'Bava Metzia',
+    yerushalmiBook: 'Jerusalem Talmud Bava Metzia',
+    mishnahBook: 'Mishnah Bava Metzia',
+    heBook: 'בבא מציעא',
+    bavliLastAmud: '119a',
+    yerushalmiHalakhotPerChapter: [8, 11, 9, 7, 8, 6, 7, 9, 13, 6],
+    hasToseftaKifshutah: true,
+  },
+  'bava-batra': {
+    bavliBook: 'Bava Batra',
+    yerushalmiBook: 'Jerusalem Talmud Bava Batra',
+    mishnahBook: 'Mishnah Bava Batra',
+    heBook: 'בבא בתרא',
+    bavliLastAmud: '176b',
+    yerushalmiHalakhotPerChapter: [5, 11, 11, 8, 5, 4, 4, 9, 9, 10],
+    hasToseftaKifshutah: true,
   },
 };
+
+/** Whether R' Saul Lieberman published Tosefta Kifshutah on this tractate (33 tractates: Zeraim, Moed, Nashim, Bavot; D-040). */
+export function hasToseftaKifshutah(tractate: TractateId): boolean {
+  return TRACTATE_META[tractate].hasToseftaKifshutah;
+}
 
 /** Whether a catalog tractate has Gemara in the given Talmud (handles Yerushalmi-only Shekalim and future Bavli-only Kodashim, D-035). */
 export function hasTalmud(tractate: TractateId, talmud: Talmud): boolean {

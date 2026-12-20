@@ -320,8 +320,8 @@ const en: Messages = {
   updatesSourceTkTitle: 'Tosefta Kifshutah',
   updatesSourceTkDesc: (count, active, total) =>
     active >= total && total > 0
-      ? `Live across all ${total} catalog tractates (${count} parallels) with clickable Sefaria provenance and two-hop Bavli ↔ Yerushalmi links; expanding to additional tractates as the catalog grows.`
-      : `Live on ${active} of ${total} catalog tractates (${count} parallels) with clickable Sefaria provenance and two-hop Bavli ↔ Yerushalmi links; remaining catalog tractates underway.`,
+      ? `Complete across all ${total} published Lieberman tractates (${count} parallels) with clickable Sefaria provenance and two-hop Bavli ↔ Yerushalmi links.`
+      : `Live on ${active} of ${total} published Lieberman tractates (${count} parallels) with clickable Sefaria provenance and two-hop Bavli ↔ Yerushalmi links; remaining tractates underway.`,
   updatesSourceYeTitle: 'Yefeh Einayim',
   updatesSourceYeDesc: (count, active, total) =>
     `Complete across Berakhot 2a–64a (${active} of ${total} catalog tractates, ${count} reviewed parallels); scanning and extracting additional tractates upcoming.`,
@@ -377,6 +377,9 @@ const en: Messages = {
     sotah: 'Sotah',
     gittin: 'Gittin',
     kiddushin: 'Kiddushin',
+    'bava-kamma': 'Bava Kamma',
+    'bava-metzia': 'Bava Metzia',
+    'bava-batra': 'Bava Batra',
   },
   talmudUnavailable: (talmud, tractate) => `No ${talmud} Gemara for ${tractate}`,
   comingSoon: (name) => `${name} (Coming soon)`,
@@ -573,8 +576,8 @@ const he: Messages = {
   updatesSourceTkTitle: 'תוספתא כפשוטה',
   updatesSourceTkDesc: (count, active, total) =>
     active >= total && total > 0
-      ? `פעיל בכל ${total} מסכתות הקטלוג (${count} מקבילות) עם קישורי מקור ישירים לספריא ומקבילות בבלי ↔ ירושלמי; יורחב למסכתות נוספות עם צמיחת הקטלוג.`
-      : `פעיל ב־${active} מתוך ${total} מסכתות הקטלוג (${count} מקבילות) עם קישורי מקור ישירים לספריא ומקבילות בבלי ↔ ירושלמי; שאר מסכתות הקטלוג בעבודה.`,
+      ? `מושלם בכל ${total} מסכתות תוספתא כפשוטה שפרסם רבי שאול ליברמן (${count} מקבילות) עם קישורי מקור ישירים לספריא ומקבילות בבלי ↔ ירושלמי.`
+      : `פעיל ב־${active} מתוך ${total} מסכתות תוספתא כפשוטה שפרסם רבי שאול ליברמן (${count} מקבילות) עם קישורי מקור ישירים לספריא ומקבילות בבלי ↔ ירושלמי; שאר המסכתות בעבודה.`,
   updatesSourceYeTitle: 'יפה עיניים',
   updatesSourceYeDesc: (count, active, total) =>
     `הושלם על פני ברכות ב׳ ע״א–ס״ד ע״א (${active} מתוך ${total} מסכתות הקטלוג, ${count} מקבילות מבוקרות); סריקה ומיפוי של מסכתות נוספות בתכנון.`,
@@ -629,6 +632,9 @@ const he: Messages = {
     sotah: 'סוטה',
     gittin: 'גיטין',
     kiddushin: 'קידושין',
+    'bava-kamma': 'בבא קמא',
+    'bava-metzia': 'בבא מציעא',
+    'bava-batra': 'בבא בתרא',
   },
   talmudUnavailable: (talmud, tractate) => `אין גמרא ${talmud} למסכת ${tractate}`,
   comingSoon: (name) => `${name} (בקרוב)`,

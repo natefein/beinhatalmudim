@@ -79,7 +79,13 @@ export function extractProseYerushalmiRefs(
                         ? [selfHe, 'גטין']
                         : tractate === 'kiddushin'
                           ? [selfHe, 'קדושין']
-                          : [selfHe];
+                          : tractate === 'bava-kamma'
+                            ? [selfHe, 'ב"ק', 'ב״ק']
+                            : tractate === 'bava-metzia'
+                              ? [selfHe, 'ב"מ', 'ב״מ']
+                              : tractate === 'bava-batra'
+                                ? [selfHe, 'ב"ב', 'ב״ב']
+                                : [selfHe];
   const selfSet = new Set(selfAliases);
   const otherNames = OTHER_TRACTATE_NAMES.filter((n) => !selfSet.has(n));
 

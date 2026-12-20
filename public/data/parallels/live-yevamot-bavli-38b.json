@@ -200,13 +200,12 @@
       "canonicalRef": "Yevamot 38b:9-10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bava Batra",
-      "sectionId": "Bava Batra 159b",
+      "sectionId": "159b",
       "startSegment": 2,
       "endSegment": 2,
-      "canonicalRef": "Bava Batra 159b:2",
-      "heRef": "בבא בתרא קנ״ט ב:ב׳"
+      "canonicalRef": "Bava Batra 159b:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -218,8 +217,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Batra.159b.2",
-    "reverseId": null,
-    "snippetId": "Bava Batra 159b:2",
+    "reverseId": "p-bava-batra-159b.2--yevamot-38b.9_10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-38b.9_11--bava-batra-157a.3_4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "38b",
+      "startSegment": 9,
+      "endSegment": 11,
+      "canonicalRef": "Yevamot 38b:9-11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "157a",
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Bava Batra 157a:3-4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Batra.157a.3-4",
+    "reverseId": "p-bava-batra-157a.3_4--yevamot-38b.9_11",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

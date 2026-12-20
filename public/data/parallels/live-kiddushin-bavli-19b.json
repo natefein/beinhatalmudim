@@ -1,5 +1,67 @@
 [
   {
+    "id": "p-kiddushin-19b.1_17--jerusalem-talmud-bava-batra-8.5.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "19b",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Kiddushin 19b:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Batra",
+      "sectionId": "8:5",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Bava Batra 8:5:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Batra.8.5.3",
+    "reverseId": "p-jerusalem-talmud-bava-batra-8.5.3--kiddushin-19b.1_17",
+    "snippetId": null
+  },
+  {
+    "id": "p-kiddushin-19b.1_17--jerusalem-talmud-bava-metzia-7.7.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "19b",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Kiddushin 19b:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "7:7",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 7:7:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.7.7.2",
+    "reverseId": "p-jerusalem-talmud-bava-metzia-7.7.2--kiddushin-19b.1_17",
+    "snippetId": null
+  },
+  {
     "id": "p-kiddushin-19b.1_17--jerusalem-talmud-ketubot-5.8.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -388,13 +450,12 @@
       "canonicalRef": "Kiddushin 19b:13"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Bava Batra",
-      "sectionId": "Bava Batra 126b",
+      "sectionId": "126b",
       "startSegment": 6,
       "endSegment": 7,
-      "canonicalRef": "Bava Batra 126b:6-7",
-      "heRef": "בבא בתרא קכ״ו ב:ו׳-ז׳"
+      "canonicalRef": "Bava Batra 126b:6-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -406,8 +467,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Batra.126b.6-7",
-    "reverseId": null,
-    "snippetId": "Bava Batra 126b:6-7",
+    "reverseId": "p-bava-batra-126b.6_7--kiddushin-19b.13",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
