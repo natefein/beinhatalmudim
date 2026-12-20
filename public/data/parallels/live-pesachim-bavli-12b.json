@@ -62,6 +62,37 @@
     "snippetId": null
   },
   {
+    "id": "p-pesachim-12b.1_18--jerusalem-talmud-sanhedrin-5.3.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "12b",
+      "startSegment": 1,
+      "endSegment": 18,
+      "canonicalRef": "Pesachim 12b:1-18"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "5:3",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 5:3:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.5.3.5",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-5.3.5--pesachim-12b.1_18",
+    "snippetId": null
+  },
+  {
     "id": "p-pesachim-12b.17_18--sanhedrin-42a.7_8",
     "sourceRef": {
       "corpus": "bavli",
@@ -72,13 +103,12 @@
       "canonicalRef": "Pesachim 12b:17-18"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 42a",
+      "sectionId": "42a",
       "startSegment": 7,
       "endSegment": 8,
-      "canonicalRef": "Sanhedrin 42a:7-8",
-      "heRef": "סנהדרין מ״ב א:ז׳-ח׳"
+      "canonicalRef": "Sanhedrin 42a:7-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -90,8 +120,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.42a.7-8",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 42a:7-8",
+    "reverseId": "p-sanhedrin-42a.7_8--pesachim-12b.17_18",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

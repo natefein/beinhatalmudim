@@ -32,6 +32,37 @@
     "snippetId": "Tosefta Demai 5:16"
   },
   {
+    "id": "p-shabbat-51a.1_13--jerusalem-talmud-avodah-zarah-2.8.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "51a",
+      "startSegment": 1,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 51a:1-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "2:8",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 2:8:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.2.8.5",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-2.8.5--shabbat-51a.1_13",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-51a.1_13--jerusalem-talmud-shabbat-4.1.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -232,13 +263,12 @@
       "canonicalRef": "Shabbat 51a:5-6"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 24a",
+      "sectionId": "24a",
       "startSegment": 10,
       "endSegment": 11,
-      "canonicalRef": "Sanhedrin 24a:10-11",
-      "heRef": "סנהדרין כ״ד א:י׳-י״א"
+      "canonicalRef": "Sanhedrin 24a:10-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -250,8 +280,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.24a.10-11",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 24a:10-11",
+    "reverseId": "p-sanhedrin-24a.10_11--shabbat-51a.5_6",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

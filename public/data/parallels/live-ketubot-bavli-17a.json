@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-ketubot-17a.1_12--jerusalem-talmud-avodah-zarah-3.1.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "17a",
+      "startSegment": 1,
+      "endSegment": 12,
+      "canonicalRef": "Ketubot 17a:1-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "3:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 3:1:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.3.1.7",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-3.1.7--ketubot-17a.1_12",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-17a.2_3--sanhedrin-14a.11",
     "sourceRef": {
       "corpus": "bavli",
@@ -10,13 +41,12 @@
       "canonicalRef": "Ketubot 17a:2-3"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 14a",
+      "sectionId": "14a",
       "startSegment": 11,
       "endSegment": 11,
-      "canonicalRef": "Sanhedrin 14a:11",
-      "heRef": "סנהדרין י״ד א:י״א"
+      "canonicalRef": "Sanhedrin 14a:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -28,8 +58,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.14a.11",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 14a:11",
+    "reverseId": "p-sanhedrin-14a.11--ketubot-17a.2_3",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

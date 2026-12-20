@@ -32,6 +32,37 @@
     "snippetId": null
   },
   {
+    "id": "p-sotah-49b.1_20--jerusalem-talmud-avodah-zarah-2.2.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "49b",
+      "startSegment": 1,
+      "endSegment": 20,
+      "canonicalRef": "Sotah 49b:1-20"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "2:2",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 2:2:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.2.2.12",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-2.2.12--sotah-49b.1_20",
+    "snippetId": null
+  },
+  {
     "id": "p-sotah-49b.1_20--jerusalem-talmud-shabbat-6.1.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -393,13 +424,12 @@
       "canonicalRef": "Sotah 49b:2-3"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 97a",
+      "sectionId": "97a",
       "startSegment": 4,
       "endSegment": 4,
-      "canonicalRef": "Sanhedrin 97a:4",
-      "heRef": "סנהדרין צ״ז א:ד׳"
+      "canonicalRef": "Sanhedrin 97a:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -411,8 +441,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.97a.4",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 97a:4",
+    "reverseId": "p-sanhedrin-97a.4--sotah-49b.2_3",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

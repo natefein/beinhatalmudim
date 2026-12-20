@@ -30,8 +30,8 @@ if (!tractateArg || !isTractateId(tractateArg)) {
 }
 const TRACTATE: TractateId = tractateArg;
 
-/** Sefaria title stems for Tosefta Kifshutah and Tosefta (Lieberman) per catalog tractate. */
-const TK_BOOK_TITLE: Record<TractateId, { tk: string; tosefta: string }> = {
+/** Sefaria title stems for Tosefta Kifshutah and Tosefta (Lieberman) per Lieberman tractate (none for post-Lieberman Nezikin, D-042). */
+const TK_BOOK_TITLE: Partial<Record<TractateId, { tk: string; tosefta: string }>> = {
   berakhot: { tk: 'Tosefta Kifshutah on Berakhot', tosefta: 'Tosefta Berakhot (Lieberman)' },
   peah: { tk: 'Tosefta Kifshutah on Peah', tosefta: 'Tosefta Peah (Lieberman)' },
   demai: { tk: 'Tosefta Kifshutah on Demai', tosefta: 'Tosefta Demai (Lieberman)' },
@@ -278,6 +278,10 @@ function extractYerushalmiSections(ref: string, jtBook: string): string[] {
 async function main() {
   const meta = TRACTATE_META[TRACTATE];
   const titles = TK_BOOK_TITLE[TRACTATE];
+  if (!titles) {
+    console.error(`No Tosefta Kifshutah for ${TRACTATE}: Lieberman's published corpus ends at Bava Batra (D-040, D-042).`);
+    process.exit(1);
+  }
   const dir = join(TK_RAW, TRACTATE);
   mkdirSync(dir, { recursive: true });
 

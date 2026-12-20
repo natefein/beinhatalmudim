@@ -200,13 +200,12 @@
       "canonicalRef": "Nazir 34b:5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Shevuot",
-      "sectionId": "Shevuot 37b",
+      "sectionId": "37b",
       "startSegment": 12,
       "endSegment": 13,
-      "canonicalRef": "Shevuot 37b:12-13",
-      "heRef": "שבועות ל״ז ב:י״ב-י״ג"
+      "canonicalRef": "Shevuot 37b:12-13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -218,8 +217,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shevuot.37b.12-13",
-    "reverseId": null,
-    "snippetId": "Shevuot 37b:12-13",
+    "reverseId": "p-shevuot-37b.12_13--nazir-34b.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-nazir-34b.6--shevuot-26a.7_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "34b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Nazir 34b:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "26a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Shevuot 26a:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.26a.7-8",
+    "reverseId": "p-shevuot-26a.7_8--nazir-34b.6",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -251,6 +282,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Kamma.117b.17-19",
     "reverseId": "p-bava-kamma-117b.17_19--nazir-34b.6_7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-nazir-34b.6_7--shevuot-4b.7_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "34b",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Nazir 34b:6-7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "4b",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Shevuot 4b:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.4b.7-8",
+    "reverseId": "p-shevuot-4b.7_8--nazir-34b.6_7",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

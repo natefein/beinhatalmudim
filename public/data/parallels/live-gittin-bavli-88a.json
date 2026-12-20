@@ -157,6 +157,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-gittin-88a.20--jerusalem-talmud-sanhedrin-1.2.34",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "88a",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Gittin 88a:20"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "1:2",
+      "startSegment": 34,
+      "endSegment": 34,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 1:2:34"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.1.2.34",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-1.2.34--gittin-88a.20",
+    "snippetId": null
+  },
+  {
     "id": "p-gittin-88a.20--sanhedrin-38a.4_7",
     "sourceRef": {
       "corpus": "bavli",
@@ -167,13 +198,12 @@
       "canonicalRef": "Gittin 88a:20"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 38a",
+      "sectionId": "38a",
       "startSegment": 4,
       "endSegment": 7,
-      "canonicalRef": "Sanhedrin 38a:4-7",
-      "heRef": "סנהדרין ל״ח א:ד׳-ז׳"
+      "canonicalRef": "Sanhedrin 38a:4-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -185,8 +215,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.38a.4-7",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 38a:4-7",
+    "reverseId": "p-sanhedrin-38a.4_7--gittin-88a.20",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

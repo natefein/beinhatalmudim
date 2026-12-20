@@ -62,6 +62,37 @@
     "snippetId": null
   },
   {
+    "id": "p-bava-kamma-94a.1_24--jerusalem-talmud-sanhedrin-1.1.22",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "94a",
+      "startSegment": 1,
+      "endSegment": 24,
+      "canonicalRef": "Bava Kamma 94a:1-24"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "1:1",
+      "startSegment": 22,
+      "endSegment": 22,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 1:1:22"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.1.1.22",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-1.1.22--bava-kamma-94a.1_24",
+    "snippetId": null
+  },
+  {
     "id": "p-bava-kamma-94a.1_24--jerusalem-talmud-sheviit-10.4.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -236,13 +267,12 @@
       "canonicalRef": "Bava Kamma 94a:9-10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Makkot",
-      "sectionId": "Makkot 16b",
+      "sectionId": "16b",
       "startSegment": 3,
       "endSegment": 4,
-      "canonicalRef": "Makkot 16b:3-4",
-      "heRef": "מכות ט״ז ב:ג׳-ד׳"
+      "canonicalRef": "Makkot 16b:3-4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -254,8 +284,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Makkot.16b.3-4",
-    "reverseId": null,
-    "snippetId": "Makkot 16b:3-4",
+    "reverseId": "p-makkot-16b.3_4--bava-kamma-94a.9_10",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -269,13 +299,12 @@
       "canonicalRef": "Bava Kamma 94a:9-10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 88a",
+      "sectionId": "88a",
       "startSegment": 13,
       "endSegment": 14,
-      "canonicalRef": "Sanhedrin 88a:13-14",
-      "heRef": "סנהדרין פ״ח א:י״ג-י״ד"
+      "canonicalRef": "Sanhedrin 88a:13-14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -287,8 +316,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.88a.13-14",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 88a:13-14",
+    "reverseId": "p-sanhedrin-88a.13_14--bava-kamma-94a.9_10",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

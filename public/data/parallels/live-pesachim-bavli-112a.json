@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-pesachim-112a.2_3--avodah-zarah-12b.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "112a",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Pesachim 112a:2-3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Avodah Zarah",
+      "sectionId": "12b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Avodah Zarah 12b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.12b.5",
+    "reverseId": "p-avodah-zarah-12b.5--pesachim-112a.2_3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-pesachim-112a.2_5--avodah-zarah-12b.2_5",
     "sourceRef": {
       "corpus": "bavli",
@@ -10,13 +42,12 @@
       "canonicalRef": "Pesachim 112a:2-5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Avodah Zarah",
-      "sectionId": "Avodah Zarah 12b",
+      "sectionId": "12b",
       "startSegment": 2,
       "endSegment": 5,
-      "canonicalRef": "Avodah Zarah 12b:2-5",
-      "heRef": "עבודה זרה י״ב ב:ה׳"
+      "canonicalRef": "Avodah Zarah 12b:2-5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -28,8 +59,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.12b.2-5",
-    "reverseId": null,
-    "snippetId": "Avodah Zarah 12b:2-5",
+    "reverseId": "p-avodah-zarah-12b.2_5--pesachim-112a.2_5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

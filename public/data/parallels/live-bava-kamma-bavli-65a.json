@@ -10,13 +10,12 @@
       "canonicalRef": "Bava Kamma 65a:1-2"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 72b",
+      "sectionId": "72b",
       "startSegment": 11,
       "endSegment": 11,
-      "canonicalRef": "Sanhedrin 72b:11",
-      "heRef": "סנהדרין ע״ב ב:י״א"
+      "canonicalRef": "Sanhedrin 72b:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -28,8 +27,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.72b.11",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 72b:11",
+    "reverseId": "p-sanhedrin-72b.11--bava-kamma-65a.1_2",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -61,6 +60,37 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.9.1.4",
     "reverseId": "p-jerusalem-talmud-bava-kamma-9.1.4--bava-kamma-65a.1_11",
+    "snippetId": null
+  },
+  {
+    "id": "p-bava-kamma-65a.1_11--jerusalem-talmud-shevuot-8.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "65a",
+      "startSegment": 1,
+      "endSegment": 11,
+      "canonicalRef": "Bava Kamma 65a:1-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shevuot",
+      "sectionId": "8:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shevuot 8:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shevuot.8.3.2",
+    "reverseId": "p-jerusalem-talmud-shevuot-8.3.2--bava-kamma-65a.1_11",
     "snippetId": null
   },
   {

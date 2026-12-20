@@ -1,5 +1,67 @@
 [
   {
+    "id": "p-ketubot-22a.1_11--jerusalem-talmud-sanhedrin-1.1.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "22a",
+      "startSegment": 1,
+      "endSegment": 11,
+      "canonicalRef": "Ketubot 22a:1-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "1:1",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 1:1:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.1.1.10",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-1.1.10--ketubot-22a.1_11",
+    "snippetId": null
+  },
+  {
+    "id": "p-ketubot-22a.1_11--jerusalem-talmud-sanhedrin-5.5.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "22a",
+      "startSegment": 1,
+      "endSegment": 11,
+      "canonicalRef": "Ketubot 22a:1-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "5:5",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 5:5:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.5.5.5",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-5.5.5--ketubot-22a.1_11",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-22a.1_11--jerusalem-talmud-sheviit-10.2.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -41,13 +103,12 @@
       "canonicalRef": "Ketubot 22a:3-4"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 30a",
+      "sectionId": "30a",
       "startSegment": 3,
       "endSegment": 5,
-      "canonicalRef": "Sanhedrin 30a:3-5",
-      "heRef": "סנהדרין ל׳ א:ג׳-ה׳"
+      "canonicalRef": "Sanhedrin 30a:3-5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -59,8 +120,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.30a.3-5",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 30a:3-5",
+    "reverseId": "p-sanhedrin-30a.3_5--ketubot-22a.3_4",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -74,13 +135,12 @@
       "canonicalRef": "Ketubot 22a:3-4"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 87b",
+      "sectionId": "87b",
       "startSegment": 9,
       "endSegment": 9,
-      "canonicalRef": "Sanhedrin 87b:9",
-      "heRef": "סנהדרין פ״ז ב:ט׳"
+      "canonicalRef": "Sanhedrin 87b:9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -92,8 +152,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.87b.9",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 87b:9",
+    "reverseId": "p-sanhedrin-87b.9--ketubot-22a.3_4",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

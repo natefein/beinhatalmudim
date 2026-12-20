@@ -133,8 +133,8 @@ describe('Hebrew citations in the built data', () => {
   });
 });
 
-describe('Tractate picker (D-024, D-028, D-035, D-036, D-038)', () => {
-  it('enables all 33 tractates (11/11 Zeraim + 12/12 Moed + 7/7 Nashim + 3/8 Nezikin) and names every tractate in both languages', () => {
+describe('Tractate picker (D-024, D-028, D-035, D-036, D-038, D-040, D-042)', () => {
+  it('enables all 38 tractates (11/11 Zeraim + 12/12 Moed + 7/7 Nashim + 8/8 Nezikin) and names every tractate in both languages', () => {
     expect(ACTIVE_TRACTATE).toBe('berakhot');
     expect(TRACTATES.filter(isCuratedTractate)).toEqual(['berakhot']);
     expect(TRACTATES.filter(isAvailableTractate)).toEqual([...TRACTATES]);
@@ -172,6 +172,11 @@ describe('Tractate picker (D-024, D-028, D-035, D-036, D-038)', () => {
       'bava-kamma',
       'bava-metzia',
       'bava-batra',
+      'sanhedrin',
+      'makkot',
+      'shevuot',
+      'avodah-zarah',
+      'horayot',
     ]);
     expect(Object.keys(MESSAGES.en.tractateName)).toEqual([...TRACTATES]);
     expect(Object.keys(MESSAGES.he.tractateName)).toEqual([...TRACTATES]);
@@ -209,6 +214,11 @@ describe('Tractate picker (D-024, D-028, D-035, D-036, D-038)', () => {
       'בבא קמא',
       'בבא מציעא',
       'בבא בתרא',
+      'סנהדרין',
+      'מכות',
+      'שבועות',
+      'עבודה זרה',
+      'הוריות',
     ]);
     // Single-Talmud helpers (D-035 Shekalim + D-036 10 Seder Zeraim Yerushalmi-only tractates)
     for (const jtOnly of ['peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot', 'maaser-sheni', 'challah', 'orlah', 'bikkurim', 'shekalim'] as const) {
@@ -223,6 +233,21 @@ describe('Tractate picker (D-024, D-028, D-035, D-036, D-038)', () => {
     expect(getTractateSectionIds('bavli', 'bava-metzia')).toHaveLength(235);
     expect(getTractateSectionIds('bavli', 'bava-batra').at(-1)).toBe('176b');
     expect(TRACTATES.filter((id) => hasToseftaKifshutah(id))).toHaveLength(33);
+    // D-042: post-Lieberman Seder Nezikin (probed Sefaria shapes); TK boundary stays at 33
+    expect(TRACTATES.filter((id) => !hasToseftaKifshutah(id))).toEqual(['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot']);
+    expect(TRACTATES.filter((id) => hasTalmud(id, 'bavli'))).toHaveLength(27);
+    expect(getTractateSectionIds('bavli', 'sanhedrin').at(-1)).toBe('113b');
+    expect(getTractateSectionIds('bavli', 'makkot').at(-1)).toBe('24b');
+    expect(getTractateSectionIds('bavli', 'shevuot').at(-1)).toBe('49b');
+    expect(getTractateSectionIds('bavli', 'avodah-zarah').at(-1)).toBe('76b');
+    expect(getTractateSectionIds('bavli', 'horayot').at(-1)).toBe('14a');
+    expect(getTractateSectionIds('bavli', 'horayot')).toHaveLength(25);
+    expect(getTractateSectionIds('yerushalmi', 'sanhedrin')).toHaveLength(89);
+    expect(getTractateSectionIds('yerushalmi', 'makkot')).toHaveLength(28);
+    expect(getTractateSectionIds('yerushalmi', 'shevuot')).toHaveLength(58);
+    expect(getTractateSectionIds('yerushalmi', 'avodah-zarah')).toHaveLength(60);
+    expect(getTractateSectionIds('yerushalmi', 'avodah-zarah').at(-1)).toBe('5:15');
+    expect(getTractateSectionIds('yerushalmi', 'horayot')).toHaveLength(20);
   });
 
   it('labels upcoming tractates and the section pickers', () => {

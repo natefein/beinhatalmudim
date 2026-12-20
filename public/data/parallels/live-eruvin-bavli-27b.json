@@ -197,13 +197,12 @@
       "canonicalRef": "Eruvin 27b:7-8"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 73b",
+      "sectionId": "73b",
       "startSegment": 1,
       "endSegment": 2,
-      "canonicalRef": "Sanhedrin 73b:1-2",
-      "heRef": "סנהדרין ע״ג ב:א׳-ב׳"
+      "canonicalRef": "Sanhedrin 73b:1-2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -215,8 +214,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.73b.1-2",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 73b:1-2",
+    "reverseId": "p-sanhedrin-73b.1_2--eruvin-27b.7_8",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -312,6 +311,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kiddushin.21b.9-10",
     "reverseId": "p-kiddushin-21b.9_10--eruvin-27b.14",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-27b.14--shevuot-4b.6_7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "27b",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Eruvin 27b:14"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "4b",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Shevuot 4b:6-7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.4b.6-7",
+    "reverseId": "p-shevuot-4b.6_7--eruvin-27b.14",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

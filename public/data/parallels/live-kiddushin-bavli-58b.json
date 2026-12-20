@@ -69,6 +69,37 @@
     ]
   },
   {
+    "id": "p-kiddushin-58b.1_15--jerusalem-talmud-sanhedrin-1.1.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "58b",
+      "startSegment": 1,
+      "endSegment": 15,
+      "canonicalRef": "Kiddushin 58b:1-15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "1:1",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 1:1:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.1.1.17",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-1.1.17--kiddushin-58b.1_15",
+    "snippetId": null
+  },
+  {
     "id": "p-kiddushin-58b.2--tosefta-maaser-sheni-3.9",
     "sourceRef": {
       "corpus": "bavli",
@@ -143,13 +174,12 @@
       "canonicalRef": "Kiddushin 58b:3"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Makkot",
-      "sectionId": "Makkot 20a",
+      "sectionId": "20a",
       "startSegment": 4,
       "endSegment": 5,
-      "canonicalRef": "Makkot 20a:4-5",
-      "heRef": "מכות כ׳ א:ד׳-ה׳"
+      "canonicalRef": "Makkot 20a:4-5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -161,8 +191,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Makkot.20a.4-5",
-    "reverseId": null,
-    "snippetId": "Makkot 20a:4-5",
+    "reverseId": "p-makkot-20a.4_5--kiddushin-58b.3",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

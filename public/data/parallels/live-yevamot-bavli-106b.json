@@ -42,13 +42,12 @@
       "canonicalRef": "Yevamot 106b:1-5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 49b",
+      "sectionId": "49b",
       "startSegment": 9,
       "endSegment": 13,
-      "canonicalRef": "Sanhedrin 49b:9-13",
-      "heRef": "סנהדרין מ״ט ב:י״ג"
+      "canonicalRef": "Sanhedrin 49b:9-13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -60,8 +59,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.49b.9-13",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 49b:9-13",
+    "reverseId": "p-sanhedrin-49b.9_13--yevamot-106b.1_5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -136,6 +135,38 @@
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.12.15.2"
       }
     ]
+  },
+  {
+    "id": "p-yevamot-106b.4_5--sanhedrin-49b.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "106b",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Yevamot 106b:4-5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "49b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Sanhedrin 49b:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.49b.13",
+    "reverseId": "p-sanhedrin-49b.13--yevamot-106b.4_5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-yevamot-106b.13--tosefta-yevamot-lieberman-12.15",

@@ -62,6 +62,37 @@
     "snippetId": null
   },
   {
+    "id": "p-megillah-23a.1_14--jerusalem-talmud-sanhedrin-1.2.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "23a",
+      "startSegment": 1,
+      "endSegment": 14,
+      "canonicalRef": "Megillah 23a:1-14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "1:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 1:2:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.1.2.3",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-1.2.3--megillah-23a.1_14",
+    "snippetId": null
+  },
+  {
     "id": "p-megillah-23a.1_14--jerusalem-talmud-taanit-4.3.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -135,13 +166,12 @@
       "canonicalRef": "Megillah 23a:7-8"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 10b",
+      "sectionId": "10b",
       "startSegment": 10,
       "endSegment": 11,
-      "canonicalRef": "Sanhedrin 10b:10-11",
-      "heRef": "סנהדרין י׳ ב:י׳-י״א"
+      "canonicalRef": "Sanhedrin 10b:10-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -153,8 +183,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.10b.10-11",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 10b:10-11",
+    "reverseId": "p-sanhedrin-10b.10_11--megillah-23a.7_8",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

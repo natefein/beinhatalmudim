@@ -316,6 +316,70 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-bava-kamma-102a.10_17--avodah-zarah-7a.2_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "102a",
+      "startSegment": 10,
+      "endSegment": 17,
+      "canonicalRef": "Bava Kamma 102a:10-17"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Avodah Zarah",
+      "sectionId": "7a",
+      "startSegment": 2,
+      "endSegment": 8,
+      "canonicalRef": "Avodah Zarah 7a:2-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "",
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.7a.2-8",
+    "reverseId": "p-avodah-zarah-7a.2_8--bava-kamma-102a.10_17",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bava-kamma-102a.11--jerusalem-talmud-avodah-zarah-1.1.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "102a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Bava Kamma 102a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "1:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 1:1:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "quotation"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.1.1.8",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-1.1.8--bava-kamma-102a.11",
+    "snippetId": null
+  },
+  {
     "id": "p-bava-kamma-102a.11--tosefta-avodah-zarah-1.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -454,13 +518,12 @@
       "canonicalRef": "Bava Kamma 102a:13-17"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Avodah Zarah",
-      "sectionId": "Avodah Zarah 7a",
+      "sectionId": "7a",
       "startSegment": 4,
       "endSegment": 8,
-      "canonicalRef": "Avodah Zarah 7a:4-8",
-      "heRef": "עבודה זרה ז׳ א:ד׳"
+      "canonicalRef": "Avodah Zarah 7a:4-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -473,8 +536,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.7a.4-8",
-    "reverseId": null,
-    "snippetId": "Avodah Zarah 7a:4-8",
+    "reverseId": "p-avodah-zarah-7a.4_8--bava-kamma-102a.13_17",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

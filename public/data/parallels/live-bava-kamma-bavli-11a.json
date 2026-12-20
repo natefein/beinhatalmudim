@@ -32,6 +32,37 @@
     "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 22:12"
   },
   {
+    "id": "p-bava-kamma-11a.1_19--jerusalem-talmud-avodah-zarah-2.8.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "11a",
+      "startSegment": 1,
+      "endSegment": 19,
+      "canonicalRef": "Bava Kamma 11a:1-19"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "2:8",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 2:8:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.2.8.5",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-2.8.5--bava-kamma-11a.1_19",
+    "snippetId": null
+  },
+  {
     "id": "p-bava-kamma-11a.1_19--jerusalem-talmud-bava-kamma-1.1.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -166,13 +197,12 @@
       "canonicalRef": "Bava Kamma 11a:17-18"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Shevuot",
-      "sectionId": "Shevuot 29b",
+      "sectionId": "29b",
       "startSegment": 14,
       "endSegment": 16,
-      "canonicalRef": "Shevuot 29b:14-16",
-      "heRef": "שבועות כ״ט ב:י״ד-ט״ז"
+      "canonicalRef": "Shevuot 29b:14-16"
     },
     "category": "direct-talmud",
     "sources": [
@@ -184,8 +214,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shevuot.29b.14-16",
-    "reverseId": null,
-    "snippetId": "Shevuot 29b:14-16",
+    "reverseId": "p-shevuot-29b.14_16--bava-kamma-11a.17_18",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

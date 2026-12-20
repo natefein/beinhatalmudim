@@ -320,6 +320,68 @@
     "snippetId": "Shir HaShirim Rabbah 8:9:3"
   },
   {
+    "id": "p-sotah-48b.6_8--jerusalem-talmud-avodah-zarah-3.1.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "48b",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Sotah 48b:6-8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "3:1",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 3:1:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.3.1.14",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-3.1.14--sotah-48b.6_8",
+    "snippetId": null
+  },
+  {
+    "id": "p-sotah-48b.6_8--jerusalem-talmud-horayot-3.5.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "48b",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Sotah 48b:6-8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Horayot",
+      "sectionId": "3:5",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Jerusalem Talmud Horayot 3:5:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Horayot.3.5.14",
+    "reverseId": "p-jerusalem-talmud-horayot-3.5.14--sotah-48b.6_8",
+    "snippetId": null
+  },
+  {
     "id": "p-sotah-48b.6_8--sanhedrin-11a.7_8",
     "sourceRef": {
       "corpus": "bavli",
@@ -330,13 +392,12 @@
       "canonicalRef": "Sotah 48b:6-8"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 11a",
+      "sectionId": "11a",
       "startSegment": 7,
       "endSegment": 8,
-      "canonicalRef": "Sanhedrin 11a:7-8",
-      "heRef": "סנהדרין י״א א:ז׳-ח׳"
+      "canonicalRef": "Sanhedrin 11a:7-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -348,8 +409,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.11a.7-8",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 11a:7-8",
+    "reverseId": "p-sanhedrin-11a.7_8--sotah-48b.6_8",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

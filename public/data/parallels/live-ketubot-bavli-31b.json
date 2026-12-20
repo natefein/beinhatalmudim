@@ -62,6 +62,37 @@
     "snippetId": null
   },
   {
+    "id": "p-ketubot-31b.1_12--jerusalem-talmud-shevuot-8.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "31b",
+      "startSegment": 1,
+      "endSegment": 12,
+      "canonicalRef": "Ketubot 31b:1-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shevuot",
+      "sectionId": "8:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shevuot 8:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shevuot.8.1.2",
+    "reverseId": "p-jerusalem-talmud-shevuot-8.1.2--ketubot-31b.1_12",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-31b.12--jerusalem-talmud-terumot-7.1.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -103,13 +134,12 @@
       "canonicalRef": "Ketubot 31b:12"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Makkot",
-      "sectionId": "Makkot 13a",
+      "sectionId": "13a",
       "startSegment": 8,
       "endSegment": 8,
-      "canonicalRef": "Makkot 13a:8",
-      "heRef": "מכות י״ג א:ח׳"
+      "canonicalRef": "Makkot 13a:8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -121,8 +151,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Makkot.13a.8",
-    "reverseId": null,
-    "snippetId": "Makkot 13a:8",
+    "reverseId": "p-makkot-13a.8--ketubot-31b.12",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

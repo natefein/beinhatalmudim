@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-bava-kamma-105b.1_25--jerusalem-talmud-shevuot-5.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "105b",
+      "startSegment": 1,
+      "endSegment": 25,
+      "canonicalRef": "Bava Kamma 105b:1-25"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shevuot",
+      "sectionId": "5:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shevuot 5:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shevuot.5.1.4",
+    "reverseId": "p-jerusalem-talmud-shevuot-5.1.4--bava-kamma-105b.1_25",
+    "snippetId": null
+  },
+  {
     "id": "p-bava-kamma-105b.8_9--bava-batra-127b.18",
     "sourceRef": {
       "corpus": "bavli",
@@ -134,9 +165,9 @@
       "canonicalRef": "Bava Kamma 105b:22"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Shevuot",
-      "sectionId": "Shevuot 44b",
+      "sectionId": "44b",
       "startSegment": 12,
       "endSegment": 12,
       "canonicalRef": "Shevuot 44b:12"
@@ -151,8 +182,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shevuot.44b.12",
-    "reverseId": null,
-    "snippetId": "Shevuot 44b:12",
+    "reverseId": "p-shevuot-44b.12--bava-kamma-105b.22",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -230,13 +261,12 @@
       "canonicalRef": "Bava Kamma 105b:25"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Shevuot",
-      "sectionId": "Shevuot 40b",
+      "sectionId": "40b",
       "startSegment": 20,
       "endSegment": 20,
-      "canonicalRef": "Shevuot 40b:20",
-      "heRef": "שבועות מ׳ ב:כ׳"
+      "canonicalRef": "Shevuot 40b:20"
     },
     "category": "direct-talmud",
     "sources": [
@@ -248,8 +278,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shevuot.40b.20",
-    "reverseId": null,
-    "snippetId": "Shevuot 40b:20",
+    "reverseId": "p-shevuot-40b.20--bava-kamma-105b.25",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

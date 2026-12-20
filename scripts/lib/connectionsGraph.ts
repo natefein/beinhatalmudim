@@ -77,6 +77,13 @@ const TOSEFTA_ALIASES: Record<string, string> = {
   bavametsia: 'bavametzia',
   babametsia: 'bavametzia',
   bababatra: 'bavabatra',
+  makot: 'makkot',
+  shevuos: 'shevuot',
+  shvuot: 'shevuot',
+  avodazara: 'avodahzarah',
+  avodazarah: 'avodahzarah',
+  avodahzara: 'avodahzarah',
+  horayos: 'horayot',
   meilah: 'meilah',
   sheviit: 'sheviit',
 };
@@ -127,6 +134,7 @@ const MIDRASH_WORK_MAP: Record<string, { slug: string; en: string; he: string }>
   'Midrash Lekach Tov on Esther': { slug: 'midrash-lekach-tov-esther', en: 'Midrash Lekach Tov on Esther', he: 'מדרש לקח טוב על אסתר' },
   'Midrash Lekach Tov on Lamentations': { slug: 'midrash-lekach-tov-lamentations', en: 'Midrash Lekach Tov on Lamentations', he: 'מדרש לקח טוב על איכה' },
   'Midrash Lekach Tov on Ruth': { slug: 'midrash-lekach-tov-ruth', en: 'Midrash Lekach Tov on Ruth', he: 'מדרש לקח טוב על רות' },
+  'Midrash Lekach Tov on Song of Songs': { slug: 'midrash-lekach-tov-song-of-songs', en: 'Midrash Lekach Tov on Song of Songs', he: 'מדרש לקח טוב על שיר השירים' },
   'Bereshit Rabbati': { slug: 'bereshit-rabbati', en: 'Bereshit Rabbati', he: 'בראשית רבתי' },
   'Mishnat Rabbi Eliezer': { slug: 'mishnat-rabbi-eliezer', en: 'Mishnat Rabbi Eliezer', he: 'משנת רבי אליעזר' },
 };

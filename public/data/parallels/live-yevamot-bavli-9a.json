@@ -164,13 +164,12 @@
       "canonicalRef": "Yevamot 9a:1-2"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Horayot",
-      "sectionId": "Horayot 9a",
+      "sectionId": "9a",
       "startSegment": 9,
       "endSegment": 9,
-      "canonicalRef": "Horayot 9a:9",
-      "heRef": "הוריות ט׳ א:ט׳"
+      "canonicalRef": "Horayot 9a:9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -182,9 +181,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Horayot.9a.9",
-    "reverseId": null,
-    "snippetId": "Horayot 9a:9",
+    "reverseId": "p-horayot-9a.9--yevamot-9a.1_2",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-9a.1_25--jerusalem-talmud-horayot-2.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "9a",
+      "startSegment": 1,
+      "endSegment": 25,
+      "canonicalRef": "Yevamot 9a:1-25"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Horayot",
+      "sectionId": "2:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Horayot 2:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Horayot.2.4.2",
+    "reverseId": "p-jerusalem-talmud-horayot-2.4.2--yevamot-9a.1_25",
+    "snippetId": null
   },
   {
     "id": "p-yevamot-9a.1_25--jerusalem-talmud-shabbat-11.6.3",
@@ -445,13 +475,12 @@
       "canonicalRef": "Yevamot 9a:3-4"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Horayot",
-      "sectionId": "Horayot 8a",
+      "sectionId": "8a",
       "startSegment": 11,
       "endSegment": 12,
-      "canonicalRef": "Horayot 8a:11-12",
-      "heRef": "הוריות ח׳ א:י״א-י״ב"
+      "canonicalRef": "Horayot 8a:11-12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -463,8 +492,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Horayot.8a.11-12",
-    "reverseId": null,
-    "snippetId": "Horayot 8a:11-12",
+    "reverseId": "p-horayot-8a.11_12--yevamot-9a.3_4",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -633,13 +662,12 @@
       "canonicalRef": "Yevamot 9a:12-13"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 111b",
+      "sectionId": "111b",
       "startSegment": 7,
       "endSegment": 7,
-      "canonicalRef": "Sanhedrin 111b:7",
-      "heRef": "סנהדרין קי״א ב:ז׳"
+      "canonicalRef": "Sanhedrin 111b:7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -651,8 +679,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.111b.7",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 111b:7",
+    "reverseId": "p-sanhedrin-111b.7--yevamot-9a.12_13",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -666,13 +694,12 @@
       "canonicalRef": "Yevamot 9a:12-15"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Horayot",
-      "sectionId": "Horayot 8a",
+      "sectionId": "8a",
       "startSegment": 16,
       "endSegment": 17,
-      "canonicalRef": "Horayot 8a:16-17",
-      "heRef": "הוריות ח׳ א:ט״ז-י״ז"
+      "canonicalRef": "Horayot 8a:16-17"
     },
     "category": "direct-talmud",
     "sources": [
@@ -684,8 +711,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Horayot.8a.16-17",
-    "reverseId": null,
-    "snippetId": "Horayot 8a:16-17",
+    "reverseId": "p-horayot-8a.16_17--yevamot-9a.12_15",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

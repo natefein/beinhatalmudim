@@ -190,6 +190,38 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-beitzah-8b.7_8--sanhedrin-18b.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "8b",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Beitzah 8b:7-8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "18b",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Sanhedrin 18b:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.18b.14",
+    "reverseId": "p-sanhedrin-18b.14--beitzah-8b.7_8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-beitzah-8b.14_15--chullin-86a.11_12",
     "sourceRef": {
       "corpus": "bavli",
@@ -233,13 +265,12 @@
       "canonicalRef": "Beitzah 8b:15-16"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 40b",
+      "sectionId": "40b",
       "startSegment": 8,
       "endSegment": 9,
-      "canonicalRef": "Sanhedrin 40b:8-9",
-      "heRef": "סנהדרין מ׳ ב:ח׳-ט׳"
+      "canonicalRef": "Sanhedrin 40b:8-9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -251,8 +282,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.40b.8-9",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 40b:8-9",
+    "reverseId": "p-sanhedrin-40b.8_9--beitzah-8b.15_16",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

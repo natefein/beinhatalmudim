@@ -63,6 +63,37 @@
     "snippetId": null
   },
   {
+    "id": "p-bava-metzia-20b.1_26--jerusalem-talmud-shevuot-7.7.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "20b",
+      "startSegment": 1,
+      "endSegment": 26,
+      "canonicalRef": "Bava Metzia 20b:1-26"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shevuot",
+      "sectionId": "7:7",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Shevuot 7:7:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shevuot.7.7.9",
+    "reverseId": "p-jerusalem-talmud-shevuot-7.7.9--bava-metzia-20b.1_26",
+    "snippetId": null
+  },
+  {
     "id": "p-bava-metzia-20b.5--tosefta-bava-metzia-lieberman-1.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -207,13 +238,12 @@
       "canonicalRef": "Bava Metzia 20b:24"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Shevuot",
-      "sectionId": "Shevuot 45a",
+      "sectionId": "45a",
       "startSegment": 7,
       "endSegment": 8,
-      "canonicalRef": "Shevuot 45a:7-8",
-      "heRef": "שבועות מ״ה א:ז׳-ח׳"
+      "canonicalRef": "Shevuot 45a:7-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -225,8 +255,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shevuot.45a.7-8",
-    "reverseId": null,
-    "snippetId": "Shevuot 45a:7-8",
+    "reverseId": "p-shevuot-45a.7_8--bava-metzia-20b.24",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

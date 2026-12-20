@@ -207,13 +207,12 @@
       "canonicalRef": "Sukkah 50b:5-6"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 45b",
+      "sectionId": "45b",
       "startSegment": 24,
       "endSegment": 25,
-      "canonicalRef": "Sanhedrin 45b:24-25",
-      "heRef": "סנהדרין מ״ה ב:כ״ד-כ״ה"
+      "canonicalRef": "Sanhedrin 45b:24-25"
     },
     "category": "direct-talmud",
     "sources": [
@@ -225,8 +224,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.45b.24-25",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 45b:24-25",
+    "reverseId": "p-sanhedrin-45b.24_25--sukkah-50b.5_6",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -290,6 +289,70 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bava_Kamma.117b.16-18",
     "reverseId": "p-bava-kamma-117b.16_18--sukkah-50b.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-sukkah-50b.7--shevuot-26a.7_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "50b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Sukkah 50b:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "26a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Shevuot 26a:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.26a.7-8",
+    "reverseId": "p-shevuot-26a.7_8--sukkah-50b.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-sukkah-50b.7--shevuot-4b.6_7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "50b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Sukkah 50b:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "4b",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Shevuot 4b:6-7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.4b.6-7",
+    "reverseId": "p-shevuot-4b.6_7--sukkah-50b.7",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   }

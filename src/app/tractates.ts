@@ -39,6 +39,11 @@ export const TRACTATES = [
   'bava-kamma',
   'bava-metzia',
   'bava-batra',
+  'sanhedrin',
+  'makkot',
+  'shevuot',
+  'avodah-zarah',
+  'horayot',
 ] as const;
 export type TractateId = (typeof TRACTATES)[number];
 
@@ -52,7 +57,7 @@ export const CURATED_TRACTATES: ReadonlySet<TractateId> = new Set(['berakhot']);
 
 export const isCuratedTractate = (id: TractateId): boolean => CURATED_TRACTATES.has(id);
 
-/** All 8 catalog tractates are enabled in the picker (curated static + live Sefaria v3, D-028). */
+/** All 38 catalog tractates are enabled in the picker (curated static + live Sefaria v3, D-028, D-042). */
 export const isAvailableTractate = (_id: TractateId): boolean => true;
 
 export interface TractateMeta {
@@ -68,7 +73,8 @@ export interface TractateMeta {
   bavliLastAmud: string | null;
   /** Halakha count per chapter, verified against Sefaria /api/shape/Jerusalem_Talmud_<Book> ([] for Bavli-only tractates). */
   yerushalmiHalakhotPerChapter: readonly number[];
-  /** True for the 33 tractates covered by R' Saul Lieberman's published Tosefta Kifshutah (Zeraim, Moed, Nashim, Bavot; D-040). */
+  /** True for the 33 tractates covered by R' Saul Lieberman's published Tosefta Kifshutah (Zeraim, Moed, Nashim, Bavot; D-040).
+   *  False for the post-Lieberman Nezikin tractates (Sanhedrin–Horayot, D-042). */
   hasToseftaKifshutah: boolean;
 }
 
@@ -369,6 +375,51 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     bavliLastAmud: '176b',
     yerushalmiHalakhotPerChapter: [5, 11, 11, 8, 5, 4, 4, 9, 9, 10],
     hasToseftaKifshutah: true,
+  },
+  sanhedrin: {
+    bavliBook: 'Sanhedrin',
+    yerushalmiBook: 'Jerusalem Talmud Sanhedrin',
+    mishnahBook: 'Mishnah Sanhedrin',
+    heBook: 'סנהדרין',
+    bavliLastAmud: '113b',
+    yerushalmiHalakhotPerChapter: [4, 6, 12, 9, 5, 10, 13, 9, 7, 8, 6],
+    hasToseftaKifshutah: false,
+  },
+  makkot: {
+    bavliBook: 'Makkot',
+    yerushalmiBook: 'Jerusalem Talmud Makkot',
+    mishnahBook: 'Mishnah Makkot',
+    heBook: 'מכות',
+    bavliLastAmud: '24b',
+    yerushalmiHalakhotPerChapter: [8, 7, 13],
+    hasToseftaKifshutah: false,
+  },
+  shevuot: {
+    bavliBook: 'Shevuot',
+    yerushalmiBook: 'Jerusalem Talmud Shevuot',
+    mishnahBook: 'Mishnah Shevuot',
+    heBook: 'שבועות',
+    bavliLastAmud: '49b',
+    yerushalmiHalakhotPerChapter: [7, 5, 10, 10, 6, 8, 8, 4],
+    hasToseftaKifshutah: false,
+  },
+  'avodah-zarah': {
+    bavliBook: 'Avodah Zarah',
+    yerushalmiBook: 'Jerusalem Talmud Avodah Zarah',
+    mishnahBook: 'Mishnah Avodah Zarah',
+    heBook: 'עבודה זרה',
+    bavliLastAmud: '76b',
+    yerushalmiHalakhotPerChapter: [10, 9, 14, 12, 15],
+    hasToseftaKifshutah: false,
+  },
+  horayot: {
+    bavliBook: 'Horayot',
+    yerushalmiBook: 'Jerusalem Talmud Horayot',
+    mishnahBook: 'Mishnah Horayot',
+    heBook: 'הוריות',
+    bavliLastAmud: '14a',
+    yerushalmiHalakhotPerChapter: [8, 7, 5],
+    hasToseftaKifshutah: false,
   },
 };
 

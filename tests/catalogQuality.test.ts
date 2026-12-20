@@ -38,7 +38,7 @@ describe('Cross-catalog data quality & segment alignment (D-034)', () => {
     entryByFileAndId.set(path, new Map(list.map((e) => [e.id, e])));
   }
 
-  it('maintains 100% bidirectional reverseId symmetry across all 33 tractates (including Eruvin 51b <-> JT 4:8:3)', () => {
+  it('maintains 100% bidirectional reverseId symmetry across all 38 tractates (including Eruvin 51b <-> JT 4:8:3)', () => {
     const missingReverse: string[] = [];
     const brokenReverse: string[] = [];
 
@@ -107,7 +107,7 @@ describe('Cross-catalog data quality & segment alignment (D-034)', () => {
     expect(jt48?.reverseId).toBe(eruvin51b?.id);
   });
 
-  it('has 0 exact or ±1 adjacent Standard-vs-Lieberman Tosefta collisions across all 33 tractates', () => {
+  it('has 0 exact or ±1 adjacent Standard-vs-Lieberman Tosefta collisions across all 38 tractates', () => {
     const exactCollisions: string[] = [];
     const adjacentCollisions: string[] = [];
 

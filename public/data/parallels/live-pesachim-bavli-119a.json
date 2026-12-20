@@ -31,6 +31,37 @@
     "snippetId": null
   },
   {
+    "id": "p-pesachim-119a.1_15--jerusalem-talmud-sanhedrin-10.1.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "119a",
+      "startSegment": 1,
+      "endSegment": 15,
+      "canonicalRef": "Pesachim 119a:1-15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "10:1",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 10:1:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.10.1.16",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-10.1.16--pesachim-119a.1_15",
+    "snippetId": null
+  },
+  {
     "id": "p-pesachim-119a.4--bamidbar-rabbah-11.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -202,13 +233,12 @@
       "canonicalRef": "Pesachim 119a:11-12"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 110a",
+      "sectionId": "110a",
       "startSegment": 11,
       "endSegment": 12,
-      "canonicalRef": "Sanhedrin 110a:11-12",
-      "heRef": "סנהדרין ק״י א:י״ב"
+      "canonicalRef": "Sanhedrin 110a:11-12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -220,8 +250,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.110a.11-12",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 110a:11-12",
+    "reverseId": "p-sanhedrin-110a.11_12--pesachim-119a.11_12",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

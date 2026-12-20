@@ -31,6 +31,37 @@
     "snippetId": null
   },
   {
+    "id": "p-taanit-24a.12--jerusalem-talmud-horayot-1.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "24a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Taanit 24a:12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Horayot",
+      "sectionId": "1:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Horayot 1:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Horayot.1.4.2",
+    "reverseId": "p-jerusalem-talmud-horayot-1.4.2--taanit-24a.12",
+    "snippetId": null
+  },
+  {
     "id": "p-taanit-24a.13--shir-hashirim-rabbah-4.1.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -106,13 +137,12 @@
       "canonicalRef": "Taanit 24a:18"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 106b",
+      "sectionId": "106b",
       "startSegment": 12,
       "endSegment": 14,
-      "canonicalRef": "Sanhedrin 106b:12-14",
-      "heRef": "סנהדרין ק״ו ב:י״ב-י״ד"
+      "canonicalRef": "Sanhedrin 106b:12-14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -124,8 +154,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.106b.12-14",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 106b:12-14",
+    "reverseId": "p-sanhedrin-106b.12_14--taanit-24a.18",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

@@ -62,6 +62,37 @@
     "snippetId": null
   },
   {
+    "id": "p-ketubot-33b.1_14--jerusalem-talmud-shevuot-4.6.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "33b",
+      "startSegment": 1,
+      "endSegment": 14,
+      "canonicalRef": "Ketubot 33b:1-14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shevuot",
+      "sectionId": "4:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shevuot 4:6:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shevuot.4.6.3",
+    "reverseId": "p-jerusalem-talmud-shevuot-4.6.3--ketubot-33b.1_14",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-33b.1_14--jerusalem-talmud-terumot-7.1.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -134,9 +165,9 @@
       "canonicalRef": "Ketubot 33b:3"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 78a",
+      "sectionId": "78a",
       "startSegment": 19,
       "endSegment": 19,
       "canonicalRef": "Sanhedrin 78a:19"
@@ -151,8 +182,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.78a.19",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 78a:19",
+    "reverseId": "p-sanhedrin-78a.19--ketubot-33b.3",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

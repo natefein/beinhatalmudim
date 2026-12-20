@@ -43,13 +43,12 @@
       "canonicalRef": "Yevamot 61a:1-5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 59a",
+      "sectionId": "59a",
       "startSegment": 4,
       "endSegment": 4,
-      "canonicalRef": "Sanhedrin 59a:4",
-      "heRef": "סנהדרין נ״ט א:ד׳"
+      "canonicalRef": "Sanhedrin 59a:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -61,9 +60,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.59a.4",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 59a:4",
+    "reverseId": "p-sanhedrin-59a.4--yevamot-61a.1_5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-61a.1_13--jerusalem-talmud-avodah-zarah-5.4.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "61a",
+      "startSegment": 1,
+      "endSegment": 13,
+      "canonicalRef": "Yevamot 61a:1-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "5:4",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 5:4:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.5.4.8",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-5.4.8--yevamot-61a.1_13",
+    "snippetId": null
   },
   {
     "id": "p-yevamot-61a.1_13--jerusalem-talmud-maaser-sheni-5.1.7",

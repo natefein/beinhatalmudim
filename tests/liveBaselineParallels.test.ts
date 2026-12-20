@@ -31,8 +31,8 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
     }
   }
 
-  it('produces precomputed parallel files for every available Talmud across all 32 live catalog tractates (10 Zeraim + 12 Moed + 7 Nashim + 3 Nezikin)', () => {
-    expect(LIVE_TRACTATES).toHaveLength(32);
+  it('produces precomputed parallel files for every available Talmud across all 37 live catalog tractates (10 Zeraim + 12 Moed + 7 Nashim + 8 Nezikin)', () => {
+    expect(LIVE_TRACTATES).toHaveLength(37);
     for (const tractate of LIVE_TRACTATES) {
       const bavliFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-bavli-`));
       const jtFiles = [...liveParallelEntries.keys()].filter((p) => p.startsWith(`parallels/live-${tractate}-yerushalmi-`));
@@ -126,12 +126,17 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
     expect((await service.getReverse(reverse!))?.id).toBe(shared!.id);
   });
 
-  it('preserves all 114 bidirectional Berakhot <-> live catalog Mesoret HaShas pairs (73 D-029 + 8 D-035 + 5 D-038b1 + 11 D-038b2 + 7 D-038b3 + 10 D-040)', () => {
+  it('preserves all 136 bidirectional Berakhot <-> live catalog Mesoret HaShas pairs (73 D-029 + 8 D-035 + 5 D-038b1 + 11 D-038b2 + 7 D-038b3 + 10 D-040 + 22 D-042)', () => {
     const berakhotCross = [...allEntriesById.values()]
       .filter(({ file, entry }) => !file.startsWith('parallels/live-') && entry.provenance === 'mesorat-hashas' && entry.targetRef.corpus === 'bavli-other')
       .map(({ entry }) => entry);
     const bidirectional = berakhotCross.filter((e) => e.reverseId !== null);
-    expect(bidirectional).toHaveLength(114);
+    expect(bidirectional).toHaveLength(136);
+    // D-042: 22 Berakhot pairs into Sanhedrin–Horayot became pivotable (e.g. Berakhot 10b:9-10 <-> Sanhedrin 12b:8-9)
+    const sanh = bidirectional.find((e) => e.id === 'p-b-10b.9_10--sanhedrin-12b.8_9');
+    expect(sanh?.reverseId).toBe('p-sanhedrin-12b.8_9--b-10b.9_10');
+    expect(allEntriesById.get(sanh!.reverseId!)?.file).toBe('parallels/live-sanhedrin-bavli-12b.json');
+    expect(bidirectional.filter((e) => /--(sanhedrin|makkot|shevuot|avodah-zarah|horayot)-/.test(e.id))).toHaveLength(22);
     for (const fwd of bidirectional) {
       const rev = allEntriesById.get(fwd.reverseId!);
       expect(rev, fwd.id).toBeDefined();

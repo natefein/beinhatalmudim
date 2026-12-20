@@ -10,13 +10,12 @@
       "canonicalRef": "Beitzah 3b:1-2"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Makkot",
-      "sectionId": "Makkot 17a",
+      "sectionId": "17a",
       "startSegment": 6,
       "endSegment": 6,
-      "canonicalRef": "Makkot 17a:6",
-      "heRef": "מכות י״ז א:ו׳"
+      "canonicalRef": "Makkot 17a:6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -28,9 +27,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Makkot.17a.6",
-    "reverseId": null,
-    "snippetId": "Makkot 17a:6",
+    "reverseId": "p-makkot-17a.6--beitzah-3b.1_2",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-beitzah-3b.1_18--jerusalem-talmud-avodah-zarah-5.12.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "3b",
+      "startSegment": 1,
+      "endSegment": 18,
+      "canonicalRef": "Beitzah 3b:1-18"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "5:12",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 5:12:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.5.12.10",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-5.12.10--beitzah-3b.1_18",
+    "snippetId": null
   },
   {
     "id": "p-beitzah-3b.1_18--jerusalem-talmud-maasrot-1.1.2",

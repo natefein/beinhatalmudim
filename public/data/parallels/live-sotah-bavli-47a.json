@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-sotah-47a.1_20--jerusalem-talmud-sanhedrin-10.2.26",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "47a",
+      "startSegment": 1,
+      "endSegment": 20,
+      "canonicalRef": "Sotah 47a:1-20"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "10:2",
+      "startSegment": 26,
+      "endSegment": 26,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 10:2:26"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.10.2.26",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-10.2.26--sotah-47a.1_20",
+    "snippetId": null
+  },
+  {
     "id": "p-sotah-47a.1_20--jerusalem-talmud-yoma-4.1.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -41,13 +72,12 @@
       "canonicalRef": "Sotah 47a:9-11"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 107b",
+      "sectionId": "107b",
       "startSegment": 5,
       "endSegment": 7,
-      "canonicalRef": "Sanhedrin 107b:5-7",
-      "heRef": "סנהדרין ק״ז ב:ה׳-ז׳"
+      "canonicalRef": "Sanhedrin 107b:5-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -59,8 +89,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.107b.5-7",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 107b:5-7",
+    "reverseId": "p-sanhedrin-107b.5_7--sotah-47a.9_11",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

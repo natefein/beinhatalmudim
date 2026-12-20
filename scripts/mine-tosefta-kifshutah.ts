@@ -40,7 +40,8 @@ export const TK_TWO_HOP_MIN_SCORE = 38;
 export const TK_TWO_HOP_ALT_PHRASE_WORDS = 6;
 export const TK_TWO_HOP_ALT_PHRASE_OVERLAP = 0.2;
 
-export const TK_BOOK_TITLE: Record<TractateId, { tk: string; tosefta: string }> = {
+/** Lieberman's 33 published tractates only; post-Lieberman Nezikin tractates have no entry (D-042). */
+export const TK_BOOK_TITLE: Partial<Record<TractateId, { tk: string; tosefta: string }>> = {
   berakhot: { tk: 'Tosefta Kifshutah on Berakhot', tosefta: 'Tosefta Berakhot (Lieberman)' },
   peah: { tk: 'Tosefta Kifshutah on Peah', tosefta: 'Tosefta Peah (Lieberman)' },
   demai: { tk: 'Tosefta Kifshutah on Demai', tosefta: 'Tosefta Demai (Lieberman)' },
@@ -624,6 +625,7 @@ export function mineToseftaKifshutah(
   const includeAuditFields = opts.includeAuditFields ?? true;
   const meta = TRACTATE_META[tractate];
   const titles = TK_BOOK_TITLE[tractate];
+  if (!titles) return null;
   const dir = join(opts.rawDir, 'tk-cache', tractate);
   const shapeArr = readJson<TkShape[]>(join(dir, 'tk-shape.json'));
   const shape = Array.isArray(shapeArr) ? shapeArr[0] : null;
@@ -1106,6 +1108,7 @@ export function buildToseftaKifshutahEntries(
   if (!mined) return [];
 
   const titles = TK_BOOK_TITLE[tractate];
+  if (!titles) return [];
   const out: ParallelEntry[] = [];
 
   const inBounds = (corpus: TalmudCorpus, sectionId: string, start: number, end: number): boolean => {
@@ -1322,6 +1325,7 @@ export function buildStaticToseftaSnippet(
   hal: number,
 ): ExternalSnippet | null {
   const titles = TK_BOOK_TITLE[tractate];
+  if (!titles) return null;
   const raw = readJson<CachedV3Text>(join(rawDir, 'tk-cache', tractate, 'tosefta-chapters', `${ch}.json`));
   if (!raw) return null;
 
@@ -1398,6 +1402,10 @@ function runCli() {
   const tractate: TractateId = tractateArg;
   const meta = TRACTATE_META[tractate];
   const titles = TK_BOOK_TITLE[tractate];
+  if (!titles) {
+    console.error(`No Tosefta Kifshutah for ${tractate}: Lieberman's published corpus ends at Bava Batra (D-040, D-042).`);
+    process.exit(1);
+  }
   const rawDir = join(ROOT, 'raw');
   const baselineEntries = loadBaselineEntriesFromDisk(tractate);
   const mined = mineToseftaKifshutah(tractate, { rawDir, baselineEntries });

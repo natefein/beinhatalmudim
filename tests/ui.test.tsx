@@ -349,7 +349,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(sourcesSec.textContent).toContain('Tosefta Kifshutah');
     expect(sourcesSec.textContent).toContain('Complete across all 33 published Lieberman tractates');
     expect(sourcesSec.textContent).toContain('33/33');
-    expect(sourcesSec.textContent).toContain('across all 22 Bavli catalog tractates');
+    expect(sourcesSec.textContent).toContain('across all 27 Bavli catalog tractates');
     expect(sourcesSec.textContent).toContain('Yefeh Einayim');
     expect(sourcesSec.textContent).toContain('Additional Classical Indices');
 
@@ -374,7 +374,8 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(shasSec.textContent).toContain('Seder Nashim');
     expect(shasSec.textContent).toContain('7 / 7');
     expect(shasSec.textContent).toContain('Seder Nezikin');
-    expect(shasSec.textContent).toContain('3 / 8');
+    expect(shasSec.textContent).toContain('8 / 8');
+    expect(shasSec.textContent).not.toContain('3 / 8');
     expect(shasSec.textContent).toContain('Seder Tohorot');
     // Live tractates are clickable links; upcoming tractates are plain text (not links)
     expect(within(shasSec).getByRole('link', { name: /Berakhot/ }).getAttribute('href')).toBe('/bavli/berakhot/2a');
@@ -390,9 +391,13 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(within(shasSec).getByRole('link', { name: /Kiddushin/ }).getAttribute('href')).toBe('/bavli/kiddushin/2a');
     expect(within(shasSec).getByRole('link', { name: /Bava Kamma/ }).getAttribute('href')).toBe('/bavli/bava-kamma/2a');
     expect(within(shasSec).getByRole('link', { name: /Bava Metzia/ }).getAttribute('href')).toBe('/bavli/bava-metzia/2a');
+    expect(within(shasSec).getByRole('link', { name: /Sanhedrin/ }).getAttribute('href')).toBe('/bavli/sanhedrin/2a');
+    expect(within(shasSec).getByRole('link', { name: /Avodah Zarah/ }).getAttribute('href')).toBe('/bavli/avodah-zarah/2a');
+    expect(within(shasSec).getByRole('link', { name: /Horayot/ }).getAttribute('href')).toBe('/bavli/horayot/2a');
     expect(within(shasSec).getByRole('link', { name: /Bava Batra/ }).getAttribute('href')).toBe('/bavli/bava-batra/2a');
-    expect(within(shasSec).queryByRole('link', { name: /Sanhedrin/ })).toBeNull();
-    expect(shasSec.textContent).toContain('Sanhedrin');
+    // Upcoming tractates (e.g. Zevachim, Seder Kodashim) stay plain text, not links
+    expect(within(shasSec).queryByRole('link', { name: /Zevachim/ })).toBeNull();
+    expect(shasSec.textContent).toContain('Zevachim');
     expect(shasSec.textContent).toContain('Niddah');
 
     const featuresSec = screen.getByRole('region', { name: 'Reader Features' });
@@ -427,11 +432,11 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(main.textContent).toContain('מאגרי מקבילות ומקורות קלאסיים');
     expect(main.textContent).toContain('מקבילות תלמוד ישירות');
     expect(main.textContent).toContain('מושלם בכל 33 מסכתות תוספתא כפשוטה שפרסם רבי שאול ליברמן');
-    expect(main.textContent).toContain('בכל 22 מסכתות הבבלי שבקטלוג');
+    expect(main.textContent).toContain('בכל 27 מסכתות הבבלי שבקטלוג');
     expect(main.textContent).toContain('11 / 11');
     expect(main.textContent).toContain('12 / 12');
     expect(main.textContent).toContain('7 / 7');
-    expect(main.textContent).toContain('3 / 8');
+    expect(main.textContent).toContain('8 / 8');
     expect(main.textContent).toContain('רשימת מסכתות הש״ס המלאה');
     expect(main.textContent).toContain('סדר זרעים');
     expect(main.textContent).toContain('יכולות הקורא');
@@ -960,6 +965,11 @@ describe('Tractate and daf / halakha pickers', () => {
     'Bava Kamma',
     'Bava Metzia',
     'Bava Batra',
+    'Sanhedrin',
+    'Makkot',
+    'Shevuot',
+    'Avodah Zarah',
+    'Horayot',
   ];
   const ALL_HE = [
     'ברכות',
@@ -995,12 +1005,17 @@ describe('Tractate and daf / halakha pickers', () => {
     'בבא קמא',
     'בבא מציעא',
     'בבא בתרא',
+    'סנהדרין',
+    'מכות',
+    'שבועות',
+    'עבודה זרה',
+    'הוריות',
   ];
   const bar = () => within(document.querySelector('header')!);
   const select = (name: string) => bar().getByRole('combobox', { name }) as HTMLSelectElement;
   const optionTexts = (s: HTMLSelectElement) => [...s.options].map((o) => o.textContent);
 
-  it('English: all 33 tractates are enabled with Berakhot active by default', async () => {
+  it('English: all 38 tractates are enabled with Berakhot active by default', async () => {
     renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     const t = select('Tractate');
@@ -1010,7 +1025,7 @@ describe('Tractate and daf / halakha pickers', () => {
     [...t.options].forEach((o) => expect(o.disabled).toBe(false));
   });
 
-  it('Hebrew: all 33 tractates are enabled in Hebrew with ברכות active', async () => {
+  it('Hebrew: all 38 tractates are enabled in Hebrew with ברכות active', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
     renderAt('/bavli/berakhot/2a');
     await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
@@ -1170,15 +1185,15 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     await waitFor(() => expect((document.querySelector('[data-companion-header]') as HTMLElement).textContent).toContain('Berakhot 11a:4-7'));
   });
 
-  it('shows a non-catalog Bavli tractate (Sanhedrin) as a snippet with context, Sefaria link and working Diff, and no pivot (D-029)', async () => {
-    renderAt('/bavli/berakhot/10b?span=9-10&parallel=p-b-10b.9_10--sanhedrin-12b.8_9&cat=direct-talmud');
+  it('shows a non-catalog Bavli tractate (Chullin) as a snippet with context, Sefaria link and working Diff, and no pivot (D-029, D-042)', async () => {
+    renderAt('/bavli/berakhot/15a?span=21-22&parallel=p-b-15a.21_22--chullin-15b.11_12&cat=direct-talmud');
     const h = await header();
-    await waitFor(() => expect(h.textContent).toContain('Sanhedrin 12b:8-9'));
+    await waitFor(() => expect(h.textContent).toContain('Chullin 15b:11-12'));
     expect(h.querySelector('h2 text')!.textContent).toBe('ב');
-    expect(h.textContent).toContain('Bavli parallel · from Berakhot 10b:9-10');
+    expect(h.textContent).toContain('Bavli parallel · from Berakhot 15a:21-22');
     expect(h.querySelector('[data-provenance="mesorat-hashas"]')).toBeTruthy();
     const link = await within(companion()).findByRole('link', { name: /Continue on Sefaria/ });
-    expect(link.getAttribute('href')).toBe('https://www.sefaria.org/Sanhedrin.12b.8-9');
+    expect(link.getAttribute('href')).toBe('https://www.sefaria.org/Chullin.15b.11-12');
     // target lines plus one muted context line on each side
     await waitFor(() => expect(companion().querySelectorAll('.opacity-55').length).toBe(2));
     expect(within(companion()).queryByRole('button', { name: /Open as Primary/ })).toBeNull();

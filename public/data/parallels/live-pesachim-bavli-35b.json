@@ -455,9 +455,9 @@
       "canonicalRef": "Pesachim 35b:13"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Shevuot",
-      "sectionId": "Shevuot 20b",
+      "sectionId": "20b",
       "startSegment": 13,
       "endSegment": 13,
       "canonicalRef": "Shevuot 20b:13"
@@ -472,8 +472,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shevuot.20b.13",
-    "reverseId": null,
-    "snippetId": "Shevuot 20b:13",
+    "reverseId": "p-shevuot-20b.13--pesachim-35b.13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-35b.18_19--makkot-16b.14_15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "35b",
+      "startSegment": 18,
+      "endSegment": 19,
+      "canonicalRef": "Pesachim 35b:18-19"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Makkot",
+      "sectionId": "16b",
+      "startSegment": 14,
+      "endSegment": 15,
+      "canonicalRef": "Makkot 16b:14-15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Makkot.16b.14-15",
+    "reverseId": "p-makkot-16b.14_15--pesachim-35b.18_19",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -613,13 +645,12 @@
       "canonicalRef": "Pesachim 35b:20"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Shevuot",
-      "sectionId": "Shevuot 24a",
+      "sectionId": "24a",
       "startSegment": 3,
       "endSegment": 3,
-      "canonicalRef": "Shevuot 24a:3",
-      "heRef": "שבועות כ״ד א:ג׳"
+      "canonicalRef": "Shevuot 24a:3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -631,8 +662,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shevuot.24a.3",
-    "reverseId": null,
-    "snippetId": "Shevuot 24a:3",
+    "reverseId": "p-shevuot-24a.3--pesachim-35b.20",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

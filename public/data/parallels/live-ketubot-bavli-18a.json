@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-ketubot-18a.1_9--jerusalem-talmud-shevuot-6.1.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "18a",
+      "startSegment": 1,
+      "endSegment": 9,
+      "canonicalRef": "Ketubot 18a:1-9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shevuot",
+      "sectionId": "6:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Shevuot 6:1:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shevuot.6.1.8",
+    "reverseId": "p-jerusalem-talmud-shevuot-6.1.8--ketubot-18a.1_9",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-18a.5--shevuot-42a.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -10,9 +41,9 @@
       "canonicalRef": "Ketubot 18a:5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Shevuot",
-      "sectionId": "Shevuot 42a",
+      "sectionId": "42a",
       "startSegment": 14,
       "endSegment": 14,
       "canonicalRef": "Shevuot 42a:14"
@@ -27,8 +58,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shevuot.42a.14",
-    "reverseId": null,
-    "snippetId": "Shevuot 42a:14",
+    "reverseId": "p-shevuot-42a.14--ketubot-18a.5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

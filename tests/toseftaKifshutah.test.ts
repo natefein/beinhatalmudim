@@ -1,4 +1,5 @@
-// Offline data-integrity & provenance tests for D-032 / D-035 / D-036 / D-038 / D-040: Tosefta Kifshutah across all 33 Lieberman tractates.
+// Offline data-integrity & provenance tests for D-032 / D-035 / D-036 / D-038 / D-040 / D-042: Tosefta Kifshutah across all 33 Lieberman tractates
+// (and none on the 5 post-Lieberman Nezikin tractates, Sanhedrin–Horayot).
 // Verifies:
 //   - Net-new Tosefta Kifshutah parallels exist across curated Berakhot (parallels/{bavli,yerushalmi}-*.json),
 //     all 10 Yerushalmi-only Seder Zeraim tractates (with 1-chapter Orlah audited at 0 net-new beyond baseline),
@@ -14,6 +15,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { provenanceCreditLabel } from '../src/app/i18n';
+import { TRACTATES, hasToseftaKifshutah } from '../src/app/tractates';
 import { ParallelService } from '../src/core/parallelService';
 import { liveParallelsFile, parallelsFile, snippetFile } from '../src/core/paths';
 import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
@@ -100,6 +102,23 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
         );
       } else {
         expect(direct.length, `${t.id} direct (Yerushalmi-only)`).toBe(0);
+      }
+    }
+  });
+
+  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin tractates carry zero TK entries or attestations (D-042)', () => {
+    const postLieberman = ['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot'] as const;
+    expect(TRACTATES.filter((id) => !hasToseftaKifshutah(id))).toEqual([...postLieberman]);
+    expect(ACTIVE_TK_TRACTATES).toHaveLength(33);
+    for (const t of postLieberman) {
+      expect(ACTIVE_TK_TRACTATES.some((a) => (a.id as string) === t), t).toBe(false);
+      const liveFiles = [...files.keys()].filter((p) => p.startsWith(`parallels/live-${t}-`));
+      expect(liveFiles.length, t).toBeGreaterThan(40);
+      for (const p of liveFiles) {
+        for (const e of JSON.parse(files.get(p)!) as ParallelEntry[]) {
+          expect(e.provenance, e.id).not.toBe('tosefta-kifshutah');
+          expect(e.alsoAttestedBy?.some((x) => x.source === 'tosefta-kifshutah') ?? false, e.id).toBe(false);
+        }
       }
     }
   });

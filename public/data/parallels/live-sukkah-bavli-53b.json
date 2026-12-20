@@ -33,6 +33,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-sukkah-53b.1--jerusalem-talmud-sanhedrin-10.2.20",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "53b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sukkah 53b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "10:2",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 10:2:20"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.10.2.20",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-10.2.20--sukkah-53b.1",
+    "snippetId": null
+  },
+  {
     "id": "p-sukkah-53b.1--makkot-11a.18_19",
     "sourceRef": {
       "corpus": "bavli",
@@ -43,13 +74,12 @@
       "canonicalRef": "Sukkah 53b:1"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Makkot",
-      "sectionId": "Makkot 11a",
+      "sectionId": "11a",
       "startSegment": 18,
       "endSegment": 19,
-      "canonicalRef": "Makkot 11a:18-19",
-      "heRef": "מכות י״א א:י״ח-י״ט"
+      "canonicalRef": "Makkot 11a:18-19"
     },
     "category": "direct-talmud",
     "sources": [
@@ -61,8 +91,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Makkot.11a.18-19",
-    "reverseId": null,
-    "snippetId": "Makkot 11a:18-19",
+    "reverseId": "p-makkot-11a.18_19--sukkah-53b.1",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

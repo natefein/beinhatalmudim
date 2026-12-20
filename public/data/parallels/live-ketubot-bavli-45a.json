@@ -31,6 +31,37 @@
     "snippetId": null
   },
   {
+    "id": "p-ketubot-45a.1_7--jerusalem-talmud-sanhedrin-6.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "45a",
+      "startSegment": 1,
+      "endSegment": 7,
+      "canonicalRef": "Ketubot 45a:1-7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "6:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 6:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.6.2.2",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-6.2.2--ketubot-45a.1_7",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-45a.1_7--jerusalem-talmud-sotah-3.1.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -138,13 +169,12 @@
       "canonicalRef": "Ketubot 45a:6-7"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Horayot",
-      "sectionId": "Horayot 10a",
+      "sectionId": "10a",
       "startSegment": 5,
       "endSegment": 5,
-      "canonicalRef": "Horayot 10a:5",
-      "heRef": "הוריות י׳ א:ה׳"
+      "canonicalRef": "Horayot 10a:5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -156,8 +186,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Horayot.10a.5",
-    "reverseId": null,
-    "snippetId": "Horayot 10a:5",
+    "reverseId": "p-horayot-10a.5--ketubot-45a.6_7",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-bava-batra-145b.1_12--jerusalem-talmud-horayot-3.5.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "145b",
+      "startSegment": 1,
+      "endSegment": 12,
+      "canonicalRef": "Bava Batra 145b:1-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Horayot",
+      "sectionId": "3:5",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Horayot 3:5:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Horayot.3.5.10",
+    "reverseId": "p-jerusalem-talmud-horayot-3.5.10--bava-batra-145b.1_12",
+    "snippetId": null
+  },
+  {
     "id": "p-bava-batra-145b.3--tosefta-bekhorot-6.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -113,13 +144,12 @@
       "canonicalRef": "Bava Batra 145b:9-10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sanhedrin",
-      "sectionId": "Sanhedrin 100b",
+      "sectionId": "100b",
       "startSegment": 13,
       "endSegment": 14,
-      "canonicalRef": "Sanhedrin 100b:13-14",
-      "heRef": "סנהדרין ק׳ ב:י״ג-י״ד"
+      "canonicalRef": "Sanhedrin 100b:13-14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -131,8 +161,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sanhedrin.100b.13-14",
-    "reverseId": null,
-    "snippetId": "Sanhedrin 100b:13-14",
+    "reverseId": "p-sanhedrin-100b.13_14--bava-batra-145b.9_10",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

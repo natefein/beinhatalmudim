@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-shabbat-15a.1_10--jerusalem-talmud-sanhedrin-1.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "15a",
+      "startSegment": 1,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 15a:1-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "1:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 1:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.1.1.9",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-1.1.9--shabbat-15a.1_10",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-15a.3--tosefta-eduyot-1.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -107,13 +138,12 @@
       "canonicalRef": "Shabbat 15a:8-9"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Avodah Zarah",
-      "sectionId": "Avodah Zarah 8b",
+      "sectionId": "8b",
       "startSegment": 10,
       "endSegment": 11,
-      "canonicalRef": "Avodah Zarah 8b:10-11",
-      "heRef": "עבודה זרה ח׳ ב:י׳-י״א"
+      "canonicalRef": "Avodah Zarah 8b:10-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -125,8 +155,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.8b.10-11",
-    "reverseId": null,
-    "snippetId": "Avodah Zarah 8b:10-11",
+    "reverseId": "p-avodah-zarah-8b.10_11--shabbat-15a.8_9",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

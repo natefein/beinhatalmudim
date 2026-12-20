@@ -282,6 +282,37 @@
     "snippetId": "Tanna DeBei Eliyahu Rabbah 20:2"
   },
   {
+    "id": "p-moed-katan-9b.13--jerusalem-talmud-avodah-zarah-1.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Moed Katan",
+      "sectionId": "9b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Moed Katan 9b:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "1:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 1:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.1.1.9",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-1.1.9--moed-katan-9b.13",
+    "snippetId": null
+  },
+  {
     "id": "p-moed-katan-9b.13--tosefta-moed-katan-1.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -324,13 +355,12 @@
       "canonicalRef": "Moed Katan 9b:13-15"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Avodah Zarah",
-      "sectionId": "Avodah Zarah 6b",
+      "sectionId": "6b",
       "startSegment": 13,
       "endSegment": 14,
-      "canonicalRef": "Avodah Zarah 6b:13-14",
-      "heRef": "עבודה זרה ו׳ ב:י״ד"
+      "canonicalRef": "Avodah Zarah 6b:13-14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -342,8 +372,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.6b.13-14",
-    "reverseId": null,
-    "snippetId": "Avodah Zarah 6b:13-14",
+    "reverseId": "p-avodah-zarah-6b.13_14--moed-katan-9b.13_15",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
