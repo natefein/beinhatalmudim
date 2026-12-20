@@ -124,6 +124,37 @@
     "snippetId": null
   },
   {
+    "id": "p-chagigah-24a.1_10--jerusalem-talmud-sotah-5.2.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "24a",
+      "startSegment": 1,
+      "endSegment": 10,
+      "canonicalRef": "Chagigah 24a:1-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "5:2",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Sotah 5:2:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.5.2.10",
+    "reverseId": "p-jerusalem-talmud-sotah-5.2.10--chagigah-24a.1_10",
+    "snippetId": null
+  },
+  {
     "id": "p-chagigah-24a.5--pesachim-18b.14_16",
     "sourceRef": {
       "corpus": "bavli",
@@ -166,13 +197,12 @@
       "canonicalRef": "Chagigah 24a:5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sotah",
-      "sectionId": "Sotah 29b",
+      "sectionId": "29b",
       "startSegment": 9,
       "endSegment": 11,
-      "canonicalRef": "Sotah 29b:9-11",
-      "heRef": "סוטה כ״ט ב:ט׳-י״א"
+      "canonicalRef": "Sotah 29b:9-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -184,8 +214,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sotah.29b.9-11",
-    "reverseId": null,
-    "snippetId": "Sotah 29b:9-11",
+    "reverseId": "p-sotah-29b.9_11--chagigah-24a.5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

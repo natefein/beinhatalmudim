@@ -124,6 +124,37 @@
     "snippetId": null
   },
   {
+    "id": "p-ketubot-71a.1_13--jerusalem-talmud-nedarim-11.12.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "71a",
+      "startSegment": 1,
+      "endSegment": 13,
+      "canonicalRef": "Ketubot 71a:1-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "11:12",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Nedarim 11:12:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.11.12.6",
+    "reverseId": "p-jerusalem-talmud-nedarim-11.12.6--ketubot-71a.1_13",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-71a.4--zevachim-38b.4_5",
     "sourceRef": {
       "corpus": "bavli",
@@ -364,9 +395,9 @@
       "canonicalRef": "Ketubot 71a:13"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Nedarim",
-      "sectionId": "Nedarim 79a",
+      "sectionId": "79a",
       "startSegment": 11,
       "endSegment": 11,
       "canonicalRef": "Nedarim 79a:11"
@@ -381,8 +412,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Nedarim.79a.11",
-    "reverseId": null,
-    "snippetId": "Nedarim 79a:11",
+    "reverseId": "p-nedarim-79a.11--ketubot-71a.13",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

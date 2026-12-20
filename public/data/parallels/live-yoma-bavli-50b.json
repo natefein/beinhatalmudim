@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-yoma-50b.1_15--jerusalem-talmud-nedarim-4.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "50b",
+      "startSegment": 1,
+      "endSegment": 15,
+      "canonicalRef": "Yoma 50b:1-15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "4:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nedarim 4:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.4.3.2",
+    "reverseId": "p-jerusalem-talmud-nedarim-4.3.2--yoma-50b.1_15",
+    "snippetId": null
+  },
+  {
     "id": "p-yoma-50b.4_6--temurah-2b.11",
     "sourceRef": {
       "corpus": "bavli",
@@ -42,13 +73,12 @@
       "canonicalRef": "Yoma 50b:5-6"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Nedarim",
-      "sectionId": "Nedarim 36b",
+      "sectionId": "36b",
       "startSegment": 8,
       "endSegment": 8,
-      "canonicalRef": "Nedarim 36b:8",
-      "heRef": "נדרים ל״ו ב:ח׳"
+      "canonicalRef": "Nedarim 36b:8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -60,8 +90,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Nedarim.36b.8",
-    "reverseId": null,
-    "snippetId": "Nedarim 36b:8",
+    "reverseId": "p-nedarim-36b.8--yoma-50b.5_6",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

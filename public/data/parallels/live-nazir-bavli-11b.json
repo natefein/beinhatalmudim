@@ -1,0 +1,130 @@
+[
+  {
+    "id": "p-nazir-11b.1_12--jerusalem-talmud-nazir-2.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "11b",
+      "startSegment": 1,
+      "endSegment": 12,
+      "canonicalRef": "Nazir 11b:1-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "2:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nazir 2:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.2.5.2",
+    "reverseId": "p-jerusalem-talmud-nazir-2.5.2--nazir-11b.1_12",
+    "snippetId": null
+  },
+  {
+    "id": "p-nazir-11b.7--jerusalem-talmud-nazir-2.5.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "11b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Nazir 11b:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "2:5",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Nazir 2:5:1"
+    },
+    "category": "shared-mishnah",
+    "sources": [
+      "shared-mishnah"
+    ],
+    "linkTypes": [
+      "mishnah in talmud",
+      "related passage"
+    ],
+    "note": "Mishnah Nazir 2:5",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.2.5.1",
+    "reverseId": "p-jerusalem-talmud-nazir-2.5.1--nazir-11b.7",
+    "snippetId": null
+  },
+  {
+    "id": "p-nazir-11b.7--tosefta-nazir-2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "11b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Nazir 11b:7"
+    },
+    "targetRef": {
+      "corpus": "tosefta",
+      "book": "Tosefta Nazir",
+      "sectionId": "Tosefta Nazir 2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tosefta Nazir 2:2",
+      "heRef": "תוספתא נזיר ב׳:ב׳"
+    },
+    "category": "tosefta",
+    "sources": [
+      "tosefta"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Nazir.2.2",
+    "reverseId": null,
+    "snippetId": "Tosefta Nazir 2:2"
+  },
+  {
+    "id": "p-nazir-11b.12--gittin-64a.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "11b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Nazir 11b:12"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Gittin",
+      "sectionId": "Gittin 64a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Gittin 64a:17",
+      "heRef": "גיטין ס״ד א:י״ז"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Gittin.64a.17",
+    "reverseId": null,
+    "snippetId": "Gittin 64a:17",
+    "provenance": "mesorat-hashas"
+  }
+]

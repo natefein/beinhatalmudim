@@ -220,8 +220,9 @@ describe('refRange helpers', () => {
     // + 407 live parallel files for the 5 remaining Seder Moed tractates (shekalim, beitzah, rosh-hashanah, moed-katan, chagigah; D-035, incl. 1 section added by TK),
     // + 327 live parallel files for the 10 remaining Seder Zeraim tractates (peah..bikkurim, Yerushalmi-only; D-036, incl. 7 sections added by TK),
     // + 1 connections.json macro book-level connections graph (D-037),
-    // + 722 live parallel files for Yevamot and Ketubot (Seder Nashim Batch 1 Pass 1; D-038).
-    expect(builtFiles().size).toBe(4338);
+    // + 722 live parallel files for Yevamot and Ketubot (Seder Nashim Batch 1; D-038),
+    // + 614 live parallel files for Nedarim, Nazir, and Sotah (Seder Nashim Batch 2, incl. +2 sections added by TK; D-038).
+    expect(builtFiles().size).toBe(4952);
   });
 });
 
@@ -257,9 +258,9 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
       expect(tr.sources.mesoratHashas.active).toBe(hasTalmud(tr.id as TractateId, 'bavli'));
     }
 
-    expect(fromRepo!.totals.tractatesLive).toBe(25);
-    expect(fromRepo!.totals.bySource.mesoratHashas.tractates).toBe(14);
-    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(25);
+    expect(fromRepo!.totals.tractatesLive).toBe(28);
+    expect(fromRepo!.totals.bySource.mesoratHashas.tractates).toBe(17);
+    expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(28);
     expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(1);
     expect(fromRepo!.totals.bySource.yefehEinayim.entries).toBeGreaterThan(100);
   });
@@ -280,8 +281,8 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       tosefta: fromRepo!.nodes.filter((n) => n.corpus === 'tosefta'),
       midrash: fromRepo!.nodes.filter((n) => n.corpus === 'midrash'),
     };
-    expect(byCorpus.bavli).toHaveLength(14);
-    expect(byCorpus.yerushalmi).toHaveLength(25);
+    expect(byCorpus.bavli).toHaveLength(17);
+    expect(byCorpus.yerushalmi).toHaveLength(28);
     expect(byCorpus.tosefta.length).toBeGreaterThan(20);
     expect(byCorpus.midrash.length).toBeGreaterThan(20);
 
@@ -301,7 +302,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(fromRepo!.totals.connections).toBe(fromRepo!.totals.withinMasechet + fromRepo!.totals.crossBook);
     expect(fromRepo!.totals.withinMasechet).toBeGreaterThan(5000);
     expect(fromRepo!.totals.crossBook).toBeGreaterThan(4000);
-    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(14);
+    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(17);
 
     const edgeById = new Map(fromRepo!.edges.map((e) => [e.id, e]));
     // 1. Within-book self-loops (Bavli Shabbat <-> Bavli Shabbat, Bavli Yevamot <-> Bavli Yevamot)
@@ -324,6 +325,12 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(ketubotBvJt!.byProvenance.toseftaKifshutah).toBeGreaterThan(0);
     expect(edgeById.get('bavli:yevamot--tosefta:yevamot')!.byProvenance.toseftaKifshutah).toBeGreaterThan(50);
     expect(edgeById.get('bavli:ketubot--tosefta:ketubot')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
+    expect(edgeById.get('bavli:nedarim--yerushalmi:nedarim')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
+    expect(edgeById.get('bavli:nazir--yerushalmi:nazir')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
+    expect(edgeById.get('bavli:sotah--yerushalmi:sotah')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
+    expect(edgeById.get('bavli:nedarim--tosefta:nedarim')!.byProvenance.toseftaKifshutah).toBeGreaterThan(25);
+    expect(edgeById.get('bavli:nazir--tosefta:nazir')!.byProvenance.toseftaKifshutah).toBeGreaterThan(35);
+    expect(edgeById.get('bavli:sotah--tosefta:sotah')!.byProvenance.toseftaKifshutah).toBeGreaterThan(25);
     // 3. Same-tractate Yerushalmi <-> Tosefta (Zeraim; undirected edge id sorts alphabetically: tosefta < yerushalmi)
     const sheviitJtTos = edgeById.get('tosefta:sheviit--yerushalmi:sheviit');
     expect(sheviitJtTos?.sameTractate).toBe(true);

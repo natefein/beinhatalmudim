@@ -31,23 +31,22 @@
     "snippetId": null
   },
   {
-    "id": "p-yevamot-55b.8_10--sotah-26b.12_15",
+    "id": "p-yevamot-55b.5_10--sotah-26b.12_15",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "55b",
-      "startSegment": 8,
+      "startSegment": 5,
       "endSegment": 10,
-      "canonicalRef": "Yevamot 55b:8-10"
+      "canonicalRef": "Yevamot 55b:5-10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sotah",
-      "sectionId": "Sotah 26b",
+      "sectionId": "26b",
       "startSegment": 12,
       "endSegment": 15,
-      "canonicalRef": "Sotah 26b:12-15",
-      "heRef": "סוטה כ״ו ב:י״ב"
+      "canonicalRef": "Sotah 26b:12-15"
     },
     "category": "direct-talmud",
     "sources": [
@@ -60,8 +59,41 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sotah.26b.12-15",
-    "reverseId": null,
-    "snippetId": "Sotah 26b:12-15",
+    "reverseId": "p-sotah-26b.12_15--yevamot-55b.5_10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-55b.8_10--sotah-26b.12_15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "55b",
+      "startSegment": 8,
+      "endSegment": 10,
+      "canonicalRef": "Yevamot 55b:8-10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "26b",
+      "startSegment": 12,
+      "endSegment": 15,
+      "canonicalRef": "Sotah 26b:12-15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "",
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.26b.12-15",
+    "reverseId": "p-sotah-26b.12_15--yevamot-55b.8_10",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

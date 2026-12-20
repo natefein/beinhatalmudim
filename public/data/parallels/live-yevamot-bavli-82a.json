@@ -229,13 +229,12 @@
       "canonicalRef": "Yevamot 82a:11-12"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Nazir",
-      "sectionId": "Nazir 36b",
+      "sectionId": "36b",
       "startSegment": 4,
       "endSegment": 8,
-      "canonicalRef": "Nazir 36b:4-8",
-      "heRef": "נזיר ל״ו ב:ד׳"
+      "canonicalRef": "Nazir 36b:4-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -248,8 +247,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Nazir.36b.4-8",
-    "reverseId": null,
-    "snippetId": "Nazir 36b:4-8",
+    "reverseId": "p-nazir-36b.4_8--yevamot-82a.11_12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-82a.11_12--nazir-36b.7_8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "82a",
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Yevamot 82a:11-12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "36b",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Nazir 36b:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.36b.7-8",
+    "reverseId": "p-nazir-36b.7_8--yevamot-82a.11_12",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   }
 ]

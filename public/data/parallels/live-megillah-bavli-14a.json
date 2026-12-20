@@ -62,6 +62,37 @@
     "snippetId": null
   },
   {
+    "id": "p-megillah-14a.1_22--jerusalem-talmud-sotah-5.4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "14a",
+      "startSegment": 1,
+      "endSegment": 22,
+      "canonicalRef": "Megillah 14a:1-22"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "5:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Sotah 5:4:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.5.4.3",
+    "reverseId": "p-jerusalem-talmud-sotah-5.4.3--megillah-14a.1_22",
+    "snippetId": null
+  },
+  {
     "id": "p-megillah-14a.6_8--arakhin-10b.6_8",
     "sourceRef": {
       "corpus": "bavli",
@@ -200,9 +231,9 @@
       "canonicalRef": "Megillah 14a:14-15"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sotah",
-      "sectionId": "Sotah 12b",
+      "sectionId": "12b",
       "startSegment": 23,
       "endSegment": 23,
       "canonicalRef": "Sotah 12b:23"
@@ -217,8 +248,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sotah.12b.23",
-    "reverseId": null,
-    "snippetId": "Sotah 12b:23",
+    "reverseId": "p-sotah-12b.23--megillah-14a.14_15",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

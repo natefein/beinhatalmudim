@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-eruvin-13a.1_21--jerusalem-talmud-sotah-2.4.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "13a",
+      "startSegment": 1,
+      "endSegment": 21,
+      "canonicalRef": "Eruvin 13a:1-21"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "2:4",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Sotah 2:4:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.2.4.5",
+    "reverseId": "p-jerusalem-talmud-sotah-2.4.5--eruvin-13a.1_21",
+    "snippetId": null
+  },
+  {
     "id": "p-eruvin-13a.9_12--sotah-20a.9_12",
     "sourceRef": {
       "corpus": "bavli",
@@ -10,13 +41,12 @@
       "canonicalRef": "Eruvin 13a:9-12"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sotah",
-      "sectionId": "Sotah 20a",
+      "sectionId": "20a",
       "startSegment": 9,
       "endSegment": 12,
-      "canonicalRef": "Sotah 20a:9-12",
-      "heRef": "סוטה כ׳ א:ט׳-י״ב"
+      "canonicalRef": "Sotah 20a:9-12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -28,8 +58,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sotah.20a.9-12",
-    "reverseId": null,
-    "snippetId": "Sotah 20a:9-12",
+    "reverseId": "p-sotah-20a.9_12--eruvin-13a.9_12",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -43,13 +73,12 @@
       "canonicalRef": "Eruvin 13a:18"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Sotah",
-      "sectionId": "Sotah 20b",
+      "sectionId": "20b",
       "startSegment": 2,
       "endSegment": 6,
-      "canonicalRef": "Sotah 20b:2-6",
-      "heRef": "סוטה כ׳ ב:ב׳"
+      "canonicalRef": "Sotah 20b:2-6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -61,8 +90,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sotah.20b.2-6",
-    "reverseId": null,
-    "snippetId": "Sotah 20b:2-6",
+    "reverseId": "p-sotah-20b.2_6--eruvin-13a.18",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

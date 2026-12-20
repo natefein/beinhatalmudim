@@ -24,6 +24,7 @@ const TOSEFTA_TRACTATE_ALIASES: Record<string, string> = {
   yomtov: 'beitzah',
   yebamot: 'yevamot',
   ketubbot: 'ketubot',
+  nezirut: 'nazir',
 };
 
 /** "Tosefta Ta'anit 2:4" and "Tosefta Taanit (Lieberman) 2:4" -> same tractate key "taanit". */

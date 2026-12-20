@@ -56,6 +56,9 @@ const TK_BOOK_TITLE: Record<TractateId, { tk: string; tosefta: string }> = {
   chagigah: { tk: 'Tosefta Kifshutah on Chagigah', tosefta: 'Tosefta Chagigah (Lieberman)' },
   yevamot: { tk: 'Tosefta Kifshutah on Yevamot', tosefta: 'Tosefta Yevamot (Lieberman)' },
   ketubot: { tk: 'Tosefta Kifshutah on Ketubot', tosefta: 'Tosefta Ketubot (Lieberman)' },
+  nedarim: { tk: 'Tosefta Kifshutah on Nedarim', tosefta: 'Tosefta Nedarim (Lieberman)' },
+  nazir: { tk: 'Tosefta Kifshutah on Nazir', tosefta: 'Tosefta Nazir (Lieberman)' },
+  sotah: { tk: 'Tosefta Kifshutah on Sotah', tosefta: 'Tosefta Sotah (Lieberman)' },
 };
 
 export interface TkLinkRecord {

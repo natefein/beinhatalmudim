@@ -31,6 +31,9 @@ export const TRACTATES = [
   'chagigah',
   'yevamot',
   'ketubot',
+  'nedarim',
+  'nazir',
+  'sotah',
 ] as const;
 export type TractateId = (typeof TRACTATES)[number];
 
@@ -262,6 +265,30 @@ export const TRACTATE_META: Record<TractateId, TractateMeta> = {
     heBook: 'כתובות',
     bavliLastAmud: '112b',
     yerushalmiHalakhotPerChapter: [10, 10, 10, 14, 11, 7, 9, 11, 10, 6, 7, 5, 11],
+  },
+  nedarim: {
+    bavliBook: 'Nedarim',
+    yerushalmiBook: 'Jerusalem Talmud Nedarim',
+    mishnahBook: 'Mishnah Nedarim',
+    heBook: 'נדרים',
+    bavliLastAmud: '91b',
+    yerushalmiHalakhotPerChapter: [4, 5, 9, 10, 6, 11, 11, 9, 9, 8, 12],
+  },
+  nazir: {
+    bavliBook: 'Nazir',
+    yerushalmiBook: 'Jerusalem Talmud Nazir',
+    mishnahBook: 'Mishnah Nazir',
+    heBook: 'נזיר',
+    bavliLastAmud: '66b',
+    yerushalmiHalakhotPerChapter: [5, 10, 7, 6, 4, 11, 4, 2, 6],
+  },
+  sotah: {
+    bavliBook: 'Sotah',
+    yerushalmiBook: 'Jerusalem Talmud Sotah',
+    mishnahBook: 'Mishnah Sotah',
+    heBook: 'סוטה',
+    bavliLastAmud: '49b',
+    yerushalmiHalakhotPerChapter: [10, 6, 8, 5, 6, 4, 8, 10, 16],
   },
 };
 

@@ -31,6 +31,37 @@
     "snippetId": null
   },
   {
+    "id": "p-pesachim-17a.1_20--jerusalem-talmud-sotah-5.2.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "17a",
+      "startSegment": 1,
+      "endSegment": 20,
+      "canonicalRef": "Pesachim 17a:1-20"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "5:2",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Sotah 5:2:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.5.2.7",
+    "reverseId": "p-jerusalem-talmud-sotah-5.2.7--pesachim-17a.1_20",
+    "snippetId": null
+  },
+  {
     "id": "p-pesachim-17a.20--nazir-63b.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -41,13 +72,12 @@
       "canonicalRef": "Pesachim 17a:20"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Nazir",
-      "sectionId": "Nazir 63b",
+      "sectionId": "63b",
       "startSegment": 13,
       "endSegment": 13,
-      "canonicalRef": "Nazir 63b:13",
-      "heRef": "נזיר ס״ג ב:י״ג"
+      "canonicalRef": "Nazir 63b:13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -59,8 +89,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Nazir.63b.13",
-    "reverseId": null,
-    "snippetId": "Nazir 63b:13",
+    "reverseId": "p-nazir-63b.13--pesachim-17a.20",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

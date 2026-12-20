@@ -162,6 +162,9 @@ describe('Tractate picker (D-024, D-028, D-035, D-036)', () => {
       'chagigah',
       'yevamot',
       'ketubot',
+      'nedarim',
+      'nazir',
+      'sotah',
     ]);
     expect(Object.keys(MESSAGES.en.tractateName)).toEqual([...TRACTATES]);
     expect(Object.keys(MESSAGES.he.tractateName)).toEqual([...TRACTATES]);
@@ -191,6 +194,9 @@ describe('Tractate picker (D-024, D-028, D-035, D-036)', () => {
       'חגיגה',
       'יבמות',
       'כתובות',
+      'נדרים',
+      'נזיר',
+      'סוטה',
     ]);
     // Single-Talmud helpers (D-035 Shekalim + D-036 10 Seder Zeraim Yerushalmi-only tractates)
     for (const jtOnly of ['peah', 'demai', 'kilayim', 'sheviit', 'terumot', 'maasrot', 'maaser-sheni', 'challah', 'orlah', 'bikkurim', 'shekalim'] as const) {
