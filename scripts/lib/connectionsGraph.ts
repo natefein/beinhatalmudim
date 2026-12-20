@@ -369,8 +369,8 @@ export function buildConnectionsGraph(files: Map<string, unknown>): ConnectionsG
 
     // Deduplicate bidirectional pairs (including multi-section continuation caps pointing to the same reverse anchor).
     let pairKey: string;
+    const rev = entry.reverseId ? entryById.get(entry.reverseId) : undefined;
     if (entry.reverseId) {
-      const rev = entryById.get(entry.reverseId);
       const anchorId = rev && rev.reverseId && rev.reverseId !== entry.id ? rev.reverseId : entry.id;
       pairKey = anchorId <= entry.reverseId ? `${anchorId}||${entry.reverseId}` : `${entry.reverseId}||${anchorId}`;
     } else {
@@ -409,12 +409,21 @@ export function buildConnectionsGraph(files: Map<string, unknown>): ConnectionsG
     }
 
     const ck = categoryKey(entry.category);
-    const pk = provenanceKey(entry.provenance);
-    const cellKey = `${ck}:${pk}` as const;
+    // D-041: Track every independent attesting source (primary + corroborating across both directions of a pair)
+    // while counting the unique parallel once in `total` and `byCategory`.
+    const provKeys = new Set<ConnectionProvenanceKey>([provenanceKey(entry.provenance)]);
+    for (const att of entry.alsoAttestedBy ?? []) provKeys.add(provenanceKey(att.source));
+    if (rev) {
+      provKeys.add(provenanceKey(rev.provenance));
+      for (const att of rev.alsoAttestedBy ?? []) provKeys.add(provenanceKey(att.source));
+    }
     acc.total++;
     acc.byCategory[ck]++;
-    acc.byProvenance[pk]++;
-    acc.byCell[cellKey] = (acc.byCell[cellKey] ?? 0) + 1;
+    for (const pk of provKeys) {
+      const cellKey = `${ck}:${pk}` as const;
+      acc.byProvenance[pk]++;
+      acc.byCell[cellKey] = (acc.byCell[cellKey] ?? 0) + 1;
+    }
   }
 
   // Deterministic node ordering: Bavli (Shas order), Yerushalmi (Shas order), Tosefta (degree desc then alpha), Midrash (degree desc then alpha).

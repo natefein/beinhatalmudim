@@ -2,7 +2,7 @@
 
 Product name: **Bein haTalmudim** (*בין התלמודים*, D-021). The repository/package keep the original `yefeh-einayim` name. Phase 2's Yefeh Einayim layer is a provenance within the four categories, not a category of its own (D-026).
 
-System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 32 live Seder Zeraim, Seder Moed, Seder Nashim & Seder Nezikin *Bavot* tractates + live companion snippet hydration, dedicated Home Screen at `/`, complete 33/33 Saul Lieberman *Tosefta Kifshutah* corpus, public progress checklist & updates page at `/updates`, cross-catalog data quality & segment-alignment remediation, single-Talmud corpus support for all 11 Yerushalmi-only tractates, macro book-level Connections Explorer at `/connections`, and phrase-anchored Hebrew word-diff alignment + split-baraita span rescue; D-026–D-040). Current status and the active queue live in `TASKS.md`.
+System architecture, build-time strategy pipeline, range-aware data schemas, hybrid static+live repository layer, and runtime boundaries for the Berakhot MVP and Phase 2 extensions (Mesoret HaShas, Yefeh Einayim, Hybrid Sefaria v3 live client, bidirectional cross-tractate Mesoret HaShas, baseline parallels across all 32 live Seder Zeraim, Seder Moed, Seder Nashim & Seder Nezikin *Bavot* tractates + live companion snippet hydration, dedicated Home Screen at `/`, complete 33/33 Saul Lieberman *Tosefta Kifshutah* corpus, public progress checklist & updates page at `/updates`, cross-catalog data quality & segment-alignment remediation, single-Talmud corpus support for all 11 Yerushalmi-only tractates, macro book-level Connections Explorer at `/connections`, phrase-anchored Hebrew word-diff alignment + split-baraita span rescue, and multi-source provenance corroboration `alsoAttestedBy`; D-026–D-041). Current status and the active queue live in `TASKS.md`.
 
 ## 1. Tech Stack
 
@@ -62,7 +62,8 @@ yefeh-einayim/
 │   │   ├── tkProseRefs.ts               # Hebrew prose Yerushalmi citation parser & parallel-marker detector for TK (D-032)
 │   │   ├── sefariaHeaders.ts            # Polite Sefaria HTTP headers w/ optional SEFARIA_API_KEY from .env.local (D-040)
 │   │   ├── catalogRemediation.ts        # Offline D-034 Tier 1 (adjacent Tosefta dedup, MH intro guard), Tier 2 (±1 snap-rescue) & D-039 (±1 split-baraita span expansion)
-│   │   └── connectionsGraph.ts          # Offline macro book-level 4-corpus ConnectionsGraph generator for connections.json (D-037)
+│   │   ├── provenanceAttestations.ts    # Multi-source corroboration capture, YE seed matching & fixed-point reverseId symmetrization (D-041)
+│   │   └── connectionsGraph.ts          # Offline macro book-level 4-corpus ConnectionsGraph generator for connections.json (D-037, D-041)
 │   └── strategies/                      # Build-time Strategy Pattern modules
 │       ├── strategy.interface.ts
 │       ├── talmudPairs.ts               # Shared: one Talmud pair -> entries both ways + reverse ids (+ provenance)
@@ -114,6 +115,7 @@ yefeh-einayim/
 │   ├── components/
 │   │   ├── SafeHtml.tsx                 # The only HTML renderer (dompurify: b, i, em, strong, br); SafeDiffHtml for diff marks
 │   │   ├── CategoryBadge.tsx            # Shape + Hebrew letter badge
+│   │   ├── ProvenanceBadges.tsx         # Single "via …" credit & multi-source corroboration badges with clickable TK links (D-027, D-032, D-041)
 │   │   ├── SectionNotes.tsx             # Whole-section pills / "No mapped parallels" note
 │   │   ├── HomeScreen.tsx               # Dedicated Home Screen at `/` unified with Reader design system, single dynamic form & `/updates` + `/connections` links (D-031, D-033, D-037)
 │   │   ├── UpdatesPage.tsx              # Public Progress Checklist & Roadmap at `/updates` driven by coverage.json & shasCatalog.ts (D-033)

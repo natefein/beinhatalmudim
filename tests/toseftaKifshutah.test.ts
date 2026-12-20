@@ -705,4 +705,32 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
     expect(bbHe).toBe('עפ״י תוספתא כפשוטה י״א:א׳');
     expect(bbHe).not.toMatch(/[A-Za-z]/);
   });
+
+  it('captures corroborating TK and Yefeh Einayim attestations on canonical entries without duplicating cards (D-041)', () => {
+    let tkCorroboratedCount = 0;
+    for (const { entry } of byId.values()) {
+      const tkAtt = entry.alsoAttestedBy?.find((a) => a.source === 'tosefta-kifshutah');
+      if (!tkAtt) continue;
+      tkCorroboratedCount++;
+      expect(entry.provenance, entry.id).not.toBe('tosefta-kifshutah');
+      expect(tkAtt.ref, entry.id).toMatch(/^Tosefta Kifshutah on .+ \d+:\d+:\d+$/);
+      expect(tkAtt.url, entry.id).toMatch(/^https:\/\/www\.sefaria\.org\/Tosefta_Kifshutah_on_.+\.\d+\.\d+\.\d+$/);
+    }
+    expect(tkCorroboratedCount).toBeGreaterThan(1500);
+
+    // Triple-corroborated showcase: Berakhot 13a:1-3 -> Tosefta Berakhot (Lieberman) 1:11 (Baseline + TK + Yefeh Einayim)
+    const p13a = JSON.parse(files.get(parallelsFile('bavli', '13a'))!) as ParallelEntry[];
+    const ber13aTos = p13a.find((e) => e.targetRef.canonicalRef === 'Tosefta Berakhot (Lieberman) 1:11')!;
+    expect(ber13aTos).toBeDefined();
+    expect(ber13aTos.provenance).toBeUndefined();
+    expect(ber13aTos.alsoAttestedBy?.map((a) => a.source)).toEqual(['tosefta-kifshutah', 'yefeh-einayim']);
+    expect(ber13aTos.alsoAttestedBy?.[0]?.url).toMatch(/^https:\/\/www\.sefaria\.org\/Tosefta_Kifshutah_on_Berakhot\./);
+
+    // Dual-corroborated showcase: Berakhot 40b:3 -> Tosefta Berakhot (Lieberman) 4:5 (TK primary + Yefeh Einayim corroboration)
+    const p40b = JSON.parse(files.get(parallelsFile('bavli', '40b'))!) as ParallelEntry[];
+    const ber40bTos = p40b.find((e) => e.targetRef.canonicalRef === 'Tosefta Berakhot (Lieberman) 4:5')!;
+    expect(ber40bTos).toBeDefined();
+    expect(ber40bTos.provenance).toBe('tosefta-kifshutah');
+    expect(ber40bTos.alsoAttestedBy?.map((a) => a.source)).toEqual(['yefeh-einayim']);
+  });
 });

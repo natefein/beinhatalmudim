@@ -259,4 +259,51 @@ describe('Cross-catalog data quality & segment alignment (D-034)', () => {
       entryByFileAndId.get(parallelsFile('bavli', '2b'))?.get('p-b-2b.4_5--tosefta-berakhot-1.1'),
     ).toBeDefined();
   });
+
+  it('keeps D-041 alsoAttestedBy entries hygiene-clean, non-duplicating, and symmetric across reverseId pairs', () => {
+    const allById = new Map<string, ParallelEntry>();
+    for (const list of entriesByFile.values()) {
+      for (const e of list) allById.set(e.id, e);
+    }
+    const issues: string[] = [];
+    let multiCount = 0;
+
+    for (const [file, list] of entriesByFile) {
+      for (const e of list) {
+        if (!e.alsoAttestedBy) continue;
+        multiCount++;
+        if (e.alsoAttestedBy.length === 0) issues.push(`${file}:${e.id} empty alsoAttestedBy`);
+        const primary = e.provenance ?? 'sefaria';
+        const seen = new Set<string>();
+        for (const att of e.alsoAttestedBy) {
+          if (att.source === primary || seen.has(att.source)) {
+            issues.push(`${file}:${e.id} duplicate/primary source ${att.source}`);
+          }
+          seen.add(att.source);
+          if (att.source === 'tosefta-kifshutah') {
+            if (!att.ref?.startsWith('Tosefta Kifshutah on ')) issues.push(`${file}:${e.id} bad TK ref ${att.ref}`);
+            if (!att.url?.startsWith('https://www.sefaria.org/Tosefta_Kifshutah_on_')) {
+              issues.push(`${file}:${e.id} bad TK url ${att.url}`);
+            }
+          }
+          if (att.url && !att.url.startsWith('https://www.sefaria.org/')) {
+            issues.push(`${file}:${e.id} non-Sefaria url ${att.url}`);
+          }
+        }
+        if (e.reverseId) {
+          const rev = allById.get(e.reverseId);
+          if (rev && rev.reverseId === e.id) {
+            const fwdSet = new Set([e.provenance ?? 'sefaria', ...e.alsoAttestedBy.map((a) => a.source)]);
+            const revSet = new Set([rev.provenance ?? 'sefaria', ...(rev.alsoAttestedBy ?? []).map((a) => a.source)]);
+            if (fwdSet.size !== revSet.size || [...fwdSet].some((s) => !revSet.has(s))) {
+              issues.push(`${file}:${e.id} asymmetric attestations vs ${rev.id}`);
+            }
+          }
+        }
+      }
+    }
+
+    expect(multiCount).toBeGreaterThan(2000);
+    expect(issues).toEqual([]);
+  });
 });

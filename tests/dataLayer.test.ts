@@ -355,13 +355,29 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(sheviitJtTos?.sameTractate).toBe(true);
     expect(sheviitJtTos!.total).toBeGreaterThan(50);
 
-    // Every edge has valid category/provenance sums and a valid reader sample path
+    // 4. D-041 Multi-source provenance corroboration on Berakhot (including Yefeh Einayim Tosefta!)
+    const berTos = edgeById.get('bavli:berakhot--tosefta:berakhot')!;
+    expect(berTos.sameTractate).toBe(true);
+    expect(berTos.byProvenance.yefehEinayim).toBeGreaterThanOrEqual(5);
+    expect(berTos.byProvenance.toseftaKifshutah).toBeGreaterThanOrEqual(30);
+    expect(
+      berTos.byProvenance.baseline +
+        berTos.byProvenance.mesoratHashas +
+        berTos.byProvenance.toseftaKifshutah +
+        berTos.byProvenance.yefehEinayim,
+    ).toBeGreaterThan(berTos.total);
+
+    // Every edge has valid category sums, overlapping provenance bounds (D-041), and a valid reader sample path
     for (const e of fromRepo!.edges) {
       expect(e.total).toBeGreaterThan(0);
       const catSum = e.byCategory.sharedMishnah + e.byCategory.directTalmud + e.byCategory.tosefta + e.byCategory.midrash;
       const provSum = e.byProvenance.baseline + e.byProvenance.mesoratHashas + e.byProvenance.toseftaKifshutah + e.byProvenance.yefehEinayim;
       expect(catSum, e.id).toBe(e.total);
-      expect(provSum, e.id).toBe(e.total);
+      expect(provSum, e.id).toBeGreaterThanOrEqual(e.total);
+      expect(e.byProvenance.baseline, e.id).toBeLessThanOrEqual(e.total);
+      expect(e.byProvenance.mesoratHashas, e.id).toBeLessThanOrEqual(e.total);
+      expect(e.byProvenance.toseftaKifshutah, e.id).toBeLessThanOrEqual(e.total);
+      expect(e.byProvenance.yefehEinayim, e.id).toBeLessThanOrEqual(e.total);
       expect(e.sampleReaderPath, e.id).toMatch(/^\/(bavli|yerushalmi)\/[a-z-]+\//);
     }
   });

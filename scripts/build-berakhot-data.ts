@@ -35,6 +35,11 @@ import {
   deduplicateAdjacentToseftaEditions,
 } from './lib/catalogRemediation';
 import { buildConnectionsGraph } from './lib/connectionsGraph';
+import {
+  attachYefehEinayimCorroborations,
+  mergeEntryProvenance,
+  symmetrizeCorroboratingAttestations,
+} from './lib/provenanceAttestations';
 import { type RawTextResponse, RawStore, pickVersion } from './rawStore';
 import { type TalmudCorpus, amudSortKey, parallelId, segmentRefs, yerushalmiHebrewTitle } from './refs';
 import { IGNORED_ENGLISH_VERSIONS, SNIPPET_MAX_SEGMENTS, SNIPPET_TRUNCATE_TO } from './strategies/companionCommon';
@@ -234,7 +239,12 @@ function mergeEntries(entries: ParallelEntry[], notes: Notes): ParallelEntry[] {
     const key = `${e.sourceRef.canonicalRef}|${e.targetRef.canonicalRef}`;
     const prev = merged.get(key);
     if (!prev) {
-      merged.set(key, { ...e, sources: [...e.sources], linkTypes: [...e.linkTypes] });
+      merged.set(key, {
+        ...e,
+        sources: [...e.sources],
+        linkTypes: [...e.linkTypes],
+        ...(e.alsoAttestedBy ? { alsoAttestedBy: e.alsoAttestedBy.map((a) => ({ ...a })) } : {}),
+      });
       continue;
     }
     if (prev.sources.some((s) => !e.sources.includes(s)) || e.sources.some((s) => !prev.sources.includes(s))) {
@@ -257,20 +267,9 @@ function mergeEntries(entries: ParallelEntry[], notes: Notes): ParallelEntry[] {
       notes.count('remediation.reverseIdExactSymmetryPreferred');
     }
     prev.sourceAnchor ??= e.sourceAnchor;
-    // Provenance (D-026, D-032): a pair already in Sefaria's link graph stays 'sefaria' (field omitted), so a
-    // curated source citing it never hides it behind the temporary gate; its anchor and note are still kept.
-    if ((prev.provenance ?? 'sefaria') !== (e.provenance ?? 'sefaria')) {
-      notes.count('entries.mergedAcrossProvenance');
-      notes.flag(`Curated and Sefaria sources found the same pair: ${key} (${prev.provenance ?? 'sefaria'} + ${e.provenance ?? 'sefaria'})`);
-      if (!prev.provenance || !e.provenance) {
-        delete prev.provenance;
-        delete prev.provenanceRef;
-        delete prev.provenanceUrl;
-      }
-    } else if (prev.provenance) {
-      if (e.provenanceRef && !prev.provenanceRef) prev.provenanceRef = e.provenanceRef;
-      if (e.provenanceUrl && !prev.provenanceUrl) prev.provenanceUrl = e.provenanceUrl;
-    }
+    // Provenance (D-026, D-032, D-041): preserve primary precedence ('sefaria' baseline stays primary
+    // when present) while capturing every other attesting source in `alsoAttestedBy`.
+    mergeEntryProvenance(prev, e, notes, key);
   }
   return [...merged.values()];
 }
@@ -513,6 +512,12 @@ export function buildData(opts: { rawDir: string }): BuildResult {
       a.sourceRef.sectionId.localeCompare(b.sourceRef.sectionId, 'en', { numeric: true }) ||
       entryOrder(a, b),
   );
+
+  // D-041: Attach Yefeh Einayim corroborating attestations onto surviving canonical Berakhot entries
+  // (including Tosefta, Yerushalmi, and Midrash citations previously deduplicated against Baseline / TK),
+  // then symmetrize corroborating attestations across all bidirectional Talmud pairs.
+  attachYefehEinayimCorroborations(entries, bavli, opts.rawDir, notes);
+  symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
 
   // Only keep snippets that some entry still references.
   const usedSnippets = new Set(entries.map((e) => e.snippetId).filter((x): x is string => !!x));

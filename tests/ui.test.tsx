@@ -1906,6 +1906,12 @@ describe('ConnectionsPage at /connections (D-037)', () => {
     expect(toseftaTk).toBeGreaterThan(0);
     expect(toseftaTk).toBeLessThan(toseftaAll);
 
+    // D-041: Category: Tosefta + Source: Yefeh Einayim now reflects corroborated Berakhot Tosefta citations (> 0)
+    fireEvent.click(within(provGroup).getByRole('button', { name: 'Yefeh Einayim' }));
+    const toseftaYe = parseNum('stat-visible');
+    expect(toseftaYe).toBeGreaterThanOrEqual(5);
+    expect(screen.getByText(/multiple independent sources/i)).toBeTruthy();
+
     // Reset restores full totals
     fireEvent.click(screen.getByRole('button', { name: 'Reset filters' }));
     expect(parseNum('stat-visible')).toBe(totalAll);
@@ -1921,6 +1927,31 @@ describe('ConnectionsPage at /connections (D-037)', () => {
     fireEvent.click(openLink);
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     expect(path()).toBe('/bavli/berakhot/2a');
+  });
+
+  it('renders multi-source provenance badges in the reader header for corroborated parallels in EN and pure HE (D-041)', async () => {
+    // Triple-corroborated Berakhot 13a:1-3 -> Tosefta Berakhot (Lieberman) 1:11 (Baseline + TK 1:11 + Yefeh Einayim)
+    const url = '/bavli/berakhot/13a?span=1-3&parallel=p-b-13a.1_3--tosefta-berakhot-lieberman-1.11&cat=tosefta';
+    renderAt(url);
+    const hEn = await waitFor(() => document.querySelector<HTMLElement>('[data-companion-header]')!);
+    await waitFor(() => expect(hEn.querySelector('[data-multi-provenance]')).toBeTruthy());
+    expect(hEn.querySelector('[data-provenance="sefaria"]')?.textContent).toBe('Baseline');
+    const tkLinkEn = hEn.querySelector<HTMLAnchorElement>('a[data-provenance="tosefta-kifshutah"]')!;
+    expect(tkLinkEn).toBeTruthy();
+    expect(tkLinkEn.textContent).toContain('Tosefta Kifshutah 1:11');
+    expect(tkLinkEn.getAttribute('href')).toMatch(/^https:\/\/www\.sefaria\.org\/Tosefta_Kifshutah_on_Berakhot\./);
+    expect(hEn.querySelector('[data-provenance="yefeh-einayim"]')?.textContent).toBe('Yefeh Einayim');
+    cleanup();
+
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt(url);
+    const hHe = await waitFor(() => document.querySelector<HTMLElement>('[data-companion-header]')!);
+    await waitFor(() => expect(hHe.querySelector('[data-multi-provenance]')).toBeTruthy());
+    const multiHe = hHe.querySelector('[data-multi-provenance]')!;
+    expect(multiHe.textContent).not.toMatch(/[A-Za-z]/);
+    expect(hHe.querySelector('[data-provenance="sefaria"]')?.textContent).toBe('בסיס');
+    expect(hHe.querySelector('a[data-provenance="tosefta-kifshutah"]')?.textContent).toContain('תוספתא כפשוטה א׳:י״א');
+    expect(hHe.querySelector('[data-provenance="yefeh-einayim"]')?.textContent).toBe('יפה עיניים');
   });
 
   it('renders pure Hebrew RTL content on /connections with zero Latin characters', async () => {

@@ -28,6 +28,7 @@ import { type TalmudCorpus, parallelId, sefariaUrl, talmudCanonical } from '../r
 import { CompanionResolver } from '../strategies/companionCommon';
 import type { BuildContext, BuildNotes } from '../strategies/strategy.interface';
 import { parseToseftaRef } from '../strategies/toseftaStrategy';
+import { absorbDroppedProvenance } from './provenanceAttestations';
 import { contentSequence, contentWords } from './hebrewScoring';
 
 interface RawV3Text {
@@ -505,6 +506,8 @@ export function deduplicateAdjacentToseftaEditions(
           }
         }
 
+        const keepItem = dropItem === a ? b : a;
+        absorbDroppedProvenance(keepItem.entry, dropItem.entry);
         dropped.add(dropItem.idx);
         notes.count('remediation.toseftaAdjacentEditionDeduped');
       }
@@ -567,8 +570,14 @@ export function applyGatedSnapRescue(params: SnapRescueParams): {
 
   // Clone arrays/entries so updates are clean and atomic.
   const all: Array<{ pool: 'berakhot' | 'live'; entry: ParallelEntry }> = [
-    ...berakhotEntries.map((e) => ({ pool: 'berakhot' as const, entry: { ...e } })),
-    ...liveEntries.map((e) => ({ pool: 'live' as const, entry: { ...e } })),
+    ...berakhotEntries.map((e) => ({
+      pool: 'berakhot' as const,
+      entry: { ...e, ...(e.alsoAttestedBy ? { alsoAttestedBy: e.alsoAttestedBy.map((x) => ({ ...x })) } : {}) },
+    })),
+    ...liveEntries.map((e) => ({
+      pool: 'live' as const,
+      entry: { ...e, ...(e.alsoAttestedBy ? { alsoAttestedBy: e.alsoAttestedBy.map((x) => ({ ...x })) } : {}) },
+    })),
   ];
 
   // Index existing (sourceRef, targetRef, category) tuples for collision guard,
@@ -1050,8 +1059,14 @@ export function applyGatedSpanExpansion(params: SpanExpansionParams): {
   } = params;
 
   const all: Array<{ pool: 'berakhot' | 'live'; entry: ParallelEntry }> = [
-    ...berakhotEntries.map((e) => ({ pool: 'berakhot' as const, entry: { ...e } })),
-    ...liveEntries.map((e) => ({ pool: 'live' as const, entry: { ...e } })),
+    ...berakhotEntries.map((e) => ({
+      pool: 'berakhot' as const,
+      entry: { ...e, ...(e.alsoAttestedBy ? { alsoAttestedBy: e.alsoAttestedBy.map((x) => ({ ...x })) } : {}) },
+    })),
+    ...liveEntries.map((e) => ({
+      pool: 'live' as const,
+      entry: { ...e, ...(e.alsoAttestedBy ? { alsoAttestedBy: e.alsoAttestedBy.map((x) => ({ ...x })) } : {}) },
+    })),
   ];
 
   const keyOf = (srcRef: string, tgtRef: string, cat: string) => `${srcRef}|${tgtRef}|${cat}`;

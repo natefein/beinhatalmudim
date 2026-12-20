@@ -1353,6 +1353,62 @@ function main() {
         metaFieldIssues.push({ file, id: entry.id, field, value: val.slice(0, 80), reason: 'stray whitespace' });
       }
     }
+    if (entry.alsoAttestedBy) {
+      const primary = entry.provenance ?? 'sefaria';
+      const seenAtt = new Set<string>();
+      for (const att of entry.alsoAttestedBy) {
+        if (att.source === primary || seenAtt.has(att.source)) {
+          provenanceHygieneIssues.push({
+            file,
+            id: entry.id,
+            field: 'alsoAttestedBy',
+            value: att.source,
+            reason: att.source === primary ? 'duplicates primary provenance' : 'duplicate corroborating source',
+          });
+        }
+        seenAtt.add(att.source);
+        if (att.source === 'tosefta-kifshutah') {
+          if (!att.ref || !att.ref.startsWith('Tosefta Kifshutah on ')) {
+            provenanceHygieneIssues.push({
+              file,
+              id: entry.id,
+              field: 'alsoAttestedBy.ref',
+              value: String(att.ref),
+              reason: 'missing or unexpected TK corroborating ref',
+            });
+          }
+          if (!att.url || !att.url.startsWith('https://www.sefaria.org/Tosefta_Kifshutah_on_')) {
+            provenanceHygieneIssues.push({
+              file,
+              id: entry.id,
+              field: 'alsoAttestedBy.url',
+              value: String(att.url),
+              reason: 'missing or unexpected TK corroborating url',
+            });
+          }
+        }
+        if (att.url && !att.url.startsWith('https://www.sefaria.org/')) {
+          provenanceHygieneIssues.push({
+            file,
+            id: entry.id,
+            field: 'alsoAttestedBy.url',
+            value: att.url,
+            reason: 'non-Sefaria corroborating url',
+          });
+        }
+        for (const f of ['ref', 'note'] as const) {
+          const val = att[f];
+          if (!val) continue;
+          if (HTML_TAG_RE.test(val)) {
+            metaFieldIssues.push({ file, id: entry.id, field: `alsoAttestedBy.${f}`, value: val.slice(0, 80), reason: 'contains HTML tag' });
+          } else if (ENTITY_RE.test(val)) {
+            metaFieldIssues.push({ file, id: entry.id, field: `alsoAttestedBy.${f}`, value: val.slice(0, 80), reason: 'contains HTML entity' });
+          } else if (EXTRA_WS_RE.test(val)) {
+            metaFieldIssues.push({ file, id: entry.id, field: `alsoAttestedBy.${f}`, value: val.slice(0, 80), reason: 'stray whitespace' });
+          }
+        }
+      }
+    }
   }
 
   // Scan static Berakhot sections & snippets + cached live texts for residual tags/entities

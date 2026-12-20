@@ -18,6 +18,20 @@ export type ParallelCategory =
  */
 export type Provenance = 'sefaria' | 'mesorat-hashas' | 'yefeh-einayim' | 'tosefta-kifshutah';
 
+/**
+ * Additional independent source that corroborates an already-emitted canonical parallel (D-041).
+ * Never duplicates the entry's primary `provenance` and never carries commentary prose.
+ */
+export interface CorroboratingAttestation {
+  source: Provenance;
+  /** Exact source comment ref when available (e.g. "Tosefta Kifshutah on Berakhot 1:1:2"). */
+  ref?: string;
+  /** Direct Sefaria URL to the corroborating comment when available. */
+  url?: string;
+  /** Optional dibbur hamatchil or brief scholarly note (e.g. from Yefeh Einayim). */
+  note?: string;
+}
+
 /** Display order of the companion-pane groups (D-003). */
 export const CATEGORY_ORDER: readonly ParallelCategory[] = [
   'direct-talmud',
@@ -109,6 +123,8 @@ export interface ParallelEntry {
   provenanceRef?: string | null;
   /** Direct Sefaria URL to the provenance comment (D-032). */
   provenanceUrl?: string | null;
+  /** Additional independent sources that also attest this exact parallel (D-041). Omitted when empty. */
+  alsoAttestedBy?: CorroboratingAttestation[];
   sefariaUrl: string;
   /** Berakhot Talmud targets only: id of the entry pointing back from the target (pivot flow). */
   reverseId: string | null;

@@ -24,6 +24,7 @@ import { cleanHebrewText, cleanText, isBlank, plainText } from '../src/lib/sanit
 import type { CachedV3Text, TkLinkRecord, TkShape } from './fetch-tosefta-kifshutah';
 import { contentSequence, contentWords } from './lib/hebrewScoring';
 import { detectParallelMarkers, extractProseYerushalmiRefs } from './lib/tkProseRefs';
+import { attachAttestation } from './lib/provenanceAttestations';
 import { type TalmudCorpus, parallelId, sefariaUrl, talmudCanonical } from './refs';
 import type { BuildNotes } from './strategies/strategy.interface';
 import { pairEntries } from './strategies/talmudPairs';
@@ -1122,8 +1123,69 @@ export function buildToseftaKifshutahEntries(
   let snappedAccepted = 0;
   let snappedRescued = 0;
 
+  // D-041: Index mutable baseline entries so accepted TK citations that deduplicate against Baseline
+  // attach clickable `tosefta-kifshutah` corroborating attestations instead of being silently dropped.
+  const meta = TRACTATE_META[tractate];
+  const tractateKey = meta.bavliBook.toLowerCase().replace(/[^a-z]/g, '');
+  const selfBavliBook = hasTalmud(tractate, 'bavli') ? meta.bavliBook : null;
+  const baselineTosBySec = new Map<string, ParallelEntry[]>();
+  const baselinePairByBavli = new Map<string, ParallelEntry[]>();
+  const baselinePairByJt = new Map<string, ParallelEntry[]>();
+  for (const e of opts.baselineEntries) {
+    if (e.provenance === 'tosefta-kifshutah') continue;
+    const isSelf =
+      (e.sourceRef.corpus === 'bavli' && selfBavliBook !== null && e.sourceRef.book === selfBavliBook) ||
+      (e.sourceRef.corpus === 'yerushalmi' && e.sourceRef.book === meta.yerushalmiBook);
+    if (!isSelf) continue;
+    if (e.category === 'tosefta') {
+      const k = `${e.sourceRef.corpus}|${e.sourceRef.sectionId}`;
+      const arr = baselineTosBySec.get(k) ?? [];
+      arr.push(e);
+      baselineTosBySec.set(k, arr);
+    } else if (e.category === 'direct-talmud' || e.category === 'shared-mishnah') {
+      if (selfBavliBook && e.sourceRef.corpus === 'bavli' && e.targetRef.corpus === 'yerushalmi' && e.targetRef.book === meta.yerushalmiBook) {
+        const arr = baselinePairByBavli.get(e.sourceRef.sectionId) ?? [];
+        arr.push(e);
+        baselinePairByBavli.set(e.sourceRef.sectionId, arr);
+      } else if (selfBavliBook && e.sourceRef.corpus === 'yerushalmi' && e.targetRef.corpus === 'bavli' && e.targetRef.book === selfBavliBook) {
+        const arr = baselinePairByJt.get(e.sourceRef.sectionId) ?? [];
+        arr.push(e);
+        baselinePairByJt.set(e.sourceRef.sectionId, arr);
+      }
+    }
+  }
+
   for (const c of mined.candidates) {
-    if (!c.accepted) continue;
+    if (!c.accepted) {
+      if (c.alreadyInBaseline && isAcceptedTosefta(c.metrics)) {
+        const secEntries = baselineTosBySec.get(`${c.talmud}|${c.sectionId}`) ?? [];
+        const exactMatches: ParallelEntry[] = [];
+        const nearMatches: ParallelEntry[] = [];
+        for (const e of secEntries) {
+          const es = e.sourceRef.startSegment ?? 1;
+          const ee = e.sourceRef.endSegment ?? es;
+          if (!rangesOverlap(c.startSeg, c.endSeg, es, ee)) continue;
+          const parsed = parseToseftaRef(e.targetRef.canonicalRef);
+          if (!parsed || parsed.tractate !== tractateKey || parsed.chapter !== c.toseftaChapter) continue;
+          const chHal = parseToseftaChHal(e.targetRef.canonicalRef);
+          if (chHal && chHal.hal === c.toseftaHalakha) exactMatches.push(e);
+          else if (chHal && Math.abs(chHal.hal - c.toseftaHalakha) <= 2) nearMatches.push(e);
+        }
+        const targets = exactMatches.length > 0 ? exactMatches : nearMatches;
+        for (const match of targets) {
+          if (
+            attachAttestation(match, {
+              source: 'tosefta-kifshutah',
+              ref: c.primaryTkRef,
+              url: sefariaUrl(c.primaryTkRef),
+            })
+          ) {
+            opts.notes.count('provenance.corroborated.toseftaKifshutah.tosefta');
+          }
+        }
+      }
+      continue;
+    }
     const corpus = c.talmud === 'bavli' ? opts.bavli : opts.yerushalmi;
     if (!inBounds(corpus, c.sectionId, c.startSeg, c.endSeg)) continue;
 
@@ -1171,7 +1233,36 @@ export function buildToseftaKifshutahEntries(
 
   let twoHopPairs = 0;
   for (const t of mined.twoHop) {
-    if (!t.accepted) continue;
+    if (!t.accepted) {
+      if (t.alreadyInBaseline && isHighMatch(t.metrics)) {
+        const att = {
+          source: 'tosefta-kifshutah' as const,
+          ref: t.primaryTkRef,
+          url: sefariaUrl(t.primaryTkRef),
+        };
+        for (const e of baselinePairByBavli.get(t.bavliSectionId) ?? []) {
+          if (e.targetRef.sectionId !== t.yerushalmiSectionId) continue;
+          const bs = e.sourceRef.startSegment ?? 1;
+          const be = e.sourceRef.endSegment ?? bs;
+          const js = e.targetRef.startSegment ?? 1;
+          const je = e.targetRef.endSegment ?? js;
+          if (rangesOverlap(t.bavliStart, t.bavliEnd, bs, be) && rangesOverlap(t.yerushalmiStart, t.yerushalmiEnd, js, je)) {
+            if (attachAttestation(e, att)) opts.notes.count('provenance.corroborated.toseftaKifshutah.directTalmud');
+          }
+        }
+        for (const e of baselinePairByJt.get(t.yerushalmiSectionId) ?? []) {
+          if (e.targetRef.sectionId !== t.bavliSectionId) continue;
+          const js = e.sourceRef.startSegment ?? 1;
+          const je = e.sourceRef.endSegment ?? js;
+          const bs = e.targetRef.startSegment ?? 1;
+          const be = e.targetRef.endSegment ?? bs;
+          if (rangesOverlap(t.yerushalmiStart, t.yerushalmiEnd, js, je) && rangesOverlap(t.bavliStart, t.bavliEnd, bs, be)) {
+            if (attachAttestation(e, att)) opts.notes.count('provenance.corroborated.toseftaKifshutah.directTalmud');
+          }
+        }
+      }
+      continue;
+    }
     if (!inBounds(opts.bavli, t.bavliSectionId, t.bavliStart, t.bavliEnd)) continue;
     if (!inBounds(opts.yerushalmi, t.yerushalmiSectionId, t.yerushalmiStart, t.yerushalmiEnd)) continue;
 

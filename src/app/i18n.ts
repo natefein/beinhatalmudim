@@ -64,6 +64,7 @@ export interface Messages {
   connectionsNoMatches: string;
   connectionsVisibleCount: (count: string) => string;
   connectionsCrossShasNote: (bavliCount: string, yerushalmiCount: string, omitted: string) => string;
+  connectionsMultiSourceNote: string;
   updatesTitle: string;
   updatesSubtitle: string;
   updatesLoading: string;
@@ -152,6 +153,8 @@ export interface Messages {
   talmudParallel: Record<Talmud, string>;
   /** Quiet credit for curated sources (D-026, D-027). */
   viaSource: Record<CuratedProvenance, string>;
+  /** Short source labels for multi-source provenance badges (D-041). */
+  sourceName: Record<Provenance, string>;
   /** "s.v." before a Yefeh Einayim dibbur hamatchil. */
   dibburHamatchil: string;
   sameMishnahIn: Record<Talmud, string>;
@@ -272,6 +275,8 @@ const en: Messages = {
   connectionsVisibleCount: (count) => `${count} connections`,
   connectionsCrossShasNote: (bavliCount, yerushalmiCount, omitted) =>
     `Shows all ${bavliCount} live Bavli books, all ${yerushalmiCount} live Yerushalmi books, and every cited Tosefta and Midrash work (${omitted} one-way links to tractates not yet in the catalog are excluded until those Sedarim go live).`,
+  connectionsMultiSourceNote:
+    'A single connection may be attested by multiple independent sources, so source filter totals can overlap.',
   updatesTitle: 'Updates & Roadmap',
   updatesSubtitle:
     'Everything already live in Bein haTalmudim, and our checklist toward mapping every parallel across Bavli, Yerushalmi, Mishnah, Tosefta, and the Midrashim.',
@@ -409,6 +414,12 @@ const en: Messages = {
     'yefeh-einayim': 'via Yefeh Einayim',
     'tosefta-kifshutah': 'via Tosefta Kifshutah',
   },
+  sourceName: {
+    sefaria: 'Baseline',
+    'mesorat-hashas': 'Mesoret HaShas',
+    'yefeh-einayim': 'Yefeh Einayim',
+    'tosefta-kifshutah': 'Tosefta Kifshutah',
+  },
   dibburHamatchil: 's.v.',
   sameMishnahIn: { bavli: 'Same Mishnah in the Bavli', yerushalmi: 'Same Mishnah in the Yerushalmi' },
   primaryText: 'Primary text',
@@ -528,6 +539,8 @@ const he: Messages = {
   connectionsVisibleCount: (count) => `${count} קשרים`,
   connectionsCrossShasNote: (bavliCount, yerushalmiCount, omitted) =>
     `מציג את כל ${bavliCount} מסכתות הבבלי ו־${yerushalmiCount} מסכתות הירושלמי הזמינות, יחד עם כל ספרי התוספתא והמדרש המקושרים (${omitted} הפניות חד־כיווניות למסכתות שטרם נוספו לקטלוג יופיעו עם הרחבת הסדרים).`,
+  connectionsMultiSourceNote:
+    'קשר אחד עשוי להיות מאושש על ידי כמה מקורות בלתי תלויים, ולכן סיכומי המסננים לפי מקור עשויים לחפוף.',
   updatesTitle: 'עדכונים ומפת דרכים',
   updatesSubtitle:
     'כל מה שכבר פועל בבין התלמודים, ורשימת היעדים למיפוי כל המקבילות בין הבבלי, הירושלמי, המשנה, התוספתא והמדרשים.',
@@ -663,6 +676,12 @@ const he: Messages = {
     'mesorat-hashas': 'עפ״י מסורת הש״ס',
     'yefeh-einayim': 'עפ״י יפה עיניים',
     'tosefta-kifshutah': 'עפ״י תוספתא כפשוטה',
+  },
+  sourceName: {
+    sefaria: 'בסיס',
+    'mesorat-hashas': 'מסורת הש״ס',
+    'yefeh-einayim': 'יפה עיניים',
+    'tosefta-kifshutah': 'תוספתא כפשוטה',
   },
   dibburHamatchil: 'ד״ה',
   sameMishnahIn: { bavli: 'אותה משנה בבבלי', yerushalmi: 'אותה משנה בירושלמי' },
@@ -851,14 +870,66 @@ export function parallelLabel(entry: ParallelEntry, lang: UiLang): string {
 export const curatedProvenance = (entry: ParallelEntry): CuratedProvenance | null =>
   entry.provenance && entry.provenance !== 'sefaria' ? entry.provenance : null;
 
+/** Append localized chapter:halakha suffix when a provenance ref carries one (D-032). */
+function appendProvenanceLocation(base: string, ref: string | null | undefined, lang: UiLang): string {
+  if (!ref) return base;
+  const m = ref.match(/(\d+):(\d+)(?::\d+)?$/);
+  if (!m) return base;
+  const loc = lang === 'he' ? `${hebrewNumeral(Number(m[1]))}:${hebrewNumeral(Number(m[2]))}` : `${m[1]}:${m[2]}`;
+  return `${base} ${loc}`;
+}
+
 /** Localized provenance credit, appending chapter:halakha when provenanceRef carries one (D-032). */
 export function provenanceCreditLabel(entry: ParallelEntry, lang: UiLang): string | null {
   const prov = curatedProvenance(entry);
   if (!prov) return null;
-  const base = MESSAGES[lang].viaSource[prov];
-  if (!entry.provenanceRef) return base;
-  const m = entry.provenanceRef.match(/(\d+):(\d+)(?::\d+)?$/);
-  if (!m) return base;
-  const loc = lang === 'he' ? `${hebrewNumeral(Number(m[1]))}:${hebrewNumeral(Number(m[2]))}` : `${m[1]}:${m[2]}`;
-  return `${base} ${loc}`;
+  return appendProvenanceLocation(MESSAGES[lang].viaSource[prov], entry.provenanceRef, lang);
+}
+
+export interface DisplayAttestation {
+  source: Provenance;
+  /** Short badge label (used when multiple sources attest the same parallel, D-041). */
+  shortLabel: string;
+  /** Full "via …" credit label (used when a single curated source attests the parallel). */
+  viaLabel: string | null;
+  ref?: string;
+  url?: string;
+  note?: string;
+  isPrimary: boolean;
+}
+
+/**
+ * Returns every attesting source to display for an entry (D-041):
+ *   - Plain Sefaria-only entries (no curated primary and no corroborating attestations) -> [] (unadorned).
+ *   - Single curated source -> [primary] (renders identically to D-027 / D-032).
+ *   - Multi-source corroborated entry -> [primary, ...alsoAttestedBy].
+ */
+export function entryAttestations(entry: ParallelEntry, lang: UiLang): DisplayAttestation[] {
+  const primary: Provenance = entry.provenance ?? 'sefaria';
+  const extras = entry.alsoAttestedBy ?? [];
+  if (primary === 'sefaria' && extras.length === 0) return [];
+
+  const msgs = MESSAGES[lang];
+  const out: DisplayAttestation[] = [
+    {
+      source: primary,
+      shortLabel: appendProvenanceLocation(msgs.sourceName[primary], entry.provenanceRef, lang),
+      viaLabel: primary === 'sefaria' ? null : appendProvenanceLocation(msgs.viaSource[primary], entry.provenanceRef, lang),
+      ...(entry.provenanceRef ? { ref: entry.provenanceRef } : {}),
+      ...(entry.provenanceUrl ? { url: entry.provenanceUrl } : {}),
+      isPrimary: true,
+    },
+  ];
+  for (const att of extras) {
+    out.push({
+      source: att.source,
+      shortLabel: appendProvenanceLocation(msgs.sourceName[att.source], att.ref, lang),
+      viaLabel: att.source === 'sefaria' ? null : appendProvenanceLocation(msgs.viaSource[att.source], att.ref, lang),
+      ...(att.ref ? { ref: att.ref } : {}),
+      ...(att.url ? { url: att.url } : {}),
+      ...(att.note ? { note: att.note } : {}),
+      isPrimary: false,
+    });
+  }
+  return out;
 }

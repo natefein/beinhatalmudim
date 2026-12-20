@@ -490,6 +490,7 @@ export function ConnectionsPage({
                 ))}
               </div>
             </div>
+            <p className="text-xs text-muted">{t.connectionsMultiSourceNote}</p>
 
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex flex-wrap items-center gap-2">
