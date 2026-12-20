@@ -186,6 +186,37 @@
     "snippetId": null
   },
   {
+    "id": "p-sotah-23b.4--jerusalem-talmud-kiddushin-1.7.19",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "23b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Sotah 23b:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "1:7",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 1:7:19"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.7.19",
+    "reverseId": "p-jerusalem-talmud-kiddushin-1.7.19--sotah-23b.4",
+    "snippetId": null
+  },
+  {
     "id": "p-sotah-23b.6_7--bava-kamma-109b.4_5",
     "sourceRef": {
       "corpus": "bavli",
@@ -262,13 +293,12 @@
       "canonicalRef": "Sotah 23b:6-7"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Kiddushin",
-      "sectionId": "Kiddushin 30b",
+      "sectionId": "30b",
       "startSegment": 16,
       "endSegment": 17,
-      "canonicalRef": "Kiddushin 30b:16-17",
-      "heRef": "קידושין ל׳ ב:ט״ז-י״ז"
+      "canonicalRef": "Kiddushin 30b:16-17"
     },
     "category": "direct-talmud",
     "sources": [
@@ -280,8 +310,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kiddushin.30b.16-17",
-    "reverseId": null,
-    "snippetId": "Kiddushin 30b:16-17",
+    "reverseId": "p-kiddushin-30b.16_17--sotah-23b.6_7",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

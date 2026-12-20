@@ -62,6 +62,38 @@
     "snippetId": null
   },
   {
+    "id": "p-nedarim-61b.2_3--kiddushin-64b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "61b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Nedarim 61b:2-3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "64b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Kiddushin 64b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.64b.3",
+    "reverseId": "p-kiddushin-64b.3--nedarim-61b.2_3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-nedarim-61b.4--jerusalem-talmud-nedarim-8.3.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -106,13 +138,12 @@
       "canonicalRef": "Nedarim 61b:4-5"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Kiddushin",
-      "sectionId": "Kiddushin 64b",
+      "sectionId": "64b",
       "startSegment": 12,
       "endSegment": 15,
-      "canonicalRef": "Kiddushin 64b:12-15",
-      "heRef": "קידושין ס״ד ב:י״ב"
+      "canonicalRef": "Kiddushin 64b:12-15"
     },
     "category": "direct-talmud",
     "sources": [
@@ -125,8 +156,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kiddushin.64b.12-15",
-    "reverseId": null,
-    "snippetId": "Kiddushin 64b:12-15",
+    "reverseId": "p-kiddushin-64b.12_15--nedarim-61b.4_5",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

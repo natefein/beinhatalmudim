@@ -104,13 +104,12 @@
       "canonicalRef": "Ketubot 74b:3"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Gittin",
-      "sectionId": "Gittin 46a",
+      "sectionId": "46a",
       "startSegment": 11,
       "endSegment": 12,
-      "canonicalRef": "Gittin 46a:11-12",
-      "heRef": "גיטין מ״ו א:י״א-י״ב"
+      "canonicalRef": "Gittin 46a:11-12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -122,8 +121,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Gittin.46a.11-12",
-    "reverseId": null,
-    "snippetId": "Gittin 46a:11-12",
+    "reverseId": "p-gittin-46a.11_12--ketubot-74b.3",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -159,6 +158,39 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-ketubot-74b.3_6--gittin-46a.10_12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "74b",
+      "startSegment": 3,
+      "endSegment": 6,
+      "canonicalRef": "Ketubot 74b:3-6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "46a",
+      "startSegment": 10,
+      "endSegment": 12,
+      "canonicalRef": "Gittin 46a:10-12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas",
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Gittin.46a.10-12",
+    "reverseId": "p-gittin-46a.10_12--ketubot-74b.3_6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-ketubot-74b.4_6--gittin-45b.13_14",
     "sourceRef": {
       "corpus": "bavli",
@@ -169,13 +201,12 @@
       "canonicalRef": "Ketubot 74b:4-6"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Gittin",
-      "sectionId": "Gittin 45b",
+      "sectionId": "45b",
       "startSegment": 13,
       "endSegment": 14,
-      "canonicalRef": "Gittin 45b:13-14",
-      "heRef": "גיטין מ״ה ב:י״ג-י״ד"
+      "canonicalRef": "Gittin 45b:13-14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -187,8 +218,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Gittin.45b.13-14",
-    "reverseId": null,
-    "snippetId": "Gittin 45b:13-14",
+    "reverseId": "p-gittin-45b.13_14--ketubot-74b.4_6",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

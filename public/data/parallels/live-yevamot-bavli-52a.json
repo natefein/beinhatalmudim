@@ -76,13 +76,12 @@
       "canonicalRef": "Yevamot 52a:9-10"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Kiddushin",
-      "sectionId": "Kiddushin 12b",
+      "sectionId": "12b",
       "startSegment": 9,
       "endSegment": 10,
-      "canonicalRef": "Kiddushin 12b:9-10",
-      "heRef": "קידושין י״ב ב:ט׳-י׳"
+      "canonicalRef": "Kiddushin 12b:9-10"
     },
     "category": "direct-talmud",
     "sources": [
@@ -94,9 +93,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kiddushin.12b.9-10",
-    "reverseId": null,
-    "snippetId": "Kiddushin 12b:9-10",
+    "reverseId": "p-kiddushin-12b.9_10--yevamot-52a.9_10",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-52a.11--jerusalem-talmud-kiddushin-1.1.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "52a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Yevamot 52a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "1:1",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 1:1:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.1.17",
+    "reverseId": "p-jerusalem-talmud-kiddushin-1.1.17--yevamot-52a.11",
+    "snippetId": null
   },
   {
     "id": "p-yevamot-52a.11--tosefta-yevamot-2.2",
@@ -129,6 +159,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yevamot.2.2",
     "reverseId": null,
     "snippetId": "Tosefta Yevamot 2:2"
+  },
+  {
+    "id": "p-yevamot-52a.12--jerusalem-talmud-kiddushin-1.1.30_31",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "52a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Yevamot 52a:12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "1:1",
+      "startSegment": 30,
+      "endSegment": 31,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 1:1:30-31"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.1.30-31",
+    "reverseId": "p-jerusalem-talmud-kiddushin-1.1.30_31--yevamot-52a.12",
+    "snippetId": null
   },
   {
     "id": "p-yevamot-52a.12--yevamot-85a.7_8",

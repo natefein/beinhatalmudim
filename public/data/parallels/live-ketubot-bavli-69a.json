@@ -1,5 +1,67 @@
 [
   {
+    "id": "p-ketubot-69a.1_17--jerusalem-talmud-gittin-5.10.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "69a",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Ketubot 69a:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "5:10",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Gittin 5:10:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.5.10.1",
+    "reverseId": "p-jerusalem-talmud-gittin-5.10.1--ketubot-69a.1_17",
+    "snippetId": null
+  },
+  {
+    "id": "p-ketubot-69a.1_17--jerusalem-talmud-gittin-5.3.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "69a",
+      "startSegment": 1,
+      "endSegment": 17,
+      "canonicalRef": "Ketubot 69a:1-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "5:3",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Gittin 5:3:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.5.3.8",
+    "reverseId": "p-jerusalem-talmud-gittin-5.3.8--ketubot-69a.1_17",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-69a.1_17--jerusalem-talmud-ketubot-6.6.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -41,13 +103,12 @@
       "canonicalRef": "Ketubot 69a:6-7"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Gittin",
-      "sectionId": "Gittin 51a",
+      "sectionId": "51a",
       "startSegment": 2,
       "endSegment": 3,
-      "canonicalRef": "Gittin 51a:2-3",
-      "heRef": "גיטין נ״א א:ב׳-ג׳"
+      "canonicalRef": "Gittin 51a:2-3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -59,8 +120,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Gittin.51a.2-3",
-    "reverseId": null,
-    "snippetId": "Gittin 51a:2-3",
+    "reverseId": "p-gittin-51a.2_3--ketubot-69a.6_7",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {

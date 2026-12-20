@@ -1,4 +1,4 @@
-// Offline data-integrity & provenance tests for D-032 / D-035 / D-036 / D-038: Tosefta Kifshutah across all 28 catalog tractates.
+// Offline data-integrity & provenance tests for D-032 / D-035 / D-036 / D-038: Tosefta Kifshutah across all 30 catalog tractates.
 // Verifies:
 //   - Net-new Tosefta Kifshutah parallels exist across curated Berakhot (parallels/{bavli,yerushalmi}-*.json),
 //     all 10 Yerushalmi-only Seder Zeraim tractates (with 1-chapter Orlah audited at 0 net-new beyond baseline),
@@ -51,9 +51,11 @@ const ACTIVE_TK_TRACTATES = [
   { id: 'nedarim', book: 'Nedarim', curated: false, hasBavli: true, minTosefta: 42, minDirect: 22 },
   { id: 'nazir', book: 'Nazir', curated: false, hasBavli: true, minTosefta: 65, minDirect: 24 },
   { id: 'sotah', book: 'Sotah', curated: false, hasBavli: true, minTosefta: 40, minDirect: 28 },
+  { id: 'gittin', book: 'Gittin', curated: false, hasBavli: true, minTosefta: 85, minDirect: 30 },
+  { id: 'kiddushin', book: 'Kiddushin', curated: false, hasBavli: true, minTosefta: 35, minDirect: 6 },
 ] as const;
 
-describe('Tosefta Kifshutah parallels — all 28 catalog tractates (D-032, D-035, D-036, D-038)', () => {
+describe('Tosefta Kifshutah parallels — all 30 catalog tractates (D-032, D-035, D-036, D-038)', () => {
   const files = builtFiles();
   const tkByTractate = new Map<string, ParallelEntry[]>(ACTIVE_TK_TRACTATES.map((t) => [t.id, []]));
   const otherTk: ParallelEntry[] = [];
@@ -182,6 +184,10 @@ describe('Tosefta Kifshutah parallels — all 28 catalog tractates (D-032, D-035
     const ned10a = JSON.parse(files.get(liveParallelsFile('nedarim', 'bavli', '10a'))!) as ParallelEntry[];
     const naz12b = JSON.parse(files.get(liveParallelsFile('nazir', 'bavli', '12b'))!) as ParallelEntry[];
     const sot13b = JSON.parse(files.get(liveParallelsFile('sotah', 'bavli', '13b'))!) as ParallelEntry[];
+    const git75b = JSON.parse(files.get(liveParallelsFile('gittin', 'bavli', '75b'))!) as ParallelEntry[];
+    const gitJt27 = JSON.parse(files.get(liveParallelsFile('gittin', 'yerushalmi', '2:7'))!) as ParallelEntry[];
+    const kid63a = JSON.parse(files.get(liveParallelsFile('kiddushin', 'bavli', '63a'))!) as ParallelEntry[];
+    const kidJt35 = JSON.parse(files.get(liveParallelsFile('kiddushin', 'yerushalmi', '3:5'))!) as ParallelEntry[];
 
     expect(
       p80a.some(
@@ -425,6 +431,38 @@ describe('Tosefta Kifshutah parallels — all 28 catalog tractates (D-032, D-035
           e.targetRef.canonicalRef === 'Tosefta Sotah (Lieberman) 11:5',
       ),
     ).toBe(true);
+    expect(
+      git75b.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Gittin 75b:20' &&
+          e.targetRef.canonicalRef === 'Tosefta Gittin (Lieberman) 5:6',
+      ),
+    ).toBe(true);
+    expect(
+      gitJt27.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Jerusalem Talmud Gittin 2:7:1' &&
+          e.targetRef.canonicalRef === 'Tosefta Gittin (Lieberman) 2:6',
+      ),
+    ).toBe(true);
+    expect(
+      kid63a.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Kiddushin 63a:7' &&
+          e.targetRef.canonicalRef === 'Tosefta Kiddushin (Lieberman) 3:2',
+      ),
+    ).toBe(true);
+    expect(
+      kidJt35.some(
+        (e) =>
+          e.provenance === 'tosefta-kifshutah' &&
+          e.sourceRef.canonicalRef === 'Jerusalem Talmud Kiddushin 3:5:1' &&
+          e.targetRef.canonicalRef === 'Tosefta Kiddushin (Lieberman) 4:9',
+      ),
+    ).toBe(true);
   });
 
   it('formats localized EN and pure-Hebrew HE provenance credits with chapter:halakha', () => {
@@ -574,5 +612,19 @@ describe('Tosefta Kifshutah parallels — all 28 catalog tractates (D-032, D-035
     const sotHe = provenanceCreditLabel(sotSample, 'he')!;
     expect(sotHe).toBe('עפ״י תוספתא כפשוטה י״א:ה׳');
     expect(sotHe).not.toMatch(/[A-Za-z]/);
+
+    const gitSample = tkByTractate.get('gittin')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Gittin 5:6:1')!;
+    expect(gitSample).toBeDefined();
+    expect(provenanceCreditLabel(gitSample, 'en')).toBe('via Tosefta Kifshutah 5:6');
+    const gitHe = provenanceCreditLabel(gitSample, 'he')!;
+    expect(gitHe).toBe('עפ״י תוספתא כפשוטה ה׳:ו׳');
+    expect(gitHe).not.toMatch(/[A-Za-z]/);
+
+    const kidSample = tkByTractate.get('kiddushin')!.find((e) => e.provenanceRef === 'Tosefta Kifshutah on Kiddushin 4:9:2')!;
+    expect(kidSample).toBeDefined();
+    expect(provenanceCreditLabel(kidSample, 'en')).toBe('via Tosefta Kifshutah 4:9');
+    const kidHe = provenanceCreditLabel(kidSample, 'he')!;
+    expect(kidHe).toBe('עפ״י תוספתא כפשוטה ד׳:ט׳');
+    expect(kidHe).not.toMatch(/[A-Za-z]/);
   });
 });

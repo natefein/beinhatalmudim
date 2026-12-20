@@ -75,7 +75,11 @@ export function extractProseYerushalmiRefs(
                     ? [selfHe, 'בכורים']
                     : tractate === 'nazir'
                       ? [selfHe, 'נזירות']
-                      : [selfHe];
+                      : tractate === 'gittin'
+                        ? [selfHe, 'גטין']
+                        : tractate === 'kiddushin'
+                          ? [selfHe, 'קדושין']
+                          : [selfHe];
   const selfSet = new Set(selfAliases);
   const otherNames = OTHER_TRACTATE_NAMES.filter((n) => !selfSet.has(n));
 

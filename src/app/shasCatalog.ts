@@ -71,8 +71,8 @@ export const SHAS_CATALOG: readonly SederCatalog[] = [
       { key: 'nedarim', catalogId: 'nedarim', en: 'Nedarim', he: 'נדרים', talmuds: 'both' },
       { key: 'nazir', catalogId: 'nazir', en: 'Nazir', he: 'נזיר', talmuds: 'both' },
       { key: 'sotah', catalogId: 'sotah', en: 'Sotah', he: 'סוטה', talmuds: 'both' },
-      { key: 'gittin', en: 'Gittin', he: 'גיטין', talmuds: 'both' },
-      { key: 'kiddushin', en: 'Kiddushin', he: 'קידושין', talmuds: 'both' },
+      { key: 'gittin', catalogId: 'gittin', en: 'Gittin', he: 'גיטין', talmuds: 'both' },
+      { key: 'kiddushin', catalogId: 'kiddushin', en: 'Kiddushin', he: 'קידושין', talmuds: 'both' },
     ],
   },
   {

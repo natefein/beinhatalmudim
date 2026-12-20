@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-ketubot-46b.1_14--jerusalem-talmud-kiddushin-1.2.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "46b",
+      "startSegment": 1,
+      "endSegment": 14,
+      "canonicalRef": "Ketubot 46b:1-14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "1:2",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 1:2:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.2.13",
+    "reverseId": "p-jerusalem-talmud-kiddushin-1.2.13--ketubot-46b.1_14",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-46b.2--tosefta-sotah-2.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -74,13 +105,12 @@
       "canonicalRef": "Ketubot 46b:2-3"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Kiddushin",
-      "sectionId": "Kiddushin 10a",
+      "sectionId": "10a",
       "startSegment": 8,
       "endSegment": 8,
-      "canonicalRef": "Kiddushin 10a:8",
-      "heRef": "קידושין י׳ א:ח׳"
+      "canonicalRef": "Kiddushin 10a:8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -92,8 +122,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kiddushin.10a.8",
-    "reverseId": null,
-    "snippetId": "Kiddushin 10a:8",
+    "reverseId": "p-kiddushin-10a.8--ketubot-46b.2_3",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
@@ -139,13 +169,12 @@
       "canonicalRef": "Ketubot 46b:2-6"
     },
     "targetRef": {
-      "corpus": "bavli-other",
+      "corpus": "bavli",
       "book": "Kiddushin",
-      "sectionId": "Kiddushin 3b",
+      "sectionId": "3b",
       "startSegment": 4,
       "endSegment": 7,
-      "canonicalRef": "Kiddushin 3b:4-7",
-      "heRef": "קידושין ג׳ ב:ד׳"
+      "canonicalRef": "Kiddushin 3b:4-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -158,8 +187,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kiddushin.3b.4-7",
-    "reverseId": null,
-    "snippetId": "Kiddushin 3b:4-7",
+    "reverseId": "p-kiddushin-3b.4_7--ketubot-46b.2_6",
+    "snippetId": null,
     "provenance": "mesorat-hashas"
   },
   {
