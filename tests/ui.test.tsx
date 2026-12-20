@@ -220,10 +220,10 @@ describe('HomeScreen', () => {
 
     expect(path()).toBe('/');
     expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
-    expect(screen.getByText(/Read Talmud Bavli and Talmud Yerushalmi side by side/)).toBeTruthy();
-    // No Reader TopBar on `/` (no filter pills or Bilingual toggle)
+    expect(screen.getByText('Read the Bavli and the Yerushalmi together.')).toBeTruthy();
+    // No Reader TopBar on `/` (no filter pills); the only display toggles belong to the static reader preview (D-044)
     expect(document.querySelector('header')).toBeNull();
-    expect(screen.queryByRole('button', { name: 'Bilingual' })).toBeNull();
+    expect(screen.getAllByRole('button', { name: 'Bilingual' }).every((b) => b.closest('[data-home-preview]'))).toBe(true);
     expect(screen.queryByRole('button', { name: 'Tosefta' })).toBeNull();
     // Zero network / repository requests on `/` initial render; footer renders local Sefaria badge only
     expect(loader).not.toHaveBeenCalled();
@@ -328,7 +328,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(loader).not.toHaveBeenCalled();
 
     // Click the Updates link on the Home Screen
-    const updatesLink = screen.getByRole('link', { name: /See what we’ve built/ });
+    const updatesLink = screen.getByRole('link', { name: /What’s new/ });
     expect(updatesLink.getAttribute('href')).toBe('/updates');
     fireEvent.click(updatesLink);
 
@@ -2323,5 +2323,112 @@ describe('HomeScreen tractate dropdown lists only tractates in the selected Talm
     fireEvent.click(screen.getByRole('button', { name: 'Bavli' }));
     expect(sel.value).toBe('niddah');
     expect((screen.getByLabelText('Daf') as HTMLSelectElement).value).toBe('2a');
+  });
+});
+
+// ---------------------------------------------------------------- D-044: Home Screen reader preview (Kiddushin 29a)
+describe('Home Screen reader preview (D-044)', () => {
+  const preview = () => document.querySelector('[data-home-preview]') as HTMLElement;
+  const companionHeading = () => within(preview()).getByText(/^(Talmud · Yerushalmi Kiddushin 1:7|Tosefta · Tosefta Kiddushin \(Lieberman\) 1:11)$/);
+
+  it('shows Kiddushin 29a with its Yerushalmi parallel by default, with zero network requests on `/`', () => {
+    const loader = vi.fn(async () => {
+      throw new Error('no requests on /');
+    });
+    window.history.replaceState(null, '', '/');
+    render(
+      <DataProvider repo={new StaticJsonRepository(loader)}>
+        <App />
+      </DataProvider>,
+    );
+    expect(loader).not.toHaveBeenCalled();
+    expect(preview().getAttribute('aria-label')).toBe('A preview of the reader: Kiddushin 29a beside its parallels');
+    expect(within(preview()).getByText('Bavli · Kiddushin 29a')).toBeTruthy();
+    expect(companionHeading().textContent).toBe('Talmud · Yerushalmi Kiddushin 1:7');
+    expect(within(preview()).getByRole('button', { name: 'Yerushalmi 1:7' }).getAttribute('aria-pressed')).toBe('true');
+    // Hebrew in SBL Hebrew blocks with explicit RTL; English translations on by default in the English UI
+    const he = preview().querySelectorAll('p[lang="he"]');
+    expect(he.length).toBe(2);
+    he.forEach((p) => {
+      expect(p.getAttribute('dir')).toBe('rtl');
+      expect(p.className).toContain('he-text');
+    });
+    expect(within(preview()).getByText(/Rabbi Akiva says/)).toBeTruthy();
+    // Diff marks: trade/wife order + "in water" + "some say" (vs Yerushalmi) on the Bavli, three on the Yerushalmi
+    expect([...preview().querySelectorAll('.diff-word')].map((n) => n.textContent)).toEqual([
+      'וּלְהַשִּׂיאוֹ אִשָּׁה, וּלְלַמְּדוֹ אוּמָּנוּת',
+      'וְיֵשׁ אוֹמְרִים',
+      'בַּמַּיִם',
+      'וּלְלַמְּדוֹ אוֹמָנוּת לְהַשִּׂיאוֹ אִשָּׁה',
+      'רִבִּי עֲקִיבָה אוֹמֵר',
+      'עַל פְּנֵי הַמַּיִם',
+    ]);
+    // Rail counts are the amud's precomputed parallels
+    const rail = within(preview()).getByRole('complementary', { name: 'On this amud' });
+    expect(within(rail).getByRole('button', { name: 'Talmud 3' }).getAttribute('aria-pressed')).toBe('true');
+    expect(within(rail).getByRole('button', { name: 'Tosefta 2' }).getAttribute('aria-pressed')).toBe('false');
+    expect(rail.textContent).toContain('Shared Mishnah1');
+    expect(rail.textContent).toContain('Midrash2');
+  });
+
+  it('switches the whole card to the Tosefta from the pill, the rail row, or the Bavli margin icon, and back', () => {
+    renderAt('/');
+    const check = (which: 'y' | 't') => {
+      expect(companionHeading().textContent).toBe(which === 'y' ? 'Talmud · Yerushalmi Kiddushin 1:7' : 'Tosefta · Tosefta Kiddushin (Lieberman) 1:11');
+      expect(within(preview()).getByRole('button', { name: 'Tosefta 1:11' }).getAttribute('aria-pressed')).toBe(which === 't' ? 'true' : 'false');
+      expect(within(preview()).getByRole('button', { name: 'Tosefta 2' }).getAttribute('aria-pressed')).toBe(which === 't' ? 'true' : 'false');
+      expect(within(preview()).getByRole('button', { name: 'Show the Tosefta parallel' }).getAttribute('aria-pressed')).toBe(which === 't' ? 'true' : 'false');
+    };
+    check('y');
+    fireEvent.click(within(preview()).getByRole('button', { name: 'Tosefta 1:11' }));
+    check('t');
+    // Against the Tosefta, "some say" is shared, so only the order and the place of swimming stay marked on the Bavli
+    expect([...preview().querySelectorAll('.diff-word')].map((n) => n.textContent)).toEqual([
+      'וּלְהַשִּׂיאוֹ אִשָּׁה, וּלְלַמְּדוֹ אוּמָּנוּת',
+      'בַּמַּיִם',
+      'וללמדו אומנות, ולהשיאו אשה',
+      'בנהר',
+    ]);
+    fireEvent.click(within(preview()).getByRole('button', { name: 'Talmud 3' }));
+    check('y');
+    fireEvent.click(within(preview()).getByRole('button', { name: 'Show the Tosefta parallel' }));
+    check('t');
+    fireEvent.click(within(preview()).getByRole('button', { name: 'Yerushalmi 1:7' }));
+    check('y');
+  });
+
+  it('toggles Diff and Bilingual, and opens the amud with the chosen parallel in the reader', async () => {
+    renderAt('/');
+    const diff = within(preview()).getByRole('button', { name: 'Diff' });
+    fireEvent.click(diff);
+    expect(diff.getAttribute('aria-pressed')).toBe('false');
+    expect(preview().querySelectorAll('.diff-word')).toHaveLength(0);
+    fireEvent.click(within(preview()).getByRole('button', { name: 'עברית' }));
+    expect(within(preview()).queryByText(/Rabbi Akiva says/)).toBeNull();
+
+    fireEvent.click(within(preview()).getByRole('button', { name: 'Tosefta 1:11' }));
+    const open = within(preview()).getByRole('link', { name: /Open Kiddushin 29a with this parallel/ });
+    expect(open.getAttribute('href')).toBe('/bavli/kiddushin/29a?span=10&parallel=p-kiddushin-29a.10--tosefta-kiddushin-1.8&cat=tosefta');
+    fireEvent.click(open);
+    await waitFor(() => expect(path()).toBe('/bavli/kiddushin/29a?span=10&parallel=p-kiddushin-29a.10--tosefta-kiddushin-1.8&cat=tosefta'));
+  });
+
+  it('opens a famous passage from its card', async () => {
+    renderAt('/');
+    const card = screen.getByRole('link', { name: /Berakhot 2a/ });
+    expect(card.getAttribute('href')).toBe('/bavli/berakhot/2a');
+    fireEvent.click(card);
+    await screen.findByRole('heading', { name: 'Berakhot 2a' });
+    expect(path()).toBe('/bavli/berakhot/2a');
+  });
+
+  it('renders the preview in pure Hebrew (no English translations) in the Hebrew interface', async () => {
+    renderAt('/');
+    fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
+    await screen.findByRole('heading', { level: 1, name: 'בין התלמודים' });
+    expect(preview().textContent).not.toMatch(/[A-Za-z]/);
+    expect(within(preview()).getByText('תלמוד · ירושלמי קידושין א׳:ז׳')).toBeTruthy();
+    fireEvent.click(within(preview()).getByRole('button', { name: 'תוספתא א׳:י״א' }));
+    expect(within(preview()).getByText('תוספתא · תוספתא קידושין (ליברמן) א׳:י״א')).toBeTruthy();
   });
 });

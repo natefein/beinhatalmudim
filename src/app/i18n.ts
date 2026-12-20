@@ -20,13 +20,21 @@ type Unit = 'amud' | 'halakha';
 export interface Messages {
   // home screen (D-031) & updates roadmap (D-033)
   goHome: string;
-  homeDescription: string;
   homeOpenForm: string;
   chooseTalmud: string;
   homeSectionLabel: Record<Talmud, string>;
   homeOpen: string;
-  homeUpdatesCta: string;
   homeConnectionsCta: string;
+  homeHeadline: string;
+  homeLead: string;
+  homeNavUpdates: string;
+  homeNavLabel: string;
+  homePreviewAria: string;
+  homePreviewParallelGroup: string;
+  homePreviewShowParallel: (name: string) => string;
+  homePreviewOnAmud: string;
+  homePreviewOpenIn: (ref: string) => string;
+  homeStartTitle: string;
   updatesLink: string;
   connectionsLink: string;
   aboutUpdatesLink: string;
@@ -225,13 +233,22 @@ export interface Messages {
 
 const en: Messages = {
   goHome: 'Go to Bein haTalmudim home',
-  homeDescription: 'Read Talmud Bavli and Talmud Yerushalmi side by side with parallels across Mishnah, Talmud, Tosefta, and Midrash.',
   homeOpenForm: 'Choose a passage to read',
   chooseTalmud: 'Choose Talmud',
   homeSectionLabel: { bavli: 'Daf', yerushalmi: 'Chapter & Halakhah' },
   homeOpen: 'Open',
-  homeUpdatesCta: 'See what we’ve built & what’s coming next',
   homeConnectionsCta: 'Connections Map',
+  homeHeadline: 'Read the Bavli and the Yerushalmi together.',
+  homeLead:
+    'All 48 tractates, each line opened beside its parallels in the Mishnah, the other Talmud, the Tosefta and the Midrash, with the differences marked.',
+  homeNavUpdates: 'What’s new',
+  homeNavLabel: 'Site',
+  homePreviewAria: 'A preview of the reader: Kiddushin 29a beside its parallels',
+  homePreviewParallelGroup: 'Parallel shown',
+  homePreviewShowParallel: (name) => `Show the ${name} parallel`,
+  homePreviewOnAmud: 'On this amud',
+  homePreviewOpenIn: (ref) => `Open ${ref} with this parallel`,
+  homeStartTitle: 'Start with a famous passage',
   updatesLink: 'Updates',
   connectionsLink: 'Connections',
   aboutUpdatesLink: 'View full progress checklist & roadmap',
@@ -504,13 +521,21 @@ const heUnit = (u: Unit) => (u === 'amud' ? 'בעמוד זה' : 'בהלכה זו
 
 const he: Messages = {
   goHome: 'חזרה לעמוד הבית של בין התלמודים',
-  homeDescription: 'קריאת תלמוד בבלי ותלמוד ירושלמי זה לצד זה, עם מקבילות במשנה, בתלמוד, בתוספתא ובמדרש.',
   homeOpenForm: 'בחירת קטע לקריאה',
   chooseTalmud: 'בחירת תלמוד',
   homeSectionLabel: { bavli: 'דף', yerushalmi: 'פרק והלכה' },
   homeOpen: 'פתח',
-  homeUpdatesCta: 'ראו מה כבר בנינו ומה בתכנון',
   homeConnectionsCta: 'מפת הקשרים',
+  homeHeadline: 'הבבלי והירושלמי, זה לצד זה',
+  homeLead: 'כל 48 המסכתות, וכל שורה נפתחת לצד מקבילותיה במשנה, בתלמוד השני, בתוספתא ובמדרש, עם סימון ההבדלים.',
+  homeNavUpdates: 'מה חדש',
+  homeNavLabel: 'ניווט באתר',
+  homePreviewAria: 'תצוגה מקדימה של הקורא: קידושין כ״ט ע״א לצד מקבילותיו',
+  homePreviewParallelGroup: 'המקבילה המוצגת',
+  homePreviewShowParallel: (name) => `הצגת המקבילה מן ה${name}`,
+  homePreviewOnAmud: 'בעמוד זה',
+  homePreviewOpenIn: (ref) => `פתיחת ${ref} עם מקבילה זו`,
+  homeStartTitle: 'התחילו בסוגיה מפורסמת',
   updatesLink: 'עדכונים',
   connectionsLink: 'מפת הקשרים',
   aboutUpdatesLink: 'לרשימת ההתקדמות ומפת הדרכים המלאה',

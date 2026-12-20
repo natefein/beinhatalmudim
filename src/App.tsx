@@ -91,6 +91,7 @@ export function App() {
       ) : (
         <HomeScreen
           onOpenSection={openSection}
+          onOpenReaderPath={navigateReaderPath}
           onOpenAbout={openAbout}
           onOpenUpdates={() => navigateUpdates()}
           onOpenConnections={() => navigateConnections()}

@@ -38,6 +38,8 @@ const SAMPLES: Record<string, unknown[][]> = {
   talmudUnavailable: [['X', 'X']],
   notInTractate: [['X']],
   goToSection: [['X']],
+  homePreviewShowParallel: [['X']],
+  homePreviewOpenIn: [['X']],
   updatesStatOfShas: [
     [38, 48],
     [48, 48],
