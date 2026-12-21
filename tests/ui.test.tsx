@@ -2678,3 +2678,101 @@ describe('Whole-section parallels in the margin rail, and a source on every para
     }
   });
 });
+
+// ---------------------------------------------------------------- D-048: Yefeh Einayim on Shabbat 2a–11b in the reader and on /updates
+describe('Yefeh Einayim on Shabbat (D-048)', () => {
+  const header = () => document.querySelector<HTMLElement>('[data-companion-header]');
+  const renderShabbat = (url: string) => {
+    const page = (ref: string, n: number) =>
+      new Response(
+        JSON.stringify({
+          ref,
+          versions: [
+            { language: 'he', versionTitle: 'William Davidson Edition - Vocalized Aramaic', license: 'CC-BY-NC', text: Array.from({ length: n }, (_, i) => `שורה ${i + 1}`) },
+            { language: 'en', actualLanguage: 'en', versionTitle: 'William Davidson Edition - English', license: 'CC-BY-NC', text: Array.from({ length: n }, (_, i) => `Line ${i + 1}`) },
+          ],
+        }),
+        { status: 200, headers: { 'content-type': 'application/json' } },
+      );
+    const fetchFn = vi.fn(async (u: string) => {
+      if (u.includes('Shabbat%202a')) return page('Shabbat 2a', 7);
+      if (u.includes('Jerusalem%20Talmud%20Shabbat%201%3A1')) return page('Jerusalem Talmud Shabbat 1:1', 27);
+      return new Response('Not found', { status: 404 });
+    });
+    const repo = new HybridTextRepository(
+      new StaticJsonRepository(inMemoryLoader()),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+    );
+    window.history.replaceState(null, '', url);
+    return render(
+      <DataProvider repo={repo}>
+        <App />
+      </DataProvider>,
+    );
+  };
+
+  it('credits a new Shabbat parallel to Yefeh Einayim with its dibbur hamatchil, in English and Hebrew', async () => {
+    const url = '/bavli/shabbat/2a?span=3&parallel=p-shabbat-2a.3--jerusalem-talmud-shabbat-1.1.17&cat=direct-talmud';
+    renderShabbat(url);
+    await waitFor(() => expect(header()?.querySelector('[data-provenance="yefeh-einayim"]')).toBeTruthy());
+    expect(header()!.querySelector('[data-provenance="yefeh-einayim"]')!.textContent).toBe('· via Yefeh Einayim');
+    expect(header()!.textContent).toContain('Yerushalmi Shabbat 1:1:17');
+    const note = await waitFor(() => document.querySelector<HTMLElement>('[data-curated-note]')!);
+    expect(note.textContent).toContain('העני חייב ובעה"ב פטור');
+    // The margin badge for 2a:3 exists in the right rail
+    expect(document.querySelector('button[data-span="Shabbat 2a:3"][data-category="direct-talmud"]')).toBeTruthy();
+    cleanup();
+
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderShabbat(url);
+    await waitFor(() => expect(header()?.querySelector('[data-provenance="yefeh-einayim"]')).toBeTruthy());
+    expect(header()!.querySelector('[data-provenance="yefeh-einayim"]')!.textContent).toBe('· עפ״י יפה עיניים');
+  });
+
+  it('shows Yefeh Einayim beside Sefaria on a corroborated Shabbat parallel, in English and Hebrew', async () => {
+    const url = '/bavli/shabbat/2a?span=1-7&parallel=p-shabbat-2a.1_7--jerusalem-talmud-shabbat-1.1.2&cat=direct-talmud';
+    renderShabbat(url);
+    const multi = await waitFor(() => {
+      const m = header()?.querySelector<HTMLElement>('[data-multi-provenance]');
+      expect(m).toBeTruthy();
+      return m!;
+    });
+    expect(multi.querySelector('[data-provenance="sefaria"]')!.textContent).toBe('Sefaria link index (related passage)');
+    expect(multi.querySelector('[data-provenance="yefeh-einayim"][data-corroborating="true"]')!.textContent).toBe('Yefeh Einayim');
+    cleanup();
+
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderShabbat(url);
+    const multiHe = await waitFor(() => {
+      const m = header()?.querySelector<HTMLElement>('[data-multi-provenance]');
+      expect(m).toBeTruthy();
+      return m!;
+    });
+    expect(multiHe.textContent).not.toMatch(/[A-Za-z]/);
+    expect(multiHe.querySelector('[data-provenance="yefeh-einayim"]')!.textContent).toBe('יפה עיניים');
+  });
+
+  it('keeps 1/48 complete on /updates and marks Shabbat in progress in the Seder Moed table', async () => {
+    renderAt('/updates');
+    const main = screen.getByRole('main');
+    await waitFor(() => expect(main.textContent).toContain('1 / 48'));
+    const cov = within(screen.getByRole('region', { name: 'Coverage by Seder' }));
+    fireEvent.click(cov.getByRole('button', { name: /Seder Moed/ }));
+    const row = cov.getByRole('link', { name: /Shabbat/ }).closest('tr')!;
+    const yeCell = row.querySelectorAll('td')[4]!;
+    expect(yeCell.textContent).toMatch(/^17in progress · 2a–11b$/);
+    // Berakhot is complete: no in-progress note
+    fireEvent.click(cov.getByRole('button', { name: /Seder Zeraim/ }));
+    expect(cov.getByRole('link', { name: /Berakhot/ }).closest('tr')!.querySelector('[data-ye-progress]')).toBeNull();
+    cleanup();
+
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/updates');
+    const mainHe = screen.getByRole('main');
+    await waitFor(() => expect(mainHe.textContent).toContain('1 / 48'));
+    fireEvent.click(screen.getByRole('button', { name: /סדר מועד/ }));
+    const prog = mainHe.querySelector('[data-ye-progress]')!;
+    expect(prog.textContent).toBe('בתהליך · ב׳ ע״א–י״א ע״ב');
+    expect(mainHe.textContent).not.toMatch(/[A-Za-z]/);
+  });
+});

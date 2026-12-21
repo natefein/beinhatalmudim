@@ -106,6 +106,8 @@ export interface Messages {
   updatesLiveIndices: string;
   updatesCategoryName: Record<ParallelCategory, string>;
   updatesNextYe: (active: number, total: number) => string;
+  /** Seder table note for a tractate whose Yefeh Einayim ingestion is under way (D-048), e.g. "in progress · 2a–11b". */
+  updatesYeInProgress: (pages: string) => string;
   updatesNextMidrash: string;
   updatesNextIndices: string;
   updatesSectionCoverage: string;
@@ -315,6 +317,7 @@ const en: Messages = {
   updatesLiveIndices: 'Classical indices',
   updatesCategoryName: { 'shared-mishnah': 'Shared Mishnah', 'direct-talmud': 'Talmud', tosefta: 'Tosefta', midrash: 'Midrash' },
   updatesNextYe: (active, total) => `Expanding Yefeh Einayim beyond Berakhot (${active}/${total} → full Shas)`,
+  updatesYeInProgress: (pages) => `in progress · ${amudRangeLabel(pages, 'en')}`,
   updatesNextMidrash: 'Deeper Midrash Halakhah and Aggadah parallel mining',
   updatesNextIndices: 'Additional classical indices (Masoret HaTosefta, Mareh HaPanim, Gilyon HaShas)',
   updatesSectionCoverage: 'Coverage by Seder',
@@ -583,6 +586,7 @@ const he: Messages = {
   updatesLiveIndices: 'מפתחות קלאסיים',
   updatesCategoryName: { 'shared-mishnah': 'משנה משותפת', 'direct-talmud': 'תלמוד', tosefta: 'תוספתא', midrash: 'מדרש' },
   updatesNextYe: (active, total) => `הרחבת יפה עיניים מעבר למסכת ברכות (${active}/${total} ← כל הש״ס)`,
+  updatesYeInProgress: (pages) => `בתהליך · ${amudRangeLabel(pages, 'he')}`,
   updatesNextMidrash: 'כריית מקבילות מעמיקה יותר במדרשי ההלכה והאגדה',
   updatesNextIndices: 'מפתחות קלאסיים נוספים (מסורת התוספתא, מראה הפנים, גיליון הש״ס)',
   updatesSectionCoverage: 'כיסוי לפי סדר',
@@ -775,6 +779,16 @@ const he: Messages = {
 export const CONTACT_EMAIL = 'natefein@gmail.com';
 
 export const MESSAGES: Record<UiLang, Messages> = { en, he };
+
+/** "2a-11b" -> "2a–11b" / "ב׳ ע״א–י״א ע״ב" (D-048). */
+export function amudRangeLabel(pages: string, lang: UiLang): string {
+  const amud = (a: string) => {
+    const m = a.match(/^(\d+)([ab])$/);
+    if (!m) return a;
+    return lang === 'he' ? `${hebrewNumeral(Number(m[1]))} ${m[2] === 'a' ? 'ע״א' : 'ע״ב'}` : a;
+  };
+  return pages.split('-').map(amud).join('–');
+}
 
 export const isUiLang = (v: unknown): v is UiLang => v === 'en' || v === 'he';
 

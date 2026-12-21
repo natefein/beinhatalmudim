@@ -64,6 +64,36 @@
     "snippetId": "Tosefta Eruvin 7:9"
   },
   {
+    "id": "p-shabbat-6b.5--jerusalem-talmud-shabbat-1.1.23",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "6b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 6b:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 23,
+      "endSegment": 23,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:23"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "איזוהי רה\"ר",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.23",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.1.23--shabbat-6b.5",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-6b.5--tosefta-shabbat-lieberman-1.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -223,7 +253,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.24",
     "reverseId": "p-jerusalem-talmud-shabbat-1.1.24--shabbat-6b.10",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "הבקעה בימות החמה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-6b.10--tosefta-shabbat-lieberman-1.4",

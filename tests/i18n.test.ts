@@ -46,6 +46,7 @@ const SAMPLES: Record<string, unknown[][]> = {
   ],
   updatesEntriesCount: [['603']],
   updatesNextYe: [[1, 48]],
+  updatesYeInProgress: [['2a-11b']],
   sourcePrefix: [['X']],
   wholeSectionRef: [['X', 'amud'], ['X', 'halakha']],
   connectionsVisibleCount: [['13,447']],

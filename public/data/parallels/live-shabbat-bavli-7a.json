@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-shabbat-7a.1--jerusalem-talmud-eruvin-2.5.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "7a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 7a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "2:5",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Eruvin 2:5:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "קרפף יותר",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.2.5.4",
+    "reverseId": "p-jerusalem-talmud-eruvin-2.5.4--shabbat-7a.1",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-7a.1_9--jerusalem-talmud-shabbat-1.1.24",
     "sourceRef": {
       "corpus": "bavli",
@@ -59,7 +89,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.25",
     "reverseId": "p-jerusalem-talmud-shabbat-1.1.25--shabbat-7a.1_9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בין העמודים נדון ככרמלית"
+      }
+    ]
   },
   {
     "id": "p-shabbat-7a.9--jerusalem-talmud-eruvin-10.6.4_6",

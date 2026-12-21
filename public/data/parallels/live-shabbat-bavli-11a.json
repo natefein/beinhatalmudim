@@ -95,6 +95,37 @@
     "snippetId": "Shir HaShirim Rabbah 1:3:1"
   },
   {
+    "id": "p-shabbat-11a.6--bereshit-rabbah-44.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "11a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 11a:6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 44",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Bereshit Rabbah 44:12",
+      "heRef": "בראשית רבה מ״ד:י״ב"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "יפה תענית",
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.44.12",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 44:12",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-11a.6--pesikta-derav-kahana-28.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -187,7 +218,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.2.11",
     "reverseId": "p-jerusalem-talmud-shabbat-1.2.11--shabbat-11a.8",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "א\"ר יוחנן לא שנו"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-11a.10--jerusalem-talmud-shabbat-1.3.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "11a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 11a:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:3",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:3:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "באמת אמרו",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.3.8",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.3.8--shabbat-11a.10",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-11a.10--jerusalem-talmud-shabbat-1.3.1",

@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.11",
     "reverseId": "p-jerusalem-talmud-shabbat-1.1.11--shabbat-6a.1_16",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "המוציא מחנות לפלטיא"
+      }
+    ]
   },
   {
     "id": "p-shabbat-6a.1_16--jerusalem-talmud-shabbat-1.1.26",
@@ -59,7 +65,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.26",
     "reverseId": "p-jerusalem-talmud-shabbat-1.1.26--shabbat-6a.1_16",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ואם היתה אסקופה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-6a.8--tosefta-shabbat-1.1",
@@ -122,7 +134,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.23",
     "reverseId": "p-jerusalem-talmud-shabbat-1.1.23--shabbat-6a.9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ארבע רשויות לשבת"
+      }
+    ]
   },
   {
     "id": "p-shabbat-6a.9--tosefta-shabbat-1.1",
@@ -261,6 +279,36 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Shabbat 1:5:1",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.1.5.1"
+  },
+  {
+    "id": "p-shabbat-6a.14--jerusalem-talmud-shabbat-1.1.23",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "6a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Shabbat 6a:14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 23,
+      "endSegment": 23,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:23"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אדם עומד",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.23",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.1.23--shabbat-6a.14",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-6a.14--tosefta-shabbat-1.3",

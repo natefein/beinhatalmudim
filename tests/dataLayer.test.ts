@@ -227,8 +227,9 @@ describe('refRange helpers', () => {
     // + 789 live parallel files for Sanhedrin, Makkot, Shevuot, Avodah Zarah, and Horayot (Seder Nezikin Batch 2; D-042)
     //   + 6 newly populated cross-Seder sections on existing tractates (D-042),
     // + 1,207 live parallel files for Seder Kodashim (9 Bavli-only tractates) and Niddah, incl. newly populated
-    //   cross-Seder sections on existing tractates (D-043).
-    expect(builtFiles().size).toBe(8430);
+    //   cross-Seder sections on existing tractates (D-043),
+    // + 1 newly populated section (Nedarim 7a) from the Shabbat 2a–11b Yefeh Einayim batch (D-048).
+    expect(builtFiles().size).toBe(8431);
   });
 });
 

@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-shabbat-9b.1--jerusalem-talmud-shabbat-1.2.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "9b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 9b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:2",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:2:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מפסיקין לק\"ש",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.2.10",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.2.10--shabbat-9b.1",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-9b.1--jerusalem-talmud-shabbat-1.2.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -122,7 +152,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.2.2",
     "reverseId": "p-jerusalem-talmud-shabbat-1.2.2--shabbat-9b.1_8",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "סמוך למנחה גדולה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-9b.1_8--jerusalem-talmud-shabbat-1.2.3",
@@ -184,7 +220,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.2.4",
     "reverseId": "p-jerusalem-talmud-shabbat-1.2.4--shabbat-9b.1_8",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "התחלת מרחץ"
+      }
+    ]
   },
   {
     "id": "p-shabbat-9b.1_8--jerusalem-talmud-shabbat-1.2.6",

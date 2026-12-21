@@ -4,7 +4,7 @@
 //
 // Usage: npm run build:data
 
-import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -50,6 +50,7 @@ import { SharedMishnahStrategy } from './strategies/sharedMishnahStrategy';
 import type { BuildContext, BuildNotes, BuildStrategy } from './strategies/strategy.interface';
 import { ToseftaStrategy } from './strategies/toseftaStrategy';
 import { YefehEinayimStrategy } from './strategies/yefehEinayimStrategy';
+import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
 
 /** Pinned primary editions (D-010). */
 export const PINNED_EDITIONS: DataManifest['editions'] = {
@@ -450,6 +451,13 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   const liveBaseline = buildLiveBaselineParallels(opts.rawDir, notes);
   allLiveEntries.push(...liveBaseline.entries);
 
+  // D-048: reviewed Yefeh Einayim batches for live tractates (raw/<tractate>-<pages>.approved.json). Reverse entries
+  // whose source is Yerushalmi Berakhot are curated entries pointing at the live Bavli through a static snippet.
+  const liveYe = buildLiveYefehEinayimEntries({ rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes });
+  allEntries.push(...liveYe.entries);
+  allLiveEntries.push(...liveYe.liveEntries);
+  for (const s of liveYe.snippets) snippetMap.set(s.snippetId, s);
+
   const sectionMaps: Record<Talmud, Map<string, Section>> = {
     bavli: new Map(bavli.map((s) => [s.sectionId, s])),
     yerushalmi: new Map(yerushalmi.map((s) => [s.sectionId, s])),
@@ -517,6 +525,8 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   // (including Tosefta, Yerushalmi, and Midrash citations previously deduplicated against Baseline / TK),
   // then symmetrize corroborating attestations across all bidirectional Talmud pairs.
   attachYefehEinayimCorroborations(entries, bavli, opts.rawDir, notes);
+  // D-048: live-tractate Yefeh Einayim corroborations name the exact existing entry they credit.
+  attachLiveYefehEinayimCorroborations([...entries, ...liveEntries], opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
 
   // Only keep snippets that some entry still references.
@@ -628,7 +638,16 @@ export function buildData(opts: { rawDir: string }): BuildResult {
 }
 
 /** Auto-generates public/data/coverage.json by scanning the built parallel files (D-033). Deterministic (no timestamps). */
+/** Yefeh Einayim ingestion progress per tractate (D-048): raw/yefeh-einayim/progress.json. */
+function readYefehEinayimProgress(rawDir?: string): Map<string, { status: 'complete' | 'in-progress'; pages: string }> {
+  const file = rawDir ? join(rawDir, 'yefeh-einayim', 'progress.json') : null;
+  if (!file || !existsSync(file)) return new Map();
+  const data = JSON.parse(readFileSync(file, 'utf8')) as { tractates: Record<string, { status: 'complete' | 'in-progress'; pages: string }> };
+  return new Map(Object.entries(data.tractates).map(([id, p]) => [id, { status: p.status, pages: p.pages }]));
+}
+
 export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string): CoverageReport {
+  const yeProgress = readYefehEinayimProgress(rawDir);
   const byTractate = new Map<TractateId, ParallelEntry[]>(TRACTATES.map((id) => [id, []]));
 
   for (const [path, value] of files) {
@@ -676,7 +695,11 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
         baseline: { active: baseline > 0, count: baseline },
         mesoratHashas: { active: mesoratHashas > 0, count: mesoratHashas },
         toseftaKifshutah: { active: toseftaKifshutah > 0 || tkMined, count: toseftaKifshutah },
-        yefehEinayim: { active: yefehEinayim > 0, count: yefehEinayim },
+        yefehEinayim: {
+          active: yefehEinayim > 0,
+          count: yefehEinayim,
+          ...(yeProgress.has(id) ? { progress: yeProgress.get(id)! } : {}),
+        },
       },
     };
   });
@@ -706,7 +729,12 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
         baseline: sumSource('baseline'),
         mesoratHashas: sumSource('mesoratHashas', bavliApplicable),
         toseftaKifshutah: sumSource('toseftaKifshutah', tkApplicable),
-        yefehEinayim: sumSource('yefehEinayim'),
+        // D-048: only tractates whose Yefeh Einayim ingestion is complete count toward the completed total.
+        yefehEinayim: {
+          tractates: tractates.filter((t) => t.sources.yefehEinayim.progress?.status === 'complete').length,
+          entries: tractates.reduce((acc, t) => acc + t.sources.yefehEinayim.count, 0),
+          inProgress: tractates.filter((t) => t.sources.yefehEinayim.progress?.status === 'in-progress').length,
+        },
       },
     },
   };

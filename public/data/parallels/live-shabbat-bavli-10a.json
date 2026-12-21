@@ -29,7 +29,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Devarim_Rabbah.10.1",
     "reverseId": null,
-    "snippetId": "Devarim Rabbah 10:1"
+    "snippetId": "Devarim Rabbah 10:1",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מסיר אזנו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-10a.4--jerusalem-talmud-shabbat-1.2.9",
@@ -254,5 +260,35 @@
     "reverseId": "p-b-26a.4_5--shabbat-10a.12_13",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-10a.12_13--nedarim-7a.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "10a",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 10a:12-13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "7a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Nedarim 7a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מרחץ שאמרו",
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.7a.7",
+    "reverseId": "p-nedarim-7a.7--shabbat-10a.12_13",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   }
 ]

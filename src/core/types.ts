@@ -198,6 +198,8 @@ export interface DataManifest {
 export interface CoverageSourceStat {
   active: boolean;
   count: number;
+  /** Yefeh Einayim only (D-048): ingestion progress for tractates with reviewed batches, from raw/yefeh-einayim/progress.json. */
+  progress?: { status: 'complete' | 'in-progress'; pages: string };
 }
 
 export interface TractateCoverage {
@@ -223,6 +225,8 @@ export interface CoverageTotalsSource {
   entries: number;
   /** Number of live catalog tractates to which this source applies (e.g. Bavli-bearing for MH, Lieberman-published for TK; D-040). */
   applicable?: number;
+  /** Yefeh Einayim only (D-048): tractates whose ingestion is under way; `tractates` then counts completed tractates only. */
+  inProgress?: number;
 }
 
 /** Auto-generated coverage report across all catalog tractates, emitted by build:data (D-033). */

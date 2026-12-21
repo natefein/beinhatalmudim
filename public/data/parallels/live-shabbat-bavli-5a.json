@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-shabbat-5a.1--jerusalem-talmud-shabbat-11.1.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "5a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 5a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "11:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 11:1:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "לא מחייב ר'",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.11.1.3",
+    "reverseId": "p-jerusalem-talmud-shabbat-11.1.3--shabbat-5a.1",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-5a.1_18--jerusalem-talmud-shabbat-1.1.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,7 +58,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.14",
     "reverseId": "p-jerusalem-talmud-shabbat-1.1.14--shabbat-5a.1_18",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בעי ר' יוחנן"
+      }
+    ]
   },
   {
     "id": "p-shabbat-5a.1_18--jerusalem-talmud-shabbat-1.1.15",
@@ -90,7 +126,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.18",
     "reverseId": "p-jerusalem-talmud-shabbat-1.1.18--shabbat-5a.7",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ר' יוסי בר\"י"
+      }
+    ]
   },
   {
     "id": "p-shabbat-5a.7--jerusalem-talmud-shabbat-1.1.26",
@@ -184,6 +226,12 @@
     "sefariaUrl": "https://www.sefaria.org/Zevachim.15a.8-9",
     "reverseId": "p-zevachim-15a.8_9--shabbat-5a.11_12",
     "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "provenance": "mesorat-hashas",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אכפל תנא"
+      }
+    ]
   }
 ]

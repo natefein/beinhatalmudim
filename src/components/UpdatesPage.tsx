@@ -375,7 +375,14 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenConnections, on
                                 <td className="px-2.5 py-2 text-end">{cell(row?.sources.baseline)}</td>
                                 <td className="px-2.5 py-2 text-end">{cell(row?.sources.mesoratHashas)}</td>
                                 <td className="px-2.5 py-2 text-end">{cell(row?.sources.toseftaKifshutah)}</td>
-                                <td className="px-2.5 py-2 text-end">{cell(row?.sources.yefehEinayim)}</td>
+                                <td className="px-2.5 py-2 text-end">
+                                  {cell(row?.sources.yefehEinayim)}
+                                  {row?.sources.yefehEinayim.progress?.status === 'in-progress' && (
+                                    <span data-ye-progress className="block whitespace-nowrap text-[10px] leading-tight text-muted">
+                                      {t.updatesYeInProgress(row.sources.yefehEinayim.progress.pages)}
+                                    </span>
+                                  )}
+                                </td>
                                 <td className="py-2 pe-3.5 ps-2.5 text-end font-semibold text-ink tabular-nums">{row ? fmt(row.totalParallels) : dash}</td>
                               </tr>
                             );
