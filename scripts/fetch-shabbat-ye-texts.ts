@@ -136,7 +136,7 @@ const YERUSHALMI_CHAPTERS_BATCH5 = [
   'Ketubot 13', // 54b כל מי שאפשר למחות (13:1)
 ];
 const OTHER_BAVLI_BATCH5 = ['Shevuot 11a', 'Avodah Zarah 18a']; // 52a פרה דדמיה, 54b כל מי שאפשר למחות
-const MIDRASH_SECTIONS_BATCH5 = ['Bereshit Rabbah 90', 'Midrash Tehillim 12', 'Midrash Tanchuma, Mishpatim']; // 53b כמה גרוע; 54b כל מי שאפשר למחות (×2)
+const MIDRASH_SECTIONS_BATCH5 = ['Bereshit Rabbah 90', 'Midrash Tehillim 12', 'Midrash Tanchuma, Mishpatim', 'Bereshit Rabbah 30']; // 53b כמה גרוע (פ' צ' or ל', D-057); 54b כל מי שאפשר למחות (×2)
 /** Other Bavli amudim cited by held-back rows. */
 const OTHER_BAVLI = ['Eruvin 67b', 'Eruvin 100a', // Eruvin 108b dropped: it does not exist (recorded only, D-049)
    'Gittin 53b', 'Chullin 30b', 'Pesachim 64a', 'Ketubot 72a', 'Ketubot 72b', 'Zevachim 15a', 'Nedarim 7a'];

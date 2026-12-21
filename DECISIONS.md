@@ -1049,3 +1049,31 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags on Batch 5.
   - **351/351** pass; typecheck and build are clean.
 - **Reason:** The next stretch of Shabbat, at the same verification standard. The progress label follows where the entries actually land on Sefaria.
+
+#### D-057: Yefeh Einayim on Shabbat — Batch 5b (50a–54a, through Sefaria 54b)
+
+- **Date:** 2026-12-21
+- **Extends:** D-056.
+- **Decision:**
+  - **Fetch:** the 10-request Batch 5b fetch landed (166 cached, 10 downloaded, 0 errors). Its 8 held rows were checked against the new texts in `raw/ye-sources/` (still gitignored).
+  - **Net-new (4), all on 54b:20 "כל מי שאפשר למחות", attributed to Yefeh Einayim / יפה עיניים:**
+    - Midrash Tanchuma, Mishpatim 7:3 (54b:20-21; verbatim, with R. Chanina's verse).
+    - Avodah Zarah 18a:3 ("כל מי שיש בידו למחות ואינו מוחה נענש עליו").
+    - JT Ketubot 13:1:2 ("ספיקה בידו למחות ואינו ממחה").
+    - Midrash Tehillim 12:2 (Avner "שהיה סיפק בידו למחות ולא מיחה").
+  - **Still held (4):**
+    - JT Maasrot 1 (50b): Sefaria's five halakhot have no "הטומן לפת" passage.
+    - Shevuot 11a (52a): no "פרה דדמיה יקרין" passage.
+    - JT Shabbat 6:3:3 (52b): a Shabbat/tum'ah comparison for a ring, whose Bavli parallel is 59b, as Yefeh Einayim notes.
+    - Bereshit Rabbah 90 (53b): no nursing-father story. The scan does print "פ' צ'", but the story is known from Bereshit Rabbah 30, so `Bereshit Rabbah 30` is added to the fetch script and the row stays held until it is fetched and verified.
+  - **Batch 5 totals:** 51 rows = 12 net-new + 15 corroborations (21 rows) + 9 recorded + 9 held.
+  - **Result:**
+    - Shabbat Yefeh Einayim **167** over `2a–54b`.
+    - Yefeh Einayim **355**; **53,831** parallels; **8,443** data files.
+    - `/updates` shows Shabbat as "167 · in progress · 2a–54b" / "בתהליך · ב׳ ע״א–נ״ד ע״ב". 0 requests from `/`; no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 5 has 12 entries + 15 corroborations, and the Shabbat count is 32 + 40 + 52 + 26 + 17.
+  - `tests/ui.test.tsx`: the `/updates` cell shows 167.
+  - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags on the new entries.
+  - **351/351** pass; typecheck and build are clean.
+- **Reason:** It closes the rows the Batch 5 fetch was waiting on, at the same verification standard. A printed citation that points to a passage the text does not contain stays held until the likely source is fetched.

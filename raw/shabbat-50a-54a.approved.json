@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "8 net-new parallels and 15 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-50a-54a.review.md.",
+    "12 net-new parallels and 15 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-50a-54a.review.md.",
     "The last rows of the printed 54a page anchor on Sefaria Shabbat 54b:4-20.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (D-050)."
   ],
@@ -221,6 +221,112 @@
       "rawCitation": "ויק\"ר פכ\"ה",
       "note": null,
       "verification": "Vayikra Rabbah 25:1: \"והיתה ספק בידו למחות ולא מחה … הרי זה בכלל ארור\" (Bavli 54b:20 \"כל מי שאפשר למחות לאנשי ביתו ולא מיחה — נתפס\")."
+    },
+    {
+      "id": "ye-sha-54a-mid-01",
+      "seedIds": [
+        "ye-sha-54a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "54b",
+        "startSegment": 20,
+        "endSegment": 21,
+        "canonicalRef": "Shabbat 54b:20-21"
+      },
+      "sourceAnchor": "כל מי שאפשר למחות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Mishpatim 7:3",
+        "work": "Midrash Tanchuma, Mishpatim",
+        "section": "7",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "מדרש תנחומא, משפטים ז׳:ג׳"
+      },
+      "rawCitation": "תנחומא משפטים סי' ז'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Mishpatim 7:3: \"כל מי שאפשר לו למחות באנשי ביתו ואינו מוחה, נתפס על אנשי ביתו. באנשי עירו … בכל העולם כלו … דאמר רבי חנינא, מאי דכתיב? ה' במשפט יבוא עם זקני עמו ושריו\" = Bavli 54b:20-21."
+    },
+    {
+      "id": "ye-sha-54a-bv-01",
+      "seedIds": [
+        "ye-sha-54a-bv-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "54b",
+        "startSegment": 20,
+        "endSegment": 20,
+        "canonicalRef": "Shabbat 54b:20"
+      },
+      "sourceAnchor": "כל מי שאפשר למחות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Avodah Zarah 18a:3",
+        "work": "Avodah Zarah",
+        "section": "18a",
+        "startSegment": 3,
+        "endSegment": 3
+      },
+      "rawCitation": "ע\"ז י\"ח.",
+      "note": null,
+      "verification": "Avodah Zarah 18a:3: \"מכאן אמרו: כל מי שיש בידו למחות ואינו מוחה נענש עליו\" (Bavli 54b:20)."
+    },
+    {
+      "id": "ye-sha-54a-yt-09",
+      "seedIds": [
+        "ye-sha-54a-yt-09"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "54b",
+        "startSegment": 20,
+        "endSegment": 20,
+        "canonicalRef": "Shabbat 54b:20"
+      },
+      "sourceAnchor": "כל מי שאפשר למחות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Ketubot 13:1:2",
+        "work": "Jerusalem Talmud Ketubot",
+        "section": "13:1",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "ירושלמי כתובות פי\"ג ה\"א",
+      "note": null,
+      "verification": "JT Ketubot 13:1:2: \"ללמדך שכל מי שהוא ספיקה בידו למחות ואינו ממחה קלקלה תלויה בו\" (Bavli 54b:20)."
+    },
+    {
+      "id": "ye-sha-54a-mid-03",
+      "seedIds": [
+        "ye-sha-54a-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "54b",
+        "startSegment": 20,
+        "endSegment": 20,
+        "canonicalRef": "Shabbat 54b:20"
+      },
+      "sourceAnchor": "כל מי שאפשר למחות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 12:2",
+        "work": "Midrash Tehillim",
+        "section": "12",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "מדרש תהילים י״ב:ב׳"
+      },
+      "rawCitation": "שוח\"ט סי' י\"ב",
+      "note": null,
+      "verification": "Midrash Tehillim 12:2: Avner \"שהיה סיפק בידו למחות ולא מיחה\", and R. Zeira to R. Simon \"את סיפק בידך למחות למה אין אתה מוחה\" (Bavli 54b:20)."
     }
   ],
   "corroborations": [

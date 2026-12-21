@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 50a–54a — review (Batch 5)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 51 seed rows = 8 behind the 8 net-new parallels + 21 behind the 15 corroborations + 13 still needing verification + 9 recorded only. Status: approved (`raw/shabbat-50a-54a.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 51 seed rows = 12 behind the 12 net-new parallels + 21 behind the 15 corroborations + 9 still needing verification + 9 recorded only. Status: approved (`raw/shabbat-50a-54a.approved.json`).
 
 Seed: 51 citation rows + 4 Rashi/Tosafot anchors (`raw/shabbat-50a-54a.yefeh-einayim.json`). Pure Rishonim notes (51a "אע"פ שאמרו / כיצד הוא עושה", 51b "אבל לא קדרה / וכשם שאין טומנין", 53a "אמר שמואל והוא שקשורה") are not rows.
 
-## Net-new parallels (8) — provenance `yefeh-einayim`
+## Net-new parallels (12) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -16,6 +16,10 @@ Seed: 51 citation rows + 4 Rashi/Tosafot anchors (`raw/shabbat-50a-54a.yefeh-ein
 | Shabbat 51a:8 | Jerusalem Talmud Nedarim 6:1:4 | כל שהוא נאכל | Bavli 51a:8 = JT Nedarim 6:1:4 "כל אוכל שהוא נאכל חי כמות שהוא אין בו משום בישולי גוים". |
 | Shabbat 54b:13 | Jerusalem Talmud Shabbat 5:4:4 | וחנון שמו | Bavli 54b:13 ("עץ אחד יש בכרכי הים ויחנון שמו") = JT 5:4:4 "אין הרחלים יוצאות חנונות … עיקר הוא ושמיה יחנונה … לית הדא אמרה שאסור לבהמה לצאת בקמיע מומחה". |
 | Shabbat 54b:20 | Vayikra Rabbah 25:1 | כל מי שאפשר למחות | Vayikra Rabbah 25:1: "והיתה ספק בידו למחות ולא מחה … הרי זה בכלל ארור" (Bavli 54b:20 "כל מי שאפשר למחות לאנשי ביתו ולא מיחה — נתפס"). |
+| Shabbat 54b:20-21 | Midrash Tanchuma, Mishpatim 7:3 | כל מי שאפשר למחות | Midrash Tanchuma, Mishpatim 7:3: "כל מי שאפשר לו למחות באנשי ביתו ואינו מוחה, נתפס על אנשי ביתו. באנשי עירו … בכל העולם כלו … דאמר רבי חנינא, מאי דכתיב? ה' במשפט יבוא עם זקני עמו ושריו" = Bavli 54b:20-21. |
+| Shabbat 54b:20 | Avodah Zarah 18a:3 | כל מי שאפשר למחות | Avodah Zarah 18a:3: "מכאן אמרו: כל מי שיש בידו למחות ואינו מוחה נענש עליו" (Bavli 54b:20). |
+| Shabbat 54b:20 | Jerusalem Talmud Ketubot 13:1:2 | כל מי שאפשר למחות | JT Ketubot 13:1:2: "ללמדך שכל מי שהוא ספיקה בידו למחות ואינו ממחה קלקלה תלויה בו" (Bavli 54b:20). |
+| Shabbat 54b:20 | Midrash Tehillim 12:2 | כל מי שאפשר למחות | Midrash Tehillim 12:2: Avner "שהיה סיפק בידו למחות ולא מיחה", and R. Zeira to R. Simon "את סיפק בידך למחות למה אין אתה מוחה" (Bavli 54b:20). |
 
 ## Corroborations (15) — `alsoAttestedBy: yefeh-einayim` on both directions
 
@@ -37,23 +41,19 @@ Seed: 51 citation rows + 4 Rashi/Tosafot anchors (`raw/shabbat-50a-54a.yefeh-ein
 | Shabbat 54a:20 | `p-shabbat-54a.1_21--jerusalem-talmud-shabbat-5.3.4` | בחבלא דביני וביני | JT 5:3:4: "תני. טפח מידו לצואר בהמה אסור" (Bavli 54a:20-21). |
 | Shabbat 54b:4 | `p-shabbat-54b.2_4--jerusalem-talmud-shabbat-5.4.8` | שלא ברצון חכמים | JT 5:4:8: "גניבה אמר. הלכה היא היה מלמד ובא … אמר רבי אידי דחוטריה. אשתו היית … תמן אמרין. שכינתו היתה" (Bavli 54b:4 and 54b:19). |
 
-## Needs verification (13)
+## Needs verification (9)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
-| ye-sha-50b-yt-01 | 50b | אינו חושש | Jerusalem Talmud Maasrot 1:8 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 5b). |
+| ye-sha-50b-yt-01 | 50b | אינו חושש | Jerusalem Talmud Maasrot 1:8 | JT Maasrot 1 (local since Batch 5b) has five halakhot in Sefaria/Guggenheimer; none has "הטומן לפת וצנונות" or the "אינו חושש" discussion. |
 | ye-sha-50b-tos-01 | 50b | אינו חושש | Tosefta Maasrot 1 | The Tosefta Yefeh Einayim means is quoted through the Yerushalmi ("התוספת' דמייתי שם") and is not identifiable in local text; Sefaria links 50b:18 → Tosefta Demai 5:16, which is not the cited place. New Tosefta targets cannot become live entries (D-052). |
 | ye-sha-51b-yt-01 | 51b | אמר שמואל הלכה כחנניה | Jerusalem Talmud Shabbat 5:1 | JT 5:1:5 ("רבי שמואל בשם רבי זעירא. כמה דתימר לעניין איסור") is about which animals may go out, not Shmuel's "הלכה כחנניה"; the Chananya ruling is credited through the JT 5:4:7 and JT Beitzah 2:8:2 corroborations. |
-| ye-sha-52a-bv-01 | 52a | פרה דדמי' | Shevuot 11a | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 5b). |
+| ye-sha-52a-bv-01 | 52a | פרה דדמי' | Shevuot 11a | Shevuot 11a (local since Batch 5b) has no "פרה" / "דמיה יקרין" passage. |
 | ye-sha-52b-yt-01 | 52b | הואיל ואדם מושך | Jerusalem Talmud Shabbat 5:2 | JT 5:1:6 ("תכשיטי בהמה טהורין … תיפתר בעשויין להנותן") answers the same question (why the שיר is susceptible) with a different reason than "הואיל ואדם מושך בהם" (52b:3), and shares almost no wording (audit: low overlap); not clean enough. |
-| ye-sha-52b-yt-03 | 52b | אלא לענין שבת | Jerusalem Talmud Shabbat 6:3 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 5b). |
+| ye-sha-52b-yt-03 | 52b | אלא לענין שבת | Jerusalem Talmud Shabbat 6:3 | JT Shabbat 6:3:3 (local since Batch 5b) compares Shabbat with tum'ah for a ring and its seal (טבעת … חותם); its Bavli parallel is 59b, as Yefeh Einayim notes ("כמו לקמן נ"ט:"), not 52b:14. |
 | ye-sha-52b-yt-04 | 52b | מחט שהעלה חלודה | Jerusalem Talmud Gittin 3:8 | JT Gittin 3:8:4 (local) quotes the Kelim mishnah "מחט שנמצאת חלודה" for a question of timing; Bavli 52b:16 quotes it for "רישומה ניכר". Both quote the mishnah; not a parallel of the sugya. |
 | ye-sha-53a-mid-01 | 53a | חמרא אפי' בתקופת | Bereshit Rabbah 19 | Bereshit Rabbah 19:1 (local) has "חמור זה יוצא צינה עליו", a related saying about a donkey and cold, not "חמרא אפילו בתקופת תמוז קריר לה"; not clean enough. |
-| ye-sha-53b-mid-01 | 53b | כמה גרוע | Bereshit Rabbah 90 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 5b). |
-| ye-sha-54a-bv-01 | 54a | כל מי שאפשר למחות | Avodah Zarah 18a | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 5b). |
-| ye-sha-54a-yt-09 | 54a | כל מי שאפשר למחות | Jerusalem Talmud Ketubot 13:1 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 5b). |
-| ye-sha-54a-mid-01 | 54a | כל מי שאפשר למחות | Midrash Tanchuma, Mishpatim 7 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 5b). |
-| ye-sha-54a-mid-03 | 54a | כל מי שאפשר למחות | Midrash Tehillim 12 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 5b). |
+| ye-sha-53b-mid-01 | 53b | כמה גרוע | Bereshit Rabbah 90 | Bereshit Rabbah 90 (local since Batch 5b) has no story of the father who nursed his son. The scan does print "פ' צ'" (confirmed), but the story is known from Bereshit Rabbah 30, which is not cached; added to the fetch script and held until it is fetched and verified (D-057). |
 
 ## Recorded, not ingested (9)
 
@@ -74,6 +74,6 @@ Seed: 51 citation rows + 4 Rashi/Tosafot anchors (`raw/shabbat-50a-54a.yefeh-ein
 - "ומ"ש ר"ב מעשה" is the R. Chanina story at Sefaria Shabbat 50a:10; "מאי משמע דהאי שחוזות" runs 53b:24-54a:1; "מתחת ידו טפח" and "בחבלא דביני וביני" are 54a:20-21.
 - The last rows of the printed 54a page are on Sefaria 54b: "שלא ברצון חכמים" 54b:4, "וחנון שמו" 54b:13, "של שכנתו היתה" 54b:19, "כל מי שאפשר למחות" 54b:20.
 
-## Batch 5b fetch
+## Batch 5b
 
-`scripts/fetch-shabbat-ye-texts.ts` adds 10 requests for the rows marked "Not in the local cache": JT Maasrot 1, Shabbat 6 and Ketubot 13; Shevuot 11a and Avodah Zarah 18a (Hebrew + English each); Bereshit Rabbah 90, Midrash Tehillim 12 and Midrash Tanchuma, Mishpatim.
+The 10-request fetch (JT Maasrot 1, Shabbat 6, Ketubot 13; Shevuot 11a, Avodah Zarah 18a; Bereshit Rabbah 90, Midrash Tehillim 12, Midrash Tanchuma, Mishpatim) landed with 0 errors. Of its 8 rows, the four "כל מי שאפשר למחות" rows became new parallels on 54b:20 (Tanchuma Mishpatim 7:3, Avodah Zarah 18a:3, JT Ketubot 13:1:2, Midrash Tehillim 12:2); the other four stay held with reasons above. `Bereshit Rabbah 30` is added to the fetch script for the 53b row.
