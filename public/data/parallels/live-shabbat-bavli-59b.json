@@ -28,7 +28,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.1.10",
     "reverseId": "p-jerusalem-talmud-shabbat-6.1.10--shabbat-59a.9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-shabbat-59b.1--jerusalem-talmud-sotah-9.15.5",
@@ -90,7 +95,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.1.10",
     "reverseId": "p-jerusalem-talmud-shabbat-6.1.10--shabbat-59b.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ר\"א אומר יוצאה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-59b.2--tosefta-shabbat-lieberman-4.6",
@@ -194,6 +205,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.5.7",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 5:7"
+  },
+  {
+    "id": "p-shabbat-59b.2--midrash-tanchuma-vayishlach-5.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "59b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 59b:2"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Vayishlach 5",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Midrash Tanchuma, Vayishlach 5:1",
+      "heRef": "מדרש תנחומא, וישלח ה׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "לא תצא אשה",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Vayishlach.5.1",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Vayishlach 5:1",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-59b.2_3--shabbat-62a.18_19",

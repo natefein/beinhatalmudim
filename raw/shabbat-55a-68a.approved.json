@@ -1,0 +1,426 @@
+{
+  "schemaVersion": "1.1",
+  "source": "Yefeh Einayim on Shabbat (R. Aryeh Leib Yellin)",
+  "tractate": "shabbat",
+  "sourcePages": "55a-68a",
+  "seed": "raw/shabbat-55a-68a.yefeh-einayim.json",
+  "approvedDate": "2026-12-21",
+  "status": "approved",
+  "notes": [
+    "5 net-new parallels and 26 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
+    "Tosefta corroborations rest on verified local text (Lieberman); new Tosefta targets are recorded only (D-052)."
+  ],
+  "entries": [
+    {
+      "id": "ye-sha-55a-mid-04",
+      "seedIds": [
+        "ye-sha-55a-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "55a",
+        "startSegment": 5,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 55a:5-7"
+      },
+      "sourceAnchor": "דכתיב ויאמר",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Mishpatim 7:4",
+        "work": "Midrash Tanchuma, Mishpatim",
+        "section": "7",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "מדרש תנחומא, משפטים ז׳:ד׳"
+      },
+      "rawCitation": "תנחומא משפטים",
+      "note": null,
+      "verification": "Midrash Tanchuma, Mishpatim 7:4: \"ויאמר ה' אליו עבר בתוך העיר … והתוית תו על מצחות האנשים הנאנחים והנאנקים … אמרה מדת הדין … היה בידם למחות ולא מחו\" = Bavli 55a:5-7."
+    },
+    {
+      "id": "ye-sha-59b-mid-01",
+      "seedIds": [
+        "ye-sha-59b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "59b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 59b:2"
+      },
+      "sourceAnchor": "לא תצא אשה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Vayishlach 5:1",
+        "work": "Midrash Tanchuma, Vayishlach",
+        "section": "5",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, וישלח ה׳:א׳"
+      },
+      "rawCitation": "תנחומא וישלח ו'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Vayishlach 5:1: \"מהו שתצא אשה בעיר של זהב בשבת. כך שנו רבותינו, לא תצא אשה בעיר של זהב … ואם יצאה בהן לרשות הרבים, חיבת חטאת\" = Bavli 59b:2 \"לא תצא אשה בעיר של זהב, ואם יצתה חייבת חטאת\".",
+      "numberingNote": "Yefeh Einayim prints סי' ו'; the passage is Sefaria's Vayishlach 5:1."
+    },
+    {
+      "id": "ye-sha-60a-mid-01",
+      "seedIds": [
+        "ye-sha-60a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "60b",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 60b:4"
+      },
+      "sourceAnchor": "לא יצא האיש בסנדל המסומר",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 14:4",
+        "work": "Bamidbar Rabbah",
+        "section": "14",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "במדבר רבה י״ד:ד׳"
+      },
+      "rawCitation": "במד\"ר פי\"ג פי\"ד",
+      "note": null,
+      "verification": "Bamidbar Rabbah 14:4: \"כמה מסמרין יהיו בו בסנדל, רבי יוחנן אמר חמשה … רב הונא אמר שבעה … רבי היה נותן אחד עשר על זה ושלשה עשר על זה\" = Bavli 60b:4 (\"רבי יוחנן אמר: חמש בזה וחמש בזה. ורבי חנינא אמר: שבע\").",
+      "numberingNote": "Yefeh Einayim prints פי\"ג פי\"ד; the passage is Bamidbar Rabbah 14:4. Listed under the mishnah at 60a:7; the matching lines are 60b:4."
+    },
+    {
+      "id": "ye-sha-62b-mid-02",
+      "seedIds": [
+        "ye-sha-62b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "62b",
+        "startSegment": 19,
+        "endSegment": 19,
+        "canonicalRef": "Shabbat 62b:19"
+      },
+      "sourceAnchor": "ומשקרות עינים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 16:1",
+        "work": "Vayikra Rabbah",
+        "section": "16",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "ויקרא רבה ט״ז:א׳"
+      },
+      "rawCitation": "פ\"ט ויקרא רבה",
+      "note": null,
+      "verification": "Vayikra Rabbah 16:1 reads Isaiah 3:16 phrase by phrase: \"יען כי גבהו בנות ציון ותלכנה נטויות גרון ומשקרות עינים … שהיתה אחת מהן לובשת תכשיטיה והיתה מטה גרונה\" = Bavli 62b:19 (Rava son of Rav Ilai on the same verse).",
+      "numberingNote": "Yefeh Einayim prints פ\"ט ויקרא רבה; the passage on \"ומשקרות עינים\" is Vayikra Rabbah 16:1."
+    },
+    {
+      "id": "ye-sha-64b-yt-04",
+      "seedIds": [
+        "ye-sha-64b-yt-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "64b",
+        "startSegment": 16,
+        "endSegment": 16,
+        "canonicalRef": "Shabbat 64b:16"
+      },
+      "sourceAnchor": "כ\"מ שאסרו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Eruvin 8:9:4",
+        "work": "Jerusalem Talmud Eruvin",
+        "section": "8:9",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "ערובין פ\"ח ה\"ט",
+      "note": null,
+      "verification": "Bavli 64b:16 \"כל מקום שאסרו חכמים מפני מראית העין — אפילו בחדרי חדרים אסור\" (Rav) = JT Eruvin 8:9:4 \"דרב אמר. כל שאסור משום מראית העין אפילו בחדרי חדרים אסור\"."
+    }
+  ],
+  "corroborations": [
+    {
+      "seedIds": [
+        "ye-sha-57a-yt-01"
+      ],
+      "anchorLine": "Shabbat 57a:7",
+      "sourceAnchor": "אר\"נ בר יצחק",
+      "existingId": "p-shabbat-57a.1_17--jerusalem-talmud-shabbat-6.1.2",
+      "rawCitation": "ירושלמי לר\"י בר יעקב",
+      "verification": "JT 6:1:2: \"רב נחמן בר יעקב אמר. על ידי שהיא מתרתן שהן חצין בנידתה\" (Bavli 57a:7, Rav Nachman bar Yitzchak)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-57b-yt-02",
+        "ye-sha-57b-yt-01"
+      ],
+      "anchorLine": "Shabbat 57b:15",
+      "sourceAnchor": "כל שהוא למטה מן השבכה",
+      "existingId": "p-shabbat-57b.17--jerusalem-talmud-shabbat-6.1.5",
+      "rawCitation": "בירושלמי ר' חמא בשם כהנא",
+      "verification": "JT 6:1:5: \"לא בטוטפת … דבר שהוא נותן במקום הטוטפת … רבי שמעון בן אלעזר מתיר. רבי אחא בשם כהנא. אתיא דרבי שמעון בן לעזר כרבי\" (Bavli 57b:12-15)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-57b-yt-03"
+      ],
+      "anchorLine": "Shabbat 57b:18",
+      "sourceAnchor": "משום ר\"ש אמרו",
+      "existingId": "p-shabbat-57b.17--jerusalem-talmud-shabbat-6.1.9",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:1:9: \"אין יוצאין באיסטמא … רבי שמעון בן אלעזר אומר. אף אין בה משום עטרה לכלות\" (Bavli 57b:17-18 \"משום רבי שמעון אמרו\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-58a-yt-01"
+      ],
+      "anchorLine": "Shabbat 58a:8",
+      "sourceAnchor": "זה וזה מקבלין",
+      "existingId": "p-shabbat-58a.1_19--jerusalem-talmud-shabbat-6.1.4",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:1:4: \"יוצא הוא בזוגין שבכסותו … אית תניי תני. בין אילו בין אילו מקבלין טומאה. ואית תניי תני … אין מקבלין טומאה\" (Bavli 58a:8-9)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-59a-yt-01"
+      ],
+      "anchorLine": "Shabbat 59a:9",
+      "sourceAnchor": "אמר רבב\"ח אר\"י",
+      "existingId": "p-shabbat-59a.9--jerusalem-talmud-shabbat-6.1.10",
+      "rawCitation": "ע\"ש ר' יהודה",
+      "verification": "JT 6:1:10: \"ולא בעיר שלזהב. רב יהודה אמר. כגון ירושלם דדהב\" (Bavli 59a:9 \"ירושלים דדהבא\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-59b-yt-02",
+        "ye-sha-59b-yt-01"
+      ],
+      "anchorLine": "Shabbat 59b:2",
+      "sourceAnchor": "ר\"א אומר יוצאה",
+      "existingId": "p-shabbat-59b.2--jerusalem-talmud-shabbat-6.1.10",
+      "rawCitation": "תוס' ר\"ה יונה",
+      "verification": "JT 6:1:10: \"תמן תנינן. שנים משם רבי אליעזר. יוצאה אשה בעיר שלזהב\" (Bavli 59b:2)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-60a-yt-02"
+      ],
+      "anchorLine": "Shabbat 60a:7",
+      "sourceAnchor": "לא יצא האיש בסנדל המסומר",
+      "existingId": "p-shabbat-60a.7--jerusalem-talmud-shabbat-6.2.1",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:2:1 (mishnah): \"לא יצא האיש בסנדל מסומר\" (Bavli 60a:7)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-60a-yt-03"
+      ],
+      "anchorLine": "Shabbat 60a:13",
+      "sourceAnchor": "א\"ה אפילו בחול נמי",
+      "existingId": "p-shabbat-60a.1_13--jerusalem-talmud-shabbat-6.2.2",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:2:2: \"מפני מה גזרו על סנדל מסומר … ולא בשעת השמד\" (Bavli 60a:13 \"אי הכי, בחול נמי ליתסר\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-60b-yt-02"
+      ],
+      "anchorLine": "Shabbat 60b:18",
+      "sourceAnchor": "עד שלש עשרה",
+      "existingId": "p-shabbat-60b.14--jerusalem-talmud-shabbat-6.2.3",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:2:3: \"רבי היה נותן שלשה עשר בזה ואחד עשר בזה\" (Bavli 60b:18 \"רבי מתיר עד שלש עשרה\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-61a-yt-01",
+        "ye-sha-61a-yt-02",
+        "ye-sha-61a-yt-03"
+      ],
+      "anchorLine": "Shabbat 61a:2",
+      "sourceAnchor": "רב אמר",
+      "existingId": "p-shabbat-61a.1_18--jerusalem-talmud-shabbat-6.2.10",
+      "rawCitation": "למר שמואל הכי",
+      "verification": "JT 6:2:10: \"שמואל אמר. על אותה שאין בה מכה הוא נותן … רבי יוחנן אמר. על אותה שיש בה מכה … כשהוא נועל נועל שלימין\" (Bavli 61a:2-10)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-63b-yt-01",
+        "ye-sha-63b-yt-02"
+      ],
+      "anchorLine": "Shabbat 63b:5",
+      "sourceAnchor": "בירית זו אצעדה",
+      "existingId": "p-shabbat-63b.6--jerusalem-talmud-shabbat-6.4.3",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:4:3: \"בירית. כל שהיא יחידית. כבלים. כל שהשלשלת בנתים. רבי יהודה אומר. בירית זו אצעדה\" (Bavli 63b:5-9)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-64a-yt-03"
+      ],
+      "anchorLine": "Shabbat 64a:20",
+      "sourceAnchor": "כומז זה טפוס",
+      "existingId": "p-shabbat-64a.20--jerusalem-talmud-shabbat-6.4.3",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:4:3: \"וכומז. יש אומרין. זה טפוס שלרחם\" (Bavli 64a:20)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-64b-yt-02"
+      ],
+      "anchorLine": "Shabbat 64b:13",
+      "sourceAnchor": "ר' ענני בר ששון",
+      "existingId": "p-shabbat-64b.3_7--jerusalem-talmud-shabbat-6.1.11",
+      "rawCitation": "ירושלמי (לעיל נ\"ח)",
+      "verification": "JT 6:1:11: \"רבי אנייני בר סוסיי אמר משום רבי ליעזר. כל מקום שאמרו. לא תצא … מותרת לצאת בו בחצר … ובכבול ובפיאה נכרית בחצר\" (Bavli 64b:12-14, \"רבי ענני בר ששון\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-64b-yt-03"
+      ],
+      "anchorLine": "Shabbat 64b:16",
+      "sourceAnchor": "כ\"מ שאסרו",
+      "existingId": "p-shabbat-64b.16--jerusalem-talmud-kilayim-9.1.9",
+      "rawCitation": "כלאים פ\"ט ה\"ה",
+      "verification": "JT Kilayim 9:1:9: \"רב אמר כל שהוא אסור מפני מראית העין אפילו בחדרי חדרים אסור\" (Bavli 64b:16).",
+      "numberingNote": "Yefeh Einayim prints כלאים פ\"ט ה\"ה; Sefaria/Guggenheimer numbering is 9:1:9."
+    },
+    {
+      "seedIds": [
+        "ye-sha-65a-yt-01"
+      ],
+      "anchorLine": "Shabbat 65a:8",
+      "sourceAnchor": "בשל כסף",
+      "existingId": "p-shabbat-65a.1_17--jerusalem-talmud-shabbat-6.5.4",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:5:4: \"מסתברא בשן שלזהב שעמדה לה ביוקר לא תצא\" (Bavli 65a:8 \"לא שנו אלא של זהב, אבל בשל כסף\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-65a-yt-02"
+      ],
+      "anchorLine": "Shabbat 65a:12",
+      "sourceAnchor": "הבנות קטנות",
+      "existingId": "p-shabbat-65a.12--jerusalem-talmud-shabbat-6.6.1",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:6:1 (mishnah): \"הבנות יוצאות בחוטין אפילו בקיסמים שבאזניהן\" (Bavli 65a:12)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-65a-yt-03"
+      ],
+      "anchorLine": "Shabbat 65a:12",
+      "sourceAnchor": "ואפי' בקסמין",
+      "existingId": "p-shabbat-65a.1_17--jerusalem-talmud-shabbat-6.6.3",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:6:3: \"לא תקבל עליך מתניתא אלא. אבל לא בקיסמין שבאזניהן\" (Bavli 65a:12 \"ואפילו בקיסמין\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-65b-yt-01"
+      ],
+      "anchorLine": "Shabbat 65b:5",
+      "sourceAnchor": "סיפא אתאן למטבע",
+      "existingId": "p-shabbat-65b.1_10--jerusalem-talmud-shabbat-6.7.2",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:7:2: \"לא שנו אלא מטבע ואבן. הא באגוז מותר\" (Bavli 65b:5 \"סיפא אתאן למטבע\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-65b-yt-02"
+      ],
+      "anchorLine": "Shabbat 65b:10",
+      "sourceAnchor": "דברי ר' מאיר",
+      "existingId": "p-shabbat-65b.10--jerusalem-talmud-shabbat-6.8.1",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:8:1 (mishnah): \"הקיטע יוצא בקב שלו דברי רבי מאיר\" (Bavli 65b:10)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-66b-tos-01"
+      ],
+      "anchorLine": "Shabbat 66b:20",
+      "sourceAnchor": "יוצאין באבן תקומה",
+      "existingId": "p-shabbat-66b.20--tosefta-shabbat-lieberman-4.12",
+      "rawCitation": "תוספתא שבת פ\"ו",
+      "verification": "Tosefta Shabbat (Lieberman) 4:12: \"יוצאה באבן תקומה, אם נפלה תחזיר\" (Bavli 66b:20).",
+      "numberingNote": "Yefeh Einayim cites תוספתא שבת פ\"ו (another edition's numbering); Lieberman 4:12."
+    },
+    {
+      "seedIds": [
+        "ye-sha-67a-yt-01"
+      ],
+      "anchorLine": "Shabbat 67a:12",
+      "sourceAnchor": "יוצאין בביצת",
+      "existingId": "p-shabbat-67a.12--jerusalem-talmud-shabbat-6.9.3",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:9:3: \"יוצאין בביצת החרגול ובשן … ובמסמר הצלוב\" (Bavli 67a:11-12).",
+      "numberingNote": "Yefeh Einayim cites ה\"ט / ה\"י; Sefaria/Guggenheimer numbering is 6:9."
+    },
+    {
+      "seedIds": [
+        "ye-sha-67a-yt-02"
+      ],
+      "anchorLine": "Shabbat 67a:14",
+      "sourceAnchor": "אביי ורבא",
+      "existingId": "p-shabbat-67a.1_18--jerusalem-talmud-shabbat-6.9.4",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 6:9:4: \"רבי שמואל רבי אבהו בשם רבי יוחנן. כל שהוא מרפא אין בו משום דרכי האמרי\" (Bavli 67a:14 Abaye and Rava).",
+      "numberingNote": "Yefeh Einayim prints ה\"י; Sefaria/Guggenheimer numbering is 6:9:4."
+    },
+    {
+      "seedIds": [
+        "ye-sha-67a-yt-03"
+      ],
+      "anchorLine": "Shabbat 67a:15",
+      "sourceAnchor": "אילן שמשיר פירותיו",
+      "existingId": "p-shabbat-67a.1_18--jerusalem-talmud-sheviit-4.4.4",
+      "rawCitation": "שביעית פ\"ד ה\"ו",
+      "verification": "JT Shevi'it 4:4:4: \"אילן שהוא מנבל פירותיו סוקרין אותו בסיקרא ומטעינין אותו אבנים\" (Bavli 67a:15).",
+      "numberingNote": "Yefeh Einayim prints שביעית פ\"ד ה\"ו; Sefaria/Guggenheimer numbering is 4:4:4."
+    },
+    {
+      "seedIds": [
+        "ye-sha-67a-tos-02"
+      ],
+      "anchorLine": "Shabbat 67a:17",
+      "sourceAnchor": "בפרק אמוראי",
+      "existingId": "p-shabbat-67a.17--tosefta-shabbat-lieberman-7.20",
+      "rawCitation": "תוספתא שבת פ\"ו-ז",
+      "verification": "Tosefta Shabbat (Lieberman) 7:20, the end of the Tosefta's \"Amorite\" chapters: \"עמד עצם בגרונו נותן על ראשו מאותו המין\" (Bavli 67a:17 \"בפרק אמוראי\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-67b-tos-01"
+      ],
+      "anchorLine": "Shabbat 67b:6",
+      "sourceAnchor": "אשתה ואותיר",
+      "existingId": "p-shabbat-67b.6--tosefta-shabbat-lieberman-7.6",
+      "rawCitation": "תוספתא",
+      "verification": "Tosefta Shabbat (Lieberman) 7:6: \"האומר יתיר ונותר, הרי זה מדרכי האמורי\" (Bavli 67b:6 \"אשתה ואותיר\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-68a-yt-01",
+        "ye-sha-68a-yt-02"
+      ],
+      "anchorLine": "Shabbat 68a:3",
+      "sourceAnchor": "אמר ר' יוסי בר אבין",
+      "existingId": "p-shabbat-68a.2--jerusalem-talmud-shabbat-7.1.2",
+      "rawCitation": "ירושלמי",
+      "verification": "JT 7:1:2: \"מהו גדול. אמר רבי יוסה בירבי בון. שהוא גדול מכלל שביעית … תני בר קפרא. כלל גדול אמרו במעשרות\" (Bavli 68a:3-5)."
+    }
+  ],
+  "deferred": []
+}

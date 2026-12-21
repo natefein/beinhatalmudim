@@ -1077,3 +1077,48 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags on the new entries.
   - **351/351** pass; typecheck and build are clean.
 - **Reason:** It closes the rows the Batch 5 fetch was waiting on, at the same verification standard. A printed citation that points to a passage the text does not contain stays held until the likely source is fetched.
+
+#### D-058: Yefeh Einayim on Shabbat — Batch 6 (55a–68a)
+
+- **Date:** 2026-12-21
+- **Extends:** D-048 – D-057.
+- **Decision:**
+  - **Batch files:** `raw/shabbat-55a-68a.yefeh-einayim.json` (124 citation rows), `raw/shabbat-55a-68a.review.md` and `raw/shabbat-55a-68a.approved.json`. `raw/yefeh-einayim/progress.json` marks Shabbat in progress over `2a–68a`. Pure Rishonim notes and internal cross-references are listed in the seed's scope notes, not as rows.
+  - **Net-new (5), attributed to Yefeh Einayim / יפה עיניים:**
+    - Midrash Tanchuma, Mishpatim 7:4 (55a:5-7, the ת"ו on the foreheads; verbatim).
+    - Midrash Tanchuma, Vayishlach 5:1 (59b:2; printed סי' ו').
+    - Bamidbar Rabbah 14:4 (60b:4, the sandal nails; printed פי"ג/פי"ד; listed under the 60a mishnah).
+    - Vayikra Rabbah 16:1 (62b:19, "ומשקרות עינים"; printed פ"ט).
+    - JT Eruvin 8:9:4 (64b:16, Rav's "מראית העין … בחדרי חדרים").
+    - Each numbering slip carries a note naming both numbers (D-054).
+  - **Corroborations (26, from 32 rows), by exact id on both directions:**
+    - JT Shabbat 6:1:2, 6:1:4, 6:1:5, 6:1:9, 6:1:10 (×2), 6:1:11, 6:2:1, 6:2:2, 6:2:3, 6:2:10, 6:4:3 (×2), 6:5:4, 6:6:1, 6:6:3, 6:7:2, 6:8:1, 6:9:3, 6:9:4, and 7:1:2.
+    - JT Kilayim 9:1:9 and JT Shevi'it 4:4:4.
+    - Tosefta Shabbat (Lieberman) 4:12, 7:6 and 7:20, each verified in the local text.
+    - Yefeh Einayim's ch. 6 halakha numbers differ from Sefaria/Guggenheimer; the notes give both.
+  - **Recorded, not ingested (40):**
+    - Yalkut Shimoni (25) and Mishnah Kelim 11:8.
+    - Three "ועי'" pointers (D-055).
+    - Eight new Tosefta targets without an existing link (D-052).
+    - Sifrei Bamidbar 159 and 139 (recorded only, per the candidate list).
+    - The stock phrase "מפני מראית העין" (JT Shevi'it 3:3:1).
+  - **Held (47):**
+    - 21 wait on the Batch 6b fetch; 6 have unreadable citations; 20 do not match the local text.
+    - 60a "בסולם אחר שליבותיו": JT Eruvin 6 lacks the passage; R. Nechemiah's line is JT Shabbat 6:3:3, but the printed עירובין is not followed.
+    - 68a "כל שהוא אוכל ונשמר": Sifra Kedoshim Chapter 4 lacks it; Sefaria links 68a:5 to Chapter 1:7, so Chapter 1 is in the fetch.
+  - **Fetch:** `scripts/fetch-shabbat-ye-texts.ts` adds 19 requests:
+    - JT Sanhedrin 1, 4 and 10, Sotah 5 and 8, Avodah Zarah 5, and Megillah 1.
+    - Avodah Zarah 19a (Hebrew + English).
+    - Vayikra Rabbah 27, Midrash Tehillim 13, Sifrei Devarim 310, Sifrei Bamidbar 136 and 157, and Midrash Mishlei 28.
+    - Sifra, Shemini, Chapter 7 and Section 9; Sifra, Kedoshim, Chapter 1; and Midrash Tanchuma, Pekudei.
+    - With the pending Bereshit Rabbah 30 (D-057), the next Mac run is 20 requests.
+  - **Result:**
+    - Shabbat Yefeh Einayim **172** over `2a–68a`.
+    - Yefeh Einayim **361**; **53,837** parallels; **8,443** data files.
+    - `/updates` stays at `1/48`, with Shabbat at "172 · in progress · 2a–68a" / "בתהליך · ב׳ ע״א–ס״ח ע״א". 0 requests from `/`; no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts` adds a Batch 6 block (5 entries + 26 corroborations); the Shabbat count is 32 + 40 + 52 + 26 + 17 + 5.
+  - `tests/ui.test.tsx`: the `/updates` cell (EN and HE) shows 172 over 2a–68a.
+  - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags on Batch 6.
+  - **353/353** pass; typecheck and build are clean.
+- **Reason:** The next stretch of Shabbat at the same verification standard. Most of JT Shabbat 6 was already linked by Sefaria, so the batch mostly credits existing links.

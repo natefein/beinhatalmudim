@@ -1,4 +1,4 @@
-// Batch 1b / 2 / 3 / 4 / 5 fetch for Yefeh Einayim on Shabbat (D-048 – D-056). Run once from a machine that can reach Sefaria; the build
+// Batch 1b / 2 / 3 / 4 / 5 / 6 fetch for Yefeh Einayim on Shabbat (D-048 – D-058). Run once from a machine that can reach Sefaria; the build
 // never reads what this writes except the two raw/mh-cache/ files noted below, so re-running it changes no output.
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only bavli|targets|snippets]
@@ -137,6 +137,29 @@ const YERUSHALMI_CHAPTERS_BATCH5 = [
 ];
 const OTHER_BAVLI_BATCH5 = ['Shevuot 11a', 'Avodah Zarah 18a']; // 52a פרה דדמיה, 54b כל מי שאפשר למחות
 const MIDRASH_SECTIONS_BATCH5 = ['Bereshit Rabbah 90', 'Midrash Tehillim 12', 'Midrash Tanchuma, Mishpatim', 'Bereshit Rabbah 30']; // 53b כמה גרוע (פ' צ' or ל', D-057); 54b כל מי שאפשר למחות (×2)
+/** Batch 6 (55a–68a, D-058). */
+const YERUSHALMI_CHAPTERS_BATCH6 = [
+  'Sanhedrin 1', // 60b חמש בזה (פ"א ה"ח)
+  'Sanhedrin 4', // 64a מופנה מצד אחד (פ"ד)
+  'Sanhedrin 10', // 55a אלו בני אדם (פ"י)
+  'Sotah 5', // 55b כל האומר בני עלי (5:5)
+  'Sotah 8', // 56a קופה יתירה (8:5)
+  'Avodah Zarah 5', // 56b ירד גבריאל (פ"ה ה"ג)
+  'Megillah 1', // 62a לא תצא אשה במחט (1:8)
+];
+const OTHER_BAVLI_BATCH6 = ['Avodah Zarah 19a']; // 63a אין בין העולם הזה
+const MIDRASH_SECTIONS_BATCH6 = [
+  'Vayikra Rabbah 27', // 55a ×3, 62b מור ואפרסמון
+  'Midrash Tehillim 13', // 55a דכתיב ויאמר, הנאנחים והנאנקים
+  'Sifrei Devarim 310', // 55b אמרו מלאכי השרת (printed ש"י)
+  'Sifrei Bamidbar 136', // 55b אף משה ואהרן בחטאם מתו
+  'Sifrei Bamidbar 157', // 64a שק אין לי
+  'Midrash Mishlei 28', // 56b דר' נתן רמי
+  'Sifra, Shemini, Chapter 7', // 59a יכול כפה סאה
+  'Sifra, Shemini, Section 9', // 65b ושנינו בת"כ
+  'Sifra, Kedoshim, Chapter 1', // 68a כל שהוא אוכל ונשמר (Sefaria link 1:7; printed פ"ד)
+  'Midrash Tanchuma, Pekudei', // 67b כל השוכח עיקר שבת
+];
 /** Other Bavli amudim cited by held-back rows. */
 const OTHER_BAVLI = ['Eruvin 67b', 'Eruvin 100a', // Eruvin 108b dropped: it does not exist (recorded only, D-049)
    'Gittin 53b', 'Chullin 30b', 'Pesachim 64a', 'Ketubot 72a', 'Ketubot 72b', 'Zevachim 15a', 'Nedarim 7a'];
@@ -236,7 +259,7 @@ export function shabbatYeJobs(): Job[] {
     jobs.push(...davidson('bavli', `Shabbat ${amud}`, join(OUT, 'shabbat', 'bavli', amud)));
   }
 
-  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5]) {
+  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6]) {
     const ref = `Jerusalem Talmud ${ch}`;
     jobs.push({
       group: 'targets',
@@ -246,8 +269,8 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) ? null : 'no Guggenheimer Hebrew in response'),
     });
   }
-  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5]) {
+  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,
