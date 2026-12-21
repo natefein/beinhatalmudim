@@ -12,7 +12,6 @@ import { type TractateId, defaultSectionForTractate, firstSectionId, getTractate
 import { DESKTOP_QUERY, useMediaQuery } from './app/useMediaQuery';
 import { type ReaderLocation, openedCompanionHere, useReaderLocation } from './app/urlState';
 import { AboutDialog } from './components/AboutDialog';
-import { AttributionFooter } from './components/AttributionFooter';
 import { CompanionPane, useSelectedEntry } from './components/CompanionPane';
 import { ConnectionsPage } from './components/ConnectionsPage';
 import { HomeScreen } from './components/HomeScreen';
@@ -63,8 +62,6 @@ export function App() {
           uiLang={uiLang}
           setUiLang={setUiLang}
           onOpenAbout={openAbout}
-          onOpenUpdates={() => navigateUpdates()}
-          onOpenConnections={() => navigateConnections()}
           onGoHome={() => navigateHome()}
           navigate={navigate}
         />
@@ -115,8 +112,6 @@ function Reader({
   uiLang,
   setUiLang,
   onOpenAbout,
-  onOpenUpdates,
-  onOpenConnections,
   onGoHome,
   navigate,
 }: {
@@ -125,8 +120,6 @@ function Reader({
   uiLang: UiLang;
   setUiLang: (l: UiLang) => void;
   onOpenAbout: () => void;
-  onOpenUpdates: () => void;
-  onOpenConnections: () => void;
   onGoHome: () => void;
   navigate: ReturnType<typeof useReaderLocation>['navigate'];
 }) {
@@ -346,15 +339,6 @@ function Reader({
               compact={!desktop}
               onOpen={openSpan}
               onNavigateSection={(id) => navigateSection(id)}
-              footer={
-                <AttributionFooter
-                  manifest={manifest}
-                  section={section.data}
-                  onOpenAbout={onOpenAbout}
-                  onOpenUpdates={onOpenUpdates}
-                  onOpenConnections={onOpenConnections}
-                />
-              }
               heMarks={diff && !diff.lowOverlap ? diff.primary : null}
             />
           )}

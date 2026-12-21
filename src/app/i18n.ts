@@ -220,7 +220,9 @@ export interface Messages {
   nonCommercial: string;
   companionEditions: (n: number) => string;
   snapshotExported: (date: string) => string;
-  liveFetchedFromSefaria: string;
+  /** Corpus labels in the About license list (D-047). */
+  licenseTalmud: Record<Talmud, string>;
+  aboutLiveEditionsNote: string;
   aboutLink: string;
   // About dialog
   closeAbout: string;
@@ -487,7 +489,9 @@ const en: Messages = {
   nonCommercial: 'Non-commercial use only.',
   companionEditions: (n) => `Tosefta & Midrash editions (${n})`,
   snapshotExported: (d) => `Snapshot exported ${d}.`,
-  liveFetchedFromSefaria: 'Fetched live from the Sefaria API.',
+  licenseTalmud: { bavli: 'Talmud Bavli', yerushalmi: 'Talmud Yerushalmi' },
+  aboutLiveEditionsNote:
+    'Live tractates request these same Talmud editions from the Sefaria API, and every parallel lists its own text editions and licenses in the parallel panel.',
   aboutLink: 'About Bein haTalmudim',
   closeAbout: 'Close About',
   aboutSubtitle: 'Bavli & Yerushalmi parallels across Talmud, Tosefta, and Midrash',
@@ -754,7 +758,9 @@ const he: Messages = {
   nonCommercial: 'לשימוש לא מסחרי בלבד.',
   companionEditions: (n) => `מהדורות התוספתא והמדרש (${n})`,
   snapshotExported: (d) => `הנתונים נלקחו מספריא בתאריך ${d}.`,
-  liveFetchedFromSefaria: 'נטען ישירות מממשק ספריא.',
+  licenseTalmud: { bavli: 'תלמוד בבלי', yerushalmi: 'תלמוד ירושלמי' },
+  aboutLiveEditionsNote:
+    'המסכתות החיות טוענות את אותן מהדורות תלמוד ישירות מממשק ספריא, וכל מקבילה מפרטת את מהדורות הטקסט ואת רישיונותיהן בחלונית המקבילה.',
   aboutLink: 'אודות בין התלמודים',
   closeAbout: 'סגירת חלון האודות',
   aboutSubtitle: 'מקבילות בין הבבלי והירושלמי, התוספתא והמדרשים',

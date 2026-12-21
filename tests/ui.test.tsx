@@ -11,7 +11,7 @@ import { STORAGE_KEYS } from '../src/app/preferences';
 import { tractatesForTalmud } from '../src/app/tractates';
 import { captureAnchor, restoreAnchor } from '../src/app/scrollAnchor';
 import { DEFAULT_LOCATION, formatLocation, parseLocation } from '../src/app/urlState';
-import { AttributionFooter } from '../src/components/AttributionFooter';
+import { AboutDialog } from '../src/components/AboutDialog';
 import { SafeDiffHtml, SafeHtml, plainTextOf, sanitize } from '../src/components/SafeHtml';
 import { SegmentRow, TRANSLATION_UNAVAILABLE } from '../src/components/SegmentRow';
 import { SectionNotes } from '../src/components/SectionNotes';
@@ -178,30 +178,34 @@ describe('scroll anchor', () => {
   });
 });
 
-// ---------------------------------------------------------------- attribution (D-010, D-018)
-describe('AttributionFooter', () => {
-  it('credits Sefaria, renders the local badge, discloses CC-BY link modifications and non-affiliation, and lists only used editions', () => {
+// ---------------------------------------------------------------- attribution (D-010, D-018, D-047: in About, not a page footer)
+describe('Sources and licenses in About (D-047)', () => {
+  it('credits Sefaria, renders the local badge, discloses non-affiliation, CC-BY link modifications, edition licenses, and the itemised CC-BY-NC William Davidson edition', () => {
     const m = manifest();
-    render(<AttributionFooter manifest={m} />);
-    const footer = screen.getByRole('contentinfo', { name: 'Sources and licenses' });
-    expect(within(footer).getByRole('link', { name: 'Sefaria' }).getAttribute('href')).toBe('https://www.sefaria.org');
-    const badge = within(footer).getByAltText('Powered by Sefaria') as HTMLImageElement;
+    render(<AboutDialog open onClose={() => {}} manifest={m} />);
+    const d = screen.getByRole('dialog', { name: 'About Bein haTalmudim' });
+    const badge = within(d).getByAltText('Powered by Sefaria') as HTMLImageElement;
     expect(badge.getAttribute('src')).toBe('/assets/sefaria-badge.png');
     expect(badge.closest('a')?.getAttribute('href')).toBe('https://www.sefaria.org');
-    expect(footer.textContent).toContain('independent project powered by Sefaria data and APIs');
-    expect(footer.textContent).toContain('not built by, endorsed by, or affiliated with Sefaria');
-    expect(footer.textContent).toContain('CC-BY links data has been modified');
-    expect(footer.textContent).toContain('Individual text editions carry their own licenses');
-    expect(within(footer).getByRole('link', { name: 'Sefaria Name & Logo Usage Guidelines' }).getAttribute('href')).toBe(
+    expect(d.textContent).toContain('independent project powered by Sefaria data and APIs');
+    expect(d.textContent).toContain('not built by, endorsed by, or affiliated with Sefaria');
+    expect(d.textContent).toContain('CC-BY links data has been modified');
+    expect(d.textContent).toContain('Individual text editions carry their own licenses');
+    expect(d.textContent).toContain('Full sources and licenses are listed below.');
+    expect(d.textContent).not.toContain('bottom of every page');
+    expect(within(d).getByRole('link', { name: 'Sefaria Name & Logo Usage Guidelines' }).getAttribute('href')).toBe(
       'https://developers.sefaria.org/docs/usage-of-our-name-and-logo',
     );
-    expect(footer.textContent).toContain('William Davidson');
-    expect(footer.textContent).toContain('CC-BY-NC');
-    expect(footer.textContent).toContain('Guggenheimer');
-    expect(footer.textContent).toContain('(CC-BY)');
-    expect(footer.textContent).not.toMatch(/unknown/i);
-    expect(footer.textContent).not.toMatch(/Otzar Midrashim/);
-    const items = within(footer).getAllByRole('listitem');
+    const lic = within(d).getByRole('region', { name: 'Sources and licenses' });
+    expect(lic.textContent).toContain('Talmud Bavli: William Davidson Edition - Vocalized Aramaic (CC-BY-NC); William Davidson Edition - English (CC-BY-NC). Non-commercial use only.');
+    expect(lic.textContent).toContain('Talmud Yerushalmi:');
+    expect(lic.textContent).toContain('Guggenheimer');
+    expect(lic.textContent).toContain('(CC-BY)');
+    expect(lic.textContent).toContain('Live tractates request these same Talmud editions from the Sefaria API');
+    expect(lic.textContent).toMatch(/Snapshot exported \d{4}-\d{2}-\d{2}\./);
+    expect(lic.textContent).not.toMatch(/unknown/i);
+    expect(lic.textContent).not.toMatch(/Otzar Midrashim/);
+    const items = within(lic).getAllByRole('listitem');
     expect(items).toHaveLength(Object.keys(m.usedCompanionEditions).length);
     expect(items.length).toBeGreaterThan(0);
   });
@@ -778,11 +782,19 @@ describe('About dialog', () => {
     expect(path()).toBe('/bavli/berakhot/2a'); // not in the URL
   });
 
-  it('opens from the footer and closes with Escape or a backdrop click', async () => {
+  it('ends the reader page at Prev / Next with no attribution footer, and About closes with Escape or a backdrop click (D-047)', async () => {
     renderAt('/bavli/2a');
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
-    const footerLink = within(screen.getByRole('contentinfo', { name: 'Sources and licenses' })).getByRole('button', { name: 'About Bein haTalmudim' });
-    fireEvent.click(footerLink);
+    // No multi-paragraph Sefaria footer under the pagination row
+    expect(screen.queryByRole('contentinfo')).toBeNull();
+    expect(primary().textContent).not.toMatch(/independent project powered by Sefaria|CC-BY links data has been modified|Snapshot exported|Fetched live/);
+    expect(primary().querySelector('img[src="/assets/sefaria-badge.png"]')).toBeNull();
+    const nav = primary().querySelectorAll('nav');
+    const lastNav = nav[nav.length - 1]!;
+    expect(lastNav.textContent).toMatch(/Next/);
+    // About is still one click away in the top bar
+    expect(aboutButtons()).toHaveLength(1);
+    fireEvent.click(aboutButtons()[0]!);
     await waitFor(() => expect(dialog()).toBeTruthy());
     fireEvent.keyDown(window, { key: 'Escape' });
     await waitFor(() => expect(dialog()).toBeNull());
@@ -901,29 +913,14 @@ describe('Interface language (ע / E)', () => {
     expect(await screen.findByRole('link', { name: /המשך בספריא/ })).toBeTruthy();
   });
 
-  it('translates the About dialog (RTL Hebrew prose, live counts) and the footer credits', async () => {
+  it('translates the About dialog (RTL Hebrew prose, live counts, full sources and licenses) with no reader footer (D-047)', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
     renderAt('/bavli/2a');
     await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
+    expect(screen.queryByRole('contentinfo')).toBeNull();
+    expect(screen.queryByText(/מקורות ורישיונות/)).toBeNull();
 
-    const footer = screen.getByRole('contentinfo', { name: 'מקורות ורישיונות' });
-    expect(footer.getAttribute('dir')).toBe('rtl');
-    expect(footer.getAttribute('lang')).toBe('he');
-    expect(footer.textContent).toContain('הטקסטים והקישורים באדיבות');
-    expect(footer.textContent).toContain('מיזם עצמאי המופעל באמצעות נתוני ספריא');
-    expect(footer.textContent).toContain('לשימוש לא מסחרי בלבד');
-    expect(within(footer).getByAltText('מופעל באמצעות ספריא').getAttribute('src')).toBe('/assets/sefaria-badge.png');
-    expect(within(footer).getByRole('link', { name: 'הנחיות השימוש בשם ובסמליל של ספריא' }).getAttribute('href')).toBe(
-      'https://developers.sefaria.org/docs/usage-of-our-name-and-logo',
-    );
-    // Official edition and license identifiers stay exact, isolated as LTR English.
-    const ids = [...footer.querySelectorAll('bdi[lang="en"][dir="ltr"]')].map((e) => e.textContent).join(' ');
-    expect(ids).toContain('William Davidson');
-    expect(ids).toContain('CC-BY-NC');
-    expect(ids).toContain('Guggenheimer');
-    expect(ids).toContain('(CC-BY)');
-
-    fireEvent.click(within(footer).getByRole('button', { name: 'אודות בין התלמודים' }));
+    fireEvent.click(screen.getAllByRole('button', { name: 'אודות בין התלמודים' })[0]!);
     const d = await screen.findByRole('dialog', { name: 'אודות בין התלמודים' });
     expect(d.getAttribute('dir')).toBe('rtl');
     expect(d.getAttribute('lang')).toBe('he');
@@ -937,7 +934,25 @@ describe('Interface language (ע / E)', () => {
     expect(within(d).getByRole('link', { name: 'הנחיות השימוש בשם ובסמליל של ספריא' }).getAttribute('href')).toBe(
       'https://developers.sefaria.org/docs/usage-of-our-name-and-logo',
     );
-    expect(d.querySelector('[data-about-body="he"]')!.textContent).not.toMatch(/[A-Za-z]/);
+    // Full disclosures in Hebrew: non-affiliation, CC-BY link modification, edition licenses, CC-BY-NC non-commercial
+    expect(d.textContent).toContain('מיזם עצמאי המופעל באמצעות נתוני ספריא');
+    expect(d.textContent).toContain('נתוני הקישורים של ספריא ברישיון ייחוס פתוח עברו התאמות');
+    expect(d.textContent).toContain('למהדורות הטקסט השונות רישיונות משלהן');
+    expect(d.textContent).toContain('פירוט מלא של המקורות והרישיונות מופיע להלן');
+    const lic = within(d).getByRole('region', { name: 'מקורות ורישיונות' });
+    expect(lic.textContent).toContain('תלמוד בבלי:');
+    expect(lic.textContent).toContain('לשימוש לא מסחרי בלבד');
+    expect(lic.textContent).toContain('תלמוד ירושלמי:');
+    // Official edition and license identifiers stay exact, isolated as LTR English.
+    const ids = [...lic.querySelectorAll('bdi[lang="en"][dir="ltr"]')].map((e) => e.textContent).join(' ');
+    expect(ids).toContain('William Davidson');
+    expect(ids).toContain('CC-BY-NC');
+    expect(ids).toContain('Guggenheimer');
+    expect(ids).toContain('(CC-BY)');
+    // Outside those LTR identifiers, the Hebrew About contains zero Latin letters
+    const body = d.querySelector('[data-about-body="he"]')!.cloneNode(true) as HTMLElement;
+    body.querySelectorAll('bdi[lang="en"]').forEach((e) => e.remove());
+    expect(body.textContent).not.toMatch(/[A-Za-z]/);
     fireEvent.click(within(d).getByRole('button', { name: 'סגירת חלון האודות' }));
     await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
   });
@@ -1180,17 +1195,15 @@ describe('Tractate and daf / halakha pickers', () => {
     await waitFor(() => expect(path()).toBe('/bavli/shabbat/2a'));
     await screen.findByRole('heading', { name: 'Shabbat 2a' });
     expect(screen.queryByRole('status')).toBeNull();
-    const footer = screen.getByRole('contentinfo', { name: 'Sources and licenses' });
-    expect(footer.textContent).toContain('Fetched live from the Sefaria API.');
-    expect(footer.textContent).toContain('William Davidson Edition - Vocalized Aramaic (CC-BY-NC)');
-    expect(footer.querySelector('details')).toBeNull();
+    // No attribution footer on live pages either (D-047): sources and licenses live in About
+    expect(screen.queryByRole('contentinfo')).toBeNull();
 
     // Switch to Yerushalmi while staying in Shabbat
     fireEvent.click(bar().getByRole('button', { name: 'Yerushalmi' }));
     await waitFor(() => expect(path()).toBe('/yerushalmi/shabbat/1:1'));
     await screen.findByRole('heading', { name: 'Yerushalmi Shabbat 1:1' });
     expect(select('Tractate').value).toBe('shabbat');
-    expect(screen.getByRole('contentinfo', { name: 'Sources and licenses' }).textContent).toContain('Guggenheimer');
+    expect(screen.queryByRole('contentinfo')).toBeNull();
   });
 });
 

@@ -2,11 +2,14 @@
 // Dismiss with ×, a backdrop click, or Escape. Escape is caught before the companion pane's own
 // Escape handler, so closing About never closes an open parallel underneath it.
 // Hebrew interface (D-022): the whole panel is dir="rtl" lang="he" with its own natural Hebrew prose.
+// Sources and licenses (D-047): the full Sefaria attribution lives here — non-affiliation notice, badge, CC-BY links
+// modification notice with the Name & Logo Usage Guidelines, the edition-license note, and the itemised William Davidson
+// (CC-BY-NC, non-commercial only), Guggenheimer and companion Tosefta / Midrash editions — not in a footer on every page.
 
 import { type ReactNode, useEffect, useRef } from 'react';
 
 import { CONTACT_EMAIL, type Messages, formatNumber, useI18n } from '../app/i18n';
-import type { DataManifest } from '../core/types';
+import type { DataManifest, Edition } from '../core/types';
 
 const SEFARIA_USAGE_URL = 'https://developers.sefaria.org/docs/usage-of-our-name-and-logo';
 
@@ -18,6 +21,59 @@ interface AboutDialogProps {
   onOpenConnections?: () => void;
 }
 
+
+const withLicense = (e: Edition) => (e.license && e.license !== 'unknown' ? `${e.versionTitle} (${e.license})` : e.versionTitle);
+
+/** Official edition / license identifiers: always English, always LTR, even inside Hebrew prose. */
+const Id = ({ children }: { children: ReactNode }) => (
+  <bdi dir="ltr" lang="en">
+    {children}
+  </bdi>
+);
+
+/** Itemised editions and licenses from the data manifest (formerly the per-page footer, D-047). */
+function Licenses({ t, manifest }: { t: Messages; manifest: DataManifest | undefined }) {
+  if (!manifest) return null;
+  const { bavli, yerushalmi } = manifest.editions;
+  const companions = Object.entries(manifest.usedCompanionEditions ?? {});
+  const date = manifest.snapshot.exportedAt.slice(0, 10);
+  return (
+    <section data-about-licenses aria-label={t.sourcesAndLicenses} className="space-y-1.5 border-t border-rule/70 pt-2.5">
+      <h4 className="font-semibold text-ink-soft">{t.sourcesAndLicenses}</h4>
+      <p>
+        <span className="text-ink-soft">{t.licenseTalmud.bavli}:</span>{' '}
+        <Id>
+          {withLicense(bavli.he)}; {withLicense(bavli.en)}
+        </Id>
+        . <strong className="font-semibold text-ink-soft">{t.nonCommercial}</strong>
+      </p>
+      <p>
+        <span className="text-ink-soft">{t.licenseTalmud.yerushalmi}:</span>{' '}
+        <Id>
+          {withLicense(yerushalmi.he)}; {withLicense(yerushalmi.en)}
+        </Id>
+        .
+      </p>
+      {companions.length > 0 && (
+        <details>
+          <summary className="cursor-pointer select-none text-ink-soft">{t.companionEditions(companions.length)}</summary>
+          <ul className="mt-1.5 space-y-1">
+            {companions.map(([collection, info]) => (
+              <li key={collection}>
+                <span className="text-ink-soft">
+                  <Id>{collection}</Id>:
+                </span>{' '}
+                <Id>{[...info.hebrewEditions, ...info.englishEditions].map(withLicense).join('; ')}</Id>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+      <p>{t.aboutLiveEditionsNote}</p>
+      <p>{t.snapshotExported(date)}</p>
+    </section>
+  );
+}
 
 function Section({ title, children, hebrew }: { title: string; children: ReactNode; hebrew?: boolean }) {
   return (
@@ -120,7 +176,7 @@ export function AboutDialog({ open, onClose, manifest, onOpenUpdates, onOpenConn
         </div>
 
         <div className="min-h-0 overflow-y-auto overscroll-contain px-5 pb-6">
-          {lang === 'he' ? <AboutHe t={t} counts={counts} /> : <AboutEn t={t} counts={counts} />}
+          {lang === 'he' ? <AboutHe t={t} counts={counts} manifest={manifest} /> : <AboutEn t={t} counts={counts} manifest={manifest} />}
           {(onOpenUpdates || onOpenConnections) && (
             <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
               {onOpenUpdates && (
@@ -185,7 +241,7 @@ function aboutCounts(manifest: DataManifest | undefined, lang: 'en' | 'he'): Cou
   };
 }
 
-function AboutEn({ t, counts: c }: { t: Messages; counts: Counts }) {
+function AboutEn({ t, counts: c, manifest }: { t: Messages; counts: Counts; manifest: DataManifest | undefined }) {
   return (
     <>
       <Section title={t.aboutBuilt}>
@@ -238,14 +294,15 @@ function AboutEn({ t, counts: c }: { t: Messages; counts: Counts }) {
           .
         </p>
         <p>
-          Texts and links courtesy of Sefaria (including the William Davidson Talmud, Guggenheimer’s Jerusalem Talmud, and companion Tosefta and Midrash editions). {t.editionLicensesNote} Full sources and licenses are listed at the bottom of every page.
+          Texts and links courtesy of Sefaria (including the William Davidson Talmud, Guggenheimer’s Jerusalem Talmud, and companion Tosefta and Midrash editions). {t.editionLicensesNote} Full sources and licenses are listed below.
         </p>
+        <Licenses t={t} manifest={manifest} />
       </div>
     </>
   );
 }
 
-function AboutHe({ t, counts: c }: { t: Messages; counts: Counts }) {
+function AboutHe({ t, counts: c, manifest }: { t: Messages; counts: Counts; manifest: DataManifest | undefined }) {
   return (
     <div data-about-body="he" className="font-hebrew text-[1.05rem]">
       <Section title={t.aboutBuilt} hebrew>
@@ -298,8 +355,9 @@ function AboutHe({ t, counts: c }: { t: Messages; counts: Counts }) {
           .
         </p>
         <p>
-          הטקסטים והקישורים באדיבות ספריא (ובהם התלמוד הבבלי במהדורת ויליאם דוידסון, הירושלמי בתרגום גוגנהיימר, ומהדורות התוספתא והמדרש). {t.editionLicensesNote} פירוט מלא של המקורות והרישיונות מופיע בתחתית כל עמוד.
+          הטקסטים והקישורים באדיבות ספריא (ובהם התלמוד הבבלי במהדורת ויליאם דוידסון, הירושלמי בתרגום גוגנהיימר, ומהדורות התוספתא והמדרש). {t.editionLicensesNote} פירוט מלא של המקורות והרישיונות מופיע להלן.
         </p>
+        <Licenses t={t} manifest={manifest} />
       </div>
     </div>
   );

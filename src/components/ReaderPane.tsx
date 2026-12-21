@@ -1,6 +1,7 @@
-// Primary reading column: section header + notes, stacked bilingual lines, margin rail, Prev/Next, footer.
+// Primary reading column: section header + notes, stacked bilingual lines, margin rail, Prev/Next.
+// The page ends at the Prev/Next row: Sefaria sources and licenses live in About (D-047).
 
-import { type ReactNode, useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 
 import { corpusKickerFor, hebrewSectionTitle, sectionShort, useI18n } from '../app/i18n';
 import type { DisplayMode } from '../app/preferences';
@@ -26,7 +27,6 @@ interface ReaderPaneProps {
   compact: boolean;
   onOpen: (span: MarginSpan, category: ParallelCategory) => void;
   onNavigateSection: (sectionId: string) => void;
-  footer: ReactNode;
   /** Diff marks for primary lines inside the open span (D-020). */
   heMarks?: Map<number, boolean[]> | null;
 }
@@ -49,7 +49,7 @@ function SectionNav({ section, onNavigate, position }: { section: Section; onNav
 }
 
 export function ReaderPane(props: ReaderPaneProps) {
-  const { section, tractate = 'berakhot', railSpans, wholeKeys, mode, highlight, activeSpanKey, compact, onOpen, onNavigateSection, footer } = props;
+  const { section, tractate = 'berakhot', railSpans, wholeKeys, mode, highlight, activeSpanKey, compact, onOpen, onNavigateSection } = props;
   const rowEls = useRef(new Map<number, HTMLElement>());
   const columnRef = useRef<HTMLDivElement>(null);
   const gutter = railWidth(compact);
@@ -122,7 +122,6 @@ export function ReaderPane(props: ReaderPaneProps) {
       <div className="mt-8 border-t border-rule pt-4">
         <SectionNav section={section} onNavigate={onNavigateSection} position="bottom" />
       </div>
-      {footer}
     </div>
   );
 }

@@ -123,13 +123,12 @@ yefeh-einayim/
 │   │   ├── UpdatesPage.tsx              # Updates & Roadmap at `/updates`: stat strip, What’s live / Coming next, collapsible Coverage by Seder; reads coverage.json & shasCatalog.ts (D-033, D-045)
 │   │   ├── ConnectionsPage.tsx          # Macro Book-Level Connections Explorer at `/connections` (pure SVG 4-corpus ring + inspector; D-037)
 │   │   ├── TopBar.tsx                   # Clickable brand home link, Talmud switcher, dynamic location picker, Prev/Next, icon filters, display toggle, ע / E switch, tractate picker (D-024, D-031)
-│   │   ├── ReaderPane.tsx               # Primary reading column with Mesoret HaShas margin rail
+│   │   ├── ReaderPane.tsx               # Primary reading column with Mesoret HaShas margin rail; ends at the Prev/Next row, no attribution footer (D-047)
 │   │   ├── MarginRail.tsx               # Source icons + vertical span brackets (44px mobile tap targets); whole-section badges at the top beside line 1, no bracket (D-046)
 │   │   ├── SegmentRow.tsx               # Stacked RTL Hebrew above LTR English with highlight state
 │   │   ├── CompanionPane.tsx            # Right-hand 50/50 split window (desktop) / half-height bottom drawer (mobile); provenance credit + dibbur hamatchil/note
 │   │   ├── ParallelCard.tsx             # Preview card or expanded passage with muted 1-line context + Sefaria link
-│   │   ├── AboutDialog.tsx              # About Bein haTalmudim modal (D-021)
-│   │   └── AttributionFooter.tsx        # Sefaria, William Davidson (CC-BY-NC), Guggenheimer (CC-BY) + used companion editions; About link
+│   │   └── AboutDialog.tsx              # About Bein haTalmudim modal (D-021) and the full Sefaria sources & licenses: non-affiliation, badge, CC-BY links notice + usage guidelines, edition-license note, William Davidson (CC-BY-NC, non-commercial), Guggenheimer (CC-BY), used companion editions, snapshot date (D-047)
 │   ├── App.tsx                          # URL-driven layout and double-window state
 │   ├── index.css                        # Tailwind import, fonts, colour tokens
 │   └── main.tsx
@@ -143,7 +142,7 @@ yefeh-einayim/
     ├── hebrewDiff.test.ts               # Diff normalization, leading-waw/orthographic rules, Moed Katan 7b:6-7 vs Tosefta Negaim 8:7, Berakhot pairs, low-overlap guard (D-020, D-039)
     ├── homePreview.test.ts              # Home preview vs built Berakhot 30a data: real ids, spans, sources, counts, verbatim Hebrew excerpts (D-045)
     ├── i18n.test.ts                     # Dictionary completeness, no English in Hebrew strings, numerals, Hebrew citations
-    ├── ui.test.tsx                      # Reader behaviour in jsdom (RTL, rail, pills, pivot, drawer, prefs, footer)
+    ├── ui.test.tsx                      # Reader behaviour in jsdom (RTL, rail, pills, pivot, drawer, prefs, About sources & licenses)
     ├── uiBoundary.test.ts               # Components never fetch / reach Sefaria / bypass SafeHtml
     ├── setup.ts
     ├── helpers/inMemoryData.ts          # Builds public/data in memory for data-layer tests
