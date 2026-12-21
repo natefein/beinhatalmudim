@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "15 net-new parallels and 28 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-39a-49b.review.md.",
+    "19 net-new parallels and 29 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-39a-49b.review.md.",
     "Shabbat 40b and 49a (Hebrew + English) are in raw/mh-cache for the curated reverses of the Yerushalmi Berakhot pairs.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (D-050)."
   ],
@@ -412,6 +412,113 @@
       "rawCitation": "שוח\"ט ק\"ג",
       "note": null,
       "verification": "Midrash Tehillim 103:6: \"תפלין צריכין גוף נקי כאלישע בעל כנפים … גזרה מלכות הרשעה שכל המניח תפלין יפצעו את מוחו … ונמצאו כנפי יונה\" (Bavli 49a:6-7)."
+    },
+    {
+      "id": "ye-sha-40b-mid-01",
+      "seedIds": [
+        "ye-sha-40b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "40b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 40b:3"
+      },
+      "sourceAnchor": "מיחם אדם אלונטית",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 80:9",
+        "work": "Bereshit Rabbah",
+        "section": "80",
+        "startSegment": 9,
+        "endSegment": 9,
+        "heRef": "בראשית רבה פ׳:ט׳"
+      },
+      "rawCitation": "ב\"ר פ\"פ",
+      "note": null,
+      "verification": "Bereshit Rabbah 80:9: \"מחמם אדם אלונתית ונותנה על גבי מכתו בשבת, ולא יטל ערבה מלאה חמין ויתנה על כרסו בשבת\" = Bavli 40b:3 \"מיחם אדם אלונטית ומניחה על בני מעים בשבת, ובלבד שלא יביא קומקומוס של מים חמין\"."
+    },
+    {
+      "id": "ye-sha-40b-yt-06",
+      "seedIds": [
+        "ye-sha-40b-yt-06",
+        "ye-sha-40b-yt-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "40b",
+        "startSegment": 9,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 40b:9-10"
+      },
+      "sourceAnchor": "בתלמידו של ר\"מ",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Avodah Zarah 3:4:2",
+        "work": "Jerusalem Talmud Avodah Zarah",
+        "section": "3:4",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "ע\"ז פ\"ג ה\"ד",
+      "note": null,
+      "verification": "JT Avodah Zarah 3:4:2: \"שואלין הילכות המרחץ בבית המרחץ. הילכות בית הכסא בבית הכסא. כהדא רבי שמעון בן לעזר עאל מיסחי עם רבי מאיר. אמר ליה. מהו שנדיח. אמר ליה. אסור. מהו שנקניח. אמר ליה. אסור\" = Bavli 40b:9-10 (Torah thought in the bathhouse; \"מעשה בתלמידו של רבי מאיר … להדיח קרקע … אין מדיחין. לסוך לו קרקע … אין סכין\"). Yefeh Einayim's two 40b rows cite this halakha."
+    },
+    {
+      "id": "ye-sha-46a-mid-01",
+      "seedIds": [
+        "ye-sha-46a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "46a",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 46a:2"
+      },
+      "sourceAnchor": "חוליות בין גדולה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Devarim Rabbah 3:1",
+        "work": "Devarim Rabbah",
+        "section": "3",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "דברים רבה ג׳:א׳"
+      },
+      "rawCitation": "עי' דב\"ר פפ\"ג דבעי לה ופשיט ממשמרכיב קני מנורה בשבת חייב",
+      "note": null,
+      "verification": "Devarim Rabbah 3:1: \"אדם מישראל שיש לו מנורה שעשויה פרקים פרקים, מהו לטלטלה בשבת, כך שנו חכמים המרכיב קני מנורה בשבת חיב חטאת\" = Bavli 46a:2 (a menorah \"של חוליות … אסורה לטלטלה\"). The scan reads \"עי' דב\"ר פפ\"ג דבעי לה ופשיט ממשמרכיב קני מנורה\"."
+    },
+    {
+      "id": "ye-sha-46b-yt-02",
+      "seedIds": [
+        "ye-sha-46b-yt-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "46b",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 46b:4"
+      },
+      "sourceAnchor": "מפירין נדרים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Nedarim 10:8:4",
+        "work": "Jerusalem Talmud Nedarim",
+        "section": "10:8",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "ירושלמי נדרים פ\"י ה\"ח",
+      "note": null,
+      "verification": "JT Nedarim 10:8:4: \"תמן תנינן. מפירין נדרים בשבת … ונשאלין נדרים שהן לצורך השבת\" = Bavli 46b:4 \"מפירין נדרים בשבת, ונשאלין לנדרים שהן לצורך השבת\"."
     }
   ],
   "corroborations": [
@@ -687,6 +794,18 @@
       "existingId": "p-shabbat-49b.1_15--jerusalem-talmud-shabbat-4.2.8",
       "rawCitation": "בירושלמי מוכח כפר\"ח דבשבת היה ולא כפרש\"י בחול",
       "verification": "JT 4:2:8: \"רבי חנינה בשם רבי ישמעאל בירבי יוסי. אבא שלחא הוה … קשרו לכם ראשי גיזיות ואתם מותרין לטלטלן למחר\" — \"למחר\" shows it was on Shabbat, as Yefeh Einayim reads it (Bavli 49a:14-49b:1)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-45b-yt-02",
+        "ye-sha-45b-yt-01"
+      ],
+      "anchorLine": "Shabbat 45b:2",
+      "sourceAnchor": "אלו הן מדבריות",
+      "existingId": "p-shabbat-45b.1_11--jerusalem-talmud-beitzah-5.8.2",
+      "rawCitation": "בירושלמי סוף ביצה הברייתא בשינוי",
+      "verification": "JT Beitzah 5:8:2: \"אילו הן המדבריות. אילו שהן יוצאות בפסח ונכנסות ברביעה … רבי אומר\" — the baraita \"בשינוי\" — after the mishnah \"אין משקין ושוחטין את המדבריות\" (5:8:1) (Bavli 45b:2).",
+      "numberingNote": "Yefeh Einayim cites \"סוף ביצה\" (seeded as 5:7, and the mishnah row as 5:1); Sefaria/Guggenheimer numbering is 5:8:1-2."
     },
     {
       "seedIds": [

@@ -967,3 +967,33 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags left on Batch 4.
   - **349/349** pass; typecheck and build are clean.
 - **Reason:** The next stretch of Shabbat, at the same verification standard. What the local text cannot confirm is listed and queued for one Mac fetch.
+
+#### D-055: Yefeh Einayim on Shabbat — Batch 4b (39a–49b)
+
+- **Date:** 2026-12-21
+- **Extends:** D-054.
+- **Decision:**
+  - **Fetch:** the 19-request Batch 4b fetch landed (147 cached, 19 downloaded, 0 errors). Its 14 held rows, and 46a "חוליות", were checked against the new texts in `raw/ye-sources/` (still gitignored).
+  - **46a:** the scan reads "עי' דב"ר פפ"ג דבעי לה ופשיט ממשמרכיב קני מנורה בשבת חייב", so the seed row now cites Devarim Rabbah 3 (not Bereshit Rabbah 83).
+  - **Net-new (4 entries, from 5 rows), attributed to Yefeh Einayim / יפה עיניים:**
+    - Devarim Rabbah 3:1 (46a:2, a menorah "שעשויה פרקים פרקים").
+    - Bereshit Rabbah 80:9 (40b:3, "מחמם אדם אלונתית").
+    - JT Avodah Zarah 3:4:2 (40b:9-10, "שואלין הילכות המרחץ בבית המרחץ" and R. Shimon ben Elazar with R. Meir in the bathhouse; both 40b rows).
+    - JT Nedarim 10:8:4 (46b:4, "מפירין נדרים בשבת").
+  - **Corroboration (1, from 2 rows):** the existing 45b ↔ JT Beitzah 5:8:2 link (the "אלו הן מדבריות" baraita, cited as "סוף ביצה"). The earlier-held "אין משקין" row folds in; its mishnah is 5:8:1.
+  - **Recorded, not ingested (2):** "כלי שני אינו מבשל" (Chullin 104b:5) and "לדברי האוסר מתיר, לדברי המתיר אוסר" (Chullin 75a:15), both stock principles or formulas (D-049).
+  - **Still held (7):**
+    - No matching passage: Bekhorot 54a, Eruvin 8a, Kiddushin 18b and Eruvin 48b.
+    - Related only: JT Yoma 3:5:4 and JT Shabbat 18:1:7.
+    - Pesikta Rabbati 3:1, which stays held together with Tanchuma Nasso 29. The scan cites both ("ועי' … לענין נ"ח") for the הוקצה למצוה analogy on Chanukah oil, not as a sukkah parallel.
+  - **Batch 4 totals:** 84 rows = 19 net-new entries (22 rows) + 29 corroborations (30 rows) + 17 recorded + 15 held.
+  - **Result:**
+    - Shabbat Yefeh Einayim **150** over `2a–49b`.
+    - Yefeh Einayim **334**; **53,810** parallels; **8,443** data files.
+    - `/updates` shows Shabbat as "150 · in progress · 2a–49b" / "בתהליך · ב׳ ע״א–מ״ט ע״ב". 0 requests from `/`; no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 4 has 19 entries + 29 corroborations, and the Shabbat count is 32 + 40 + 52 + 26.
+  - `tests/ui.test.tsx`: the `/updates` cell shows 150.
+  - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags on Batch 4.
+  - **349/349** pass; typecheck and build are clean.
+- **Reason:** It closes the rows the Batch 4 fetch was waiting on, at the same verification standard. A conceptual analogy the scan marks with "ועי'" is not treated as a parallel.

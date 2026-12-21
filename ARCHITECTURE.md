@@ -153,7 +153,7 @@ yefeh-einayim/
     ├── sefariaLiveClient.test.ts        # Live v3 parsing, Google Translate filter, IndexedDB cache/fallback (D-028)
     ├── hybridRepository.test.ts         # Static Berakhot vs live tractate routing, snippet fallback & D-005 zero-link-fetch guarantee (D-028–D-030)
     ├── liveBaselineParallels.test.ts    # Offline verification of all 47 live tractates' baseline parallels & zero dangling reverseIds (D-030, D-035, D-036, D-038, D-040, D-042, D-043)
-    ├── liveYefehEinayim.test.ts         # Shabbat 2a–49b Yefeh Einayim (batches 2a-11b, 11b-26a, 26a-38b, 39a-49b; one block per later batch): rows trace to one seed row, provenance + reverse symmetry, id-exact corroborations on both sides (no pair or credit repeated across batches), bavli-other reverses with HE+EN snippets, 1/48 complete (D-048–D-054)
+    ├── liveYefehEinayim.test.ts         # Shabbat 2a–49b Yefeh Einayim (batches 2a-11b, 11b-26a, 26a-38b, 39a-49b; one block per later batch): rows trace to one seed row, provenance + reverse symmetry, id-exact corroborations on both sides (no pair or credit repeated across batches), bavli-other reverses with HE+EN snippets, 1/48 complete (D-048–D-055)
     ├── toseftaKifshutah.test.ts         # Offline verification of TK parallels, clickable provenance & zero prose across all 33 Lieberman tractates (D-032, D-035, D-036, D-038, D-040)
     ├── catalogQuality.test.ts           # Cross-catalog symmetry, 0 exact/±1 Tosefta collisions, MH stub, Tier 2 snap-rescue & D-039 split-baraita span expansion invariants (D-034, D-039)
     └── pipeline.test.ts                 # Range normalization, deduplication, footnote stripping, and boundary checks
