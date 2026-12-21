@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.5.2",
     "reverseId": "p-jerusalem-talmud-shabbat-2.5.2--shabbat-30a.1_9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מותר מיבעי לי'"
+      }
+    ]
   },
   {
     "id": "p-shabbat-30a.4--jerusalem-talmud-ketubot-12.3.2",
@@ -59,7 +65,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.12.3.2",
     "reverseId": "p-jerusalem-talmud-ketubot-12.3.2--shabbat-30a.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "כיון שמת אדם"
+      }
+    ]
   },
   {
     "id": "p-shabbat-30a.4--jerusalem-talmud-kilayim-9.3.2",
@@ -90,7 +102,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kilayim.9.3.2",
     "reverseId": "p-jerusalem-talmud-kilayim-9.3.2--shabbat-30a.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "כיון שמת אדם"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-30a.7--y-4.3.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "30a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 30a:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:3",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:3:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כ\"ד רננות",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.3.9",
+    "reverseId": "p-y-4.3.9--shabbat-30a.7",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-30a.7--bamidbar-rabbah-14.3",
@@ -122,7 +170,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.14.3",
     "reverseId": null,
-    "snippetId": "Bamidbar Rabbah 14:3"
+    "snippetId": "Bamidbar Rabbah 14:3",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "כשבנה שלמה את בהמ\"ק"
+      }
+    ]
   },
   {
     "id": "p-shabbat-30a.7--bamidbar-rabbah-15.13",
@@ -154,7 +208,44 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.15.13",
     "reverseId": null,
-    "snippetId": "Bamidbar Rabbah 15:13"
+    "snippetId": "Bamidbar Rabbah 15:13",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "כשבנה שלמה את בהמ\"ק"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-30a.7--midrash-tanchuma-beha-alotcha-9.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "30a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 30a:7"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Beha'alotcha 9",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Midrash Tanchuma, Beha'alotcha 9:1",
+      "heRef": "מדרש תנחומא, בהעלותך ט׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כשבנה שלמה את בהמ\"ק",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Beha'alotcha.9.1",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Beha'alotcha 9:1",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-30a.7--shemot-rabbah-8.1",
@@ -189,6 +280,37 @@
     "snippetId": "Shemot Rabbah 8:1"
   },
   {
+    "id": "p-shabbat-30a.8--bereshit-rabbah-35.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "30a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 30a:8"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 35",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bereshit Rabbah 35:3",
+      "heRef": "בראשית רבה ל״ה:ג׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "דאחיל להו עון דיוה\"כ",
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.35.3",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 35:3",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-30a.9--kohelet-rabbah-5.10.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -218,7 +340,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.5.10.2",
     "reverseId": null,
-    "snippetId": "Kohelet Rabbah 5:10:2"
+    "snippetId": "Kohelet Rabbah 5:10:2",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אמר דוד לפני הקב\"ה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-30a.9--ruth-rabbah-3.2",
@@ -250,6 +378,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Ruth_Rabbah.3.2",
     "reverseId": null,
-    "snippetId": "Ruth Rabbah 3:2"
+    "snippetId": "Ruth Rabbah 3:2",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אמר דוד לפני הקב\"ה"
+      }
+    ]
   }
 ]

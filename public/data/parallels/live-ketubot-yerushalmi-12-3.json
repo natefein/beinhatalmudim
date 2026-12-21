@@ -91,7 +91,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.30a.4",
     "reverseId": "p-shabbat-30a.4--jerusalem-talmud-ketubot-12.3.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-ketubot-12.3.3--ketubot-103a.8_10",
@@ -594,6 +599,36 @@
     "sefariaUrl": "https://www.sefaria.org/Sukkah.53a.1-13",
     "reverseId": "p-sukkah-53a.1_13--jerusalem-talmud-ketubot-12.3.14",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-ketubot-12.3.16--shabbat-35a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "12:3",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Ketubot 12:3:16"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "35a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 35a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.35a.6",
+    "reverseId": "p-shabbat-35a.6--jerusalem-talmud-ketubot-12.3.16",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-jerusalem-talmud-ketubot-12.3.16--bamidbar-rabbah-19.26",

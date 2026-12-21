@@ -148,7 +148,9 @@ export function buildLiveYefehEinayimEntries(opts: {
       if (!tr.heRef) throw new LiveYefehEinayimError(`raw/${file}: Midrash entry ${a.id} needs Sefaria's Hebrew reference (heRef)`);
       const target: RefRange = {
         corpus: 'midrash',
-        book: tr.work,
+        // A complex Sefaria title ("Midrash Tanchuma, Beha'alotcha") files under its book ("Midrash Tanchuma"), as the
+        // baseline Midrash entries do; the section id keeps the full node name (D-051).
+        book: tr.work.split(', ')[0]!,
         sectionId: `${tr.work} ${tr.section}`,
         startSegment: tr.startSegment,
         endSegment: tr.endSegment,

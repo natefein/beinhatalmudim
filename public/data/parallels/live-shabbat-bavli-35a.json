@@ -123,7 +123,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.42.3",
     "reverseId": null,
-    "snippetId": "Sifrei Bamidbar 42:3"
+    "snippetId": "Sifrei Bamidbar 42:3",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מ' סאה בלח"
+      }
+    ]
   },
   {
     "id": "p-shabbat-35a.3--sifrei-zuta-midrashah-shel-lod-mishnayot-in-sifrei-zuta-62",
@@ -154,6 +160,36 @@
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Zuta;_Midrashah_shel_Lod,_Mishnayot_in_Sifrei_Zuta.62",
     "reverseId": null,
     "snippetId": "Sifrei Zuta; Midrashah shel Lod, Mishnayot in Sifrei Zuta 62"
+  },
+  {
+    "id": "p-shabbat-35a.6--jerusalem-talmud-ketubot-12.3.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "35a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 35a:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "12:3",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Ketubot 12:3:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "א\"ר חייא הרוצה",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.12.3.16",
+    "reverseId": "p-jerusalem-talmud-ketubot-12.3.16--shabbat-35a.6",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-35a.6--jerusalem-talmud-kilayim-9.3.16",
@@ -187,6 +223,37 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-35a.6--kohelet-rabbah-5.8.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "35a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 35a:6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Kohelet Rabbah",
+      "sectionId": "Kohelet Rabbah 5:8",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Kohelet Rabbah 5:8:5",
+      "heRef": "קוהלת רבה ה׳:ח׳:ה׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "א\"ר חייא הרוצה",
+    "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.5.8.5",
+    "reverseId": null,
+    "snippetId": "Kohelet Rabbah 5:8:5",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-35a.6--vayikra-rabbah-22.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -216,6 +283,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.22.4",
     "reverseId": null,
-    "snippetId": "Vayikra Rabbah 22:4"
+    "snippetId": "Vayikra Rabbah 22:4",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "א\"ר חייא הרוצה"
+      }
+    ]
   }
 ]

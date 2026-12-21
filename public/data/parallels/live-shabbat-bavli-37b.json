@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.10.2",
     "reverseId": "p-jerusalem-talmud-shabbat-1.10.2--shabbat-37b.1_9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מצטמק ויפה לו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-37b.3--tosefta-shabbat-lieberman-2.11",
@@ -96,6 +102,66 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.3.2",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 3:2"
+  },
+  {
+    "id": "p-shabbat-37b.8--jerusalem-talmud-shabbat-3.1.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "37b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 37b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "3:1",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Shabbat 3:1:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מצטמק ויפה לו",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.1.11",
+    "reverseId": "p-jerusalem-talmud-shabbat-3.1.11--shabbat-37b.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-37b.8--jerusalem-talmud-terumot-2.1.20",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "37b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 37b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Terumot",
+      "sectionId": "2:1",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Jerusalem Talmud Terumot 2:1:20"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מצטמק ויפה לו מותר",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Terumot.2.1.20",
+    "reverseId": "p-jerusalem-talmud-terumot-2.1.20--shabbat-37b.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-37b.8--tosefta-shabbat-lieberman-2.14",

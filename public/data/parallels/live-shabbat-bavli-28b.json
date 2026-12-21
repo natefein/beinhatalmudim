@@ -31,6 +31,66 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-28b.2--jerusalem-talmud-megillah-1.9.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "28b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 28b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:9",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:9:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מן המותר בפיך",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.9.12",
+    "reverseId": "p-jerusalem-talmud-megillah-1.9.12--shabbat-28b.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-28b.3_4--jerusalem-talmud-megillah-1.9.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "28b",
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 28b:3-4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:9",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:9:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "שי\"ן של תפלין",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.9.11",
+    "reverseId": "p-jerusalem-talmud-megillah-1.9.11--shabbat-28b.3_4",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-28b.6--bamidbar-rabbah-6.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -60,7 +120,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.6.3",
     "reverseId": null,
-    "snippetId": "Bamidbar Rabbah 6:3"
+    "snippetId": "Bamidbar Rabbah 6:3",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ארשב\"ל"
+      }
+    ]
   },
   {
     "id": "p-shabbat-28b.7--jerusalem-talmud-shabbat-2.3.3",
@@ -91,7 +157,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.3.3",
     "reverseId": "p-jerusalem-talmud-shabbat-2.3.3--shabbat-28b.7",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מקרן כתיב"
+      }
+    ]
   },
   {
     "id": "p-shabbat-28b.7--kohelet-rabbah-1.9.1",

@@ -1,4 +1,4 @@
-// Batch 1b / Batch 2 fetch for Yefeh Einayim on Shabbat (D-048, D-049, D-050). Run once from a machine that can reach Sefaria; the build
+// Batch 1b / Batch 2 / Batch 3 fetch for Yefeh Einayim on Shabbat (D-048 – D-051). Run once from a machine that can reach Sefaria; the build
 // never reads what this writes except the two raw/mh-cache/ files noted below, so re-running it changes no output.
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only bavli|targets|snippets]
@@ -6,7 +6,7 @@
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
 //                 scan stalls on a missing amud -> raw/ye-sources/shabbat/bavli/<amud>.json and <amud>.en.json
-//   2. targets  — the cited texts behind held-back rows (raw/shabbat-2a-11b.review.md, raw/shabbat-11b-26a.review.md):
+//   2. targets  — the cited texts behind held-back rows (raw/shabbat-<pages>.review.md for each batch):
 //                 whole Yerushalmi chapters (Guggenheimer; Vilna halakha numbers often differ, D-004), other Bavli
 //                 amudim, Midrash and Sifra sections, and Sefaria's Sifra index (exact Sifra section titles)
 //                 -> raw/ye-sources/targets/<slug>.json
@@ -112,6 +112,13 @@ const YERUSHALMI_CHAPTERS_BATCH2 = [
   'Pesachim 3', // 23b לפי שאין שורפין קדשים (3:3)
   'Bikkurim 2', // 25a דאמר ר' אבהו (2:1)
 ];
+/** Batch 3 (26a–38b): Yerushalmi chapters cited by rows with no local text (raw/shabbat-26a-38b.review.md). */
+const YERUSHALMI_CHAPTERS_BATCH3 = [
+  'Shabbat 2', // 26a (2:2), 28a / 28b / 29b (2:3), 32a (2:6) — tk-cache has only 2:1, 2:4, 2:5, 2:7
+  'Shabbat 17', // 35b מקום צנוע יש (פי"ז)
+  'Taanit 2', // 30a כ"ד רננות (2:2)
+  'Kilayim 9', // 30a כיון שמת אדם (9:3), 35a א"ר חייא הרוצה (9:4)
+];
 /** Other Bavli amudim cited by held-back rows. */
 const OTHER_BAVLI = ['Eruvin 67b', 'Eruvin 108b', 'Eruvin 100a', 'Gittin 53b', 'Chullin 30b', 'Pesachim 64a', 'Ketubot 72a', 'Ketubot 72b', 'Zevachim 15a', 'Nedarim 7a'];
 /** Batch 2: other Bavli amudim (both amudim where the printed amud is uncertain). */
@@ -129,6 +136,42 @@ const OTHER_BAVLI_BATCH2 = [
 ];
 /** Midrash sections cited by held-back rows (Sefaria titles). */
 const MIDRASH_SECTIONS = ['Bereshit Rabbah 42', 'Bereshit Rabbah 48', 'Bereshit Rabbah 84', 'Bereshit Rabbah 10', 'Bereshit Rabbah 17', 'Vayikra Rabbah 1', 'Vayikra Rabbah 9', 'Eikhah Rabbah 1', 'Sifrei Bamidbar 42', 'Devarim Rabbah 10'];
+/** Batch 3: other Bavli amudim. */
+const OTHER_BAVLI_BATCH3 = [
+  'Pesachim 36b', // 29b והדר ביה ר"ע לגבי ר"י (36a is local and has no match)
+  'Eruvin 24a', // 35b מנהג אבותיהן
+];
+/** Batch 3: Midrash and Tosefta sections (Sefaria titles). */
+const MIDRASH_SECTIONS_BATCH3 = [
+  'Bereshit Rabbah 85', // 30a שמחים שנהנו
+  'Midrash Tehillim 24', // 30a כשבנה שלמה, 30b שאין השכינה שורה
+  'Midrash Tehillim 114', // 30b עתידה א"י שתוציא
+  'Midrash Tehillim 8', // 33b תינוקות
+  'Midrash Tehillim 52', // 32b בעון נדרים
+  'Shemot Rabbah 19', // 31a אמונת זה סדר זרעים
+  'Shemot Rabbah 30', // 31a אי יראת ה'
+  'Vayikra Rabbah 37', // 32b בעון נדרים
+  'Kallah Rabbati 1', // 32b דברי ר"א בר"ש (כלה פ"א)
+  'Avot DeRabbi Natan 36', // 32b בעון חלה
+  'Avot DeRabbi Natan 38', // 32b בעון עינוי הדין
+  'Pirkei DeRabbi Eliezer 49', // 35a א"ר חייא הרוצה
+  'Sifrei Devarim 341', // 33b דא"ר גוריון
+  'Tosefta Sukkah 4', // 35b ואין הקרובין, מקום צנוע יש
+  'Midrash Tanchuma, Noach', // 31b על שלש עבירות, אמר הקב"ה
+  'Midrash Tanchuma, Vayishlach', // 32a / 32b (סי' ח')
+  'Midrash Tanchuma, Vayigash', // 31b, 33b תינוקות (סי' ב')
+  'Midrash Tanchuma, Emor', // 31b שכן בלשון יוני
+  'Midrash Tanchuma, Chukat', // 35a א"ר חייא הרוצה
+  'Midrash Tanchuma, Matot', // 35b שש תקיעות (סי' ב')
+  'Sifra, Tazria Parashat Negaim, Chapter 13', // 26b בגד אין לי, 27b השתי משישלה
+  'Sifra, Tazria Parashat Negaim, Chapter 14', // 28a ריבה עור בהמה טמאה
+  'Sifra, Shemini, Chapter 6', // 35a מ' סאה בלח
+  'Sifra, Kedoshim, Chapter 4', // 31a דעלך סני
+  'Sifra, Bechukotai, Chapter 1', // 30b פירות בכל יום
+  'Sifra, Vayikra Dibbura DeNedavah, Chapter 10', // 38b כופה
+];
+/** Sefaria indexes for complex titles whose node names the Batch 2 fetch could not guess (HTTP 400). */
+const INDEXES = ['Sifra', 'Midrash Tanchuma', 'Mekhilta DeRabbi Yishmael'];
 /** Batch 2: Midrash, Mekhilta and Tosefta sections (Sefaria titles; Tanchuma by parashah, Mekhilta by verse). */
 const MIDRASH_SECTIONS_BATCH2 = [
   'Midrash Tanchuma, Acharei Mot', // 12b ששכינה למעלה מראשותיו
@@ -173,7 +216,7 @@ export function shabbatYeJobs(): Job[] {
     jobs.push(...davidson('bavli', `Shabbat ${amud}`, join(OUT, 'shabbat', 'bavli', amud)));
   }
 
-  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2]) {
+  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3]) {
     const ref = `Jerusalem Talmud ${ch}`;
     jobs.push({
       group: 'targets',
@@ -183,8 +226,8 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) ? null : 'no Guggenheimer Hebrew in response'),
     });
   }
-  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS]) {
+  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,
@@ -193,13 +236,15 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he') ? null : 'no Hebrew text in response'),
     });
   }
-  jobs.push({
-    group: 'targets',
-    label: 'Sifra index (section titles)',
-    base: join(OUT, 'targets', 'index_Sifra'),
-    url: `${API}/v2/raw/index/Sifra`,
-    check: (b) => (b && !b.error ? null : 'no index in response'),
-  });
+  for (const title of INDEXES) {
+    jobs.push({
+      group: 'targets',
+      label: `${title} index (node titles)`,
+      base: join(OUT, 'targets', `index_${slug(title)}`),
+      url: `${API}/v2/raw/index/${enc(title)}`,
+      check: (b) => (b && !b.error ? null : 'no index in response'),
+    });
+  }
 
   for (const amud of ['9b', '11a']) {
     jobs.push(...davidson('snippets', `Shabbat ${amud}`, join(RAW, MH_CACHE_DIR, mhCacheStem('Shabbat', amud))));

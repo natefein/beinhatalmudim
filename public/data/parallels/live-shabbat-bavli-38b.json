@@ -59,7 +59,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.1.13",
     "reverseId": "p-jerusalem-talmud-shabbat-3.1.13--shabbat-38b.1_12",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "דא\"ר אושעי'"
+      }
+    ]
   },
   {
     "id": "p-shabbat-38b.1_12--jerusalem-talmud-shabbat-3.1.14",
@@ -247,6 +253,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.2.1",
     "reverseId": "p-jerusalem-talmud-shabbat-3.2.1--shabbat-38b.5",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-38b.10--jerusalem-talmud-shabbat-3.3.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "38b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 38b:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "3:3",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Shabbat 3:3:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ר' יוסי מתיר",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.3.6",
+    "reverseId": "p-jerusalem-talmud-shabbat-3.3.6--shabbat-38b.10",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-38b.10_11--jerusalem-talmud-shabbat-3.3.1",

@@ -66,6 +66,9 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Shabbat 2:11:3",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.2.11.3"
+      },
+      {
+        "source": "yefeh-einayim"
       }
     ]
   },
@@ -361,7 +364,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.37a.1-11",
     "reverseId": "p-shabbat-37a.1_11--jerusalem-talmud-shabbat-3.1.9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-3.1.10--bava-kamma-71a.1_23",
@@ -653,6 +661,36 @@
     "snippetId": "Tosefta Shabbat (Lieberman) 2:16"
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-3.1.11--shabbat-37b.8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "3:1",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Shabbat 3:1:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "37b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 37b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.37b.8",
+    "reverseId": "p-shabbat-37b.8--jerusalem-talmud-shabbat-3.1.11",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-3.1.11--shabbat-38a.1_10",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -884,7 +922,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.38b.1-12",
     "reverseId": "p-shabbat-38b.1_12--jerusalem-talmud-shabbat-3.1.13",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-3.1.14--shabbat-38b.1_12",

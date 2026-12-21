@@ -229,7 +229,9 @@ describe('refRange helpers', () => {
     // + 1,207 live parallel files for Seder Kodashim (9 Bavli-only tractates) and Niddah, incl. newly populated
     //   cross-Seder sections on existing tractates (D-043),
     // + 1 newly populated section (Nedarim 7a) from the Shabbat 2a–11b Yefeh Einayim batch (D-048).
-    expect(builtFiles().size).toBe(8435);
+    // + 4 curated Shabbat snippets (3a, 9b.1, 9b.3, 11a.8) for Yerushalmi Berakhot reverses (D-049),
+    // + 5 more (30a.7, 32b.8, 34b.3, 35b.2, 35b.3) from Batch 3 (D-051).
+    expect(builtFiles().size).toBe(8440);
   });
 });
 

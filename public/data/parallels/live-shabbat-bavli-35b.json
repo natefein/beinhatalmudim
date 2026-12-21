@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.12.4",
     "reverseId": "p-jerusalem-talmud-beitzah-1.12.4--shabbat-35b.1_9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מקום צנוע יש"
+      }
+    ]
   },
   {
     "id": "p-shabbat-35b.1_9--jerusalem-talmud-shabbat-15.3.6",
@@ -93,6 +99,36 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-35b.2--y-1.1.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "35b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 35b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כוכב א' יום",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.6",
+    "reverseId": "p-y-1.1.6--shabbat-35b.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-35b.2--shemot-rabbah-14.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -123,6 +159,36 @@
     "sefariaUrl": "https://www.sefaria.org/Shemot_Rabbah.14.3",
     "reverseId": null,
     "snippetId": "Shemot Rabbah 14:3"
+  },
+  {
+    "id": "p-shabbat-35b.3--y-1.1.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "35b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 35b:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "העושה מלאכה בשני בהש\"מ",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.7",
+    "reverseId": "p-y-1.1.7--shabbat-35b.3",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-35b.9--jerusalem-talmud-shabbat-17.1.5",

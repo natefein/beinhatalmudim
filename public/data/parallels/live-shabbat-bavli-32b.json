@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.6.2",
     "reverseId": "p-jerusalem-talmud-shabbat-2.6.2--shabbat-32b.1_9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בעון נדרים"
+      }
+    ]
   },
   {
     "id": "p-shabbat-32b.2--jerusalem-talmud-ketubot-7.6.3",
@@ -187,7 +193,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.5.5.1",
     "reverseId": null,
-    "snippetId": "Kohelet Rabbah 5:5:1"
+    "snippetId": "Kohelet Rabbah 5:5:1",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בעון נדרים"
+      }
+    ]
   },
   {
     "id": "p-shabbat-32b.4--chullin-118b.15_16",
@@ -252,6 +264,36 @@
     "sefariaUrl": "https://www.sefaria.org/Pesikta_Rabbati.36.1",
     "reverseId": null,
     "snippetId": "Pesikta Rabbati 36:1"
+  },
+  {
+    "id": "p-shabbat-32b.8--y-9.5.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "32b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 32b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:5",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מאי עד בלי די",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.16",
+    "reverseId": "p-y-9.5.16--shabbat-32b.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-32b.8--jerusalem-talmud-taanit-3.9.2",
@@ -346,7 +388,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.12.11",
     "reverseId": null,
-    "snippetId": "Bamidbar Rabbah 12:11"
+    "snippetId": "Bamidbar Rabbah 12:11",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מאי עד בלי די"
+      }
+    ]
   },
   {
     "id": "p-shabbat-32b.8--esther-rabbah-10.15",
@@ -379,5 +427,36 @@
     "sefariaUrl": "https://www.sefaria.org/Esther_Rabbah.10.15",
     "reverseId": null,
     "snippetId": "Esther Rabbah 10:15"
+  },
+  {
+    "id": "p-shabbat-32b.8--vayikra-rabbah-35.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "32b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 32b:8"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Vayikra Rabbah",
+      "sectionId": "Vayikra Rabbah 35",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Vayikra Rabbah 35:12",
+      "heRef": "ויקרא רבה ל״ה:י״ב"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מאי עד בלי די",
+    "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.35.12",
+    "reverseId": null,
+    "snippetId": "Vayikra Rabbah 35:12",
+    "provenance": "yefeh-einayim"
   }
 ]

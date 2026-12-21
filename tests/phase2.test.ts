@@ -178,9 +178,10 @@ describe('Yefeh Einayim approved batches (D-026)', () => {
     // Three approved pairs are already in Sefaria's graph and merge as Sefaria entries, keeping the dibbur
     // hamatchil (D-026): Berakhot 10b:28 <-> JT 1:1:18, Berakhot 21a:13 <-> JT 1:1:4 (both directions) and
     // Berakhot 38a:14 -> Bereshit Rabbah 15:7. So 94 of 95 Midrash entries and 28 of 30 Yerushalmi pairs stay curated.
-    // Plus 4 curated reverse entries from the live Shabbat batch (D-048, Batch 1b): Yerushalmi Berakhot 1:2:8, 1:2:9,
-    // 2:6:3 and 4:1:16 -> Shabbat, each pointing at the live Bavli as 'bavli-other' (tests/liveYefehEinayim.test.ts).
-    expect(ye).toHaveLength(94 + 56 + 4);
+    // Plus curated reverse entries from the live Shabbat batches, each pointing at the live Bavli as 'bavli-other'
+    // (tests/liveYefehEinayim.test.ts): 4 from Batch 1b (Yerushalmi Berakhot 1:2:8, 1:2:9, 2:6:3, 4:1:16) and 5 from
+    // Batch 3 (D-051: 1:1:6, 1:1:7, 1:1:11, 4:3:9, 9:5:16).
+    expect(ye).toHaveLength(94 + 56 + 4 + 5);
     expect(result.counts['entries.mergedAcrossProvenance']).toBe(5);
     for (const a of approvedEntries) {
       const e =
@@ -227,7 +228,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
     const provenances = new Set(result.entries.map((e) => e.provenance));
     expect(provenances).toEqual(new Set([undefined, 'mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah']));
     expect(result.counts['provenance.mesorat-hashas.direct-talmud']).toBe(190);
-    expect(result.counts['provenance.yefeh-einayim.direct-talmud']).toBe(56 + 4); // + 4 Yerushalmi Berakhot -> Shabbat (D-048)
+    expect(result.counts['provenance.yefeh-einayim.direct-talmud']).toBe(56 + 4 + 5); // + Yerushalmi Berakhot -> Shabbat (D-049, D-051)
     expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(94);
     expect(result.counts['provenance.tosefta-kifshutah.tosefta']).toBe(32);
     expect(result.counts['provenance.tosefta-kifshutah.direct-talmud']).toBe(2);
@@ -249,7 +250,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
         expect(hidden.filter((e) => e.provenance)).toEqual([]);
       }
     }
-    expect(curated).toBe(190 + 154 + 34); // Yefeh Einayim: 150 Berakhot + 4 Yerushalmi Berakhot -> Shabbat (D-048)
+    expect(curated).toBe(190 + 159 + 34); // Yefeh Einayim: 150 Berakhot + 9 Yerushalmi Berakhot -> Shabbat (D-049, D-051)
     const yer = await service.getParallelsCovering('yerushalmi', '2:8', 6, 7);
     expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(true);
   });

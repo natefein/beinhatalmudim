@@ -156,7 +156,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.17.5",
     "reverseId": null,
-    "snippetId": "Bamidbar Rabbah 17:5"
+    "snippetId": "Bamidbar Rabbah 17:5",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "וראיתם אותו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-27b.2_3--menachot-43a.19_21",
@@ -189,6 +195,37 @@
     "reverseId": "p-menachot-43a.19_21--shabbat-27b.2_3",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-27b.2_3--sifrei-bamidbar-115.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "27b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 27b:2-3"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Bamidbar",
+      "sectionId": "Sifrei Bamidbar 115",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifrei Bamidbar 115:1",
+      "heRef": "ספרי במדבר קט״ו:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "הרי כסות סומא אמור",
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.115.1",
+    "reverseId": null,
+    "snippetId": "Sifrei Bamidbar 115:1",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-27b.7--jerusalem-talmud-shabbat-2.3.1",

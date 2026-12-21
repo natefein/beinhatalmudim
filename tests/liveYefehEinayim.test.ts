@@ -1,4 +1,4 @@
-// D-048 / D-049 / D-050: Yefeh Einayim on live tractates — Shabbat 2a–11b (Batches 1 and 1b) and 11b–26a (Batch 2). Every approved entry is emitted with
+// D-048 – D-051: Yefeh Einayim on live tractates — Shabbat 2a–11b (Batches 1 and 1b), 11b–26a (Batch 2), 26a–38b (Batch 3). Every approved entry is emitted with
 // Yefeh Einayim provenance and a symmetric reverse entry; every corroboration credits Yefeh Einayim on both
 // directions of an existing parallel without duplicating it; /updates keeps 1/48 complete with Shabbat in progress.
 
@@ -19,10 +19,20 @@ const batch = JSON.parse(readFileSync(resolve(RAW, 'shabbat-2a-11b.approved.json
 };
 const seed = JSON.parse(readFileSync(resolve(RAW, 'shabbat-2a-11b.yefeh-einayim.json'), 'utf8')) as { entries: { id: string }[] };
 type Batch = typeof batch;
-const batch2 = JSON.parse(readFileSync(resolve(RAW, 'shabbat-11b-26a.approved.json'), 'utf8')) as Batch;
-const seed2 = JSON.parse(readFileSync(resolve(RAW, 'shabbat-11b-26a.yefeh-einayim.json'), 'utf8')) as {
-  entries: { id: string; targetCategory: string }[];
-};
+const loadBatch = (pages: string) => ({
+  pages,
+  batch: JSON.parse(readFileSync(resolve(RAW, `shabbat-${pages}.approved.json`), 'utf8')) as Batch,
+  seed: JSON.parse(readFileSync(resolve(RAW, `shabbat-${pages}.yefeh-einayim.json`), 'utf8')) as {
+    entries: { id: string; targetCategory: string }[];
+  },
+});
+/** Batches after 1/1b, with their approved counts (D-050: 11b–26a, D-051: 26a–38b). */
+const LATER = [
+  { ...loadBatch('11b-26a'), decision: 'D-050', entries: 14, corroborations: 33 },
+  { ...loadBatch('26a-38b'), decision: 'D-051', entries: 31, corroborations: 29 },
+];
+const batch2 = LATER[0]!.batch;
+const laterEntries = LATER.reduce((n, b) => n + b.batch.entries.length, 0);
 
 const all = (): Map<string, ParallelEntry> => {
   const m = new Map<string, ParallelEntry>();
@@ -64,7 +74,7 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
     const forward = [...byId.values()].filter(
       (e) => e.provenance === 'yefeh-einayim' && e.sourceRef.book === 'Shabbat' && e.sourceRef.corpus === 'bavli',
     );
-    expect(forward).toHaveLength(22 + batch2.entries.length); // Batches 1/1b (2a–11b) + Batch 2 (11b–26a)
+    expect(forward).toHaveLength(22 + laterEntries); // Batches 1/1b (2a–11b) + every later batch
     for (const a of batch.entries) {
       const e = forward.find((x) => x.sourceRef.canonicalRef === a.sourceRef.canonicalRef && x.targetRef.canonicalRef === a.targetRef.sefariaRef);
       expect(e, `${a.id} ${a.sourceRef.canonicalRef} -> ${a.targetRef.sefariaRef}`).toBeTruthy();
@@ -120,29 +130,29 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
     }
   });
 
-  it('keeps 1/48 complete on /updates, with Shabbat in progress (2a–26a)', () => {
+  it('keeps 1/48 complete on /updates, with Shabbat in progress (2a–38b)', () => {
     const cov = JSON.parse(builtFiles().get('coverage.json')!) as CoverageReport;
     const ye = cov.totals.bySource.yefehEinayim;
     expect(ye.tractates).toBe(1);
     expect(ye.inProgress).toBe(1);
     const shabbat = cov.tractates.find((t) => t.id === 'shabbat')!.sources.yefehEinayim;
-    expect(shabbat.progress).toEqual({ status: 'in-progress', pages: '2a-26a' });
-    // Batch 1/1b: 22 Bavli-side entries + 8 reverses on Yerushalmi Shabbat; Batch 2: 14 Bavli-side + 9 reverses.
-    expect(shabbat.count).toBe(30 + 23);
+    expect(shabbat.progress).toEqual({ status: 'in-progress', pages: '2a-38b' });
+    // Bavli-side entries + reverses on Yerushalmi Shabbat — Batch 1/1b: 22 + 8; Batch 2: 14 + 9; Batch 3: 31 + 4.
+    expect(shabbat.count).toBe(30 + 23 + 35);
     expect(cov.tractates.find((t) => t.id === 'berakhot')!.sources.yefehEinayim.progress?.status).toBe('complete');
     expect(ye.entries).toBe(cov.tractates.reduce((n, t) => n + t.sources.yefehEinayim.count, 0));
-    expect(amudRangeLabel('2a-26a', 'en')).toBe('2a–26a');
-    expect(MESSAGES.he.updatesYeInProgress('2a-26a')).toBe('בתהליך · ב׳ ע״א–כ״ו ע״א');
+    expect(amudRangeLabel('2a-38b', 'en')).toBe('2a–38b');
+    expect(MESSAGES.he.updatesYeInProgress('2a-38b')).toBe('בתהליך · ב׳ ע״א–ל״ח ע״ב');
   });
 });
 
-describe('Yefeh Einayim on Shabbat 11b–26a, Batch 2 (D-050)', () => {
+describe.each(LATER)('Yefeh Einayim on Shabbat $pages ($decision)', ({ pages, batch: batch2, seed: seed2, entries, corroborations }) => {
   it('traces every approved row to one seed row with local-text evidence, and uses no seed row or existing id twice', () => {
-    expect(LIVE_APPROVED_FILE.test('shabbat-11b-26a.approved.json')).toBe(true);
+    expect(LIVE_APPROVED_FILE.test(`shabbat-${pages}.approved.json`)).toBe(true);
     expect(batch2.status).toBe('approved');
     expect(batch2.tractate).toBe('shabbat');
-    expect(batch2.entries).toHaveLength(14);
-    expect(batch2.corroborations).toHaveLength(33);
+    expect(batch2.entries).toHaveLength(entries);
+    expect(batch2.corroborations).toHaveLength(corroborations);
     const seedIds = new Map(seed2.entries.map((e) => [e.id, e]));
     const used = [...batch2.entries, ...batch2.corroborations].flatMap((x) => x.seedIds);
     expect(new Set(used).size).toBe(used.length);
@@ -156,11 +166,15 @@ describe('Yefeh Einayim on Shabbat 11b–26a, Batch 2 (D-050)', () => {
     }
     const corr = batch2.corroborations.map((c) => c.existingId);
     expect(new Set(corr).size).toBe(corr.length);
-    // Batch 1 and Batch 2 never credit the same existing parallel twice.
-    for (const id of batch.corroborations.map((c) => c.existingId)) expect(corr).not.toContain(id);
+    // No two batches credit the same existing parallel or approve the same pair.
+    for (const other of [batch, ...LATER.map((b) => b.batch)].filter((b) => b !== batch2)) {
+      for (const id of other.corroborations.map((c) => c.existingId)) expect(corr).not.toContain(id);
+      const pairs = new Set(other.entries.map((e) => `${e.sourceRef.canonicalRef}|${e.targetRef.sefariaRef}`));
+      for (const e of batch2.entries) expect(pairs.has(`${e.sourceRef.canonicalRef}|${e.targetRef.sefariaRef}`)).toBe(false);
+    }
   });
 
-  it('emits every Batch 2 parallel with Yefeh Einayim provenance and a symmetric reverse, and credits every corroboration on both sides', () => {
+  it('emits every parallel of the batch with Yefeh Einayim provenance and a symmetric reverse, and credits every corroboration on both sides', () => {
     const byId = all();
     for (const a of batch2.entries) {
       const e = [...byId.values()].find(
