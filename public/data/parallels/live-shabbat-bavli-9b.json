@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-shabbat-9b.1--y-1.2.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "9b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 9b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:2",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מפסיקין לק\"ש",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.8",
+    "reverseId": "p-y-1.2.8--shabbat-9b.1",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-9b.1--jerusalem-talmud-shabbat-1.2.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -320,5 +350,35 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.4.1.14",
     "reverseId": "p-jerusalem-talmud-taanit-4.1.14--shabbat-9b.1_8",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-9b.3--y-4.1.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "9b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 9b:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:1",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:1:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אסור לטעום",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.16",
+    "reverseId": "p-y-4.1.16--shabbat-9b.3",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   }
 ]

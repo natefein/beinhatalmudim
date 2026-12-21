@@ -1,4 +1,4 @@
-// D-048: Yefeh Einayim on live tractates — Shabbat Batch 1 (2a–11b). Every approved entry is emitted with
+// D-048: Yefeh Einayim on live tractates — Shabbat 2a–11b (Batch 1, and Batch 1b with the fetched texts). Every approved entry is emitted with
 // Yefeh Einayim provenance and a symmetric reverse entry; every corroboration credits Yefeh Einayim on both
 // directions of an existing parallel without duplicating it; /updates keeps 1/48 complete with Shabbat in progress.
 
@@ -39,13 +39,19 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
       for (const id of x.seedIds) expect(seedIds.has(id), id).toBe(true);
       expect(x.verification.length).toBeGreaterThan(20);
     }
-    expect(batch.entries).toHaveLength(10);
-    expect(batch.corroborations).toHaveLength(17);
-    // Three verified Shabbat <-> Yerushalmi Berakhot pairs wait for the English text of Shabbat 9b / 11a, which their
-    // curated reverse snippet needs (every other-tractate snippet carries full English, D-026).
-    const deferred = (batch as unknown as { deferred: { id: string; blockedOn: string }[] }).deferred;
-    expect(deferred.map((d) => d.id)).toEqual(['ye-sha-9b-yt-01', 'ye-sha-9b-yt-04', 'ye-sha-11a-yt-02']);
-    for (const d of deferred) expect(d.blockedOn).toMatch(/^English text of Shabbat (9b|11a)/);
+    expect(batch.entries).toHaveLength(22);
+    expect(batch.corroborations).toHaveLength(22);
+    // Batch 1b: the three Shabbat <-> Yerushalmi Berakhot pairs deferred in Batch 1 (waiting for the English text of
+    // Shabbat 9b / 11a, which their curated reverse snippet needs, D-026) are now approved; nothing stays deferred.
+    const deferred = (batch as unknown as { deferred: { id: string }[] }).deferred;
+    expect(deferred).toEqual([]);
+    const ids = batch.entries.map((e) => e.id);
+    for (const id of ['ye-sha-9b-yt-01', 'ye-sha-9b-yt-04', 'ye-sha-11a-yt-02']) expect(ids).toContain(id);
+    // No seed row is approved twice, and no existing parallel is corroborated twice.
+    const used = [...batch.entries, ...batch.corroborations].flatMap((x) => x.seedIds);
+    expect(new Set(used).size).toBe(used.length);
+    const corr = batch.corroborations.map((c) => c.existingId);
+    expect(new Set(corr).size).toBe(corr.length);
   });
 
   it('emits every approved parallel with Yefeh Einayim provenance, its dibbur hamatchil, and a symmetric reverse', () => {
@@ -53,7 +59,7 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
     const forward = [...byId.values()].filter(
       (e) => e.provenance === 'yefeh-einayim' && e.sourceRef.book === 'Shabbat' && e.sourceRef.corpus === 'bavli',
     );
-    expect(forward).toHaveLength(10);
+    expect(forward).toHaveLength(22);
     for (const a of batch.entries) {
       const e = forward.find((x) => x.sourceRef.canonicalRef === a.sourceRef.canonicalRef && x.targetRef.canonicalRef === a.targetRef.sefariaRef);
       expect(e, `${a.id} ${a.sourceRef.canonicalRef} -> ${a.targetRef.sefariaRef}`).toBeTruthy();
@@ -71,9 +77,22 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
       expect(rev!.provenance).toBe('yefeh-einayim');
       expect(rev!.targetRef.canonicalRef).toBe(e!.sourceRef.canonicalRef);
     }
-    // Deferred pairs are not built yet.
-    expect(byId.has('p-shabbat-11a.8--y-1.2.9')).toBe(false);
-    expect(byId.has('p-y-1.2.9--shabbat-11a.8')).toBe(false);
+    // Pairs with Yerushalmi Berakhot (curated): the reverse entry points at the live Bavli as 'bavli-other' with a static
+    // snippet carrying the Hebrew and English of the Shabbat line (Batch 1b).
+    for (const [fwd, back] of [
+      ['p-shabbat-3a.2--y-2.6.3', 'p-y-2.6.3--shabbat-3a.2'],
+      ['p-shabbat-9b.1--y-1.2.8', 'p-y-1.2.8--shabbat-9b.1'],
+      ['p-shabbat-9b.3--y-4.1.16', 'p-y-4.1.16--shabbat-9b.3'],
+      ['p-shabbat-11a.8--y-1.2.9', 'p-y-1.2.9--shabbat-11a.8'],
+    ] as const) {
+      expect(byId.get(fwd)?.reverseId, fwd).toBe(back);
+      const rev = byId.get(back)!;
+      expect(rev.provenance).toBe('yefeh-einayim');
+      expect(rev.targetRef.corpus).toBe('bavli-other');
+      expect(rev.snippetId).toBeTruthy();
+      const snip = JSON.parse(builtFiles().get(`snippets/${rev.snippetId!.replace(/ /g, '_').replace(':', '.')}.json`)!) as { segments: { he: string; en: string }[] };
+      expect(snip.segments.every((g) => g.he !== '' && g.en !== '')).toBe(true);
+    }
   });
 
   it('credits Yefeh Einayim on both directions of every corroborated parallel without duplicating it', () => {
@@ -103,7 +122,7 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
     expect(ye.inProgress).toBe(1);
     const shabbat = cov.tractates.find((t) => t.id === 'shabbat')!.sources.yefehEinayim;
     expect(shabbat.progress).toEqual({ status: 'in-progress', pages: '2a-11b' });
-    expect(shabbat.count).toBe(17); // 10 Bavli-side entries + 7 reverse entries on Yerushalmi Shabbat
+    expect(shabbat.count).toBe(30); // 22 Bavli-side entries + 8 reverse entries on Yerushalmi Shabbat
     expect(cov.tractates.find((t) => t.id === 'berakhot')!.sources.yefehEinayim.progress?.status).toBe('complete');
     expect(ye.entries).toBe(cov.tractates.reduce((n, t) => n + t.sources.yefehEinayim.count, 0));
     expect(amudRangeLabel('2a-11b', 'en')).toBe('2a–11b');

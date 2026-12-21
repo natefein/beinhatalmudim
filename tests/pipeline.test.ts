@@ -37,9 +37,18 @@ beforeAll(() => {
 afterAll(() => vi.unstubAllGlobals());
 
 const allSections = (): Section[] => [...result.sections.bavli, ...result.sections.yerushalmi];
-/** Bavli <-> Yerushalmi entries. Mesoret HaShas (Bavli <-> Bavli, D-026) has its own boundary tests in phase2.test.ts. */
+/**
+ * Bavli <-> Yerushalmi entries inside Berakhot. Mesoret HaShas (Bavli <-> Bavli, D-026) has its own boundary tests in
+ * phase2.test.ts; curated entries that point at another tractate's Bavli ('bavli-other' with a static snippet: Yefeh
+ * Einayim on live Shabbat, D-048) are checked, with their live reverse entries, in liveYefehEinayim.test.ts.
+ */
 const talmudEntries = (): ParallelEntry[] =>
-  result.entries.filter((e) => (e.category === 'direct-talmud' || e.category === 'shared-mishnah') && e.provenance !== 'mesorat-hashas');
+  result.entries.filter(
+    (e) =>
+      (e.category === 'direct-talmud' || e.category === 'shared-mishnah') &&
+      e.provenance !== 'mesorat-hashas' &&
+      e.targetRef.corpus !== 'bavli-other',
+  );
 
 // ---------------------------------------------------------------- text cleaning (D-012)
 

@@ -3,6 +3,8 @@ dist/
 .DS_Store
 Yafeh Enyayim/
 raw/audits/
+# Local Yefeh Einayim verification texts fetched by scripts/fetch-shabbat-ye-texts.ts (D-048); the build never reads them
+raw/ye-sources/
 
 # Secrets: SEFARIA_API_KEY lives in .env.local (read by scripts/lib/sefariaHeaders.ts); never commit
 .env
