@@ -95,10 +95,10 @@
     {
       "id": "kilayim",
       "mode": "live",
-      "totalParallels": 285,
+      "totalParallels": 286,
       "categories": {
         "sharedMishnah": 0,
-        "directTalmud": 157,
+        "directTalmud": 158,
         "tosefta": 93,
         "midrash": 35
       },
@@ -116,8 +116,8 @@
           "count": 7
         },
         "yefehEinayim": {
-          "active": false,
-          "count": 0
+          "active": true,
+          "count": 1
         }
       }
     },
@@ -327,12 +327,12 @@
     {
       "id": "shabbat",
       "mode": "live",
-      "totalParallels": 3920,
+      "totalParallels": 3933,
       "categories": {
         "sharedMishnah": 363,
-        "directTalmud": 2198,
+        "directTalmud": 2210,
         "tosefta": 981,
-        "midrash": 378
+        "midrash": 379
       },
       "sources": {
         "baseline": {
@@ -349,10 +349,10 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 150,
+          "count": 163,
           "progress": {
             "status": "in-progress",
-            "pages": "2a-49b"
+            "pages": "2a-54b"
           }
         }
       }
@@ -737,10 +737,10 @@
     {
       "id": "nedarim",
       "mode": "live",
-      "totalParallels": 1323,
+      "totalParallels": 1324,
       "categories": {
         "sharedMishnah": 296,
-        "directTalmud": 645,
+        "directTalmud": 646,
         "tosefta": 287,
         "midrash": 95
       },
@@ -759,7 +759,7 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 3
+          "count": 4
         }
       }
     },
@@ -1404,12 +1404,12 @@
   ],
   "totals": {
     "tractatesLive": 48,
-    "totalParallels": 53810,
+    "totalParallels": 53825,
     "byCategory": {
       "sharedMishnah": 5011,
-      "directTalmud": 29124,
+      "directTalmud": 29138,
       "tosefta": 11764,
-      "midrash": 7911
+      "midrash": 7912
     },
     "bySource": {
       "baseline": {
@@ -1428,7 +1428,7 @@
       },
       "yefehEinayim": {
         "tractates": 1,
-        "entries": 334,
+        "entries": 349,
         "inProgress": 1
       }
     }

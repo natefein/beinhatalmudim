@@ -997,3 +997,55 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags on Batch 4.
   - **349/349** pass; typecheck and build are clean.
 - **Reason:** It closes the rows the Batch 4 fetch was waiting on, at the same verification standard. A conceptual analogy the scan marks with "ועי'" is not treated as a parallel.
+
+#### D-056: Yefeh Einayim on Shabbat — Batch 5 (50a–54a, through Sefaria 54b)
+
+- **Date:** 2026-12-21
+- **Extends:** D-048 – D-055.
+- **Decision:**
+  - **Batch files:**
+    - `raw/shabbat-50a-54a.yefeh-einayim.json` (51 citation rows + 4 Rashi/Tosafot anchors). Pure Rishonim notes on 51a, 51b and 53a are not rows.
+    - `raw/shabbat-50a-54a.review.md` and `raw/shabbat-50a-54a.approved.json`.
+    - The last rows of the printed 54a page anchor on Sefaria 54b:4-20, so `raw/yefeh-einayim/progress.json` marks Shabbat in progress over `2a–54b` (batch `50a-54a`).
+  - **Net-new (8), attributed to Yefeh Einayim / יפה עיניים:**
+    - Shabbat 125b:7 (50a:10, "צאו וחשבו כדי שנשב עליהן למחר"; the baraita of 50a:5 is 125b:11).
+    - JT Shabbat 3:3:4-5 and JT Kilayim 1:9:3 (51a:1, "ניטלין בשבת … דרבי שמעון היא").
+    - JT Shabbat 4:3:5 (51a:3).
+    - JT Shabbat 1:4:7 (51a:8). Yefeh Einayim prints פ"א ה"א; the wording "כל אוכל שהוא נאכל חי כמות שהוא" places it at 1:4:7, with a note naming both.
+    - JT Nedarim 6:1:4 (51a:8).
+    - JT Shabbat 5:4:4 (54b:13, "יחנונה").
+    - Vayikra Rabbah 25:1 (54b:20, "ספק בידו למחות ולא מחה").
+  - **Corroborations (15, from 21 rows), by exact id on both directions:**
+    - JT Shabbat 4:2:2 and 4:2:8, and JT Beitzah 4:3:11 (50a).
+    - JT Beitzah 2:8:2 (51b:17; 52a:2-3).
+    - JT Shabbat 5:4:7 (52a:1-3, with the 51b "הלכה כחנניה" row folded in).
+    - JT Shabbat 5:1:7 (52b:4).
+    - JT Shabbat 5:4:2 and 5:2:2 (53a).
+    - JT Shabbat 5:2:4 (53b:24-54a:1), 5:2:5 (54a:8), and 5:3:2, 5:3:3 and 5:3:4 (54a).
+    - JT Shabbat 5:4:8 (54b:4, 54b:19).
+  - **Recorded, not ingested (9):**
+    - Yalkut Shimoni (5); Mishnah Parah 2:3.
+    - Yefeh Einayim's own Berakhot cross-reference (עמ"ש) at 50b.
+    - The "ועי' מ"ק י"ב." pointer at 53a (D-055).
+    - A row cited through a Rishon (רא"ם quoting R. Yonah) at 53b.
+  - **Held (13):**
+    - 8 wait on the Batch 5b fetch.
+    - 52b:3 ↔ JT 5:1:6: the audit flagged low overlap (a different reason for the same rule).
+    - 50b: the Tosefta quoted through the Yerushalmi; Sefaria's link goes to Tosefta Demai 5:16, which is not the cited place.
+    - 51b: JT 5:1:5.
+    - 52b: JT Gittin 3:8:4 (both quote the Kelim mishnah).
+    - 53a: Bereshit Rabbah 19:1 (a related saying).
+  - **Fetch:** `scripts/fetch-shabbat-ye-texts.ts` adds 10 requests:
+    - JT Maasrot 1, Shabbat 6 and Ketubot 13.
+    - Shevuot 11a and Avodah Zarah 18a (Hebrew + English).
+    - Bereshit Rabbah 90, Midrash Tehillim 12 and Midrash Tanchuma, Mishpatim.
+  - **Result:**
+    - Shabbat Yefeh Einayim **163** over `2a–54b`.
+    - Yefeh Einayim **349**; **53,825** parallels; **8,443** data files.
+    - `/updates` stays at `1/48`, with Shabbat at "163 · in progress · 2a–54b" / "בתהליך · ב׳ ע״א–נ״ד ע״ב". 0 requests from `/`; no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts` adds a Batch 5 block (8 entries + 15 corroborations). The Shabbat count is 32 + 40 + 52 + 26 + 13, and the forward count includes the reverse of 50a:10 ↔ 125b:7, which also starts on Shabbat.
+  - `tests/ui.test.tsx`: the `/updates` cell (EN and HE) shows 163 over 2a–54b.
+  - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags on Batch 5.
+  - **351/351** pass; typecheck and build are clean.
+- **Reason:** The next stretch of Shabbat, at the same verification standard. The progress label follows where the entries actually land on Sefaria.

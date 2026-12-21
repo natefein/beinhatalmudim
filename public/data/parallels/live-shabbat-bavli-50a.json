@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.3.11",
     "reverseId": "p-jerusalem-talmud-beitzah-4.3.11--shabbat-50a.1_19",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בכל חפין"
+      }
+    ]
   },
   {
     "id": "p-shabbat-50a.1_19--jerusalem-talmud-shabbat-4.2.2",
@@ -59,7 +65,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.2.2",
     "reverseId": "p-jerusalem-talmud-shabbat-4.2.2--shabbat-50a.1_19",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בשל הפתק שנו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-50a.1_19--jerusalem-talmud-shabbat-4.2.8",
@@ -90,7 +102,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.2.8",
     "reverseId": "p-jerusalem-talmud-shabbat-4.2.8--shabbat-50a.1_19",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "חריות של דקל"
+      }
+    ]
   },
   {
     "id": "p-shabbat-50a.2--eruvin-88b.23",
@@ -293,6 +311,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.6.2",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 6:2"
+  },
+  {
+    "id": "p-shabbat-50a.10--shabbat-125b.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "50a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 50a:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "125b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 125b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ומ\"ש ר\"ב מעשה",
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.125b.7",
+    "reverseId": "p-shabbat-125b.7--shabbat-50a.10",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-50a.11--tosefta-eruvin-5.11",

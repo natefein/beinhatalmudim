@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "1.1",
+  "source": "Yefeh Einayim on Shabbat (R. Aryeh Leib Yellin)",
+  "tractate": "shabbat",
+  "sourcePages": "50a-54a",
+  "seed": "raw/shabbat-50a-54a.yefeh-einayim.json",
+  "approvedDate": "2026-12-21",
+  "status": "approved",
+  "notes": [
+    "8 net-new parallels and 15 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-50a-54a.review.md.",
+    "The last rows of the printed 54a page anchor on Sefaria Shabbat 54b:4-20.",
+    "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (D-050)."
+  ],
+  "entries": [
+    {
+      "id": "ye-sha-50a-bv-01",
+      "seedIds": [
+        "ye-sha-50a-bv-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "50a",
+        "startSegment": 10,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 50a:10"
+      },
+      "sourceAnchor": "ומ\"ש ר\"ב מעשה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Shabbat 125b:7",
+        "work": "Shabbat",
+        "section": "125b",
+        "startSegment": 7,
+        "endSegment": 7
+      },
+      "rawCitation": "לק' קכ\"ה",
+      "note": null,
+      "verification": "Bavli 50a:10 (R. Chanina ben Akiva: \"צאו וחשבו כדי שנשב עליהן למחר\") = Shabbat 125b:7 (\"פעם אחת הלך רבי למקום אחד … צאו וחשבו כדי שנשב עליהן למחר, ולא הצריכן רבי למעשה\"); the baraita of 50a:5 is 125b:11 — Yefeh Einayim's \"לק' קכ\"ה\" on whether a מעשה is needed."
+    },
+    {
+      "id": "ye-sha-51a-yt-01",
+      "seedIds": [
+        "ye-sha-51a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "51a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 51a:1"
+      },
+      "sourceAnchor": "וניטלין בשבת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 3:3:4-5",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "3:3",
+        "startSegment": 4,
+        "endSegment": 5
+      },
+      "rawCitation": "בירושלמי איתא לר\"י בר' בון דר\"ש היא דס\"ל דבר שאין מתכוין מותר … שבת פ\"ג ה\"ג מקשה ע\"ז הא תנינן שביעית",
+      "note": null,
+      "verification": "Bavli 51a:1 (\"לא משום כלאים ולא משום שביעית … וניטלין בשבת\") = JT 3:3:4-5 \"אמר רבי יוסי. אף אנן תנינן. ניטלין בשבת. אמר רבי יוסה בירבי בון. דרבי שמעון היא … והא תנינן. שביעית\"."
+    },
+    {
+      "id": "ye-sha-51a-yt-02",
+      "seedIds": [
+        "ye-sha-51a-yt-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "51a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 51a:1"
+      },
+      "sourceAnchor": "וניטלין בשבת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Kilayim 1:9:3",
+        "work": "Jerusalem Talmud Kilayim",
+        "section": "1:9",
+        "startSegment": 3,
+        "endSegment": 3
+      },
+      "rawCitation": "ובכלאים פ\"א ה\"ט",
+      "note": null,
+      "verification": "Bavli 51a:1 = JT Kilayim 1:9:3, the same discussion: \"אוף נן תנינן ניטלין בשבת. אמר רבי יוסי בירבי בון דרבי שמעון היא. והא תנינן שביעית\"."
+    },
+    {
+      "id": "ye-sha-51a-yt-03",
+      "seedIds": [
+        "ye-sha-51a-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "51a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 51a:3"
+      },
+      "sourceAnchor": "מותר להטמין את הצונן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 4:3:5",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "4:3",
+        "startSegment": 5,
+        "endSegment": 5
+      },
+      "rawCitation": "בירושלמי תלי דין זה בתרי טעמי דהטמנה … וכן מבואר בירושלמי סוף ה\"ג דשם גבי ר' התיר להטמין את הצונן",
+      "note": null,
+      "verification": "Bavli 51a:3 \"אמר רב יהודה אמר שמואל: מותר להטמין את הצונן … ממלא אדם קיתון ונותן תחת הכר\" = JT 4:3:5 \"כך אין טומנין לא שלג ולא צונין. ורבי מתיר … ממלא הוא אדם את הקיתון שלמים ונותן תחת הכר\" (Yefeh Einayim's \"סוף ה\"ג\"; the other reason, \"לטמון שלג וצונין\", is JT 4:1:2, already linked)."
+    },
+    {
+      "id": "ye-sha-51a-yt-04",
+      "seedIds": [
+        "ye-sha-51a-yt-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "51a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 51a:8"
+      },
+      "sourceAnchor": "כל שהוא נאכל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:4:7",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:4",
+        "startSegment": 7,
+        "endSegment": 7
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"א",
+      "note": null,
+      "verification": "Bavli 51a:8 \"כל שהוא נאכל כמות שהוא חי — אין בו משום בשולי גוים\" = JT 1:4:7 \"כל אוכל שהוא נאכל חי כמות שהוא אין בו משום תבשילי גוים\".",
+      "numberingNote": "Yefeh Einayim prints פ\"א ה\"א; the passage is Sefaria/Guggenheimer 1:4:7."
+    },
+    {
+      "id": "ye-sha-51a-yt-05",
+      "seedIds": [
+        "ye-sha-51a-yt-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "51a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 51a:8"
+      },
+      "sourceAnchor": "כל שהוא נאכל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Nedarim 6:1:4",
+        "work": "Jerusalem Talmud Nedarim",
+        "section": "6:1",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "נדרים פ\"ו ה\"א",
+      "note": null,
+      "verification": "Bavli 51a:8 = JT Nedarim 6:1:4 \"כל אוכל שהוא נאכל חי כמות שהוא אין בו משום בישולי גוים\"."
+    },
+    {
+      "id": "ye-sha-54a-yt-07",
+      "seedIds": [
+        "ye-sha-54a-yt-07"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "54b",
+        "startSegment": 13,
+        "endSegment": 13,
+        "canonicalRef": "Shabbat 54b:13"
+      },
+      "sourceAnchor": "וחנון שמו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 5:4:4",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "5:4",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "בירושלמי משמע דהוי ענין סגולה דמדמי לי' התם לקמיע מומחה",
+      "note": null,
+      "verification": "Bavli 54b:13 (\"עץ אחד יש בכרכי הים ויחנון שמו\") = JT 5:4:4 \"אין הרחלים יוצאות חנונות … עיקר הוא ושמיה יחנונה … לית הדא אמרה שאסור לבהמה לצאת בקמיע מומחה\"."
+    },
+    {
+      "id": "ye-sha-54a-mid-02",
+      "seedIds": [
+        "ye-sha-54a-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "54b",
+        "startSegment": 20,
+        "endSegment": 20,
+        "canonicalRef": "Shabbat 54b:20"
+      },
+      "sourceAnchor": "כל מי שאפשר למחות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 25:1",
+        "work": "Vayikra Rabbah",
+        "section": "25",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "ויקרא רבה כ״ה:א׳"
+      },
+      "rawCitation": "ויק\"ר פכ\"ה",
+      "note": null,
+      "verification": "Vayikra Rabbah 25:1: \"והיתה ספק בידו למחות ולא מחה … הרי זה בכלל ארור\" (Bavli 54b:20 \"כל מי שאפשר למחות לאנשי ביתו ולא מיחה — נתפס\")."
+    }
+  ],
+  "corroborations": [
+    {
+      "seedIds": [
+        "ye-sha-50a-yt-01"
+      ],
+      "anchorLine": "Shabbat 50a:4",
+      "sourceAnchor": "בשל הפתק שנו",
+      "existingId": "p-shabbat-50a.1_19--jerusalem-talmud-shabbat-4.2.2",
+      "rawCitation": "בירושלמי הלשון שנתנו באפותיקי … דר' יוחנן דמוקי לסיפא בשל הפתק מוקי גם רישא טומנין בשלחין בשל הפתק",
+      "verification": "JT 4:2:2: \"הדא דתימר בנתונין אצל בעל הבית. אבל בנתונין באפותיקי\" (Bavli 50a:4 \"בשל הפתק שנו\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-50a-yt-02"
+      ],
+      "anchorLine": "Shabbat 50a:5",
+      "sourceAnchor": "חריות של דקל",
+      "existingId": "p-shabbat-50a.1_19--jerusalem-talmud-shabbat-4.2.8",
+      "rawCitation": "בירושלמי ע\"ש רב ורבה בב\"ח ס\"ל דאף שגדען לישיבה צריכות קישור … ור' אסי אמר ההוא תלמיד רב",
+      "verification": "JT 4:2:8: \"רב אמר. חריות שגידען לשכיבה אינן צריכות קישור. לאהלין צריכות קישור. רב אבא בר חנה אמר. בין לשכיבה בין לאוהלין צריכות קישור\" (Bavli 50a:5-6)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-50a-yt-03"
+      ],
+      "anchorLine": "Shabbat 50a:15",
+      "sourceAnchor": "בכל חפין",
+      "existingId": "p-shabbat-50a.1_19--jerusalem-talmud-beitzah-4.3.11",
+      "rawCitation": "עי' ירושלמי ביצה פ\"ד ה\"ג — אית תניי תני שפין את הכסף בגרתקון ואית תניי תני אין שפין",
+      "verification": "JT Beitzah 4:3:11: \"אית תניי תני. שפין את הכסף בקרטיקון. אית תניי תני. אין שפין\" (Bavli 50a:15 \"חוץ מכלי כסף בגרתקון\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-51b-yt-03"
+      ],
+      "anchorLine": "Shabbat 51b:17",
+      "sourceAnchor": "אמר שמואל הלכה כחנניה",
+      "existingId": "p-shabbat-51b.1_18--jerusalem-talmud-beitzah-2.8.2",
+      "rawCitation": "ובביצה פ\"ב ה\"ח ר' בא ור' שמואל תריהון אמרין אפי' להמשיך בהן אסור",
+      "verification": "JT Beitzah 2:8:2: \"רבי בא. רב ושמואל תריהון אמרין. דברי חכמים אפילו להמשיך בה אסור … רבי זעורה בשם שמואל. שור שעיסקו רע יוצא בפרומביא שלו\" (Bavli 51b:17 \"הלכה כחנניה\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-52a-yt-02",
+        "ye-sha-52a-yt-03"
+      ],
+      "anchorLine": "Shabbat 52a:2",
+      "sourceAnchor": "עז שחקק",
+      "existingId": "p-shabbat-52a.1_17--jerusalem-talmud-beitzah-2.8.2",
+      "rawCitation": "ירושלמי ביצה פ\"ב ה\"ח ע\"ש ר' בא בשם שמואל",
+      "verification": "JT Beitzah 2:8:2: \"רבי בא בשם שמואל. אם היתה קרנה קדוחה מותר\" (52a:2 \"עז שחקק לה בין קרניה\") and \"רב ושמואל תריהון אמרין\" (52a:3)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-52a-yt-04",
+        "ye-sha-52a-yt-01",
+        "ye-sha-51b-yt-02"
+      ],
+      "anchorLine": "Shabbat 52a:3",
+      "sourceAnchor": "חד אמר בין לנוי",
+      "existingId": "p-shabbat-52a.1_17--jerusalem-talmud-shabbat-5.4.7",
+      "rawCitation": "בירושלמי כאן ה\"ד איתא ר' בא ור' שמואל תריהון כו' וליתא תיבת רב",
+      "verification": "JT 5:4:7: \"רבי בא ורבי שמואל תריהון אמרין. דברי חכמים. אפילו להימשך בה אסור … רבי זעירה בשם שמואל. שור שעיסוקו רע יוצא בפרומביא שלו\" (Bavli 52a:1-3; without \"רב\", as Yefeh Einayim notes).",
+      "numberingNote": "Yefeh Einayim prints פ\"ה ה\"א / ה\"ד; Sefaria/Guggenheimer numbering is 5:4:7."
+    },
+    {
+      "seedIds": [
+        "ye-sha-52b-yt-02"
+      ],
+      "anchorLine": "Shabbat 52b:4",
+      "sourceAnchor": "והאיכא חציצה",
+      "existingId": "p-shabbat-52b.1_20--jerusalem-talmud-shabbat-5.1.7",
+      "rawCitation": "בירושלמי מוקי לה ברפויין",
+      "verification": "JT 5:1:7: \"תמן תנינן. לא תטבל בהן עד שתרפם … כאן ברפים. כאן באפוצים\" (Bavli 52b:4 \"והאיכא חציצה\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-53a-yt-01",
+        "ye-sha-53a-yt-03"
+      ],
+      "anchorLine": "Shabbat 53a:3",
+      "sourceAnchor": "ובלבד שלא יקשור",
+      "existingId": "p-shabbat-53a.1_15--jerusalem-talmud-shabbat-5.4.2",
+      "rawCitation": "בירושלמי יש שינוי בשתים … תני יוצא. ובירושלמי איתא באוכף דמותר כדי לחממה",
+      "verification": "JT 5:4:2: \"יוצא הוא החמור באיכוף שלו בשביל לחממו. אבל לא יקשור את המסרוכי\" (53a:3) and \"מה בין סולם לקישושות\" (53a:13 \"יוצא הוא באגד\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-53a-yt-02"
+      ],
+      "anchorLine": "Shabbat 53a:6",
+      "sourceAnchor": "א\"ר חייא בר אשי אמר רב",
+      "existingId": "p-shabbat-53a.1_15--jerusalem-talmud-shabbat-5.2.2",
+      "rawCitation": "בירושלמי מגופייתא אמר ר' חייא בר אשי לא נהיג כן … א\"ל נהיג בקלסטירין",
+      "verification": "JT 5:2:2: \"חנין מגופתייה אמר קומי שמואל. רב חייא בר אשי לא נהיג כן. אמר ליה. נהיג רב בקלסטירין\" (Bavli 53a:6)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-53b-yt-02"
+      ],
+      "anchorLine": "Shabbat 54a:1",
+      "sourceAnchor": "מאי משמע דהאי שחוזות",
+      "existingId": "p-shabbat-54a.1--jerusalem-talmud-shabbat-5.2.4",
+      "rawCitation": "עי' ירושלמי דאית' שם אית תניי תני שחות ואית דתני שחוזות",
+      "verification": "JT 5:2:4: \"אית תניי תני. שחוזות. ואית תניי תני. שוזות … שית זונה ונצורת לב\" (Bavli 53b:24-54a:1)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-54a-yt-02",
+        "ye-sha-54a-yt-01"
+      ],
+      "anchorLine": "Shabbat 54a:8",
+      "sourceAnchor": "כי אתא רבין א\"ר יוחנן",
+      "existingId": "p-shabbat-54a.1_21--jerusalem-talmud-shabbat-5.2.5",
+      "rawCitation": "בירושלמי ר' יוחנן מטי בה בשם רב הלכה כדברי האומר בין ליבש בין לחלב אסור",
+      "verification": "JT 5:2:5: \"תני. רבי יהודה בן בתירה אומר. בין לייבש בין לחלב אסור … רבי יוחנן מטי בה בשם רב. הלכה כדברי מי שהוא אומר. בין ליבש בין לחלב אסור\" (Bavli 54a:8)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-54a-yt-03"
+      ],
+      "anchorLine": "Shabbat 54a:12",
+      "sourceAnchor": "עקור עקידת יד ורגל",
+      "existingId": "p-shabbat-54a.1_21--jerusalem-talmud-shabbat-5.3.2",
+      "rawCitation": "בירושלמי עקד ידו אחת רגול שתי רגליו",
+      "verification": "JT 5:3:2: \"עקוד. בידו אחת. רגול. בשתי רגליו\" (Bavli 54a:12)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-54a-yt-04"
+      ],
+      "anchorLine": "Shabbat 54a:20",
+      "sourceAnchor": "מתחת ידו טפח",
+      "existingId": "p-shabbat-54a.1_21--jerusalem-talmud-shabbat-5.3.3",
+      "rawCitation": "בירושלמי ר\"ה ורב יהודה תריהון אמרין משמי' דשמואל",
+      "verification": "JT 5:3:3: \"רב הונא ורב יהודה תריהון בשם שמואל. חד אמר. מידו אסור ומצואר בהמה מותר\" (Bavli 54a:20)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-54a-yt-05"
+      ],
+      "anchorLine": "Shabbat 54a:20",
+      "sourceAnchor": "בחבלא דביני וביני",
+      "existingId": "p-shabbat-54a.1_21--jerusalem-talmud-shabbat-5.3.4",
+      "rawCitation": "בירושלמי טפח מידו לצוואר בהמה אסור",
+      "verification": "JT 5:3:4: \"תני. טפח מידו לצואר בהמה אסור\" (Bavli 54a:20-21)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-54a-yt-06",
+        "ye-sha-54a-yt-08"
+      ],
+      "anchorLine": "Shabbat 54b:4",
+      "sourceAnchor": "שלא ברצון חכמים",
+      "existingId": "p-shabbat-54b.2_4--jerusalem-talmud-shabbat-5.4.8",
+      "rawCitation": "בירושלמי מקשה מזה למ\"ד דראב\"ע הורה הלכה כן ולא עשה מעשה כן",
+      "verification": "JT 5:4:8: \"גניבה אמר. הלכה היא היה מלמד ובא … אמר רבי אידי דחוטריה. אשתו היית … תמן אמרין. שכינתו היתה\" (Bavli 54b:4 and 54b:19)."
+    }
+  ],
+  "deferred": []
+}
