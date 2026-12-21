@@ -534,6 +534,9 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Shabbat 2:22:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.2.22.1"
+      },
+      {
+        "source": "yefeh-einayim"
       }
     ]
   },
@@ -730,7 +733,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.40a.1-10",
     "reverseId": "p-shabbat-40a.1_10--jerusalem-talmud-shabbat-3.3.7",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-3.3.7--tosefta-eruvin-lieberman-6.27",
@@ -793,7 +801,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.39b.1-6",
     "reverseId": "p-shabbat-39b.1_6--jerusalem-talmud-shabbat-3.3.8",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-3.3.8--tosefta-beitzah-2.7",
@@ -995,8 +1008,41 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Shabbat 16:16:3",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.16.16.3"
+      },
+      {
+        "source": "yefeh-einayim"
       }
     ]
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-3.3.14_15--shabbat-41a.7_8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "3:3",
+      "startSegment": 14,
+      "endSegment": 15,
+      "canonicalRef": "Jerusalem Talmud Shabbat 3:3:14-15"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "41a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 41a:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.41a.7-8",
+    "reverseId": "p-shabbat-41a.7_8--jerusalem-talmud-shabbat-3.3.14_15",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-jerusalem-talmud-shabbat-3.3.15--shabbat-41b.1_3",

@@ -922,3 +922,48 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, and no flags on the new entries.
   - **347/347** pass; typecheck and build are clean.
 - **Reason:** It finishes the rows the D-052 title fix was waiting on, to the same verification standard. The one passage the text cannot confirm stays held rather than guessed.
+
+#### D-054: Yefeh Einayim on Shabbat — Batch 4 (39a–49b)
+
+- **Date:** 2026-12-21
+- **Extends:** D-048 – D-053.
+- **Decision:**
+  - **Batch files:**
+    - `raw/shabbat-39a-49b.yefeh-einayim.json` (84 citation rows + 10 Tosafot anchors). The 39a "כל ששורין / בחמה כ"ע" note is Rishonim discussion pointing back to 38b and is not a row.
+    - `raw/shabbat-39a-49b.review.md` and `raw/shabbat-39a-49b.approved.json`.
+    - `raw/yefeh-einayim/progress.json` marks Shabbat in progress over `2a–49b` (batches `2a-11b`, `11b-26a`, `26a-38b`, `39a-49b`).
+  - **Net-new (15 entries, from 17 seed rows), attributed to Yefeh Einayim / יפה עיניים:**
+    - JT Shabbat 3:3:14-15 (41a:7-8, מוליאר / אנטיכי). Yefeh Einayim's two 41a rows are one entry, widened after the audit flagged the single segment.
+    - JT Shabbat 18:2:2 (43a:9), 3:6:2 (45a:3; the "עיטורי סוכה" row rides with it), 3:8:2 (47b:4), 16:6:3 (47b:5) and 4:1:4 (49a:4).
+    - JT Beitzah 4:2:2 (45a:5).
+    - Yoma 34b:4 (41b:1), Beitzah 40a:14-16 (45b:2) and Shabbat 157a:5 (46b:4).
+    - Devarim Rabbah 3:1 (47a:7), Pesikta Rabbati 22:1 (49a:6) and Midrash Tehillim 103:6 (49a:6-7).
+    - Two curated Yerushalmi Berakhot pairs: 2:3:3 (49a:6, R. Yannai on tefillin) and 3:4:8 (40b:9, "חזקיה אמר מותר"). Yefeh Einayim prints ברכות פ"ב ה"ג; the quoted words place it at 3:4:8, and a numbering note says so.
+    - Printed halakha numbers that differ from Sefaria/Guggenheimer are noted on each entry.
+  - **Corroborations (28, by exact id, on both directions):** most are JT Shabbat chapters 3, 4, 7 and 19, plus JT Beitzah 5:1:4 and 4:1:5, JT Pesachim 3:2:4, and Tosefta Shabbat (Lieberman) 3:13. Two rest on D-050 existing links without local text: JT Beitzah 2:5:4 on 40a:2, and Beitzah 30b on 45a:5. 49a "ר' ישמעאל ברבי יוסי" credits the existing 49b:1 → JT 4:2:8 link, and 49b:7 credits the 49b:8 → JT 7:2:2 link.
+  - **Recorded, not ingested (15):**
+    - Yalkut Shimoni (4); Mishnah Parah 12:9.
+    - Six cross-Shas phrase or principle lists (D-049).
+    - The Mishnah quotes "ומשרבו עוברי עבירה" (Shevi'it) and "מוכרי כסות" (Kilayim).
+    - The principle "מיגו דאיתקצאי" (Sukkah 46b).
+    - Yefeh Einayim's own cross-reference "עמ"ש ברכות כ"ד:" on 40b. The same saying is at Berakhot 24b:16.
+  - **Held (24):**
+    - 10 don't match the local text, each with its reason in the review file.
+    - 14 wait on the Batch 4b fetch.
+    - 46a "חוליות": the scan reads "עי' דב"ר פפ"ג … ממשמרכיב קני מנורה בשבת חייב", i.e. Devarim Rabbah 3:1, the 47a passage. It is held for this commit and resolved in Batch 4b.
+  - **Curated snippets:** Shabbat 40b and 49a (Hebrew + English) in `raw/mh-cache/` for the two Yerushalmi Berakhot reverses.
+  - **Fetch:** `scripts/fetch-shabbat-ye-texts.ts` adds 19 requests:
+    - JT Avodah Zarah 3, Yoma 3, Shabbat 18, Beitzah 5 and Nedarim 10.
+    - Chullin 104b, Bekhorot 54a, Eruvin 8a, Chullin 75a, Kiddushin 18b and Eruvin 48b (Hebrew + English).
+    - Bereshit Rabbah 80 and Pesikta Rabbati 3.
+  - **Result:**
+    - Shabbat 2a–49b: 114 net-new + 119 corroborations; Shabbat Yefeh Einayim count **146**.
+    - Yefeh Einayim **328**; **53,804** parallels; **8,443** data files (+ snippets `Shabbat_40b.9`, `Shabbat_49a.6`).
+    - `/updates` stays at `1/48`, with Shabbat at "146 · in progress · 2a–49b" / "בתהליך · ב׳ ע״א–מ״ט ע״ב". 0 requests from `/`; no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts` adds a Batch 4 block (15 entries + 28 corroborations). The Shabbat count is 32 + 40 + 52 + 22, and the forward count includes the reverse of the 46b ↔ 157a pair, which also starts on Shabbat.
+  - `tests/phase2.test.ts`: curated Yefeh Einayim 160 → 162; direct-talmud 66 → 68.
+  - Data files 8,443; the `/updates` cell (EN and HE) shows 146 over 2a–49b.
+  - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags left on Batch 4.
+  - **349/349** pass; typecheck and build are clean.
+- **Reason:** The next stretch of Shabbat, at the same verification standard. What the local text cannot confirm is listed and queued for one Mac fetch.

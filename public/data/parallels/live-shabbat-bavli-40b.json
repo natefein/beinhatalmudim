@@ -127,6 +127,10 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Shabbat 3:5:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.3.5.1"
+      },
+      {
+        "source": "yefeh-einayim",
+        "note": "מביא אדם קיתון מים"
       }
     ]
   },
@@ -159,7 +163,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.4.4",
     "reverseId": "p-jerusalem-talmud-shabbat-3.4.4--shabbat-40b.1_12",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "כלי שני אינו מבשל"
+      }
+    ]
   },
   {
     "id": "p-shabbat-40b.1_12--jerusalem-talmud-shabbat-7.2.39",
@@ -190,7 +200,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.39",
     "reverseId": "p-jerusalem-talmud-shabbat-7.2.39--shabbat-40b.1_12",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "המבשל בחמי טברי'"
+      }
+    ]
   },
   {
     "id": "p-shabbat-40b.3--jerusalem-talmud-shabbat-19.3.3",
@@ -221,7 +237,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.19.3.3",
     "reverseId": "p-jerusalem-talmud-shabbat-19.3.3--shabbat-40b.3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מיחם אדם אלונטית"
+      }
+    ]
   },
   {
     "id": "p-shabbat-40b.3--jerusalem-talmud-shabbat-9.3.5",
@@ -483,5 +505,35 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.18.17",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 18:17"
+  },
+  {
+    "id": "p-shabbat-40b.9--y-3.4.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "40b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 40b:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "3:4",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Berakhot 3:4:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ובהכ\"ס",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.4.8",
+    "reverseId": "p-y-3.4.8--shabbat-40b.9",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   }
 ]

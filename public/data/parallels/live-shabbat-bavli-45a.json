@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.1.5",
     "reverseId": "p-jerusalem-talmud-beitzah-4.1.5--shabbat-45a.1_9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בעא מיניה ר\"ש פצעילי"
+      }
+    ]
   },
   {
     "id": "p-shabbat-45a.1_9--jerusalem-talmud-maasrot-1.5.4",
@@ -92,6 +98,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Beitzah.3.7",
     "reverseId": null,
     "snippetId": "Tosefta Beitzah 3:7"
+  },
+  {
+    "id": "p-shabbat-45a.3--jerusalem-talmud-shabbat-3.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "45a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 45a:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "3:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 3:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "חיטים שזרען בקרקע",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.6.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-3.6.2--shabbat-45a.3",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-45a.4--sukkah-10a.15",
@@ -188,7 +224,43 @@
     "sefariaUrl": "https://www.sefaria.org/Beitzah.30b.1-4",
     "reverseId": "p-beitzah-30b.1_4--shabbat-45a.5",
     "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "provenance": "mesorat-hashas",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ושוין בסוכת החג"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-45a.5--jerusalem-talmud-beitzah-4.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "45a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 45a:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "4:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 4:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ושוין בסוכת החג",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.2.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-4.2.2--shabbat-45a.5",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-45a.5--tosefta-beitzah-3.7",

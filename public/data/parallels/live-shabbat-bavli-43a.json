@@ -90,7 +90,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.2.3",
     "reverseId": "p-jerusalem-talmud-shabbat-4.2.3--shabbat-43a.1_14",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מחצלת ע\"ג לבנים"
+      }
+    ]
   },
   {
     "id": "p-shabbat-43a.5--jerusalem-talmud-beitzah-5.1.7",
@@ -193,6 +199,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.4.6",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 4:6"
+  },
+  {
+    "id": "p-shabbat-43a.9--jerusalem-talmud-shabbat-18.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "43a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 43a:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "18:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 18:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כופין את הסל",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.18.2.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-18.2.2--shabbat-43a.9",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-43a.9--jerusalem-talmud-shabbat-3.7.2",

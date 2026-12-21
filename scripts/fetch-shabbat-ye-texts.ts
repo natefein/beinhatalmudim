@@ -1,4 +1,4 @@
-// Batch 1b / Batch 2 / Batch 3 fetch for Yefeh Einayim on Shabbat (D-048 – D-051). Run once from a machine that can reach Sefaria; the build
+// Batch 1b / 2 / 3 / 4 fetch for Yefeh Einayim on Shabbat (D-048 – D-054). Run once from a machine that can reach Sefaria; the build
 // never reads what this writes except the two raw/mh-cache/ files noted below, so re-running it changes no output.
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only bavli|targets|snippets]
@@ -119,6 +119,16 @@ const YERUSHALMI_CHAPTERS_BATCH3 = [
   'Taanit 2', // 30a כ"ד רננות (2:2)
   'Kilayim 9', // 30a כיון שמת אדם (9:3), 35a א"ר חייא הרוצה (9:4)
 ];
+/** Batch 4 (39a–49b, D-054): Yerushalmi chapters whose cited halakhot are not cached. */
+const YERUSHALMI_CHAPTERS_BATCH4 = [
+  'Avodah Zarah 3', // 40b ובהכ"ס / בתלמידו של ר"מ (3:4)
+  'Yoma 3', // 42a אפי' של עץ נמי (3:5)
+  'Shabbat 18', // 43a טבל מוכן (18:1)
+  'Beitzah 5', // 45b אין משקין / אלו הן מדבריות (5:7, end of the chapter)
+  'Nedarim 10', // 46b מפירין נדרים (10:8)
+];
+const OTHER_BAVLI_BATCH4 = ['Chullin 104b', 'Bekhorot 54a', 'Eruvin 8a', 'Chullin 75a', 'Kiddushin 18b', 'Eruvin 48b']; // 40b, 41b, 44a ×2, 45a, 45b
+const MIDRASH_SECTIONS_BATCH4 = ['Bereshit Rabbah 80', 'Pesikta Rabbati 3']; // 40b מיחם אדם אלונטית, 45a ושוין בסוכת החג
 /** Other Bavli amudim cited by held-back rows. */
 const OTHER_BAVLI = ['Eruvin 67b', 'Eruvin 100a', // Eruvin 108b dropped: it does not exist (recorded only, D-049)
    'Gittin 53b', 'Chullin 30b', 'Pesachim 64a', 'Ketubot 72a', 'Ketubot 72b', 'Zevachim 15a', 'Nedarim 7a'];
@@ -218,7 +228,7 @@ export function shabbatYeJobs(): Job[] {
     jobs.push(...davidson('bavli', `Shabbat ${amud}`, join(OUT, 'shabbat', 'bavli', amud)));
   }
 
-  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3]) {
+  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4]) {
     const ref = `Jerusalem Talmud ${ch}`;
     jobs.push({
       group: 'targets',
@@ -228,8 +238,8 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) ? null : 'no Guggenheimer Hebrew in response'),
     });
   }
-  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3]) {
+  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,

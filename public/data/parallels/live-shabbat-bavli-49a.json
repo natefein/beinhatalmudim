@@ -28,7 +28,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.1.7",
     "reverseId": "p-jerusalem-talmud-shabbat-4.1.7--shabbat-49a.1_14",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "לחין מחמת עצמן"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-49a.4--jerusalem-talmud-shabbat-4.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "49a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 49a:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "4:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shabbat 4:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "טומנין בכסות יבשה",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.1.4",
+    "reverseId": "p-jerusalem-talmud-shabbat-4.1.4--shabbat-49a.4",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-49a.5--jerusalem-talmud-shabbat-4.1.1",
@@ -61,6 +97,98 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.1.1",
     "reverseId": "p-jerusalem-talmud-shabbat-4.1.1--shabbat-49a.5",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-49a.6--y-2.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "49a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 49a:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "א\"ר ינאי תפילין",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.3",
+    "reverseId": "p-y-2.3.3--shabbat-49a.6",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-49a.6--pesikta-rabbati-22.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "49a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 49a:6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Pesikta Rabbati",
+      "sectionId": "Pesikta Rabbati 22",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Pesikta Rabbati 22:1",
+      "heRef": "פסיקתא רבתי כ״ב:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "א\"ר ינאי תפילין",
+    "sefariaUrl": "https://www.sefaria.org/Pesikta_Rabbati.22.1",
+    "reverseId": null,
+    "snippetId": "Pesikta Rabbati 22:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-49a.6_7--midrash-tehillim-103.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "49a",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 49a:6-7"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tehillim",
+      "sectionId": "Midrash Tehillim 103",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Midrash Tehillim 103:6",
+      "heRef": "מדרש תהילים ק״ג:ו׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "א\"ר ינאי תפילין",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tehillim.103.6",
+    "reverseId": null,
+    "snippetId": "Midrash Tehillim 103:6",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-49a.6_8--shabbat-130a.15_17",
@@ -124,7 +252,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.2.1",
     "reverseId": "p-jerusalem-talmud-shabbat-4.2.1--shabbat-49a.11_12",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ראב\"ע אומר"
+      }
+    ]
   },
   {
     "id": "p-shabbat-49a.11_12--jerusalem-talmud-shabbat-4.3.1",
