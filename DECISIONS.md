@@ -1122,3 +1122,30 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags on Batch 6.
   - **353/353** pass; typecheck and build are clean.
 - **Reason:** The next stretch of Shabbat at the same verification standard. Most of JT Shabbat 6 was already linked by Sefaria, so the batch mostly credits existing links.
+
+#### D-059: Yefeh Einayim on Shabbat — Batch 6b (55a–68a)
+
+- **Date:** 2026-12-21
+- **Extends:** D-058.
+- **Decision:**
+  - **Fetch:** the 20-request fetch (the 19 Batch 6b titles plus Bereshit Rabbah 30) landed with 0 errors. The 21 rows waiting on it, the 68a "אוכל ונשמר" row and the 53b row (D-057) were checked against the new texts in `raw/ye-sources/` (still gitignored).
+  - **Net-new (2), attributed to Yefeh Einayim / יפה עיניים:**
+    - Sifrei Bamidbar 157:8 (64a:3-5, "אין לי אלא שק … מעשה עזים … מת / שרץ").
+    - Sifra, Shemini, Section 9:3 (65b:4, "המעין מטהר בזוחלין והמקוה באשבורן"; printed ת"כ פרשה ט').
+  - **Corroboration (1):** the existing 68a:5 → Sifra, Kedoshim, Chapter 1:7 link ("אוכל ונשמר וגידולו מן הארץ ולקיטתו כאחד ומכניסו לקיום"). Yefeh Einayim prints פ"ד, and a note names both chapters (D-054).
+  - **Still held (19):**
+    - Fetched texts lacking the passage: Vayikra Rabbah 27 (4), Midrash Tehillim 13 (2), JT Sanhedrin 10 and 4:1, JT Sotah 5 and 8, JT Avodah Zarah 5, JT Megillah 1:8, Sifrei Devarim 310, Sifrei Bamidbar 136, Midrash Mishlei 28, Avodah Zarah 19a, and Midrash Tanchuma, Pekudei.
+    - JT Sanhedrin 1 has no halakha 1:8 in Sefaria.
+    - 59a "יכול כפה סאה": Sifra Shemini 7 lacks it. The verse (Lev. 15:6) and the printed "פרש' זבים" point to Sifra, Metzora Parashat Zavim, Chapter 7, now in the fetch script.
+  - **53b "כמה גרוע":** neither Bereshit Rabbah 90 nor 30 has the story of the father who nursed his son, so it stays held. Its review note in `raw/shabbat-50a-54a.review.md` is updated.
+  - **Batch 6 totals:** 124 rows = 7 net-new + 27 corroborations (33 rows) + 40 recorded + 44 held.
+  - **Result:**
+    - Shabbat Yefeh Einayim **174** over `2a–68a`.
+    - Yefeh Einayim **363**; **53,839** parallels; **8,443** data files.
+    - `/updates` shows Shabbat as "174 · in progress · 2a–68a" / "בתהליך · ב׳ ע״א–ס״ח ע״א". 0 requests from `/`; no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 6 has 7 entries + 27 corroborations, and the Shabbat count is 32 + 40 + 52 + 26 + 17 + 7.
+  - `tests/ui.test.tsx`: the `/updates` cell shows 174.
+  - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags on the new entries.
+  - **353/353** pass; typecheck and build are clean.
+- **Reason:** It closes the rows the Batch 6 fetch was waiting on, at the same verification standard. A seed source read wrongly from the print (Sifra Shemini for Zavim) is corrected by fetching the source the verse points to, not by guessing.

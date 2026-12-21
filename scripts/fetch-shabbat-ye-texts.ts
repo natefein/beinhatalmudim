@@ -159,6 +159,7 @@ const MIDRASH_SECTIONS_BATCH6 = [
   'Sifra, Shemini, Section 9', // 65b ושנינו בת"כ
   'Sifra, Kedoshim, Chapter 1', // 68a כל שהוא אוכל ונשמר (Sefaria link 1:7; printed פ"ד)
   'Midrash Tanchuma, Pekudei', // 67b כל השוכח עיקר שבת
+  'Sifra, Metzora Parashat Zavim, Chapter 7', // 59a יכול כפה סאה (Lev. 15:6; printed פרש' זבים פ"ז, D-059)
 ];
 /** Other Bavli amudim cited by held-back rows. */
 const OTHER_BAVLI = ['Eruvin 67b', 'Eruvin 100a', // Eruvin 108b dropped: it does not exist (recorded only, D-049)

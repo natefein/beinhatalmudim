@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "5 net-new parallels and 26 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
+    "7 net-new parallels and 27 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
     "Tosefta corroborations rest on verified local text (Lieberman); new Tosefta targets are recorded only (D-052)."
   ],
   "entries": [
@@ -147,6 +147,60 @@
       "rawCitation": "ערובין פ\"ח ה\"ט",
       "note": null,
       "verification": "Bavli 64b:16 \"כל מקום שאסרו חכמים מפני מראית העין — אפילו בחדרי חדרים אסור\" (Rav) = JT Eruvin 8:9:4 \"דרב אמר. כל שאסור משום מראית העין אפילו בחדרי חדרים אסור\"."
+    },
+    {
+      "id": "ye-sha-64a-mid-01",
+      "seedIds": [
+        "ye-sha-64a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "64a",
+        "startSegment": 3,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 64a:3-5"
+      },
+      "sourceAnchor": "ת\"ר שק אין לי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Bamidbar 157:8",
+        "work": "Sifrei Bamidbar",
+        "section": "157",
+        "startSegment": 8,
+        "endSegment": 8,
+        "heRef": "ספרי במדבר קנ״ז:ח׳"
+      },
+      "rawCitation": "ספרי מטות קנ\"ז",
+      "note": null,
+      "verification": "Sifrei Bamidbar 157:8: \"או עור או שק, אין לי אלא שק. מנין לעשות כל מעשה עזים כשק? אמרת ק\"ו: ומה המת חמור … שרץ הקל\" = Bavli 64a:3-5 (\"שק — אין לי אלא שק … הרי הוא אומר במת … טימא בשרץ, וטימא במת\")."
+    },
+    {
+      "id": "ye-sha-65b-mid-01",
+      "seedIds": [
+        "ye-sha-65b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "65b",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 65b:4"
+      },
+      "sourceAnchor": "ושנינו בת\"כ",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Shemini, Section 9:3",
+        "work": "Sifra, Shemini, Section",
+        "section": "9",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "ספרא, שמיני, פרשה ט ג׳"
+      },
+      "rawCitation": "ת\"כ פרש' ט'",
+      "note": null,
+      "verification": "Sifra, Shemini, Section 9:3: \"אי מה מעין מטהר בזוחלין אף מקוה מטהר בזוחלין… תלמוד לומר אך מעין – המעין מטהר בזוחלין והמקוה באשבורן\" = Bavli 65b:4 (Shmuel: \"אין המים מטהרין בזוחלין אלא פרת ביומי תשרי\")."
     }
   ],
   "corroborations": [
@@ -420,6 +474,17 @@
       "existingId": "p-shabbat-68a.2--jerusalem-talmud-shabbat-7.1.2",
       "rawCitation": "ירושלמי",
       "verification": "JT 7:1:2: \"מהו גדול. אמר רבי יוסה בירבי בון. שהוא גדול מכלל שביעית … תני בר קפרא. כלל גדול אמרו במעשרות\" (Bavli 68a:3-5)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-68a-mid-01"
+      ],
+      "anchorLine": "Shabbat 68a:5",
+      "sourceAnchor": "כל שהוא אוכל ונשמר",
+      "existingId": "p-shabbat-68a.5--sifra-kedoshim-chapter-1-7",
+      "rawCitation": "ספרי קדושים פ\"ד",
+      "verification": "Sifra, Kedoshim, Chapter 1:7: \"מה קציר מיוחד שהוא אוכל ונשמר וגידולו מן הארץ ולקיטתו כאחד ומכניסו לקיום\" = the rule of פאה quoted at Bavli 68a:5.",
+      "numberingNote": "Yefeh Einayim prints ספרי קדושים פ\"ד; the quoted rule is Sifra, Kedoshim, Chapter 1:7 (Batch 6b fetch)."
     }
   ],
   "deferred": []

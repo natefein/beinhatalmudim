@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 55a–68a — review (Batch 6)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 124 seed rows = 5 behind the 5 net-new parallels + 32 behind the 26 corroborations + 47 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-55a-68a.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 124 seed rows = 7 behind the 7 net-new parallels + 33 behind the 27 corroborations + 44 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-55a-68a.approved.json`).
 
 Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (5) — provenance `yefeh-einayim`
+## Net-new parallels (7) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -13,8 +13,10 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 60b:4 | Bamidbar Rabbah 14:4 | לא יצא האיש בסנדל המסומר | Bamidbar Rabbah 14:4: "כמה מסמרין יהיו בו בסנדל, רבי יוחנן אמר חמשה … רב הונא אמר שבעה … רבי היה נותן אחד עשר על זה ושלשה עשר על זה" = Bavli 60b:4 ("רבי יוחנן אמר: חמש בזה וחמש בזה. ורבי חנינא אמר: שבע"). Yefeh Einayim prints פי"ג פי"ד; the passage is Bamidbar Rabbah 14:4. Listed under the mishnah at 60a:7; the matching lines are 60b:4. |
 | Shabbat 62b:19 | Vayikra Rabbah 16:1 | ומשקרות עינים | Vayikra Rabbah 16:1 reads Isaiah 3:16 phrase by phrase: "יען כי גבהו בנות ציון ותלכנה נטויות גרון ומשקרות עינים … שהיתה אחת מהן לובשת תכשיטיה והיתה מטה גרונה" = Bavli 62b:19 (Rava son of Rav Ilai on the same verse). Yefeh Einayim prints פ"ט ויקרא רבה; the passage on "ומשקרות עינים" is Vayikra Rabbah 16:1. |
 | Shabbat 64b:16 | Jerusalem Talmud Eruvin 8:9:4 | כ"מ שאסרו | Bavli 64b:16 "כל מקום שאסרו חכמים מפני מראית העין — אפילו בחדרי חדרים אסור" (Rav) = JT Eruvin 8:9:4 "דרב אמר. כל שאסור משום מראית העין אפילו בחדרי חדרים אסור". |
+| Shabbat 64a:3-5 | Sifrei Bamidbar 157:8 | ת"ר שק אין לי | Sifrei Bamidbar 157:8: "או עור או שק, אין לי אלא שק. מנין לעשות כל מעשה עזים כשק? אמרת ק"ו: ומה המת חמור … שרץ הקל" = Bavli 64a:3-5 ("שק — אין לי אלא שק … הרי הוא אומר במת … טימא בשרץ, וטימא במת"). |
+| Shabbat 65b:4 | Sifra, Shemini, Section 9:3 | ושנינו בת"כ | Sifra, Shemini, Section 9:3: "אי מה מעין מטהר בזוחלין אף מקוה מטהר בזוחלין… תלמוד לומר אך מעין – המעין מטהר בזוחלין והמקוה באשבורן" = Bavli 65b:4 (Shmuel: "אין המים מטהרין בזוחלין אלא פרת ביומי תשרי"). |
 
-## Corroborations (26) — `alsoAttestedBy: yefeh-einayim` on both directions
+## Corroborations (27) — `alsoAttestedBy: yefeh-einayim` on both directions
 
 | Anchor line | Existing entry | Anchor | Evidence |
 |---|---|---|---|
@@ -44,57 +46,55 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 67a:17 | `p-shabbat-67a.17--tosefta-shabbat-lieberman-7.20` | בפרק אמוראי | Tosefta Shabbat (Lieberman) 7:20, the end of the Tosefta's "Amorite" chapters: "עמד עצם בגרונו נותן על ראשו מאותו המין" (Bavli 67a:17 "בפרק אמוראי"). |
 | Shabbat 67b:6 | `p-shabbat-67b.6--tosefta-shabbat-lieberman-7.6` | אשתה ואותיר | Tosefta Shabbat (Lieberman) 7:6: "האומר יתיר ונותר, הרי זה מדרכי האמורי" (Bavli 67b:6 "אשתה ואותיר"). |
 | Shabbat 68a:3 | `p-shabbat-68a.2--jerusalem-talmud-shabbat-7.1.2` | אמר ר' יוסי בר אבין | JT 7:1:2: "מהו גדול. אמר רבי יוסה בירבי בון. שהוא גדול מכלל שביעית … תני בר קפרא. כלל גדול אמרו במעשרות" (Bavli 68a:3-5). |
+| Shabbat 68a:5 | `p-shabbat-68a.5--sifra-kedoshim-chapter-1-7` | כל שהוא אוכל ונשמר | Sifra, Kedoshim, Chapter 1:7: "מה קציר מיוחד שהוא אוכל ונשמר וגידולו מן הארץ ולקיטתו כאחד ומכניסו לקיום" = the rule of פאה quoted at Bavli 68a:5. Yefeh Einayim prints ספרי קדושים פ"ד; the quoted rule is Sifra, Kedoshim, Chapter 1:7 (Batch 6b fetch). |
 
-## Needs verification (47)
+## Needs verification (44)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
-| ye-sha-55a-mid-01 | 55a | מעולם לא יצתה | Vayikra Rabbah 27 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
-| ye-sha-55a-mid-05 | 55a | דכתיב ויאמר | Midrash Tehillim 13 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
-| ye-sha-55a-mid-06 | 55a | הנאנחים והנאנקים | Midrash Tehillim 13 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
-| ye-sha-55a-mid-07 | 55a | אלו ב"א | Vayikra Rabbah 27 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-55a-mid-01 | 55a | מעולם לא יצתה | Vayikra Rabbah 27 | Vayikra Rabbah 27 (local since Batch 6b) has no "מעולם לא יצתה מדה טובה" passage. |
+| ye-sha-55a-mid-05 | 55a | דכתיב ויאמר | Midrash Tehillim 13 | Midrash Tehillim 13 (local since Batch 6b) has no "והתוית תו" passage. |
+| ye-sha-55a-mid-06 | 55a | הנאנחים והנאנקים | Midrash Tehillim 13 | Midrash Tehillim 13 (local since Batch 6b) has no "הנאנחים והנאנקים" passage. |
+| ye-sha-55a-mid-07 | 55a | אלו ב"א | Vayikra Rabbah 27 | Vayikra Rabbah 27 (local since Batch 6b) has no ת"ו / "אלו בני אדם שקיימו את התורה" passage. |
 | ye-sha-55a-mid-08 | 55a | אלו ב"א | Devarim Rabbah 8 | Devarim Rabbah 8 (local) has no "תו" / "אלו בני אדם שקיימו את התורה" passage. |
-| ye-sha-55a-yt-01 | 55a | אלו ב"א | Jerusalem Talmud Sanhedrin 10:1 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-55a-yt-01 | 55a | אלו ב"א | Jerusalem Talmud Sanhedrin 10:1 | JT Sanhedrin 10 (local since Batch 6b) has no ת"ו / "אלו בני אדם" passage. |
 | ye-sha-55a-mid-09 | 55a | אלו ב"א | Midrash Tanchuma, ? | Citation unreadable in the scan. |
-| ye-sha-55a-mid-10 | 55a | אמר ר' אמי אין מיתה | Vayikra Rabbah 27 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
-| ye-sha-55b-mid-01 | 55b | אמרו מה"ש | Sifrei Devarim 310 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
-| ye-sha-55b-mid-02 | 55b | רשב"א אומר אף משה | Sifrei Bamidbar 136 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-55a-mid-10 | 55a | אמר ר' אמי אין מיתה | Vayikra Rabbah 27 | Vayikra Rabbah 27 (local since Batch 6b) has no "אין מיתה בלא חטא" passage (Sefaria links 55a:17-18 to Vayikra Rabbah 37:1). |
+| ye-sha-55b-mid-01 | 55b | אמרו מה"ש | Sifrei Devarim 310 | Sifrei Devarim 310 (local since Batch 6b) has no "מלאכי השרת … מפני מה קנסת מיתה" passage. |
+| ye-sha-55b-mid-02 | 55b | רשב"א אומר אף משה | Sifrei Bamidbar 136 | Sifrei Bamidbar 136 (local since Batch 6b) has Moses longing for a death like Aaron, not "אף משה ואהרן בחטאם מתו". |
 | ye-sha-55b-mid-03 | 55b | ר"א אומר פותה | Devarim Rabbah 8 | Devarim Rabbah 8 (local) has no "ראובן … בלבל מצעו" passage. |
 | ye-sha-55b-mid-04 | 55b | ר"א אומר פותה | Midrash Tanchuma, Vayechi | Midrash Tanchuma, Vayechi (local) has no "פחז / בלבל מצעו" passage. |
 | ye-sha-55b-mid-05 | 55b | ר"א אומר פותה | Sifrei Devarim ? | Citation unreadable in the scan. |
-| ye-sha-55b-yt-01 | 55b | כל האומר בני עלי | Jerusalem Talmud Sotah 5:5 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
-| ye-sha-56a-yt-01 | 56a | קופה יתירה | Jerusalem Talmud Sotah 8:5 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-55b-yt-01 | 55b | כל האומר בני עלי | Jerusalem Talmud Sotah 5:5 | JT Sotah 5 (local since Batch 6b) has no passage on the sons of Eli. |
+| ye-sha-56a-yt-01 | 56a | קופה יתירה | Jerusalem Talmud Sotah 8:5 | JT Sotah 8 (local since Batch 6b) has no "קופה יתירה" passage. |
 | ye-sha-56b-mid-01 | 56b | דר' נתן רמי כתיב | Vayikra Rabbah 13 | Vayikra Rabbah 13 (local) has no R. Natan contradiction on David; the candidate list's 23 is not cached. |
-| ye-sha-56b-mid-02 | 56b | דר' נתן רמי כתיב | Midrash Mishlei 28 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-56b-mid-02 | 56b | דר' נתן רמי כתיב | Midrash Mishlei 28 | Midrash Mishlei 28 (local since Batch 6b) has no R. Natan / David passage. |
 | ye-sha-56b-mid-03 | 56b | דר' נתן רמי כתיב | Midrash Tanchuma, Shemot | Midrash Tanchuma, Shemot (local) has no matching passage. |
-| ye-sha-56b-yt-01 | 56b | ירד גבריאל | Jerusalem Talmud Avodah Zarah 5:3 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-56b-yt-01 | 56b | ירד גבריאל | Jerusalem Talmud Avodah Zarah 5:3 | JT Avodah Zarah 5 (local since Batch 6b) has no Gabriel passage (Sefaria links 56b:14 to JT Avodah Zarah 1:2:8). |
 | ye-sha-58a-yt-02 | 58a | ה"מ בתינוק | Jerusalem Talmud Shabbat 6:1 | JT Shabbat 6:1 (local) has no "בתינוק" passage; the anchor is not found on Sefaria 58a. |
 | ye-sha-58a-yt-03 | 58a | כל שהוא אריג | Jerusalem Talmud Shabbat 6:1 | JT Shabbat 6:1 (local) has no "לה לילך" / אריג passage; the anchor is not found on Sefaria 58a. |
-| ye-sha-59a-mid-01 | 59a | יכול כפה סאה | Sifra, Shemini, Chapter 7 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-59a-mid-01 | 59a | יכול כפה סאה | Sifra, Shemini, Chapter 7 | Sifra, Shemini, Chapter 7 (local since Batch 6b) lacks "כפה סאה". The verse (Lev. 15:6) and the printed "פרש וזיס" point to Sifra, Metzora Parashat Zavim, Chapter 7, added to the fetch for the next batch. |
 | ye-sha-60a-yt-01 | 60a | בסולם אחר שליבותיו | Jerusalem Talmud Eruvin 6:3 | JT Eruvin 6 (local) has no "סולם … שליבותיו" passage. R. Nechemiah's "בסולם אחר שליביו" is JT Shabbat 6:3:3, which Sefaria links to 59b:19; the printed עירובין is not followed. |
-| ye-sha-60b-yt-01 | 60b | חמש בזה | Jerusalem Talmud Sanhedrin 1:8 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-60b-yt-01 | 60b | חמש בזה | Jerusalem Talmud Sanhedrin 1:8 | JT Sanhedrin 1 (local since Batch 6b) has no halakha 1:8 in Sefaria/Guggenheimer and no nails / משמרות passage. |
 | ye-sha-60b-bv-01 | 60b | מסתברא טעמי' דר"א בר"ש | Yevamot 117a | Yevamot 117a (local) has no passage on R. Elazar b. R. Shimon or nails. |
 | ye-sha-60b-mid-01 | 60b | מסתברא טעמי' דר"א בר"ש | Pesikta Rabbati 3 | Pesikta Rabbati 3:1 (local) has no matching passage. |
-| ye-sha-62a-yt-01 | 62a | לא תצא אשה במחט | Jerusalem Talmud Megillah 1:8 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-62a-yt-01 | 62a | לא תצא אשה במחט | Jerusalem Talmud Megillah 1:8 | JT Megillah 1:8 (local since Batch 6b) has no needle / ring passage. |
 | ye-sha-62b-mid-01 | 62b | קנישקנין | Vayikra Rabbah 25 | Vayikra Rabbah 25 (local) has no "קנישקנין" passage. |
 | ye-sha-62b-yt-01 | 62b | הלוך וטפוף | Jerusalem Talmud Shabbat 6:4 | JT Shabbat 6 (local) has no "הלוך וטפוף" passage. |
-| ye-sha-62b-mid-03 | 62b | מור ואפרסמון | Vayikra Rabbah 27 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-62b-mid-03 | 62b | מור ואפרסמון | Vayikra Rabbah 27 | Vayikra Rabbah 27 (local since Batch 6b) has no "מור ואפרסמון" passage. |
 | ye-sha-62b-mid-04 | 62b | מלמד שפרחה בהן צרעת | Sifra, ? | Citation unreadable in the scan. |
 | ye-sha-62b-mid-05 | 62b | שנשפכו כקיתון | Bamidbar Rabbah 10 | Bamidbar Rabbah 10 (local) has no "כקיתון" passage. |
 | ye-sha-63a-mid-01 | 63a | לא יצא האיש לא בסיף | ? ? | Citation unreadable in the scan. |
-| ye-sha-63a-bv-01 | 63a | אין בין עוה"ז | Avodah Zarah 19a | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-63a-bv-01 | 63a | אין בין עוה"ז | Avodah Zarah 19a | Avodah Zarah 19a (local since Batch 6b) has no "אין בין העולם הזה לימות המשיח" passage. |
 | ye-sha-63b-mid-01 | 63b | ומנין לאריג כ"ש | Sifra, Tazria Parashat Negaim, Chapter 14 | Sifra, Tazria Parashat Negaim, Chapter 14 (local) has no "אריג" passage. |
-| ye-sha-64a-mid-01 | 64a | ת"ר שק אין לי | Sifrei Bamidbar 157 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
 | ye-sha-64a-yt-01 | 64a | מופנה מצד א' | Jerusalem Talmud Shabbat 6:4 | JT Shabbat 6:4 (local) has no "מופנה" passage. |
-| ye-sha-64a-yt-02 | 64a | מופנה מצד א' | Jerusalem Talmud Sanhedrin 4:1 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
+| ye-sha-64a-yt-02 | 64a | מופנה מצד א' | Jerusalem Talmud Sanhedrin 4:1 | JT Sanhedrin 4:1 (local since Batch 6b) has no "מופנה" passage. |
 | ye-sha-64a-mid-03 | 64a | מת אתקיש לש"ז | Sifrei Bamidbar ? | Citation unreadable in the scan. |
 | ye-sha-64b-yt-01 | 64b | איידי דתנא זקינה | Jerusalem Talmud Gittin 9:8 | JT Gittin 9:8 (local) has no matching passage. |
 | ye-sha-65a-yt-04 | 65a | מאי צינית | Jerusalem Talmud Gittin 8:8 | JT Gittin 8:8 (local) has no "צינית" passage. |
-| ye-sha-65b-mid-01 | 65b | ושנינו בת"כ | Sifra, Shemini, Section 9 | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
 | ye-sha-66a-yt-01 | 66a | מאי תנא אמר שמואל | Jerusalem Talmud Shabbat 6:6 | JT 6:8:2 has Shmuel on the קב as a sandal ("יוצאין בו משום סנדל"), not "מאן תנא … רבי מאיר היא" (Bavli 66a:10); not clean enough. |
 | ye-sha-67b-yt-01 | 67b | אשתה ואותיר | Jerusalem Talmud Berakhot 6:8 | JT Berakhot 6 (curated, local) has no "אשתה ואותיר" passage; the Tosefta row is credited above. |
-| ye-sha-67b-mid-01 | 67b | כל שוכח עיקר שבת | Midrash Tanchuma, Pekudei | Not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 6b). |
-| ye-sha-68a-mid-01 | 68a | כל שהוא אוכל ונשמר | Sifra, Kedoshim, Chapter 4 | Sifra, Kedoshim, Chapter 4 (local) has no "אוכל ונשמר"; Sefaria links 68a:5 → Sifra, Kedoshim, Chapter 1:7, not the printed chapter (Chapter 1 added to the fetch). |
+| ye-sha-67b-mid-01 | 67b | כל שוכח עיקר שבת | Midrash Tanchuma, Pekudei | Midrash Tanchuma, Pekudei (local since Batch 6b) has no "השוכח עיקר שבת" passage. |
 | ye-sha-68a-yt-03 | 68a | ולבר קפרא | Jerusalem Talmud ? ? | Citation unreadable in the scan. |
 
 ## Recorded, not ingested (40)
@@ -126,6 +126,6 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 - Yefeh Einayim's Yerushalmi halakha numbers in ch. 6 differ from Sefaria/Guggenheimer: printed ה"ב for עיר של זהב is 6:1:10; ה"ו/ה"ז for the בנות קטנות and קיטע mishnayot are 6:6 and 6:8; ה"י for דרכי האמורי is 6:9:4.
 - The Bamidbar Rabbah sandal-nails passage is listed under the 60a mishnah but matches 60b:4; "ר' ענני בר ששון" is 64b:13, credited through the existing 64b:3-7 → JT 6:1:11 link.
 
-## Batch 6b fetch
+## Batch 6b
 
-`scripts/fetch-shabbat-ye-texts.ts` adds 19 requests for the rows marked "Not in the local cache": JT Sanhedrin 1, 4 and 10, Sotah 5 and 8, Avodah Zarah 5, Megillah 1; Avodah Zarah 19a (Hebrew + English); Vayikra Rabbah 27, Midrash Tehillim 13, Sifrei Devarim 310, Sifrei Bamidbar 136 and 157, Midrash Mishlei 28, Sifra, Shemini, Chapter 7 and Section 9, Sifra, Kedoshim, Chapter 1, Midrash Tanchuma, Pekudei. Bereshit Rabbah 30 (Batch 5b) is still pending, so the next fetch is 20 requests.
+The 20-request fetch (the 19 Batch 6b titles and Bereshit Rabbah 30) landed with 0 errors. Of the 21 rows waiting on it: 2 new parallels (Sifrei Bamidbar 157:8 on 64a:3-5; Sifra, Shemini, Section 9:3 on 65b:4) and 19 still held with reasons above. The 68a "אוכל ונשמר" row is now credited through the existing 68a:5 → Sifra, Kedoshim, Chapter 1:7 link (printed פ"ד). `Sifra, Metzora Parashat Zavim, Chapter 7` is added to the fetch script for the 59a row.

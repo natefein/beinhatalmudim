@@ -53,7 +53,7 @@ Seed: 51 citation rows + 4 Rashi/Tosafot anchors (`raw/shabbat-50a-54a.yefeh-ein
 | ye-sha-52b-yt-03 | 52b | אלא לענין שבת | Jerusalem Talmud Shabbat 6:3 | JT Shabbat 6:3:3 (local since Batch 5b) compares Shabbat with tum'ah for a ring and its seal (טבעת … חותם); its Bavli parallel is 59b, as Yefeh Einayim notes ("כמו לקמן נ"ט:"), not 52b:14. |
 | ye-sha-52b-yt-04 | 52b | מחט שהעלה חלודה | Jerusalem Talmud Gittin 3:8 | JT Gittin 3:8:4 (local) quotes the Kelim mishnah "מחט שנמצאת חלודה" for a question of timing; Bavli 52b:16 quotes it for "רישומה ניכר". Both quote the mishnah; not a parallel of the sugya. |
 | ye-sha-53a-mid-01 | 53a | חמרא אפי' בתקופת | Bereshit Rabbah 19 | Bereshit Rabbah 19:1 (local) has "חמור זה יוצא צינה עליו", a related saying about a donkey and cold, not "חמרא אפילו בתקופת תמוז קריר לה"; not clean enough. |
-| ye-sha-53b-mid-01 | 53b | כמה גרוע | Bereshit Rabbah 90 | Bereshit Rabbah 90 (local since Batch 5b) has no story of the father who nursed his son. The scan does print "פ' צ'" (confirmed), but the story is known from Bereshit Rabbah 30, which is not cached; added to the fetch script and held until it is fetched and verified (D-057). |
+| ye-sha-53b-mid-01 | 53b | כמה גרוע | Bereshit Rabbah 90 | Neither Bereshit Rabbah 90 nor Bereshit Rabbah 30 (both local since Batch 6b) has the story of the father who nursed his son; the scan prints "פ׳ צ׳". Held (D-059). |
 
 ## Recorded, not ingested (9)
 
