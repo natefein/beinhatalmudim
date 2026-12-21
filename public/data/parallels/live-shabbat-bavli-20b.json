@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kilayim.9.1.8",
     "reverseId": "p-jerusalem-talmud-kilayim-9.1.8--shabbat-20b.1_15",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "היינו כלך"
+      }
+    ]
   },
   {
     "id": "p-shabbat-20b.1_15--jerusalem-talmud-shabbat-2.1.1",
@@ -124,6 +130,36 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-20b.2_3--jerusalem-talmud-shabbat-1.11.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "20b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 20b:2-3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:11",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:11:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ברוב היוצא",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.11.4",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.11.4--shabbat-20b.2_3",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-20b.5--jerusalem-talmud-shabbat-2.1.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -189,6 +225,36 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Shabbat 2:4:2",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.2.4.2"
+  },
+  {
+    "id": "p-shabbat-20b.7--jerusalem-talmud-shabbat-2.1.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "20b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 20b:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "2:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 2:1:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "א\"ר יוסף נעורת",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.1.3",
+    "reverseId": "p-jerusalem-talmud-shabbat-2.1.3--shabbat-20b.7",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-20b.14--jerusalem-talmud-shabbat-1.11.3_4",

@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-shabbat-17b.1--jerusalem-talmud-bikkurim-2.2.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "17b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 17b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bikkurim",
+      "sectionId": "2:2",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Bikkurim 2:2:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "גדולי תרומה תרומה",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bikkurim.2.2.9",
+    "reverseId": "p-jerusalem-talmud-bikkurim-2.2.9--shabbat-17b.1",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-17b.1--jerusalem-talmud-sheviit-6.3.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,7 +58,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sheviit.6.3.4",
     "reverseId": "p-jerusalem-talmud-sheviit-6.3.4--shabbat-17b.1",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "גדולי תרומה תרומה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-17b.1_7--jerusalem-talmud-shabbat-1.4.5",
@@ -59,7 +95,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.4.5",
     "reverseId": "p-jerusalem-talmud-shabbat-1.4.5--shabbat-17b.1_7",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "גדולי תרומה תרומה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-17b.1_7--jerusalem-talmud-shekalim-8.1.2",

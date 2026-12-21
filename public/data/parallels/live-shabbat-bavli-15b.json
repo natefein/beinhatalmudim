@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-shabbat-15b.1--jerusalem-talmud-shabbat-1.4.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "15b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 15b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:4",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:4:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אלא אתו אינהו",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.4.16",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.4.16--shabbat-15b.1",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-15b.4_5--jerusalem-talmud-pesachim-1.6.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,7 +58,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.1.6.3",
     "reverseId": "p-jerusalem-talmud-pesachim-1.6.3--shabbat-15b.4_5",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "על ו' ספיקות"
+      }
+    ]
   },
   {
     "id": "p-shabbat-15b.4_5--jerusalem-talmud-terumot-5.1.8",

@@ -1,4 +1,4 @@
-// Batch 1b fetch for Yefeh Einayim on Shabbat (D-048). Run once from a machine that can reach Sefaria; the build
+// Batch 1b / Batch 2 fetch for Yefeh Einayim on Shabbat (D-048, D-049, D-050). Run once from a machine that can reach Sefaria; the build
 // never reads what this writes except the two raw/mh-cache/ files noted below, so re-running it changes no output.
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only bavli|targets|snippets]
@@ -6,7 +6,7 @@
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
 //                 scan stalls on a missing amud -> raw/ye-sources/shabbat/bavli/<amud>.json and <amud>.en.json
-//   2. targets  — the cited texts behind the 46 held-back Batch 1 rows (raw/shabbat-2a-11b.review.md):
+//   2. targets  — the cited texts behind held-back rows (raw/shabbat-2a-11b.review.md, raw/shabbat-11b-26a.review.md):
 //                 whole Yerushalmi chapters (Guggenheimer; Vilna halakha numbers often differ, D-004), other Bavli
 //                 amudim, Midrash and Sifra sections, and Sefaria's Sifra index (exact Sifra section titles)
 //                 -> raw/ye-sources/targets/<slug>.json
@@ -100,18 +100,70 @@ const YERUSHALMI_CHAPTERS = [
   'Shabbat 3', // 3b בקנסו שוגג (רפ"ג)
   'Shabbat 14', // 3a ומפיס מורסא (14:3)
 ];
+/** Batch 2 (11b–26a): Yerushalmi chapters cited by rows with no local text (raw/shabbat-11b-26a.review.md). */
+const YERUSHALMI_CHAPTERS_BATCH2 = [
+  'Terumot 8', // 13a העוף עולה (8:5), 16b משום גדר מי חטאת (8:5), 19a השום והבוסר (8:2)
+  'Taanit 1', // 24a ערבית שחרית ומנחה (1:1)
+  'Chagigah 3', // 14a ר' אליעזר אומר (3:3)
+  'Nazir 9', // 15b על ו' ספיקות (פ"ט)
+  'Maasrot 3', // 19a השום והבוסר (3:4)
+  'Sukkah 3', // 23a מברך אקב"ו, הדמאי מערבין בו (פ"ג)
+  'Demai 4', // 23a רבא אמר רוב ע"ה (4:4)
+  'Pesachim 3', // 23b לפי שאין שורפין קדשים (3:3)
+  'Bikkurim 2', // 25a דאמר ר' אבהו (2:1)
+];
 /** Other Bavli amudim cited by held-back rows. */
 const OTHER_BAVLI = ['Eruvin 67b', 'Eruvin 108b', 'Eruvin 100a', 'Gittin 53b', 'Chullin 30b', 'Pesachim 64a', 'Ketubot 72a', 'Ketubot 72b', 'Zevachim 15a', 'Nedarim 7a'];
+/** Batch 2: other Bavli amudim (both amudim where the printed amud is uncertain). */
+const OTHER_BAVLI_BATCH2 = [
+  'Chagigah 5a', // 12b כמה גדולים, 13b מפני מה מת
+  'Ketubot 111a', 'Ketubot 111b', // 13b ברוך המקום שהרגו
+  'Yoma 56b', // 14a הא שכיחא (26b is local and has no match)
+  'Sukkah 26b', 'Niddah 53a', // 14a שהידים עסקניות הן
+  'Niddah 35a', 'Bekhorot 35a', // 16a עבדי בהו רבנן היכרא
+  'Eruvin 43a', // 19a אין משלחין אגרת, אין מפליגין בספינה, ומצור לצידון
+  'Ketubot 80a', // 22b חזינא
+  'Zevachim 57b', // 24b אין מדליקין בשמן שרפה (printed נ"ז:)
+  'Yevamot 74a', 'Kiddushin 56a', 'Bekhorot 14a', 'Bekhorot 14b', // 25a דאמר ר' אבהו
+  'Chullin 137a', // 25b תתן לו ולא לאורו
+];
 /** Midrash sections cited by held-back rows (Sefaria titles). */
 const MIDRASH_SECTIONS = ['Bereshit Rabbah 42', 'Bereshit Rabbah 48', 'Bereshit Rabbah 84', 'Bereshit Rabbah 10', 'Bereshit Rabbah 17', 'Vayikra Rabbah 1', 'Vayikra Rabbah 9', 'Eikhah Rabbah 1', 'Sifrei Bamidbar 42', 'Devarim Rabbah 10'];
-/** Sifra sections (2b "מראות נגעים", 3a "בעשותה העושה"); confirm exact titles against the saved Sifra index. */
+/** Batch 2: Midrash, Mekhilta and Tosefta sections (Sefaria titles; Tanchuma by parashah, Mekhilta by verse). */
+const MIDRASH_SECTIONS_BATCH2 = [
+  'Midrash Tanchuma, Acharei Mot', // 12b ששכינה למעלה מראשותיו
+  'Midrash Tanchuma, Metzora', // 13a איבעי' להו נדה
+  'Midrash Tanchuma, Vayakhel', // 13b כמחט בבשר החי
+  'Midrash Tanchuma, Shelach', // 19a אין מפליגין בספינה (סי' ח')
+  'Midrash Tanchuma, Nasso', // 19a אפי' בשבת (סי' כ"ח)
+  'Midrash Tanchuma, Masei', // 19a אפי' בשבת (סי' ה')
+  'Midrash Tanchuma, Vayeshev', // 22a מים אין בו
+  "Midrash Tanchuma, Beha'alotcha", // 23b / 24b אין מדליקין בשמן שרפה (סי' א')
+  'Bamidbar Rabbah 16', // 19a אין מפליגין בספינה
+  'Sifrei Bamidbar 59', // 22b זה נר מערבי
+  'Sifrei Bamidbar 76', // 17a אקפח
+  'Sifrei Devarim 203', // 19a אין מפליגין בספינה, אין צרין
+  'Sifrei Devarim 204', // 19a אפי' בשבת
+  'Pesikta Rabbati 2', // 21b מצותה משתשקע
+  'Pesikta Rabbati 8', // 22a מדליקין, 22b מחוץ לפרוכת
+  "Mekhilta d'Rabbi Yishmael 35:3", // 20a בכל מושבותיכם (ויקהל פ"א)
+  "Mekhilta d'Rabbi Yishmael 13:22", // 23b תניא לא ימיש (בשלח פ"א)
+  "Mekhilta d'Rabbi Yishmael 12:10", // 24b אין מדליקין בשמן שרפה (בא פ"ו)
+  'Tosefta Demai 4', // 23a הדמאי מערבין בו (Zuckermandel; Lieberman 4 is local and has no match)
+];
+/**
+ * Sifra sections, with the exact titles from the saved Sifra index (raw/ye-sources/targets/index_Sifra.json).
+ * Batch 1b leftovers: 2b "מראות נגעים" and 3a "בעשותה העושה". Batch 2: 13a, 20a, 21a, 22b.
+ */
 const SIFRA_SECTIONS = [
-  'Sifra, Tazria, Parashat Negaim, Section 1',
-  'Sifra, Tazria, Parashat Negaim, Section 2',
-  'Sifra, Tazria, Parashat Negaim, Chapter 1',
-  'Sifra, Tazria, Parashat Negaim, Chapter 2',
-  'Sifra, Vayikra Dibbura DeChovah, Chapter 9',
-  'Sifra, Vayikra Dibbura DeChovah, Section 9',
+  'Sifra, Tazria Parashat Negaim, Section 1',
+  'Sifra, Tazria Parashat Negaim, Section 2',
+  'Sifra, Tazria Parashat Negaim, Chapter 2',
+  'Sifra, Vayikra Dibbura DeChovah, Section 7',
+  'Sifra, Vayikra Dibbura DeChovah, Chapter 10',
+  'Sifra, Acharei Mot, Chapter 13', // 13a אפי' שום קורבה
+  'Sifra, Emor, Section 13', // 20a שתהא שלהבת עולה, 21a כדי שתהא שלהבת
+  'Sifra, Emor, Chapter 13', // 22b מחוץ לפרוכת
 ];
 
 export function shabbatYeJobs(): Job[] {
@@ -121,7 +173,7 @@ export function shabbatYeJobs(): Job[] {
     jobs.push(...davidson('bavli', `Shabbat ${amud}`, join(OUT, 'shabbat', 'bavli', amud)));
   }
 
-  for (const ch of YERUSHALMI_CHAPTERS) {
+  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2]) {
     const ref = `Jerusalem Talmud ${ch}`;
     jobs.push({
       group: 'targets',
@@ -131,8 +183,8 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) ? null : 'no Guggenheimer Hebrew in response'),
     });
   }
-  for (const ref of OTHER_BAVLI) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...SIFRA_SECTIONS]) {
+  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,
@@ -222,7 +274,7 @@ async function main() {
   if (problems.length) {
     console.log(`\nNeeds attention (${problems.length}):`);
     for (const p of problems) console.log(`  - ${p}`);
-    console.log('\n  Some Sifra titles are guesses to be confirmed against the saved Sifra index; a 404 there is expected.');
+    console.log('\n  Sifra titles come from the saved Sifra index; Tanchuma and Mekhilta node names may still need adjusting (an error there is reported, not fatal to the batch).');
     if (tally['error-cached']) console.log('  Cached errors are not retried; run again with --refetch-errors to retry them.');
   }
   console.log('');

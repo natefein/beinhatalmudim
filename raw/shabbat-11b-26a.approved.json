@@ -1,0 +1,730 @@
+{
+  "schemaVersion": "1.1",
+  "source": "Yefeh Einayim on Shabbat (R. Aryeh Leib Yellin)",
+  "tractate": "shabbat",
+  "sourcePages": "11b-26a",
+  "seed": "raw/shabbat-11b-26a.yefeh-einayim.json",
+  "approvedDate": "2026-12-21",
+  "status": "approved",
+  "notes": [
+    "14 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
+    "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1)."
+  ],
+  "entries": [
+    {
+      "id": "ye-sha-12b-yt-02",
+      "seedIds": [
+        "ye-sha-12b-yt-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "12b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 12b:6"
+      },
+      "sourceAnchor": "בודק כוסות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:3:4",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:3",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"ג",
+      "note": null,
+      "verification": "Bavli 12b:6 \"שמש בודק כוסות וקערות לאור הנר\" = JT 1:3:4 \"מסתכל הוא מה שבכוס ומה שבקערה ואינו חושש\" (the existing Sefaria link to 1:3:4 is anchored on 12b:4)."
+    },
+    {
+      "id": "ye-sha-15a-yt-01",
+      "seedIds": [
+        "ye-sha-15a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "15a",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 15a:2"
+      },
+      "sourceAnchor": "בו ביום נחלקו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:4:4",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:4",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"ד",
+      "note": null,
+      "verification": "Bavli 15a:2 \"שמנה עשר גזרו ובשמנה עשר נחלקו … בו ביום נחלקו\" = JT 1:4:4 \"שמונה עשר דבר גזרו ובשמונה עשרה רבו ובשמונה עשרה נחלקו\"."
+    },
+    {
+      "id": "ye-sha-15b-yt-03",
+      "seedIds": [
+        "ye-sha-15b-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "15b",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 15b:1"
+      },
+      "sourceAnchor": "אלא אתו אינהו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:4:16",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:4",
+        "startSegment": 16,
+        "endSegment": 16
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"ד",
+      "note": null,
+      "verification": "Bavli 15b:1 explains why later courts decreed what earlier ones had (\"אתו אינהו גזור … ואתו רבנן\"); JT 1:4:16 answers the same question: \"כך היתה הלכה בידן ושכחוה. ועמדו השנים והסכימו על דעת הראשונים\"."
+    },
+    {
+      "id": "ye-sha-17a-yt-01",
+      "seedIds": [
+        "ye-sha-17a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "17a",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 17a:6"
+      },
+      "sourceAnchor": "נעצו חרב",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:4:3",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:4",
+        "startSegment": 3,
+        "endSegment": 3
+      },
+      "rawCitation": "בירושלמי הכא",
+      "note": null,
+      "verification": "Bavli 17a:6 \"נעצו חרב בבית המדרש\" = JT 1:4:3 \"תלמידי בית שמי עמדו … ועמדו עליהן בחרבות וברמחים\"."
+    },
+    {
+      "id": "ye-sha-17b-yt-02",
+      "seedIds": [
+        "ye-sha-17b-yt-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "17b",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 17b:1"
+      },
+      "sourceAnchor": "גדולי תרומה תרומה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bikkurim 2:2:9",
+        "work": "Jerusalem Talmud Bikkurim",
+        "section": "2:2",
+        "startSegment": 9,
+        "endSegment": 9
+      },
+      "rawCitation": "בכורים פ\"ב ה\"ב",
+      "note": null,
+      "verification": "Bavli 17b:1 \"אף גידולי תרומה תרומה\" = JT Bikkurim 2:2:9 \"גידולי תרומה תרומה וגידולי גידולין חולין\"."
+    },
+    {
+      "id": "ye-sha-18b-yt-03",
+      "seedIds": [
+        "ye-sha-18b-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "18b",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 18b:5"
+      },
+      "sourceAnchor": "אין צולין בשר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:5:4",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:5",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"ה",
+      "note": null,
+      "verification": "Bavli 18b:5 \"אין צולין בשר בצל וביצה אלא כדי שיצולו מבעוד יום\" = JT 1:5:4 \"שאין צולין בשר בצל וביצה אלא כדי שיצולו כל צורכן מבעוד יום\"."
+    },
+    {
+      "id": "ye-sha-19a-yt-08",
+      "seedIds": [
+        "ye-sha-19a-yt-08"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "19a",
+        "startSegment": 12,
+        "endSegment": 12,
+        "canonicalRef": "Shabbat 19a:12"
+      },
+      "sourceAnchor": "קורת בית הבד",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:5:3",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:5",
+        "startSegment": 3,
+        "endSegment": 3
+      },
+      "rawCitation": "ירושלמי פ\"א ה\"ה",
+      "note": null,
+      "verification": "Bavli 19a:12 (why Beit Shammai agree on loading the olive-press beam) = JT 1:5:3 \"אין אתם מודין לנו שטוענין קורת בית הבד ובעיגולי הגת עם חשיכה\"."
+    },
+    {
+      "id": "ye-sha-19a-mid-05",
+      "seedIds": [
+        "ye-sha-19a-mid-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "19a",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Shabbat 19a:9"
+      },
+      "sourceAnchor": "אפי' בשבת",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 47:10",
+        "work": "Bereshit Rabbah",
+        "section": "47",
+        "startSegment": 10,
+        "endSegment": 10,
+        "heRef": "בראשית רבה מ״ז:י׳"
+      },
+      "rawCitation": "ב\"ר פמ\"ז",
+      "note": null,
+      "verification": "Bereshit Rabbah 47:10: \"תני חזקיה: עד רדתה, אפלו בשבת, שכן מצינו שלא נכבשה יריחו אלא בשבת\" (Bavli 19a:9, Shammai \"עד רדתה אפילו בשבת\")."
+    },
+    {
+      "id": "ye-sha-19a-mid-07",
+      "seedIds": [
+        "ye-sha-19a-mid-07"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "19a",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Shabbat 19a:9"
+      },
+      "sourceAnchor": "אפי' בשבת",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 14:1",
+        "work": "Bamidbar Rabbah",
+        "section": "14",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "במדבר רבה י״ד:א׳"
+      },
+      "rawCitation": "במד\"ר פי\"ד",
+      "note": null,
+      "verification": "Bamidbar Rabbah 14:1: Joshua \"עשה מלחמה בשבת … שכבשו את יריחו\" on the seventh day (the Jericho precedent for \"עד רדתה אפילו בשבת\", Bavli 19a:9)."
+    },
+    {
+      "id": "ye-sha-19b-yt-03",
+      "seedIds": [
+        "ye-sha-19b-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "19b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 19b:6"
+      },
+      "sourceAnchor": "ומאחיזין את האור",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 2:1:11",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "2:1",
+        "startSegment": 11,
+        "endSegment": 11
+      },
+      "rawCitation": "בירושלמי פ\"ב",
+      "note": null,
+      "verification": "Bavli 19b:6 mishnah \"ומאחיזין את האור במדורת בית המוקד\"; JT 2:1:11 quotes it (\"והא תנינן. ומחיזין את האור במדורת בית המוקד\") and explains it (R. Yose)."
+    },
+    {
+      "id": "ye-sha-20b-yt-01",
+      "seedIds": [
+        "ye-sha-20b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "20b",
+        "startSegment": 2,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 20b:2-3"
+      },
+      "sourceAnchor": "ברוב היוצא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:11:4",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:11",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "חשיב אהדיי גפת... ברוב הדולק",
+      "note": null,
+      "verification": "Bavli 20b:2 \"ארבע מדורות אין צריכין רוב\" = JT 1:11:4 \"ארבע מדורות כל שהן. מדורת הגפת מדורת הזבל מדורת החלב מדורת גלעינים\".",
+      "numberingNote": "Printed 1:9; the passage is Guggenheimer 1:11:4."
+    },
+    {
+      "id": "ye-sha-20b-yt-02",
+      "seedIds": [
+        "ye-sha-20b-yt-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "20b",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 20b:7"
+      },
+      "sourceAnchor": "א\"ר יוסף נעורת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 2:1:3",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "2:1",
+        "startSegment": 3,
+        "endSegment": 3
+      },
+      "rawCitation": "ירושלמי פ\"ב",
+      "note": null,
+      "verification": "Bavli 20b:7 (R. Yosef: חוסן = נעורת של פשתן; \"והיה החסון לנעורת\") = JT 2:1:3 \"ולא בחוסן … פשתן שלא ננערה. כמה דאת אמר והיה החסון לנעורת\"."
+    },
+    {
+      "id": "ye-sha-23a-yt-03",
+      "seedIds": [
+        "ye-sha-23a-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "23a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 23a:8"
+      },
+      "sourceAnchor": "הדמאי מערבין בו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Demai 1:4:2",
+        "work": "Jerusalem Talmud Demai",
+        "section": "1:4",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "דמאי פ\"א",
+      "note": null,
+      "verification": "Bavli 23a:8 quotes the mishnah \"הדמאי מערבין בו … ומפרישין אותו ערום\" and asks how one blesses unclothed; JT Demai 1:4:2: \"מפרישין אותו ערום שאין טעון ברכה\".",
+      "numberingNote": "Printed \"דמאי פ\\\"א\"; the mishnah and its halakha are Guggenheimer 1:4."
+    },
+    {
+      "id": "ye-sha-25b-mid-01",
+      "seedIds": [
+        "ye-sha-25b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "25b",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 25b:5"
+      },
+      "sourceAnchor": "זו רחיצה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Eikhah Rabbah 3:6",
+        "work": "Eikhah Rabbah",
+        "section": "3",
+        "startSegment": 6,
+        "endSegment": 6,
+        "heRef": "איכה רבה ג׳:ו׳"
+      },
+      "rawCitation": "איכ\"ר פ\"ג",
+      "note": null,
+      "verification": "Eikhah Rabbah 3:6 on \"ותזנח משלום נפשי נשיתי טובה\": \"זו רחיצת ידים ורגלים אחר המרחץ\" (Bavli 25b:5, R. Yochanan \"זו רחיצת ידים ורגלים בחמין\")."
+    }
+  ],
+  "corroborations": [
+    {
+      "seedIds": [
+        "ye-sha-12a-yt-03",
+        "ye-sha-12a-yt-04",
+        "ye-sha-12a-yt-05"
+      ],
+      "anchorLine": "Shabbat 12a:9",
+      "sourceAnchor": "המפלה את כליו",
+      "existingId": "p-shabbat-12a.9_10--jerusalem-talmud-shabbat-1.3.3",
+      "rawCitation": "בירושלמי הפלוגתא מהופכת",
+      "verification": "JT 1:3:3: the מולל / נוטל dispute with the names reversed (\"המפלא את כליו נוטל וזורק … אבא שאול אומר. מולל וזורק\"), \"שמואל מקטע\", \"רבי יוסי בירבי בון יהיב לי גו צלוחיתא\"."
+    },
+    {
+      "seedIds": [
+        "ye-sha-12b-yt-01"
+      ],
+      "anchorLine": "Shabbat 12b:4",
+      "sourceAnchor": "חד הוא דלא לקרי",
+      "existingId": "p-shabbat-12b.4--jerusalem-talmud-shabbat-1.3.5",
+      "rawCitation": "אמר שמואל כ\"ש אנן ח' כו'",
+      "verification": "JT 1:3:5: \"שמואל אמר. לא שנו אלא אחד. הא שנים … מותר\" (Bavli 12b:4 \"חד הוא דלא ליקרי\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-13a-yt-01"
+      ],
+      "anchorLine": "Shabbat 13a:2",
+      "sourceAnchor": "רשב\"ג אומר",
+      "existingId": "p-shabbat-13a.2--jerusalem-talmud-shabbat-1.3.9",
+      "rawCitation": "פלוגתא דר\"מ ור\"ש",
+      "verification": "JT 1:3:9: \"רבי שמעון בן לעזר אומר. ראה עד איכן פרצה טהרה\" (Bavli 13a:2)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-13b-yt-01"
+      ],
+      "anchorLine": "Shabbat 13b:6",
+      "sourceAnchor": "אין שוטה נפגע",
+      "existingId": "p-shabbat-13b.6_7--jerusalem-talmud-taanit-3.8.3",
+      "rawCitation": "ירושלמי תענית פ\"ג ה\"ח",
+      "verification": "Sefaria links 13b:6-7 → JT Ta'anit 3:8:3; Yefeh Einayim cites Ta'anit 3:8 (no local text; same basis as Batch 1's Devarim Rabbah corroboration)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-13b-yt-02"
+      ],
+      "anchorLine": "Shabbat 13b:9",
+      "sourceAnchor": "אלו פוסלין את התרומה",
+      "existingId": "p-shabbat-13b.1_10--jerusalem-talmud-shabbat-1.4.4",
+      "rawCitation": "ירושלמי פ\"א ה\"ד",
+      "verification": "JT 1:4:4 quotes \"אילו פוסלין את התרומה. האוכל אוכל ראשון …\" (Bavli 13b:9)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-14b-yt-01",
+        "ye-sha-14b-yt-04"
+      ],
+      "anchorLine": "Shabbat 14b:5",
+      "sourceAnchor": "יוסי בן יועזר",
+      "existingId": "p-shabbat-14b.1_7--jerusalem-talmud-pesachim-1.6.3",
+      "rawCitation": "פסחים פ\"א ה\"ו",
+      "verification": "JT Pesachim 1:6:3: \"יוסי בן יועזר … גזרו טומאה על ארץ העמים ועל כלי זכוכית … הלל ושמאי גזרו על טהרת ידים\", and which decrees were for burning (\"כלי זכוכית שריפה\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-14b-yt-02"
+      ],
+      "anchorLine": "Shabbat 14b:5",
+      "sourceAnchor": "יוסי בן יועזר",
+      "existingId": "p-shabbat-14b.1_7--jerusalem-talmud-shabbat-1.4.16",
+      "rawCitation": "ירושלמי שבת ה\"ד",
+      "verification": "JT 1:4:16: \"יוסף בן יועזר … ויוסי בן יוחנן … גזרו טומאה על ארץ העמים ועל כלי זכוכית\"."
+    },
+    {
+      "seedIds": [
+        "ye-sha-14b-yt-03"
+      ],
+      "anchorLine": "Shabbat 14b:5",
+      "sourceAnchor": "יוסי בן יועזר",
+      "existingId": "p-shabbat-14b.1_7--jerusalem-talmud-ketubot-8.11.5",
+      "rawCitation": "כתובות פ\"ח הי\"א",
+      "verification": "Sefaria links 14b:1-7 → JT Ketubot 8:11:5; Yefeh Einayim cites Ketubot 8:11 (no local text)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-15a-bv-01"
+      ],
+      "anchorLine": "Shabbat 15a:8",
+      "sourceAnchor": "דאמר רב כהנא כשחלה",
+      "existingId": "p-shabbat-15a.8_9--pesachim-118b.10_11",
+      "rawCitation": "פסחים קי\"ח:",
+      "verification": "Mesoret HaShas links 15a:8-9 → Pesachim 118b:10-11; Yefeh Einayim cites Pesachim 118b."
+    },
+    {
+      "seedIds": [
+        "ye-sha-15a-yt-02"
+      ],
+      "anchorLine": "Shabbat 15a:9",
+      "sourceAnchor": "שלא דנו דיני נפשות",
+      "existingId": "p-shabbat-15a.1_10--jerusalem-talmud-sanhedrin-1.1.9",
+      "rawCitation": "פ\"א דסנהדרין ה\"א",
+      "verification": "Sefaria links 15a:1-10 → JT Sanhedrin 1:1:9; Yefeh Einayim cites Sanhedrin 1:1 (no local text)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-15a-bv-02"
+      ],
+      "anchorLine": "Shabbat 15a:9",
+      "sourceAnchor": "שלא דנו דיני נפשות",
+      "existingId": "p-shabbat-15a.8_9--avodah-zarah-8b.10_11",
+      "rawCitation": "ע\"ז ח:",
+      "verification": "Mesoret HaShas links 15a:8-9 → Avodah Zarah 8b:10-11; Yefeh Einayim cites Avodah Zarah 8b."
+    },
+    {
+      "seedIds": [
+        "ye-sha-15b-yt-01"
+      ],
+      "anchorLine": "Shabbat 15b:4",
+      "sourceAnchor": "על ו' ספיקות",
+      "existingId": "p-shabbat-15b.4_5--jerusalem-talmud-pesachim-1.6.3",
+      "rawCitation": "פסחים פ\"א ה\"ו",
+      "verification": "JT Pesachim 1:6:3: \"ששה ספיקות היו תולין עליהן ובאין. ובאושא גזרו עליהן שריפה … אלו הן ששה ספקות\"."
+    },
+    {
+      "seedIds": [
+        "ye-sha-17b-yt-01"
+      ],
+      "anchorLine": "Shabbat 17b:1",
+      "sourceAnchor": "גדולי תרומה תרומה",
+      "existingId": "p-shabbat-17b.1--jerusalem-talmud-sheviit-6.3.4",
+      "rawCitation": "שביעית פ\"ו ה\"ג",
+      "verification": "Sefaria links 17b:1 → JT Shevi'it 6:3:4; Yefeh Einayim cites Shevi'it 6:3 (no local text)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-17b-yt-03",
+        "ye-sha-17b-yt-04"
+      ],
+      "anchorLine": "Shabbat 17b:1",
+      "sourceAnchor": "גדולי תרומה תרומה",
+      "existingId": "p-shabbat-17b.1_7--jerusalem-talmud-shabbat-1.4.5",
+      "rawCitation": "בירושלמי כאן",
+      "verification": "JT 1:4:5 (רבנן דקיסרין) lists \"מי שהחשיך בדרך נותן כיסו לנכרי\" and \"אף גידולי תרומה\" among the eighteen (Bavli 17b:1-3)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-18a-yt-01",
+        "ye-sha-18a-yt-02"
+      ],
+      "anchorLine": "Shabbat 18a:5",
+      "sourceAnchor": "פותקין מים לגינה",
+      "existingId": "p-shabbat-18a.5--jerusalem-talmud-shabbat-1.5.2",
+      "rawCitation": "ירושלמי פ\"א ה\"ה",
+      "verification": "JT 1:5:2: \"פותקין אמת המים לגינה מערב שבת והיא שותה והולכת בשבת\" (Bavli 18a:5), and \"אמר רבי חגיי. מפני שהן משמיעות את הקול. אמר ליה רבי יוסי …\" (Bavli 18a:6, Rabbah \"מפני שמשמעת קול\" / R. Yosef שביתת כלים)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-18b-yt-01"
+      ],
+      "anchorLine": "Shabbat 18b:2",
+      "sourceAnchor": "לא תמלא אשה",
+      "existingId": "p-shabbat-18b.1_8--jerusalem-talmud-terumot-2.1.21",
+      "rawCitation": "תרומות פ\"ב ה\"ג (נדפס ה\"ד)",
+      "verification": "JT Terumot 2:1:21: \"לא תמלא אשה קדירה עססיות ותורמוסין … אסורין למוצאי שבת עד כדי שיעשו\".",
+      "numberingNote": "Printed Terumot 2:3 (corrected from 2:4); the passage is Guggenheimer 2:1:21."
+    },
+    {
+      "seedIds": [
+        "ye-sha-19a-yt-01"
+      ],
+      "anchorLine": "Shabbat 19a:4",
+      "sourceAnchor": "אין משלחין אגרת",
+      "existingId": "p-shabbat-19a.1_13--jerusalem-talmud-shabbat-1.8.4",
+      "rawCitation": "ירושלמי פ\"א ה\"ח",
+      "verification": "JT 1:8:4: \"אין משלחין איגרות ביד גוי … שלא נמצא כתבו ביד גוי מעולם\"."
+    },
+    {
+      "seedIds": [
+        "ye-sha-19a-yt-02",
+        "ye-sha-19a-yt-03"
+      ],
+      "anchorLine": "Shabbat 19a:8",
+      "sourceAnchor": "אין מפליגין בספינה",
+      "existingId": "p-shabbat-19a.1_13--jerusalem-talmud-shabbat-1.8.5",
+      "rawCitation": "ירושלמי פ\"א ה\"ח",
+      "verification": "JT 1:8:5: \"אין מפרישין לים הגדול … אם היה דבר שלסכנה. כגון מצור לצידון. מותר\"."
+    },
+    {
+      "seedIds": [
+        "ye-sha-19a-yt-05"
+      ],
+      "anchorLine": "Shabbat 19a:9",
+      "sourceAnchor": "אין צרין",
+      "existingId": "p-shabbat-19a.1_13--jerusalem-talmud-shabbat-1.8.6",
+      "rawCitation": "ירושלמי פ\"א ה\"ח",
+      "verification": "JT 1:8:6: \"אין מקיפין על עיר שלגוים פחות משלשה ימים קודם לשבת … עד רדתה. אפילו בשבת\"."
+    },
+    {
+      "seedIds": [
+        "ye-sha-19a-mid-04"
+      ],
+      "anchorLine": "Shabbat 19a:9",
+      "sourceAnchor": "אין צרין",
+      "existingId": "p-shabbat-19a.9--sifrei-devarim-203.4",
+      "rawCitation": "ספרי שופטים ר\"ג",
+      "verification": "Sefaria links 19a:9 → Sifrei Devarim 203:4; Yefeh Einayim cites Sifrei Shoftim 203 (no local text)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-19a-yt-06",
+        "ye-sha-19a-yt-07"
+      ],
+      "anchorLine": "Shabbat 19a:10",
+      "sourceAnchor": "וצובעים אפי' בע\"ש",
+      "existingId": "p-shabbat-19a.1_13--jerusalem-talmud-shabbat-1.9.3",
+      "rawCitation": "ירושלמי פ\"א ה\"ה",
+      "verification": "JT 1:9:3: \"לא אמרו אלא לבנים. הא צבועין לא. לפי דרכינו למדנו שהלבנים קשין לכבס יותר מן הצבועין\" (Bavli 19a:10).",
+      "numberingNote": "Printed 1:5 / 1:8; the passage is Guggenheimer 1:9:3."
+    },
+    {
+      "seedIds": [
+        "ye-sha-19a-tos-01"
+      ],
+      "anchorLine": "Shabbat 19a:10",
+      "sourceAnchor": "וצובעים אפי' בע\"ש",
+      "existingId": "p-shabbat-19a.10--tosefta-shabbat-1.10",
+      "rawCitation": "תוספתא פ\"א",
+      "verification": "Tosefta Shabbat 1:22 (Lieberman, local): \"וצבועים בערב שבת. לפי דרכנו למדנו שהלבנים קשין\"; Sefaria links 19a:10 to the same baraita as Tosefta Shabbat 1:10.",
+      "numberingNote": "Printed \"תוספתא פ\\\"א\"; the baraita is Lieberman 1:22 = Zuckermandel 1:10."
+    },
+    {
+      "seedIds": [
+        "ye-sha-19b-yt-01"
+      ],
+      "anchorLine": "Shabbat 19b:4",
+      "sourceAnchor": "שמן של בדדין",
+      "existingId": "p-shabbat-19b.1_6--jerusalem-talmud-shabbat-1.9.4",
+      "rawCitation": "ר' יוחנן אמר אסור ר' יוסי בר' חנינא אמר מותר",
+      "verification": "JT 1:9:4: \"רבי יוחנן אמר. אסור. רבי יוסי בר חנינא אמר. מותר\" (the quoted words).",
+      "numberingNote": "Printed 1:6; the passage is Guggenheimer 1:9:4."
+    },
+    {
+      "seedIds": [
+        "ye-sha-20a-yt-01"
+      ],
+      "anchorLine": "Shabbat 20a:9",
+      "sourceAnchor": "נתנן בחתולות",
+      "existingId": "p-shabbat-20a.1_9--jerusalem-talmud-shabbat-1.11.5",
+      "rawCitation": "ירושלמי פ\"ב",
+      "verification": "JT 1:11:5: \"חותל שהוא מלא גלעינים … אם מכונסות. ברובן\" (Bavli 20a:9 \"נתנן בחותלות\").",
+      "numberingNote": "Printed 1:9 / 2:1; the passage is Guggenheimer 1:11:5."
+    },
+    {
+      "seedIds": [
+        "ye-sha-20b-yt-03"
+      ],
+      "anchorLine": "Shabbat 20b:9",
+      "sourceAnchor": "היינו כלך",
+      "existingId": "p-shabbat-20b.1_15--jerusalem-talmud-kilayim-9.1.8",
+      "rawCitation": "ירושלמי כלאים פ\"ט ה\"א",
+      "verification": "JT Kilayim 9:1:8: \"השיריין והכלך … כלכה שמו\" (Bavli 20b:8-9)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-21a-yt-01"
+      ],
+      "anchorLine": "Shabbat 21a:8",
+      "sourceAnchor": "רב ברונא",
+      "existingId": "p-shabbat-21a.1_12--jerusalem-talmud-shabbat-2.1.21",
+      "rawCitation": "תני ר' ישמעאל ואם הקפת זה סקיק / תנן לתוכו שמן",
+      "verification": "JT 2:1:21: \"רב ברונא אמר. חלב מטיף לתוכו שמן כל שהוא ומדליק … חלב מהותך וקירבי דגים\"."
+    },
+    {
+      "seedIds": [
+        "ye-sha-22a-mid-02"
+      ],
+      "anchorLine": "Shabbat 22a:1",
+      "sourceAnchor": "מים אין בו",
+      "existingId": "p-shabbat-22a.1--bereshit-rabbah-84.16",
+      "rawCitation": "ב\"ר פפ\"ד",
+      "verification": "Bereshit Rabbah 84:16: \"והבור רק אין בו מים, מים אין בו אבל נחשים ועקרבים יש בו\"."
+    },
+    {
+      "seedIds": [
+        "ye-sha-22a-yt-01"
+      ],
+      "anchorLine": "Shabbat 22a:6",
+      "sourceAnchor": "ר\"ש אומר גורר",
+      "existingId": "p-shabbat-22a.1_8--jerusalem-talmud-kilayim-1.9.3",
+      "rawCitation": "ירושלמי כלאים פ\"א ה\"ט",
+      "verification": "JT Kilayim 1:9:3: \"כרבי שמעון דתני לא יגור אדם את הכסא ואת המיטה …\" (Bavli 22a:6 \"רבי שמעון אומר גורר אדם מטה כסא וספסל\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-22b-tos-01"
+      ],
+      "anchorLine": "Shabbat 22b:1",
+      "sourceAnchor": "אין שוקלין כנגדו",
+      "existingId": "p-shabbat-22b.1--tosefta-maaser-sheni-1.1",
+      "rawCitation": "תוספת' מע\"ש פ\"א",
+      "verification": "Sefaria links 22b:1 → Tosefta Ma'aser Sheni 1:1; Yefeh Einayim cites Tosefta Ma'aser Sheni ch. 1."
+    },
+    {
+      "seedIds": [
+        "ye-sha-23a-yt-05"
+      ],
+      "anchorLine": "Shabbat 23a:11",
+      "sourceAnchor": "אר\"ש בשביל",
+      "existingId": "p-shabbat-23a.1_11--jerusalem-talmud-peah-4.3.6",
+      "rawCitation": "ירושלמי פאה פ\"ד ה\"ג",
+      "verification": "JT Peah 4:3:6: \"תני בשם רבי שמעון מפני חמשה דברים לא יתן אדם פיאה אלא בסוף שדהו. מפני גזל עניים …\"."
+    },
+    {
+      "seedIds": [
+        "ye-sha-23b-yt-04"
+      ],
+      "anchorLine": "Shabbat 23b:8",
+      "sourceAnchor": "רב חסדא אמר",
+      "existingId": "p-shabbat-23b.1_8--jerusalem-talmud-shabbat-2.1.11",
+      "rawCitation": "לרב חסדא תרי לישני",
+      "verification": "JT 2:1:11-12: Rav Chasdah in two versions (\"זאת אומרת שאסור להצית\" / \"שמותר להצית את האור במדורת קדשים\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-24b-mid-03"
+      ],
+      "anchorLine": "Shabbat 24b:7",
+      "sourceAnchor": "עולת שבת",
+      "existingId": "p-shabbat-24b.7--sifrei-bamidbar-144.2",
+      "rawCitation": "ספרי פנחס קמ\"ד",
+      "verification": "Sefaria links 24b:7 → Sifrei Bamidbar 144:2; Yefeh Einayim cites Sifrei Pinchas 144 (no local text)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-26a-yt-01"
+      ],
+      "anchorLine": "Shabbat 26a:4",
+      "sourceAnchor": "אין מדליקין בנפט לבן",
+      "existingId": "p-shabbat-26a.4--jerusalem-talmud-shabbat-2.1.22",
+      "rawCitation": "בירושלמי מ\"ד מדליקין בנפט",
+      "verification": "JT 2:1:22: \"אית תניי תני. מדליקין בנפט. אית תניי תני. אין מדליקין בנפט … בההן חיורא דהוא סכנה\" (Bavli 26a:4).",
+      "numberingNote": "Printed 2:2; the passage is Guggenheimer 2:1:22."
+    }
+  ],
+  "deferred": []
+}

@@ -28,7 +28,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.1.1.9",
     "reverseId": "p-jerusalem-talmud-sanhedrin-1.1.9--shabbat-15a.1_10",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "שלא דנו דיני נפשות"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-15a.2--jerusalem-talmud-shabbat-1.4.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "15a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 15a:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:4",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:4:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "בו ביום נחלקו",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.4.4",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.4.4--shabbat-15a.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-15a.3--tosefta-eduyot-1.1",
@@ -156,7 +192,13 @@
     "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.8b.10-11",
     "reverseId": "p-avodah-zarah-8b.10_11--shabbat-15a.8_9",
     "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "provenance": "mesorat-hashas",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "שלא דנו דיני נפשות"
+      }
+    ]
   },
   {
     "id": "p-shabbat-15a.8_9--pesachim-118b.10_11",
@@ -188,6 +230,12 @@
     "sefariaUrl": "https://www.sefaria.org/Pesachim.118b.10-11",
     "reverseId": "p-pesachim-118b.10_11--shabbat-15a.8_9",
     "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "provenance": "mesorat-hashas",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "דאמר רב כהנא כשחלה"
+      }
+    ]
   }
 ]

@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Peah.4.3.6",
     "reverseId": "p-jerusalem-talmud-peah-4.3.6--shabbat-23a.1_11",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אר\"ש בשביל"
+      }
+    ]
   },
   {
     "id": "p-shabbat-23a.1_11--jerusalem-talmud-sukkah-3.4.4",
@@ -91,6 +97,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.3.4.3",
     "reverseId": "p-jerusalem-talmud-sukkah-3.4.3--shabbat-23a.6",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-23a.8--jerusalem-talmud-demai-1.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "23a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 23a:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Demai",
+      "sectionId": "1:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Demai 1:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "הדמאי מערבין בו",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Demai.1.4.2",
+    "reverseId": "p-jerusalem-talmud-demai-1.4.2--shabbat-23a.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-23a.8--tosefta-terumot-3.1",
