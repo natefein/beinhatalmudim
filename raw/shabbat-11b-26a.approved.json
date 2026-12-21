@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "27 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
+    "31 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
     "Batch 2b (D-052): rows resolved against the texts of the Batch 2b fetch; Shabbat 24a (Hebrew + English) is in raw/mh-cache for the curated reverse of the 24a:5 <-> JT Berakhot 4:1:26 pair.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1)."
   ],
@@ -729,6 +729,116 @@
       "rawCitation": "חולין קל\"ז.",
       "note": null,
       "verification": "Bavli 25b:2 \"תתן לו — ולא לאורו\" and Chullin 137a:6 \"תתן לו — ולא לשקו\" read the same verse (Deut. 18:4) the same way."
+    },
+    {
+      "id": "ye-sha-19a-mid-02",
+      "seedIds": [
+        "ye-sha-19a-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "19a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 19a:8"
+      },
+      "sourceAnchor": "אין מפליגין בספינה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Sh'lach 1:1",
+        "work": "Midrash Tanchuma, Sh'lach",
+        "section": "1",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, שלח א׳:א׳"
+      },
+      "rawCitation": "תנחומא שלח סי' ח'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Sh'lach 1:1: \"אין מפליגין את הספינה לים הגדול שלשה ימים קדם לשבת … אבל אם מבקש לפרש כמו מצור לצידון, מתר לו לפרש אפלו בערב שבת\" (Bavli 19a:8).",
+      "numberingNote": "Yefeh Einayim prints סי' ח'; the passage is Sefaria's Sh'lach 1:1 (the opening ילמדנו)."
+    },
+    {
+      "id": "ye-sha-20a-mid-01",
+      "seedIds": [
+        "ye-sha-20a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "20a",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 20a:5"
+      },
+      "sourceAnchor": "בכל מושבותיכם",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Shabbata 2:10",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Shabbata",
+        "section": "2",
+        "startSegment": 10,
+        "endSegment": 10,
+        "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְשַׁבְּתָא ב׳:י׳"
+      },
+      "rawCitation": "מכילתא ויקהל פ\"א",
+      "note": null,
+      "verification": "Mekhilta DeRabbi Yishmael, Tractate Shabbata 2:10: \"לא תבערו אש בכל משבתיכם … במושבות אין את מבער, אבל מבער את בבית המקדש\" = Bavli 20a:5 \"בכל מושבותיכם אי אתה מבעיר, אבל אתה מבעיר במדורת בית המוקד\".",
+      "numberingNote": "Yefeh Einayim cites ויקהל פ\"א; Sefaria numbers it Tractate Shabbata 2 (Exodus 35:3)."
+    },
+    {
+      "id": "ye-sha-23b-mid-01",
+      "seedIds": [
+        "ye-sha-23b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "23b",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 23b:5"
+      },
+      "sourceAnchor": "תניא לא ימיש",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 1:28",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach",
+        "section": "1",
+        "startSegment": 28,
+        "endSegment": 28,
+        "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְוַיְהִי בְּשַׁלַּח א׳:כ״ח"
+      },
+      "rawCitation": "מכילתא בשלח פ\"א",
+      "note": null,
+      "verification": "Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 1:28: \"לא ימיש עמוד הענן יומם ועמוד האש לילה … בלילי שבתות, שעד שעמוד ענן קים, יהא עמוד האש צמח\" = Bavli 23b:5 \"עמוד ענן משלים לעמוד האש\"."
+    },
+    {
+      "id": "ye-sha-24b-mid-02",
+      "seedIds": [
+        "ye-sha-24b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "24b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 24b:6"
+      },
+      "sourceAnchor": "אין מדליקין בשמן שרפה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Pischa 6:21-23",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Pischa",
+        "section": "6",
+        "startSegment": 21,
+        "endSegment": 23,
+        "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְפִסְחָא ו׳:כ״א-כ״ג"
+      },
+      "rawCitation": "מכילתא בא פ\"ו",
+      "note": null,
+      "verification": "Mekhilta DeRabbi Yishmael, Tractate Pischa 6:21-23: \"והנתר ממנו עד בקר באש תשרפו … בא הכתוב לתן תחום לבקרו שלבקר\", and R. Yonatan: \"אין שרפת נותר דוחה את יום טוב\" = Bavli 24b:6 \"עד בקר … בא הכתוב ליתן לו בקר שני לשריפתו\" (the reason for the mishnah \"אין מדליקין בשמן שריפה ביום טוב\", 24b:5)."
     }
   ],
   "corroborations": [

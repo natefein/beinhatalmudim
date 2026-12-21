@@ -898,3 +898,27 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues. The single Yefeh Einayim misalignment (24a:5) was fixed by widening the anchor to 24a:5-6.
   - **347/347** pass; typecheck and build are clean.
 - **Reason:** The texts the earlier batches were waiting on are now local, so the same verification standard settles most of the held rows. What still cannot be confirmed stays listed, never guessed.
+
+#### D-053: Yefeh Einayim on Shabbat — the five fixed Tanchuma / Mekhilta titles
+
+- **Date:** 2026-12-21
+- **Extends:** D-052.
+- **Decision:**
+  - **Fetch.** The Mac fetch of the five titles fixed in D-052 finished with 142 already cached, 5 downloaded and 0 errors. The five held Batch 2 rows were then checked against those texts in `raw/ye-sources/` (still gitignored).
+  - **Net-new (4 Midrash entries, attributed to Yefeh Einayim / יפה עיניים):**
+    - Midrash Tanchuma, Sh'lach 1:1 (19a:8, "אין מפליגין בספינה"; the print says סי' ח').
+    - Mekhilta DeRabbi Yishmael, Tractate Shabbata 2:10 (20a:5, "בכל מושבותיכם … במושבות אין את מבער, אבל מבער את בבית המקדש").
+    - Tractate Vayehi Beshalach 1:28 (23b:5, "לא ימיש עמוד הענן", for Friday nights).
+    - Tractate Pischa 6:21-23 (24b:6, "עד בקר", a second morning for burning leftover offerings, which does not override Yom Tov; this is the reason for the mishnah at 24b:5).
+    - Each one gets Sefaria's `heRef`. None duplicates an existing link: the 20a:5 Mekhilta DeRabbi Shimon ben Yochai 35:3 link is a different work. There are no new corroborations.
+  - **Still held:** 12b "ששכינה למעלה מראשותיו". The Warsaw Tanchuma's Achrei Mot has no such passage; Yefeh Einayim probably cites Tanchuma Buber, which is not in the cache. Batch 2 now has 31 net-new entries, 36 corroborations, 49 held rows and 33 recorded only.
+  - **Result.**
+    - Shabbat Yefeh Einayim **124** over `2a–38b`.
+    - Yefeh Einayim **301**; **53,777** parallels; **8,441** data files (no new snippets).
+    - `/updates` shows Shabbat as "124 · in progress · 2a–38b"; 0 requests from `/`.
+- **Tests.**
+  - `tests/liveYefehEinayim.test.ts`: Batch 2 now has 31 entries + 36 corroborations, and the Shabbat count is 32 + 40 + 52.
+  - `tests/ui.test.tsx`: the `/updates` cell shows 124.
+  - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, and no flags on the new entries.
+  - **347/347** pass; typecheck and build are clean.
+- **Reason:** It finishes the rows the D-052 title fix was waiting on, to the same verification standard. The one passage the text cannot confirm stays held rather than guessed.

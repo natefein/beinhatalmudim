@@ -28,7 +28,7 @@ const loadBatch = (pages: string) => ({
 });
 /** Batches after 1/1b, with their approved counts (D-050/D-052: 11b–26a, D-051/D-052: 26a–38b). */
 const LATER = [
-  { ...loadBatch('11b-26a'), decision: 'D-050', entries: 27, corroborations: 36 },
+  { ...loadBatch('11b-26a'), decision: 'D-050', entries: 31, corroborations: 36 },
   { ...loadBatch('26a-38b'), decision: 'D-051', entries: 48, corroborations: 33 },
 ];
 const batch2 = LATER[0]!.batch;
@@ -137,8 +137,8 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
     expect(ye.inProgress).toBe(1);
     const shabbat = cov.tractates.find((t) => t.id === 'shabbat')!.sources.yefehEinayim;
     expect(shabbat.progress).toEqual({ status: 'in-progress', pages: '2a-38b' });
-    // Bavli-side entries + reverses on Yerushalmi Shabbat — Batch 1/1b: 24 + 8; Batch 2/2b: 27 + 9; Batch 3/3b: 48 + 4 (D-052).
-    expect(shabbat.count).toBe(32 + 36 + 52);
+    // Bavli-side entries + reverses on Yerushalmi Shabbat — Batch 1/1b: 24 + 8; Batch 2/2b: 31 + 9; Batch 3/3b: 48 + 4 (D-052, D-053).
+    expect(shabbat.count).toBe(32 + 40 + 52);
     expect(cov.tractates.find((t) => t.id === 'berakhot')!.sources.yefehEinayim.progress?.status).toBe('complete');
     expect(ye.entries).toBe(cov.tractates.reduce((n, t) => n + t.sources.yefehEinayim.count, 0));
     expect(amudRangeLabel('2a-38b', 'en')).toBe('2a–38b');
