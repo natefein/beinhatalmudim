@@ -2760,7 +2760,7 @@ describe('Yefeh Einayim on Shabbat (D-048)', () => {
     fireEvent.click(cov.getByRole('button', { name: /Seder Moed/ }));
     const row = cov.getByRole('link', { name: /Shabbat/ }).closest('tr')!;
     const yeCell = row.querySelectorAll('td')[4]!;
-    expect(yeCell.textContent).toMatch(/^88in progress · 2a–38b$/);
+    expect(yeCell.textContent).toMatch(/^120in progress · 2a–38b$/);
     // Berakhot is complete: no in-progress note
     fireEvent.click(cov.getByRole('button', { name: /Seder Zeraim/ }));
     expect(cov.getByRole('link', { name: /Berakhot/ }).closest('tr')!.querySelector('[data-ye-progress]')).toBeNull();

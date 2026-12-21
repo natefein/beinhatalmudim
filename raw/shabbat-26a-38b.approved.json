@@ -7,7 +7,8 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "31 net-new parallels and 29 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
+    "48 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
+    "Batch 3b (D-052): rows resolved against the texts of the Batch 3 fetch.",
     "Shabbat 30a, 32b, 34b and 35b (Hebrew + English) are in raw/mh-cache for the curated reverses of the Yerushalmi Berakhot pairs.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1)."
   ],
@@ -838,6 +839,464 @@
       "note": null,
       "verification": "JT Berakhot 9:5:16: \"מהו עד בלי דיי … עד שייבלו שפתותיכם מלומר דיינו\" (Bavli 32b:8 \"מאי עד בלי די\").",
       "numberingNote": "Printed Berakhot 9:7; the passage is Guggenheimer 9:5:16."
+    },
+    {
+      "id": "ye-sha-26b-mid-01",
+      "seedIds": [
+        "ye-sha-26b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "26b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 26b:3"
+      },
+      "sourceAnchor": "בגד אין לי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Tazria Parashat Negaim, Chapter 13:2",
+        "work": "Sifra, Tazria Parashat Negaim, Chapter",
+        "section": "13",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "ספרא, תזריע פרשת נגעים, פרק יג ב׳"
+      },
+      "rawCitation": "ת\"כ תזריע פרק י\"ג",
+      "note": null,
+      "verification": "Sifra, Tazria Parashat Negaim, Chapter 13:2: \"אין לי אלא בגד וארג בו שלשה על שלשה, בגד ולא ארג בו אלא שלש על שלש מנין? ת\"ל והבגד\" (Bavli 26b:3)."
+    },
+    {
+      "id": "ye-sha-27a-mid-03",
+      "seedIds": [
+        "ye-sha-27a-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "27b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 27b:6"
+      },
+      "sourceAnchor": "השתי משישלה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Tazria Parashat Negaim, Chapter 13:7",
+        "work": "Sifra, Tazria Parashat Negaim, Chapter",
+        "section": "13",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "ספרא, תזריע פרשת נגעים, פרק יג ז׳"
+      },
+      "rawCitation": "ת\"כ תזריע פי\"ג",
+      "note": null,
+      "verification": "Sifra, Tazria Parashat Negaim, Chapter 13:7: \"השתי משישלק, והערב מיד, והאונין של פשתים משיתלבנו דברי ר' יהודה\" (Bavli 27b:6)."
+    },
+    {
+      "id": "ye-sha-28a-mid-01",
+      "seedIds": [
+        "ye-sha-28a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "28a",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 28a:5"
+      },
+      "sourceAnchor": "ריבה עור בהמה טמאה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Tazria Parashat Negaim, Chapter 14:1",
+        "work": "Sifra, Tazria Parashat Negaim, Chapter",
+        "section": "14",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "ספרא, תזריע פרשת נגעים, פרק יד א׳"
+      },
+      "rawCitation": "ת\"כ תזריע פי\"ד",
+      "note": null,
+      "verification": "Sifra, Tazria Parashat Negaim, Chapter 14:1: \"עד שתהא מרבה להביא עורות … ת\"ל בעור בעור ריבה\" (Bavli 28a:5 \"עור — או בעור — ריבה עור בהמה טמאה\")."
+    },
+    {
+      "id": "ye-sha-30a-mid-01",
+      "seedIds": [
+        "ye-sha-30a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "30a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 30a:7"
+      },
+      "sourceAnchor": "כשבנה שלמה את בהמ\"ק",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 24:8",
+        "work": "Midrash Tehillim",
+        "section": "24",
+        "startSegment": 8,
+        "endSegment": 8,
+        "heRef": "מדרש תהילים כ״ד:ח׳"
+      },
+      "rawCitation": "שו\"ט סי' כ\"ד",
+      "note": null,
+      "verification": "Midrash Tehillim 24:8: \"בשעה שבנה שלמה בית המקדש … דבקו שערים זה בזה ואמר שלמה עשרים וארבע רננות ולא נענה\" (Bavli 30a:7)."
+    },
+    {
+      "id": "ye-sha-30a-yt-04",
+      "seedIds": [
+        "ye-sha-30a-yt-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "30a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 30a:7"
+      },
+      "sourceAnchor": "כ\"ד רננות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 2:2:10",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "2:2",
+        "startSegment": 10,
+        "endSegment": 10
+      },
+      "rawCitation": "תענית פ\"ב ה\"ב",
+      "note": null,
+      "verification": "JT Ta'anit 2:2:10: \"עשרים וארבע שלתעניות מניין … כנגד עשרים וארבעה פעמים שכתוב בפרשת שלמה רינה תפילה תחינה\" (Bavli 30a:7)."
+    },
+    {
+      "id": "ye-sha-30b-mid-01",
+      "seedIds": [
+        "ye-sha-30b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "30b",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 30b:5"
+      },
+      "sourceAnchor": "שאין השכינה שורה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 24:2",
+        "work": "Midrash Tehillim",
+        "section": "24",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "מדרש תהילים כ״ד:ב׳"
+      },
+      "rawCitation": "שו\"ט סי' כ\"ד",
+      "note": null,
+      "verification": "Midrash Tehillim 24:2: the Shechinah does not rest \"מתוך עצבות … עצלות … קלות ראש … דברים בטלים\" but מתוך שמחה (Bavli 30b:5)."
+    },
+    {
+      "id": "ye-sha-30b-mid-03",
+      "seedIds": [
+        "ye-sha-30b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "30b",
+        "startSegment": 11,
+        "endSegment": 11,
+        "canonicalRef": "Shabbat 30b:11"
+      },
+      "sourceAnchor": "עתידה א\"י שתוציא",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 15:7",
+        "work": "Bereshit Rabbah",
+        "section": "15",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "בראשית רבה ט״ו:ז׳"
+      },
+      "rawCitation": "ב\"ר פט\"ו",
+      "note": null,
+      "verification": "Bereshit Rabbah 15:7: \"שהוא עתיד להוציא לחם מן הארץ, שנאמר יהי פסת בר בארץ\" (Bavli 30b:11)."
+    },
+    {
+      "id": "ye-sha-31a-mid-06",
+      "seedIds": [
+        "ye-sha-31a-mid-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "31a",
+        "startSegment": 11,
+        "endSegment": 11,
+        "canonicalRef": "Shabbat 31a:11"
+      },
+      "sourceAnchor": "אי יראת ה'",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 30:14",
+        "work": "Shemot Rabbah",
+        "section": "30",
+        "startSegment": 14,
+        "endSegment": 14,
+        "heRef": "שמות רבה ל׳:י״ד"
+      },
+      "rawCitation": "שמ\"ר פ\"ל",
+      "note": null,
+      "verification": "Shemot Rabbah 30:14: \"והיה אמונת עתיך וגו' יראת ה' היא אוצרו\" (Bavli 31a:10-11)."
+    },
+    {
+      "id": "ye-sha-31b-mid-04",
+      "seedIds": [
+        "ye-sha-31b-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "31b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 31b:3"
+      },
+      "sourceAnchor": "שכן בלשון יוני",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Emor 11:1",
+        "work": "Midrash Tanchuma, Emor",
+        "section": "11",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, אמור י״א:א׳"
+      },
+      "rawCitation": "תנחומא אמור",
+      "note": null,
+      "verification": "Midrash Tanchuma, Emor 11:1: \"הן … לשון יוני הוא, הן, חד\" (Bavli 31b:3 \"שכן בלשון יוני קורין לאחת הן\")."
+    },
+    {
+      "id": "ye-sha-31b-mid-09",
+      "seedIds": [
+        "ye-sha-31b-mid-09",
+        "ye-sha-31b-mid-12"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "31b",
+        "startSegment": 9,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 31b:9-10"
+      },
+      "sourceAnchor": "על שלש עבירות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Noach 1:2",
+        "work": "Midrash Tanchuma, Noach",
+        "section": "1",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "מדרש תנחומא, נח א׳:ב׳"
+      },
+      "rawCitation": "תנחומא נח",
+      "note": null,
+      "verification": "Midrash Tanchuma, Noach 1:2: the three commandments of women and their sources — \"נדה … חלה … הדלקת הנר\" (Bavli 31b:9-10)."
+    },
+    {
+      "id": "ye-sha-31b-mid-10",
+      "seedIds": [
+        "ye-sha-31b-mid-10"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "31b",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Shabbat 31b:9"
+      },
+      "sourceAnchor": "על שלש עבירות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Vayigash 1:3",
+        "work": "Midrash Tanchuma, Vayigash",
+        "section": "1",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "מדרש תנחומא, ויגש א׳:ג׳"
+      },
+      "rawCitation": "תנחומא ויגש",
+      "note": null,
+      "verification": "Midrash Tanchuma, Vayigash 1:3: \"על שלש עברות נשים מתות בשעת לדתם. למה בשעת לידתן, שהשטן מקטרג בשעת הסכנה\" (Bavli 31b:9)."
+    },
+    {
+      "id": "ye-sha-31b-mid-13",
+      "seedIds": [
+        "ye-sha-31b-mid-13"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "31b",
+        "startSegment": 9,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 31b:9-10"
+      },
+      "sourceAnchor": "אמר הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Metzora 9:1",
+        "work": "Midrash Tanchuma, Metzora",
+        "section": "9",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, מצורע ט׳:א׳"
+      },
+      "rawCitation": "תנחומא מצורע",
+      "note": null,
+      "verification": "Midrash Tanchuma, Metzora 9:1: \"על שלש עברות נשים מתות בשעת לדתן, על שאינן זהירות בנדה ובחלה ובהדלקת הנר … ושלשתן מן התורה\" (Bavli 31b:9-10)."
+    },
+    {
+      "id": "ye-sha-32b-mid-03",
+      "seedIds": [
+        "ye-sha-32b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "32b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 32b:2"
+      },
+      "sourceAnchor": "בעון נדרים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Vayishlach 8:2",
+        "work": "Midrash Tanchuma, Vayishlach",
+        "section": "8",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "מדרש תנחומא, וישלח ח׳:ב׳"
+      },
+      "rawCitation": "תנחומא וישלח סי' ח'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Vayishlach 8:2: \"כל הנודר ואינו משלם, גורם לאשתו שתמות, שנאמר: אם אין לך לשלם למה יקח משכבך מתחתיך\" (Bavli 32b:2)."
+    },
+    {
+      "id": "ye-sha-32b-yt-03",
+      "seedIds": [
+        "ye-sha-32b-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "32b",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 32b:8"
+      },
+      "sourceAnchor": "בשביל דברים שצויתי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Rosh Hashanah 1:3:7",
+        "work": "Jerusalem Talmud Rosh Hashanah",
+        "section": "1:3",
+        "startSegment": 7,
+        "endSegment": 7
+      },
+      "rawCitation": "ירושלמי ר\"ה פ\"א ה\"ג",
+      "note": null,
+      "verification": "JT Rosh Hashanah 1:3:7: \"ציה גם חום יגזלו מימי שלג שאול חטאו. עונות שעשו ישראל בקייץ גזלו מהן מימי השלג\" (Bavli 32b:8)."
+    },
+    {
+      "id": "ye-sha-32b-mid-12",
+      "seedIds": [
+        "ye-sha-32b-mid-12"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "33a",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 33a:2"
+      },
+      "sourceAnchor": "בעון עינוי הדין",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Avot DeRabbi Natan 38:3",
+        "work": "Avot DeRabbi Natan",
+        "section": "38",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "אבות דרבי נתן ל״ח:ג׳"
+      },
+      "rawCitation": "אדר\"נ פל\"ח",
+      "note": null,
+      "verification": "Avot DeRabbi Natan 38:3: \"חרב בא לעולם על עינוי הדין ועל עיוות הדין ומפני המורין בתורה שלא כהלכה\" (Bavli 33a:2)."
+    },
+    {
+      "id": "ye-sha-33b-mid-03",
+      "seedIds": [
+        "ye-sha-33b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "33b",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 33b:4"
+      },
+      "sourceAnchor": "תינוקות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 8:3",
+        "work": "Midrash Tehillim",
+        "section": "8",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "מדרש תהילים ח׳:ג׳"
+      },
+      "rawCitation": "שו\"ט סי' ח'",
+      "note": null,
+      "verification": "Midrash Tehillim 8:3: the infants as the guarantors at Sinai (\"מי הן שאינן חייבין לך. אמר להן התינוקות\") (Bavli 33b:4, children seized for the generation)."
+    },
+    {
+      "id": "ye-sha-35b-mid-01",
+      "seedIds": [
+        "ye-sha-35b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "35b",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 35b:7"
+      },
+      "sourceAnchor": "שש תקיעות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Matot 2:1",
+        "work": "Midrash Tanchuma, Matot",
+        "section": "2",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, מטות ב׳:א׳"
+      },
+      "rawCitation": "תנחומא מטות סי' ב'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Matot 2:1: the Friday trumpet blasts — \"וחזר ובא ותוקע שניה, הקרובין נכנסין לעיר. שלישית … ומדליקין את הנר\" (Bavli 35b:4-7)."
     }
   ],
   "corroborations": [
@@ -863,13 +1322,35 @@
     },
     {
       "seedIds": [
-        "ye-sha-28b-yt-04"
+        "ye-sha-28b-yt-04",
+        "ye-sha-28b-yt-03"
       ],
       "anchorLine": "Shabbat 28b:7",
       "sourceAnchor": "מקרן כתיב",
       "existingId": "p-shabbat-28b.7--jerusalem-talmud-shabbat-2.3.3",
       "rawCitation": "בירושלמי משמע דלא קאי לשור",
-      "verification": "Sefaria links 28b:7 → JT Shabbat 2:3:3; Yefeh Einayim cites JT Shabbat 2:3 (no local text)."
+      "verification": "JT 2:3:3 (now local): R. Shimon ben Lakish in the name of R. Meir on the תחש, its single horn, and \"מקרין … מקרן\" (Bavli 28b:6-7)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-26a-yt-01"
+      ],
+      "anchorLine": "Shabbat 26a:9",
+      "sourceAnchor": "רשב\"א אומר כל היוצא",
+      "existingId": "p-shabbat-26a.9--jerusalem-talmud-shabbat-2.3.2",
+      "rawCitation": "ירושלמי עשו אותם כעצים וכרכים",
+      "verification": "JT Shabbat 2:3:2 (now local): \"רבי שמעון בן אלעזר אומר. כל היוצא מן העץ אין בו משום שלש על שלש … עשו אותו כעבים הרכים\" (Bavli 26a:9; Yefeh Einayim quotes \"עשו אותם כעצים\").",
+      "numberingNote": "Yefeh Einayim prints פ\"ב ה\"ב; Sefaria/Guggenheimer numbering is 2:3:2."
+    },
+    {
+      "seedIds": [
+        "ye-sha-28b-yt-06"
+      ],
+      "anchorLine": "Shabbat 29a:9",
+      "sourceAnchor": "פחות מגע\"ג שהתקינו",
+      "existingId": "p-shabbat-29a.9--jerusalem-talmud-shabbat-2.3.4",
+      "rawCitation": "בירושלמי יתכן למיירי בג' אצבעות",
+      "verification": "JT Shabbat 2:3:4 (now local) quotes the mishnah \"כל הפחות משלשה על שלשה שהתקינו לפוק בו את המרחץ\" with R. Eliezer, R. Yehoshua and R. Akiva (Bavli 29a:9; listed under 28b in the print)."
     },
     {
       "seedIds": [
@@ -1133,6 +1614,26 @@
       "existingId": "p-shabbat-35b.1_9--jerusalem-talmud-beitzah-1.12.4",
       "rawCitation": "ביצה פ\"א הי\"ב",
       "verification": "Sefaria links 35b:1-9 → JT Beitzah 1:12:4; Yefeh Einayim cites JT Beitzah 1:12 (no local text)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-28a-yt-01"
+      ],
+      "anchorLine": "Shabbat 28a:4",
+      "sourceAnchor": "עור בהמה טמאה",
+      "existingId": "p-shabbat-28a.1_8--jerusalem-talmud-shabbat-2.3.3",
+      "rawCitation": "פליגי ר' יהודה ור' נחמי'",
+      "verification": "JT 2:3:3: the תחש and the coverings of the Tabernacle, R. Yehudah and R. Nechemiah (Bavli 28a:3-4)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-32a-yt-03"
+      ],
+      "anchorLine": "Shabbat 32a:8",
+      "sourceAnchor": "ילדות",
+      "existingId": "p-shabbat-32a.9--jerusalem-talmud-shabbat-2.6.2",
+      "rawCitation": "מהירושלמי מוכח",
+      "verification": "JT 2:6:2: \"אית תניי תני. ילדות. אית תניי תני. יולדות\" (Bavli 32a:8 \"רבי אלעזר אומר נשים מתות ילדות\")."
     }
   ],
   "deferred": []

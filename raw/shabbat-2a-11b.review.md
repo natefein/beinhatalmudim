@@ -1,6 +1,6 @@
 # Yefeh Einayim on Shabbat 2a–11b — review (Batches 1 and 1b)
 
-Reviewed 2026-12-21 against local text only (no network). Batch 1b re-checked the held rows against the texts fetched by `scripts/fetch-shabbat-ye-texts.ts` into `raw/ye-sources/` (gitignored). 91 seed rows = 22 approved + 24 behind the 22 corroborations + 21 still needing verification + 12 Yalkut/Mishnah + 12 rows in lexical or principle lists. Status: approved (`raw/shabbat-2a-11b.approved.json`).
+Reviewed 2026-12-21 against local text only (no network). Batch 1b re-checked the held rows against the texts fetched by `scripts/fetch-shabbat-ye-texts.ts` into `raw/ye-sources/` (gitignored). 91 seed rows = 24 approved + 24 behind the 22 corroborations + 21 still needing verification + 12 Yalkut/Mishnah + 12 rows in lexical or principle lists. Status: approved (`raw/shabbat-2a-11b.approved.json`).
 
 Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-einayim.json`).
 
@@ -29,7 +29,7 @@ Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-eina
 | Shabbat 9b:3 | Jerusalem Talmud Berakhot 4:1:16 | אסור לטעום | Bavli 9b:3 R. Yehoshua ben Levi (no tasting before Minchah) = JT Berakhot 4:1:16 R. Yehoshua ben Levi: pray Minchah before going up to the אריסטון. |
 | Shabbat 11a:8 | Jerusalem Talmud Berakhot 1:2:9 | א"ר יוחנן לא שנו | JT Berakhot 1:2:9: R. Yochanan in the name of R. Shimon bar Yochai, "כגון אנו שעוסקין בתלמוד תורה אפילו לקרית שמע אין אנו מפסיקין". |
 
-## Batch 1b: newly verified (9)
+## Batch 1b: newly verified (11)
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -42,6 +42,8 @@ Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-eina
 | Shabbat 10b:7 | Bereshit Rabbah 84:8 | לעולם אל ישנה | Bereshit Rabbah 84:8: "צריך אדם שלא לשנות בן מבניו, שעל ידי כתנת פסים שעשה אבינו יעקב ליוסף … וישנאו אתו" = Bavli 10b:7. |
 | Shabbat 11a:1 | Bereshit Rabbah 42:6 | כ"ז דכתיב | Bavli 11a:1 counts the years of Gen. 14:4 ("שתים עשרה שנה עבדו … ושלש עשרה שנה מרדו"); Bereshit Rabbah 42:6 counts the same verse (R. Yose: 12 + 13; R. Shimon b. Gamliel: 13 in all). |
 | Shabbat 11a:7 | Jerusalem Talmud Nedarim 8:1:6 | לוה אדם תעניתו | Bavli 11a:7 Rav Yehuda "לוה אדם תעניתו ופורע" = JT Nedarim 8:1:6 "דרב אמר. לווה אדם תעניתו ופורע". |
+| Shabbat 2b:2 | Sifra, Tazria Parashat Negaim, Section 2:4 | מראות נגעים שנים | Sifra, Tazria Parashat Negaim, Section 2:4: "מכאן אמרו: מראות נגעים שנים שהם ד׳ – בהרת עזה כשלג …" (Bavli 2b:2 "מראות נגעים, שנים שהן ארבעה"). |
+| Shabbat 3a:5 | Sifra, Vayikra Dibbura DeChovah, Section 7:8 | בעשותה העושה | Sifra, Vayikra Dibbura DeChovah, Section 7:8: "בעשותה אחת – העושה את כולה ולא העושה מקצתה. כיצד? שנים אוחזים …" (Bavli 3a:5). |
 
 ## Corroborations — `alsoAttestedBy: yefeh-einayim` on both directions
 
@@ -77,12 +79,10 @@ Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-eina
 | Shabbat 9a:5 | `p-shabbat-9a.2--jerusalem-talmud-shabbat-1.1.27` | חציו מקורה | JT 1:1:27 explains the threshold baraita "בשחצייה מקורה וחצייה אינה מקורה" = Rav Yehuda, Bavli 9a:5 (the existing link is anchored on the baraita, 9a:2). |
 | Shabbat 11b:4 | `p-shabbat-11b.1_13--jerusalem-talmud-maasrot-4.2.1` | מפני שהוא מחזיר | JT Maasrot 4:2:1 (mishnah): "שותין על הגת … על החמין חייב ועל הצונין פטור מפני שהוא מחזיר את המותר" = Bavli 11b:4. Printed (Vilna) Ma'asrot 4:3; the same mishnah is Guggenheimer 4:2:1. |
 
-## Needs verification (21)
+## Needs verification (19)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
-| ye-sha-2b-mid-01 | 2b | מראות נגעים שנים | Sifra, Tazria, Parashat Negaim 2 | Sifra Negaim not fetched (the guessed titles returned HTTP 400). Canonical refs from the Sifra index: `Sifra, Tazria Parashat Negaim, Section 1`, `Section 2`, `Chapter 2`. |
-| ye-sha-3a-mid-01 | 3a | בעשותה העושה | Sifra, Vayikra Dibbura DeChovah 9 | Anchor is 3a:5 ("מעם הארץ בעשותה", Lev. 4:27). Neither `Chapter 9` (Lev. 4:25-26) nor `Section 9` (oaths, Lev. 5:4) has it; by the index order the Lev. 4:27 passage should be `Sifra, Vayikra Dibbura DeChovah, Section 7` or `Chapter 10`. |
 | ye-sha-3a-yt-02 | 3a | ומפיס מורסא | Jerusalem Talmud Shabbat 14:3 | Local JT Shabbat 14 has no מפיס מורסא passage. The passage is JT Shabbat 11:2:5 ("המיפיס מורסא … לית כאן פטור אלא מותר"), already linked to 3a:1-6, but the printed citation does not point there. |
 | ye-sha-3b-yt-02 | 3b | היתה ידו מלאה פירות | Jerusalem Talmud Eruvin 10:3 | JT Eruvin 10:3:2 / 10:3:4 state R. Yehudah's rule on the air of ten handbreadths, but not the hand-full-of-fruit case. Not clean enough to pin. |
 | ye-sha-5a-bv-01 | 5a | אכפל תנא | Ketubot 72a | "איכפל" does not occur on Ketubot 72a or 72b (both now local). |
@@ -119,6 +119,6 @@ Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-eina
 - "ובלבד שלא יחליפו" is Sefaria Shabbat 8b:14.
 - "א"ר יוחנן המעביר" (5b) is Sefaria Shabbat 5b:8; "חציו מקורה" (9a) is 9a:5; "כ"ז דכתיב" (11a) is 11a:1 ("עשרים ושש").
 
-## Follow-up fetch (optional)
+## Sifra rows (resolved in Batch 2b)
 
-The two Sifra rows above can be checked with one small fetch of `Sifra, Tazria Parashat Negaim, Section 1`, `Sifra, Tazria Parashat Negaim, Section 2`, `Sifra, Tazria Parashat Negaim, Chapter 2`, `Sifra, Vayikra Dibbura DeChovah, Section 7` and `Sifra, Vayikra Dibbura DeChovah, Chapter 10`.
+The two Sifra rows were checked against the Sifra sections fetched for Batch 2b: 2b:2 "מראות נגעים שנים" is `Sifra, Tazria Parashat Negaim, Section 2:4`, and 3a:5 "בעשותה" is `Sifra, Vayikra Dibbura DeChovah, Section 7:8`. Both are now approved entries.

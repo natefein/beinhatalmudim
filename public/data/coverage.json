@@ -4,10 +4,10 @@
     {
       "id": "berakhot",
       "mode": "curated",
-      "totalParallels": 2163,
+      "totalParallels": 2164,
       "categories": {
         "sharedMishnah": 121,
-        "directTalmud": 1053,
+        "directTalmud": 1054,
         "tosefta": 367,
         "midrash": 622
       },
@@ -26,7 +26,7 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 159,
+          "count": 160,
           "progress": {
             "status": "complete",
             "pages": "2a-64a"
@@ -298,10 +298,10 @@
     {
       "id": "bikkurim",
       "mode": "live",
-      "totalParallels": 184,
+      "totalParallels": 185,
       "categories": {
         "sharedMishnah": 0,
-        "directTalmud": 129,
+        "directTalmud": 130,
         "tosefta": 30,
         "midrash": 25
       },
@@ -320,19 +320,19 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 1
+          "count": 2
         }
       }
     },
     {
       "id": "shabbat",
       "mode": "live",
-      "totalParallels": 3858,
+      "totalParallels": 3890,
       "categories": {
         "sharedMishnah": 363,
-        "directTalmud": 2171,
+        "directTalmud": 2177,
         "tosefta": 981,
-        "midrash": 343
+        "midrash": 369
       },
       "sources": {
         "baseline": {
@@ -349,7 +349,7 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 88,
+          "count": 120,
           "progress": {
             "status": "in-progress",
             "pages": "2a-38b"
@@ -534,10 +534,10 @@
     {
       "id": "rosh-hashanah",
       "mode": "live",
-      "totalParallels": 956,
+      "totalParallels": 957,
       "categories": {
         "sharedMishnah": 98,
-        "directTalmud": 487,
+        "directTalmud": 488,
         "tosefta": 175,
         "midrash": 196
       },
@@ -555,18 +555,18 @@
           "count": 50
         },
         "yefehEinayim": {
-          "active": false,
-          "count": 0
+          "active": true,
+          "count": 1
         }
       }
     },
     {
       "id": "taanit",
       "mode": "live",
-      "totalParallels": 1066,
+      "totalParallels": 1067,
       "categories": {
         "sharedMishnah": 95,
-        "directTalmud": 550,
+        "directTalmud": 551,
         "tosefta": 165,
         "midrash": 256
       },
@@ -584,8 +584,8 @@
           "count": 42
         },
         "yefehEinayim": {
-          "active": false,
-          "count": 0
+          "active": true,
+          "count": 1
         }
       }
     },
@@ -679,10 +679,10 @@
     {
       "id": "yevamot",
       "mode": "live",
-      "totalParallels": 2877,
+      "totalParallels": 2878,
       "categories": {
         "sharedMishnah": 387,
-        "directTalmud": 1575,
+        "directTalmud": 1576,
         "tosefta": 617,
         "midrash": 298
       },
@@ -700,8 +700,8 @@
           "count": 145
         },
         "yefehEinayim": {
-          "active": false,
-          "count": 0
+          "active": true,
+          "count": 1
         }
       }
     },
@@ -1172,10 +1172,10 @@
     {
       "id": "chullin",
       "mode": "live",
-      "totalParallels": 1184,
+      "totalParallels": 1185,
       "categories": {
         "sharedMishnah": 0,
-        "directTalmud": 632,
+        "directTalmud": 633,
         "tosefta": 319,
         "midrash": 233
       },
@@ -1193,8 +1193,8 @@
           "count": 0
         },
         "yefehEinayim": {
-          "active": false,
-          "count": 0
+          "active": true,
+          "count": 1
         }
       }
     },
@@ -1404,12 +1404,12 @@
   ],
   "totals": {
     "tractatesLive": 48,
-    "totalParallels": 53735,
+    "totalParallels": 53773,
     "byCategory": {
       "sharedMishnah": 5011,
-      "directTalmud": 29084,
+      "directTalmud": 29096,
       "tosefta": 11764,
-      "midrash": 7876
+      "midrash": 7902
     },
     "bySource": {
       "baseline": {
@@ -1428,7 +1428,7 @@
       },
       "yefehEinayim": {
         "tractates": 1,
-        "entries": 259,
+        "entries": 297,
         "inProgress": 1
       }
     }

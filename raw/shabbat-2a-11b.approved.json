@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "22 net-new parallels and 22 corroborations of existing parallels, each verified against local text (raw/tk-cache, raw/mh-cache, public/data/yerushalmi, raw/texts, raw/ye-cache, and the Batch 1b texts in raw/ye-sources/); see raw/shabbat-2a-11b.review.md.",
+    "24 net-new parallels and 22 corroborations of existing parallels, each verified against local text (raw/tk-cache, raw/mh-cache, public/data/yerushalmi, raw/texts, raw/ye-cache, and the Batch 1b texts in raw/ye-sources/); see raw/shabbat-2a-11b.review.md.",
     "Bavli lines are pinned to the William Davidson segmentation the reader shows (Sefaria v3).",
     "Batch 1b: the three Shabbat <-> Yerushalmi Berakhot pairs deferred in Batch 1 are resolved (English of Shabbat 9b / 11a cached in raw/mh-cache); Shabbat 3a is cached there for the new 3a:2 <-> JT Berakhot 2:6:3 pair.",
     "Corroborations name the exact existing entry id; Yefeh Einayim is attached through alsoAttestedBy and mirrored onto the reverse entry (D-041)."
@@ -589,6 +589,60 @@
       "rawCitation": "נדרים פ\"ח ה\"א",
       "note": null,
       "verification": "Bavli 11a:7 Rav Yehuda \"לוה אדם תעניתו ופורע\" = JT Nedarim 8:1:6 \"דרב אמר. לווה אדם תעניתו ופורע\"."
+    },
+    {
+      "id": "ye-sha-2b-mid-01",
+      "seedIds": [
+        "ye-sha-2b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "2b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 2b:2"
+      },
+      "sourceAnchor": "מראות נגעים שנים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Tazria Parashat Negaim, Section 2:4",
+        "work": "Sifra, Tazria Parashat Negaim, Section",
+        "section": "2",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "ספרא, תזריע פרשת נגעים, פרשה ב ד׳"
+      },
+      "rawCitation": "ת\"כ נגעים פרשה ב'",
+      "note": null,
+      "verification": "Sifra, Tazria Parashat Negaim, Section 2:4: \"מכאן אמרו: מראות נגעים שנים שהם ד׳ – בהרת עזה כשלג …\" (Bavli 2b:2 \"מראות נגעים, שנים שהן ארבעה\")."
+    },
+    {
+      "id": "ye-sha-3a-mid-01",
+      "seedIds": [
+        "ye-sha-3a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "3a",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 3a:5"
+      },
+      "sourceAnchor": "בעשותה העושה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Vayikra Dibbura DeChovah, Section 7:8",
+        "work": "Sifra, Vayikra Dibbura DeChovah, Section",
+        "section": "7",
+        "startSegment": 8,
+        "endSegment": 8,
+        "heRef": "ספרא, ויקרא דבורא דחובה, פרשה ז ח׳"
+      },
+      "rawCitation": "ת\"כ ויקרא דבורא דחטאת פ\"ט",
+      "note": null,
+      "verification": "Sifra, Vayikra Dibbura DeChovah, Section 7:8: \"בעשותה אחת – העושה את כולה ולא העושה מקצתה. כיצד? שנים אוחזים …\" (Bavli 3a:5)."
     }
   ],
   "corroborations": [

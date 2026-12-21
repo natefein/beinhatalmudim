@@ -120,7 +120,8 @@ const YERUSHALMI_CHAPTERS_BATCH3 = [
   'Kilayim 9', // 30a כיון שמת אדם (9:3), 35a א"ר חייא הרוצה (9:4)
 ];
 /** Other Bavli amudim cited by held-back rows. */
-const OTHER_BAVLI = ['Eruvin 67b', 'Eruvin 108b', 'Eruvin 100a', 'Gittin 53b', 'Chullin 30b', 'Pesachim 64a', 'Ketubot 72a', 'Ketubot 72b', 'Zevachim 15a', 'Nedarim 7a'];
+const OTHER_BAVLI = ['Eruvin 67b', 'Eruvin 100a', // Eruvin 108b dropped: it does not exist (recorded only, D-049)
+   'Gittin 53b', 'Chullin 30b', 'Pesachim 64a', 'Ketubot 72a', 'Ketubot 72b', 'Zevachim 15a', 'Nedarim 7a'];
 /** Batch 2: other Bavli amudim (both amudim where the printed amud is uncertain). */
 const OTHER_BAVLI_BATCH2 = [
   'Chagigah 5a', // 12b כמה גדולים, 13b מפני מה מת
@@ -174,10 +175,10 @@ const MIDRASH_SECTIONS_BATCH3 = [
 const INDEXES = ['Sifra', 'Midrash Tanchuma', 'Mekhilta DeRabbi Yishmael'];
 /** Batch 2: Midrash, Mekhilta and Tosefta sections (Sefaria titles; Tanchuma by parashah, Mekhilta by verse). */
 const MIDRASH_SECTIONS_BATCH2 = [
-  'Midrash Tanchuma, Acharei Mot', // 12b ששכינה למעלה מראשותיו
+  'Midrash Tanchuma, Achrei Mot', // 12b ששכינה למעלה מראשותיו (title from Sefaria's Tanchuma index, D-052)
   'Midrash Tanchuma, Metzora', // 13a איבעי' להו נדה
   'Midrash Tanchuma, Vayakhel', // 13b כמחט בבשר החי
-  'Midrash Tanchuma, Shelach', // 19a אין מפליגין בספינה (סי' ח')
+  "Midrash Tanchuma, Sh'lach", // 19a אין מפליגין בספינה (סי' ח'; title from the index, D-052)
   'Midrash Tanchuma, Nasso', // 19a אפי' בשבת (סי' כ"ח)
   'Midrash Tanchuma, Masei', // 19a אפי' בשבת (סי' ה')
   'Midrash Tanchuma, Vayeshev', // 22a מים אין בו
@@ -189,9 +190,10 @@ const MIDRASH_SECTIONS_BATCH2 = [
   'Sifrei Devarim 204', // 19a אפי' בשבת
   'Pesikta Rabbati 2', // 21b מצותה משתשקע
   'Pesikta Rabbati 8', // 22a מדליקין, 22b מחוץ לפרוכת
-  "Mekhilta d'Rabbi Yishmael 35:3", // 20a בכל מושבותיכם (ויקהל פ"א)
-  "Mekhilta d'Rabbi Yishmael 13:22", // 23b תניא לא ימיש (בשלח פ"א)
-  "Mekhilta d'Rabbi Yishmael 12:10", // 24b אין מדליקין בשמן שרפה (בא פ"ו)
+  // Mekhilta by tractate and chapter, mapped from Exodus verses through the index's "Chapter" structure (D-052):
+  'Mekhilta DeRabbi Yishmael, Tractate Shabbata 2', // 20a בכל מושבותיכם (Ex. 35:3 = Shabbata 2:8-16)
+  'Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 1', // 23b תניא לא ימיש (Ex. 13:22 = Vayehi Beshalach 1:28)
+  'Mekhilta DeRabbi Yishmael, Tractate Pischa 6', // 24b אין מדליקין בשמן שרפה (Ex. 12:10 = Pischa 6:21-24)
   'Tosefta Demai 4', // 23a הדמאי מערבין בו (Zuckermandel; Lieberman 4 is local and has no match)
 ];
 /**

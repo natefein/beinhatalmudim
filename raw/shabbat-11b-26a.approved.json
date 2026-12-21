@@ -7,7 +7,8 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "14 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
+    "27 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
+    "Batch 2b (D-052): rows resolved against the texts of the Batch 2b fetch; Shabbat 24a (Hebrew + English) is in raw/mh-cache for the curated reverse of the 24a:5 <-> JT Berakhot 4:1:26 pair.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1)."
   ],
   "entries": [
@@ -379,6 +380,355 @@
       "rawCitation": "איכ\"ר פ\"ג",
       "note": null,
       "verification": "Eikhah Rabbah 3:6 on \"ותזנח משלום נפשי נשיתי טובה\": \"זו רחיצת ידים ורגלים אחר המרחץ\" (Bavli 25b:5, R. Yochanan \"זו רחיצת ידים ורגלים בחמין\")."
+    },
+    {
+      "id": "ye-sha-13a-mid-01",
+      "seedIds": [
+        "ye-sha-13a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "13a",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 13a:4"
+      },
+      "sourceAnchor": "איבעי' להו נדה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Metzora 5:1",
+        "work": "Midrash Tanchuma, Metzora",
+        "section": "5",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, מצורע ה׳:א׳"
+      },
+      "rawCitation": "תנחומא מצורע",
+      "note": null,
+      "verification": "Midrash Tanchuma, Metzora 5:1: \"מהו שתישן נדה בבגדיה עם בעלה במטה אחת, ואף בעלה בבגדיו … אסור\" (Bavli 13a:4)."
+    },
+    {
+      "id": "ye-sha-19a-mid-01",
+      "seedIds": [
+        "ye-sha-19a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "19a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 19a:8"
+      },
+      "sourceAnchor": "אין מפליגין בספינה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 16:1",
+        "work": "Bamidbar Rabbah",
+        "section": "16",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "במדבר רבה ט״ז:א׳"
+      },
+      "rawCitation": "במד\"ר פט\"ז",
+      "note": null,
+      "verification": "Bamidbar Rabbah 16:1: \"אין מפליגין בספינה … קודם לשבת … ואם לדבר מצוה\" (Bavli 19a:8)."
+    },
+    {
+      "id": "ye-sha-19a-mid-06",
+      "seedIds": [
+        "ye-sha-19a-mid-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "19a",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Shabbat 19a:9"
+      },
+      "sourceAnchor": "אפי' בשבת",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Devarim 204:6",
+        "work": "Sifrei Devarim",
+        "section": "204",
+        "startSegment": 6,
+        "endSegment": 6,
+        "heRef": "ספרי דברים ר״ד:ו׳"
+      },
+      "rawCitation": "ספרי שופטים ר\"ד",
+      "note": null,
+      "verification": "Sifrei Devarim 204:6: \"עד רדתה – ואפלו בשבת\" (Bavli 19a:9)."
+    },
+    {
+      "id": "ye-sha-20a-mid-02",
+      "seedIds": [
+        "ye-sha-20a-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "20a",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 20a:6"
+      },
+      "sourceAnchor": "שתהא שלהבת עולה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Emor, Section 13:7",
+        "work": "Sifra, Emor, Section",
+        "section": "13",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "ספרא, אמור, פרשה יג ז׳"
+      },
+      "rawCitation": "ת\"כ אמור פרש' י\"ג",
+      "note": null,
+      "verification": "Sifra, Emor, Section 13:7: \"להעלות נר תמיד – שתהא שלהבת עולה\" (Bavli 20a:6 \"כדי שתהא שלהבת עולה מאיליה\")."
+    },
+    {
+      "id": "ye-sha-21a-mid-01",
+      "seedIds": [
+        "ye-sha-21a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "21a",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Shabbat 21a:9"
+      },
+      "sourceAnchor": "כדי שתהא שלהבת",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Emor, Section 13:7",
+        "work": "Sifra, Emor, Section",
+        "section": "13",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "ספרא, אמור, פרשה יג ז׳"
+      },
+      "rawCitation": "ת\"כ אמור פרשה י\"ג",
+      "note": null,
+      "verification": "Sifra, Emor, Section 13:7: \"להעלות נר תמיד – שתהא שלהבת עולה\" (Bavli 21a:9, Rami bar Chama: \"להעלות נר תמיד … שתהא שלהבת עולה מאיליה\")."
+    },
+    {
+      "id": "ye-sha-21b-mid-01",
+      "seedIds": [
+        "ye-sha-21b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "21b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 21b:3"
+      },
+      "sourceAnchor": "מצותה משתשקע",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Pesikta Rabbati 2:1",
+        "work": "Pesikta Rabbati",
+        "section": "2",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "פסיקתא רבתי ב׳:א׳"
+      },
+      "rawCitation": "פסק\"ר פ\"ב",
+      "note": null,
+      "verification": "Pesikta Rabbati 2:1: \"נר של חנוכה מאימתי היא מצותו … משתשקע החמה עד שתסלק רוב הרגל מן השוק\" (Bavli 21b:3)."
+    },
+    {
+      "id": "ye-sha-22a-mid-01",
+      "seedIds": [
+        "ye-sha-22a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "22a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 22a:1"
+      },
+      "sourceAnchor": "מים אין בו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Vayeshev 2:3",
+        "work": "Midrash Tanchuma, Vayeshev",
+        "section": "2",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "מדרש תנחומא, וישב ב׳:ג׳"
+      },
+      "rawCitation": "תנחומא וישב",
+      "note": null,
+      "verification": "Midrash Tanchuma, Vayeshev 2:3: \"וישלכו אתו הברה … מים אין בו, נחשים ועקרבים היו בו\" (Bavli 22a:1)."
+    },
+    {
+      "id": "ye-sha-22b-mid-03",
+      "seedIds": [
+        "ye-sha-22b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "22b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 22b:2"
+      },
+      "sourceAnchor": "זה נר מערבי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Bamidbar 59:1",
+        "work": "Sifrei Bamidbar",
+        "section": "59",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "ספרי במדבר נ״ט:א׳"
+      },
+      "rawCitation": "ספרי בהעלותך נ\"ט",
+      "note": null,
+      "verification": "Sifrei Bamidbar 59:1: \"שיהיה נר מערבי תדיר שממנו מדליק את הנרות בין הערבים\" (Bavli 22b:2 \"זו נר מערבי\")."
+    },
+    {
+      "id": "ye-sha-24a-yt-04",
+      "seedIds": [
+        "ye-sha-24a-yt-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "24a",
+        "startSegment": 5,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 24a:5-6"
+      },
+      "sourceAnchor": "ר' נחמן כו' מזכיר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 4:1:26",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "4:1",
+        "startSegment": 26,
+        "endSegment": 26
+      },
+      "rawCitation": "פ\"ד ה\"ג",
+      "note": null,
+      "verification": "JT Berakhot 4:1:26: \"רבי סימון בשם רבי יהושע בן לוי שבת שחלה להיות בחנוכה אף על פי שאין מוסף בחנוכה מזכיר של חנוכה במוסף\" (Bavli 24a:5-6: Chanukah in Musaf, and the Haftarah of a Rosh Chodesh that falls on Shabbat).",
+      "numberingNote": "Printed Berakhot 4:3; the passage (R. Simon in the name of R. Yehoshua ben Levi, as the companion row quotes) is Guggenheimer 4:1:26."
+    },
+    {
+      "id": "ye-sha-24b-mid-01",
+      "seedIds": [
+        "ye-sha-24b-mid-01",
+        "ye-sha-23b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "24b",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 24b:5"
+      },
+      "sourceAnchor": "אין מדליקין בשמן שרפה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Beha'alotcha 1:1",
+        "work": "Midrash Tanchuma, Beha'alotcha",
+        "section": "1",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, בהעלותך א׳:א׳"
+      },
+      "rawCitation": "תנחומא בהעלותך סי' א'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Beha'alotcha 1:1 quotes the mishnah \"אין מדליקין בשמן שריפה ביום טוב … רבי ישמעאל אומר אין מדליקין בעטרן מפני כבוד השבת\" (Bavli 24b:5)."
+    },
+    {
+      "id": "ye-sha-25a-bv-01",
+      "seedIds": [
+        "ye-sha-25a-bv-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "25a",
+        "startSegment": 2,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 25a:2-3"
+      },
+      "sourceAnchor": "דאמר ר' אבהו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Yevamot 74a:18",
+        "work": "Yevamot",
+        "section": "74a",
+        "startSegment": 18,
+        "endSegment": 18
+      },
+      "rawCitation": "יבמות ע\"ד.",
+      "note": null,
+      "verification": "Yevamot 74a:18: \"מדרב נחמן … ואני הנה נתתי לך את משמרת תרומותי — בשתי תרומות הכתוב מדבר, אחת תרומה טהורה ואחת תרומה טמאה\" (Bavli 25a:2-3)."
+    },
+    {
+      "id": "ye-sha-25a-yt-01",
+      "seedIds": [
+        "ye-sha-25a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "25a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 25a:3"
+      },
+      "sourceAnchor": "דאמר ר' אבהו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bikkurim 2:1:14",
+        "work": "Jerusalem Talmud Bikkurim",
+        "section": "2:1",
+        "startSegment": 14,
+        "endSegment": 14
+      },
+      "rawCitation": "בכורים פ\"ב ה\"א",
+      "note": null,
+      "verification": "JT Bikkurim 2:1:14: \"רבי אבהו בשם רבי יוחנן לא בערתי ממנו. מבעיר את התרומה בטומאה\" (Bavli 25a:3)."
+    },
+    {
+      "id": "ye-sha-25b-bv-01",
+      "seedIds": [
+        "ye-sha-25b-bv-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "25b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 25b:2"
+      },
+      "sourceAnchor": "תתן לו ולא לאורו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Chullin 137a:6",
+        "work": "Chullin",
+        "section": "137a",
+        "startSegment": 6,
+        "endSegment": 6
+      },
+      "rawCitation": "חולין קל\"ז.",
+      "note": null,
+      "verification": "Bavli 25b:2 \"תתן לו — ולא לאורו\" and Chullin 137a:6 \"תתן לו — ולא לשקו\" read the same verse (Deut. 18:4) the same way."
     }
   ],
   "corroborations": [
@@ -724,6 +1074,38 @@
       "rawCitation": "בירושלמי מ\"ד מדליקין בנפט",
       "verification": "JT 2:1:22: \"אית תניי תני. מדליקין בנפט. אית תניי תני. אין מדליקין בנפט … בההן חיורא דהוא סכנה\" (Bavli 26a:4).",
       "numberingNote": "Printed 2:2; the passage is Guggenheimer 2:1:22."
+    },
+    {
+      "seedIds": [
+        "ye-sha-19a-mid-03"
+      ],
+      "anchorLine": "Shabbat 19a:8",
+      "sourceAnchor": "אין מפליגין בספינה",
+      "existingId": "p-shabbat-19a.8--sifrei-devarim-203.7",
+      "rawCitation": "ספרי שופטים ר\"ג",
+      "verification": "Sifrei Devarim 203:7: \"אין מפליגים את הספינה לים הגדול אלא קודם לשבת שלשה ימים\" (Bavli 19a:8)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-23a-yt-01"
+      ],
+      "anchorLine": "Shabbat 23a:7",
+      "sourceAnchor": "מברך אקב\"ו",
+      "existingId": "p-shabbat-23a.6--jerusalem-talmud-sukkah-3.4.3",
+      "rawCitation": "ירושלמי סוכה פ\"ג",
+      "verification": "JT Sukkah 3:4:3: \"כיצד מברכין על נר חנוכה. רב אמר ברוך אשר קדשנו במצותיו וצונו …\" (Bavli 23a:6-7).",
+      "numberingNote": "Printed \"סוכה פ\\\"ג\"; the passage is Guggenheimer 3:4:3."
+    },
+    {
+      "seedIds": [
+        "ye-sha-23a-yt-02"
+      ],
+      "anchorLine": "Shabbat 23a:8",
+      "sourceAnchor": "הדמאי מערבין בו",
+      "existingId": "p-shabbat-23a.1_11--jerusalem-talmud-sukkah-3.4.4",
+      "rawCitation": "ירושלמי סוכה פ\"ג",
+      "verification": "JT Sukkah 3:4:4: \"דמאי מדבריהן … מה דמיי אין מברכין עליו\" (Bavli 23a:8, the demai mishnah and the blessing).",
+      "numberingNote": "Printed \"סוכה פ\\\"ג\"; the passage is Guggenheimer 3:4:4."
     }
   ],
   "deferred": []

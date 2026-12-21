@@ -59,7 +59,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.3.3",
     "reverseId": "p-jerusalem-talmud-shabbat-2.3.3--shabbat-28a.1_8",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "עור בהמה טמאה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-28a.1_8--jerusalem-talmud-shabbat-2.3.6",
@@ -91,6 +97,37 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.3.6",
     "reverseId": "p-jerusalem-talmud-shabbat-2.3.6--shabbat-28a.1_8",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-28a.5--sifra-tazria-parashat-negaim-chapter-14.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "28a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 28a:5"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Tazria Parashat Negaim, Chapter 14",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifra, Tazria Parashat Negaim, Chapter 14:1",
+      "heRef": "ספרא, תזריע פרשת נגעים, פרק יד א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ריבה עור בהמה טמאה",
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Tazria_Parashat_Negaim,_Chapter.14.1",
+    "reverseId": null,
+    "snippetId": "Sifra, Tazria Parashat Negaim, Chapter 14:1",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-28a.6--sifra-shemini-section-4-1",

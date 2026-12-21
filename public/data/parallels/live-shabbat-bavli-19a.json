@@ -326,6 +326,37 @@
     "snippetId": "Tosefta Shabbat 14:12"
   },
   {
+    "id": "p-shabbat-19a.8--bamidbar-rabbah-16.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "19a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 19a:8"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 16",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Bamidbar Rabbah 16:1",
+      "heRef": "במדבר רבה ט״ז:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אין מפליגין בספינה",
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.16.1",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 16:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-19a.8--sifrei-devarim-203.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -387,7 +418,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Devarim.203.7",
     "reverseId": null,
-    "snippetId": "Sifrei Devarim 203:7"
+    "snippetId": "Sifrei Devarim 203:7",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אין מפליגין בספינה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-19a.9--jerusalem-talmud-moed-katan-2.4.3",
@@ -551,6 +588,37 @@
         "note": "אין צרין"
       }
     ]
+  },
+  {
+    "id": "p-shabbat-19a.9--sifrei-devarim-204.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "19a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 19a:9"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Devarim",
+      "sectionId": "Sifrei Devarim 204",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Sifrei Devarim 204:6",
+      "heRef": "ספרי דברים ר״ד:ו׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אפי' בשבת",
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Devarim.204.6",
+    "reverseId": null,
+    "snippetId": "Sifrei Devarim 204:6",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-19a.10--tosefta-shabbat-1.10",

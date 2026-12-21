@@ -858,3 +858,43 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - **Result:** Shabbat 2a–38b: 67 net-new + 84 corroborations; Shabbat Yefeh Einayim count **88**; Yefeh Einayim **259**; **53,735** parallels; **8,440** data files. `/updates` stays at `1/48` with Shabbat "88 · in progress · 2a–38b" / "בתהליך · ב׳ ע״א–ל״ח ע״ב"; 0 requests from `/`.
 - **Tests:** `tests/liveYefehEinayim.test.ts` runs one block per later batch (Batch 2: 14 + 33; Batch 3: 31 + 29), checking seed tracing, no Yalkut / Mishnah / phrase-list approvals, no seed row or existing id used twice, and no pair or credited parallel repeated across batches; Shabbat count 88 and range 2a–38b. `tests/phase2.test.ts`: curated Yefeh Einayim 154 → 159 (+5 Yerushalmi Berakhot → Shabbat); data files 8,440; `/updates` cell (EN and HE). `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps, 0 hygiene; no Batch 3 entry flagged. **347/347** pass; typecheck and build clean.
 - **Reason:** Same verification standard as Batches 1–2, applied to the next stretch of Shabbat; what local text cannot confirm is listed and queued for one Mac fetch.
+
+#### D-052: Yefeh Einayim on Shabbat — Batches 2b and 3b, and the Batch 1b Sifra rows
+
+- **Date:** 2026-12-21
+- **Extends:** D-048 – D-051.
+- **Decision:**
+  - **Scope.** The rows held in Batch 1b (the two Sifra rows), Batch 2 (74) and Batch 3 (71) were checked again, this time against the texts that the Batch 2 and Batch 3 fetches had cached in `raw/ye-sources/` (still gitignored).
+  - **Net-new (32 citations, 38 built entries).**
+    - **Batch 1b:** Shabbat 2b:2 → Sifra, Tazria Parashat Negaim, Section 2:4; 3a:5 → Sifra, Vayikra Dibbura DeChovah, Section 7:8.
+    - **Batch 2b (13):** Midrash Tanchuma, Metzora 5:1 (13a:4), Vayeshev 2:3 (22a:1) and Beha'alotcha 1:1 (24b:5); Bamidbar Rabbah 16:1 (19a:8); Sifrei Devarim 204:6 (19a:9); Sifra, Emor, Section 13:7 (20a:6, 21a:9); Pesikta Rabbati 2:1 (21b:3); Sifrei Bamidbar 59:1 (22b:2); JT Berakhot 4:1:26 (24a:5-6; printed 4:3; a curated reverse, so Shabbat 24a Hebrew + English were added to `raw/mh-cache/`); Yevamot 74a:18 (25a:2-3); JT Bikkurim 2:1:14 (25a:3); Chullin 137a:6 (25b:2).
+    - **Batch 3b (17):**
+      - Sifra Negaim, Chapters 13:2, 13:7 and 14:1 (26b:3, 27b:6, 28a:5).
+      - Midrash Tehillim 24:8, 24:2 and 8:3 (30a:7, 30b:5, 33b:4).
+      - JT Ta'anit 2:2:10 (30a:7) and JT Rosh Hashanah 1:3:7 (32b:8).
+      - Bereshit Rabbah 15:7 (30b:11) and Shemot Rabbah 30:14 (31a:11).
+      - Midrash Tanchuma, Emor 11:1, Noach 1:2, Vayigash 1:3, Metzora 9:1, Vayishlach 8:2 and Matot 2:1 (31b:3, 31b:9-10, 31b:9, 31b:9-10, 32b:2, 35b:7).
+      - Avot DeRabbi Natan 38:3 (33a:2).
+  - **Corroborations (7 new, by exact id, on both directions).**
+    - **Batch 2b:** Sifrei Devarim 203:7 (19a:8); JT Sukkah 3:4:3 and 3:4:4 (23a; printed 3:4).
+    - **Batch 3b:** JT Shabbat 2:3:3 (28a:1-8); JT Shabbat 2:6:2 (32a:9); JT Shabbat 2:3:2 (26a:9, R. Shimon ben Elazar; printed 2:2); JT Shabbat 2:3:4 (29a:9, the "פחות משלשה על שלשה" mishnah; printed under 28b).
+    - One more Batch 3 row now rests on verified text inside the existing 28b:7 → JT Shabbat 2:3:3 corroboration.
+  - **Recorded, not ingested.** Four Batch 2 rows are principle or phrase lists: "ברוך המקום שהרגו" (Ketubot 111a), "שהידים עסקניות הן" (Sukkah 26b, Niddah 53a) and "חזינן" (Ketubot 80a). Tosefta Sukkah 4:7 matches 35b:8 ("מקום צנוע"), but new Tosefta targets are not supported by the live pipeline (they can only corroborate) and no existing link joins 35b:8 to it, so it is recorded as-is.
+  - **Still held, each with its reason in the review files:** 19 rows in Batch 1/1b, 53 in Batch 2 and 48 in Batch 3. The reasons are unreadable citations, cited passages that are absent from the text, two texts not cached (JT Terumot 8:5 and Kallah Rabbati 1), and five rows waiting on the fetch below.
+  - **Fetch titles.** The five titles that returned HTTP 400 now use Sefaria's exact node names, taken from the saved indexes:
+    - `Midrash Tanchuma, Achrei Mot` and `Midrash Tanchuma, Sh'lach`. Both are leaf nodes (Siman, Integer), so no siman is appended.
+    - `Mekhilta DeRabbi Yishmael, Tractate Shabbata 2` (Exodus 35:3), `Tractate Vayehi Beshalach 1` (Exodus 13:22) and `Tractate Pischa 6` (Exodus 12:10).
+    - `Eruvin 108b` was dropped (no such daf), and the stale error files were removed. An offline run shows 142 cached, 0 errors and 5 to fetch.
+    - These five rows go into Batch 4.
+  - **Result.**
+    - Shabbat 2a–38b: 99 net-new + 91 corroborations, so the Shabbat Yefeh Einayim count is **120** over `2a–38b`.
+    - Site: Yefeh Einayim **297**; **53,773** parallels; **8,441** data files (+ snippet `Shabbat_24a.5-6`).
+    - `/updates` stays at `1/48`, with Shabbat at "120 · in progress · 2a–38b" / "בתהליך · ב׳ ע״א–ל״ח ע״ב".
+    - 0 requests from `/`; no Latin characters in `MESSAGES.he`.
+- **Tests.**
+  - `tests/liveYefehEinayim.test.ts`: Batch 1/1b 24 + 22; Batch 2 27 + 36; Batch 3 48 + 33; Shabbat count 32 + 36 + 52.
+  - `tests/phase2.test.ts`: curated Yefeh Einayim 159 → 160; direct-talmud 65 → 66.
+  - Data files 8,441, and the `/updates` cell is 120.
+  - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues. The single Yefeh Einayim misalignment (24a:5) was fixed by widening the anchor to 24a:5-6.
+  - **347/347** pass; typecheck and build are clean.
+- **Reason:** The texts the earlier batches were waiting on are now local, so the same verification standard settles most of the held rows. What still cannot be confirmed stays listed, never guessed.

@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 26a–38b — review (Batch 3)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 177 seed rows = 34 behind the 31 net-new parallels + 32 behind the 29 corroborations + 71 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-26a-38b.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 177 seed rows = 52 behind the 48 net-new parallels + 37 behind the 33 corroborations + 48 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-26a-38b.approved.json`).
 
 Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.json`).
 
-## Net-new parallels (31) — provenance `yefeh-einayim`
+## Net-new parallels (48) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -39,14 +39,33 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 38b:10 | Jerusalem Talmud Shabbat 3:3:6 | ר' יוסי מתיר | JT 3:3:6: "תמן אמרין. חמה מותרת. תולדת חמה אסורה" (the quoted words), on the mishnah 38b:10 (egg beside the kettle; ורבי יוסי מתיר). |
 | Shabbat 26a:6-7 | Midrash Tanchuma, Beha'alotcha 1:1 | ר"ט אומר אין מדליקין | Midrash Tanchuma, Beha'alotcha 1:1 quotes the mishnah of oils and the dispute: "רבי טרפון אומר, אין מדליקין אלא בשמן זית בלבד. עמד רבי יהודה על רגליו … מה יעשו אנשי מדי" (Bavli 26a:6-7, R. Yochanan ben Nuri). |
 | Shabbat 32b:8 | Jerusalem Talmud Berakhot 9:5:16 | מאי עד בלי די | JT Berakhot 9:5:16: "מהו עד בלי דיי … עד שייבלו שפתותיכם מלומר דיינו" (Bavli 32b:8 "מאי עד בלי די"). Printed Berakhot 9:7; the passage is Guggenheimer 9:5:16. |
+| Shabbat 26b:3 | Sifra, Tazria Parashat Negaim, Chapter 13:2 | בגד אין לי | Sifra, Tazria Parashat Negaim, Chapter 13:2: "אין לי אלא בגד וארג בו שלשה על שלשה, בגד ולא ארג בו אלא שלש על שלש מנין? ת"ל והבגד" (Bavli 26b:3). |
+| Shabbat 27b:6 | Sifra, Tazria Parashat Negaim, Chapter 13:7 | השתי משישלה | Sifra, Tazria Parashat Negaim, Chapter 13:7: "השתי משישלק, והערב מיד, והאונין של פשתים משיתלבנו דברי ר' יהודה" (Bavli 27b:6). |
+| Shabbat 28a:5 | Sifra, Tazria Parashat Negaim, Chapter 14:1 | ריבה עור בהמה טמאה | Sifra, Tazria Parashat Negaim, Chapter 14:1: "עד שתהא מרבה להביא עורות … ת"ל בעור בעור ריבה" (Bavli 28a:5 "עור — או בעור — ריבה עור בהמה טמאה"). |
+| Shabbat 30a:7 | Midrash Tehillim 24:8 | כשבנה שלמה את בהמ"ק | Midrash Tehillim 24:8: "בשעה שבנה שלמה בית המקדש … דבקו שערים זה בזה ואמר שלמה עשרים וארבע רננות ולא נענה" (Bavli 30a:7). |
+| Shabbat 30a:7 | Jerusalem Talmud Taanit 2:2:10 | כ"ד רננות | JT Ta'anit 2:2:10: "עשרים וארבע שלתעניות מניין … כנגד עשרים וארבעה פעמים שכתוב בפרשת שלמה רינה תפילה תחינה" (Bavli 30a:7). |
+| Shabbat 30b:5 | Midrash Tehillim 24:2 | שאין השכינה שורה | Midrash Tehillim 24:2: the Shechinah does not rest "מתוך עצבות … עצלות … קלות ראש … דברים בטלים" but מתוך שמחה (Bavli 30b:5). |
+| Shabbat 30b:11 | Bereshit Rabbah 15:7 | עתידה א"י שתוציא | Bereshit Rabbah 15:7: "שהוא עתיד להוציא לחם מן הארץ, שנאמר יהי פסת בר בארץ" (Bavli 30b:11). |
+| Shabbat 31a:11 | Shemot Rabbah 30:14 | אי יראת ה' | Shemot Rabbah 30:14: "והיה אמונת עתיך וגו' יראת ה' היא אוצרו" (Bavli 31a:10-11). |
+| Shabbat 31b:3 | Midrash Tanchuma, Emor 11:1 | שכן בלשון יוני | Midrash Tanchuma, Emor 11:1: "הן … לשון יוני הוא, הן, חד" (Bavli 31b:3 "שכן בלשון יוני קורין לאחת הן"). |
+| Shabbat 31b:9-10 | Midrash Tanchuma, Noach 1:2 | על שלש עבירות | Midrash Tanchuma, Noach 1:2: the three commandments of women and their sources — "נדה … חלה … הדלקת הנר" (Bavli 31b:9-10). |
+| Shabbat 31b:9 | Midrash Tanchuma, Vayigash 1:3 | על שלש עבירות | Midrash Tanchuma, Vayigash 1:3: "על שלש עברות נשים מתות בשעת לדתם. למה בשעת לידתן, שהשטן מקטרג בשעת הסכנה" (Bavli 31b:9). |
+| Shabbat 31b:9-10 | Midrash Tanchuma, Metzora 9:1 | אמר הקב"ה | Midrash Tanchuma, Metzora 9:1: "על שלש עברות נשים מתות בשעת לדתן, על שאינן זהירות בנדה ובחלה ובהדלקת הנר … ושלשתן מן התורה" (Bavli 31b:9-10). |
+| Shabbat 32b:2 | Midrash Tanchuma, Vayishlach 8:2 | בעון נדרים | Midrash Tanchuma, Vayishlach 8:2: "כל הנודר ואינו משלם, גורם לאשתו שתמות, שנאמר: אם אין לך לשלם למה יקח משכבך מתחתיך" (Bavli 32b:2). |
+| Shabbat 32b:8 | Jerusalem Talmud Rosh Hashanah 1:3:7 | בשביל דברים שצויתי | JT Rosh Hashanah 1:3:7: "ציה גם חום יגזלו מימי שלג שאול חטאו. עונות שעשו ישראל בקייץ גזלו מהן מימי השלג" (Bavli 32b:8). |
+| Shabbat 33a:2 | Avot DeRabbi Natan 38:3 | בעון עינוי הדין | Avot DeRabbi Natan 38:3: "חרב בא לעולם על עינוי הדין ועל עיוות הדין ומפני המורין בתורה שלא כהלכה" (Bavli 33a:2). |
+| Shabbat 33b:4 | Midrash Tehillim 8:3 | תינוקות | Midrash Tehillim 8:3: the infants as the guarantors at Sinai ("מי הן שאינן חייבין לך. אמר להן התינוקות") (Bavli 33b:4, children seized for the generation). |
+| Shabbat 35b:7 | Midrash Tanchuma, Matot 2:1 | שש תקיעות | Midrash Tanchuma, Matot 2:1: the Friday trumpet blasts — "וחזר ובא ותוקע שניה, הקרובין נכנסין לעיר. שלישית … ומדליקין את הנר" (Bavli 35b:4-7). |
 
-## Corroborations (29) — `alsoAttestedBy: yefeh-einayim` on both directions
+## Corroborations (33) — `alsoAttestedBy: yefeh-einayim` on both directions
 
 | Anchor line | Existing entry | Anchor | Evidence |
 |---|---|---|---|
 | Shabbat 27b:2 | `p-shabbat-27b.2--bamidbar-rabbah-17.5` | וראיתם אותו | Sefaria links 27b:2 → Bamidbar Rabbah 17:5; Yefeh Einayim cites Bamidbar Rabbah 17 (no local text). |
 | Shabbat 28b:6 | `p-shabbat-28b.6--bamidbar-rabbah-6.3` | ארשב"ל | Sefaria links 28b:6 → Bamidbar Rabbah 6:3; Yefeh Einayim cites Bamidbar Rabbah 6 (no local text). |
-| Shabbat 28b:7 | `p-shabbat-28b.7--jerusalem-talmud-shabbat-2.3.3` | מקרן כתיב | Sefaria links 28b:7 → JT Shabbat 2:3:3; Yefeh Einayim cites JT Shabbat 2:3 (no local text). |
+| Shabbat 28b:7 | `p-shabbat-28b.7--jerusalem-talmud-shabbat-2.3.3` | מקרן כתיב | JT 2:3:3 (now local): R. Shimon ben Lakish in the name of R. Meir on the תחש, its single horn, and "מקרין … מקרן" (Bavli 28b:6-7). |
+| Shabbat 26a:9 | `p-shabbat-26a.9--jerusalem-talmud-shabbat-2.3.2` | רשב"א אומר כל היוצא | JT Shabbat 2:3:2 (now local): "רבי שמעון בן אלעזר אומר. כל היוצא מן העץ אין בו משום שלש על שלש … עשו אותו כעבים הרכים" (Bavli 26a:9; Yefeh Einayim quotes "עשו אותם כעצים"). Yefeh Einayim prints פ"ב ה"ב; Sefaria/Guggenheimer numbering is 2:3:2. |
+| Shabbat 29a:9 | `p-shabbat-29a.9--jerusalem-talmud-shabbat-2.3.4` | פחות מגע"ג שהתקינו | JT Shabbat 2:3:4 (now local) quotes the mishnah "כל הפחות משלשה על שלשה שהתקינו לפוק בו את המרחץ" with R. Eliezer, R. Yehoshua and R. Akiva (Bavli 29a:9; listed under 28b in the print). |
 | Shabbat 29a:5 | `p-shabbat-29a.1_9--jerusalem-talmud-beitzah-4.3.5` | הואיל וחזו אגב אמייהו | JT Beitzah 4:3:5: Rav throwing pits before R. Chiyya Rabbah, "כנגד כן אסור ביום טוב" (Bavli 29a:5-6 "אכל תמרי … כנגדו ביום טוב אסור"). |
 | Shabbat 30a:4 | `p-shabbat-30a.4--jerusalem-talmud-kilayim-9.3.2` | כיון שמת אדם | Sefaria links 30a:4 → JT Kilayim 9:3:2; Yefeh Einayim cites JT Kilayim 9:3 (no local text). |
 | Shabbat 30a:4 | `p-shabbat-30a.4--jerusalem-talmud-ketubot-12.3.2` | כיון שמת אדם | JT Ketubot 12:3:2: "כתיב במתים חפשי כיון שמת אדם נעשה חפשי מן המצות" (Bavli 30a:4). |
@@ -73,82 +92,61 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 31a:12 | `p-shabbat-31a.12--tosefta-bava-metzia-3.15` | מערב אדם | Sefaria links 31a:12 → Tosefta Bava Metzia 3:15; Yefeh Einayim cites Tosefta Bava Metzia ch. 3 (no local text). |
 | Shabbat 34a:3 | `p-shabbat-34a.3--pesikta-rabbati-25.1` | ג' דברים צריך | Sefaria links 34a:3 → Pesikta Rabbati 25:1; Yefeh Einayim cites Pesikta Rabbati 25 (no local text). |
 | Shabbat 35b:8 | `p-shabbat-35b.1_9--jerusalem-talmud-beitzah-1.12.4` | מקום צנוע יש | Sefaria links 35b:1-9 → JT Beitzah 1:12:4; Yefeh Einayim cites JT Beitzah 1:12 (no local text). |
+| Shabbat 28a:4 | `p-shabbat-28a.1_8--jerusalem-talmud-shabbat-2.3.3` | עור בהמה טמאה | JT 2:3:3: the תחש and the coverings of the Tabernacle, R. Yehudah and R. Nechemiah (Bavli 28a:3-4). |
+| Shabbat 32a:8 | `p-shabbat-32a.9--jerusalem-talmud-shabbat-2.6.2` | ילדות | JT 2:6:2: "אית תניי תני. ילדות. אית תניי תני. יולדות" (Bavli 32a:8 "רבי אלעזר אומר נשים מתות ילדות"). |
 
-## Needs verification (71)
+## Needs verification (48)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
-| ye-sha-26a-yt-01 | 26a | רשב"א אומר כל היוצא | Jerusalem Talmud Shabbat 2:2 | JT Shabbat 2:2 is not local (in the fetch); Sefaria's only link from 26a:9 is to JT 2:3:2, not the cited 2:2. |
-| ye-sha-26b-mid-01 | 26b | בגד אין לי | Sifra, Tazria Parashat Negaim, Chapter 13 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-27a-mid-03 | 27a | השתי משישלה | Sifra, Tazria Parashat Negaim, Chapter 13 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-28a-yt-01 | 28a | עור בהמה טמאה | Jerusalem Talmud Shabbat 2:3 | JT Shabbat 2:3 is not local (in the fetch); Sefaria links 28a:1-8 to two segments (2:3:3, 2:3:6), so the cited passage cannot be pinned by link. |
-| ye-sha-28a-mid-01 | 28a | ריבה עור בהמה טמאה | Sifra, Tazria Parashat Negaim, Chapter 14 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-28b-yt-03 | 28b | ארשב"ל | Jerusalem Talmud Shabbat 2:3 | JT Shabbat 2:3 is not local (in the fetch); Sefaria's 2:3:3 link is anchored on 28b:7, not R. Shimon ben Lakish (28b:6). |
-| ye-sha-28b-yt-06 | 28b | פחות מגע"ג שהתקינו | Jerusalem Talmud Shabbat 2:3 | JT Shabbat 2:3 is not local (in the fetch). |
 | ye-sha-29b-bv-01 | 29b | והדר בי' ר"ע לגבי ר"י | Pesachim 36a | Pesachim 36a (local) has no "הדר ביה רבי עקיבא" passage. |
-| ye-sha-29b-yt-02 | 29b | אבל בגדולים | Jerusalem Talmud Shabbat 2:3 | JT Shabbat 2:3 is not local (in the fetch); local JT 2:4 has no "בגדולים" passage. |
-| ye-sha-30a-mid-01 | 30a | כשבנה שלמה את בהמ"ק | Midrash Tehillim 24 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-29b-yt-02 | 29b | אבל בגדולים | Jerusalem Talmud Shabbat 2:3 | JT Shabbat 2:3 and 2:4 (local since Batch 3b) have no "בגדולים" / R. Shimon גורר passage; the existing 29b:1-12 link to 2:3:4 is for the פחות משלשה על שלשה mishnah, not this line. |
 | ye-sha-30a-mid-03 | 30a | כשבנה שלמה את בהמ"ק | Bamidbar Rabbah 8 | Bamidbar Rabbah 8 (local) has no "שאו שערים" passage. |
-| ye-sha-30a-mid-05 | 30a | כשבנה שלמה את בהמ"ק | Midrash Tanchuma, Nasso | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-30a-yt-04 | 30a | כ"ד רננות | Jerusalem Talmud Taanit 2:2 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-30a-mid-08 | 30a | שמחים שנהנו | Bereshit Rabbah 85 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-30a-mid-05 | 30a | כשבנה שלמה את בהמ"ק | Midrash Tanchuma, Nasso | Midrash Tanchuma, Nasso (local since Batch 3b) has no "רננות" passage. |
+| ye-sha-30a-mid-08 | 30a | שמחים שנהנו | Bereshit Rabbah 85 | Bereshit Rabbah 85 (local since Batch 3b) has no matching passage. |
 | ye-sha-30a-mid-10 | 30a | דאחיל להו עון דיוה"כ | Bamidbar Rabbah 14 | Bamidbar Rabbah 14 (local) has no Yom Kippur passage for 30a:8. |
 | ye-sha-30a-mid-13 | 30a | ואין מלכות | Kohelet Rabbah 8 | Kohelet Rabbah 8 (local) has no "ואין מלכות" passage. |
 | ye-sha-30a-yt-05 | 30a | אמר לו כי טוב | Jerusalem Talmud Shabbat 2:5 | Local JT Shabbat 2:5 has no "עשה משפט וצדקה" passage. |
 | ye-sha-30b-yt-02 | 30b | שקול זה כנגד כל העולם | Jerusalem Talmud Berakhot 9:5 | Local JT Berakhot 9 has no "שקול זה כנגד כל העולם" passage. |
-| ye-sha-30b-mid-01 | 30b | שאין השכינה שורה | Midrash Tehillim 24 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-30b-mid-02 | 30b | פירות בכל יום | Sifra, Bechukotai, Chapter 1 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-30b-mid-03 | 30b | עתידה א"י שתוציא | Bereshit Rabbah 15 | Bereshit Rabbah 15 (local) has no גלוסקאות passage (printed 15 / 89 / 95). |
-| ye-sha-30b-mid-04 | 30b | עתידה א"י שתוציא | Midrash Tehillim 114 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-31a-mid-02 | 31a | דעלך סני לחברך לא תעביד | Sifra, Kedoshim, Chapter 4 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-31a-mid-03 | 31a | אמונת זה סדר זרעים | Shemot Rabbah 19 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-31a-mid-06 | 31a | אי יראת ה' | Shemot Rabbah 30 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-30b-mid-02 | 30b | פירות בכל יום | Sifra, Bechukotai, Chapter 1 | Sifra, Bechukotai, Chapter 1 (local since Batch 3b) has no matching passage. |
+| ye-sha-30b-mid-04 | 30b | עתידה א"י שתוציא | Midrash Tehillim 114 | Midrash Tehillim 114 (local since Batch 3b) has no matching passage. |
+| ye-sha-31a-mid-02 | 31a | דעלך סני לחברך לא תעביד | Sifra, Kedoshim, Chapter 4 | Sifra, Kedoshim, Chapter 4 (local since Batch 3b) has R. Akiva's "ואהבת לרעך כמוך, כלל גדול", not Hillel's "דעלך סני"; the Hillel line is credited at 31a:1 via an existing link. |
+| ye-sha-31a-mid-03 | 31a | אמונת זה סדר זרעים | Shemot Rabbah 19 | Shemot Rabbah 19 (local since Batch 3b) has no matching passage. |
 | ye-sha-31b-mid-01 | 31b | שכן בלשון יוני | Bereshit Rabbah 89 | No "בלשון יוני" passage in local Bereshit Rabbah 89. |
 | ye-sha-31b-mid-02 | 31b | שכן בלשון יוני | Shemot Rabbah 13 | No "בלשון יוני" passage in local Shemot Rabbah 13. |
 | ye-sha-31b-mid-03 | 31b | שכן בלשון יוני | Vayikra Rabbah 26 | No "בלשון יוני" passage in local Vayikra Rabbah 26. |
-| ye-sha-31b-mid-04 | 31b | שכן בלשון יוני | Midrash Tanchuma, Emor | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
 | ye-sha-31b-mid-05 | 31b | שכן בלשון יוני | Bamidbar Rabbah 14 | No "בלשון יוני" passage in local Bamidbar Rabbah 14. |
 | ye-sha-31b-mid-08 | 31b | על שלש עבירות | Kohelet Rabbah 3 | Kohelet Rabbah 3 (local) has no passage on the three commandments of women. |
-| ye-sha-31b-mid-09 | 31b | על שלש עבירות | Midrash Tanchuma, Noach | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-31b-mid-10 | 31b | על שלש עבירות | Midrash Tanchuma, Vayigash | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-31b-mid-12 | 31b | אמר הקב"ה | Midrash Tanchuma, Noach | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-31b-mid-13 | 31b | אמר הקב"ה | Midrash Tanchuma, Metzora | Midrash Tanchuma, Metzora (local) has no passage on the three commandments of women. |
 | ye-sha-32a-mid-01 | 32a | נפל תורא | Bereshit Rabbah 91 | Bereshit Rabbah 91 (local) has no "נפל תורא" passage. |
-| ye-sha-32a-yt-01 | 32a | נפל תורא | Jerusalem Talmud Shabbat 2:6 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-32a-mid-02 | 32a | לעולם אל יעמוד אדם | Midrash Tanchuma, Vayishlach 8 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-32a-yt-01 | 32a | נפל תורא | Jerusalem Talmud Shabbat 2:6 | JT Shabbat 2:6 (local since Batch 3b) has no "נפל תורא" passage. |
+| ye-sha-32a-mid-02 | 32a | לעולם אל יעמוד אדם | Midrash Tanchuma, Vayishlach 8 | Midrash Tanchuma, Vayishlach 8 (local since Batch 3b) has the vow and the crumbling-house lines (used for 32b:2), but not "לעולם אל יעמוד אדם במקום סכנה". |
 | ye-sha-32a-mid-04 | 32a | ראוי זה | Sifrei Bamidbar ? | Citation unreadable in the scan. |
-| ye-sha-32a-yt-03 | 32a | ילדות | Jerusalem Talmud Shabbat 2:6 | JT Shabbat 2:6 is not local (in the fetch); Sefaria links 32a:9 (not 32a:8) to two segments. |
-| ye-sha-32b-mid-01 | 32b | בעון נדרים | Vayikra Rabbah 37 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-32b-mid-03 | 32b | בעון נדרים | Midrash Tanchuma, Vayishlach 8 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-32b-mid-01 | 32b | בעון נדרים | Vayikra Rabbah 37 | Vayikra Rabbah 37 (local since Batch 3b) has no matching passage. |
 | ye-sha-32b-mid-04 | 32b | בעון נדרים | Bamidbar Rabbah 14 | Bamidbar Rabbah 14 (local) has no "בעון נדרים" passage (Sefaria links 32b:2 to Bamidbar Rabbah 10:2). |
-| ye-sha-32b-mid-05 | 32b | בעון נדרים | Midrash Tehillim 52 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-32b-mid-06 | 32b | דברי ר"א בר"ש | Kallah Rabbati 1 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-32b-mid-05 | 32b | בעון נדרים | Midrash Tehillim 52 | Midrash Tehillim 52 (local since Batch 3b) has no matching passage. |
+| ye-sha-32b-mid-06 | 32b | דברי ר"א בר"ש | Kallah Rabbati 1 | Kallah Rabbati 1 is not in the local cache. |
 | ye-sha-32b-mid-07 | 32b | שני אלפים וח' מאות | Pesikta Rabbati 16 | Pesikta Rabbati 16 (local) has no match; Sefaria links 32b:6 to Pesikta Rabbati 36:1 (printed פי"ו, perhaps פל"ו). |
-| ye-sha-32b-mid-08 | 32b | בעון חלה | Avot DeRabbi Natan 36 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-32b-yt-03 | 32b | בשביל דברים שצויתי | Jerusalem Talmud Rosh Hashanah 1:3 | JT Rosh Hashanah 1:3 (local) has no match. |
+| ye-sha-32b-mid-08 | 32b | בעון חלה | Avot DeRabbi Natan 36 | Avot DeRabbi Natan 36 (local since Batch 3b) has no matching passage. |
 | ye-sha-32b-mid-09 | 32b | בשביל דברים שצויתי | Sifrei Devarim ? | Citation unreadable in the scan. |
-| ye-sha-32b-mid-12 | 32b | בעון עינוי הדין | Avot DeRabbi Natan 38 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
 | ye-sha-32b-mid-13 | 32b | בעון שפ"ד | Sifrei Bamidbar ? | Citation unreadable in the scan. |
-| ye-sha-33b-mid-01 | 33b | דא"ר גוריון | Sifrei Devarim 341 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-33b-mid-02 | 33b | תינוקות | Midrash Tanchuma, Vayigash 2 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-33b-mid-03 | 33b | תינוקות | Midrash Tehillim 8 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-33b-mid-01 | 33b | דא"ר גוריון | Sifrei Devarim 341 | Sifrei Devarim 341 (local since Batch 3b) has no "גוריון" passage. |
+| ye-sha-33b-mid-02 | 33b | תינוקות | Midrash Tanchuma, Vayigash 2 | Midrash Tanchuma, Vayigash 2 (local since Batch 3b) has no matching passage. |
 | ye-sha-33b-mid-07 | 33b | טשו במערתא | Midrash Tehillim 17 | Midrash Tehillim 17 (local) has no cave passage. |
 | ye-sha-34b-bv-01 | 34b | שפני מזרח מאדימין | Niddah 53a | Niddah 53a (now local) has no "מאדימין" passage. |
-| ye-sha-35a-mid-02 | 35a | מ' סאה בלח | Sifra, Shemini, Chapter 6 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-35a-mid-02 | 35a | מ' סאה בלח | Sifra, Shemini, Chapter 6 | Sifra, Shemini, Chapter 6 (local since Batch 3b) has no matching passage. |
 | ye-sha-35a-mid-03 | 35a | מ' סאה בלח | Bamidbar Rabbah 11 | Bamidbar Rabbah 11 (local) has no "ארבעים סאה" passage. |
-| ye-sha-35a-yt-01 | 35a | א"ר חייא הרוצה | Jerusalem Talmud Kilayim 9:4 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-35a-yt-01 | 35a | א"ר חייא הרוצה | Jerusalem Talmud Kilayim 9:4 | JT Kilayim 9:4 (local since Batch 3b) has no matching passage. |
 | ye-sha-35a-mid-05 | 35a | א"ר חייא הרוצה | Bamidbar Rabbah 19 | Bamidbar Rabbah 19:25 (local) speaks of the well but not of the "כברה" sighting; not clean enough. |
-| ye-sha-35a-mid-07 | 35a | א"ר חייא הרוצה | Pirkei DeRabbi Eliezer 49 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-35a-mid-08 | 35a | א"ר חייא הרוצה | Midrash Tanchuma, Chukat | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-35a-mid-07 | 35a | א"ר חייא הרוצה | Pirkei DeRabbi Eliezer 49 | Pirkei DeRabbi Eliezer 49 (local since Batch 3b) has no matching passage. |
+| ye-sha-35a-mid-08 | 35a | א"ר חייא הרוצה | Midrash Tanchuma, Chukat | Midrash Tanchuma, Chukat (local since Batch 3b) speaks of the well but not of the "כברה" sighting. |
 | ye-sha-35a-mid-09 | 35a | כמין כברה בים | Bereshit Rabbah 89 | Bereshit Rabbah 89 (local) has no "כברה" passage. |
-| ye-sha-35b-mid-01 | 35b | שש תקיעות | Midrash Tanchuma, Matot 2 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-35b-bv-01 | 35b | מנהג אבותיהן | Eruvin 24a | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-35b-bv-01 | 35b | מנהג אבותיהן | Eruvin 24a | Eruvin 24a (local since Batch 3b) has no "מנהג אבותיהן" passage. |
 | ye-sha-35b-bv-02 | 35b | מנהג אבותיהן | Taanit 25a | Ta'anit 25a (local) has no match. |
-| ye-sha-35b-tos-01 | 35b | ואין הקרובין | Tosefta Sukkah 4:11 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-35b-tos-01 | 35b | ואין הקרובין | Tosefta Sukkah 4:11 | Tosefta Sukkah 4:11 (local since Batch 3b) has no matching passage. |
 | ye-sha-35b-yt-03 | 35b | מקום צנוע יש | Jerusalem Talmud Shabbat 17:? | Citation unreadable in the scan. |
 | ye-sha-35b-yt-04 | 35b | מקום צנוע יש | Jerusalem Talmud Shabbat 6:1 | Local JT Shabbat 6:1 has no "מקום צנוע" passage. |
-| ye-sha-35b-tos-02 | 35b | מקום צנוע יש | Tosefta Sukkah 4 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
-| ye-sha-38b-mid-01 | 38b | כופה | Sifra, Vayikra Dibbura DeNedavah, Chapter 10 | No local text; added to `scripts/fetch-shabbat-ye-texts.ts`. |
+| ye-sha-35b-tos-02 | 35b | מקום צנוע יש | Tosefta Sukkah 4 | Tosefta Sukkah 4:7 (local since Batch 3b) does match "מקום צנוע", but Tosefta targets cannot become new live entries (only corroborations), and no existing link joins 35b:8 to it; recorded for a later pipeline change. |
+| ye-sha-38b-mid-01 | 38b | כופה | Sifra, Vayikra Dibbura DeNedavah, Chapter 10 | Sifra, Vayikra Dibbura DeNedavah, Chapter 10 (local since Batch 3b) has no matching passage. |
 
 ## Recorded, not ingested (40)
 
@@ -163,6 +161,6 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 
 - Printed 27a "וראיתם אותו / הרי כסות סומא / השתי משישלה" are Sefaria Shabbat 27b:2-6; "אכל תמרי" (28b) is 29a:5-6; "מותר מיבעי ליה" (30b) is 30a:1; "סימן לגסות הרוח עניות" (32b) is 33a:13; "כל היכי דהוה קשי" is 34a:1.
 
-## Follow-up fetch (Batch 2b / 3b)
+## Batch 3b
 
-`scripts/fetch-shabbat-ye-texts.ts` now also requests the Batch 3 texts marked "No local text" above, plus Sefaria's indexes for Midrash Tanchuma and Mekhilta DeRabbi Yishmael (their Batch 2 titles returned HTTP 400, so exact node names are needed).
+Batch 3b checked the held rows against the texts the Batch 3 fetch cached in `raw/ye-sources/`: 17 new parallels and 2 new corroborations, and one more row was folded into an existing corroboration. The rows still held say why above. Tosefta Sukkah 4:7 matches 35b:8 ("מקום צנוע"), but new Tosefta targets are not supported by the live pipeline.
