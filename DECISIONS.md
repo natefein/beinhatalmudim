@@ -1319,3 +1319,40 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/dataLayer.test.ts`: 8,447 files.
   - **359/359** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues.
 - **Reason:** It extends Shabbat coverage to 121b at the same verification standard, folds the product owner's print checks into the seed and the fetch, and keeps the Batch 8 rows queued until their texts are cached.
+
+#### D-066: Yefeh Einayim on Shabbat — Batch 8c and Batch 9b resolution pass
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-065.
+- **Decision:**
+  - **Fetch.** The Batch 9b Mac fetch finished with 252 cached, 44 downloaded and 0 errors. Every queued Batch 8 and Batch 9 row was checked again against the local text.
+  - **Batch 8c.** The three rows held for corrected titles (D-057) are **3 net-new** parallels:
+    - 87a:4 "לאהליכם" → Sifra, Metzora, Section 2:11 (marked "עי'", but the same derashah, D-055).
+    - 88a:6 "מאי דכתיב משמים" → Midrash Tanchuma, Shmini 6:1.
+    - 88b:2 "הנעלבים" → Tractate Derekh Eretz Rabbah 2:13.
+    - Batch 8 now has 62 net-new and 33 corroborations, and no row waiting on a fetch.
+  - **Batch 9b.** **41 net-new** parallels and **6 new corroborations**. Batch 9 now has 99 net-new and 63 corroborations.
+    - Net-new Talmud targets: Menachot 37a:5 (103a:9); JT Shabbat 12:3:5 (103b:3), 12:5:2 (104b:7), and six chapter 16 rows (115b:2, 116a:8, 116b:3, 117a:6, 117b:4, 120a:2); JT Avodah Zarah 2:2:4 (107a:3).
+    - Net-new Midrash targets include Bereshit Rabbah 1:11 and Tanchuma Korach 12:1 (104a:1), Tractate Semachot 9:1-2 (105b:4), Sifra Emor 7:11 (110b:6), the Tanchuma Bereshit 2 Sabbath rows (113a–114a), Ruth Rabbah 5 (113b), Tractate Soferim 5 and 15 (115a) and Sifrei Bamidbar 84:1 (115b–116a).
+    - Corroborations: 102b:4 → JT 12:1:3; 108b:11 → JT Avodah Zarah 2:2:4; 113b:4 → Zevachim 113b:13-15; 115a:5 → JT 16:1:3; 116a:9 → Sifrei Bamidbar 16:1; 117b:2 → JT 16:3:2.
+    - The 114b "מנין ליוה"כ" row joins the existing JT Pesachim 4:4:4 credit: "שם בירושלמי" is Pesachim 4:4, not JT Shabbat 15:3.
+  - **Corrected misses.** Four of the 41 were local before this fetch and had been held or marked unreadable by mistake: 103b:13-14 → Sifrei Devarim 36:1, 114a:1 → Shir HaShirim Rabbah 5:16:4, 118b:3 → Midrash Tehillim 92:1, 119a:9 → Vayikra Rabbah 34:16. From now on a cached work is searched by the quoted wording, not only at the printed chapter, before a row is held as "not there".
+  - **D-050 credits (D-062).** 106b:2 → JT Shabbat 13:5:2 and 121a:4 → JT Nedarim 4:9:2 are confirmed against local text.
+  - **Seed corrections from a second look at the scan.** 113a תנחומא בראשית סי' ב' (twice; first read as ג'). 118b שוח"ט סי' צ"ב (first read as ל"ג). 113b "רות דאלו נעמי" prints "רות שם תנחומא בהר", so the Behar row dropped in D-065 is restored (266 seed rows).
+  - **Held on purpose.**
+    - 116b:1 → JT Bava Batra 8:1:2: the audit flags the pair as low overlap in both directions (D-061). The product owner confirmed the hold.
+    - 112a → JT 16:1:4 (Rabbi's wound) and 113b → JT 15:3:4 (R. Shimon b. Yochai's mother): related stories, not the passage (D-055).
+    - 113b → Ruth Rabbah 5:13: Ruth weighs the instruction, but the point of 113b:6 is not stated.
+    - 116a "אקפח" → Sifrei Bamidbar 75:1 moves to recorded only: R. Tarfon's oath in another matter (D-049).
+  - **Print readings left open.** The second look at the scan differs from some D-065 print checks (105b, 106a, 107b, 113b, 114a, 115a, 121a; listed in `raw/shabbat-99a-121b.review.md`). The D-065 readings stand for now, and Yoma 8a is not fetched.
+  - **Fetch (Batch 9c).** `scripts/fetch-shabbat-ye-texts.ts` adds Sifra, Vayikra Dibbura DeNedavah, Section 13 and Chapter 15 (105a "כי ירט", "כרמל"); Midrash Tanchuma, Behar (113b); Sifrei Bamidbar 150 (103b).
+  - **Ledger (D-060).** 271 held = 24 unreadable + 233 mismatch + 14 re-check; 302 recorded only. Batch 8: 46 held. Batch 9: 27 held (3 unreadable, 21 mismatch, 3 re-check).
+- **Totals:**
+    - Shabbat Yefeh Einayim **399** over `2a–121b`.
+    - Yefeh Einayim **635**; **54,111** parallels; **8,447** data files.
+    - `/updates` shows Shabbat as "399 · in progress · 2a–121b" / "בתהליך · ב׳ ע״א–קכ״א ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 8 has 62 entries + 33 corroborations; Batch 9 has 99 + 63. The Shabbat count is 32 + 40 + 52 + 26 + 17 + 8 + 40 + 71 + 113.
+  - `tests/ui.test.tsx`: 399 over 2a–121b.
+  - **359/359** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It clears the queue that D-065 left for the fetch, confirms the two credits that rested on links alone, and corrects rows that were held because the text was searched only at the printed chapter.

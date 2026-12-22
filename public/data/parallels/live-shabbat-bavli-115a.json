@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.16.1.3",
     "reverseId": "p-jerusalem-talmud-shabbat-16.1.3--shabbat-115a.1_7",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אימא סיפא טעונין גניזה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-115a.1_7--jerusalem-talmud-shabbat-16.1.7",
@@ -154,6 +160,68 @@
     "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Yitro.16.1",
     "reverseId": null,
     "snippetId": "Midrash Tanchuma, Yitro 16:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-115a.3--tractate-soferim-15.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "115a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 115a:3"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Tractate Soferim",
+      "sectionId": "Tractate Soferim 15",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tractate Soferim 15:2",
+      "heRef": "מסכת סופרים ט״ו:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כל כתבי",
+    "sefariaUrl": "https://www.sefaria.org/Tractate_Soferim.15.2",
+    "reverseId": null,
+    "snippetId": "Tractate Soferim 15:2",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-115a.5--tractate-soferim-5.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "115a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 115a:5"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Tractate Soferim",
+      "sectionId": "Tractate Soferim 5",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Tractate Soferim 5:14",
+      "heRef": "מסכת סופרים ה׳:י״ד"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ומקק שלהן",
+    "sefariaUrl": "https://www.sefaria.org/Tractate_Soferim.5.14",
+    "reverseId": null,
+    "snippetId": "Tractate Soferim 5:14",
     "provenance": "yefeh-einayim"
   },
   {
@@ -329,5 +397,36 @@
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Devarim.96.4",
     "reverseId": null,
     "snippetId": "Sifrei Devarim 96:4"
+  },
+  {
+    "id": "p-shabbat-115a.7--tractate-soferim-15.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "115a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 115a:7"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Tractate Soferim",
+      "sectionId": "Tractate Soferim 15",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tractate Soferim 15:2",
+      "heRef": "מסכת סופרים ט״ו:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ע\"ג מעלה",
+    "sefariaUrl": "https://www.sefaria.org/Tractate_Soferim.15.2",
+    "reverseId": null,
+    "snippetId": "Tractate Soferim 15:2",
+    "provenance": "yefeh-einayim"
   }
 ]

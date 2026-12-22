@@ -7,11 +7,12 @@
   "approvedDate": "2026-12-22",
   "status": "approved",
   "notes": [
-    "59 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-80b-98b.review.md.",
+    "62 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-80b-98b.review.md.",
     "One 80a row printed at the top of page טז continues the Batch 7 list.",
     "Tosefta corroborations rest on verified local text; new Tosefta targets are recorded only (D-052).",
     "Batch 8b (D-064): 16 new parallels and 5 corroborations resolved against the Batch 8 fetch; four D-050 credits confirmed against local text and the 88a:6 Pesikta Rabbati 21:1 credit withdrawn (D-062).",
-    "D-065: the 87b \"ששי ששי בחדש\" row is placed on Bavli 87a:9 (Mekhilta, Bachodesh 3:7)."
+    "D-065: the 87b \"ששי ששי בחדש\" row is placed on Bavli 87a:9 (Mekhilta, Bachodesh 3:7).",
+    "Batch 8c (D-066): the three rows held for corrected fetch titles are resolved (Sifra, Metzora, Section 2:11; Midrash Tanchuma, Shmini 6:1; Tractate Derekh Eretz Rabbah 2:13)."
   ],
   "entries": [
     {
@@ -1607,6 +1608,88 @@
       "note": null,
       "verification": "Mekhilta, Bachodesh 3:7: \"\"והיו נכנים ליום השלישי\", זה יום ששי שבו נתנה תורה\" = the baraita at Bavli 87a:9 (\"ששי — ששי בחודש, ששי בשבת\"), which Yefeh Einayim cites for the date (\"בו' נתנה תורה\").",
       "numberingNote": "Yefeh Einayim heads the note דף פז ע\"ב; the Bavli line is 87a:9, ending at the top of 87b. Print confirmed: מכלת' יתרו פ' בחדש פ\"ג; Sefaria Bachodesh 3:7."
+    },
+    {
+      "id": "ye-sha-87a-mid-07",
+      "seedIds": [
+        "ye-sha-87a-mid-07"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "87a",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 87a:4"
+      },
+      "sourceAnchor": "לאהליכם",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Metzora, Section 2:11",
+        "work": "Sifra, Metzora, Section",
+        "section": "2",
+        "startSegment": 11,
+        "endSegment": 11,
+        "heRef": "ספרא, מצורע, פרשה ב י״א"
+      },
+      "rawCitation": "עי' ת\"כ מצורע ספ\"א",
+      "note": null,
+      "verification": "Sifra, Metzora, Section 2:11 (Batch 8c fetch): \"\"אהלו\" – אין אהלו אלא אשתו שנאמר \"שובו לכם לאהליכם\"\" = Bavli 87a:4, where \"שובו לכם לאהליכם\" proves marital reunion; marked \"עי'\" but the same derashah (D-055).",
+      "numberingNote": "Yefeh Einayim prints ת\"כ מצורע ספ\"א; Sefaria places this passage at Metzora, Section 2:11."
+    },
+    {
+      "id": "ye-sha-88a-mid-07",
+      "seedIds": [
+        "ye-sha-88a-mid-07"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 88a:6"
+      },
+      "sourceAnchor": "מאי דכתיב משמים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Shmini 6:1",
+        "work": "Midrash Tanchuma, Shmini",
+        "section": "6",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, שמיני ו׳:א׳"
+      },
+      "rawCitation": "תנחומא שמיני ו'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Shmini 6:1 (Batch 8c fetch): \"וכיון שלא קבלו אמות העולם את התורה, כבר היה העולם חוזר למדידת מימיו … וכיון שקבלוה, שקט העולם, שנאמר: ארץ יראה ושקטה\" = Bavli 88a:6."
+    },
+    {
+      "id": "ye-sha-88b-mid-01",
+      "seedIds": [
+        "ye-sha-88b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 88b:2"
+      },
+      "sourceAnchor": "הנעלבים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Tractate Derekh Eretz Rabbah 2:13",
+        "work": "Tractate Derekh Eretz Rabbah",
+        "section": "2",
+        "startSegment": 13,
+        "endSegment": 13,
+        "heRef": "מסכת דרך ארץ רבה ב׳:י״ג"
+      },
+      "rawCitation": "דרך ארץ פ\"ב (הגרל\"ב)",
+      "note": null,
+      "verification": "Tractate Derekh Eretz Rabbah 2:13 (Batch 8c fetch): \"הנעלבין ואינן עולבין שומעין חרפתן ואינן משיבין עושין מאהבה ושמחין ביסורין עליהם הכתוב אומר … ואוהביו כצאת השמש בגבורתו\" = the baraita at Bavli 88b:2."
     }
   ],
   "corroborations": [

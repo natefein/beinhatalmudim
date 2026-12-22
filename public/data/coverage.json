@@ -327,12 +327,12 @@
     {
       "id": "shabbat",
       "mode": "live",
-      "totalParallels": 4117,
+      "totalParallels": 4169,
       "categories": {
         "sharedMishnah": 363,
-        "directTalmud": 2306,
+        "directTalmud": 2324,
         "tosefta": 981,
-        "midrash": 467
+        "midrash": 501
       },
       "sources": {
         "baseline": {
@@ -349,7 +349,7 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 347,
+          "count": 399,
           "progress": {
             "status": "in-progress",
             "pages": "2a-121b"
@@ -1056,10 +1056,10 @@
     {
       "id": "avodah-zarah",
       "mode": "live",
-      "totalParallels": 1396,
+      "totalParallels": 1397,
       "categories": {
         "sharedMishnah": 183,
-        "directTalmud": 863,
+        "directTalmud": 864,
         "tosefta": 219,
         "midrash": 131
       },
@@ -1078,7 +1078,7 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 7
+          "count": 8
         }
       }
     },
@@ -1143,10 +1143,10 @@
     {
       "id": "menachot",
       "mode": "live",
-      "totalParallels": 1309,
+      "totalParallels": 1310,
       "categories": {
         "sharedMishnah": 0,
-        "directTalmud": 674,
+        "directTalmud": 675,
         "tosefta": 280,
         "midrash": 355
       },
@@ -1164,8 +1164,8 @@
           "count": 0
         },
         "yefehEinayim": {
-          "active": false,
-          "count": 0
+          "active": true,
+          "count": 1
         }
       }
     },
@@ -1404,12 +1404,12 @@
   ],
   "totals": {
     "tractatesLive": 48,
-    "totalParallels": 54057,
+    "totalParallels": 54111,
     "byCategory": {
       "sharedMishnah": 5011,
-      "directTalmud": 29282,
+      "directTalmud": 29302,
       "tosefta": 11764,
-      "midrash": 8000
+      "midrash": 8034
     },
     "bySource": {
       "baseline": {
@@ -1428,7 +1428,7 @@
       },
       "yefehEinayim": {
         "tractates": 1,
-        "entries": 581,
+        "entries": 635,
         "inProgress": 1
       }
     }

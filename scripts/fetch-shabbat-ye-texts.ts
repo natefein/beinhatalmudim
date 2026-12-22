@@ -254,6 +254,13 @@ const MIDRASH_SECTIONS_BATCH9 = [
   'Midrash Tehillim 33', // 118b מחול לו
   'Vayikra Rabbah 3', // 118b אלמלי משמרין ישראל
 ];
+/** Batch 9c (D-066): rows still queued after the Batch 9b re-check. */
+const MIDRASH_SECTIONS_BATCH9C = [
+  'Sifra, Vayikra Dibbura DeNedavah, Section 13', // 105a כי ירט, כרמל (printed פי"ד; Chapter 14 is on salt)
+  'Sifra, Vayikra Dibbura DeNedavah, Chapter 15', // same rows
+  'Midrash Tanchuma, Behar', // 113b רות דאלו נעמי (תנחומא בהר, no siman)
+  'Sifrei Bamidbar 150', // 103b וכתבתם (ספרי פנחס, no siman; Sefaria links 103b:15 to 150:1)
+];
 /** The 59a re-check found Zavim Chapter 7 is on the niddah; the zav (Lev. 15:6) passage is earlier. */
 const MIDRASH_SECTIONS_BATCH7 = [
   'Sifra, Bechukotai, Chapter 12', // 68a דהתם נמי (בת"כ בחקתי פי"ב)
@@ -378,7 +385,7 @@ export function shabbatYeJobs(): Job[] {
     });
   }
   for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9]) {
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9, ...MIDRASH_SECTIONS_BATCH9C]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,

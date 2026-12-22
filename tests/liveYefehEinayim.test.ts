@@ -34,8 +34,8 @@ const LATER = [
   { ...loadBatch('50a-54a'), decision: 'D-056', entries: 12, corroborations: 15 },
   { ...loadBatch('55a-68a'), decision: 'D-058', entries: 8, corroborations: 27 },
   { ...loadBatch('68b-80a'), decision: 'D-061', entries: 31, corroborations: 29 },
-  { ...loadBatch('80b-98b'), decision: 'D-063', entries: 59, corroborations: 33 },
-  { ...loadBatch('99a-121b'), decision: 'D-065', entries: 58, corroborations: 57 },
+  { ...loadBatch('80b-98b'), decision: 'D-063', entries: 62, corroborations: 33 },
+  { ...loadBatch('99a-121b'), decision: 'D-065', entries: 99, corroborations: 63 },
 ];
 const batch2 = LATER[0]!.batch;
 const laterEntries = LATER.reduce((n, b) => n + b.batch.entries.length, 0);
@@ -147,9 +147,9 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
     // Bavli-side entries + reverses on Yerushalmi Shabbat — Batch 1/1b: 24 + 8; Batch 2/2b: 31 + 9; Batch 3/3b: 48 + 4 (D-052, D-053);
     // Batch 4/4b: 19 + 6 on Yerushalmi Shabbat + 1 on Shabbat 157a (D-054, D-055);
     // Batch 5/5b: 12 + 4 on Yerushalmi Shabbat + 1 on Shabbat 125b (D-056, D-057); Batch 6/6b: 7 + 1 (59a, D-058, D-059, D-061);
-    // Batch 7/7b: 24 + 9 on Yerushalmi Shabbat (D-061) + 7 (D-062); Batch 8: 42 + 8 on Yerushalmi Shabbat (D-063) + 17 (D-064) + 1 (D-065);
-    // Batch 9: 58 + 6 on Yerushalmi Shabbat (D-065).
-    expect(shabbat.count).toBe(32 + 40 + 52 + 26 + 17 + 8 + 40 + 68 + 64);
+    // Batch 7/7b: 24 + 9 on Yerushalmi Shabbat (D-061) + 7 (D-062); Batch 8: 42 + 8 on Yerushalmi Shabbat (D-063) + 17 (D-064) + 1 (D-065) + 3 (D-066);
+    // Batch 9/9b: 58 + 6 on Yerushalmi Shabbat (D-065) + 41 + 8 on Yerushalmi Shabbat (D-066).
+    expect(shabbat.count).toBe(32 + 40 + 52 + 26 + 17 + 8 + 40 + 71 + 113);
     expect(cov.tractates.find((t) => t.id === 'berakhot')!.sources.yefehEinayim.progress?.status).toBe('complete');
     expect(ye.entries).toBe(cov.tractates.reduce((n, t) => n + t.sources.yefehEinayim.count, 0));
     expect(amudRangeLabel('2a-121b', 'en')).toBe('2a–121b');

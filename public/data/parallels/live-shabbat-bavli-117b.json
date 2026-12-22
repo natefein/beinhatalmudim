@@ -127,7 +127,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.16.3.2",
     "reverseId": "p-jerusalem-talmud-shabbat-16.3.2--shabbat-117b.1_11",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ר' יוסי אומר לעולם"
+      }
+    ]
   },
   {
     "id": "p-shabbat-117b.2--jerusalem-talmud-shabbat-16.3.1",
@@ -224,6 +230,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.4.7",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 4:7"
+  },
+  {
+    "id": "p-shabbat-117b.4--jerusalem-talmud-shabbat-16.3.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "117b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 117b:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "16:3",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shabbat 16:3:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ואין מערימין בכך",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.16.3.4",
+    "reverseId": "p-jerusalem-talmud-shabbat-16.3.4--shabbat-117b.4",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-117b.4--tosefta-shabbat-lieberman-13.7",
@@ -668,6 +704,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.14.7",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 14:7"
+  },
+  {
+    "id": "p-shabbat-117b.11--mekhilta-derabbi-yishmael-tractate-vayassa-5.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "117b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 117b:11"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Mekhilta DeRabbi Yishmael",
+      "sectionId": "Mekhilta DeRabbi Yishmael, Tractate Vayassa 5",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Mekhilta DeRabbi Yishmael, Tractate Vayassa 5:11",
+      "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְוַיַּסַּע ה׳:י״א"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כמה סעודות",
+    "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael,_Tractate_Vayassa.5.11",
+    "reverseId": null,
+    "snippetId": "Mekhilta DeRabbi Yishmael, Tractate Vayassa 5:11",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-117b.11--pesikta-rabbati-23.1",

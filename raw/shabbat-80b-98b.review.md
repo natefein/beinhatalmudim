@@ -1,10 +1,10 @@
-# Yefeh Einayim on Shabbat 80b–98b — review (Batch 8 + 8b)
+# Yefeh Einayim on Shabbat 80b–98b — review (Batch 8 + 8b + 8c)
 
-Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 216 seed rows = 67 behind the 59 net-new parallels + 38 behind the 33 corroborations + 49 still needing verification + 62 recorded only. Status: approved (`raw/shabbat-80b-98b.approved.json`).
+Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 216 seed rows = 70 behind the 62 net-new parallels + 38 behind the 33 corroborations + 46 still needing verification + 62 recorded only. Status: approved (`raw/shabbat-80b-98b.approved.json`).
 
 Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (59) — provenance `yefeh-einayim`
+## Net-new parallels (62) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -67,6 +67,9 @@ Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 98b:1 | Bamidbar Rabbah 6:4 | ביתדות | Bamidbar Rabbah 6:4 (Batch 8 fetch): "ויתדתם אלו יתדות המשכן" with the wagons that carried them = Shmuel's "ביתדות" at Bavli 98b:1 (Yefeh Einayim: "שלהיתדות … היו עגלות מיוחדות"). |
 | Shabbat 87b:1 | Seder Olam Rabbah 5:1 | כאשר צוך במרה | Seder Olam Rabbah 5:1 (Batch 8 fetch): at Marah "שם נתנו לישראל עשר מצות … הוסיפו עליהן ישראל באותה שעה שבת ודינים וכיבוד אב ואם" = Rav's "כאשר צוך — במרה" at Bavli 87b:1 (Shabbat commanded at Marah). Sefaria links the same segment to 87b:5, on the dates. |
 | Shabbat 87a:9 | Mekhilta DeRabbi Yishmael, Tractate Bachodesh 3:7 | ששי ששי בחדש | Mekhilta, Bachodesh 3:7: ""והיו נכנים ליום השלישי", זה יום ששי שבו נתנה תורה" = the baraita at Bavli 87a:9 ("ששי — ששי בחודש, ששי בשבת"), which Yefeh Einayim cites for the date ("בו' נתנה תורה"). Yefeh Einayim heads the note דף פז ע"ב; the Bavli line is 87a:9, ending at the top of 87b. Print confirmed: מכלת' יתרו פ' בחדש פ"ג; Sefaria Bachodesh 3:7. |
+| Shabbat 87a:4 | Sifra, Metzora, Section 2:11 | לאהליכם | Sifra, Metzora, Section 2:11 (Batch 8c fetch): ""אהלו" – אין אהלו אלא אשתו שנאמר "שובו לכם לאהליכם"" = Bavli 87a:4, where "שובו לכם לאהליכם" proves marital reunion; marked "עי'" but the same derashah (D-055). Yefeh Einayim prints ת"כ מצורע ספ"א; Sefaria places this passage at Metzora, Section 2:11. |
+| Shabbat 88a:6 | Midrash Tanchuma, Shmini 6:1 | מאי דכתיב משמים | Midrash Tanchuma, Shmini 6:1 (Batch 8c fetch): "וכיון שלא קבלו אמות העולם את התורה, כבר היה העולם חוזר למדידת מימיו … וכיון שקבלוה, שקט העולם, שנאמר: ארץ יראה ושקטה" = Bavli 88a:6. |
+| Shabbat 88b:2 | Tractate Derekh Eretz Rabbah 2:13 | הנעלבים | Tractate Derekh Eretz Rabbah 2:13 (Batch 8c fetch): "הנעלבין ואינן עולבין שומעין חרפתן ואינן משיבין עושין מאהבה ושמחין ביסורין עליהם הכתוב אומר … ואוהביו כצאת השמש בגבורתו" = the baraita at Bavli 88b:2. |
 
 ## Corroborations (33) — `alsoAttestedBy: yefeh-einayim` on both directions
 
@@ -106,7 +109,7 @@ Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 90a:1 | `p-shabbat-90a.1_11--jerusalem-talmud-shabbat-9.5.2` | ואמר חזקיה במיני | JT 9:5:2 (Batch 8 fetch): "רבי אילא בשם רבי אלעזר. במיני מתיקה שנו" (Bavli 90a:1 "במיני מתיקה שנו", in the Bavli Chizkiyah's). |
 | Shabbat 95a:4 | `p-shabbat-95a.4--jerusalem-talmud-sheviit-10.3.8` | מאי טעמא דרבי אליעזר | JT Shevi'it 10:3:8 (Batch 8 fetch): "רבי אבהו בשם רבי שמעון בן לקיש. טעמא דרבי ליעזר. ויבא העם אל היער" (Bavli 95a:4). |
 
-## Needs verification (49)
+## Needs verification (46)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -116,12 +119,10 @@ Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishoni
 | ye-sha-82b-yt-03 | 82b | מה נדה אינה לאברים | Jerusalem Talmud Avodah Zarah 3:6 | A discussion of how the Yerushalmi answers its question (JT Avodah Zarah 3:6:2), not a parallel passage for 82b:3. |
 | ye-sha-87a-mid-04 | 87a | ופירש מן האשה | Devarim Rabbah 11 | Devarim Rabbah 11 (local) has no passage on Moses separating from his wife. |
 | ye-sha-87a-mid-06 | 87a | ומה ישראל שלא | Midrash Tehillim 146 | Midrash Tehillim 146:3 (local since Batch 8b) uses the Sinai premise ("כשנגלה עליהם יום א' אסרן מתשמיש המטה שלשת ימים") for the opposite inference, that in the future it is permitted; not the same teaching as Moses's קל וחומר at 87a:4. |
-| ye-sha-87a-mid-07 | 87a | לאהליכם | Sifra, Metzora, Chapter 1 | Sifra, Metzora, Chapter 1 (local since Batch 8b) ends on the slaughtered bird over living water and has nothing on "לאהליכם". Sefaria places "וישב מחוץ לאהלו … אין אהלו אלא אשתו" in Sifra, Metzora, Section 2 (Parashah 2); it is added to the fetch (`scripts/fetch-shabbat-ye-texts.ts`) rather than forced (D-053); re-checked 2026-12-22 for D-065, it has not been fetched yet (D-057). |
 | ye-sha-87b-mid-01 | 87b | ששי ששי בחדש | Mekhilta DeRabbi Yishmael, Tractate Vayassa 1 | Mekhilta, Tractate Vayassa 1 (local since Batch 8b) covers Marah (Exodus 15:22-26) and has no date for the first of Sivan; the printed ויסע פ"א follows another division of the Mekhilta. Not forced (D-053); needs a manual look. |
 | ye-sha-87b-mid-04 | 87b | השלים ניסן | Mekhilta DeRabbi Yishmael, Tractate Vayassa 1 | Mekhilta, Tractate Vayassa 1 (local since Batch 8b) has no "השלים ניסן" reckoning; the printed ויסע פ"א follows another division of the Mekhilta (D-053). |
 | ye-sha-87b-mid-05 | 87b | ואותו היום שבת היה | Mekhilta DeRabbi Yishmael, Tractate Vayassa 1 | Mekhilta, Tractate Vayassa 1 (local since Batch 8b) has no passage dating the 15th of Iyar to Shabbat; the printed ויסע פ"א follows another division of the Mekhilta (D-053). |
 | ye-sha-87b-mid-09 | 87b | עשר עטרות | Bamidbar Rabbah 12 | Bamidbar Rabbah 12 (local) has no "ten crowns" passage; Yefeh Einayim cites it for an inference ("ונראה עפמ"ש"). |
-| ye-sha-88a-mid-07 | 88a | מאי דכתיב משמים | Midrash Tanchuma, Shemini 6 | Rejected fetch title: Sefaria refused "Midrash Tanchuma, Shemini" (HTTP 400, complex book-level ref); its node is "Midrash Tanchuma, Shmini". Still not in the local cache (re-checked 2026-12-22 for D-065: the corrected title has not been fetched yet); the title is fixed in `scripts/fetch-shabbat-ye-texts.ts` and the row is held until it is (D-057). |
 | ye-sha-88a-mid-10 | 88a | שהתנה הקב"ה | Bereshit Rabbah 66 | Bereshit Rabbah 66 (local) has no "התנה … עם מעשה בראשית" passage. |
 | ye-sha-88a-mid-11 | 88a | שהתנה הקב"ה | Shir HaShirim Rabbah 1 | Shir HaShirim Rabbah 1 (local) has the conditions made with Abraham (1:14:3), not the condition with creation. |
 | ye-sha-88a-mid-12 | 88a | שהתנה הקב"ה | Shir HaShirim Rabbah 7 | Shir HaShirim Rabbah 7 (local) has no "התנה … עם מעשה בראשית" passage. |
@@ -138,7 +139,6 @@ Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishoni
 | ye-sha-88a-mid-30 | 88a | ופרקום | Shir HaShirim Rabbah 8 | Shir HaShirim Rabbah 8 (local) has no passage on the crowns taken away. |
 | ye-sha-88a-mid-33 | 88a | אמר רבי אלעזר בשעה | Midrash Tanchuma, Shelach 13 | Midrash Tanchuma, Sh'lach (local) has no passage on R. Elazar's בת קול. |
 | ye-sha-88a-mid-37 | 88a | אמר רבי חמא ברבי חנינא | Shir HaShirim Rabbah 8 | Shir HaShirim Rabbah 8:5:1 explains the apple by the month of Sivan, not by fruit before leaves; Shir HaShirim Rabbah 2:3:2 is credited above. |
-| ye-sha-88b-mid-01 | 88b | הנעלבים | Derekh Eretz Rabbah 2 | Rejected fetch title: Sefaria has no "Derekh Eretz Rabbah 2" (HTTP 404); still not in the local cache (re-checked 2026-12-22 for D-065: the corrected title has not been fetched yet); the title is fixed to "Tractate Derekh Eretz Rabbah 2" in `scripts/fetch-shabbat-ye-texts.ts` and the row is held until it is (D-057). |
 | ye-sha-88b-mid-03 | 88b | יתן אומר המבשרות | Midrash Tehillim 52 | Print confirmed: "שוח"ט סי' נ"ב". Midrash Tehillim 52 (local) is on Doeg and evil speech; it has nothing on "ה' יתן אמר" or the insulted who do not insult. |
 | ye-sha-88b-mid-04 | 88b | שמיצר ומימר לי דודי | Shir HaShirim Rabbah 1 | Shir HaShirim Rabbah 1:13 (local) reads "צרור המר" of Abraham and the incense, not "שמיצר ומימר לי". |
 | ye-sha-88b-mid-05 | 88b | כל דיבור ודיבור | Midrash Tehillim 68 | Midrash Tehillim 68 (local since Batch 8b) has no "כל דבור ודבור" passage; the twelve miles are credited to Mekhilta, Bachodesh 9:9. |
@@ -208,11 +208,14 @@ The Batch 8 fetch landed with 2 rejected titles (`Midrash Tanchuma, Shemini`: HT
 ## D-065 carryover checks
 
 - 87b "ששי ששי בחדש" → Mekhilta, Bachodesh 3:7, placed on Bavli 87a:9, where the "ששי" baraita stands (Yefeh Einayim heads the note on 87b): new parallel.
-- 87a "לאהליכם" (Sifra, Metzora, Section 2), 88a "מאי דכתיב משמים" (Midrash Tanchuma, Shmini) and 88b "הנעלבים" (Tractate Derekh Eretz Rabbah 2): the corrected titles are not in `raw/ye-sources/` yet, so the rows stay queued (D-057).
+- 87a "לאהליכם", 88a "מאי דכתיב משמים" and 88b "הנעלבים" stayed queued in D-065 because the corrected titles had not been fetched yet (D-057); see Batch 8c.
+
+## Batch 8c (D-066)
+
+The corrected titles are local, and the three rows are new parallels: 87a:4 → Sifra, Metzora, Section 2:11 (marked "עי'", but the same derashah on "שובו לכם לאהליכם", D-055), 88a:6 → Midrash Tanchuma, Shmini 6:1 and 88b:2 → Tractate Derekh Eretz Rabbah 2:13. No Batch 8 row is queued for a fetch.
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 49 = unreadable 0 + source/edition/chapter mismatch 46 + likely slip / re-check 3. Recorded only (non-error): 62.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 46 = unreadable 0 + source/edition/chapter mismatch 46 + likely slip / re-check 0. Recorded only (non-error): 62.
 
 - Source / edition / chapter mismatch (46): `ye-sha-80a-yt-03`, `ye-sha-80b-mid-01`, `ye-sha-81b-yt-01`, `ye-sha-82b-yt-03`, `ye-sha-87a-mid-04`, `ye-sha-87a-mid-06`, `ye-sha-87b-mid-01`, `ye-sha-87b-mid-04`, `ye-sha-87b-mid-05`, `ye-sha-87b-mid-09`, `ye-sha-88a-mid-10`, `ye-sha-88a-mid-11`, `ye-sha-88a-mid-12`, `ye-sha-88a-mid-13`, `ye-sha-88a-mid-14`, `ye-sha-88a-mid-16`, `ye-sha-88a-mid-17`, `ye-sha-88a-mid-19`, `ye-sha-88a-mid-21`, `ye-sha-88a-mid-23`, `ye-sha-88a-mid-25`, `ye-sha-88a-mid-28`, `ye-sha-88a-mid-29`, `ye-sha-88a-mid-30`, `ye-sha-88a-mid-33`, `ye-sha-88a-mid-37`, `ye-sha-88b-mid-03`, `ye-sha-88b-mid-04`, `ye-sha-88b-mid-05`, `ye-sha-88b-mid-06`, `ye-sha-89a-mid-03`, `ye-sha-89a-mid-04`, `ye-sha-89a-mid-05`, `ye-sha-89a-mid-07`, `ye-sha-92a-yt-01`, `ye-sha-92a-yt-02`, `ye-sha-92a-mid-01`, `ye-sha-93a-bv-01`, `ye-sha-95a-mid-05`, `ye-sha-95a-tos-01`, `ye-sha-96b-mid-02`, `ye-sha-97a-mid-02`, `ye-sha-97a-mid-06`, `ye-sha-97a-yt-01`, `ye-sha-97b-mid-01`, `ye-sha-97b-yt-01`
-- Likely slip / re-check (3): `ye-sha-87a-mid-07`, `ye-sha-88a-mid-07`, `ye-sha-88b-mid-01`

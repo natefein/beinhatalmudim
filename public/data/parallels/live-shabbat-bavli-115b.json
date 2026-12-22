@@ -68,6 +68,36 @@
     ]
   },
   {
+    "id": "p-shabbat-115b.2--jerusalem-talmud-shabbat-16.1.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "115b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 115b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "16:1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Shabbat 16:1:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "הברכות והקמיעין",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.16.1.6",
+    "reverseId": "p-jerusalem-talmud-shabbat-16.1.6--shabbat-115b.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-115b.2--tosefta-shabbat-lieberman-13.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -263,5 +293,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.7.2.3",
     "reverseId": "p-jerusalem-talmud-sotah-7.2.3--shabbat-115b.5",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-115b.6--sifrei-bamidbar-84.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "115b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 115b:6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Bamidbar",
+      "sectionId": "Sifrei Bamidbar 84",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifrei Bamidbar 84:1",
+      "heRef": "ספרי במדבר פ״ד:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ס\"ת שבלה",
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.84.1",
+    "reverseId": null,
+    "snippetId": "Sifrei Bamidbar 84:1",
+    "provenance": "yefeh-einayim"
   }
 ]
