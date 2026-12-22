@@ -91,7 +91,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.101b.1-8",
     "reverseId": "p-shabbat-101b.1_8--jerusalem-talmud-shabbat-11.5.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-11.5.4--shabbat-100b.8_11",
@@ -123,6 +128,36 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.100b.8-11",
     "reverseId": "p-shabbat-100b.8_11--jerusalem-talmud-shabbat-11.5.4",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-11.5.4--shabbat-101a.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "11:5",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shabbat 11:5:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "101a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 101a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.101a.1",
+    "reverseId": "p-shabbat-101a.1--jerusalem-talmud-shabbat-11.5.4",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-jerusalem-talmud-shabbat-11.5.4--tosefta-shabbat-lieberman-10.14",
@@ -248,6 +283,11 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.100b.1-11",
     "reverseId": "p-shabbat-100b.1_11--jerusalem-talmud-shabbat-11.5.6",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   }
 ]

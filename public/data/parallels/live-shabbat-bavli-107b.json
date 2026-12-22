@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.3.3",
     "reverseId": "p-jerusalem-talmud-shabbat-1.3.3--shabbat-107b.1_12",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ר\"א אומר ההורג כנה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-107b.1_12--jerusalem-talmud-shabbat-14.1.2",
@@ -186,6 +192,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.9.13",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 9:13"
+  },
+  {
+    "id": "p-shabbat-107b.3--sifra-shemini-chapter-7.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "107b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 107b:3"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Shemini, Chapter 7",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifra, Shemini, Chapter 7:1",
+      "heRef": "ספרא, שמיני, פרק ז א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ר' יהודה אומר הלטאה",
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Shemini,_Chapter.7.1",
+    "reverseId": null,
+    "snippetId": "Sifra, Shemini, Chapter 7:1",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-107b.6--sifra-tazria-parashat-yoledet-chapter-1-8",

@@ -249,7 +249,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.17.1.7",
     "reverseId": "p-jerusalem-talmud-shabbat-17.1.7--shabbat-113a.1_14",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "כובד העליון"
+      }
+    ]
   },
   {
     "id": "p-shabbat-113a.1_14--jerusalem-talmud-shabbat-7.2.30",
@@ -634,6 +640,36 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-shabbat-113a.9--jerusalem-talmud-maasrot-5.1.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "113a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 113a:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Maasrot",
+      "sectionId": "5:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Maasrot 5:1:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אינו חושש",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Maasrot.5.1.7",
+    "reverseId": "p-jerusalem-talmud-maasrot-5.1.7--shabbat-113a.9",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-113a.9--shabbat-50b.18",
     "sourceRef": {
       "corpus": "bavli",
@@ -927,5 +963,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.13.19",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 13:19"
+  },
+  {
+    "id": "p-shabbat-113a.13--bereshit-rabbah-11.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "113a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 113a:13"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 11",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Bereshit Rabbah 11:2",
+      "heRef": "בראשית רבה י״א:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אם יש לו להחליף",
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.11.2",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 11:2",
+    "provenance": "yefeh-einayim"
   }
 ]

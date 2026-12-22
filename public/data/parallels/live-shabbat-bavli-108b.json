@@ -91,7 +91,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.14.2.2",
     "reverseId": "p-jerusalem-talmud-shabbat-14.2.2--shabbat-108b.1_13",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "כל שהביצה צפה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-108b.1_13--jerusalem-talmud-shabbat-7.2.30",
@@ -125,6 +131,37 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-108b.10--midrash-tanchuma-noach-8.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "108b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 108b:10"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Noach 8",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Midrash Tanchuma, Noach 8:1",
+      "heRef": "מדרש תנחומא, נח ח׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "חד אמר יין",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Noach.8.1",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Noach 8:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-108b.11--jerusalem-talmud-shabbat-14.4.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -153,6 +190,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.14.4.5",
     "reverseId": "p-jerusalem-talmud-shabbat-14.4.5--shabbat-108b.11",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "חד אמר יין"
+      }
+    ]
   }
 ]

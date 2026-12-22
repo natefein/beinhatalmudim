@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-shabbat-104b.1--midrash-tanchuma-ki-tisa-33.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "104b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 104b:1"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Ki Tisa 33",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Midrash Tanchuma, Ki Tisa 33:1",
+      "heRef": "מדרש תנחומא, כי תשא ל״ג:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "הכותב שתי אותיות",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Ki_Tisa.33.1",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Ki Tisa 33:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-104b.1_2--jerusalem-talmud-shabbat-12.4.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -94,7 +125,13 @@
     "sefariaUrl": "https://www.sefaria.org/Gittin.19a.4-7",
     "reverseId": "p-gittin-19a.4_7--shabbat-104b.1_4",
     "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "provenance": "mesorat-hashas",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "וכתב ע\"ג כתב"
+      }
+    ]
   },
   {
     "id": "p-shabbat-104b.1_11--jerusalem-talmud-shabbat-12.4.2",
@@ -188,6 +225,66 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.57",
     "reverseId": "p-jerusalem-talmud-shabbat-7.2.57--shabbat-104b.1_11",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-104b.2--jerusalem-talmud-gittin-2.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "104b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 104b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "2:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Gittin 2:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "וכתב ע\"ג כתב",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.2.3.2",
+    "reverseId": "p-jerusalem-talmud-gittin-2.3.2--shabbat-104b.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-104b.2--jerusalem-talmud-shabbat-12.4.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "104b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 104b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "12:4",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shabbat 12:4:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "וכתב ע\"ג כתב",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.12.4.4",
+    "reverseId": "p-jerusalem-talmud-shabbat-12.4.4--shabbat-104b.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-104b.3--megillah-18b.18",

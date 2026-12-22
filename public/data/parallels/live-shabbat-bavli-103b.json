@@ -97,6 +97,37 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.11.6.1"
   },
   {
+    "id": "p-shabbat-103b.3_4--sifra-vayikra-dibbura-dechovah-chapter-1.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "103b",
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 103b:3-4"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Vayikra Dibbura DeChovah, Chapter 1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Sifra, Vayikra Dibbura DeChovah, Chapter 1:6",
+      "heRef": "ספרא, ויקרא דבורא דחובה, פרק א ו׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "יכול עד שיכתוב",
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Vayikra_Dibbura_DeChovah,_Chapter.1.6",
+    "reverseId": null,
+    "snippetId": "Sifra, Vayikra Dibbura DeChovah, Chapter 1:6",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-103b.4--jerusalem-talmud-shabbat-12.3.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -156,7 +187,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.1.4",
     "reverseId": "p-jerusalem-talmud-shabbat-7.1.4--shabbat-103b.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ר' יוסי אומר"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-103b.7--jerusalem-talmud-pesachim-6.1.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "103b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 103b:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "6:1",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Pesachim 6:1:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "הקודח כ\"ש",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.6.1.12",
+    "reverseId": "p-jerusalem-talmud-pesachim-6.1.12--shabbat-103b.7",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-103b.7--tosefta-shabbat-lieberman-11.3",

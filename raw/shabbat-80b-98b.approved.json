@@ -7,10 +7,11 @@
   "approvedDate": "2026-12-22",
   "status": "approved",
   "notes": [
-    "58 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-80b-98b.review.md.",
+    "59 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-80b-98b.review.md.",
     "One 80a row printed at the top of page טז continues the Batch 7 list.",
     "Tosefta corroborations rest on verified local text; new Tosefta targets are recorded only (D-052).",
-    "Batch 8b (D-064): 16 new parallels and 5 corroborations resolved against the Batch 8 fetch; four D-050 credits confirmed against local text and the 88a:6 Pesikta Rabbati 21:1 credit withdrawn (D-062)."
+    "Batch 8b (D-064): 16 new parallels and 5 corroborations resolved against the Batch 8 fetch; four D-050 credits confirmed against local text and the 88a:6 Pesikta Rabbati 21:1 credit withdrawn (D-062).",
+    "D-065: the 87b \"ששי ששי בחדש\" row is placed on Bavli 87a:9 (Mekhilta, Bachodesh 3:7)."
   ],
   "entries": [
     {
@@ -1578,6 +1579,34 @@
       "rawCitation": "ובס\"ע פ\"ה ע\"ש ר' יהודה",
       "note": null,
       "verification": "Seder Olam Rabbah 5:1 (Batch 8 fetch): at Marah \"שם נתנו לישראל עשר מצות … הוסיפו עליהן ישראל באותה שעה שבת ודינים וכיבוד אב ואם\" = Rav's \"כאשר צוך — במרה\" at Bavli 87b:1 (Shabbat commanded at Marah). Sefaria links the same segment to 87b:5, on the dates."
+    },
+    {
+      "id": "ye-sha-87b-mid-02",
+      "seedIds": [
+        "ye-sha-87b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "87a",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Shabbat 87a:9"
+      },
+      "sourceAnchor": "ששי ששי בחדש",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Bachodesh 3:7",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Bachodesh",
+        "section": "3",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְבַחֹדֶשׁ ג׳:ז׳"
+      },
+      "rawCitation": "ובמכלת' יתרו פ' בחדש פ\"ג איתא בו' נתנה תורה",
+      "note": null,
+      "verification": "Mekhilta, Bachodesh 3:7: \"\"והיו נכנים ליום השלישי\", זה יום ששי שבו נתנה תורה\" = the baraita at Bavli 87a:9 (\"ששי — ששי בחודש, ששי בשבת\"), which Yefeh Einayim cites for the date (\"בו' נתנה תורה\").",
+      "numberingNote": "Yefeh Einayim heads the note דף פז ע\"ב; the Bavli line is 87a:9, ending at the top of 87b. Print confirmed: מכלת' יתרו פ' בחדש פ\"ג; Sefaria Bachodesh 3:7."
     }
   ],
   "corroborations": [

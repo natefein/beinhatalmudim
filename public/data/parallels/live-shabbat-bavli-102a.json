@@ -29,7 +29,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.11.6.1",
     "reverseId": "p-jerusalem-talmud-shabbat-11.6.1--shabbat-102a.1",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מאחר שיצתה מידו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-102a.1--tosefta-shabbat-11.12",
@@ -155,7 +161,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.8",
     "reverseId": "p-jerusalem-talmud-shabbat-1.1.8--shabbat-102a.1_13",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ר\"מ אומר"
+      }
+    ]
   },
   {
     "id": "p-shabbat-102a.1_13--jerusalem-talmud-shabbat-17.7.2",
@@ -252,6 +264,36 @@
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Zuta;_Midrashah_shel_Lod,_Style_of_Sifrei_Zuta_and_the_Tannaim_Mentioned_in_It.35",
     "reverseId": null,
     "snippetId": "Sifrei Zuta; Midrashah shel Lod, Style of Sifrei Zuta and the Tannaim Mentioned in It 35"
+  },
+  {
+    "id": "p-shabbat-102a.11--jerusalem-talmud-bava-kamma-3.4.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "102a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 102a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Kamma",
+      "sectionId": "3:4",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Bava Kamma 3:4:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "יש אוכל אכילה א'",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.3.4.5",
+    "reverseId": "p-jerusalem-talmud-bava-kamma-3.4.5--shabbat-102a.11",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-102a.11_12--shevuot-24b.8_9",

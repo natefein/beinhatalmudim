@@ -32,6 +32,36 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-14.1.2--shabbat-106b.8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "14:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 14:1:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "106b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 106b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.106b.8",
+    "reverseId": "p-shabbat-106b.8--jerusalem-talmud-shabbat-14.1.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-14.1.2--shabbat-106b.9",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -281,7 +311,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.121b.4",
     "reverseId": "p-shabbat-121b.4--jerusalem-talmud-shabbat-14.1.3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-14.1.4--chullin-127a.12",
@@ -376,5 +411,35 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.108a.11",
     "reverseId": "p-shabbat-108a.11--jerusalem-talmud-shabbat-14.1.5",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-14.1.5--shabbat-108a.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "14:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Shabbat 14:1:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "108a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 108a:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.108a.2",
+    "reverseId": "p-shabbat-108a.2--jerusalem-talmud-shabbat-14.1.5",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   }
 ]

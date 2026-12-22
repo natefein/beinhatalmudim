@@ -92,7 +92,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.3.1.2",
     "reverseId": "p-jerusalem-talmud-beitzah-3.1.2--shabbat-106b.1_12",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אבל צדין חיה ועוף"
+      }
+    ]
   },
   {
     "id": "p-shabbat-106b.1_12--jerusalem-talmud-shabbat-13.5.2",
@@ -123,7 +129,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.13.5.2",
     "reverseId": "p-jerusalem-talmud-shabbat-13.5.2--shabbat-106b.1_12",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אבל צדין חיה ועוף"
+      }
+    ]
   },
   {
     "id": "p-shabbat-106b.1_12--jerusalem-talmud-shabbat-7.2.39",
@@ -347,6 +359,36 @@
     "reverseId": "p-shabbat-113a.1_2--shabbat-106b.7_8",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-106b.8--jerusalem-talmud-shabbat-14.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "106b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 106b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "14:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 14:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "הצד צבי סומא",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.14.1.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-14.1.2--shabbat-106b.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-106b.8--tosefta-shabbat-lieberman-12.4",

@@ -212,6 +212,48 @@ const MIDRASH_SECTIONS_BATCH8 = [
   'Pirkei DeRabbi Eliezer 45', // 97a ר\' יהודה בן בתירה
   'Bamidbar Rabbah 6', // 98b ביתדות
 ];
+/** Batch 9 (99a–121b, D-065). */
+const YERUSHALMI_CHAPTERS_BATCH9 = [
+  'Shabbat 12', // 102b אחד נותן את האבן (כאן), 103b יכול עד שיכתוב (פי"ב ה"ג), 104b הרי שהי' צריך לכתוב (only 12:4 is cached)
+  'Shabbat 13', // re-check 106b:2 → 13:5:2 (D-050; only 13:1, 13:6-7 are cached)
+  'Shabbat 15', // 113b שלא יהא דבורך, 114b מנין ליוה"כ (only 15:2-3 are cached)
+  'Shabbat 16', // 112a גמי (פט"ז ה"א), 115a-120a (only 16:5-7 are cached)
+  'Avodah Zarah 2', // 107a מחט של יד, 108b חד אמר יין (ע"ז פ"ב ה"ג)
+  'Nedarim 4', // re-check 121a:4 → 4:9:2 (D-050; the cached chapter has no 4:9 text)
+  'Bava Batra 8', // 116b בן ובת שוים ("בירושלמי ב"ב", no chapter printed; the inheritance chapter)
+];
+const OTHER_BAVLI_BATCH9 = [
+  'Menachot 37a', 'Menachot 37b', // 103a בשולט בשתי ידיו (מנחות דל"ז, no amud)
+  'Zevachim 113a', 'Zevachim 113b', // 113b למה נקרא שמה שנער (זבחים קי"ג, no amud)
+]; // 121a ביומא דף פ"ח: Yoma 88a is already cached (print confirmed; credited)
+const MIDRASH_SECTIONS_BATCH9 = [
+  'Bereshit Rabbah 1', // 104a מנצפ"ך צופים אמרום
+  'Midrash Tanchuma, Korach', // 104a מנצפ"ך (סוף קרח)
+  'Sifra, Bechukotai, Chapter 13', // 104a שאין הנביא רשאי לחדש (בחקתי פי"ג)
+  'Sifra, Vayikra Dibbura DeNedavah, Chapter 14', // 105a כי ירט, כרמל (דנדבה פי"ד)
+  'Tractate Semachot 9', // 105b חכם שמת (שמחות פ"ט)
+  'Avot DeRabbi Natan 3', // 105b רשב"א משום חילפא (אדר"נ פ"ג)
+  'Midrash Tanchuma, Lech Lecha', // 108a נאמר כאן ערלתו (תנחומא לך סי' י"ח)
+  'Pirkei DeRabbi Eliezer 29', // 108a נאמר כאן ערלתו
+  'Sifra, Emor, Chapter 7', // 110b מנין לסירוס באדם (אמור פרק ז')
+  'Midrash Tanchuma, Bereshit', // 113a אם יש לו להחליף, מעשות דרכיך (סי' ג'); 113b שלא יהא דבורך (סי' ב'); 114a שינוי בגדים (only siman 1 is cached)
+  'Eikhah Rabbah, Petichta 23', // 113b למה נקרא שמה שנער (פתיחתא כ"ג)
+  'Ruth Rabbah 5', // 113b אלו בגדים של שבת, רמז רמז לה, מכאן שהחומץ יפה
+  'Tractate Soferim 5', // 115a ומקק שלהן (פ"ה הי"ד)
+  'Tractate Soferim 15', // 115a כל כתבי, ע"ג מעלה (פט"ו ה"ב)
+  'Sifrei Bamidbar 84', // 115b ס"ת שבלה; 116a פרשה זו עשה לה, ס"ת שנמחק
+  'Sifrei Bamidbar 75', // 116a אקפח (print confirmed: ספרי בהעלותך ע"ה)
+  'Sifrei Bamidbar 85', // 116a אקפח (kept beside 75 for the re-check)
+  'Avot DeRabbi Natan 34', // 116a פרשה זו עשה לה
+  'Bereshit Rabbah 64', // 116a א"ר יונתן חצבה
+  'Bereshit Rabbah 63', // 106a ידאגו כל האחין (ב"ר פ' ק' וס"ג; print confirmed)
+  'Sifrei Bamidbar 16', // 116a ק"ו ומה לעשות (ספרי נשא, no siman; Sefaria links 116a:9 to 16:1)
+  'Vayikra Rabbah 11', // 116a א"ר יונתן חצבה
+  'Midrash Tanchuma, Vayera', // 116b מצילין תיק הספר (וירא סי' ט')
+  'Mekhilta DeRabbi Yishmael, Tractate Vayassa 5', // 117b כמה סעודות (ויסע פ"ה)
+  'Midrash Tehillim 33', // 118b מחול לו
+  'Vayikra Rabbah 3', // 118b אלמלי משמרין ישראל
+];
 /** The 59a re-check found Zavim Chapter 7 is on the niddah; the zav (Lev. 15:6) passage is earlier. */
 const MIDRASH_SECTIONS_BATCH7 = [
   'Sifra, Bechukotai, Chapter 12', // 68a דהתם נמי (בת"כ בחקתי פי"ב)
@@ -325,7 +367,7 @@ export function shabbatYeJobs(): Job[] {
     jobs.push(...davidson('bavli', `Shabbat ${amud}`, join(OUT, 'shabbat', 'bavli', amud)));
   }
 
-  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6, ...YERUSHALMI_CHAPTERS_BATCH7, ...YERUSHALMI_CHAPTERS_BATCH8]) {
+  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6, ...YERUSHALMI_CHAPTERS_BATCH7, ...YERUSHALMI_CHAPTERS_BATCH8, ...YERUSHALMI_CHAPTERS_BATCH9]) {
     const ref = `Jerusalem Talmud ${ch}`;
     jobs.push({
       group: 'targets',
@@ -335,8 +377,8 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) ? null : 'no Guggenheimer Hebrew in response'),
     });
   }
-  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8]) {
+  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,

@@ -1,5 +1,66 @@
 [
   {
+    "id": "p-shabbat-99a.1--jerusalem-talmud-megillah-1.12.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "99a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 99a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:12",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:12:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ונראים קרשים בלולאות",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.12.3",
+    "reverseId": "p-jerusalem-talmud-megillah-1.12.3--shabbat-99a.1",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-99a.1--shemot-rabbah-35.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "99a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 99a:1"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Shemot Rabbah",
+      "sectionId": "Shemot Rabbah 35",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shemot Rabbah 35:6",
+      "heRef": "שמות רבה ל״ה:ו׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ונראים קרשים בלולאות",
+    "sefariaUrl": "https://www.sefaria.org/Shemot_Rabbah.35.6",
+    "reverseId": null,
+    "snippetId": "Shemot Rabbah 35:6",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-99a.1_7--jerusalem-talmud-shabbat-11.2.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -59,7 +120,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.11.2.3",
     "reverseId": "p-jerusalem-talmud-shabbat-11.2.3--shabbat-99a.1_7",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בור וחוליתה מצטרפין לעשרה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-99a.6--jerusalem-talmud-shabbat-11.2.1",

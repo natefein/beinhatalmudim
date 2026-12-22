@@ -1267,3 +1267,55 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/ui.test.tsx`: the `/updates` cell shows 282 over 2a–98b. `tests/dataLayer.test.ts`: 8,445 files.
   - **357/357** pass; typecheck and build are clean.
 - **Reason:** It resolves every Batch 8 row that the fetch made checkable, holds D-050 credits to the local text as D-062 requires, and leaves exact titles in the fetch for the three rows still waiting.
+
+#### D-065: Yefeh Einayim on Shabbat — Batch 9 (99a–121b) and the Batch 8 carryovers
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-064.
+- **Decision:**
+  - **Batch 8 carryovers.**
+    - 87b "ששי ששי בחדש" → Mekhilta, Bachodesh 3:7 ("זה יום ששי שבו נתנה תורה"), placed on Bavli 87a:9, where the "ששי" baraita stands: a new parallel. Batch 8 now has 59 net-new and 33 corroborations.
+    - 87a "לאהליכם", 88a "מאי דכתיב משמים" and 88b "הנעלבים" stay queued. Their corrected titles (Sifra, Metzora, Section 2; Midrash Tanchuma, Shmini; Tractate Derekh Eretz Rabbah 2) are not cached yet (D-057).
+  - **Source.** 265 citation rows from pages יט, כ and כא (`raw/shabbat-99a-121b.yefeh-einayim.json`), verified against local text only (`raw/shabbat-99a-121b.review.md`, `.approved.json`). Notes on Rashi and Tosafot, including 115a "ר"ג פליג" on Rashi, are commentary anchors.
+  - **Result:** **58 net-new** parallels and **57 corroborations** (`alsoAttestedBy` on both sides), **76 held**, **63 recorded only** (37 Yalkut, 3 Mishnah, 4 lists, and "עי'" pointers or background notes).
+    - Net-new include:
+      - JT Megillah 1:12:3 and Shemot Rabbah 35:6 on 99a:1; JT 11:4:2 on 100b:2; Bavli Eruvin 87b:17 on 100b:9; JT 11:5:4 on 101a:1; JT Bava Kamma 3:4:5 on 102a:11.
+      - Sifra, Dibbura DeChovah 1:6 on 103b:3-4; JT Pesachim 6:1:12 on 103b:7.
+      - JT Megillah 1:9:4 and Bamidbar Rabbah 18:21 on 104a; JT 12:4:4 and JT Gittin 2:3:2 on 104b:2.
+      - The 105a נוטריקון cluster: Bereshit Rabbah 46:7, Pesikta Rabbati 21:1, Midrash Tehillim 3:3.
+      - JT 14:1:2 on 106b:8; the 107a שמנה שרצים cluster; JT 14:1:5 on 108a:2; Bereshit Rabbah 46:5 and Vayikra Rabbah 25:6 on 108a:7; Tractate Soferim 1:1 on 108a:11.
+      - JT Berakhot 6:8:3 on 110a:6 and JT Berakhot 4:1:20 on 113b:4. Their curated reverses use `raw/mh-cache/Shabbat-110a.*` and `Shabbat-113b.en.json`.
+      - The 113b Shinar cluster; JT Moed Katan 3:7:5 and the burial-clothes cluster on 114a (Bereshit Rabbah 96:5, Tanchuma Vayechi 3:7, JT Ketubot 12:3:4); JT Pesachim 1:5:4 on 114b:2.
+      - JT Taanit 4:5:8 on 116a:3; JT Sotah 1:4:3 on 116a:9; Vayikra Rabbah 15:4 on 116b:5; JT Chagigah 2:1:10 on 116b:6.
+      - Shemot Rabbah 25:12, Bereshit Rabbah 62:1 and 85:5, JT Avodah Zarah 3:1:5 and JT Sanhedrin 10:5:3 on 118b.
+      - Bereshit Rabbah 11:4 and Pesikta Rabbati 23:1 over 119a:5-8.
+    - Two corroborations rest on D-050 and are in the Batch 9b fetch so they can be re-checked (D-062): 106b:2 → JT Shabbat 13:5:2 and 121a:4 → JT Nedarim 4:9:2.
+  - **Print checks (product owner, pages יט–כא).**
+    - 106a: רות רבה פ"ג (the passage is Sefaria 2:8, D-054) and ב"ר פ' ק' וס"ג (Bereshit Rabbah 63 added to the fetch).
+    - 114a: ב"ר פל"ו, a slip for פצ"ו (credited at 96:5). בשהש"ר פ"ו: neither Shir HaShirim Rabbah 6 nor 1:6 has the passage, so the row is held.
+    - 116a: ספרי בהעלותך ע"ה (75 and 85 both fetched) and ספרי נשא (Sifrei Bamidbar 16 added).
+    - 121a: ביומא דף פ"ח (Yoma 88a, cached; credited through the existing 121a:2 link).
+    - 115a: מכילתא יתרו פט"ו (Sefaria chapter unknown; held).
+    - 109b: רפ"ו (for chapter 7).
+    - 105b: ב"ק פ"ג ה"ו וביומא פכ"ד.
+    - Yalkut: 107b רל"ב; 113b שמואל לח.
+    - 113b "שלא יהא דבורך": "כדמר בויק"ר וכ"ה בתנחומא בראשית סי' ב'". The row read as תנחומא בהר is dropped.
+    - 100a: ובערובין פ"י ה"ו … ושם ה"ט.
+  - **Audit baseline kept (D-061).** No new pair is flagged; the Yefeh Einayim lists stay at 10 / 4.
+  - **Fetch (Batch 9b, with the Batch 8 carryovers).** `scripts/fetch-shabbat-ye-texts.ts` adds:
+    - JT Shabbat 12, 13, 15 and 16; Avodah Zarah 2; Nedarim 4; Bava Batra 8.
+    - Menachot 37a and 37b; Zevachim 113a and 113b.
+    - 26 Midrash sections: Bereshit Rabbah 1, 63, 64; Tanchuma Korach, Lech Lecha, Bereshit, Vayera; Sifra, Bechukotai, Chapter 13; Dibbura DeNedavah, Chapter 14; Emor, Chapter 7; Tractate Semachot 9; Tractate Soferim 5 and 15; Avot DeRabbi Natan 3 and 34; Pirkei DeRabbi Eliezer 29; Eikhah Rabbah, Petichta 23; Ruth Rabbah 5; Sifrei Bamidbar 16, 75, 84, 85; Vayikra Rabbah 3 and 11; Mekhilta, Vayassa 5; Midrash Tehillim 33.
+  - **Ledger (D-060).** 323 held = 27 unreadable + 231 mismatch + 65 re-check; 301 recorded only. Batch 9: 6 unreadable, 19 mismatch, 51 re-check.
+  - **Progress.** `raw/yefeh-einayim/progress.json`: Shabbat `2a-121b`, batch `99a-121b`; still 1/48 complete.
+- **Totals:**
+    - Shabbat Yefeh Einayim **347** over `2a–121b`.
+    - Yefeh Einayim **581**; **54,057** parallels; **8,447** data files.
+    - `/updates` shows Shabbat as "347 · in progress · 2a–121b" / "בתהליך · ב׳ ע״א–קכ״א ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 8 has 59 entries + 33 corroborations; Batch 9 has 58 + 57. The Shabbat count is 32 + 40 + 52 + 26 + 17 + 8 + 40 + 68 + 64.
+  - `tests/phase2.test.ts`: two more curated Yerushalmi Berakhot reverses.
+  - `tests/ui.test.tsx`: 347 over 2a–121b.
+  - `tests/dataLayer.test.ts`: 8,447 files.
+  - **359/359** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues.
+- **Reason:** It extends Shabbat coverage to 121b at the same verification standard, folds the product owner's print checks into the seed and the fetch, and keeps the Batch 8 rows queued until their texts are cached.
