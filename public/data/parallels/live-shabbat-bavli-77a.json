@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.8.1.8",
     "reverseId": "p-jerusalem-talmud-shabbat-8.1.8--shabbat-77a.1_7",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "יבש בכזית"
+      }
+    ]
   },
   {
     "id": "p-shabbat-77a.2--jerusalem-talmud-niddah-2.7.1",
@@ -94,6 +100,36 @@
     "snippetId": "Shir HaShirim Rabbah 7:3:1"
   },
   {
+    "id": "p-shabbat-77a.4--jerusalem-talmud-shekalim-3.2.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "77a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 77a:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "3:2",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Shekalim 3:2:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "הואיל ויכול לקרוש",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.3.2.8",
+    "reverseId": "p-jerusalem-talmud-shekalim-3.2.8--shabbat-77a.4",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-77a.4--tosefta-eduyot-2.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -123,6 +159,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Eduyot.2.6",
     "reverseId": null,
-    "snippetId": "Tosefta Eduyot 2:6"
+    "snippetId": "Tosefta Eduyot 2:6",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "דתניא רבי יהודה אומר"
+      }
+    ]
   }
 ]

@@ -1170,3 +1170,28 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - **Upkeep:** the ledger and the review sections are rebuilt together from the review files whenever a review file changes.
 - **Tests:** no data change. `npm run audit:quality` is unchanged (0 issues); **353/353** pass; typecheck clean.
 - **Reason:** It tracks manual follow-ups in one place without counting them as catalog errors.
+
+#### D-061: Yefeh Einayim on Shabbat — Batch 7 (68b–80a) and the 59a re-check
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-060.
+- **Decision:**
+  - **Source.** 96 citation rows transcribed from the scans of pages יד and טו (`raw/shabbat-68b-80a.yefeh-einayim.json`), verified against local text only (`raw/shabbat-68b-80a.review.md`, `raw/shabbat-68b-80a.approved.json`).
+  - **Result:** **24 net-new** parallels and **27 corroborations** of existing parallels (`alsoAttestedBy` on both sides), **25 held**, **12 recorded only** (6 Yalkut, 5 cross-Shas phrase lists, JT Shekalim 5:1:4's count list).
+    - Net-new include JT Berakhot 9:2:5 ↔ Bavli 77b:6, whose reverse lives in curated Yerushalmi Berakhot (`raw/mh-cache/Shabbat-77b.json`), and the 77b "כל מה שברא" Midrash cluster (Bereshit Rabbah 10:7, Vayikra Rabbah 22:2, Shemot Rabbah 10:1, Bamidbar Rabbah 18:22, Tanchuma Chukat 1:1, Midrash Tehillim 18:10).
+    - Three corroborations rest on D-050 (existing link to the exact cited section, text not local): 69a:1 → Sifrei Bamidbar 112, 73b:3 → JT Sanhedrin 7:5, 75b:6 → JT Shabbat 12:1.
+  - **Audit baseline kept.** Two pairs the quality audit flagged as low overlap are held, not ingested: 75b:2 ↔ JT 7:2:53 and 77b:6 ↔ Kohelet Rabbah 5:8:2 (as 52b:3, D-056). The audit stays at its 10 low-overlap / 4 misalignment baseline.
+  - **59a re-check.** With Sifra, Metzora Parashat Zavim, Section 1 and Chapters 1–3 fetched, Bavli 59a:3 "יכול כפה סאה" = Parashat Zavim, Chapter 2:5; promoted as a Batch 6 entry (Chapter 7 is on the niddah).
+  - **Print corrections.** The 68a Kedoshim corroboration note follows the scan ("בת"כ. קדושים פ"א", not פ"ד); 74b reads "התולש את הכנף" (the candidate list had "הכרוב"). Two 68a-tail rows printed atop page יד (Peah 1:4:1 on 68a:5, Maasrot 1:1:1 on 68a:7) are placed by the mishnah each quotes and flagged for spot-check; the Batch 6 "ולבר קפרא" row stays held.
+  - **Fetch.** `scripts/fetch-shabbat-ye-texts.ts` adds 12 requests for Batch 7b: JT Sanhedrin 7, Horayot 3, Terumot 7, Ketubot 3; Bava Metzia 105b; Sifra, Bechukotai, Chapter 12; Sifra, Vayikra Dibbura DeChovah, Chapter 1; Mekhilta DeRabbi Yishmael, Tractate Bachodesh 7 and Tractate Shabbata 1; Midrash Lekach Tov, Exodus 31; Sifrei Devarim 170; Tractate Soferim 1.
+  - **Ledger (D-060).** 208 held = 21 unreadable + 161 mismatch + 26 re-check; 175 recorded only. Batch 7: 2 unreadable, 8 mismatch, 15 re-check (14 queued on the fetch).
+  - **Progress.** `raw/yefeh-einayim/progress.json`: Shabbat `2a-80a`, batch `68b-80a`; still 1/48 complete.
+- **Totals:**
+    - Shabbat Yefeh Einayim **208** over `2a–80a`.
+    - Yefeh Einayim **404**; **53,880** parallels; **8,444** data files.
+    - `/updates` shows Shabbat as "208 · in progress · 2a–80a" / "בתהליך · ב׳ ע״א–פ׳ ע״א". 0 requests from `/`; no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 6 has 8 entries; Batch 7 has 24 entries + 27 corroborations; the Shabbat count is 32 + 40 + 52 + 26 + 17 + 8 + 33.
+  - `tests/phase2.test.ts`: curated Yefeh Einayim direct-talmud 56 + 4 + 9; curated total 190 + 163 + 34. `tests/dataLayer.test.ts`: 8,444 files. `tests/ui.test.tsx`: the `/updates` cell shows 208.
+  - **355/355** pass; typecheck, audit and build are clean.
+- **Reason:** It extends Shabbat coverage at the same verification standard, closes the 59a row once its source was local, and holds pairs the audit cannot confirm rather than lowering the baseline.

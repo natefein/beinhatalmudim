@@ -59,7 +59,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.12.1.8",
     "reverseId": "p-jerusalem-talmud-shabbat-12.1.8--shabbat-75b.1_10",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "רבי יהודה מוסיף"
+      }
+    ]
   },
   {
     "id": "p-shabbat-75b.1_10--jerusalem-talmud-shabbat-7.2.55",
@@ -166,7 +172,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.3.2",
     "reverseId": "p-jerusalem-talmud-shabbat-7.3.2--shabbat-75b.1_10",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "לאפוקי מאי"
+      }
+    ]
   },
   {
     "id": "p-shabbat-75b.3--jerusalem-talmud-shabbat-7.2.59",
@@ -197,7 +209,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.59",
     "reverseId": "p-jerusalem-talmud-shabbat-7.2.59--shabbat-75b.3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "הצר צורה בכלי"
+      }
+    ]
   },
   {
     "id": "p-shabbat-75b.4--tosefta-shabbat-lieberman-11.9",
@@ -299,7 +317,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.6.1.13",
     "reverseId": "p-jerusalem-talmud-pesachim-6.1.13--shabbat-75b.6",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "רבי יהודה מוסיף"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-75b.6--jerusalem-talmud-shabbat-11.1.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "75b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 75b:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "11:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Shabbat 11:1:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "רבי יהודה מוסיף",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.11.1.7",
+    "reverseId": "p-jerusalem-talmud-shabbat-11.1.7--shabbat-75b.6",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-75b.7--jerusalem-talmud-shabbat-7.3.1",

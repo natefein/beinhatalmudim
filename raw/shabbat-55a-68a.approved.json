@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "7 net-new parallels and 27 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
+    "8 net-new parallels and 27 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
     "Tosefta corroborations rest on verified local text (Lieberman); new Tosefta targets are recorded only (D-052)."
   ],
   "entries": [
@@ -201,6 +201,34 @@
       "rawCitation": "ת\"כ פרש' ט'",
       "note": null,
       "verification": "Sifra, Shemini, Section 9:3: \"אי מה מעין מטהר בזוחלין אף מקוה מטהר בזוחלין… תלמוד לומר אך מעין – המעין מטהר בזוחלין והמקוה באשבורן\" = Bavli 65b:4 (Shmuel: \"אין המים מטהרין בזוחלין אלא פרת ביומי תשרי\")."
+    },
+    {
+      "id": "ye-sha-59a-mid-01",
+      "seedIds": [
+        "ye-sha-59a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "59a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 59a:3"
+      },
+      "sourceAnchor": "יכול כפה סאה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Metzora Parashat Zavim, Chapter 2:5",
+        "work": "Sifra, Metzora Parashat Zavim, Chapter",
+        "section": "2",
+        "startSegment": 5,
+        "endSegment": 5,
+        "heRef": "ספרא, מצורע פרשת זבים, פרק ב ה׳"
+      },
+      "rawCitation": "ת\"כ פרש' וזיס פרק ז'",
+      "note": null,
+      "verification": "Sifra, Metzora Parashat Zavim, Chapter 2:5: \"ת\"ל וכל הכלי ריבה. יכול אפילו כפה סאה וישב עליו, תרקב וישב עליה? ת\"ל אשר ישב עליו – המיוחד לישיבה, לא שאומר לו עמוד ונעשה מלאכתנו\" = Bavli 59a:3.",
+      "numberingNote": "Yefeh Einayim prints ת\"כ פרש' זבים פרק ז' (first misread as שמיני, D-059); the zav passage on Lev. 15:6 is Sefaria's Parashat Zavim, Chapter 2:5."
     }
   ],
   "corroborations": [
@@ -484,7 +512,7 @@
       "existingId": "p-shabbat-68a.5--sifra-kedoshim-chapter-1-7",
       "rawCitation": "ספרי קדושים פ\"ד",
       "verification": "Sifra, Kedoshim, Chapter 1:7: \"מה קציר מיוחד שהוא אוכל ונשמר וגידולו מן הארץ ולקיטתו כאחד ומכניסו לקיום\" = the rule of פאה quoted at Bavli 68a:5.",
-      "numberingNote": "Yefeh Einayim prints ספרי קדושים פ\"ד; the quoted rule is Sifra, Kedoshim, Chapter 1:7 (Batch 6b fetch)."
+      "numberingNote": "The Batch 6 candidate list read ספרי קדושים פ\"ד; the page yod-dalet scan prints \"שם. בת\"כ. קדושים פ\"א\", which is Sifra, Kedoshim, Chapter 1:7 (corrected in D-061)."
     }
   ],
   "deferred": []

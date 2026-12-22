@@ -1,0 +1,1916 @@
+{
+  "schemaVersion": "1.0",
+  "source": "Yefeh Einayim on Shabbat (R. Aryeh Leib Yellin)",
+  "sourcePages": "68b-80a",
+  "extractedDate": "2026-12-22",
+  "extractedBy": "Batch 7 page scans (pages yod-dalet and tet-vav), transcribed for the product owner",
+  "scopeNotes": [
+    "sourceRef.lines is null: the resolver places each dibbur hamatchil (sourceAnchor) on Bavli lines from local William Davidson text.",
+    "Yerushalmi refs are as printed (Vilna/Krotoshin halakha numbers); Guggenheimer numbering may differ (D-004). Rows printed as \"בירושלמי\" with no chapter carry the current chapter of JT Shabbat and are flagged for the halakha.",
+    "Three 68a rows are printed at the top of page yod-dalet, after the Batch 6 list ended; their ids continue the 68a numbering.",
+    "Yalkut Shimoni refs are recorded (targetCategory \"yalkut-shimoni\") but not resolved. Cross-Shas phrase lists (targetCategory \"lexical-list\") are recorded only (D-049). New Tosefta targets are recorded only (D-052).",
+    "Not recorded as rows: pure Rishonim notes (69a \"לא שב מידיעתו\" and \"דידע לה בתחומין אליבא דר\"ע\", 70a \"על חרישה ועל קצירה\" (an unlocated Mekhilta opinion) and \"תוס' ד\"ה ועל כולן\", 71b Penei Moshe on Shevuot, 72a \"למ\"ד אשם ודאי\"), internal cross-references (70b and 73a \"דידע לה בתחומין\", the 68a \"ועמש\"ל\" notes), and 79b \"תוס' ד\"ה הא\" (a gloss on the order of writing).",
+    "Tosafot anchors are in outOfScopeCommentaryAnchors, as for Berakhot."
+  ],
+  "entries": [
+    {
+      "id": "ye-sha-68a-mid-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "68a",
+        "lines": null
+      },
+      "sourceAnchor": "דהתם נמי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Bechukotai, Chapter 12",
+        "work": "Sifra",
+        "section": "Bechukotai, Chapter 12",
+        "lines": null
+      },
+      "rawCitation": "שם. דהתם נמי. בת\"כ בחקתי פי\"ב",
+      "note": "Printed on the 68a tail at the top of page yod-dalet (after the Batch 6 list ended).",
+      "verify": "Sifra node"
+    },
+    {
+      "id": "ye-sha-68a-yt-04",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "68a",
+        "lines": null
+      },
+      "sourceAnchor": "דהתם נמי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Maasrot 1:1",
+        "work": "Jerusalem Talmud Maasrot",
+        "section": "1:1",
+        "lines": null
+      },
+      "rawCitation": "וכ\"ה בירושלמי מעשרות פ\"א",
+      "note": "Printed on the 68a tail at the top of page yod-dalet (after the Batch 6 list ended).",
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-68a-yt-05",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "68a",
+        "lines": null
+      },
+      "sourceAnchor": "בתינוק שנשבה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי רב תני מתני' איזהו כו' שנשבה … דבי ר' תנא אינו יודע עיקר שבת",
+      "note": "Printed on the 68a tail at the top of page yod-dalet (after the Batch 6 list ended)."
+    },
+    {
+      "id": "ye-sha-68a-yt-06",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "68a",
+        "lines": null
+      },
+      "sourceAnchor": "כלל אמרו בפיאה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Peah 1:4",
+        "work": "Jerusalem Talmud Peah",
+        "section": "1:4",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פאה פ\"א ה\"ד משמע פאה לאילן דאורייתא (הגרל\"ב)",
+      "note": "Printed on the 68a tail at the top of page yod-dalet (after the Batch 6 list ended). Its dibbur is on page yod-gimel, which is not among the scans; it ends \"ועמש\"ל תוס' ד\"ה ולבר קפרא\", so it is not the Batch 6 row on ולבר קפרא.",
+      "verify": "dibbur (page yod-gimel)"
+    },
+    {
+      "id": "ye-sha-68b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "68b",
+        "lines": null
+      },
+      "sourceAnchor": "ור' יוחנן ור\"ל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי אמרי' לר' יוחנן דמתני' כדברי ר' שאינו יודע עיקר שבת",
+      "note": null
+    },
+    {
+      "id": "ye-sha-68b-yl-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "68b",
+        "lines": null
+      },
+      "sourceAnchor": "כיצד תינוק שנשבה",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 749",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "749",
+        "lines": null
+      },
+      "rawCitation": "ילקוט שלח תשמ\"ט",
+      "note": null
+    },
+    {
+      "id": "ye-sha-69a-mid-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "lines": null
+      },
+      "sourceAnchor": "הוקשו כולם לע\"ג",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Vayikra Dibbura DeChovah, Chapter 1",
+        "work": "Sifra",
+        "section": "Vayikra Dibbura DeChovah, Chapter 1",
+        "lines": null
+      },
+      "rawCitation": "ספרא ויקרא דבורא דחובה פ\"א",
+      "note": null
+    },
+    {
+      "id": "ye-sha-69a-mid-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "lines": null
+      },
+      "sourceAnchor": "הוקשו כולם לע\"ג",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Bamidbar 112",
+        "work": "Sifrei Bamidbar",
+        "section": "112",
+        "lines": null
+      },
+      "rawCitation": "ספרי שלח קי\"ב",
+      "note": null
+    },
+    {
+      "id": "ye-sha-69a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "lines": null
+      },
+      "sourceAnchor": "ששגג בקרבן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Terumot 6:1",
+        "work": "Jerusalem Talmud Terumot",
+        "section": "6:1",
+        "lines": null
+      },
+      "rawCitation": "בפ' ו' דתרומות ה\"א איתא שגג בחלב והזיד בקרבן",
+      "note": null
+    },
+    {
+      "id": "ye-sha-69a-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "lines": null
+      },
+      "sourceAnchor": "ששגג בקרבן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1",
+        "lines": null
+      },
+      "rawCitation": "וכ\"ה בספ\"א דשבת",
+      "note": null,
+      "verify": "halakha (end of chapter 1)"
+    },
+    {
+      "id": "ye-sha-69a-yt-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "lines": null
+      },
+      "sourceAnchor": "ששגג בקרבן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Terumot 7:1",
+        "work": "Jerusalem Talmud Terumot",
+        "section": "7:1",
+        "lines": null
+      },
+      "rawCitation": "וכמ\"ש בפ\"ז דתרומות ה\"א",
+      "note": null
+    },
+    {
+      "id": "ye-sha-69a-yt-04",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "lines": null
+      },
+      "sourceAnchor": "ששגג בקרבן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Ketubot 3:1",
+        "work": "Jerusalem Talmud Ketubot",
+        "section": "3:1",
+        "lines": null
+      },
+      "rawCitation": "ובכתובות רפ\"ג",
+      "note": null
+    },
+    {
+      "id": "ye-sha-69a-yt-05",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "lines": null
+      },
+      "sourceAnchor": "ששגג בקרבן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bava Kamma 7",
+        "work": "Jerusalem Talmud Bava Kamma",
+        "section": "7",
+        "lines": null
+      },
+      "rawCitation": "ובב\"ק פ\"ז ב' פעמים",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-69a-mid-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "lines": null
+      },
+      "sourceAnchor": "מעם הארץ",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Vayikra Dibbura DeChovah, Chapter 9",
+        "work": "Sifra",
+        "section": "Vayikra Dibbura DeChovah, Chapter 9",
+        "lines": null
+      },
+      "rawCitation": "ת\"כ ויקרא דבורא דחטאת פ\"ט",
+      "note": null
+    },
+    {
+      "id": "ye-sha-69a-mid-04",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "lines": null
+      },
+      "sourceAnchor": "השב מידיעתו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Vayikra Dibbura DeChovah, Chapter 9",
+        "work": "Sifra",
+        "section": "Vayikra Dibbura DeChovah, Chapter 9",
+        "lines": null
+      },
+      "rawCitation": "ת\"כ שם",
+      "note": null
+    },
+    {
+      "id": "ye-sha-69b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69b",
+        "lines": null
+      },
+      "sourceAnchor": "היה מהלך",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"ז ה\"א פלוגת' דרב ושמואל … מונה ששה ועושה שבת",
+      "note": null
+    },
+    {
+      "id": "ye-sha-70a-mid-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "מחלליה מות יומת",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Bachodesh 7",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Bachodesh",
+        "section": "7",
+        "lines": null
+      },
+      "rawCitation": "במכילת' יתרו פ' בחדש פ\"ז דריש מחללי' לרבות הלילה",
+      "note": null
+    },
+    {
+      "id": "ye-sha-70a-mid-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "מחלליה מות יומת",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Shabbata 1",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Shabbata",
+        "section": "1",
+        "lines": null
+      },
+      "rawCitation": "וכן במכילת' תשא פ\"א",
+      "note": null
+    },
+    {
+      "id": "ye-sha-70a-mid-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "מחלליה מות יומת",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Lekach Tov, Exodus 31",
+        "work": "Midrash Lekach Tov, Exodus",
+        "section": "31",
+        "lines": null
+      },
+      "rawCitation": "וכ\"ה במדרש לקח טוב פ' תשא",
+      "note": null,
+      "verify": "chapter"
+    },
+    {
+      "id": "ye-sha-70a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "חילוק מלאכות מנלן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ר' יוסה",
+      "note": null
+    },
+    {
+      "id": "ye-sha-70a-yl-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "חילוק מלאכות מנלן",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 391",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "391",
+        "lines": null
+      },
+      "rawCitation": "ילקוט תשא שצ\"א",
+      "note": null
+    },
+    {
+      "id": "ye-sha-70a-mid-04",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "דברים הדברים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Shabbata 2",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Shabbata",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "במדרש פ' ויקהל פ\"א (מכילת' ויקהל פ\"א)",
+      "note": null
+    },
+    {
+      "id": "ye-sha-70a-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "דברים הדברים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי ע\"ש ר' חנינא דצפורין בשם ר' אבהו ורבנן דקיסרין אמרי",
+      "note": null
+    },
+    {
+      "id": "ye-sha-70a-yt-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "הבערה בכלל היתה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Nazir 6:1",
+        "work": "Jerusalem Talmud Nazir",
+        "section": "6:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי נזיר פ\"ו ה\"ו (הגרל\"ב) וצ\"ל ה\"א",
+      "note": "Printed ה\"ו and corrected in the print to ה\"א."
+    },
+    {
+      "id": "ye-sha-70a-mid-05",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "הבערה בכלל היתה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Shabbata 2",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Shabbata",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "מכילת' ויקהל פ\"א",
+      "note": null
+    },
+    {
+      "id": "ye-sha-70a-mid-06",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "ר' יוסי אומר",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Vayikra Dibbura DeChovah, Chapter 1",
+        "work": "Sifra",
+        "section": "Vayikra Dibbura DeChovah, Chapter 1",
+        "lines": null
+      },
+      "rawCitation": "ת\"כ דבורא דחטאת פ\"א",
+      "note": "Followed by \"ועי' כריתות\".",
+      "verify": "dibbur (printed \"ר' יוסי אומר ועשה\")"
+    },
+    {
+      "id": "ye-sha-70a-yt-04",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70a",
+        "lines": null
+      },
+      "sourceAnchor": "רבי יוסי ברבי חנינא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sanhedrin 7",
+        "work": "Jerusalem Talmud Sanhedrin",
+        "section": "7",
+        "lines": null
+      },
+      "rawCitation": "ריב\"ח. בפ' ד' מיתות ר' יונתן",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-70b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "70b",
+        "lines": null
+      },
+      "sourceAnchor": "העלם זה וזה בידו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי א\"ר המנונא",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-71a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "71a",
+        "lines": null
+      },
+      "sourceAnchor": "אכל שני זיתים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Horayot 3:2",
+        "work": "Jerusalem Talmud Horayot",
+        "section": "3:2",
+        "lines": null
+      },
+      "rawCitation": "ולפמ\"ש בירושלמי הוריות פ\"ג ה\"ב",
+      "note": "Cited inside a discussion of Rashi."
+    },
+    {
+      "id": "ye-sha-71a-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "71a",
+        "lines": null
+      },
+      "sourceAnchor": "קצר וטחן כחצי גרוגרת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי לא נפשטה האבעיא",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-71a-yt-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "71a",
+        "lines": null
+      },
+      "sourceAnchor": "חלוקין לחטאות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי היכי דחלוקין לחטאות לא מצטרפי",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-71b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "71b",
+        "lines": null
+      },
+      "sourceAnchor": "אכל שני זיתי חלב",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי איתא איפכא לר' יוחנן",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-72b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "72b",
+        "lines": null
+      },
+      "sourceAnchor": "זיבח וקיטר וניסך",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sanhedrin 7",
+        "work": "Jerusalem Talmud Sanhedrin",
+        "section": "7",
+        "lines": null
+      },
+      "rawCitation": "עי' פנ\"א בירושלמי (סנהדרין פ\"ז ה\"ט / ה\"י)",
+      "note": "Marked \"עי'\"; cited through the Penei Moshe.",
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-73a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "73a",
+        "lines": null
+      },
+      "sourceAnchor": "אבות מלאכות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shekalim 5:1",
+        "work": "Jerusalem Talmud Shekalim",
+        "section": "5:1",
+        "lines": null
+      },
+      "rawCitation": "שקלים פ\"ה ה\"א",
+      "note": null
+    },
+    {
+      "id": "ye-sha-73b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "73b",
+        "lines": null
+      },
+      "sourceAnchor": "זומר חייב משום נוטע",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sanhedrin 7:5",
+        "work": "Jerusalem Talmud Sanhedrin",
+        "section": "7:5",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ' ד' מיתות ה\"ה ס\"ל לר' זעירא זומר ונוטע א\"ח אלא אחת",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-73b-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "73b",
+        "lines": null
+      },
+      "sourceAnchor": "זומר חייב משום נוטע",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "וכן פי' הק\"ע בשבת פ\"ז ה\"ב",
+      "note": null
+    },
+    {
+      "id": "ye-sha-73b-yt-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "73b",
+        "lines": null
+      },
+      "sourceAnchor": "והנוטע והמבריך",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי חשיב שם עוד והמקרסס והמזרד … חייב משום זורע",
+      "note": null
+    },
+    {
+      "id": "ye-sha-73b-yt-04",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "73b",
+        "lines": null
+      },
+      "sourceAnchor": "החורש והחופר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Kilayim 8:1",
+        "work": "Jerusalem Talmud Kilayim",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי כלאים פ\"ח ה\"א … וחשיב שם עוד והנועץ והמדייר",
+      "note": null
+    },
+    {
+      "id": "ye-sha-74a-lex-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "74a",
+        "lines": null
+      },
+      "sourceAnchor": "מחוורתא כדאביי",
+      "category": "yefeh-einayim",
+      "targetCategory": "lexical-list",
+      "targetRef": {
+        "sefariaRef": "(cross-Shas list)",
+        "work": "(list)",
+        "section": "?",
+        "lines": null
+      },
+      "rawCitation": "זבחים נ\"ה בכורות י\"ט",
+      "note": "Phrase occurrences (D-049)."
+    },
+    {
+      "id": "ye-sha-74a-lex-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "74a",
+        "lines": null
+      },
+      "sourceAnchor": "שפיר אמר נחמני",
+      "category": "yefeh-einayim",
+      "targetCategory": "lexical-list",
+      "targetRef": {
+        "sefariaRef": "(cross-Shas list)",
+        "work": "(list)",
+        "section": "?",
+        "lines": null
+      },
+      "rawCitation": "מעילה כ'",
+      "note": "Phrase occurrence (D-049)."
+    },
+    {
+      "id": "ye-sha-74a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "74a",
+        "lines": null
+      },
+      "sourceAnchor": "היו לפניו שני מיני אוכלין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי מחלוקת חזקי' ור\"י דחזקי' אמר חייב ור' יוחנן אמר פטור",
+      "note": null
+    },
+    {
+      "id": "ye-sha-74a-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "74a",
+        "lines": null
+      },
+      "sourceAnchor": "הבורר תורמוסים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ר' אימי הו\"ל אורחין אפיק קומייהון תורמסין ופסילין",
+      "note": null
+    },
+    {
+      "id": "ye-sha-74b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "74b",
+        "lines": null
+      },
+      "sourceAnchor": "התולש את הכנף",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי מקשה מדר\"ל דגבי קדשים אמר תולש לאו היינו גוזז",
+      "note": "The candidate list read \"הכרוב\"; the scan prints \"הכנף\"."
+    },
+    {
+      "id": "ye-sha-74b-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "74b",
+        "lines": null
+      },
+      "sourceAnchor": "קוטם חייב משום מחתך",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי קוטם משום מכה בפטיש",
+      "note": null
+    },
+    {
+      "id": "ye-sha-74b-yt-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "74b",
+        "lines": null
+      },
+      "sourceAnchor": "שכן קושרין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי מקשה ולא לשעה היתה א\"ר יוסה … ור' פינחס משני שכן תופרי יריעות",
+      "note": null
+    },
+    {
+      "id": "ye-sha-75a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "75a",
+        "lines": null
+      },
+      "sourceAnchor": "המותח חוט של תפירה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Kilayim 9:6",
+        "work": "Jerusalem Talmud Kilayim",
+        "section": "9:6",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי כלאים פ\"ט ה\"ו",
+      "note": null
+    },
+    {
+      "id": "ye-sha-75a-mid-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "75a",
+        "lines": null
+      },
+      "sourceAnchor": "לא תלמד",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Devarim 170",
+        "work": "Sifrei Devarim",
+        "section": "170",
+        "lines": null
+      },
+      "rawCitation": "ספרי שופטים",
+      "note": null,
+      "verify": "siman"
+    },
+    {
+      "id": "ye-sha-75a-yl-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "75a",
+        "lines": null
+      },
+      "sourceAnchor": "אמר ר' שמעון בן פזי",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 169",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "169",
+        "lines": null
+      },
+      "rawCitation": "ילקוט ישעי' קס\"ט",
+      "note": null,
+      "verify": "siman"
+    },
+    {
+      "id": "ye-sha-75a-yl-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "75a",
+        "lines": null
+      },
+      "sourceAnchor": "מנין שמצוה על האדם",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 824",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "824",
+        "lines": null
+      },
+      "rawCitation": "ילקוט ואתחנן תתכ\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-sha-75b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "75b",
+        "lines": null
+      },
+      "sourceAnchor": "ועייל שירטוט",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי מוכח דמעבדו היינו משרטט … שהיו משרטטין בעורות",
+      "note": null
+    },
+    {
+      "id": "ye-sha-75b-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "75b",
+        "lines": null
+      },
+      "sourceAnchor": "הצר צורה בכלי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי הגודל כלי נורי … בירושלמי משום בונה",
+      "note": null
+    },
+    {
+      "id": "ye-sha-75b-yt-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "75b",
+        "lines": null
+      },
+      "sourceAnchor": "רבי יהודה מוסיף",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 11:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "11:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פי\"א סוף ה\"א קאמר דלר' יהודה הו\"ל ארבעים",
+      "note": null
+    },
+    {
+      "id": "ye-sha-75b-yt-04",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "75b",
+        "lines": null
+      },
+      "sourceAnchor": "רבי יהודה מוסיף",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 12:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "12:1",
+        "lines": null
+      },
+      "rawCitation": "ובירושלמי פי\"ב ה\"א",
+      "note": null
+    },
+    {
+      "id": "ye-sha-75b-yt-05",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "75b",
+        "lines": null
+      },
+      "sourceAnchor": "רבי יהודה מוסיף",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Pesachim 6:1",
+        "work": "Jerusalem Talmud Pesachim",
+        "section": "6:1",
+        "lines": null
+      },
+      "rawCitation": "וה\"ג פסחים פ\"ו מוכח דרק ר' יהודה מחייב בשובט",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-75b-yt-06",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "75b",
+        "lines": null
+      },
+      "sourceAnchor": "לאפוקי מאי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "lines": null
+      },
+      "rawCitation": "עי' ירושלמי (הגרל\"ב) דשם איתא רב הונא בשם ר\"א לע\"ז אתאמרת ר' יוחנן אמר לאסורי הנאה",
+      "note": null
+    },
+    {
+      "id": "ye-sha-76a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "76a",
+        "lines": null
+      },
+      "sourceAnchor": "נתחייב זה במחשבה של זה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 10:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "10:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"י מוקי פלוגת' דר\"ש בן אלעזר ורבנן בסתם",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-76b-lex-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "76b",
+        "lines": null
+      },
+      "sourceAnchor": "הא בעתיקי",
+      "category": "yefeh-einayim",
+      "targetCategory": "lexical-list",
+      "targetRef": {
+        "sefariaRef": "(cross-Shas list)",
+        "work": "(list)",
+        "section": "?",
+        "lines": null
+      },
+      "rawCitation": "לעיל מ\"ח. לק' קל\"ד מ\"ק ז. ב\"מ ס'",
+      "note": "Phrase occurrences (D-049)."
+    },
+    {
+      "id": "ye-sha-76b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "76b",
+        "lines": null
+      },
+      "sourceAnchor": "מפני שנראים כזבובים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי אבל שחורות לא פורשות הן",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-76b-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "76b",
+        "lines": null
+      },
+      "sourceAnchor": "המוציא יין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shekalim 3:2",
+        "work": "Jerusalem Talmud Shekalim",
+        "section": "3:2",
+        "lines": null
+      },
+      "rawCitation": "שקלים פ\"ג ה\"ב (הגרל\"ב) ועוד בכמה דוכתי ובכולהו מפרש שם שיעור הכוס",
+      "note": null
+    },
+    {
+      "id": "ye-sha-76b-yt-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "76b",
+        "lines": null
+      },
+      "sourceAnchor": "רובע רביעית",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי שם ד' כוסות שאמרו צריך שיהא בהן כדי רביעית",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77a",
+        "lines": null
+      },
+      "sourceAnchor": "יבש בכזית",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי רבנן דקסרין ר' יוסי בר' בון בשם ר' יוחנן אתי' דר' נתן כר\"ש",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77a-tos-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77a",
+        "lines": null
+      },
+      "sourceAnchor": "דתניא רבי יהודה אומר",
+      "category": "yefeh-einayim",
+      "targetCategory": "tosefta",
+      "targetRef": {
+        "sefariaRef": "Tosefta Eduyot 2",
+        "work": "Tosefta Eduyot",
+        "section": "2",
+        "lines": null
+      },
+      "rawCitation": "דתניא רי\"א. תוספת' עדיות פ\"ב",
+      "note": "Printed \"רי\"א\" (רבי יהודה אומר)."
+    },
+    {
+      "id": "ye-sha-77a-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77a",
+        "lines": null
+      },
+      "sourceAnchor": "הואיל ויכול לקרוש",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shekalim 3:2",
+        "work": "Jerusalem Talmud Shekalim",
+        "section": "3:2",
+        "lines": null
+      },
+      "rawCitation": "שקלים פ\"ג ה\"ב",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "בחלב של בהמה כדי גמיאה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי בחלב בהמה טמאה כדי לכחול עין אחת",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "דבש כדי ליתן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "עי' ירושלמי (הגרל\"ב) ה\"א … ברם בהן דידן כדי לבשל ביצה קלה",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-yt-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מה שברא הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 9:2",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "9:2",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי ברכות פ\"ט ה\"ב באיזה שנוים",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-mid-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מה שברא הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 10",
+        "work": "Bereshit Rabbah",
+        "section": "10",
+        "lines": null
+      },
+      "rawCitation": "ב\"ר פ\"י",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-mid-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מה שברא הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 22",
+        "work": "Vayikra Rabbah",
+        "section": "22",
+        "lines": null
+      },
+      "rawCitation": "ויקרא פכ\"ב",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-mid-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מה שברא הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Kohelet Rabbah 5",
+        "work": "Kohelet Rabbah",
+        "section": "5",
+        "lines": null
+      },
+      "rawCitation": "קה\"ר פ\"ה",
+      "note": null,
+      "verify": "chapter (print unclear, ה or ט)"
+    },
+    {
+      "id": "ye-sha-77b-mid-04",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מה שברא הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 10",
+        "work": "Shemot Rabbah",
+        "section": "10",
+        "lines": null
+      },
+      "rawCitation": "שמ\"ר פ\"י ע\"ש ר' אחא בר' חנינא",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-mid-05",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מה שברא הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 18",
+        "work": "Bamidbar Rabbah",
+        "section": "18",
+        "lines": null
+      },
+      "rawCitation": "במד\"ר פי\"ח",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-mid-06",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מה שברא הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Chukat 1",
+        "work": "Midrash Tanchuma",
+        "section": "Chukat 1",
+        "lines": null
+      },
+      "rawCitation": "תנחומא ריש חקת",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-mid-07",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מה שברא הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 18",
+        "work": "Midrash Tehillim",
+        "section": "18",
+        "lines": null
+      },
+      "rawCitation": "שוח\"ט סי' י\"ח",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-mid-08",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מה שברא הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Pirkei DeRabbi Eliezer 49",
+        "work": "Pirkei DeRabbi Eliezer",
+        "section": "49",
+        "lines": null
+      },
+      "rawCitation": "פדר\"א פמ\"ט",
+      "note": null,
+      "verify": "chapter"
+    },
+    {
+      "id": "ye-sha-77b-yl-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "כל מה שברא הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Torah 25",
+        "work": "Yalkut Shimoni on Torah",
+        "section": "25",
+        "lines": null
+      },
+      "rawCitation": "ילקוט בראשית כ\"ה וריש חקת",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-yl-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "חמשה אימות הן",
+      "category": "yefeh-einayim",
+      "targetCategory": "yalkut-shimoni",
+      "targetRef": {
+        "sefariaRef": "Yalkut Shimoni on Nach 544",
+        "work": "Yalkut Shimoni on Nach",
+        "section": "544",
+        "lines": null
+      },
+      "rawCitation": "ילקוט עמוס תקמ\"ד",
+      "note": null
+    },
+    {
+      "id": "ye-sha-77b-yt-04",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "77b",
+        "lines": null
+      },
+      "sourceAnchor": "אבר קטן של קטן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי בלי פלוגתא",
+      "note": null
+    },
+    {
+      "id": "ye-sha-78a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "78a",
+        "lines": null
+      },
+      "sourceAnchor": "מים כדי לשוף",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "עי' ירושלמי (הגרל\"ב) ה\"א … באילן מיא דטלא ברם באילן דידן כדי להדיח פני מדוכה",
+      "note": null
+    },
+    {
+      "id": "ye-sha-78a-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "78a",
+        "lines": null
+      },
+      "sourceAnchor": "דם כדי לכחול",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי דם עטלף",
+      "note": null
+    },
+    {
+      "id": "ye-sha-78a-yt-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "78a",
+        "lines": null
+      },
+      "sourceAnchor": "בד\"א במוציא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי משמע דלא פליגי ר\"ש ורבנן דבמצניע חייב בכ\"ש",
+      "note": null
+    },
+    {
+      "id": "ye-sha-78a-yt-04",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "78a",
+        "lines": null
+      },
+      "sourceAnchor": "חבל כדי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי מחלק בין רך לקשה (הגרל\"ב) ובקשה כדי לבשל ביצה קלה",
+      "note": null
+    },
+    {
+      "id": "ye-sha-78a-yt-05",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "78a",
+        "lines": null
+      },
+      "sourceAnchor": "גמי כדי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי מחלק בין פנימי לחיצון",
+      "note": null
+    },
+    {
+      "id": "ye-sha-78a-yt-06",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "78a",
+        "lines": null
+      },
+      "sourceAnchor": "כדי ליטול",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי ולבד שהוא יודע לנעול",
+      "note": null
+    },
+    {
+      "id": "ye-sha-78b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "78b",
+        "lines": null
+      },
+      "sourceAnchor": "הוצין כדי לעשות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי מחלק בין רך לקשה … כדלעיל ע\"א גבי חבל",
+      "note": null
+    },
+    {
+      "id": "ye-sha-78b-lex-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "78b",
+        "lines": null
+      },
+      "sourceAnchor": "חד שיעורא הוא",
+      "category": "yefeh-einayim",
+      "targetCategory": "lexical-list",
+      "targetRef": {
+        "sefariaRef": "(cross-Shas list)",
+        "work": "(list)",
+        "section": "?",
+        "lines": null
+      },
+      "rawCitation": "לעיל ע\"ו פסחים נ\"ג … סוטה ד' תענית י' חגיגה י\"ב כתובות ס' ב\"ב ק' נדה י\"ד",
+      "note": "Phrase occurrences (D-049)."
+    },
+    {
+      "id": "ye-sha-78b-yt-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "78b",
+        "lines": null
+      },
+      "sourceAnchor": "קשר מוכסין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי בדברי ר' יהודה גופה מבואר שהוא ראוי להראותו למוכס אחר",
+      "note": null
+    },
+    {
+      "id": "ye-sha-78b-yt-03",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "78b",
+        "lines": null
+      },
+      "sourceAnchor": "המוציא שטר חוב",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:2",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי בדברי ר' יהודה עצמו שצריך להראותו לבע\"ח אחר",
+      "note": null
+    },
+    {
+      "id": "ye-sha-79a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "79a",
+        "lines": null
+      },
+      "sourceAnchor": "עור",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:3",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:3",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי מחלק בין רך לקשה (הגרל\"ב) דבקשה שיעורו …",
+      "note": null,
+      "verify": "dibbur (printed \"המוציא עור בכמה\") and halakha"
+    },
+    {
+      "id": "ye-sha-79a-mid-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "79a",
+        "lines": null
+      },
+      "sourceAnchor": "מצה וחיפה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Shemini, Chapter 6",
+        "work": "Sifra",
+        "section": "Shemini, Chapter 6",
+        "lines": null
+      },
+      "rawCitation": "עת\"כ שמיני פ\"ו",
+      "note": null,
+      "verify": "Sifra node"
+    },
+    {
+      "id": "ye-sha-79a-mid-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "79a",
+        "lines": null
+      },
+      "sourceAnchor": "מצה וחיפה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Tazria, Chapter 3",
+        "work": "Sifra",
+        "section": "Tazria, Chapter 3",
+        "lines": null
+      },
+      "rawCitation": "ותזריע פ\"ג",
+      "note": null,
+      "verify": "Sifra node"
+    },
+    {
+      "id": "ye-sha-79a-bv-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "79a",
+        "lines": null
+      },
+      "sourceAnchor": "אמר אביי רבעא דרבעא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Bava Metzia 105b",
+        "work": "Bava Metzia",
+        "section": "105b",
+        "lines": null
+      },
+      "rawCitation": "ב\"מ ק\"ה",
+      "note": null,
+      "verify": "amud"
+    },
+    {
+      "id": "ye-sha-79b-lex-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "79b",
+        "lines": null
+      },
+      "sourceAnchor": "הלכה למשה מסיני",
+      "category": "yefeh-einayim",
+      "targetCategory": "lexical-list",
+      "targetRef": {
+        "sefariaRef": "(cross-Shas list)",
+        "work": "(list)",
+        "section": "?",
+        "lines": null
+      },
+      "rawCitation": "לעיל כ\"ח לקמן ק\"ח סוכה ד' … ירושלמי פאה פ\"א ה\"ב ידים פ\"ג",
+      "note": "Phrase occurrences (D-049)."
+    },
+    {
+      "id": "ye-sha-79b-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "79b",
+        "lines": null
+      },
+      "sourceAnchor": "דוכסוסטוס במקום שער",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Megillah 1:9",
+        "work": "Jerusalem Talmud Megillah",
+        "section": "1:9",
+        "lines": null
+      },
+      "rawCitation": "ירושלמי מגילה פ\"א ה\"ט",
+      "note": null
+    },
+    {
+      "id": "ye-sha-79b-mid-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "79b",
+        "lines": null
+      },
+      "sourceAnchor": "דוכסוסטוס במקום שער",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Tractate Soferim 1",
+        "work": "Tractate Soferim",
+        "section": "1",
+        "lines": null
+      },
+      "rawCitation": "סופרים פ\"א ה\"ד",
+      "note": null,
+      "verify": "halakha"
+    },
+    {
+      "id": "ye-sha-79b-mid-02",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "79b",
+        "lines": null
+      },
+      "sourceAnchor": "תפילין שבלו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Tractate Soferim ?",
+        "work": "Tractate Soferim",
+        "section": "?",
+        "lines": null
+      },
+      "rawCitation": "סופרים הל' י\"ד (נ\"ל פי\"ד ה\"ך)",
+      "note": null,
+      "verify": "chapter / halakha"
+    },
+    {
+      "id": "ye-sha-80a-yt-01",
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "80a",
+        "lines": null
+      },
+      "sourceAnchor": "נעשה כמי שקלטה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:1",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:1",
+        "lines": null
+      },
+      "rawCitation": "בירושלמי פ\"א ה\"א משמע דוקא נשרפה ממש פטור",
+      "note": null
+    }
+  ],
+  "outOfScopeCommentaryAnchors": [
+    {
+      "bavliSection": "68b",
+      "sourceAnchor": "תוס' ד\"ה ליתני (בירושלמי)",
+      "linkedTargets": [
+        "Jerusalem Talmud Shabbat 7:1"
+      ],
+      "rawCitation": "ירושלמי",
+      "id": "ye-sha-68b-comm-01"
+    },
+    {
+      "bavliSection": "74b",
+      "sourceAnchor": "תוס' ד\"ה חביתא (מחייב משום בונה)",
+      "linkedTargets": [
+        "Jerusalem Talmud Shabbat 7:2"
+      ],
+      "rawCitation": "וכ\"מ מירושלמי מאן דעבד קופין",
+      "id": "ye-sha-74b-comm-02"
+    },
+    {
+      "bavliSection": "75a",
+      "sourceAnchor": "תוס' ד\"ה הצד (בירושלמי)",
+      "linkedTargets": [
+        "Jerusalem Talmud Shabbat 7:2"
+      ],
+      "rawCitation": "בירושלמי … אית תני חייב שתים ואית תני א\"ח אלא א'",
+      "id": "ye-sha-75a-comm-03"
+    },
+    {
+      "bavliSection": "75b",
+      "sourceAnchor": "תוס' ד\"ה השף (וכ\"מ בירושלמי)",
+      "linkedTargets": [
+        "Jerusalem Talmud Shabbat 7:2"
+      ],
+      "rawCitation": "ה\"ב זעירא בר חיננא שהיו שפין את העור",
+      "id": "ye-sha-75b-comm-04"
+    },
+    {
+      "bavliSection": "79b",
+      "sourceAnchor": "תוס' ד\"ה תפלין (במס' סופרים)",
+      "linkedTargets": [
+        "Tractate Soferim 1",
+        "Jerusalem Talmud Megillah 1:9"
+      ],
+      "rawCitation": "סופרים פ\"א ה\"ה; בירושלמי פ\"ק דמגילה ה\"ט",
+      "id": "ye-sha-79b-comm-05"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-// Batch 1b / 2 / 3 / 4 / 5 / 6 fetch for Yefeh Einayim on Shabbat (D-048 – D-058). Run once from a machine that can reach Sefaria; the build
+// Batch 1b / 2 / 3 / 4 / 5 / 6 fetch for Yefeh Einayim on Shabbat (D-048 – D-061). Run once from a machine that can reach Sefaria; the build
 // never reads what this writes except the two raw/mh-cache/ files noted below, so re-running it changes no output.
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only bavli|targets|snippets]
@@ -161,6 +161,28 @@ const MIDRASH_SECTIONS_BATCH6 = [
   'Midrash Tanchuma, Pekudei', // 67b כל השוכח עיקר שבת
   'Sifra, Metzora Parashat Zavim, Chapter 7', // 59a יכול כפה סאה (Lev. 15:6; printed פרש' זבים פ"ז, D-059)
 ];
+/** Batch 7 (68b–80a, D-061). */
+const YERUSHALMI_CHAPTERS_BATCH7 = [
+  'Sanhedrin 7', // 70a ריב"ח, 72b זיבח וקיטר וניסך (ד' מיתות)
+  'Horayot 3', // 71a אכל שני זיתים, 71b אכל שני זיתי חלב (פ"ג ה"ב)
+  'Terumot 7', // 69a ששגג בקרבן (פ"ז ה"א)
+  'Ketubot 3', // 69a ששגג בקרבן (רפ"ג)
+];
+const OTHER_BAVLI_BATCH7 = ['Bava Metzia 105b']; // 79a אמר אביי רבעא דרבעא (ב"מ ק"ה)
+/** The 59a re-check found Zavim Chapter 7 is on the niddah; the zav (Lev. 15:6) passage is earlier. */
+const MIDRASH_SECTIONS_BATCH7 = [
+  'Sifra, Bechukotai, Chapter 12', // 68a דהתם נמי (בת"כ בחקתי פי"ב)
+  'Sifra, Vayikra Dibbura DeChovah, Chapter 1', // 69a הוקשו כולם לע"ג, 70a ר' יוסי אומר (פ"א)
+  'Mekhilta DeRabbi Yishmael, Tractate Bachodesh 7', // 70a מחלליה (יתרו פ' בחדש פ"ז)
+  'Mekhilta DeRabbi Yishmael, Tractate Shabbata 1', // 70a מחלליה (תשא פ"א)
+  'Midrash Lekach Tov, Exodus 31', // 70a מחלליה (לקח טוב פ' תשא)
+  'Sifrei Devarim 170', // 75a לא תלמד (ספרי שופטים)
+  'Tractate Soferim 1', // 79b דוכסוסטוס במקום שער (סופרים פ"א ה"ד)
+  'Sifra, Metzora Parashat Zavim, Section 1',
+  'Sifra, Metzora Parashat Zavim, Chapter 1',
+  'Sifra, Metzora Parashat Zavim, Chapter 2',
+  'Sifra, Metzora Parashat Zavim, Chapter 3',
+];
 /** Other Bavli amudim cited by held-back rows. */
 const OTHER_BAVLI = ['Eruvin 67b', 'Eruvin 100a', // Eruvin 108b dropped: it does not exist (recorded only, D-049)
    'Gittin 53b', 'Chullin 30b', 'Pesachim 64a', 'Ketubot 72a', 'Ketubot 72b', 'Zevachim 15a', 'Nedarim 7a'];
@@ -260,7 +282,7 @@ export function shabbatYeJobs(): Job[] {
     jobs.push(...davidson('bavli', `Shabbat ${amud}`, join(OUT, 'shabbat', 'bavli', amud)));
   }
 
-  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6]) {
+  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6, ...YERUSHALMI_CHAPTERS_BATCH7]) {
     const ref = `Jerusalem Talmud ${ch}`;
     jobs.push({
       group: 'targets',
@@ -270,8 +292,8 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) ? null : 'no Guggenheimer Hebrew in response'),
     });
   }
-  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6]) {
+  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,

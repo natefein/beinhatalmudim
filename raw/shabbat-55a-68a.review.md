@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 55a–68a — review (Batch 6)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 124 seed rows = 7 behind the 7 net-new parallels + 33 behind the 27 corroborations + 44 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-55a-68a.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 124 seed rows = 8 behind the 8 net-new parallels + 33 behind the 27 corroborations + 43 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-55a-68a.approved.json`).
 
 Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (7) — provenance `yefeh-einayim`
+## Net-new parallels (8) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -15,6 +15,7 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 64b:16 | Jerusalem Talmud Eruvin 8:9:4 | כ"מ שאסרו | Bavli 64b:16 "כל מקום שאסרו חכמים מפני מראית העין — אפילו בחדרי חדרים אסור" (Rav) = JT Eruvin 8:9:4 "דרב אמר. כל שאסור משום מראית העין אפילו בחדרי חדרים אסור". |
 | Shabbat 64a:3-5 | Sifrei Bamidbar 157:8 | ת"ר שק אין לי | Sifrei Bamidbar 157:8: "או עור או שק, אין לי אלא שק. מנין לעשות כל מעשה עזים כשק? אמרת ק"ו: ומה המת חמור … שרץ הקל" = Bavli 64a:3-5 ("שק — אין לי אלא שק … הרי הוא אומר במת … טימא בשרץ, וטימא במת"). |
 | Shabbat 65b:4 | Sifra, Shemini, Section 9:3 | ושנינו בת"כ | Sifra, Shemini, Section 9:3: "אי מה מעין מטהר בזוחלין אף מקוה מטהר בזוחלין… תלמוד לומר אך מעין – המעין מטהר בזוחלין והמקוה באשבורן" = Bavli 65b:4 (Shmuel: "אין המים מטהרין בזוחלין אלא פרת ביומי תשרי"). |
+| Shabbat 59a:3 | Sifra, Metzora Parashat Zavim, Chapter 2:5 | יכול כפה סאה | Sifra, Metzora Parashat Zavim, Chapter 2:5: "ת"ל וכל הכלי ריבה. יכול אפילו כפה סאה וישב עליו, תרקב וישב עליה? ת"ל אשר ישב עליו – המיוחד לישיבה, לא שאומר לו עמוד ונעשה מלאכתנו" = Bavli 59a:3. Yefeh Einayim prints ת"כ פרש' זבים פרק ז' (first misread as שמיני, D-059); the zav passage on Lev. 15:6 is Sefaria's Parashat Zavim, Chapter 2:5. |
 
 ## Corroborations (27) — `alsoAttestedBy: yefeh-einayim` on both directions
 
@@ -46,9 +47,9 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 67a:17 | `p-shabbat-67a.17--tosefta-shabbat-lieberman-7.20` | בפרק אמוראי | Tosefta Shabbat (Lieberman) 7:20, the end of the Tosefta's "Amorite" chapters: "עמד עצם בגרונו נותן על ראשו מאותו המין" (Bavli 67a:17 "בפרק אמוראי"). |
 | Shabbat 67b:6 | `p-shabbat-67b.6--tosefta-shabbat-lieberman-7.6` | אשתה ואותיר | Tosefta Shabbat (Lieberman) 7:6: "האומר יתיר ונותר, הרי זה מדרכי האמורי" (Bavli 67b:6 "אשתה ואותיר"). |
 | Shabbat 68a:3 | `p-shabbat-68a.2--jerusalem-talmud-shabbat-7.1.2` | אמר ר' יוסי בר אבין | JT 7:1:2: "מהו גדול. אמר רבי יוסה בירבי בון. שהוא גדול מכלל שביעית … תני בר קפרא. כלל גדול אמרו במעשרות" (Bavli 68a:3-5). |
-| Shabbat 68a:5 | `p-shabbat-68a.5--sifra-kedoshim-chapter-1-7` | כל שהוא אוכל ונשמר | Sifra, Kedoshim, Chapter 1:7: "מה קציר מיוחד שהוא אוכל ונשמר וגידולו מן הארץ ולקיטתו כאחד ומכניסו לקיום" = the rule of פאה quoted at Bavli 68a:5. Yefeh Einayim prints ספרי קדושים פ"ד; the quoted rule is Sifra, Kedoshim, Chapter 1:7 (Batch 6b fetch). |
+| Shabbat 68a:5 | `p-shabbat-68a.5--sifra-kedoshim-chapter-1-7` | כל שהוא אוכל ונשמר | Sifra, Kedoshim, Chapter 1:7: "מה קציר מיוחד שהוא אוכל ונשמר וגידולו מן הארץ ולקיטתו כאחד ומכניסו לקיום" = the rule of פאה quoted at Bavli 68a:5. The Batch 6 candidate list read ספרי קדושים פ"ד; the page yod-dalet scan prints "שם. בת"כ. קדושים פ"א", which is Sifra, Kedoshim, Chapter 1:7 (corrected in D-061). |
 
-## Needs verification (44)
+## Needs verification (43)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -73,7 +74,6 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | ye-sha-56b-yt-01 | 56b | ירד גבריאל | Jerusalem Talmud Avodah Zarah 5:3 | JT Avodah Zarah 5 (local since Batch 6b) has no Gabriel passage (Sefaria links 56b:14 to JT Avodah Zarah 1:2:8). |
 | ye-sha-58a-yt-02 | 58a | ה"מ בתינוק | Jerusalem Talmud Shabbat 6:1 | JT Shabbat 6:1 (local) has no "בתינוק" passage; the anchor is not found on Sefaria 58a. |
 | ye-sha-58a-yt-03 | 58a | כל שהוא אריג | Jerusalem Talmud Shabbat 6:1 | JT Shabbat 6:1 (local) has no "לה לילך" / אריג passage; the anchor is not found on Sefaria 58a. |
-| ye-sha-59a-mid-01 | 59a | יכול כפה סאה | Sifra, Shemini, Chapter 7 | Sifra, Shemini, Chapter 7 (local since Batch 6b) lacks "כפה סאה". The verse (Lev. 15:6) and the printed "פרש וזיס" point to Sifra, Metzora Parashat Zavim, Chapter 7, added to the fetch for the next batch. |
 | ye-sha-60a-yt-01 | 60a | בסולם אחר שליבותיו | Jerusalem Talmud Eruvin 6:3 | JT Eruvin 6 (local) has no "סולם … שליבותיו" passage. R. Nechemiah's "בסולם אחר שליביו" is JT Shabbat 6:3:3, which Sefaria links to 59b:19; the printed עירובין is not followed. |
 | ye-sha-60b-yt-01 | 60b | חמש בזה | Jerusalem Talmud Sanhedrin 1:8 | JT Sanhedrin 1 (local since Batch 6b) has no halakha 1:8 in Sefaria/Guggenheimer and no nails / משמרות passage. |
 | ye-sha-60b-bv-01 | 60b | מסתברא טעמי' דר"א בר"ש | Yevamot 117a | Yevamot 117a (local) has no passage on R. Elazar b. R. Shimon or nails. |
@@ -128,12 +128,16 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 
 ## Batch 6b
 
-The 20-request fetch (the 19 Batch 6b titles and Bereshit Rabbah 30) landed with 0 errors. Of the 21 rows waiting on it: 2 new parallels (Sifrei Bamidbar 157:8 on 64a:3-5; Sifra, Shemini, Section 9:3 on 65b:4) and 19 still held with reasons above. The 68a "אוכל ונשמר" row is now credited through the existing 68a:5 → Sifra, Kedoshim, Chapter 1:7 link (printed פ"ד). `Sifra, Metzora Parashat Zavim, Chapter 7` is added to the fetch script for the 59a row.
+The 20-request fetch (the 19 Batch 6b titles and Bereshit Rabbah 30) landed with 0 errors. Of the 21 rows waiting on it: 2 new parallels (Sifrei Bamidbar 157:8 on 64a:3-5; Sifra, Shemini, Section 9:3 on 65b:4) and 19 still held with reasons above. The 68a "אוכל ונשמר" row is now credited through the existing 68a:5 → Sifra, Kedoshim, Chapter 1:7 link (the page yod-dalet scan prints "בת"כ. קדושים פ"א"; the Batch 6 list's פ"ד was corrected in D-061). `Sifra, Metzora Parashat Zavim, Chapter 7` is added to the fetch script for the 59a row.
+
+## D-061 re-check (Batch 7)
+
+Chapter 7 of Parashat Zavim turned out to be on the niddah (Lev. 15:24). After the Batch 7 fetch of Section 1 and Chapters 1-3, the 59a row "יכול כפה סאה" is promoted: Bavli 59a:3 = Sifra, Metzora Parashat Zavim, Chapter 2:5 ("יכול אפילו כפה סאה וישב עליו, תרקב וישב עליה? … המיוחד לישיבה, לא שאומר לו עמוד ונעשה מלאכתנו"). The 68a corroboration note now follows the page yod-dalet scan ("בת"כ. קדושים פ"א").
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 44 = unreadable 6 + source/edition/chapter mismatch 35 + likely slip / re-check 3. Recorded only (non-error): 40.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 43 = unreadable 6 + source/edition/chapter mismatch 35 + likely slip / re-check 2. Recorded only (non-error): 40.
 
 - Unreadable / corrupted print (6): `ye-sha-55a-mid-09`, `ye-sha-55b-mid-05`, `ye-sha-62b-mid-04`, `ye-sha-63a-mid-01`, `ye-sha-64a-mid-03`, `ye-sha-68a-yt-03`
 - Source / edition / chapter mismatch (35): `ye-sha-55a-mid-01`, `ye-sha-55a-mid-05`, `ye-sha-55a-mid-06`, `ye-sha-55a-mid-07`, `ye-sha-55a-mid-08`, `ye-sha-55a-yt-01`, `ye-sha-55a-mid-10`, `ye-sha-55b-mid-01`, `ye-sha-55b-mid-02`, `ye-sha-55b-mid-03`, `ye-sha-55b-mid-04`, `ye-sha-55b-yt-01`, `ye-sha-56a-yt-01`, `ye-sha-56b-mid-02`, `ye-sha-56b-mid-03`, `ye-sha-56b-yt-01`, `ye-sha-58a-yt-02`, `ye-sha-58a-yt-03`, `ye-sha-60b-yt-01`, `ye-sha-60b-bv-01`, `ye-sha-60b-mid-01`, `ye-sha-62a-yt-01`, `ye-sha-62b-mid-01`, `ye-sha-62b-yt-01`, `ye-sha-62b-mid-03`, `ye-sha-62b-mid-05`, `ye-sha-63a-bv-01`, `ye-sha-63b-mid-01`, `ye-sha-64a-yt-01`, `ye-sha-64a-yt-02`, `ye-sha-64b-yt-01`, `ye-sha-65a-yt-04`, `ye-sha-66a-yt-01`, `ye-sha-67b-yt-01`, `ye-sha-67b-mid-01`
-- Likely slip / re-check (3): `ye-sha-56b-mid-01`, `ye-sha-59a-mid-01`, `ye-sha-60a-yt-01`
+- Likely slip / re-check (2): `ye-sha-56b-mid-01`, `ye-sha-60a-yt-01`
