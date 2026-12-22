@@ -1243,3 +1243,27 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `npm run audit:quality`: 0 structural, symmetry, collision, category-overlap and hygiene issues.
   - **357/357** pass; typecheck and build are clean.
 - **Reason:** It extends Shabbat coverage to 98b at the same verification standard, and records the product owner's print checks in the seed so every held row and fetch title follows the print.
+
+#### D-064: Yefeh Einayim on Shabbat — Batch 8b (resolution pass)
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-063.
+- **Decision:**
+  - **Result.** Against the Batch 8 fetch, verified against local text only (`raw/shabbat-80b-98b.review.md`, "Batch 8b"): **16 net-new** parallels (from 17 rows) and **5 corroborations**; Batch 8 now totals **58 net-new + 33 corroborations**, **50 held**, **62 recorded only**.
+    - Net-new: Mekhilta Bachodesh 3:19 (86a:4), 1:10 (86b:5) and 9:9 (88b:6); Shemot Rabbah 46:3 (87a:2); Avot DeRabbi Natan 2:3 (87a:2–4, two rows folded); Sifrei Bamidbar 103:1 and Tanchuma Tzav 13:1 (87a:4); Tanchuma Ki Tisa 30:2 (87a:5); Seder Olam Rabbah 5:1 (87b:1, "כאשר צוך — במרה"); Sifrei Devarim 356:12 (88a:7); Tanchuma Bamidbar 7:1 (89a:7); JT Shabbat 9:7:5 (90b:1); Avot DeRabbi Natan 4:3 (95a:1); JT Sanhedrin 5:1:9 (96b:15); Sifrei Bamidbar 113:1 (96b:19); Bamidbar Rabbah 6:4 (98b:1).
+    - Corroborations: 80b:5 → Sifrei Bamidbar 145:1 (fixes the unreadable "ספרי פנחס" siman); 83b:7 → JT 9:2:2; 87b:6 → Sifra, Mekhilta DeMiluim II 1; 90a:1 → JT 9:5:2; 95a:4 → JT Shevi'it 10:3:8. The 90a:1 credit also reaches 89b:1–9 → JT 9:5:2, because the two entries share one reverse on the Yerushalmi side and the build symmetrizes credits across it (D-041).
+  - **D-050 credits re-checked (D-062).** Confirmed against local text: 86a:4 → Sifra Zavim 6:5; 89b:5 → JT Sanhedrin 11:5:2; 90b:1 → JT Shabbat 9:7:1; 91b:10 → JT Kiddushin 1:5:12. **Withdrawn:** 88a:6 → Pesikta Rabbati 21:1. The local text has the nations refusing the Torah and Israel's "נעשה ונשמע", but not the condition made at creation ("שהתנה"). The row is held again.
+  - **Held with text-based reasons.** Some citations follow another edition's numbering and are not forced (D-053): Tanchuma Ki Tisa 13 is on Bezalel, and Mekhilta Vayassa 1 has none of the 87b dates. Others have no such passage: Pirkei DeRabbi Eliezer 45 and 47, Shemot Rabbah 2 and 51, Midrash Tehillim 68 and 137, Sifrei Bamidbar 133, Yevamot 33a–b. Two are a different teaching: ARN 9:2 has Moses leaving his wife, not 92a:7's spreading of the tent, and Midrash Tehillim 146:3 draws the opposite inference. The placement of Mekhilta Bachodesh 3 (87b vs 87a:9) needs a manual look.
+  - **Print checks.** Both 88b Yalkut sub-entries ("אמר רבי חננאל בר פפא" and "שמיצר ומימר לי דודי") print ילקוט משלי תתקמ"ח; the second row's raw note is corrected from ילקוט תהלים תתמ"ח, and both stay recorded only. The 86a and 92a placements are confirmed against the scan headings and the Bavli text.
+  - **Fetch titles.** Sefaria rejected two titles: `Midrash Tanchuma, Shemini` (HTTP 400) is now `Midrash Tanchuma, Shmini`, and `Derekh Eretz Rabbah 2` (HTTP 404) is now `Tractate Derekh Eretz Rabbah 2`. The product owner confirmed both as exact Sefaria titles. `Sifra, Metzora, Section 2` (Parashah 2, where Sefaria places "וישב מחוץ לאהלו … אין אהלו אלא אשתו") is added for 87a "לאהליכם". These three rows are the only queued rows in Batch 8.
+  - **Audit baseline kept (D-061).** No new pair is flagged; the Yefeh Einayim lists stay at 10 low overlap / 4 misaligned.
+  - **Ledger (D-060).** 248 held = 21 unreadable + 213 mismatch + 14 re-check; 238 recorded only. Batch 8 + 8b: 0 unreadable, 47 mismatch, 3 re-check.
+- **Totals:**
+    - Shabbat Yefeh Einayim **282** over `2a–98b`.
+    - Yefeh Einayim **493**; **53,969** parallels; **8,445** data files (adds `live-shabbat-bavli-98b.json`).
+    - `/updates` shows Shabbat as "282 · in progress · 2a–98b" / "בתהליך · ב׳ ע״א–צ״ח ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 8 has 58 entries + 33 corroborations; the Shabbat count is 32 + 40 + 52 + 26 + 17 + 8 + 40 + 67.
+  - `tests/ui.test.tsx`: the `/updates` cell shows 282 over 2a–98b. `tests/dataLayer.test.ts`: 8,445 files.
+  - **357/357** pass; typecheck and build are clean.
+- **Reason:** It resolves every Batch 8 row that the fetch made checkable, holds D-050 credits to the local text as D-062 requires, and leaves exact titles in the fetch for the three rows still waiting.

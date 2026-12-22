@@ -101,6 +101,37 @@
     "snippetId": "Tosefta Shabbat 10:10"
   },
   {
+    "id": "p-shabbat-95a.1--avot-derabbi-natan-4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "95a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 95a:1"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Avot DeRabbi Natan",
+      "sectionId": "Avot DeRabbi Natan 4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Avot DeRabbi Natan 4:3",
+      "heRef": "אבות דרבי נתן ד׳:ג׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מלמד שקלעה",
+    "sefariaUrl": "https://www.sefaria.org/Avot_DeRabbi_Natan.4.3",
+    "reverseId": null,
+    "snippetId": "Avot DeRabbi Natan 4:3",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-95a.1--bereshit-rabbah-18.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -718,7 +749,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sheviit.10.3.8",
     "reverseId": "p-jerusalem-talmud-sheviit-10.3.8--shabbat-95a.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מאי טעמא דרבי אליעזר"
+      }
+    ]
   },
   {
     "id": "p-shabbat-95a.7--jerusalem-talmud-kilayim-7.6.2",

@@ -192,16 +192,17 @@ const MIDRASH_SECTIONS_BATCH8 = [
   'Mekhilta DeRabbi Yishmael, Tractate Vayassa 1', // 87b ששי ששי, השלים ניסן
   'Seder Olam Rabbah 5', // 87b כאשר צוך במרה
   'Sifra, Shemini, Mekhilta DeMiluim II 1', // 87b עשר עטרות (ספרא שמיני)
-  'Midrash Tanchuma, Shemini', // 88a מאי דכתיב משמים
+  'Midrash Tanchuma, Shmini', // 88a מאי דכתיב משמים (Sefaria node name; "Shemini" was rejected, D-064)
   'Midrash Tanchuma, Ki Tisa', // 87a ומה פסח (סי\' ל\'), 88a בשעה שהקדימו (סי\' י"ג; print confirmed תשא, not תצוה)
   'Pirkei DeRabbi Eliezer 47', // 88a בשעה שהקדימו
   'Pesikta Rabbati 21', // 88a שהתנה, בשעה שהקדימו
   'Shemot Rabbah 51', // 88a ופרקום, 89a חמשה שמות
   'Sifrei Devarim 356', // 88a ופרקום (ספרי ברכה)
-  'Derekh Eretz Rabbah 2', // 88b הנעלבים
+  'Tractate Derekh Eretz Rabbah 2', // 88b הנעלבים ("Derekh Eretz Rabbah 2" was rejected, D-064)
   'Midrash Tehillim 68', // 88b כל דבור ודבור (print confirmed ס"ח)
   'Mekhilta DeRabbi Yishmael, Tractate Bachodesh 9', // 88b חזרו ישראל לאחוריהן (print confirmed יתרו פ"ט)
   'Sifra, Metzora, Chapter 1', // 87a לאהליכם (עי' ת"כ מצורע ספ"א)
+  'Sifra, Metzora, Section 2', // 87a לאהליכם: "וישב מחוץ לאהלו … אין אהלו אלא אשתו" (Parashah 2; Chapter 1 ends before it, D-064)
   'Shemot Rabbah 2', // 89a מאי הר סיני, חמשה שמות
   'Midrash Tanchuma, Bamidbar', // 89a חמשה שמות (במדבר סי\' ז\')
   'Avot DeRabbi Natan 9', // 92a משה רבינו פרשו
