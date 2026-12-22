@@ -7,10 +7,11 @@
   "approvedDate": "2026-12-22",
   "status": "approved",
   "notes": [
-    "99 net-new parallels and 63 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-99a-121b.review.md.",
+    "103 net-new parallels and 64 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-99a-121b.review.md.",
     "Tosefta corroborations rest on verified local text; new Tosefta targets are recorded only (D-052).",
     "The Batch 8 carryover checks are recorded in the Batch 8 files (raw/shabbat-80b-98b.*), not here.",
-    "Batch 9b (D-066): rows queued in D-065 resolved against the Batch 9b fetch; both D-050 credits (106b:2, 121a:4) confirmed against local text (D-062)."
+    "Batch 9b (D-066): rows queued in D-065 resolved against the Batch 9b fetch; both D-050 credits (106b:2, 121a:4) confirmed against local text (D-062).",
+    "Batch 9c (D-067): four net-new parallels and one corroboration, with the print readings re-read on the scan."
   ],
   "entries": [
     {
@@ -488,10 +489,9 @@
         "endSegment": 8,
         "heRef": "רות רבה ב׳:ח׳"
       },
-      "rawCitation": "רות רבה פ\"ג (הגרל\"ב) פסוק וימת אלימלך",
+      "rawCitation": "רות רבה פ\"ב (הגרל\"ב) פסוק וימת אלימלך",
       "note": null,
-      "verification": "Ruth Rabbah 2:8: \"מת אחד מן הגיל, ידאג כל הגיל, חבר אחד מן החבורה תדאג כל החבורה\" = Bavli 106a:1.",
-      "numberingNote": "Print confirmed: רות רבה פ\"ג פסוק וימת אלימלך; the passage is Sefaria 2:8 (Ruth Rabbah 3 has no such passage) (D-054)."
+      "verification": "Ruth Rabbah 2:8: \"מת אחד מן הגיל, ידאג כל הגיל, חבר אחד מן החבורה תדאג כל החבורה\" = Bavli 106a:1."
     },
     {
       "id": "ye-sha-106b-yt-03",
@@ -1154,10 +1154,9 @@
         "endSegment": 5,
         "heRef": "בראשית רבה צ״ו:ה׳"
       },
-      "rawCitation": "ב\"ר פל\"ו",
+      "rawCitation": "ב\"ר פצ\"ו",
       "note": null,
-      "verification": "Bereshit Rabbah 96:5: \"רבי יוחנן … קברו אותי בכלים צבועים … לא לבנים ולא שחורים\" = Bavli 114a:9, where the instruction is R. Yannai's (Yefeh Einayim: in these sources it is R. Yochanan's).",
-      "numberingNote": "Print confirmed: ב\"ר פל\"ו, a slip for פצ\"ו; the passage is Sefaria 96:5 (D-054)."
+      "verification": "Bereshit Rabbah 96:5: \"רבי יוחנן … קברו אותי בכלים צבועים … לא לבנים ולא שחורים\" = Bavli 114a:9, where the instruction is R. Yannai's (Yefeh Einayim: in these sources it is R. Yochanan's)."
     },
     {
       "id": "ye-sha-114a-mid-05",
@@ -2552,7 +2551,7 @@
         "endSegment": 4,
         "heRef": "שיר השירים רבה ה׳:ט״ז:ד׳"
       },
-      "rawCitation": "בשהש\"ר פ\"ו ושם שמותי קדשו כו' קדשהו במאכל ובמשתה ובכסות נקיה",
+      "rawCitation": "בשהש\"ר פ\"ו ואת שבתותי קדשו כו' קדשהו במאכל ובמשתה ובכסות נקי'",
       "note": null,
       "verification": "Shir HaShirim Rabbah 5:16:4: \"ואת שבתותי קדשו, במה את מקדשו, קדשהו במאכל ובמשתה ובכסות נקיה\", the source Yefeh Einayim quotes for a change of clothes (Bavli 114a:1 \"מניין לשנוי בגדים מן התורה\").",
       "numberingNote": "Yefeh Einayim prints בשהש\"ר פ\"ו; the passage is Sefaria 5:16:4 (D-054)."
@@ -2665,6 +2664,117 @@
       "rawCitation": "ויק\"ר פל\"ד",
       "note": null,
       "verification": "Vayikra Rabbah 34:16: \"לקדוש ה' מכבד, זה יום הכפורים\" = Bavli 119a:9 (\"ולקדוש ה׳ מכובד … זה יום הכפורים\")."
+    },
+    {
+      "id": "ye-sha-105a-mid-03",
+      "seedIds": [
+        "ye-sha-105a-mid-03",
+        "ye-sha-105a-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "105a",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 105a:4"
+      },
+      "sourceAnchor": "כי ירט",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Vayikra Dibbura DeNedavah, Section 13:8-9",
+        "work": "Sifra, Vayikra Dibbura DeNedavah, Section",
+        "section": "13",
+        "startSegment": 8,
+        "endSegment": 9,
+        "heRef": "ספרא, ויקרא דבורא דנדבה, פרשה יג ח׳-ט׳"
+      },
+      "rawCitation": "ת\"כ ויקרא דנדבה פי\"ד",
+      "note": null,
+      "verification": "Sifra, Vayikra Dibbura DeNedavah, Section 13:8-9 (Batch 9c fetch): \"כרמל – רך מל\" and \"כי ירט הדרך לנגדי – יראה ראתה נטתה\" = both derashot at Bavli 105a:4 (\"יראה, ראתה, נטתה\"; \"כרמל — כר מלא\").",
+      "numberingNote": "Yefeh Einayim prints ת\"כ ויקרא דנדבה פי\"ד; the passage is Sefaria Section (פרשתא) 13:8-9 (D-054)."
+    },
+    {
+      "id": "ye-sha-113b-mid-13",
+      "seedIds": [
+        "ye-sha-113b-mid-13"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "113b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 113b:6"
+      },
+      "sourceAnchor": "רות דאלו נעמי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Behar 3:1",
+        "work": "Midrash Tanchuma, Behar",
+        "section": "3",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, בהר ג׳:א׳"
+      },
+      "rawCitation": "תנחומא בהר",
+      "note": null,
+      "verification": "Midrash Tanchuma, Behar 3:1 (Batch 9c fetch): \"והיא לא עשתה כן כמו שאמרה לה חמותה … ותרד הגרן, ואחרי כן, ותעש ככל אשר צותה חמותה\" = Bavli 113b:6.",
+      "numberingNote": "Yefeh Einayim prints תנחומא בהר with no siman; Sefaria Behar 3:1."
+    },
+    {
+      "id": "ye-sha-106a-mid-02",
+      "seedIds": [
+        "ye-sha-106a-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "106a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 106a:1"
+      },
+      "sourceAnchor": "ידאגו כל האחין",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 100:7",
+        "work": "Bereshit Rabbah",
+        "section": "100",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "בראשית רבה ק׳:ז׳"
+      },
+      "rawCitation": "ב\"ר פ' ק' וש\"נ",
+      "note": null,
+      "verification": "Bereshit Rabbah 100:7: \"תני חבורה ומשפחה כך הן דומים לכפת אבנים, את נוטל ממנה אבן אחת וכולה מתרועעת\", the same teaching on brothers and a company when one dies, in other words (Bavli 106a:1)."
+    },
+    {
+      "id": "ye-sha-118b-mid-03",
+      "seedIds": [
+        "ye-sha-118b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "118b",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 118b:4"
+      },
+      "sourceAnchor": "אלמלי משמרין ישראל",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shir HaShirim Rabbah 5:2:2",
+        "work": "Shir HaShirim Rabbah",
+        "section": "5:2",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "שיר השירים רבה ה׳:ב׳:ב׳"
+      },
+      "rawCitation": "ובשהש\"ר פ\"ה ע\"ש ר' לוי כשישראל עושין תשובה יום א'",
+      "note": null,
+      "verification": "Shir HaShirim Rabbah 5:2:2: \"רבי לוי אמר אלו היו ישראל עושין תשובה אפלו יום אחד, מיד הן נגאלין, ומיד בן דוד בא\", a variant of the saying at Bavli 118b:4 with repentance in place of the Sabbath, as Yefeh Einayim notes (\"כשישראל עושין תשובה יום א'\")."
     }
   ],
   "corroborations": [
@@ -3312,6 +3422,17 @@
       "existingId": "p-shabbat-117b.1_11--jerusalem-talmud-shabbat-16.3.2",
       "rawCitation": "בירושלמי אמתני' דמצילין של שלש סעודות מייתי לה לאוקמי כר' יוסי",
       "verification": "JT 16:3:2 (Batch 9b fetch): \"מתניתא דרבי הונדקס דאמר. לעולם מצילין מזון שלש סעודות\" (Bavli 117b:2 \"רבי יוסי אומר לעולם מצילין מזון שלש סעודות\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-103b-mid-04"
+      ],
+      "anchorLine": "Shabbat 103b:15",
+      "sourceAnchor": "וכתבתם שתהא כתיבה תמה",
+      "existingId": "p-shabbat-103b.15--sifrei-bamidbar-150.1",
+      "rawCitation": "ספרי פנחס (הגרל\"ב)",
+      "verification": "Sifrei Bamidbar 150:1 (Batch 9c fetch): \"ר' יהודה בן בתירה אומר: נאמר בשני ונסכיהם, ונאמר בששי ונסכיה, ונאמר בשביעי כמשפטם; מ\"ם יו\"ד מ\"ם הרי מים\" (Bavli 103b:15).",
+      "numberingNote": "Printed \"ספרי פנחס\" with no siman, under \"וכתבתם שתהא כתיבה תמה\"; the wording fixes it as Sefaria 150:1."
     }
   ],
   "deferred": []

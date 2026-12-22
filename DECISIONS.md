@@ -1356,3 +1356,37 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/ui.test.tsx`: 399 over 2a–121b.
   - **359/359** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It clears the queue that D-065 left for the fetch, confirms the two credits that rested on links alone, and corrects rows that were held because the text was searched only at the printed chapter.
+
+#### D-067: Yefeh Einayim on Shabbat — Batch 9c resolution pass and the open print readings
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-066.
+- **Decision:**
+  - **Fetch.** The Batch 9c Mac fetch finished with 296 cached, 4 downloaded and 0 errors. Each queued row was searched by its wording (D-066).
+  - **Result:** **4 net-new** parallels and **1 corroboration**. Batch 9 now has 103 net-new and 64 corroborations.
+    - 105a:4 "כי ירט" and "כרמל" → Sifra, Vayikra Dibbura DeNedavah, Section 13:8-9 (printed פי"ד; numbering note, D-054).
+    - 113b:6 "רות דאלו נעמי" → Midrash Tanchuma, Behar 3:1, which confirms the Behar row restored in D-066.
+    - 106a:1 → Bereshit Rabbah 100:7 ("חבורה ומשפחה כך הן דומים לכפת אבנים"): the same teaching in other words. Approved by the product owner.
+    - 118b:4 → Shir HaShirim Rabbah 5:2:2: R. Levi on repentance for one day, the variant Yefeh Einayim itself describes ("כשישראל עושין תשובה יום א'"). The D-066 hold is reversed. Approved by the product owner.
+    - 103b:15 → Sifrei Bamidbar 150:1: credited on the existing pair (printed ספרי פנחס with no siman).
+  - **Print readings settled on the scan** (these replace the D-065 readings):
+    - 105b: "ב"ק פ"ג ה"ו וכיוצא בכ"ד" (no Yoma reference).
+    - 106a: רות רבה פ"ב (Sefaria 2:8, so the slip note goes) and "ב"ר פ' ק' וש"נ" (one reference, so the Bereshit Rabbah 63 row is removed; 265 seed rows).
+    - 107b: ילקוט ירמי' רצ"ב. 113b: ילקוט שמואל צ"ח.
+    - 114a: ב"ר פצ"ו (the slip note goes), "ואת שבתותי קדשו" and ילקוט צו תפ"ד.
+    - 115a: מכילתא יתרו פט"ז (Sefaria chapter still unknown; held).
+    - In this typeface צ is a short letter that is easily read as ל.
+  - **121a left as it is.** The scan prints "ביומא דף ח' מייתי מקרא אחרינא"; the credit stays on Yoma 88a until Yoma 8a is fetched and checked.
+  - **A partly cached chapter is not "local".** Three rows were held as "not there" although only part of the cited chapter was cached: 69a (JT Bava Kamma 7), 105a "אב נתתיך" (JT Bikkurim 1) and 105b (JT Bava Kamma 3). They move from mismatch to queued. From now on the cited chapter must be fully cached before a row is held as "not there".
+  - **Still held.** 116b:1 → JT Bava Batra 8:1:2 (low overlap, D-061).
+  - **Fetch (Batch 9d).** `scripts/fetch-shabbat-ye-texts.ts` adds JT Bava Kamma 3 and 7, JT Bikkurim 1, Yoma 8a, and Sifra, Vayikra Dibbura DeNedavah, Chapter 9 (108a "בכנפי' להכשיר").
+  - **Ledger (D-060).** 264 held = 23 unreadable + 227 mismatch + 14 re-check; 302 recorded only. Batch 7: 15 held (2 / 12 / 1). Batch 9: 20 held (2 / 16 / 2).
+- **Totals:**
+    - Shabbat Yefeh Einayim **403** over `2a–121b`.
+    - Yefeh Einayim **639**; **54,115** parallels; **8,447** data files.
+    - `/updates` shows Shabbat as "403 · in progress · 2a–121b" / "בתהליך · ב׳ ע״א–קכ״א ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 9 has 103 entries + 64 corroborations. The Shabbat count is 32 + 40 + 52 + 26 + 17 + 8 + 40 + 71 + 117.
+  - `tests/ui.test.tsx`: 403 over 2a–121b.
+  - **359/359** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It resolves the four fetched texts, settles the print readings that D-066 left open, and stops rows from being closed against chapters that are only partly cached.

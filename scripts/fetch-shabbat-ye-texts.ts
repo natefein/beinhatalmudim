@@ -261,6 +261,18 @@ const MIDRASH_SECTIONS_BATCH9C = [
   'Midrash Tanchuma, Behar', // 113b רות דאלו נעמי (תנחומא בהר, no siman)
   'Sifrei Bamidbar 150', // 103b וכתבתם (ספרי פנחס, no siman; Sefaria links 103b:15 to 150:1)
 ];
+/** Batch 9d (D-067): chapters that were only partly cached, the 108a Sifra row and the 121a Yoma check. */
+const YERUSHALMI_CHAPTERS_BATCH9D = [
+  'Bava Kamma 3', // 105b כל המקלקלין (פ"ג ה"ו; 3:6, 3:9, 3:10 missing)
+  'Bava Kamma 7', // 69a ששגג בקרבן (פ"ז, no halakha; 7:2-4 missing)
+  'Bikkurim 1', // 105a אב נתתיך לאומות (פ"א; 1:1, 1:2, 1:4-6 missing)
+];
+const OTHER_BAVLI_BATCH9D = [
+  'Yoma 8a', // 121a טבילה בזמנה מצוה (the scan prints ביומא דף ח'; re-check before moving the Yoma 88a credit)
+];
+const MIDRASH_SECTIONS_BATCH9D = [
+  'Sifra, Vayikra Dibbura DeNedavah, Chapter 9', // 108a בכנפי' להכשיר (no chapter printed; Leviticus 1:17)
+];
 /** The 59a re-check found Zavim Chapter 7 is on the niddah; the zav (Lev. 15:6) passage is earlier. */
 const MIDRASH_SECTIONS_BATCH7 = [
   'Sifra, Bechukotai, Chapter 12', // 68a דהתם נמי (בת"כ בחקתי פי"ב)
@@ -374,7 +386,7 @@ export function shabbatYeJobs(): Job[] {
     jobs.push(...davidson('bavli', `Shabbat ${amud}`, join(OUT, 'shabbat', 'bavli', amud)));
   }
 
-  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6, ...YERUSHALMI_CHAPTERS_BATCH7, ...YERUSHALMI_CHAPTERS_BATCH8, ...YERUSHALMI_CHAPTERS_BATCH9]) {
+  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6, ...YERUSHALMI_CHAPTERS_BATCH7, ...YERUSHALMI_CHAPTERS_BATCH8, ...YERUSHALMI_CHAPTERS_BATCH9, ...YERUSHALMI_CHAPTERS_BATCH9D]) {
     const ref = `Jerusalem Talmud ${ch}`;
     jobs.push({
       group: 'targets',
@@ -384,8 +396,8 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) ? null : 'no Guggenheimer Hebrew in response'),
     });
   }
-  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9, ...MIDRASH_SECTIONS_BATCH9C]) {
+  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9, ...OTHER_BAVLI_BATCH9D]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9, ...MIDRASH_SECTIONS_BATCH9C, ...MIDRASH_SECTIONS_BATCH9D]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,

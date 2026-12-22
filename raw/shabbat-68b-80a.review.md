@@ -80,7 +80,7 @@ Seed: 96 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim
 |---|---|---|---|---|
 | ye-sha-68a-mid-02 | 68a | דהתם נמי | Sifra, Bechukotai, Chapter 12 | Sifra, Bechukotai, Chapter 12 (local since Batch 7b) is on the redemption and tithing of animals and produce; it has no "אוכל ונשמר" rule for tithes. The Maasrot row on 68a:7 is credited above. |
 | ye-sha-69a-yt-02 | 69a | ששגג בקרבן | Jerusalem Talmud Shabbat 1 | JT Shabbat 1 (local) has no "מזיד בקרבן … מתרין בו ולוקה ומביא קרבן" passage at the end of the chapter or elsewhere; the Terumot 6:1:3 row is credited above. |
-| ye-sha-69a-yt-05 | 69a | ששגג בקרבן | Jerusalem Talmud Bava Kamma 7 | Printed "ובב"ק פ"ז ב' פעמים" with no halakha; JT Bava Kamma 7 (local) has no "מתרין בו ולוקה ומביא קרבן" passage. |
+| ye-sha-69a-yt-05 | 69a | ששגג בקרבן | Jerusalem Talmud Bava Kamma 7 | Printed "ובב"ק פ"ז ב' פעמים" with no halakha; JT Bava Kamma 7 is only partly local (7:2-4 are not in the local cache), so the passage cannot be ruled out; the whole chapter is added to the fetch (Batch 9d, D-067). |
 | ye-sha-70a-mid-01 | 70a | מחלליה מות יומת | Mekhilta DeRabbi Yishmael, Tractate Bachodesh 7 | Mekhilta, Bachodesh 7:13 (local since Batch 7b) reads "מחלליה מות יומת" for labor at night, not for separate liability for each labor (Bavli 70a:2, Shmuel). A different exposition of the verse, not a parallel. |
 | ye-sha-70a-mid-02 | 70a | מחלליה מות יומת | Mekhilta DeRabbi Yishmael, Tractate Shabbata 1 | Mekhilta, Tractate Shabbata 1:16 (local since Batch 7b) reads "מחלליה מות יומת" for labor at night, not for separate liability (Bavli 70a:2). A different exposition, not a parallel. |
 | ye-sha-70a-mid-03 | 70a | מחלליה מות יומת | Midrash Lekach Tov, Exodus 31 | Midrash Lekach Tov, Exodus 31:14 (local since Batch 7b) reads "מחלליה" for night labor and for a Sabbath partly broken under duress, not for separate liability (Bavli 70a:2). |
@@ -125,7 +125,8 @@ The 12-request fetch landed with 0 errors. Of the 15 rows waiting on it: 6 new p
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 15 = unreadable 2 + source/edition/chapter mismatch 13 + likely slip / re-check 0. Recorded only (non-error): 13.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 15 = unreadable 2 + source/edition/chapter mismatch 12 + likely slip / re-check 1. Recorded only (non-error): 13.
 
 - Unreadable / corrupted print (2): `ye-sha-79a-mid-02`, `ye-sha-79b-mid-02`
-- Source / edition / chapter mismatch (13): `ye-sha-68a-mid-02`, `ye-sha-69a-yt-02`, `ye-sha-69a-yt-05`, `ye-sha-70a-mid-01`, `ye-sha-70a-mid-02`, `ye-sha-70a-mid-03`, `ye-sha-70a-yt-01`, `ye-sha-70a-yt-04`, `ye-sha-75b-yt-01`, `ye-sha-76b-yt-01`, `ye-sha-77b-mid-03`, `ye-sha-77b-mid-08`, `ye-sha-79a-mid-01`
+- Source / edition / chapter mismatch (12): `ye-sha-68a-mid-02`, `ye-sha-69a-yt-02`, `ye-sha-70a-mid-01`, `ye-sha-70a-mid-02`, `ye-sha-70a-mid-03`, `ye-sha-70a-yt-01`, `ye-sha-70a-yt-04`, `ye-sha-75b-yt-01`, `ye-sha-76b-yt-01`, `ye-sha-77b-mid-03`, `ye-sha-77b-mid-08`, `ye-sha-79a-mid-01`
+- Likely slip / re-check (1): `ye-sha-69a-yt-05`
