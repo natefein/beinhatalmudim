@@ -157,3 +157,11 @@ Seed: 157 citation rows + 6 Tosafot anchors (`raw/shabbat-11b-26a.yefeh-einayim.
 ## Batch 2b
 
 Batch 2b checked the held rows against the texts the Batch 2 fetch cached in `raw/ye-sources/`: 13 new parallels and 3 new corroborations. Four rows were moved to "recorded only" as principle lists. The rows still held say why above. After the D-052 fetch of the five fixed titles, Sh'lach 1:1 (19a:8), Mekhilta Shabbata 2:10 (20a:5), Vayehi Beshalach 1:28 (23b:5) and Pischa 6:21-23 (24b:6) were approved; Achrei Mot has no match for 12b and stays held.
+
+## Ledger buckets
+
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 49 = unreadable 3 + source/edition/chapter mismatch 43 + likely slip / re-check 3. Recorded only (non-error): 33.
+
+- Unreadable / corrupted print (3): `ye-sha-23b-yt-02`, `ye-sha-23b-yt-03`, `ye-sha-24a-yt-03`
+- Source / edition / chapter mismatch (43): `ye-sha-12a-yt-01`, `ye-sha-12a-yt-02`, `ye-sha-12b-mid-01`, `ye-sha-12b-bv-01`, `ye-sha-12b-bv-06`, `ye-sha-12b-bv-07`, `ye-sha-13a-mid-02`, `ye-sha-13b-bv-01`, `ye-sha-13b-mid-01`, `ye-sha-14a-yt-01`, `ye-sha-14a-bv-01`, `ye-sha-15b-yt-02`, `ye-sha-16a-bv-01`, `ye-sha-16a-bv-02`, `ye-sha-16a-bv-03`, `ye-sha-17a-mid-01`, `ye-sha-19a-bv-01`, `ye-sha-19a-bv-02`, `ye-sha-19a-bv-03`, `ye-sha-19a-yt-04`, `ye-sha-19a-mid-08`, `ye-sha-19a-mid-09`, `ye-sha-19a-yt-09`, `ye-sha-19a-yt-10`, `ye-sha-19a-yt-11`, `ye-sha-19b-yt-02`, `ye-sha-22a-mid-03`, `ye-sha-22b-mid-01`, `ye-sha-22b-mid-02`, `ye-sha-23a-tos-01`, `ye-sha-23a-yt-04`, `ye-sha-23b-bv-04`, `ye-sha-23b-yt-05`, `ye-sha-24a-yt-01`, `ye-sha-24a-yt-02`, `ye-sha-24a-yt-05`, `ye-sha-24b-yt-01`, `ye-sha-24b-yt-02`, `ye-sha-24b-bv-01`, `ye-sha-24b-yt-03`, `ye-sha-24b-bv-02`, `ye-sha-25a-bv-02`, `ye-sha-25a-bv-03`
+- Likely slip / re-check (3): `ye-sha-13a-yt-02`, `ye-sha-16b-yt-01`, `ye-sha-18b-yt-02`

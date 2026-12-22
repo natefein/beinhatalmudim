@@ -113,3 +113,10 @@ Seed: 84 citation rows + 10 Tosafot anchors (`raw/shabbat-39a-49b.yefeh-einayim.
 ## Batch 4b
 
 The 19-request fetch (JT Avodah Zarah 3, Yoma 3, Shabbat 18, Beitzah 5, Nedarim 10; Chullin 104b, Bekhorot 54a, Eruvin 8a, Chullin 75a, Kiddushin 18b, Eruvin 48b; Bereshit Rabbah 80, Pesikta Rabbati 3) landed with 0 errors. Its 14 rows and 46a (re-read as דב"ר פפ"ג = Devarim Rabbah 3:1) were resolved: 4 new parallels (from 5 rows), 1 corroboration (with one earlier-held row folded in), 2 recorded as principle or formula, 7 held with reasons above.
+
+## Ledger buckets
+
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 15 = unreadable 0 + source/edition/chapter mismatch 14 + likely slip / re-check 1. Recorded only (non-error): 17.
+
+- Source / edition / chapter mismatch (14): `ye-sha-39b-bv-01`, `ye-sha-41b-bv-02`, `ye-sha-41b-bv-03`, `ye-sha-42a-yt-01`, `ye-sha-42a-bv-01`, `ye-sha-43a-yt-01`, `ye-sha-43a-yt-02`, `ye-sha-44a-bv-01`, `ye-sha-45a-bv-02`, `ye-sha-45a-mid-01`, `ye-sha-45a-mid-02`, `ye-sha-45b-bv-02`, `ye-sha-46b-yt-01`, `ye-sha-49a-yt-02`
+- Likely slip / re-check (1): `ye-sha-45a-yt-04`

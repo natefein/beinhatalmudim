@@ -129,3 +129,11 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 ## Batch 6b
 
 The 20-request fetch (the 19 Batch 6b titles and Bereshit Rabbah 30) landed with 0 errors. Of the 21 rows waiting on it: 2 new parallels (Sifrei Bamidbar 157:8 on 64a:3-5; Sifra, Shemini, Section 9:3 on 65b:4) and 19 still held with reasons above. The 68a "אוכל ונשמר" row is now credited through the existing 68a:5 → Sifra, Kedoshim, Chapter 1:7 link (printed פ"ד). `Sifra, Metzora Parashat Zavim, Chapter 7` is added to the fetch script for the 59a row.
+
+## Ledger buckets
+
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 44 = unreadable 6 + source/edition/chapter mismatch 35 + likely slip / re-check 3. Recorded only (non-error): 40.
+
+- Unreadable / corrupted print (6): `ye-sha-55a-mid-09`, `ye-sha-55b-mid-05`, `ye-sha-62b-mid-04`, `ye-sha-63a-mid-01`, `ye-sha-64a-mid-03`, `ye-sha-68a-yt-03`
+- Source / edition / chapter mismatch (35): `ye-sha-55a-mid-01`, `ye-sha-55a-mid-05`, `ye-sha-55a-mid-06`, `ye-sha-55a-mid-07`, `ye-sha-55a-mid-08`, `ye-sha-55a-yt-01`, `ye-sha-55a-mid-10`, `ye-sha-55b-mid-01`, `ye-sha-55b-mid-02`, `ye-sha-55b-mid-03`, `ye-sha-55b-mid-04`, `ye-sha-55b-yt-01`, `ye-sha-56a-yt-01`, `ye-sha-56b-mid-02`, `ye-sha-56b-mid-03`, `ye-sha-56b-yt-01`, `ye-sha-58a-yt-02`, `ye-sha-58a-yt-03`, `ye-sha-60b-yt-01`, `ye-sha-60b-bv-01`, `ye-sha-60b-mid-01`, `ye-sha-62a-yt-01`, `ye-sha-62b-mid-01`, `ye-sha-62b-yt-01`, `ye-sha-62b-mid-03`, `ye-sha-62b-mid-05`, `ye-sha-63a-bv-01`, `ye-sha-63b-mid-01`, `ye-sha-64a-yt-01`, `ye-sha-64a-yt-02`, `ye-sha-64b-yt-01`, `ye-sha-65a-yt-04`, `ye-sha-66a-yt-01`, `ye-sha-67b-yt-01`, `ye-sha-67b-mid-01`
+- Likely slip / re-check (3): `ye-sha-56b-mid-01`, `ye-sha-59a-mid-01`, `ye-sha-60a-yt-01`

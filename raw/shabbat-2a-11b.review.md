@@ -122,3 +122,11 @@ Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-eina
 ## Sifra rows (resolved in Batch 2b)
 
 The two Sifra rows were checked against the Sifra sections fetched for Batch 2b: 2b:2 "מראות נגעים שנים" is `Sifra, Tazria Parashat Negaim, Section 2:4`, and 3a:5 "בעשותה" is `Sifra, Vayikra Dibbura DeChovah, Section 7:8`. Both are now approved entries.
+
+## Ledger buckets
+
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 19 = unreadable 6 + source/edition/chapter mismatch 10 + likely slip / re-check 3. Recorded only (non-error): 24.
+
+- Unreadable / corrupted print (6): `ye-sha-6a-bv-01`, `ye-sha-6b-bv-01`, `ye-sha-8b-yt-03`, `ye-sha-10a-yt-01`, `ye-sha-11a-mid-03`, `ye-sha-11a-mid-06`
+- Source / edition / chapter mismatch (10): `ye-sha-3b-yt-02`, `ye-sha-5a-bv-01`, `ye-sha-7b-yt-04`, `ye-sha-8b-yt-02`, `ye-sha-9b-yt-06`, `ye-sha-10a-yt-02`, `ye-sha-10a-yt-03`, `ye-sha-10b-mid-01`, `ye-sha-11a-mid-02`, `ye-sha-11a-mid-04`
+- Likely slip / re-check (3): `ye-sha-3a-yt-02`, `ye-sha-6a-yt-02`, `ye-sha-9b-yt-03`

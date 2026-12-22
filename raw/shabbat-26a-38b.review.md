@@ -164,3 +164,11 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 ## Batch 3b
 
 Batch 3b checked the held rows against the texts the Batch 3 fetch cached in `raw/ye-sources/`: 17 new parallels and 2 new corroborations, and one more row was folded into an existing corroboration. The rows still held say why above. Tosefta Sukkah 4:7 matches 35b:8 ("מקום צנוע"), but new Tosefta targets are not supported by the live pipeline.
+
+## Ledger buckets
+
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 48 = unreadable 4 + source/edition/chapter mismatch 42 + likely slip / re-check 2. Recorded only (non-error): 40.
+
+- Unreadable / corrupted print (4): `ye-sha-32a-mid-04`, `ye-sha-32b-mid-09`, `ye-sha-32b-mid-13`, `ye-sha-35b-yt-03`
+- Source / edition / chapter mismatch (42): `ye-sha-29b-bv-01`, `ye-sha-29b-yt-02`, `ye-sha-30a-mid-03`, `ye-sha-30a-mid-05`, `ye-sha-30a-mid-08`, `ye-sha-30a-mid-10`, `ye-sha-30a-mid-13`, `ye-sha-30a-yt-05`, `ye-sha-30b-yt-02`, `ye-sha-30b-mid-02`, `ye-sha-30b-mid-04`, `ye-sha-31a-mid-02`, `ye-sha-31a-mid-03`, `ye-sha-31b-mid-01`, `ye-sha-31b-mid-02`, `ye-sha-31b-mid-03`, `ye-sha-31b-mid-05`, `ye-sha-31b-mid-08`, `ye-sha-32a-mid-01`, `ye-sha-32a-yt-01`, `ye-sha-32a-mid-02`, `ye-sha-32b-mid-01`, `ye-sha-32b-mid-04`, `ye-sha-32b-mid-05`, `ye-sha-32b-mid-08`, `ye-sha-33b-mid-01`, `ye-sha-33b-mid-02`, `ye-sha-33b-mid-07`, `ye-sha-34b-bv-01`, `ye-sha-35a-mid-02`, `ye-sha-35a-mid-03`, `ye-sha-35a-yt-01`, `ye-sha-35a-mid-05`, `ye-sha-35a-mid-07`, `ye-sha-35a-mid-08`, `ye-sha-35a-mid-09`, `ye-sha-35b-bv-01`, `ye-sha-35b-bv-02`, `ye-sha-35b-tos-01`, `ye-sha-35b-yt-04`, `ye-sha-35b-tos-02`, `ye-sha-38b-mid-01`
+- Likely slip / re-check (2): `ye-sha-32b-mid-06`, `ye-sha-32b-mid-07`

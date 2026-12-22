@@ -1,7 +1,7 @@
 # TASKS.md — Current State & Active Queue
 
 Living status file. Check here first for where things stand and what's next; `DECISIONS.md` holds the reasoning.
-Update this file whenever a task starts, finishes or changes. Last updated: 2026-12-21 (D-059 — Yefeh Einayim on Shabbat, Batch 6b: 55a–68a).
+Update this file whenever a task starts, finishes or changes. Last updated: 2026-12-22 (D-060 — Held / Unresolved Citations Ledger for Yefeh Einayim on Shabbat).
 
 ## Current State
 
@@ -62,6 +62,73 @@ Update this file whenever a task starts, finishes or changes. Last updated: 2026
 - [x] **D-057 — Yefeh Einayim on Shabbat, Batch 5b:** the 10-request fetch landed with 0 errors. Result: **4 net-new** on 54b:20 (Tanchuma Mishpatim 7:3, Avodah Zarah 18a:3, JT Ketubot 13:1:2, Midrash Tehillim 12:2); 4 rows still held (53b waits on `Bereshit Rabbah 30`, now in the fetch script). Shabbat Yefeh Einayim **167** over `2a–54b`, Yefeh Einayim **355**, **53,831** parallels, **8,443** data files; **351/351** tests.
 - [x] **D-058 — Yefeh Einayim on Shabbat, Batch 6 (`55a–68a`):** 124 seed rows (`raw/shabbat-55a-68a.{yefeh-einayim.json,review.md,approved.json}`) → **5 net-new** + **26 corroborations**, 40 recorded only, 47 held (21 wait on the fetch). The fetch script adds 19 requests. Shabbat Yefeh Einayim **172** over `2a–68a`, Yefeh Einayim **361**, **53,837** parallels, **8,443** data files; **353/353** tests.
 - [x] **D-059 — Yefeh Einayim on Shabbat, Batch 6b:** the 20-request fetch landed with 0 errors. Result: **2 net-new** (Sifrei Bamidbar 157:8 on 64a:3-5; Sifra, Shemini, Section 9:3 on 65b:4) + **1 corroboration** (68a:5 → Sifra, Kedoshim 1:7; printed פ"ד); 19 still held (59a waits on `Sifra, Metzora Parashat Zavim, Chapter 7`). 53b stays held. Shabbat Yefeh Einayim **174** over `2a–68a`, Yefeh Einayim **363**, **53,839** parallels, **8,443** data files; **353/353** tests.
+- [x] **D-060 — Held / Unresolved Citations Ledger:** backfilled from the six Shabbat review files (Batches 1–6b): **184 held** (19 unreadable, 153 mismatch, 12 re-check) and **163 recorded only** (non-error). See the ledger section below; each review file has matching "Ledger buckets".
+
+## Held / Unresolved Citations Ledger (Yefeh Einayim on Shabbat)
+
+Built from repo artifacts only: the "Needs verification" and "Recorded, not ingested" sections of `raw/shabbat-*.review.md`, with batch provenance from `DECISIONS.md`. Every Shabbat batch since Batch 1 (D-048) records its held rows there, so the ledger starts at Batch 1. Berakhot (complete, D-026 – D-044) used confidence-tier review files with no held category, so it has no rows here. Held rows are open follow-ups, not errors: they never reach the built catalog or the audit counts. Rebuild this section and the "Ledger" sections of the review files with `python3 ledger.py <repo> write` after any review file changes.
+
+| Batch | Pages | Decisions | Unreadable / corrupted print | Source / edition / chapter mismatch | Likely slip / re-check | Held total | Recorded only (non-error) |
+|---|---|---|---|---|---|---|---|
+| Batch 1 + 1b | `2a-11b` | D-048, D-049 | 6 | 10 | 3 | 19 | 24 |
+| Batch 2 + 2b | `11b-26a` | D-050, D-052, D-053 | 3 | 43 | 3 | 49 | 33 |
+| Batch 3 + 3b | `26a-38b` | D-051, D-052 | 4 | 42 | 2 | 48 | 40 |
+| Batch 4 + 4b | `39a-49b` | D-054, D-055 | 0 | 14 | 1 | 15 | 17 |
+| Batch 5 + 5b | `50a-54a` | D-056, D-057 | 0 | 9 | 0 | 9 | 9 |
+| Batch 6 + 6b | `55a-68a` | D-058, D-059 | 6 | 35 | 3 | 44 | 40 |
+| **Total** | | | **19** | **153** | **12** | **184** | **163** |
+
+**Recorded only** (a separate, non-error counter): Yalkut Shimoni and Mishnah-only refs, Yefeh Einayim's own cross-references (עמ"ש), "ועי'" analogy pointers (D-055), cross-Shas phrase or principle lists (D-049), new Tosefta targets without an existing link (D-052), and rows cited through a Rishon.
+
+### Likely slip / re-check (ready or queued)
+
+State: **ready** = the needed text is now cached in `raw/ye-sources/`, so the row can be re-checked without a fetch; **queued** = needs a Mac fetch; **manual** = needs a look at the scan or an edition the cache does not have.
+
+- **manual** · `ye-sha-3a-yt-02` · 3a "ומפיס מורסא" → Jerusalem Talmud Shabbat 14:3 — Local JT Shabbat 14 has no מפיס מורסא passage. The passage is JT Shabbat 11:2:5 ("המיפיס מורסא … לית כאן פטור אלא מותר"), already linked to 3a:1-6, but the printed citation does not point there.
+- **manual** · `ye-sha-6a-yt-02` · 6a "ארבע רשויות לשבת" → Jerusalem Talmud Shabbat 11:1 — Local JT Shabbat 11 never mentions the four domains; the passage is JT 1:1:23 (already corroborated at 6a:9).
+- **manual** · `ye-sha-9b-yt-03` · 9b "אסור לטעום" → Jerusalem Talmud Shabbat 1:2 — No tasting-before-Minchah passage in JT Shabbat 1:2 (it is JT Berakhot 4:1:16, approved).
+- **queued** · `ye-sha-13a-yt-02` · 13a "העוף עולה" → Jerusalem Talmud Terumot 8:5 — JT Terumot 8:5 is still not in the local cache.
+- **queued** · `ye-sha-16b-yt-01` · 16b "משום גדר מי חטאת" → Jerusalem Talmud Terumot 8:5 — JT Terumot 8:5 is still not in the local cache.
+- **manual** · `ye-sha-18b-yt-02` · 18b "לא תמלא אשה" → Jerusalem Talmud Shabbat 1:5 — The baraita is JT Terumot 2:1:21 (corroborated) and JT Shabbat 3:1:12 (Sefaria link on 18b:2), not JT Shabbat 1:5.
+- **queued** · `ye-sha-32b-mid-06` · 32b "דברי ר"א בר"ש" → Kallah Rabbati 1 — Kallah Rabbati 1 is not in the local cache.
+- **manual** · `ye-sha-32b-mid-07` · 32b "שני אלפים וח' מאות" → Pesikta Rabbati 16 — Pesikta Rabbati 16 (local) has no match; Sefaria links 32b:6 to Pesikta Rabbati 36:1 (printed פי"ו, perhaps פל"ו).
+- **manual** · `ye-sha-45a-yt-04` · 45a "בעא מיניה ר"ש פצעילי" → Jerusalem Talmud Shabbat 3:6 — JT Shabbat 3 (local) has no "פצעילי" passage; the passage is JT Beitzah 4:1:5, credited through the corroboration above.
+- **queued** · `ye-sha-56b-mid-01` · 56b "דר' נתן רמי כתיב" → Vayikra Rabbah 13 — Vayikra Rabbah 13 (local) has no R. Natan contradiction on David; the candidate list's 23 is not cached.
+- **ready** · `ye-sha-59a-mid-01` · 59a "יכול כפה סאה" → Sifra, Shemini, Chapter 7 — Sifra, Shemini, Chapter 7 (local since Batch 6b) lacks "כפה סאה". The verse (Lev. 15:6) and the printed "פרש וזיס" point to Sifra, Metzora Parashat Zavim, Chapter 7, added to the fetch for the next batch.
+- **manual** · `ye-sha-60a-yt-01` · 60a "בסולם אחר שליבותיו" → Jerusalem Talmud Eruvin 6:3 — JT Eruvin 6 (local) has no "סולם … שליבותיו" passage. R. Nechemiah's "בסולם אחר שליביו" is JT Shabbat 6:3:3, which Sefaria links to 59b:19; the printed עירובין is not followed.
+
+### Unreadable / corrupted print
+
+- `ye-sha-6a-bv-01` · 6a "צדי רה"ר" → Ketubot ? — Ketubot daf unreadable in the scan (פ"ו. or ל"א:).
+- `ye-sha-6b-bv-01` · 6b "הבקעה בימות החמה" → ? — Work unreadable ("top of page ג").
+- `ye-sha-8b-yt-03` · 8b "ובלבד שלא יחליפו" → Jerusalem Talmud Eruvin 9:? — "יחליפו" is not in local JT Eruvin 9. The same R. Yochanan ruling is JT Eruvin 10:4:2 ("ובלבד שלא יחליף"), but the citation says chapter 9.
+- `ye-sha-10a-yt-01` · 10a "מרחץ שאמרו" → Jerusalem Talmud Berakhot ? — "מרחץ שאמרו" not found in local JT Berakhot.
+- `ye-sha-11a-mid-03` · 11a "כ"ז דכתיב" → Eikhah Rabbah 1 — Eikhah vs Vayikra Rabbah unreadable; Eikhah Rabbah 1:2 has "עשרים ושש שנים" only in an unrelated context, Vayikra Rabbah 1 has nothing.
+- `ye-sha-11a-mid-06` · 11a "יפה תענית" → Midrash Tanchuma ? — Tanchuma parasha unreadable.
+- `ye-sha-23b-yt-02` · 23b "דתדיר" → Jerusalem Talmud Taanit ? — Citation unreadable in the scan.
+- `ye-sha-23b-yt-03` · 23b "דתדיר" → Jerusalem Talmud Nazir ? — Citation unreadable in the scan.
+- `ye-sha-24a-yt-03` · 24a "ערבית שחרית ומנחה" → Jerusalem Talmud ? ? — Citation unreadable in the scan.
+- `ye-sha-32a-mid-04` · 32a "ראוי זה" → Sifrei Bamidbar ? — Citation unreadable in the scan.
+- `ye-sha-32b-mid-09` · 32b "בשביל דברים שצויתי" → Sifrei Devarim ? — Citation unreadable in the scan.
+- `ye-sha-32b-mid-13` · 32b "בעון שפ"ד" → Sifrei Bamidbar ? — Citation unreadable in the scan.
+- `ye-sha-35b-yt-03` · 35b "מקום צנוע יש" → Jerusalem Talmud Shabbat 17:? — Citation unreadable in the scan.
+- `ye-sha-55a-mid-09` · 55a "אלו ב"א" → Midrash Tanchuma, ? — Citation unreadable in the scan.
+- `ye-sha-55b-mid-05` · 55b "ר"א אומר פותה" → Sifrei Devarim ? — Citation unreadable in the scan.
+- `ye-sha-62b-mid-04` · 62b "מלמד שפרחה בהן צרעת" → Sifra, ? — Citation unreadable in the scan.
+- `ye-sha-63a-mid-01` · 63a "לא יצא האיש לא בסיף" → ? ? — Citation unreadable in the scan.
+- `ye-sha-64a-mid-03` · 64a "מת אתקיש לש"ז" → Sifrei Bamidbar ? — Citation unreadable in the scan.
+- `ye-sha-68a-yt-03` · 68a "ולבר קפרא" → Jerusalem Talmud ? ? — Citation unreadable in the scan.
+
+### Source / edition / chapter mismatch
+
+The cited text is local and checked, but the passage is not there or is not a clean parallel; the reason for each row is in its review file.
+
+- Batch 1 + 1b (`raw/shabbat-2a-11b.review.md`, 10): `ye-sha-3b-yt-02`, `ye-sha-5a-bv-01`, `ye-sha-7b-yt-04`, `ye-sha-8b-yt-02`, `ye-sha-9b-yt-06`, `ye-sha-10a-yt-02`, `ye-sha-10a-yt-03`, `ye-sha-10b-mid-01`, `ye-sha-11a-mid-02`, `ye-sha-11a-mid-04`
+- Batch 2 + 2b (`raw/shabbat-11b-26a.review.md`, 43): `ye-sha-12a-yt-01`, `ye-sha-12a-yt-02`, `ye-sha-12b-mid-01`, `ye-sha-12b-bv-01`, `ye-sha-12b-bv-06`, `ye-sha-12b-bv-07`, `ye-sha-13a-mid-02`, `ye-sha-13b-bv-01`, `ye-sha-13b-mid-01`, `ye-sha-14a-yt-01`, `ye-sha-14a-bv-01`, `ye-sha-15b-yt-02`, `ye-sha-16a-bv-01`, `ye-sha-16a-bv-02`, `ye-sha-16a-bv-03`, `ye-sha-17a-mid-01`, `ye-sha-19a-bv-01`, `ye-sha-19a-bv-02`, `ye-sha-19a-bv-03`, `ye-sha-19a-yt-04`, `ye-sha-19a-mid-08`, `ye-sha-19a-mid-09`, `ye-sha-19a-yt-09`, `ye-sha-19a-yt-10`, `ye-sha-19a-yt-11`, `ye-sha-19b-yt-02`, `ye-sha-22a-mid-03`, `ye-sha-22b-mid-01`, `ye-sha-22b-mid-02`, `ye-sha-23a-tos-01`, `ye-sha-23a-yt-04`, `ye-sha-23b-bv-04`, `ye-sha-23b-yt-05`, `ye-sha-24a-yt-01`, `ye-sha-24a-yt-02`, `ye-sha-24a-yt-05`, `ye-sha-24b-yt-01`, `ye-sha-24b-yt-02`, `ye-sha-24b-bv-01`, `ye-sha-24b-yt-03`, `ye-sha-24b-bv-02`, `ye-sha-25a-bv-02`, `ye-sha-25a-bv-03`
+- Batch 3 + 3b (`raw/shabbat-26a-38b.review.md`, 42): `ye-sha-29b-bv-01`, `ye-sha-29b-yt-02`, `ye-sha-30a-mid-03`, `ye-sha-30a-mid-05`, `ye-sha-30a-mid-08`, `ye-sha-30a-mid-10`, `ye-sha-30a-mid-13`, `ye-sha-30a-yt-05`, `ye-sha-30b-yt-02`, `ye-sha-30b-mid-02`, `ye-sha-30b-mid-04`, `ye-sha-31a-mid-02`, `ye-sha-31a-mid-03`, `ye-sha-31b-mid-01`, `ye-sha-31b-mid-02`, `ye-sha-31b-mid-03`, `ye-sha-31b-mid-05`, `ye-sha-31b-mid-08`, `ye-sha-32a-mid-01`, `ye-sha-32a-yt-01`, `ye-sha-32a-mid-02`, `ye-sha-32b-mid-01`, `ye-sha-32b-mid-04`, `ye-sha-32b-mid-05`, `ye-sha-32b-mid-08`, `ye-sha-33b-mid-01`, `ye-sha-33b-mid-02`, `ye-sha-33b-mid-07`, `ye-sha-34b-bv-01`, `ye-sha-35a-mid-02`, `ye-sha-35a-mid-03`, `ye-sha-35a-yt-01`, `ye-sha-35a-mid-05`, `ye-sha-35a-mid-07`, `ye-sha-35a-mid-08`, `ye-sha-35a-mid-09`, `ye-sha-35b-bv-01`, `ye-sha-35b-bv-02`, `ye-sha-35b-tos-01`, `ye-sha-35b-yt-04`, `ye-sha-35b-tos-02`, `ye-sha-38b-mid-01`
+- Batch 4 + 4b (`raw/shabbat-39a-49b.review.md`, 14): `ye-sha-39b-bv-01`, `ye-sha-41b-bv-02`, `ye-sha-41b-bv-03`, `ye-sha-42a-yt-01`, `ye-sha-42a-bv-01`, `ye-sha-43a-yt-01`, `ye-sha-43a-yt-02`, `ye-sha-44a-bv-01`, `ye-sha-45a-bv-02`, `ye-sha-45a-mid-01`, `ye-sha-45a-mid-02`, `ye-sha-45b-bv-02`, `ye-sha-46b-yt-01`, `ye-sha-49a-yt-02`
+- Batch 5 + 5b (`raw/shabbat-50a-54a.review.md`, 9): `ye-sha-50b-yt-01`, `ye-sha-50b-tos-01`, `ye-sha-51b-yt-01`, `ye-sha-52a-bv-01`, `ye-sha-52b-yt-01`, `ye-sha-52b-yt-03`, `ye-sha-52b-yt-04`, `ye-sha-53a-mid-01`, `ye-sha-53b-mid-01`
+- Batch 6 + 6b (`raw/shabbat-55a-68a.review.md`, 35): `ye-sha-55a-mid-01`, `ye-sha-55a-mid-05`, `ye-sha-55a-mid-06`, `ye-sha-55a-mid-07`, `ye-sha-55a-mid-08`, `ye-sha-55a-yt-01`, `ye-sha-55a-mid-10`, `ye-sha-55b-mid-01`, `ye-sha-55b-mid-02`, `ye-sha-55b-mid-03`, `ye-sha-55b-mid-04`, `ye-sha-55b-yt-01`, `ye-sha-56a-yt-01`, `ye-sha-56b-mid-02`, `ye-sha-56b-mid-03`, `ye-sha-56b-yt-01`, `ye-sha-58a-yt-02`, `ye-sha-58a-yt-03`, `ye-sha-60b-yt-01`, `ye-sha-60b-bv-01`, `ye-sha-60b-mid-01`, `ye-sha-62a-yt-01`, `ye-sha-62b-mid-01`, `ye-sha-62b-yt-01`, `ye-sha-62b-mid-03`, `ye-sha-62b-mid-05`, `ye-sha-63a-bv-01`, `ye-sha-63b-mid-01`, `ye-sha-64a-yt-01`, `ye-sha-64a-yt-02`, `ye-sha-64b-yt-01`, `ye-sha-65a-yt-04`, `ye-sha-66a-yt-01`, `ye-sha-67b-yt-01`, `ye-sha-67b-mid-01`
 
 ## Up Next (Active Queue)
 

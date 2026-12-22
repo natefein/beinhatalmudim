@@ -1149,3 +1149,24 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `npm run audit:quality`: 0 structural, 0 symmetry, 0 collisions, 0 category overlaps and 0 hygiene issues, with no flags on the new entries.
   - **353/353** pass; typecheck and build are clean.
 - **Reason:** It closes the rows the Batch 6 fetch was waiting on, at the same verification standard. A seed source read wrongly from the print (Sifra Shemini for Zavim) is corrected by fetching the source the verse points to, not by guessing.
+
+#### D-060: Held / Unresolved Citations Ledger (Yefeh Einayim on Shabbat)
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-059.
+- **Decision:**
+  - **Ledger.** `TASKS.md` gains a "Held / Unresolved Citations Ledger" section, and each `raw/shabbat-*.review.md` gains a matching "Ledger buckets" section. Held rows are open follow-ups, not errors: they never reach the built catalog or the audit counts.
+  - **Backfill from repo artifacts only.** Counts come from the "Needs verification" and "Recorded, not ingested" sections of the six Shabbat review files; provenance comes from this file. Every Shabbat batch since D-048 records its held rows, so the ledger starts at Batch 1. Berakhot used confidence-tier review files with no held category and is not backfilled.
+  - **Baseline (Batches 1–6b):** **184 held** = 19 unreadable / corrupted print + 153 source / edition / chapter mismatch + 12 likely slip / re-check. **163 recorded only**, kept as a separate non-error counter (Yalkut and Mishnah-only refs, עמ"ש cross-references, "ועי'" pointers, cross-Shas lists, uncorroborated Tosefta, rows cited through a Rishon).
+  - **Bucket rules:**
+    - An unreadable work, chapter or siman in the citation → unreadable.
+    - A new Tosefta target → mismatch, since it cannot become a live entry (D-052).
+    - A row whose reason names a likely slip, a passage found at another place, or a text still to fetch → re-check, marked **ready** (text now cached), **queued** (needs a Mac fetch) or **manual** (needs the scan or an uncached edition).
+    - Everything else → mismatch: the cited text is local and checked, but the passage is not there or is not clean.
+  - **Placements set by these rules:**
+    - 53b "כמה גרוע" (Batch 5, not 6) → mismatch: the scan prints פ' צ', and neither Bereshit Rabbah 90 nor 30 has the story.
+    - 59a "יכול כפה סאה" → re-check, ready: Sifra, Metzora Parashat Zavim, Chapter 7 is now cached, for Batch 7.
+    - 12b "ששכינה למעלה מראשותיו" → mismatch (edition): probably Tanchuma Buber, which is not available to fetch.
+  - **Upkeep:** the ledger and the review sections are rebuilt together from the review files whenever a review file changes.
+- **Tests:** no data change. `npm run audit:quality` is unchanged (0 issues); **353/353** pass; typecheck clean.
+- **Reason:** It tracks manual follow-ups in one place without counting them as catalog errors.

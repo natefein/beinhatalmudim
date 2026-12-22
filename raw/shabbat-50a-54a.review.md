@@ -77,3 +77,9 @@ Seed: 51 citation rows + 4 Rashi/Tosafot anchors (`raw/shabbat-50a-54a.yefeh-ein
 ## Batch 5b
 
 The 10-request fetch (JT Maasrot 1, Shabbat 6, Ketubot 13; Shevuot 11a, Avodah Zarah 18a; Bereshit Rabbah 90, Midrash Tehillim 12, Midrash Tanchuma, Mishpatim) landed with 0 errors. Of its 8 rows, the four "כל מי שאפשר למחות" rows became new parallels on 54b:20 (Tanchuma Mishpatim 7:3, Avodah Zarah 18a:3, JT Ketubot 13:1:2, Midrash Tehillim 12:2); the other four stay held with reasons above. `Bereshit Rabbah 30` is added to the fetch script for the 53b row.
+
+## Ledger buckets
+
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 9 = unreadable 0 + source/edition/chapter mismatch 9 + likely slip / re-check 0. Recorded only (non-error): 9.
+
+- Source / edition / chapter mismatch (9): `ye-sha-50b-yt-01`, `ye-sha-50b-tos-01`, `ye-sha-51b-yt-01`, `ye-sha-52a-bv-01`, `ye-sha-52b-yt-01`, `ye-sha-52b-yt-03`, `ye-sha-52b-yt-04`, `ye-sha-53a-mid-01`, `ye-sha-53b-mid-01`
