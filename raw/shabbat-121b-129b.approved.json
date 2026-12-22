@@ -7,8 +7,9 @@
   "approvedDate": "2026-12-22",
   "status": "approved",
   "notes": [
-    "13 net-new parallels and 25 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-121b-129b.review.md.",
-    "The 121b rows continue the 121b rows of Batch 9 (raw/shabbat-99a-121b.*)."
+    "16 net-new parallels and 25 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-121b-129b.review.md.",
+    "The 121b rows continue the 121b rows of Batch 9 (raw/shabbat-99a-121b.*).",
+    "Batch 10b (D-070): the three rows queued for a fetch are resolved, and both D-050 credits (123b:14, 127b:17) are confirmed against local text (D-062)."
   ],
   "entries": [
     {
@@ -352,6 +353,88 @@
       "note": null,
       "verification": "Bavli Yevamot 72a:3: \"והאידנא דדשו בה רבים, שומר פתאים ה'\" = Bavli 129b:5.",
       "numberingNote": "Yefeh Einayim prints יבמות דע\"ג; the words are at Yevamot 72a:3 (D-054)."
+    },
+    {
+      "id": "ye-sha-125a-mid-01",
+      "seedIds": [
+        "ye-sha-125a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "125a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 125a:8"
+      },
+      "sourceAnchor": "מחוסר נתיצה טמא",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Shemini, Chapter 10:7",
+        "work": "Sifra, Shemini, Chapter",
+        "section": "10",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "ספרא, שמיני, פרק י ז׳"
+      },
+      "rawCitation": "ספרא שמיני פרק י' (הגרל\"ב)",
+      "note": null,
+      "verification": "Sifra, Shemini, Chapter 10:7 (Batch 10b fetch): \"יתץ טמאים – את שיש לו נתיצה יש לו טומאה, את שאין לו נתיצה אין לו טומאה\" = R. Yehuda's reading of the verse at Bavli 125a:8 (\"מחוסר נתיצה — טמא, שאין מחוסר נתיצה — טהור\"). The same words open 10:9."
+    },
+    {
+      "id": "ye-sha-127a-mid-02",
+      "seedIds": [
+        "ye-sha-127a-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "127a",
+        "startSegment": 15,
+        "endSegment": 15,
+        "canonicalRef": "Shabbat 127a:15"
+      },
+      "sourceAnchor": "אלו דברים שאדם",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Avot DeRabbi Natan 40:1",
+        "work": "Avot DeRabbi Natan",
+        "section": "40",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "אבות דרבי נתן מ׳:א׳"
+      },
+      "rawCitation": "אדר\"נ פ\"מ",
+      "note": null,
+      "verification": "Avot DeRabbi Natan 40:1 (Batch 10b fetch): \"אוכל פירותיהן בעולם הזה והקרן קיימת לעולם הבא. אלו הן כבוד אב ואם וגמילות חסדים והבאת שלום בין אדם לחבירו ותלמוד תורה כנגד כולם\" = the mishnah quoted at Bavli 127a:15."
+    },
+    {
+      "id": "ye-sha-128a-mid-01",
+      "seedIds": [
+        "ye-sha-128a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "128a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 128a:3"
+      },
+      "sourceAnchor": "דבר שיש בו צורה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Devarim 107:4",
+        "work": "Sifrei Devarim",
+        "section": "107",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "ספרי דברים ק״ז:ד׳"
+      },
+      "rawCitation": "ספרי ראה (הגרל\"ב)",
+      "note": null,
+      "verification": "Sifrei Devarim 107:4 (Batch 10b fetch): \"וצרת הכסף … רבי עקיבה אומר: דבר שיש עליו צורה, פרט לסימון שאין עליו צורה\" = Bavli 128a:3 (\"שפדאו על גבי אסימון … דבר שיש בו צורה\").",
+      "numberingNote": "Yefeh Einayim prints ספרי ראה with no siman; the wording fixes it as Sefaria 107:4."
     }
   ],
   "corroborations": [
@@ -463,7 +546,7 @@
       "sourceAnchor": "קנים ומקלות",
       "existingId": "p-shabbat-123b.14--jerusalem-talmud-pesachim-5.9.2",
       "rawCitation": "ירושלמי פסחים פ\"ה ה\"ט (הגרל\"ב)",
-      "verification": "JT Pesachim 5:9 (פסחים פ\"ה ה\"ט) on \"קנים ומקלות\" (Bavli 123b:14). Text not local; the existing link joins the anchor line to the exact cited section (D-050). JT Pesachim 5 is added to the fetch (D-062)."
+      "verification": "JT Pesachim 5:9:2 (Batch 10b fetch): \"רבי זעירא בשם רבי אלעזר. קנים ומקלות קודם להתרת הכלים נשנו\" (Bavli 123b:14). Credited in D-069 through D-050; confirmed against the local text (D-062)."
     },
     {
       "seedIds": [
@@ -574,7 +657,7 @@
       "sourceAnchor": "דא\"ר אבהו",
       "existingId": "p-shabbat-127b.1_21--jerusalem-talmud-challah-1.3.4",
       "rawCitation": "חלה פ\"א ה\"ג",
-      "verification": "JT Challah 1:3 (חלה פ\"א ה\"ג) on \"דא\"ר אבהו\" (Bavli 127b:17). Text not local; the existing link joins the anchor line to the exact cited section (D-050). JT Challah 1 is added to the fetch (D-062)."
+      "verification": "JT Challah 1:3:4 (Batch 10b fetch): \"דאמר רבי אבהו בשם רבי שמעון בן לקיש מעשר ראשון שהקדימו בשיבלין פטור מתרומה גדולה\" (Bavli 127b:17). Credited in D-069 through D-050; confirmed against the local text (D-062)."
     },
     {
       "seedIds": [

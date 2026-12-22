@@ -1,10 +1,10 @@
-# Yefeh Einayim on Shabbat 121b–129b — review (Batch 10)
+# Yefeh Einayim on Shabbat 121b–129b — review (Batch 10 + 10b)
 
-Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 47 seed rows = 13 behind the 13 net-new parallels + 25 behind the 25 corroborations + 4 still needing verification + 5 recorded only. Status: approved (`raw/shabbat-121b-129b.approved.json`).
+Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 47 seed rows = 16 behind the 16 net-new parallels + 25 behind the 25 corroborations + 1 still needing verification + 5 recorded only. Status: approved (`raw/shabbat-121b-129b.approved.json`).
 
 Seed: 47 citation rows (`raw/shabbat-121b-129b.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (13) — provenance `yefeh-einayim`
+## Net-new parallels (16) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -21,6 +21,9 @@ Seed: 47 citation rows (`raw/shabbat-121b-129b.yefeh-einayim.json`). Pure Rishon
 | Shabbat 128a:6 | Jerusalem Talmud Shabbat 18:1:9 | והוא דאית לי' נעמיות | JT 18:1:9: "אם בשיש לו מאותו המין … מכיון שיש לו מאותו המין כמי שאותו המין מצוי בשוק", whether the owner must have the animal, as at Bavli 128a:6 ("והוא דאית ליה נעמיות"). |
 | Shabbat 128a:14 | Jerusalem Talmud Sheviit 7:1:10 | סיאה צתרי | JT Shevi'it 7:1:10: "הסיאה צתרה. אזוב איזובא. קורנית קורניתא" = Bavli 128a:14. |
 | Shabbat 129b:5 | Yevamot 72a:3 | דדשו בי' רבים | Bavli Yevamot 72a:3: "והאידנא דדשו בה רבים, שומר פתאים ה'" = Bavli 129b:5. Yefeh Einayim prints יבמות דע"ג; the words are at Yevamot 72a:3 (D-054). |
+| Shabbat 125a:8 | Sifra, Shemini, Chapter 10:7 | מחוסר נתיצה טמא | Sifra, Shemini, Chapter 10:7 (Batch 10b fetch): "יתץ טמאים – את שיש לו נתיצה יש לו טומאה, את שאין לו נתיצה אין לו טומאה" = R. Yehuda's reading of the verse at Bavli 125a:8 ("מחוסר נתיצה — טמא, שאין מחוסר נתיצה — טהור"). The same words open 10:9. |
+| Shabbat 127a:15 | Avot DeRabbi Natan 40:1 | אלו דברים שאדם | Avot DeRabbi Natan 40:1 (Batch 10b fetch): "אוכל פירותיהן בעולם הזה והקרן קיימת לעולם הבא. אלו הן כבוד אב ואם וגמילות חסדים והבאת שלום בין אדם לחבירו ותלמוד תורה כנגד כולם" = the mishnah quoted at Bavli 127a:15. |
+| Shabbat 128a:3 | Sifrei Devarim 107:4 | דבר שיש בו צורה | Sifrei Devarim 107:4 (Batch 10b fetch): "וצרת הכסף … רבי עקיבה אומר: דבר שיש עליו צורה, פרט לסימון שאין עליו צורה" = Bavli 128a:3 ("שפדאו על גבי אסימון … דבר שיש בו צורה"). Yefeh Einayim prints ספרי ראה with no siman; the wording fixes it as Sefaria 107:4. |
 
 ## Corroborations (25) — `alsoAttestedBy: yefeh-einayim` on both directions
 
@@ -36,7 +39,7 @@ Seed: 47 citation rows (`raw/shabbat-121b-129b.yefeh-einayim.json`). Pure Rishon
 | Shabbat 123a:4 | `p-shabbat-123a.4--jerusalem-talmud-beitzah-1.6.2` | הכל מודים בסיכי | JT Beitzah 1:6:2 has the mishnah of the pestle (Bavli 123a:4) with Rav's saying: "מודין חכמים לרבי נחמיה בזיירה ומזורה ובוכנה. בזיירה. דו עצר ביה" (Bavli 123a:5). |
 | Shabbat 123a:8 | `p-shabbat-123a.1_18--jerusalem-talmud-kilayim-1.9.3` | פגה שטמנה בתבן | JT Kilayim 1:9:3: "תני פגה שטמנה בטבל וחררה שטמנה בגחלים … רבי לעזר בן תדאי אמר" (Bavli 123a:8-9). |
 | Shabbat 123a:8 | `p-shabbat-123a.1_18--jerusalem-talmud-pesachim-2.4.6` | פגה שטמנה בתבן | JT Pesachim 2:4:6: "תני. פגה שטמנה בתבן וחררה שטמנה בגחלים. אם היו מקצתן מגולין ניטלין בשבת" (Bavli 123a:8). |
-| Shabbat 123b:14 | `p-shabbat-123b.14--jerusalem-talmud-pesachim-5.9.2` | קנים ומקלות | JT Pesachim 5:9 (פסחים פ"ה ה"ט) on "קנים ומקלות" (Bavli 123b:14). Text not local; the existing link joins the anchor line to the exact cited section (D-050). JT Pesachim 5 is added to the fetch (D-062). |
+| Shabbat 123b:14 | `p-shabbat-123b.14--jerusalem-talmud-pesachim-5.9.2` | קנים ומקלות | JT Pesachim 5:9:2 (Batch 10b fetch): "רבי זעירא בשם רבי אלעזר. קנים ומקלות קודם להתרת הכלים נשנו" (Bavli 123b:14). Credited in D-069 through D-050; confirmed against the local text (D-062). |
 | Shabbat 124a:2 | `p-shabbat-124a.2_3--jerusalem-talmud-shabbat-17.1.4` | דאמר ר' ינאי | JT 17:1:4: "דבי רבי ינאי אמרי. בחצר שלא עיריבה היא מתניתא. אם בחצר שלא עיריבה הדא היא דתנינן. הרי היא ככל הכלים ומיטלטלת בחצר" (Bavli 124a:2 and R. Yannai at 124a:4). |
 | Shabbat 124a:9 | `p-shabbat-124a.1_20--jerusalem-talmud-shabbat-17.4.2` | ר' נחמיה אומר | JT 17:4:2: "רבי נחמיה אומר אין ניטלין אלא לצורך גופו ולצורך מקומו" (Bavli 124a:8-9). |
 | Shabbat 124a:17 | `p-shabbat-124a.1_20--jerusalem-talmud-pesachim-3.3.10` | אותו ואת בנו | JT Pesachim 3:3:10: "אתו ואת בנו שנפלו לבור. רבי אליעזר אומר … רבי יושוע אומר" (Bavli 124a:17). Yefeh Einayim prints פסחים פ"ו ה"ג and corrects it to פ"ג ה"ג; Sefaria 3:3:10. |
@@ -47,19 +50,16 @@ Seed: 47 citation rows (`raw/shabbat-121b-129b.yefeh-einayim.json`). Pure Rishon
 | Shabbat 126a:5 | `p-shabbat-126a.5--jerusalem-talmud-shabbat-17.3.2` | קנה שהתקינו | JT 17:3:2: "קנה שהתקינו להיות פוקק בו החלון … מכיון שניטלו וניתנו לתוך ידו נעשה כמפתח" (Bavli 126a:5). |
 | Shabbat 126b:11 | `p-shabbat-126b.1_18--jerusalem-talmud-shekalim-3.2.2` | מפנין | JT Shekalim 3:2:2: "כמה הוא שיעורן של שלש קופות … בשלש קופות של שלש שלש סאין" (Bavli 126b:11, "ארבע וחמש קופות"; the passage Tosafot cite). |
 | Shabbat 127a:14 | `p-shabbat-127a.14--devarim-rabbah-1.15` | אלו דברים שאדם | Devarim Rabbah 1:15: "אלו דברים שאדם אוכל פרותיהם בעולם הזה והקרן קימת לעולם הבא כבוד אב ואם וכו'" (Bavli 127a:14-15). |
-| Shabbat 127b:17 | `p-shabbat-127b.1_21--jerusalem-talmud-challah-1.3.4` | דא"ר אבהו | JT Challah 1:3 (חלה פ"א ה"ג) on "דא"ר אבהו" (Bavli 127b:17). Text not local; the existing link joins the anchor line to the exact cited section (D-050). JT Challah 1 is added to the fetch (D-062). |
+| Shabbat 127b:17 | `p-shabbat-127b.1_21--jerusalem-talmud-challah-1.3.4` | דא"ר אבהו | JT Challah 1:3:4 (Batch 10b fetch): "דאמר רבי אבהו בשם רבי שמעון בן לקיש מעשר ראשון שהקדימו בשיבלין פטור מתרומה גדולה" (Bavli 127b:17). Credited in D-069 through D-050; confirmed against the local text (D-062). |
 | Shabbat 128a:4 | `p-shabbat-128a.4--jerusalem-talmud-shabbat-18.1.8` | מטלטלין את החצב | JT 18:1:8: "מטלטלין החרדל מפני שהוא מאכל יונים. ואת החצב מפני שהוא מאכל צבאים. ואת הזכוכית מפני שהוא מאכל נעמיות" (Bavli 128a:4, where the last clause is Rabban Shimon ben Gamliel's). |
 | Shabbat 129a:10 | `p-shabbat-129a.10--jerusalem-talmud-shabbat-18.3.4` | עושין מדורה לחי' | JT 18:3:4: "שמואל אמר. עושין לה מדורה אפילו בתקופת תמוז" (Bavli 129a:10). |
 | Shabbat 129b:13 | `p-shabbat-129b.13--jerusalem-talmud-shabbat-18.3.6` | בנות מלכים טומנין | JT 18:3:6: "השיליא הזאת בשבת עשירין טומנין אותן בשמן. והעניים טומנין אותן בתבן וחול" (Bavli 129b:13). |
 
-## Needs verification (4)
+## Needs verification (1)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
-| ye-sha-125a-mid-01 | 125a | מחוסר נתיצה טמא | Sifra, Shemini, Chapter 10 | Sifra, Shemini, Chapter 10 is not in the local cache, and no local work has "מחוסר נתיצה" on the oven; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 10b). |
 | ye-sha-126b-yt-01 | 126b | ר' יוחנן ס"ל כותי' בחדא | Jerusalem Talmud Shabbat 4:2 | An inference about R. Yochanan's view from JT 4:2:10 ("עד שיהא עליהן תואר כלי"), not a parallel passage for 126b:3; the segment is credited on 125b:7. |
-| ye-sha-127a-mid-02 | 127a | אלו דברים שאדם | Avot DeRabbi Natan 40 | Avot DeRabbi Natan 40 is not in the local cache; added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 10b). |
-| ye-sha-128a-mid-01 | 128a | דבר שיש בו צורה | Sifrei Devarim ? | Citation unreadable as a section: "ספרי ראה" is printed with no siman. No local work has "דבר שיש בו צורה"; Sifrei Devarim 107 ("וצרת הכסף") is added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 10b) to check the wording. |
 
 ## Recorded, not ingested (5)
 
@@ -77,13 +77,15 @@ Seed: 47 citation rows (`raw/shabbat-121b-129b.yefeh-einayim.json`). Pure Rishon
 - Yerushalmi rows printed only as "בירושלמי" carry the current chapter of JT Shabbat (16 at 121b–122b, 17 at 122b–126b, 18 at 126b–129b); 121b "פעם אחת נפל" is JT 14:1:3, and 124b "מסיקין בכלים" is Rav's saying at JT 2:3:6.
 - Numbering (D-054): 127a prints תנחומא תשא י"ד (the wording is in Yitro 14:1, found by a search of every local work, D-068); 129b prints יבמות דע"ג (the words are at 72a:3), and "שם דמ"ב" on the next line is Yevamot 12b; 124a prints פסחים פ"ו ה"ג and corrects it to פ"ג ה"ג.
 - 128a "סיאה צתרי": Sefaria links the page to JT Shevi'it 7:1:9; the names of the herbs are in 7:1:10, so the row is a new pair with that segment.
-- 123b "קנים ומקלות" → JT Pesachim 5:9:2 and 127b "דא"ר אבהו" → JT Challah 1:3:4 rest on D-050; JT Pesachim 5 and JT Challah 1 are only partly local and are in the Batch 10b fetch so they can be re-checked (D-062).
+- 123b "קנים ומקלות" → JT Pesachim 5:9:2 and 127b "דא"ר אבהו" → JT Challah 1:3:4 rested on D-050 in D-069; Batch 10b confirms both against the local text (D-062).
 - Flagged for manual spot-check (seed `verify`): ye-sha-121b-yt-03 (halakha), ye-sha-122b-yt-01 (halakha), ye-sha-123a-yt-02 (halakha), ye-sha-123b-yt-01 (halakha), ye-sha-124b-yt-01 (halakha), ye-sha-124b-yt-02 (chapter / halakha), ye-sha-124b-yt-03 (halakha), ye-sha-125b-yt-01 (halakha), ye-sha-125b-yt-02 (halakha), ye-sha-126a-yt-01 (halakha), ye-sha-126a-yt-02 (halakha), ye-sha-126b-yt-01 (halakha), ye-sha-126b-yt-02 (halakha), ye-sha-126b-yt-03 (halakha), ye-sha-128a-mid-01 (siman), ye-sha-128a-yt-01 (halakha), ye-sha-128a-yt-02 (halakha), ye-sha-129a-yt-01 (halakha), ye-sha-129b-yt-01 (halakha), ye-sha-129b-yt-02 (halakha).
+
+## Batch 10b (D-070)
+
+The Batch 10b fetch landed with no errors and completes JT Pesachim 5 and JT Challah 1. Three new parallels: 125a:8 → Sifra, Shemini, Chapter 10:7; 127a:15 → Avot DeRabbi Natan 40:1; 128a:3 → Sifrei Devarim 107:4 (printed "ספרי ראה" with no siman). Both D-050 credits are confirmed. No Batch 10 row is waiting on a fetch; 126b "ר' יוחנן ס"ל כותי'" stays held.
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 4 = unreadable 1 + source/edition/chapter mismatch 1 + likely slip / re-check 2. Recorded only (non-error): 5.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 1 = unreadable 0 + source/edition/chapter mismatch 1 + likely slip / re-check 0. Recorded only (non-error): 5.
 
-- Unreadable / corrupted print (1): `ye-sha-128a-mid-01`
 - Source / edition / chapter mismatch (1): `ye-sha-126b-yt-01`
-- Likely slip / re-check (2): `ye-sha-125a-mid-01`, `ye-sha-127a-mid-02`

@@ -1447,3 +1447,26 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/ui.test.tsx`: 431 over 2a–129b.
   - **361/361** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It extends Shabbat coverage to 129b at the same verification standard.
+
+#### D-070: Yefeh Einayim on Shabbat — Batch 10b resolution pass
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-069.
+- **Decision:**
+  - **Fetch.** The Batch 10b Mac fetch finished with 305 cached, 6 downloaded and 0 errors: JT Pesachim 5 and JT Challah 1 (both now complete), Sifra, Shemini, Chapter 10, Avot DeRabbi Natan 40, Sifrei Devarim 107, and Tractate Kallah under the title corrected in D-068.
+  - **D-050 credits confirmed (D-062).** 123b:14 → JT Pesachim 5:9:2 ("קנים ומקלות קודם להתרת הכלים נשנו") and 127b:17 → JT Challah 1:3:4 ("מעשר ראשון שהקדימו בשיבלין פטור מתרומה גדולה").
+  - **Held rows resolved: 3 net-new** parallels. Batch 10 now has 16 net-new and 25 corroborations.
+    - 125a:8 → Sifra, Shemini, Chapter 10:7 ("את שיש לו נתיצה יש לו טומאה"; the same words open 10:9).
+    - 127a:15 → Avot DeRabbi Natan 40:1 (the mishnah of "אלו דברים").
+    - 128a:3 → Sifrei Devarim 107:4 (R. Akiva's "דבר שיש עליו צורה"). The print gives ספרי ראה with no siman; the wording fixes it (numbering note).
+  - **Still held.** 126b "ר' יוחנן ס"ל כותי'" → JT 4:2 (an inference); 116b:1 and 69a:2 (D-061). 13a and 16b are untouched.
+  - **Ledger (D-060).** 259 held = 22 unreadable + 229 mismatch + 8 re-check; 307 recorded only. Batch 10: 1 held (mismatch). No Batch 9 or Batch 10 row is waiting on a fetch.
+- **Totals:**
+    - Shabbat Yefeh Einayim **434** over `2a–129b`.
+    - Yefeh Einayim **678**; **54,154** parallels; **8,447** data files.
+    - `/updates` shows Shabbat as "434 · in progress · 2a–129b" / "בתהליך · ב׳ ע״א–קכ״ט ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 10 has 16 entries + 25 corroborations. The Shabbat count is 32 + 40 + 53 + 26 + 17 + 8 + 42 + 71 + 121 + 24.
+  - `tests/ui.test.tsx`: 434 over 2a–129b.
+  - **361/361** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It closes the Batch 10 queue and replaces the last link-only credits of the batch with verified text.
