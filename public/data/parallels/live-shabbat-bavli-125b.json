@@ -217,7 +217,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.2.10",
     "reverseId": "p-jerusalem-talmud-shabbat-4.2.10--shabbat-125b.1_14",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "א\"ר חנינא פ\"א"
+      }
+    ]
   },
   {
     "id": "p-shabbat-125b.1_14--jerusalem-talmud-shabbat-4.2.8",
@@ -249,6 +255,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.2.8",
     "reverseId": "p-jerusalem-talmud-shabbat-4.2.8--shabbat-125b.1_14",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-125b.4--jerusalem-talmud-shabbat-17.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "125b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 125b:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "17:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 17:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כיון דהדקה שוי' דופן",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.17.6.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-17.6.2--shabbat-125b.4",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-125b.7--shabbat-50a.10",

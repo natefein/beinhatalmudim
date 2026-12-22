@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.3.6",
     "reverseId": "p-jerusalem-talmud-shabbat-2.3.6--shabbat-124b.1_23",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מסיקין בכלים"
+      }
+    ]
   },
   {
     "id": "p-shabbat-124b.9_11--chullin-14b.6_7",
@@ -93,6 +99,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.17.5.1",
     "reverseId": "p-jerusalem-talmud-shabbat-17.5.1--shabbat-124b.9_11",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-124b.11--jerusalem-talmud-shabbat-17.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "124b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 124b:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "17:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 17:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ושל זכוכית כדי לצוק",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.17.5.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-17.5.2--shabbat-124b.11",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-124b.11--tosefta-shabbat-15.9",
@@ -187,7 +223,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.3.4",
     "reverseId": "p-jerusalem-talmud-beitzah-4.3.4--shabbat-124b.16_17",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מסיקין בכלים"
+      }
+    ]
   },
   {
     "id": "p-shabbat-124b.18_19--beitzah-31b.7",
@@ -291,5 +333,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.15.2",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 15:2"
+  },
+  {
+    "id": "p-shabbat-124b.22--vayikra-rabbah-15.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "124b",
+      "startSegment": 22,
+      "endSegment": 22,
+      "canonicalRef": "Shabbat 124b:22"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Vayikra Rabbah",
+      "sectionId": "Vayikra Rabbah 15",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Vayikra Rabbah 15:4",
+      "heRef": "ויקרא רבה ט״ו:ד׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "היא ושבריה מותר לטלטלה",
+    "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.15.4",
+    "reverseId": null,
+    "snippetId": "Vayikra Rabbah 15:4",
+    "provenance": "yefeh-einayim"
   }
 ]

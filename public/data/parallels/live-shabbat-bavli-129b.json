@@ -31,6 +31,36 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-129b.5--yevamot-72a.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "129b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 129b:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "72a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Yevamot 72a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "דדשו בי' רבים",
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.72a.3",
+    "reverseId": "p-yevamot-72a.3--shabbat-129b.5",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-129b.13--jerusalem-talmud-shabbat-18.3.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -59,7 +89,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.18.3.6",
     "reverseId": "p-jerusalem-talmud-shabbat-18.3.6--shabbat-129b.13",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בנות מלכים טומנין"
+      }
+    ]
   },
   {
     "id": "p-shabbat-129b.13--tosefta-shabbat-lieberman-15.3",

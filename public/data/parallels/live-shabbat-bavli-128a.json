@@ -188,7 +188,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.18.1.8",
     "reverseId": "p-jerusalem-talmud-shabbat-18.1.8--shabbat-128a.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מטלטלין את החצב"
+      }
+    ]
   },
   {
     "id": "p-shabbat-128a.4--tosefta-shabbat-lieberman-14.8",
@@ -260,6 +266,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.15.10",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 15:10"
+  },
+  {
+    "id": "p-shabbat-128a.6--jerusalem-talmud-shabbat-18.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "128a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 128a:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "18:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Shabbat 18:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "והוא דאית לי' נעמיות",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.18.1.9",
+    "reverseId": "p-jerusalem-talmud-shabbat-18.1.9--shabbat-128a.6",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-128a.7_8--bava-metzia-113b.12_13",
@@ -464,5 +500,35 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Shabbat 14:11:4",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.14.11.4"
+  },
+  {
+    "id": "p-shabbat-128a.14--jerusalem-talmud-sheviit-7.1.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "128a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Shabbat 128a:14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sheviit",
+      "sectionId": "7:1",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Sheviit 7:1:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "סיאה צתרי",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sheviit.7.1.10",
+    "reverseId": "p-jerusalem-talmud-sheviit-7.1.10--shabbat-128a.14",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   }
 ]

@@ -64,6 +64,36 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-17.4.2--shabbat-123b.10_11",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "17:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 17:4:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "123b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 123b:10-11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.123b.10-11",
+    "reverseId": "p-shabbat-123b.10_11--jerusalem-talmud-shabbat-17.4.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-17.4.2--shabbat-124a.1_20",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -92,6 +122,11 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.124a.1-20",
     "reverseId": "p-shabbat-124a.1_20--jerusalem-talmud-shabbat-17.4.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   }
 ]

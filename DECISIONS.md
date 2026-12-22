@@ -1419,3 +1419,31 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/ui.test.tsx`: 410 over 2a–121b.
   - **359/359** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It closes the Batch 9 queue, checks the 121a credit against the page the print names, and shows that rows from early batches can be recovered by a wording search across all local texts.
+
+#### D-069: Yefeh Einayim on Shabbat — Batch 10 (121b–129b)
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-068.
+- **Decision:**
+  - **Source.** 47 citation rows from four digital page images, 121b (continued from Batch 9) to 129b (`raw/shabbat-121b-129b.yefeh-einayim.json`), verified against local text only (`raw/shabbat-121b-129b.review.md`, `.approved.json`). The 121b Yerushalmi ids start at `yt-03`, after the two Batch 9 rows. Yefeh Einayim's own cross-references, notes on Rishonim and the She'iltot reference on 127b are in the seed's scope notes, not rows.
+  - **Result:** **13 net-new** parallels and **25 corroborations** (`alsoAttestedBy` on both sides), **4 held**, **5 recorded only** (3 phrase lists, 1 Yalkut, and JT Terumot 8:3:26 on 129b, the same verse in another story, D-049).
+    - Net-new:
+      - JT Shabbat 14:1:3 on 121b:8; 17:2:4 on 123b:11; 17:4:2 on 123b:10-11; 17:2:2 on 124a:6; 17:5:2 on 124b:11; 17:6:2 on 125b:4; 18:1:2 on 126b:11; 18:1:9 on 128a:6.
+      - Vayikra Rabbah 15:4 on 124b:22; Midrash Tanchuma, Yitro 14:1 on 127a:15.
+      - JT Bikkurim 2:3:2 on 127b:17; JT Shevi'it 7:1:10 on 128a:14; Bavli Yevamot 72a:3 on 129b:5.
+    - 124b:11 → JT 17:5:2 and 128a:6 → JT 18:1:9 are the loosest pairs: the Yerushalmi treats the same mishnah or question in other words. Both pass the audit gate, Yefeh Einayim cites both, and the product owner approved them.
+    - Two corroborations rest on D-050 and are in the Batch 10b fetch so they can be re-checked (D-062): 123b:14 → JT Pesachim 5:9:2 and 127b:17 → JT Challah 1:3:4.
+  - **Numbering notes (D-054).** 127a prints תנחומא תשא י"ד; the wording is in Yitro 14:1, found by a search of every local work (D-068). 129b prints יבמות דע"ג; the words are at 72a:3, and "שם דמ"ב" on the next line is Yevamot 12b. 124a prints פסחים פ"ו ה"ג and corrects it to פ"ג ה"ג.
+  - **Held.** 125a → Sifra, Shemini, Chapter 10 and 127a → Avot DeRabbi Natan 40 (not cached); 128a "ספרי ראה" (no siman printed); 126b "ר' יוחנן ס"ל כותי'" → JT 4:2 (an inference, not a passage). The D-061 holds on 116b:1 and 69a:2 are unchanged. 13a and 16b are untouched: the page with them is not in this batch.
+  - **Fetch (Batch 10b).** `scripts/fetch-shabbat-ye-texts.ts` adds JT Pesachim 5 and JT Challah 1 (both only partly cached); Sifra, Shemini, Chapter 10; Avot DeRabbi Natan 40; Sifrei Devarim 107 (128a, to check the wording).
+  - **Ledger (D-060).** 262 held = 23 unreadable + 229 mismatch + 10 re-check; 307 recorded only. Batch 10: 1 unreadable, 1 mismatch, 2 re-check.
+  - **Progress.** `raw/yefeh-einayim/progress.json`: Shabbat `2a-129b`, batch `121b-129b`; still 1/48 complete.
+- **Totals:**
+    - Shabbat Yefeh Einayim **431** over `2a–129b`.
+    - Yefeh Einayim **675**; **54,151** parallels; **8,447** data files.
+    - `/updates` shows Shabbat as "431 · in progress · 2a–129b" / "בתהליך · ב׳ ע״א–קכ״ט ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: a Batch 10 block (13 entries + 25 corroborations; two more tests). The Shabbat count is 32 + 40 + 53 + 26 + 17 + 8 + 42 + 71 + 121 + 21.
+  - `tests/ui.test.tsx`: 431 over 2a–129b.
+  - **361/361** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It extends Shabbat coverage to 129b at the same verification standard.

@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.3.3.10",
     "reverseId": "p-jerusalem-talmud-pesachim-3.3.10--shabbat-124a.1_20",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אותו ואת בנו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-124a.1_20--jerusalem-talmud-shabbat-17.1.3",
@@ -183,7 +189,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.17.4.2",
     "reverseId": "p-jerusalem-talmud-shabbat-17.4.2--shabbat-124a.1_20",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ר' נחמיה אומר"
+      }
+    ]
   },
   {
     "id": "p-shabbat-124a.2_3--jerusalem-talmud-shabbat-17.1.4",
@@ -214,7 +226,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.17.1.4",
     "reverseId": "p-jerusalem-talmud-shabbat-17.1.4--shabbat-124a.2_3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "דאמר ר' ינאי"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-124a.6--jerusalem-talmud-shabbat-17.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "124a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 124a:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "17:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 17:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ר' נחמיה אומר",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.17.2.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-17.2.2--shabbat-124a.6",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-124a.6--jerusalem-talmud-shabbat-17.4.1",

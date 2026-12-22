@@ -59,7 +59,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.3.2.2",
     "reverseId": "p-jerusalem-talmud-shekalim-3.2.2--shabbat-126b.1_18",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מפנין"
+      }
+    ]
   },
   {
     "id": "p-shabbat-126b.6--jerusalem-talmud-shabbat-17.7.1",
@@ -92,6 +98,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.17.7.1",
     "reverseId": "p-jerusalem-talmud-shabbat-17.7.1--shabbat-126b.6",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-126b.11--jerusalem-talmud-shabbat-18.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "126b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 126b:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "18:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 18:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מפנין",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.18.1.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-18.1.2--shabbat-126b.11",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-126b.11_14--jerusalem-talmud-shabbat-18.1.1",

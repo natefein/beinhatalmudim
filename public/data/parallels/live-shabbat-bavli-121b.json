@@ -154,7 +154,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.32",
     "reverseId": "p-jerusalem-talmud-shabbat-7.2.32--shabbat-121b.1_11",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "רוק דורסו לפי תומו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-121b.4--jerusalem-talmud-shabbat-14.1.3",
@@ -192,5 +198,35 @@
         "note": "ברצו אחריו"
       }
     ]
+  },
+  {
+    "id": "p-shabbat-121b.8--jerusalem-talmud-shabbat-14.1.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "121b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 121b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "14:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 14:1:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "פעם אחת נפל",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.14.1.3",
+    "reverseId": "p-jerusalem-talmud-shabbat-14.1.3--shabbat-121b.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   }
 ]

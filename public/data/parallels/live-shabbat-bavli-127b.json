@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Challah.1.3.4",
     "reverseId": "p-jerusalem-talmud-challah-1.3.4--shabbat-127b.1_21",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "דא\"ר אבהו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-127b.2--tosefta-bava-kamma-7.9",
@@ -219,6 +225,36 @@
     "reverseId": "p-pesachim-35b.2_3--shabbat-127b.15",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-127b.17--jerusalem-talmud-bikkurim-2.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "127b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Shabbat 127b:17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bikkurim",
+      "sectionId": "2:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Bikkurim 2:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "דא\"ר אבהו",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bikkurim.2.3.2",
+    "reverseId": "p-jerusalem-talmud-bikkurim-2.3.2--shabbat-127b.17",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-127b.17_18--beitzah-13b.5_7",
