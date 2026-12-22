@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 26a–38b — review (Batch 3)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 177 seed rows = 52 behind the 48 net-new parallels + 37 behind the 33 corroborations + 48 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-26a-38b.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 177 seed rows = 53 behind the 49 net-new parallels + 37 behind the 33 corroborations + 47 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-26a-38b.approved.json`).
 
 Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.json`).
 
-## Net-new parallels (48) — provenance `yefeh-einayim`
+## Net-new parallels (49) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -56,6 +56,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 33a:2 | Avot DeRabbi Natan 38:3 | בעון עינוי הדין | Avot DeRabbi Natan 38:3: "חרב בא לעולם על עינוי הדין ועל עיוות הדין ומפני המורין בתורה שלא כהלכה" (Bavli 33a:2). |
 | Shabbat 33b:4 | Midrash Tehillim 8:3 | תינוקות | Midrash Tehillim 8:3: the infants as the guarantors at Sinai ("מי הן שאינן חייבין לך. אמר להן התינוקות") (Bavli 33b:4, children seized for the generation). |
 | Shabbat 35b:7 | Midrash Tanchuma, Matot 2:1 | שש תקיעות | Midrash Tanchuma, Matot 2:1: the Friday trumpet blasts — "וחזר ובא ותוקע שניה, הקרובין נכנסין לעיר. שלישית … ומדליקין את הנר" (Bavli 35b:4-7). |
+| Shabbat 32b:3-5 | Tractate Kallah 4:6 | דברי ר"א בר"ש | Tractate Kallah 4:6: "בעון מה בניו של אדם מתים ר"א אומר בעון נדרים … רבי נתן אומר בעון מזוזה … רבי נהוראי אומר בעון ציצית … רבי יהושע אומר בעון ביטול תורה" = the reasons at Bavli 32b:3-5. Yefeh Einayim prints כלה פ"א; the passage is Sefaria Tractate Kallah 4:6 (D-054). |
 
 ## Corroborations (33) — `alsoAttestedBy: yefeh-einayim` on both directions
 
@@ -95,7 +96,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 28a:4 | `p-shabbat-28a.1_8--jerusalem-talmud-shabbat-2.3.3` | עור בהמה טמאה | JT 2:3:3: the תחש and the coverings of the Tabernacle, R. Yehudah and R. Nechemiah (Bavli 28a:3-4). |
 | Shabbat 32a:8 | `p-shabbat-32a.9--jerusalem-talmud-shabbat-2.6.2` | ילדות | JT 2:6:2: "אית תניי תני. ילדות. אית תניי תני. יולדות" (Bavli 32a:8 "רבי אלעזר אומר נשים מתות ילדות"). |
 
-## Needs verification (48)
+## Needs verification (47)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -124,7 +125,6 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | ye-sha-32b-mid-01 | 32b | בעון נדרים | Vayikra Rabbah 37 | Vayikra Rabbah 37 (local since Batch 3b) has no matching passage. |
 | ye-sha-32b-mid-04 | 32b | בעון נדרים | Bamidbar Rabbah 14 | Bamidbar Rabbah 14 (local) has no "בעון נדרים" passage (Sefaria links 32b:2 to Bamidbar Rabbah 10:2). |
 | ye-sha-32b-mid-05 | 32b | בעון נדרים | Midrash Tehillim 52 | Midrash Tehillim 52 (local since Batch 3b) has no matching passage. |
-| ye-sha-32b-mid-06 | 32b | דברי ר"א בר"ש | Kallah Rabbati 1 | Kallah Rabbati 1 is not in the local cache. |
 | ye-sha-32b-mid-07 | 32b | שני אלפים וח' מאות | Pesikta Rabbati 16 | Pesikta Rabbati 16 (local) has no match; Sefaria links 32b:6 to Pesikta Rabbati 36:1 (printed פי"ו, perhaps פל"ו). |
 | ye-sha-32b-mid-08 | 32b | בעון חלה | Avot DeRabbi Natan 36 | Avot DeRabbi Natan 36 (local since Batch 3b) has no matching passage. |
 | ye-sha-32b-mid-09 | 32b | בשביל דברים שצויתי | Sifrei Devarim ? | Citation unreadable in the scan. |
@@ -164,11 +164,14 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 ## Batch 3b
 
 Batch 3b checked the held rows against the texts the Batch 3 fetch cached in `raw/ye-sources/`: 17 new parallels and 2 new corroborations, and one more row was folded into an existing corroboration. The rows still held say why above. Tosefta Sukkah 4:7 matches 35b:8 ("מקום צנוע"), but new Tosefta targets are not supported by the live pipeline.
+## D-068 re-check
+
+32b "דברי ר"א בר"ש" prints "כלה פ"א". The fetch asked for Kallah Rabbati 1, and Sefaria answered with Tractate Kallah, which is the work the print names. The passage is Tractate Kallah 4:6: a new parallel on 32b:3-5. The fetch title is corrected to "Tractate Kallah".
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 48 = unreadable 4 + source/edition/chapter mismatch 42 + likely slip / re-check 2. Recorded only (non-error): 40.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 47 = unreadable 4 + source/edition/chapter mismatch 42 + likely slip / re-check 1. Recorded only (non-error): 40.
 
 - Unreadable / corrupted print (4): `ye-sha-32a-mid-04`, `ye-sha-32b-mid-09`, `ye-sha-32b-mid-13`, `ye-sha-35b-yt-03`
 - Source / edition / chapter mismatch (42): `ye-sha-29b-bv-01`, `ye-sha-29b-yt-02`, `ye-sha-30a-mid-03`, `ye-sha-30a-mid-05`, `ye-sha-30a-mid-08`, `ye-sha-30a-mid-10`, `ye-sha-30a-mid-13`, `ye-sha-30a-yt-05`, `ye-sha-30b-yt-02`, `ye-sha-30b-mid-02`, `ye-sha-30b-mid-04`, `ye-sha-31a-mid-02`, `ye-sha-31a-mid-03`, `ye-sha-31b-mid-01`, `ye-sha-31b-mid-02`, `ye-sha-31b-mid-03`, `ye-sha-31b-mid-05`, `ye-sha-31b-mid-08`, `ye-sha-32a-mid-01`, `ye-sha-32a-yt-01`, `ye-sha-32a-mid-02`, `ye-sha-32b-mid-01`, `ye-sha-32b-mid-04`, `ye-sha-32b-mid-05`, `ye-sha-32b-mid-08`, `ye-sha-33b-mid-01`, `ye-sha-33b-mid-02`, `ye-sha-33b-mid-07`, `ye-sha-34b-bv-01`, `ye-sha-35a-mid-02`, `ye-sha-35a-mid-03`, `ye-sha-35a-yt-01`, `ye-sha-35a-mid-05`, `ye-sha-35a-mid-07`, `ye-sha-35a-mid-08`, `ye-sha-35a-mid-09`, `ye-sha-35b-bv-01`, `ye-sha-35b-bv-02`, `ye-sha-35b-tos-01`, `ye-sha-35b-yt-04`, `ye-sha-35b-tos-02`, `ye-sha-38b-mid-01`
-- Likely slip / re-check (2): `ye-sha-32b-mid-06`, `ye-sha-32b-mid-07`
+- Likely slip / re-check (1): `ye-sha-32b-mid-07`

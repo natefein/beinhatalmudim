@@ -298,10 +298,10 @@
     {
       "id": "bikkurim",
       "mode": "live",
-      "totalParallels": 185,
+      "totalParallels": 186,
       "categories": {
         "sharedMishnah": 0,
-        "directTalmud": 130,
+        "directTalmud": 131,
         "tosefta": 30,
         "midrash": 25
       },
@@ -320,19 +320,19 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 2
+          "count": 3
         }
       }
     },
     {
       "id": "shabbat",
       "mode": "live",
-      "totalParallels": 4173,
+      "totalParallels": 4180,
       "categories": {
         "sharedMishnah": 363,
-        "directTalmud": 2324,
+        "directTalmud": 2329,
         "tosefta": 981,
-        "midrash": 505
+        "midrash": 507
       },
       "sources": {
         "baseline": {
@@ -349,7 +349,7 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 403,
+          "count": 410,
           "progress": {
             "status": "in-progress",
             "pages": "2a-121b"
@@ -447,10 +447,10 @@
     {
       "id": "yoma",
       "mode": "live",
-      "totalParallels": 1829,
+      "totalParallels": 1830,
       "categories": {
         "sharedMishnah": 139,
-        "directTalmud": 925,
+        "directTalmud": 926,
         "tosefta": 390,
         "midrash": 375
       },
@@ -469,7 +469,7 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 1
+          "count": 2
         }
       }
     },
@@ -882,10 +882,10 @@
     {
       "id": "bava-kamma",
       "mode": "live",
-      "totalParallels": 1857,
+      "totalParallels": 1860,
       "categories": {
         "sharedMishnah": 255,
-        "directTalmud": 957,
+        "directTalmud": 960,
         "tosefta": 505,
         "midrash": 140
       },
@@ -904,7 +904,7 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 2
+          "count": 5
         }
       }
     },
@@ -1404,12 +1404,12 @@
   ],
   "totals": {
     "tractatesLive": 48,
-    "totalParallels": 54115,
+    "totalParallels": 54127,
     "byCategory": {
       "sharedMishnah": 5011,
-      "directTalmud": 29302,
+      "directTalmud": 29312,
       "tosefta": 11764,
-      "midrash": 8038
+      "midrash": 8040
     },
     "bySource": {
       "baseline": {
@@ -1428,7 +1428,7 @@
       },
       "yefehEinayim": {
         "tractates": 1,
-        "entries": 639,
+        "entries": 651,
         "inProgress": 1
       }
     }

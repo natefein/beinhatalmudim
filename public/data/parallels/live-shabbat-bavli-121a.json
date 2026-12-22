@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-shabbat-121a.1--yoma-8a.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "121a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 121a:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "8a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Yoma 8a:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "טבילה בזמנה מצוה",
+    "sefariaUrl": "https://www.sefaria.org/Yoma.8a.11",
+    "reverseId": "p-yoma-8a.11--shabbat-121a.1",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-121a.1_8--jerusalem-talmud-megillah-2.5.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -134,13 +164,7 @@
     "sefariaUrl": "https://www.sefaria.org/Yoma.88a.1-2",
     "reverseId": "p-yoma-88a.1_2--shabbat-121a.2",
     "snippetId": null,
-    "provenance": "mesorat-hashas",
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "טבילה בזמנה מצוה"
-      }
-    ]
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-shabbat-121a.2_3--tosefta-yoma-4.7",

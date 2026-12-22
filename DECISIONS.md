@@ -1390,3 +1390,32 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/ui.test.tsx`: 403 over 2a–121b.
   - **359/359** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It resolves the four fetched texts, settles the print readings that D-066 left open, and stops rows from being closed against chapters that are only partly cached.
+
+#### D-068: Yefeh Einayim on Shabbat — Batch 9d resolution pass and three older carryovers
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-067.
+- **Decision:**
+  - **Fetch.** The Batch 9d Mac fetch completed JT Bava Kamma 3 and 7 and JT Bikkurim 1, and added Yoma 8a and Sifra, Vayikra Dibbura DeNedavah, Chapter 9. No Batch 9 row is waiting on a fetch.
+  - **Batch 9d rows.** **6 net-new** parallels:
+    - 106a:2 → JT Bava Kamma 3:10:2 (the 105b "וכל המקלקלין" row, placed where the Bavli brings the baraita; printed פ"ג ה"ו).
+    - 105a:2 → JT Bikkurim 1:4:5 ("כי אב המון גוים נתתיך … אתה אב לכל הגוים").
+    - 108a:3 → Sifra, Vayikra Dibbura DeNedavah, Chapter 9:5 (no chapter printed; the wording fixes it).
+    - 69a:2 → JT Bava Kamma 7:2:2 and 7:4:2, the "ב' פעמים" of the print (a second seed row is added in Batch 7: 97 rows).
+    - 121a:1 → Yoma 8a:11. The print reads "ביומא דף ח' מייתי מקרא אחרינא"; D-065 had read פ"ח. Yoma 8a:9-11 has the dispute in the words of 121a:1. The Yefeh Einayim credit on the 121a:2 ↔ Yoma 88a:1-2 pair is withdrawn (D-062); the Sefaria link itself stays. Neither Yoma page brings a verse for it in the Gemara, so "מקרא אחרינא" seems to refer to the verse in Rashi. Approved by the product owner.
+  - **Older carryovers.**
+    - 13a "העוף עולה" → **1 corroboration** on the existing 13a:4 ↔ JT Terumot 1:5:4 pair. The seed reads תרומות פ"ח ה"ה, but JT Terumot 8 (Sefaria has 8:1-4, all local) has no such passage (numbering note, D-054).
+    - 16b "משום גדר מי חטאת" stays held: JT Terumot 1:5:2 has the term as the reason for another law. The print of both rows (פ"ח or פ"א) is still to be checked against the scan.
+    - 32b "דברי ר"א בר"ש" → Tractate Kallah 4:6 on 32b:3-5: **1 net-new**. "כלה פ"א" is Tractate Kallah, not Kallah Rabbati; the fetch title is corrected to "Tractate Kallah".
+  - **Held by the audit gate (D-061).** 116b:1 → JT Bava Batra 8:1:2 (unchanged) and 69a:2 → JT Shabbat 11:6:3. The second was held before because the print was read as ספ"א דשבת; the scan shows ספי"א, the end of chapter 11. The saying is there, but the pair is low overlap in both directions.
+  - **Rule.** A citation that fails at the printed chapter is searched by its wording in every local work before it is held, not only in the cited work.
+  - **Ledger (D-060).** 258 held = 22 unreadable + 228 mismatch + 8 re-check; 302 recorded only. Batch 2: 48 held; Batch 3: 47; Batch 7: 14; Batch 9: 17.
+- **Totals:**
+    - Shabbat Yefeh Einayim **410** over `2a–121b`.
+    - Yefeh Einayim **651**; **54,127** parallels; **8,447** data files.
+    - `/updates` shows Shabbat as "410 · in progress · 2a–121b" / "בתהליך · ב׳ ע״א–קכ״א ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 2 has 31 entries + 37 corroborations, Batch 3 49 + 33, Batch 7 33 + 29, Batch 9 107 + 63. The Shabbat count is 32 + 40 + 53 + 26 + 17 + 8 + 42 + 71 + 121.
+  - `tests/ui.test.tsx`: 410 over 2a–121b.
+  - **359/359** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It closes the Batch 9 queue, checks the 121a credit against the page the print names, and shows that rows from early batches can be recovered by a wording search across all local texts.

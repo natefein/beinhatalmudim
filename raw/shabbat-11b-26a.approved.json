@@ -7,9 +7,10 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "31 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
+    "31 net-new parallels and 37 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
     "Batch 2b (D-052): rows resolved against the texts of the Batch 2b fetch; Shabbat 24a (Hebrew + English) is in raw/mh-cache for the curated reverse of the 24a:5 <-> JT Berakhot 4:1:26 pair.",
-    "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1)."
+    "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1).",
+    "D-068: 13a:4 credited at JT Terumot 1:5:4 after a full-wording search."
   ],
   "entries": [
     {
@@ -1216,6 +1217,17 @@
       "rawCitation": "ירושלמי סוכה פ\"ג",
       "verification": "JT Sukkah 3:4:4: \"דמאי מדבריהן … מה דמיי אין מברכין עליו\" (Bavli 23a:8, the demai mishnah and the blessing).",
       "numberingNote": "Printed \"סוכה פ\\\"ג\"; the passage is Guggenheimer 3:4:4."
+    },
+    {
+      "seedIds": [
+        "ye-sha-13a-yt-02"
+      ],
+      "anchorLine": "Shabbat 13a:4",
+      "sourceAnchor": "העוף עולה",
+      "existingId": "p-shabbat-13a.4--jerusalem-talmud-terumot-1.5.4",
+      "rawCitation": "תרומות פ\"ח ה\"ה",
+      "verification": "JT Terumot 1:5:4: \"העוף עולה על השולחן עם הגבינה ואינו נאכל כדברי בית שמאי ובית הלל אומרים לא עולה ולא נאכל\" (Bavli 13a:4).",
+      "numberingNote": "The seed reads תרומות פ\"ח ה\"ה, but JT Terumot 8 (all of it local) has no such passage; the wording is at 1:5:4 (D-054). פ\"ח may be פ\"א in the print; not checked against the scan."
     }
   ],
   "deferred": []

@@ -7,9 +7,10 @@
   "approvedDate": "2026-12-22",
   "status": "approved",
   "notes": [
-    "31 net-new parallels and 29 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-68b-80a.review.md.",
+    "33 net-new parallels and 29 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-68b-80a.review.md.",
     "Two 68a rows printed on the 68a tail at the top of page yod-dalet are placed by the text they quote and flagged for spot-check.",
-    "Tosefta corroborations rest on verified local text; new Tosefta targets are recorded only (D-052)."
+    "Tosefta corroborations rest on verified local text; new Tosefta targets are recorded only (D-052).",
+    "D-068: the two passages in JT Bava Kamma 7 (7:2:2 and 7:4:2) are resolved on 69a:2."
   ],
   "entries": [
     {
@@ -844,6 +845,58 @@
       "rawCitation": "סופרים פ\"א ה\"ד",
       "note": null,
       "verification": "Tractate Soferim 1:4: \"כותבין על הקלף במקום בשר ועל הגויל במקום שער ואינו רשאי לשנות. הלכה למשה מסיני שאם שינה בזה ובזה אין קורין בו\" = Bavli 79b:3-4 (\"קלף — במקום בשר … שינה בזה ובזה פסול\")."
+    },
+    {
+      "id": "ye-sha-69a-yt-05",
+      "seedIds": [
+        "ye-sha-69a-yt-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 69a:2"
+      },
+      "sourceAnchor": "ששגג בקרבן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bava Kamma 7:2:2",
+        "work": "Jerusalem Talmud Bava Kamma",
+        "section": "7:2",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "ובב\"ק פ\"ז ב' פעמים",
+      "note": null,
+      "verification": "JT Bava Kamma 7:2:2 (Batch 9d fetch): \"אמר רבי אבהו בשם רבי יוחנן הזיד בחלב ושגג בקרבן מתרין בו ולוקה ומביא קרבן\" = Bavli 69a:2 (\"כגון ששגג בקרבן\")."
+    },
+    {
+      "id": "ye-sha-69a-yt-06",
+      "seedIds": [
+        "ye-sha-69a-yt-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "69a",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 69a:2"
+      },
+      "sourceAnchor": "ששגג בקרבן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bava Kamma 7:4:2",
+        "work": "Jerusalem Talmud Bava Kamma",
+        "section": "7:4",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "ובב\"ק פ\"ז ב' פעמים",
+      "note": null,
+      "verification": "JT Bava Kamma 7:4:2 (Batch 9d fetch): \"אמר רבי אבהו בשם רבי יוחנן מזיד בחלב ושוגג בקרבן מתרין בו ולוקה ומביא קרבן\" = Bavli 69a:2, the second of the two places Yefeh Einayim counts in the chapter."
     }
   ],
   "corroborations": [

@@ -7,10 +7,11 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "48 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
+    "49 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
     "Batch 3b (D-052): rows resolved against the texts of the Batch 3 fetch.",
     "Shabbat 30a, 32b, 34b and 35b (Hebrew + English) are in raw/mh-cache for the curated reverses of the Yerushalmi Berakhot pairs.",
-    "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1)."
+    "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1).",
+    "D-068: 32b:3-5 resolved in Tractate Kallah 4:6 (the text cached under the title Kallah Rabbati 1)."
   ],
   "entries": [
     {
@@ -1297,6 +1298,34 @@
       "rawCitation": "תנחומא מטות סי' ב'",
       "note": null,
       "verification": "Midrash Tanchuma, Matot 2:1: the Friday trumpet blasts — \"וחזר ובא ותוקע שניה, הקרובין נכנסין לעיר. שלישית … ומדליקין את הנר\" (Bavli 35b:4-7)."
+    },
+    {
+      "id": "ye-sha-32b-mid-06",
+      "seedIds": [
+        "ye-sha-32b-mid-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "32b",
+        "startSegment": 3,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 32b:3-5"
+      },
+      "sourceAnchor": "דברי ר\"א בר\"ש",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Tractate Kallah 4:6",
+        "work": "Tractate Kallah",
+        "section": "4",
+        "startSegment": 6,
+        "endSegment": 6,
+        "heRef": "מסכת כלה ד׳:ו׳"
+      },
+      "rawCitation": "כלה פ\"א",
+      "note": null,
+      "verification": "Tractate Kallah 4:6: \"בעון מה בניו של אדם מתים ר\"א אומר בעון נדרים … רבי נתן אומר בעון מזוזה … רבי נהוראי אומר בעון ציצית … רבי יהושע אומר בעון ביטול תורה\" = the reasons at Bavli 32b:3-5.",
+      "numberingNote": "Yefeh Einayim prints כלה פ\"א; the passage is Sefaria Tractate Kallah 4:6 (D-054)."
     }
   ],
   "corroborations": [

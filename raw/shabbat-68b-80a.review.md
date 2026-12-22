@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 68b–80a — review (Batch 7)
 
-Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 96 seed rows = 37 behind the 31 net-new parallels + 31 behind the 29 corroborations + 15 still needing verification + 13 recorded only. Status: approved (`raw/shabbat-68b-80a.approved.json`).
+Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 97 seed rows = 39 behind the 33 net-new parallels + 31 behind the 29 corroborations + 14 still needing verification + 13 recorded only. Status: approved (`raw/shabbat-68b-80a.approved.json`).
 
-Seed: 96 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
+Seed: 97 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (31) — provenance `yefeh-einayim`
+## Net-new parallels (33) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -39,6 +39,8 @@ Seed: 96 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim
 | Shabbat 72b:4 | Jerusalem Talmud Sanhedrin 7:9:3 | זיבח וקיטר וניסך | JT Sanhedrin 7:9:3: "אף על גב דרבי שמעון בן לעזר אמר. זיבח וקיטר וניסך בהעלם אחד אינו חייב אלא אחת" = Bavli 72b:4 (Rabbi Ami: "זיבח וקיטר וניסך בהעלמה אחת — אינו חייב אלא אחת"). Cited through the Penei Moshe (ה"ט / ה"י); the passage is Sefaria/Guggenheimer 7:9:3, repeated at 7:10:5. |
 | Shabbat 73b:3 | Jerusalem Talmud Sanhedrin 7:5:9 | זומר חייב משום נוטע | JT Sanhedrin 7:5:9: "רבי זעירה רב חייה בר אשי בשם כהנא. הנוטע בשבת חייב משום זורע. רבי זעורה אמר. זומר כנוטע … על דעתיה דרבי זעורה אינו חייב אלא אחת" = Bavli 73b:3. Credited in D-061 through the existing 73b → JT Sanhedrin 7:5:8 link (D-050, text not local). With the text local, 7:5:8 is about חפר חרץ נעץ, so the row becomes a new pair with 7:5:9. |
 | Shabbat 79b:3-4 | Tractate Soferim 1:4 | דוכסוסטוס במקום שער | Tractate Soferim 1:4: "כותבין על הקלף במקום בשר ועל הגויל במקום שער ואינו רשאי לשנות. הלכה למשה מסיני שאם שינה בזה ובזה אין קורין בו" = Bavli 79b:3-4 ("קלף — במקום בשר … שינה בזה ובזה פסול"). |
+| Shabbat 69a:2 | Jerusalem Talmud Bava Kamma 7:2:2 | ששגג בקרבן | JT Bava Kamma 7:2:2 (Batch 9d fetch): "אמר רבי אבהו בשם רבי יוחנן הזיד בחלב ושגג בקרבן מתרין בו ולוקה ומביא קרבן" = Bavli 69a:2 ("כגון ששגג בקרבן"). |
+| Shabbat 69a:2 | Jerusalem Talmud Bava Kamma 7:4:2 | ששגג בקרבן | JT Bava Kamma 7:4:2 (Batch 9d fetch): "אמר רבי אבהו בשם רבי יוחנן מזיד בחלב ושוגג בקרבן מתרין בו ולוקה ומביא קרבן" = Bavli 69a:2, the second of the two places Yefeh Einayim counts in the chapter. |
 
 ## Corroborations (29) — `alsoAttestedBy: yefeh-einayim` on both directions
 
@@ -74,13 +76,12 @@ Seed: 96 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim
 | Shabbat 71b:2 | `p-shabbat-71b.1_7--jerusalem-talmud-horayot-3.2.5` | אכל שני זיתי חלב | JT Horayot 3:2:5 (Batch 7b fetch): "דרבי יוחנן אמר. נתכפר מקצת החט נתכפר כולו. רבי שמעון בן לקיש אמר. נתכפר מקצת החט לא נתכפר כולו" — the positions reversed against Bavli 71b:2, as Yefeh Einayim notes ("בירושלמי איתא איפכא לר' יוחנן"). Printed "בירושלמי" in a discussion that cites הוריות פ"ג ה"ב; the passage is JT Horayot 3:2:5. |
 | Shabbat 75a:3 | `p-shabbat-75a.3--sifrei-devarim-170.3` | לא תלמד | Sifrei Devarim 170:3 (Batch 7b fetch): "לא תלמד לעשות … לעשות אי אתה למד, אבל אתה למד להורות ולהבין" (Bavli 75a:3). Yefeh Einayim prints "ספרי שופטים" with no siman; Sefaria 170:3. |
 
-## Needs verification (15)
+## Needs verification (14)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
 | ye-sha-68a-mid-02 | 68a | דהתם נמי | Sifra, Bechukotai, Chapter 12 | Sifra, Bechukotai, Chapter 12 (local since Batch 7b) is on the redemption and tithing of animals and produce; it has no "אוכל ונשמר" rule for tithes. The Maasrot row on 68a:7 is credited above. |
-| ye-sha-69a-yt-02 | 69a | ששגג בקרבן | Jerusalem Talmud Shabbat 1 | JT Shabbat 1 (local) has no "מזיד בקרבן … מתרין בו ולוקה ומביא קרבן" passage at the end of the chapter or elsewhere; the Terumot 6:1:3 row is credited above. |
-| ye-sha-69a-yt-05 | 69a | ששגג בקרבן | Jerusalem Talmud Bava Kamma 7 | Printed "ובב"ק פ"ז ב' פעמים" with no halakha; JT Bava Kamma 7 is only partly local (7:2-4 are not in the local cache), so the passage cannot be ruled out; the whole chapter is added to the fetch (Batch 9d, D-067). |
+| ye-sha-69a-yt-02 | 69a | ששגג בקרבן | Jerusalem Talmud Shabbat 11 | JT Shabbat 11:6:3 (ספי"א, the end of chapter 11) has "השוגג בחלב ומזיד בחטאת מתרין בו ולוקה ומביא קרבן", the saying credited from Terumot, Ketubot and Bava Kamma; the audit flags this pair as low overlap in both directions, so it is held (D-061). |
 | ye-sha-70a-mid-01 | 70a | מחלליה מות יומת | Mekhilta DeRabbi Yishmael, Tractate Bachodesh 7 | Mekhilta, Bachodesh 7:13 (local since Batch 7b) reads "מחלליה מות יומת" for labor at night, not for separate liability for each labor (Bavli 70a:2, Shmuel). A different exposition of the verse, not a parallel. |
 | ye-sha-70a-mid-02 | 70a | מחלליה מות יומת | Mekhilta DeRabbi Yishmael, Tractate Shabbata 1 | Mekhilta, Tractate Shabbata 1:16 (local since Batch 7b) reads "מחלליה מות יומת" for labor at night, not for separate liability (Bavli 70a:2). A different exposition, not a parallel. |
 | ye-sha-70a-mid-03 | 70a | מחלליה מות יומת | Midrash Lekach Tov, Exodus 31 | Midrash Lekach Tov, Exodus 31:14 (local since Batch 7b) reads "מחלליה" for night labor and for a Sabbath partly broken under duress, not for separate liability (Bavli 70a:2). |
@@ -117,16 +118,19 @@ Seed: 96 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim
 - Two 68a rows are printed on the 68a tail at the top of page yod-dalet: the Peah row (its dibbur is on page yod-gimel, not among the scans) and "שם. דהתם נמי" (not in the William Davidson text). Both are placed by the mishnah each one quotes (68a:5, 68a:7) and flagged for spot-check. The Batch 6 row on "ולבר קפרא" stays held: the page yod-dalet note ends "ועמש"ל תוס' ד"ה ולבר קפרא", so it is a different note.
 - 74b: the candidate list read "התולש את הכרוב"; the scan prints "התולש את הכנף". 77a: printed "דתניא רי"א" (רבי יהודה אומר), as in the William Davidson text. 70a: the dibbur reads "אמר רב קרא מחללי'"; the William Davidson text has Shmuel ("אמר שמואל, אמר קרא").
 - 77b "כל מה שברא": the reverse of Bavli 77b:6 ↔ JT Berakhot 9:2:5 lives in curated Yerushalmi Berakhot, using raw/mh-cache/Shabbat-77b.json.
-- Flagged for manual spot-check (seed `verify`): ye-sha-68a-mid-02 (Sifra node), ye-sha-68a-yt-04 (halakha), ye-sha-68a-yt-06 (dibbur (page yod-gimel)), ye-sha-69a-yt-02 (halakha (end of chapter 1)), ye-sha-69a-yt-05 (halakha), ye-sha-70a-mid-03 (chapter), ye-sha-70a-mid-06 (dibbur (printed "ר' יוסי אומר ועשה")), ye-sha-70a-yt-04 (halakha), ye-sha-70b-yt-01 (halakha), ye-sha-71a-yt-02 (halakha), ye-sha-71a-yt-03 (halakha), ye-sha-71b-yt-01 (halakha), ye-sha-72b-yt-01 (halakha), ye-sha-73b-yt-01 (halakha), ye-sha-75a-mid-01 (siman), ye-sha-75a-yl-01 (siman), ye-sha-75b-yt-05 (halakha), ye-sha-76a-yt-01 (halakha), ye-sha-76b-yt-01 (halakha), ye-sha-77b-mid-03 (chapter (print unclear, ה or ט)), ye-sha-77b-mid-08 (chapter), ye-sha-79a-yt-01 (dibbur (printed "המוציא עור בכמה") and halakha), ye-sha-79a-mid-01 (Sifra node), ye-sha-79a-mid-02 (Sifra node), ye-sha-79a-bv-01 (amud), ye-sha-79b-mid-01 (halakha), ye-sha-79b-mid-02 (chapter / halakha).
+- Flagged for manual spot-check (seed `verify`): ye-sha-68a-mid-02 (Sifra node), ye-sha-68a-yt-04 (halakha), ye-sha-68a-yt-06 (dibbur (page yod-gimel)), ye-sha-70a-mid-03 (chapter), ye-sha-70a-mid-06 (dibbur (printed "ר' יוסי אומר ועשה")), ye-sha-70a-yt-04 (halakha), ye-sha-70b-yt-01 (halakha), ye-sha-71a-yt-02 (halakha), ye-sha-71a-yt-03 (halakha), ye-sha-71b-yt-01 (halakha), ye-sha-72b-yt-01 (halakha), ye-sha-73b-yt-01 (halakha), ye-sha-75a-mid-01 (siman), ye-sha-75a-yl-01 (siman), ye-sha-75b-yt-05 (halakha), ye-sha-76a-yt-01 (halakha), ye-sha-76b-yt-01 (halakha), ye-sha-77b-mid-03 (chapter (print unclear, ה or ט)), ye-sha-77b-mid-08 (chapter), ye-sha-79a-yt-01 (dibbur (printed "המוציא עור בכמה") and halakha), ye-sha-79a-mid-01 (Sifra node), ye-sha-79a-mid-02 (Sifra node), ye-sha-79a-bv-01 (amud), ye-sha-79b-mid-01 (halakha), ye-sha-79b-mid-02 (chapter / halakha).
 
 ## Batch 7b
 
 The 12-request fetch landed with 0 errors. Of the 15 rows waiting on it: 6 new parallels (JT Terumot 7:1:3 and JT Ketubot 3:1:7 on 69a:2; Sifra, Dibbura DeChovah 1:6 on 70a:6; JT Horayot 3:2:11 on 71a:2; JT Sanhedrin 7:9:3 on 72b:4; Tractate Soferim 1:4 on 79b:3-4), 3 corroborations (69a:1 → Sifra, Dibbura DeChovah 1:1; 71b:2 → JT Horayot 3:2:5; 75a:3 → Sifrei Devarim 170:3), 1 recorded only (79a, Bava Metzia 105b: a shared measure phrase) and 5 still held with reasons above. With JT Sanhedrin 7 local, the D-061 credit of 73b:3 through the 73b → JT Sanhedrin 7:5:8 link (D-050) is replaced by a new pair with 7:5:9, where the זומר passage is; 7:5:8 is about חפר חרץ נעץ.
 
+## D-068 re-check
+
+Two new parallels on 69a:2, "ששגג בקרבן": JT Bava Kamma 7:2:2 and 7:4:2, the "ב' פעמים" of the print, found once the whole chapter was cached. "וכ"ה בספ"א דשבת" was a misreading: a second look at the scan shows ספי"א, the end of chapter 11, and the saying is at JT Shabbat 11:6:3. That pair is held by the audit gate as low overlap (D-061).
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 15 = unreadable 2 + source/edition/chapter mismatch 12 + likely slip / re-check 1. Recorded only (non-error): 13.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 14 = unreadable 2 + source/edition/chapter mismatch 12 + likely slip / re-check 0. Recorded only (non-error): 13.
 
 - Unreadable / corrupted print (2): `ye-sha-79a-mid-02`, `ye-sha-79b-mid-02`
 - Source / edition / chapter mismatch (12): `ye-sha-68a-mid-02`, `ye-sha-69a-yt-02`, `ye-sha-70a-mid-01`, `ye-sha-70a-mid-02`, `ye-sha-70a-mid-03`, `ye-sha-70a-yt-01`, `ye-sha-70a-yt-04`, `ye-sha-75b-yt-01`, `ye-sha-76b-yt-01`, `ye-sha-77b-mid-03`, `ye-sha-77b-mid-08`, `ye-sha-79a-mid-01`
-- Likely slip / re-check (1): `ye-sha-69a-yt-05`

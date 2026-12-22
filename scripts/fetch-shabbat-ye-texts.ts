@@ -320,7 +320,7 @@ const MIDRASH_SECTIONS_BATCH3 = [
   'Shemot Rabbah 19', // 31a אמונת זה סדר זרעים
   'Shemot Rabbah 30', // 31a אי יראת ה'
   'Vayikra Rabbah 37', // 32b בעון נדרים
-  'Kallah Rabbati 1', // 32b דברי ר"א בר"ש (כלה פ"א)
+  'Tractate Kallah', // 32b דברי ר"א בר"ש (כלה פ"א; the passage is 4:6; "Kallah Rabbati 1" resolved to this work)
   'Avot DeRabbi Natan 36', // 32b בעון חלה
   'Avot DeRabbi Natan 38', // 32b בעון עינוי הדין
   'Pirkei DeRabbi Eliezer 49', // 35a א"ר חייא הרוצה

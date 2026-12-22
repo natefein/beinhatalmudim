@@ -7,11 +7,12 @@
   "approvedDate": "2026-12-22",
   "status": "approved",
   "notes": [
-    "103 net-new parallels and 64 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-99a-121b.review.md.",
+    "107 net-new parallels and 63 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-99a-121b.review.md.",
     "Tosefta corroborations rest on verified local text; new Tosefta targets are recorded only (D-052).",
     "The Batch 8 carryover checks are recorded in the Batch 8 files (raw/shabbat-80b-98b.*), not here.",
     "Batch 9b (D-066): rows queued in D-065 resolved against the Batch 9b fetch; both D-050 credits (106b:2, 121a:4) confirmed against local text (D-062).",
-    "Batch 9c (D-067): four net-new parallels and one corroboration, with the print readings re-read on the scan."
+    "Batch 9c (D-067): four net-new parallels and one corroboration, with the print readings re-read on the scan.",
+    "Batch 9d (D-068): four net-new parallels; the 121a credit on Yoma 88a is withdrawn and the row resolved at Yoma 8a:11 (D-062)."
   ],
   "entries": [
     {
@@ -2775,6 +2776,115 @@
       "rawCitation": "ובשהש\"ר פ\"ה ע\"ש ר' לוי כשישראל עושין תשובה יום א'",
       "note": null,
       "verification": "Shir HaShirim Rabbah 5:2:2: \"רבי לוי אמר אלו היו ישראל עושין תשובה אפלו יום אחד, מיד הן נגאלין, ומיד בן דוד בא\", a variant of the saying at Bavli 118b:4 with repentance in place of the Sabbath, as Yefeh Einayim notes (\"כשישראל עושין תשובה יום א'\")."
+    },
+    {
+      "id": "ye-sha-105b-yt-01",
+      "seedIds": [
+        "ye-sha-105b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "106a",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 106a:2"
+      },
+      "sourceAnchor": "וכל המקלקלין פטורין",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bava Kamma 3:10:2",
+        "work": "Jerusalem Talmud Bava Kamma",
+        "section": "3:10",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "כגון בירושלמי ב\"ק פ\"ג ה\"ו וכיוצא בכ\"ד ... בכולהו חוץ מן המבעיר והעושה חבורה",
+      "note": null,
+      "verification": "JT Bava Kamma 3:10:2 (Batch 9d fetch): \"בן פדייא אמר. כל המקלקלין פטורין חוץ מן המבעיר והעושה חבורה\" = the baraita at Bavli 106a:2, which Yefeh Einayim cites on the 105b mishnah.",
+      "numberingNote": "Yefeh Einayim prints ב\"ק פ\"ג ה\"ו; Sefaria 3:10:2."
+    },
+    {
+      "id": "ye-sha-105a-yt-01",
+      "seedIds": [
+        "ye-sha-105a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "105a",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 105a:2"
+      },
+      "sourceAnchor": "אב נתתיך לאומות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bikkurim 1:4:5",
+        "work": "Jerusalem Talmud Bikkurim",
+        "section": "1:4",
+        "startSegment": 5,
+        "endSegment": 5
+      },
+      "rawCitation": "מטעם זה אמרו בירושלמי בכורים פ\"א גר מביא וקורא",
+      "note": null,
+      "verification": "JT Bikkurim 1:4:5 (Batch 9d fetch): \"גר עצמו מביא וקורא. מה טעמא כי אב המון גוים נתתיך … ועכשיו מיכן והילך אתה אב לכל הגוים\" = the same reading of the verse at Bavli 105a:2 (\"אב נתתיך לאומות\").",
+      "numberingNote": "Yefeh Einayim prints בכורים פ\"א; Sefaria 1:4:5."
+    },
+    {
+      "id": "ye-sha-108a-mid-01",
+      "seedIds": [
+        "ye-sha-108a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "108a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 108a:3"
+      },
+      "sourceAnchor": "בכנפי' להכשיר",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Vayikra Dibbura DeNedavah, Chapter 9:5",
+        "work": "Sifra, Vayikra Dibbura DeNedavah, Chapter",
+        "section": "9",
+        "startSegment": 5,
+        "endSegment": 5,
+        "heRef": "ספרא, ויקרא דבורא דנדבה, פרק ט ה׳"
+      },
+      "rawCitation": "ת\"כ ויקרא דבורא דנדבה",
+      "note": null,
+      "verification": "Sifra, Vayikra Dibbura DeNedavah, Chapter 9:5 (Batch 9d fetch): \"בכנפיו – להכשיר את העור\" = the baraita at Bavli 108a:3.",
+      "numberingNote": "Yefeh Einayim prints ת\"כ ויקרא דבורא דנדבה with no chapter; the wording fixes it as Sefaria Chapter 9:5."
+    },
+    {
+      "id": "ye-sha-121a-bv-01",
+      "seedIds": [
+        "ye-sha-121a-bv-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "121a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 121a:1"
+      },
+      "sourceAnchor": "טבילה בזמנה מצוה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Yoma 8a:11",
+        "work": "Yoma",
+        "section": "8a",
+        "startSegment": 11,
+        "endSegment": 11
+      },
+      "rawCitation": "ביומא דף ח' מייתי מקרא אחרינא",
+      "note": null,
+      "verification": "Bavli Yoma 8a:11 (Batch 9d fetch): \"וקיימא לן דבטבילה בזמנה מצוה קא מיפלגי … ורבי יוסי סבר: אמרינן טבילה בזמנה מצוה\" = Bavli 121a:1 (\"ורבי יוסי סבר טבילה בזמנה מצוה\").",
+      "numberingNote": "The print reads \"ביומא דף ח' מייתי מקרא אחרינא\" (D-065 had read דף פ\"ח). Neither Yoma page brings a verse for this in the Gemara, so \"מקרא אחרינא\" seems to be a gloss on the verse Rashi cites; the Sefaria link to Yoma 88a stays without a Yefeh Einayim credit."
     }
   ],
   "corroborations": [
@@ -3308,17 +3418,6 @@
       "existingId": "p-shabbat-120b.1_15--jerusalem-talmud-shabbat-3.7.10",
       "rawCitation": "ובש\"ק פ\"ג ה\"ז ד\"ה פתרין כתב שם מהירושלמי",
       "verification": "JT 3:7:10: \"נר … פותח ונועל … בשוכח\" (Bavli 120b:4, \"נר שאחורי הדלת\")."
-    },
-    {
-      "seedIds": [
-        "ye-sha-121a-bv-01"
-      ],
-      "anchorLine": "Shabbat 121a:2",
-      "sourceAnchor": "טבילה בזמנה מצוה",
-      "existingId": "p-shabbat-121a.2--yoma-88a.1_2",
-      "rawCitation": "ביומא דף פ\"ח מייתי מקרא אחרינא",
-      "verification": "Bavli Yoma 88a, the same baraita on the times of immersion (\"כל חייבי טבילות … בעל קרי טובל והולך … רבי יוסי\") with \"טבילה בזמנה מצוה\" at 88a:5 (Bavli 121a:1-2).",
-      "numberingNote": "Print confirmed: ביומא דף פ\"ח."
     },
     {
       "seedIds": [
