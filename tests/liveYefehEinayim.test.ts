@@ -1,4 +1,4 @@
-// D-048 – D-061: Yefeh Einayim on live tractates — Shabbat 2a–11b (Batches 1 and 1b), 11b–26a (Batches 2 and 2b), 26a–38b (Batches 3 and 3b), 39a–49b (Batches 4 and 4b), 50a–54a (Batches 5 and 5b), 55a–68a (Batches 6 and 6b), 68b–80a (Batch 7). Every approved entry is emitted with
+// D-048 – D-062: Yefeh Einayim on live tractates — Shabbat 2a–11b (Batches 1 and 1b), 11b–26a (Batches 2 and 2b), 26a–38b (Batches 3 and 3b), 39a–49b (Batches 4 and 4b), 50a–54a (Batches 5 and 5b), 55a–68a (Batches 6 and 6b), 68b–80a (Batches 7 and 7b). Every approved entry is emitted with
 // Yefeh Einayim provenance and a symmetric reverse entry; every corroboration credits Yefeh Einayim on both
 // directions of an existing parallel without duplicating it; /updates keeps 1/48 complete with Shabbat in progress.
 
@@ -26,14 +26,14 @@ const loadBatch = (pages: string) => ({
     entries: { id: string; targetCategory: string }[];
   },
 });
-/** Batches after 1/1b, with their approved counts (D-050/D-052: 11b–26a, D-051/D-052: 26a–38b, D-054/D-055: 39a–49b, D-056/D-057: 50a–54a, D-058/D-059/D-061: 55a–68a, D-061: 68b–80a). */
+/** Batches after 1/1b, with their approved counts (D-050/D-052: 11b–26a, D-051/D-052: 26a–38b, D-054/D-055: 39a–49b, D-056/D-057: 50a–54a, D-058/D-059/D-061: 55a–68a, D-061/D-062: 68b–80a). */
 const LATER = [
   { ...loadBatch('11b-26a'), decision: 'D-050', entries: 31, corroborations: 36 },
   { ...loadBatch('26a-38b'), decision: 'D-051', entries: 48, corroborations: 33 },
   { ...loadBatch('39a-49b'), decision: 'D-054', entries: 19, corroborations: 29 },
   { ...loadBatch('50a-54a'), decision: 'D-056', entries: 12, corroborations: 15 },
   { ...loadBatch('55a-68a'), decision: 'D-058', entries: 8, corroborations: 27 },
-  { ...loadBatch('68b-80a'), decision: 'D-061', entries: 24, corroborations: 27 },
+  { ...loadBatch('68b-80a'), decision: 'D-061', entries: 31, corroborations: 29 },
 ];
 const batch2 = LATER[0]!.batch;
 const laterEntries = LATER.reduce((n, b) => n + b.batch.entries.length, 0);
@@ -145,8 +145,8 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
     // Bavli-side entries + reverses on Yerushalmi Shabbat — Batch 1/1b: 24 + 8; Batch 2/2b: 31 + 9; Batch 3/3b: 48 + 4 (D-052, D-053);
     // Batch 4/4b: 19 + 6 on Yerushalmi Shabbat + 1 on Shabbat 157a (D-054, D-055);
     // Batch 5/5b: 12 + 4 on Yerushalmi Shabbat + 1 on Shabbat 125b (D-056, D-057); Batch 6/6b: 7 + 1 (59a, D-058, D-059, D-061);
-    // Batch 7: 24 + 9 on Yerushalmi Shabbat (D-061).
-    expect(shabbat.count).toBe(32 + 40 + 52 + 26 + 17 + 8 + 33);
+    // Batch 7/7b: 24 + 9 on Yerushalmi Shabbat (D-061) + 7 (D-062).
+    expect(shabbat.count).toBe(32 + 40 + 52 + 26 + 17 + 8 + 40);
     expect(cov.tractates.find((t) => t.id === 'berakhot')!.sources.yefehEinayim.progress?.status).toBe('complete');
     expect(ye.entries).toBe(cov.tractates.reduce((n, t) => n + t.sources.yefehEinayim.count, 0));
     expect(amudRangeLabel('2a-80a', 'en')).toBe('2a–80a');

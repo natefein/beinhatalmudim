@@ -1195,3 +1195,26 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/phase2.test.ts`: curated Yefeh Einayim direct-talmud 56 + 4 + 9; curated total 190 + 163 + 34. `tests/dataLayer.test.ts`: 8,444 files. `tests/ui.test.tsx`: the `/updates` cell shows 208.
   - **355/355** pass; typecheck, audit and build are clean.
 - **Reason:** It extends Shabbat coverage at the same verification standard, closes the 59a row once its source was local, and holds pairs the audit cannot confirm rather than lowering the baseline.
+
+#### D-062: Yefeh Einayim on Shabbat — Batch 7b (68b–80a)
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-061.
+- **Decision:**
+  - **Fetch.** The 12-request Batch 7b fetch (D-061) landed with 0 errors. Of the 15 rows waiting on it:
+    - **6 net-new:** 69a:2 ↔ JT Terumot 7:1:3 and ↔ JT Ketubot 3:1:7 (error about the offering); 70a:6 ↔ Sifra, Vayikra Dibbura DeChovah, Chapter 1:6 (R. Yose, "פעמים שחייבים אחת על כולן"); 71a:2 ↔ JT Horayot 3:2:11 (three olives of fat); 72b:4 ↔ JT Sanhedrin 7:9:3 ("זיבח וקיטר וניסך בהעלם אחד"); 79b:3-4 ↔ Tractate Soferim 1:4 (קלף במקום בשר … שינה).
+    - **3 corroborations** (`alsoAttestedBy` on both sides): 69a:1 → Sifra, Dibbura DeChovah 1:1; 71b:2 → JT Horayot 3:2:5 (positions reversed, as Yefeh Einayim notes); 75a:3 → Sifrei Devarim 170:3.
+    - **1 recorded only:** 79a ↔ Bava Metzia 105b:9 shares only Abaye's measure "רבעא דרבעא דפומבדיתא" (D-049).
+    - **5 still held:** 68a (Sifra Bechukotai 12 has no "אוכל ונשמר" rule); 70a ×3 (Mekhilta Bachodesh 7, Mekhilta Shabbata 1 and Lekach Tov read מחלליה for night labor, not separate liability); 70a (no R. Yonatan derivation in JT Sanhedrin 7).
+  - **73b:3 correction.** D-061 credited 73b:3 through the existing link to JT Sanhedrin 7:5:8 under D-050 (text not local). With the text local, 7:5:8 is about חפר חרץ נעץ; the זומר passage is 7:5:9. The credit is removed from 7:5:8 and 73b:3 ↔ JT Sanhedrin 7:5:9 is added as a new pair.
+  - **Ledger (D-060).** 198 held = 21 unreadable + 166 mismatch + 11 re-check; 176 recorded only. Batch 7 / 7b: 31 net-new, 29 corroborations, 15 held (2 unreadable, 13 mismatch), 13 recorded only.
+- **Totals:**
+    - Shabbat Yefeh Einayim **215** over `2a–80a`.
+    - Yefeh Einayim **416**; **53,892** parallels; **8,444** data files.
+    - `/updates` shows Shabbat as "215 · in progress · 2a–80a" / "בתהליך · ב׳ ע״א–פ׳ ע״א". 0 requests from `/`; no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 7 has 31 entries + 29 corroborations; the Shabbat count is 32 + 40 + 52 + 26 + 17 + 8 + 40.
+  - `tests/ui.test.tsx`: the `/updates` cell shows 215.
+  - `npm run audit:quality`: 0 structural, symmetry, collision, category-overlap and hygiene issues; Yefeh Einayim low-overlap / misalignment lists unchanged at 10 / 4.
+  - **355/355** pass; typecheck and build are clean.
+- **Reason:** It closes the rows the Batch 7 fetch was waiting on, and replaces a D-050 credit with the exact segment once its text could be checked.

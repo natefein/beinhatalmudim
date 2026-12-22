@@ -123,7 +123,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.71b.1-7",
     "reverseId": "p-shabbat-71b.1_7--jerusalem-talmud-horayot-3.2.5",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-horayot-3.2.6--keritot-18b.1_24",
@@ -247,6 +252,36 @@
     "sefariaUrl": "https://www.sefaria.org/Horayot.11a.1-20",
     "reverseId": "p-horayot-11a.1_20--jerusalem-talmud-horayot-3.2.11",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-horayot-3.2.11--shabbat-71a.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Horayot",
+      "sectionId": "3:2",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Horayot 3:2:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "71a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 71a:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.71a.2",
+    "reverseId": "p-shabbat-71a.2--jerusalem-talmud-horayot-3.2.11",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-jerusalem-talmud-horayot-3.2.11--shabbat-71b.1_7",
