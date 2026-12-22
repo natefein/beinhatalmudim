@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-shabbat-87b.1--jerusalem-talmud-beitzah-2.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "87b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 87b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כאשר צוך במרה",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.1.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.1.2--shabbat-87b.1",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-87b.5--jerusalem-talmud-beitzah-2.1.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -63,6 +93,37 @@
     "snippetId": "Seder Olam Rabbah 5:1"
   },
   {
+    "id": "p-shabbat-87b.6--bamidbar-rabbah-13.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "87b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 87b:6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 13",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Bamidbar Rabbah 13:6",
+      "heRef": "במדבר רבה י״ג:ו׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "עשר עטרות",
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.13.6",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 13:6",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-87b.6--bereshit-rabbah-3.9",
     "sourceRef": {
       "corpus": "bavli",
@@ -92,7 +153,44 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.3.9",
     "reverseId": null,
-    "snippetId": "Bereshit Rabbah 3:9"
+    "snippetId": "Bereshit Rabbah 3:9",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "עשר עטרות"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-87b.6--midrash-tanchuma-pekudei-11.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "87b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 87b:6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Pekudei 11",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Midrash Tanchuma, Pekudei 11:14",
+      "heRef": "מדרש תנחומא, פקודי י״א:י״ד"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "עשר עטרות",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Pekudei.11.14",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Pekudei 11:14",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-87b.6--sifra-shemini-mekhilta-demiluim-ii-1",

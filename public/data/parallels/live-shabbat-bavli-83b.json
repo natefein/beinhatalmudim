@@ -31,6 +31,36 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-83b.2_4--jerusalem-talmud-avodah-zarah-3.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "83b",
+      "startSegment": 2,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 83b:2-4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "3:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 3:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "פחותה מכזית",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.3.6.2",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-3.6.2--shabbat-83b.2_4",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-83b.7--jerusalem-talmud-shabbat-9.2.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -90,6 +120,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.2.9",
     "reverseId": "p-jerusalem-talmud-shabbat-4.2.9--shabbat-83b.9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "לעולם אל ימנע"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-83b.10--midrash-tanchuma-noach-3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "83b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 83b:10"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Noach 3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Midrash Tanchuma, Noach 3:2",
+      "heRef": "מדרש תנחומא, נח ג׳:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אין דברי תורה מתקיימין",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Noach.3.2",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Noach 3:2",
+    "provenance": "yefeh-einayim"
   }
 ]

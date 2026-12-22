@@ -59,7 +59,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.2",
     "reverseId": "p-jerusalem-talmud-shabbat-1.1.2--shabbat-96b.1_20",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "הכנסה מנלן"
+      }
+    ]
   },
   {
     "id": "p-shabbat-96b.1_20--jerusalem-talmud-shabbat-11.1.7",
@@ -90,7 +96,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.11.1.7",
     "reverseId": "p-jerusalem-talmud-shabbat-11.1.7--shabbat-96b.1_20",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "שכן תופרי יריעות"
+      }
+    ]
   },
   {
     "id": "p-shabbat-96b.1_20--jerusalem-talmud-shabbat-11.2.2",
@@ -152,7 +164,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shevuot.1.1.2",
     "reverseId": "p-jerusalem-talmud-shevuot-1.1.2--shabbat-96b.1_20",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ויצו משה"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-96b.8--jerusalem-talmud-kilayim-6.2.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "96b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 96b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kilayim",
+      "sectionId": "6:2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Kilayim 6:2:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "הזורק ארבע אמות בכותל",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kilayim.6.2.4",
+    "reverseId": "p-jerusalem-talmud-kilayim-6.2.4--shabbat-96b.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-96b.16--shabbat-70b.2_3",
@@ -252,5 +300,36 @@
     "reverseId": "p-shabbat-6b.7_9--shabbat-96b.16_17",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-96b.20--sifrei-bamidbar-105.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "96b",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Shabbat 96b:20"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Bamidbar",
+      "sectionId": "Sifrei Bamidbar 105",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifrei Bamidbar 105:1",
+      "heRef": "ספרי במדבר ק״ה:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אתה עתיד ליתן את הדין",
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.105.1",
+    "reverseId": null,
+    "snippetId": "Sifrei Bamidbar 105:1",
+    "provenance": "yefeh-einayim"
   }
 ]

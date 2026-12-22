@@ -91,7 +91,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.8.6.5",
     "reverseId": "p-jerusalem-talmud-shabbat-8.6.5--shabbat-81a.1_10",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "זונין"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-81a.3--jerusalem-talmud-shabbat-17.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "81a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 81a:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "17:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 17:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "זכוכית כדי לגרור",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.17.5.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-17.5.2--shabbat-81a.3",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-81a.3--tosefta-shabbat-lieberman-8.21",
@@ -127,6 +163,36 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Shabbat 8:21:3",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.8.21.3"
+  },
+  {
+    "id": "p-shabbat-81a.4--jerusalem-talmud-shabbat-8.6.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "81a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 81a:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "8:6",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shabbat 8:6:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "והוא שמרגשת",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.8.6.4",
+    "reverseId": "p-jerusalem-talmud-shabbat-8.6.4--shabbat-81a.4",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-81a.4--tosefta-shabbat-lieberman-8.22",

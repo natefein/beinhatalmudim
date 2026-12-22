@@ -1,0 +1,1447 @@
+{
+  "schemaVersion": "1.1",
+  "source": "Yefeh Einayim on Shabbat (R. Aryeh Leib Yellin)",
+  "tractate": "shabbat",
+  "sourcePages": "80b-98b",
+  "seed": "raw/shabbat-80b-98b.yefeh-einayim.json",
+  "approvedDate": "2026-12-22",
+  "status": "approved",
+  "notes": [
+    "42 net-new parallels and 29 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-80b-98b.review.md.",
+    "One 80a row printed at the top of page טז continues the Batch 7 list.",
+    "Tosefta corroborations rest on verified local text; new Tosefta targets are recorded only (D-052)."
+  ],
+  "entries": [
+    {
+      "id": "ye-sha-80b-yt-01",
+      "seedIds": [
+        "ye-sha-80b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "80b",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 80b:4"
+      },
+      "sourceAnchor": "נראין דברי רבי יהודה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:4:4",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:4",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "בירושלמי איתא איפכא נראין דברי ר\"י בבילת הסיד ודברי ר\"נ במכביע",
+      "note": null,
+      "verification": "JT 8:4:4: \"אמר רבי. נראין דברי רבי יהודה בעשוי כביצה. ודברי רבי נחמיה בחבוט\" — Rabbi's ruling at Bavli 80b:4 with the positions reversed, as Yefeh Einayim notes (\"בירושלמי איתא איפכא\")."
+    },
+    {
+      "id": "ye-sha-81a-yt-01",
+      "seedIds": [
+        "ye-sha-81a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "81a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 81a:3"
+      },
+      "sourceAnchor": "זכוכית כדי לגרור",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 17:5:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "17:5",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "בירושלמי פי\"ז מקשה מזה על מתני' דהתם ושל זכוכית כדי לכסות בהן פי הפך",
+      "note": null,
+      "verification": "JT 17:5:2: \"תמן תנינן. זכוכית לגרוד בה ראש הכרכד. והכא הוא אמר הכן … כאן במטלטל. כאן במוציא\" = Bavli 81a:3 (\"זכוכית כדי לגרור בה\")."
+    },
+    {
+      "id": "ye-sha-81a-yt-02",
+      "seedIds": [
+        "ye-sha-81a-yt-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "81a",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 81a:4"
+      },
+      "sourceAnchor": "והוא שמרגשת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 8:6:4",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "8:6",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "בירושלמי בעוף למ\"ק בבהמה לראב\"י",
+      "note": null,
+      "verification": "JT 8:6:4: \"צרור אבן כדי לזרוק בעוף. שמעון בר בא בשם רבי יוחנן. כדי שיזרוק לאחורי העוף וירגיש. ודכוותה … בהמה ותרגיש\" = Bavli 81a:4 (\"והוא שמרגשת בה\")."
+    },
+    {
+      "id": "ye-sha-82b-yt-01",
+      "seedIds": [
+        "ye-sha-82b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "82b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 82b:2"
+      },
+      "sourceAnchor": "אף עבודה זרה לא מטמאה באבן מסמא",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Avodah Zarah 3:6:2",
+        "work": "Jerusalem Talmud Avodah Zarah",
+        "section": "3:6",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "ירושלמי ע\"ג פ\"ג ה\"ו (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Avodah Zarah 3:6:2: \"מודה רבי עקיבה לחכמים שאין עבודה זרה מטמא באבן מסמא\" = Bavli 82b:2 (\"אף עבודה זרה לא מטמאה באבן מסמא\")."
+    },
+    {
+      "id": "ye-sha-82b-yt-02",
+      "seedIds": [
+        "ye-sha-82b-yt-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "82b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 82b:3"
+      },
+      "sourceAnchor": "למאי הלכתא איתקש לשרץ",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Avodah Zarah 3:6:4",
+        "work": "Jerusalem Talmud Avodah Zarah",
+        "section": "3:6",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "בירושלמי אית תניי תני ע\"ג כנדה ואית תני ע\"ג כשרץ",
+      "note": null,
+      "verification": "JT Avodah Zarah 3:6:4: \"אית מתניתא אמרה. עבודה זרה כנידה ומשמשיה כנידה. ואית מתניתא אמרה. עבודה זרה כנידה ומשמשיה כשרץ\" = Bavli 82b:3 (\"למאי הלכתא איתקש לשרץ — למשמשיה\")."
+    },
+    {
+      "id": "ye-sha-83a-yt-01",
+      "seedIds": [
+        "ye-sha-83a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "83a",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 83a:2"
+      },
+      "sourceAnchor": "כנדה ומשמשיה כשרץ",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Avodah Zarah 3:6:4",
+        "work": "Jerusalem Talmud Avodah Zarah",
+        "section": "3:6",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "ירושלמי ע\"ג פ\"ג ה\"ו (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Avodah Zarah 3:6:4: \"עבודה זרה כנידה ומשמשיה כשרץ\" = the baraita at Bavli 83a:2 (\"רבי עקיבא אומר: עבודה זרה כנדה ומשמשיה כשרץ\")."
+    },
+    {
+      "id": "ye-sha-83a-mid-01",
+      "seedIds": [
+        "ye-sha-83a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "83a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 83a:3"
+      },
+      "sourceAnchor": "בני ישראל מטמאין בזיבה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Metzora Parashat Zavim, Section 1:1",
+        "work": "Sifra, Metzora Parashat Zavim, Section",
+        "section": "1",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "ספרא, מצורע פרשת זבים, פרשה א א׳"
+      },
+      "rawCitation": "ת\"כ מצורע פ' זבים פ\"א",
+      "note": null,
+      "verification": "Sifra, Metzora Parashat Zavim, Section 1:1: \"\"בני ישראל\" מטמאים בזיבה ואין העכו\"ם מטמאים בזיבה. ואעפ\"י שאינם מטמאים בזיבה מטמאים כזבים\" = Bavli 83a:3.",
+      "numberingNote": "Yefeh Einayim prints ת\"כ מצורע פ' זבים פ\"א; Sefaria numbers it Section 1:1."
+    },
+    {
+      "id": "ye-sha-83b-yt-02",
+      "seedIds": [
+        "ye-sha-83b-yt-02",
+        "ye-sha-83b-yt-03",
+        "ye-sha-83b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "83b",
+        "startSegment": 2,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 83b:2-4"
+      },
+      "sourceAnchor": "פחותה מכזית",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Avodah Zarah 3:6:2",
+        "work": "Jerusalem Talmud Avodah Zarah",
+        "section": "3:6",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "בירושלמי קאמר דבשלמה אפי' כ\"ש",
+      "note": null,
+      "verification": "JT Avodah Zarah 3:6:2: \"הדא דאת אמר בעבודה זרה שבורה. אבל בעבודה זרה שלימה כל שהיא … בעל ראש גוייה הוה וכאפון הוה. ומה טעם. וישימו להם בעל ברית לאלהים\" = Bavli 83b:2-4 (limbs; less than an olive; \"זבוב בעל עקרון\")."
+    },
+    {
+      "id": "ye-sha-83b-mid-01",
+      "seedIds": [
+        "ye-sha-83b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "83b",
+        "startSegment": 10,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 83b:10"
+      },
+      "sourceAnchor": "אין דברי תורה מתקיימין",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Noach 3:2",
+        "work": "Midrash Tanchuma, Noach",
+        "section": "3",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "מדרש תנחומא, נח ג׳:ב׳"
+      },
+      "rawCitation": "תנחומא פ' נח (הגרל\"ב)",
+      "note": null,
+      "verification": "Midrash Tanchuma, Noach 3:2: \"שלא תמצא תורה שבעל פה … אלא במי שממית עצמו עליה, שנאמר: זאת התורה אדם כי ימות באהל\" = Bavli 83b:10 (Resh Lakish).",
+      "numberingNote": "Yefeh Einayim prints תנחומא פ' נח with no siman; Sefaria Noach 3:2."
+    },
+    {
+      "id": "ye-sha-87a-mid-01",
+      "seedIds": [
+        "ye-sha-87a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "87a",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 87a:2"
+      },
+      "sourceAnchor": "שלשה דברים עשה משה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 19:3",
+        "work": "Shemot Rabbah",
+        "section": "19",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "שמות רבה י״ט:ג׳"
+      },
+      "rawCitation": "שמ\"ר פי\"ט",
+      "note": null,
+      "verification": "Shemot Rabbah 19:3: \"שלשה דברים עשה משה והסכימה דעתו לדעת המקום … אני שאני מועד לדבור אינו דין שאפריש עצמי מן האשה\" = Bavli 87a:2.",
+      "numberingNote": "Print confirmed: שמ\"ר פי\"ט."
+    },
+    {
+      "id": "ye-sha-87b-yt-01",
+      "seedIds": [
+        "ye-sha-87b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "87b",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 87b:1"
+      },
+      "sourceAnchor": "כאשר צוך במרה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Beitzah 2:1:2",
+        "work": "Jerusalem Talmud Beitzah",
+        "section": "2:1",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "וע\"פ הירושלמי ביצה פ\"ב ה\"א … במרה. ירושלמי ביצה פ\"ב ה\"א (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Beitzah 2:1:2: \"אתיה כמאן דאמר. במרה ניתנה השבת. ברם כמאן דאמר. באלוש ניתנה השבת\" = Bavli 87b:1 (\"כאשר צוך — במרה\")."
+    },
+    {
+      "id": "ye-sha-87b-mid-08",
+      "seedIds": [
+        "ye-sha-87b-mid-08"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "87b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 87b:6"
+      },
+      "sourceAnchor": "עשר עטרות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 13:6",
+        "work": "Bamidbar Rabbah",
+        "section": "13",
+        "startSegment": 6,
+        "endSegment": 6,
+        "heRef": "במדבר רבה י״ג:ו׳"
+      },
+      "rawCitation": "ועי' במד\"ר פי\"ג",
+      "note": null,
+      "verification": "Bamidbar Rabbah 13:6: \"נמצאת אומר עשר עטרות נטל אותו היום, ראשון לבריאת עולם, ראשון לכהנה, ראשון לנשיאות, ראשון לשכינה …\" = Bavli 87b:6."
+    },
+    {
+      "id": "ye-sha-87b-mid-10",
+      "seedIds": [
+        "ye-sha-87b-mid-10"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "87b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 87b:6"
+      },
+      "sourceAnchor": "עשר עטרות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Pekudei 11:14",
+        "work": "Midrash Tanchuma, Pekudei",
+        "section": "11",
+        "startSegment": 14,
+        "endSegment": 14,
+        "heRef": "מדרש תנחומא, פקודי י״א:י״ד"
+      },
+      "rawCitation": "ובתנחומא פקודי סימן י\"א",
+      "note": null,
+      "verification": "Midrash Tanchuma, Pekudei 11:14: \"ואותו היום נטל עשר עטרות, כדאיתא בסדר עולם\" = Bavli 87b:6."
+    },
+    {
+      "id": "ye-sha-88a-mid-03",
+      "seedIds": [
+        "ye-sha-88a-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 88a:5"
+      },
+      "sourceAnchor": "מלמד שכפה עליהם",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shir HaShirim Rabbah 8:5:1",
+        "work": "Shir HaShirim Rabbah",
+        "section": "8:5",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "שיר השירים רבה ח׳:ה׳:א׳"
+      },
+      "rawCitation": "שהש\"ר פ\"ח",
+      "note": null,
+      "verification": "Shir HaShirim Rabbah 8:5:1: \"נתלש הר סיני ונצב בשמי מרום, והיו ישראל נתונים תחתיו, שנאמר: ותקרבון ותעמדון תחת ההר\" = Bavli 88a:5 (\"ויתיצבו בתחתית ההר … שכפה … את ההר כגיגית\")."
+    },
+    {
+      "id": "ye-sha-88a-mid-04",
+      "seedIds": [
+        "ye-sha-88a-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 88a:5"
+      },
+      "sourceAnchor": "מלמד שכפה עליהם",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Noach 3:4",
+        "work": "Midrash Tanchuma, Noach",
+        "section": "3",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "מדרש תנחומא, נח ג׳:ד׳"
+      },
+      "rawCitation": "תנחומ' נח סימן ג' ע\"ש רב דימי בר חמא",
+      "note": null,
+      "verification": "Midrash Tanchuma, Noach 3:4: \"עד שכפה עליהם הקדוש ברוך הוא את ההר כגיגית … ואמר רב דימי בר חמא … אם מקבלים אתם את התורה, מוטב, ואם לאו, שם תהא קבורתכם\" = Bavli 88a:5."
+    },
+    {
+      "id": "ye-sha-88a-mid-06",
+      "seedIds": [
+        "ye-sha-88a-mid-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 88a:5"
+      },
+      "sourceAnchor": "מלמד שכפה עליהם",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 1:18",
+        "work": "Midrash Tehillim",
+        "section": "1",
+        "startSegment": 18,
+        "endSegment": 18,
+        "heRef": "מדרש תהילים א׳:י״ח"
+      },
+      "rawCitation": "שוח\"ט סי' א'",
+      "note": null,
+      "verification": "Midrash Tehillim 1:18: \"שהייתי חבויה בסיני שכפה עלי ההר כגיגית. שנאמר ויתיצבו בתחתית ההר\" = Bavli 88a:5."
+    },
+    {
+      "id": "ye-sha-88a-mid-09",
+      "seedIds": [
+        "ye-sha-88a-mid-09",
+        "ye-sha-88a-mid-08"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 88a:6"
+      },
+      "sourceAnchor": "שהתנה הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Bereshit 1:8",
+        "work": "Midrash Tanchuma, Bereshit",
+        "section": "1",
+        "startSegment": 8,
+        "endSegment": 8,
+        "heRef": "מדרש תנחומא, בראשית א׳:ח׳"
+      },
+      "rawCitation": "תנחומא בראשית (הגרל\"ב) סי' א'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Bereshit 1:8: \"ה״א יתרה למה? … מלמד, שהתנה הקדוש ברוך הוא עם מעשה בראשית ואמר להם: אם ישראל מקבלים התורה שיש בה חמשה ספרים, מוטב, ואם לאו, אני מחזיר אתכם לתהו ובהו\" = Bavli 88a:6."
+    },
+    {
+      "id": "ye-sha-88a-mid-18",
+      "seedIds": [
+        "ye-sha-88a-mid-18"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "בשעה שהקדימו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Eikhah Rabbah 2:17",
+        "work": "Eikhah Rabbah",
+        "section": "2",
+        "startSegment": 17,
+        "endSegment": 17,
+        "heRef": "איכה רבה ב׳:י״ז"
+      },
+      "rawCitation": "איכ\"ר פ\"ב ע\"ש ר\"י",
+      "note": null,
+      "verification": "Eikhah Rabbah 2:17: \"אמר רבי יוחנן ששים רבוא מלאכי השרת ירדו עם הקדוש ברוך הוא בסיני ועטרה ביד כל אחד ואחד לעטר כל אחד ואחד מישראל\" = Bavli 88a:7 (R. Simai)."
+    },
+    {
+      "id": "ye-sha-88a-mid-20",
+      "seedIds": [
+        "ye-sha-88a-mid-20",
+        "ye-sha-88a-mid-27"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "בשעה שהקדימו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 45:2",
+        "work": "Shemot Rabbah",
+        "section": "45",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "שמות רבה מ״ה:ב׳"
+      },
+      "rawCitation": "וכ\"ה בשמ\"ר פמ\"ה דעת רשב\"י",
+      "note": null,
+      "verification": "Shemot Rabbah 45:2: \"ויתנצלו בני ישראל את עדים, רבי חנין דצפורין אמר עטרה שנתן בראשם … ורבי שמעון בן יוחאי אומר זינאות שחגר להם\" = Bavli 88a:7 (the crowns, and \"ופירקום\" from \"ויתנצלו\")."
+    },
+    {
+      "id": "ye-sha-88a-mid-24",
+      "seedIds": [
+        "ye-sha-88a-mid-24"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "בשעה שהקדימו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Pesikta Rabbati 10:1",
+        "work": "Pesikta Rabbati",
+        "section": "10",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "פסיקתא רבתי י׳:א׳"
+      },
+      "rawCitation": "פס\"ר פ\"י",
+      "note": null,
+      "verification": "Pesikta Rabbati 10:1: \"כשעמדו בסיני ואמרו נעשה ונשמע ניתן להם עטרת בראשם … ירדו מאה ועשרים ריבוא מלאכי השרת וזוניאות ועטרות בידיהם\" = Bavli 88a:7."
+    },
+    {
+      "id": "ye-sha-88a-mid-26",
+      "seedIds": [
+        "ye-sha-88a-mid-26"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "בשעה שהקדימו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Pesikta Rabbati 33:1",
+        "work": "Pesikta Rabbati",
+        "section": "33",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "פסיקתא רבתי ל״ג:א׳"
+      },
+      "rawCitation": "פל\"ג",
+      "note": null,
+      "verification": "Pesikta Rabbati 33:1: \"בשעה שעמדו ישראל לפני הר סיני אמרו כל אשר דבר ה' נעשה ונשמע מיד ירדו ששים ריבוא של מלאכי השרת … ונותנים לכל אחד ואחד מישראל עטרה\" = Bavli 88a:7."
+    },
+    {
+      "id": "ye-sha-88a-mid-32",
+      "seedIds": [
+        "ye-sha-88a-mid-32"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "ופרקום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 106:6",
+        "work": "Midrash Tehillim",
+        "section": "106",
+        "startSegment": 6,
+        "endSegment": 6,
+        "heRef": "מדרש תהילים ק״ו:ו׳"
+      },
+      "rawCitation": "שוח\"ט סי' ק\"ו",
+      "note": null,
+      "verification": "Midrash Tehillim 106:6: \"אמר רבי שמעון בחורב טענו ובחורב פרקו שנאמר ויתנצלו בני ישראל את עדים\" = Bavli 88a:7 (\"ופירקום\")."
+    },
+    {
+      "id": "ye-sha-88a-mid-34",
+      "seedIds": [
+        "ye-sha-88a-mid-34",
+        "ye-sha-88a-mid-22"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 88a:8"
+      },
+      "sourceAnchor": "אמר רבי אלעזר בשעה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 103:13",
+        "work": "Midrash Tehillim",
+        "section": "103",
+        "startSegment": 13,
+        "endSegment": 13,
+        "heRef": "מדרש תהילים ק״ג:י״ג"
+      },
+      "rawCitation": "שוח\"ט סי' ק\"ג",
+      "note": null,
+      "verification": "Midrash Tehillim 103:13: \"גבורי כח עושי דברו לשמוע בקול דברו. שהקדימו עשייה לשמיעה. שנאמר כל אשר דבר ה' נעשה ונשמע\" = Bavli 88a:8 (R. Elazar, on the same verse)."
+    },
+    {
+      "id": "ye-sha-88a-mid-35",
+      "seedIds": [
+        "ye-sha-88a-mid-35"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 88a:8"
+      },
+      "sourceAnchor": "אמר רבי אלעזר בשעה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 104:1",
+        "work": "Midrash Tehillim",
+        "section": "104",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תהילים ק״ד:א׳"
+      },
+      "rawCitation": "וק\"ד",
+      "note": null,
+      "verification": "Midrash Tehillim 104:1: \"בישראל הכתוב מדבר שעמדו בסיני והקדימו עשייה לשמיעה … משמקלסין ישראל מקלסין המלאכים אחריהם\" = Bavli 88a:8."
+    },
+    {
+      "id": "ye-sha-89a-yt-01",
+      "seedIds": [
+        "ye-sha-89a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "89a",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 89a:6"
+      },
+      "sourceAnchor": "באו שש",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Taanit 4:5:2",
+        "work": "Jerusalem Talmud Taanit",
+        "section": "4:5",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "ירושלמי תענית פ\"ד ה\"ה (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Taanit 4:5:2: \"וירא העם כי בושש משה לרדת מן ההר. וכיון שהגיע שש שעות ולא בא. מיד ויקהל העם על אהרן\" = Bavli 89a:6 (\"אל תקרי בושש אלא באו שש\")."
+    },
+    {
+      "id": "ye-sha-89a-mid-06",
+      "seedIds": [
+        "ye-sha-89a-mid-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "89a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 89a:7"
+      },
+      "sourceAnchor": "חמשה שמות יש לו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 1:8",
+        "work": "Bamidbar Rabbah",
+        "section": "1",
+        "startSegment": 8,
+        "endSegment": 8,
+        "heRef": "במדבר רבה א׳:ח׳"
+      },
+      "rawCitation": "ובבמד\"ר פ\"א ו' שמות",
+      "note": null,
+      "verification": "Bamidbar Rabbah 1:8: \"ששה שמות נקראו לו, הר אלהים, הר בשן, הר גבננים, הר מוריה, הר חורב, הר סיני\" = Bavli 89a:7 (\"חמשה שמות יש לו\")."
+    },
+    {
+      "id": "ye-sha-89b-mid-03",
+      "seedIds": [
+        "ye-sha-89b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "89b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 89b:6"
+      },
+      "sourceAnchor": "אמר רבי יוחנן ראוי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 86:2",
+        "work": "Bereshit Rabbah",
+        "section": "86",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "בראשית רבה פ״ו:ב׳"
+      },
+      "rawCitation": "ב\"ר פפ\"ו ע\"ש ר' ברכיה בשם ר' יהודה בר' סימון",
+      "note": null,
+      "verification": "Bereshit Rabbah 86:2 (R. Berekhiah in the name of R. Yehudah b. R. Simon): \"כך היה יעקב אבינו ראוי לירד למצרים בשלשלאות ובקולרין\" = Bavli 89b:6."
+    },
+    {
+      "id": "ye-sha-91b-yt-01",
+      "seedIds": [
+        "ye-sha-91b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "91b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 91b:3"
+      },
+      "sourceAnchor": "המוציא אוכלין ונתנן",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:1:10",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:1",
+        "startSegment": 10,
+        "endSegment": 10
+      },
+      "rawCitation": "בירושלמי פ\"א ה\"א מדייק ר' יוחנן מזה דהמוציא מרה\"י לרה\"ר דרך כרמלית חייב",
+      "note": null,
+      "verification": "JT 1:1:10: \"רבי אחא רבי מיישא בשם רבי יוחנן. המוציא אוכלים ונתנן על האסקופה. והא אסקופה לאו כרמלית היא\" = the mishnah at Bavli 91b:3, from which R. Yochanan reasons."
+    },
+    {
+      "id": "ye-sha-91b-yt-02",
+      "seedIds": [
+        "ye-sha-91b-yt-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "91b",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 91b:5"
+      },
+      "sourceAnchor": "המוציא מחנות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:1:13",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:1",
+        "startSegment": 13,
+        "endSegment": 13
+      },
+      "rawCitation": "בירושלמי פ\"א מייתי ברייתא דמסיים להדיא על דין דאסקופה",
+      "note": null,
+      "verification": "JT 1:1:13: \"המוציא אוכלין ונתנן על האסקופה … הא אם עשה מלאכתן בבת אחת חייב. בן עזאי אומר. אפילו עשה מלאכתו בת אחת פטור\" = the baraita at Bavli 91b:5 (בן עזאי פוטר)."
+    },
+    {
+      "id": "ye-sha-91b-yt-04",
+      "seedIds": [
+        "ye-sha-91b-yt-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "91b",
+        "startSegment": 10,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 91b:10"
+      },
+      "sourceAnchor": "הגונב כיס בשבת",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bava Kamma 3:4:4",
+        "work": "Jerusalem Talmud Bava Kamma",
+        "section": "3:4",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "ב\"ק פ\"ג ה\"ד (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Bava Kamma 3:4:4: \"הגונב כיס חבירו והוציאו בשבת חייב שכבר נתחייב בגניבת כיס עד שלא קדשה עליו השבת\" = Bavli 91b:10."
+    },
+    {
+      "id": "ye-sha-92a-yt-03",
+      "seedIds": [
+        "ye-sha-92a-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "92a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 92a:8"
+      },
+      "sourceAnchor": "ארון תשעה וכפורת טפח",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 1:1:20",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "1:1",
+        "startSegment": 20,
+        "endSegment": 20
+      },
+      "rawCitation": "בירושלמי פ\"א מקשה אילו מגדל גבוה י' בתוך הבית שמא אינו מותר להשתמש מתוכו לבית",
+      "note": null,
+      "verification": "JT 1:1:20: \"אילו מגדל שהיה עומד בתוך הבית גבוה כמה. שמא אינו מותר להשתמש מתוכו לבית … אלא בשעה שהיה מרבע להן את הרוחות\" = Bavli 92a:8 (\"ארון תשעה וכפורת טפח\"), as Yefeh Einayim reads it."
+    },
+    {
+      "id": "ye-sha-92b-mid-01",
+      "seedIds": [
+        "ye-sha-92b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "92b",
+        "startSegment": 12,
+        "endSegment": 12,
+        "canonicalRef": "Shabbat 92b:12"
+      },
+      "sourceAnchor": "בעשותה העושה את כולה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Vayikra Dibbura DeChovah, Section 7:8",
+        "work": "Sifra, Vayikra Dibbura DeChovah, Section",
+        "section": "7",
+        "startSegment": 8,
+        "endSegment": 8,
+        "heRef": "ספרא, ויקרא דבורא דחובה, פרשה ז ח׳"
+      },
+      "rawCitation": "ת\"כ ויקרא דבורא דחובה פרק ט'",
+      "note": null,
+      "verification": "Sifra, Vayikra Dibbura DeChovah, Section 7:8: \"בעשותה אחת – העושה את כולה ולא העושה מקצתה\" = Bavli 92b:12 (\"בעשתה — העושה את כולה ולא העושה את מקצתה\").",
+      "numberingNote": "Yefeh Einayim prints ת\"כ ויקרא דבורא דחובה פרק ט'; Sefaria Section 7:8, as for 3a."
+    },
+    {
+      "id": "ye-sha-94b-yt-02",
+      "seedIds": [
+        "ye-sha-94b-yt-02",
+        "ye-sha-94b-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "94b",
+        "startSegment": 10,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 94b:10"
+      },
+      "sourceAnchor": "אבל בכלי חייב",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 10:6:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "10:6",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "בירושלמי ר' נחום בשם רב לעולם אינו חייב עד שיטלנו בקרסטל",
+      "note": null,
+      "verification": "JT 10:6:2: \"רבי אבהו בשם רבי יוסי בירבי חנינה. מה פליגין … רבי אחא רבי נחום בשם רב. לעולם אינו חייב עד שיטלנו בקרסטל\" = Bavli 94b:10 (nails \"ביד … בכלי\")."
+    },
+    {
+      "id": "ye-sha-95a-mid-01",
+      "seedIds": [
+        "ye-sha-95a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "95a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 95a:1"
+      },
+      "sourceAnchor": "מלמד שקלעה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 18:1",
+        "work": "Bereshit Rabbah",
+        "section": "18",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "בראשית רבה י״ח:א׳"
+      },
+      "rawCitation": "ב\"ר פי\"ח (הגרל\"ב) ובב\"ר הוא ע\"ש רב חסדא",
+      "note": null,
+      "verification": "Bereshit Rabbah 18:1: \"קשטה ככלה ואחר כך הביאה לו. אית אתרין דקריין לקלעיתא בניתא\" = Bavli 95a:1 (\"מלמד שקילעה … לחוה … שכן בכרכי הים קורין לקליעתא בנייתא\")."
+    },
+    {
+      "id": "ye-sha-95a-mid-04",
+      "seedIds": [
+        "ye-sha-95a-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "95a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 95a:1"
+      },
+      "sourceAnchor": "מלמד שקלעה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Vayera 1:7",
+        "work": "Midrash Tanchuma, Vayera",
+        "section": "1",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "מדרש תנחומא, וירא א׳:ז׳"
+      },
+      "rawCitation": "תנחומא וירא סימן א'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Vayera 1:7: \"בתחלת התורה קשט את הכלה, דכתיב ויבן ה' אלהים את הצלע … שכן בכרכי הים קורין לכלה בונה\" = Bavli 95a:1."
+    },
+    {
+      "id": "ye-sha-95a-yt-07",
+      "seedIds": [
+        "ye-sha-95a-yt-07"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "95a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 95a:7"
+      },
+      "sourceAnchor": "התולש מעציץ נקוב",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Kilayim 7:6:2",
+        "work": "Jerusalem Talmud Kilayim",
+        "section": "7:6",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "ירושלמי כלאים פ\"ז ה\"ו (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Kilayim 7:6:2: \"התולש מעציץ נקוב חייב משאינו נקוב פטור\" = the mishnah at Bavli 95a:7."
+    },
+    {
+      "id": "ye-sha-96a-yt-01",
+      "seedIds": [
+        "ye-sha-96a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "96a",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 96a:5"
+      },
+      "sourceAnchor": "כיצד",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 11:1:4",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "11:1",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "בירושלמי אית תנא כיצד ואית לא תני כיצד",
+      "note": null,
+      "verification": "JT 11:1:4: \"אית תניי תני. כיצד. אית דלא תני. כיצד\" = Bavli 96a:5, as Yefeh Einayim cites it."
+    },
+    {
+      "id": "ye-sha-96b-yt-03",
+      "seedIds": [
+        "ye-sha-96b-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "96b",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 96b:8"
+      },
+      "sourceAnchor": "הזורק ארבע אמות בכותל",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Kilayim 6:2:4",
+        "work": "Jerusalem Talmud Kilayim",
+        "section": "6:2",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "עי' שנו\"א כלאים פ\"ו מ\"ב מ\"ש בפי' הירושלמי שם",
+      "note": null,
+      "verification": "JT Kilayim 6:2:4: \"תמן תנינן הזורק ארבע אמות בכותל למעלה מעשרה טפחים כזורק באויר למטה מעשרה טפחים כזורק בארץ\" = Bavli 96b:8.",
+      "numberingNote": "Marked \"עי'\" and reached through the Shenot Eliyahu on Kilayim 6:2; the Yerushalmi quotes the Shabbat mishnah word for word."
+    },
+    {
+      "id": "ye-sha-96b-mid-03",
+      "seedIds": [
+        "ye-sha-96b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "96b",
+        "startSegment": 20,
+        "endSegment": 20,
+        "canonicalRef": "Shabbat 96b:20"
+      },
+      "sourceAnchor": "אתה עתיד ליתן את הדין",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Bamidbar 105:1",
+        "work": "Sifrei Bamidbar",
+        "section": "105",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "ספרי במדבר ק״ה:א׳"
+      },
+      "rawCitation": "ספרי בהעלותך ק\"ה (הגרל\"ב)",
+      "note": null,
+      "verification": "Sifrei Bamidbar 105:1: \"ר' יהודה בן בתירה אומר: עתיד ליתן את החשבון על מי שאמר … צלפחד מקושש היה\" = Bavli 96b:20."
+    },
+    {
+      "id": "ye-sha-97a-mid-01",
+      "seedIds": [
+        "ye-sha-97a-mid-01",
+        "ye-sha-97a-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "97a",
+        "startSegment": 2,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 97a:2-3"
+      },
+      "sourceAnchor": "אמר לו רבי יהודה בן בתירה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Bamidbar 105:1",
+        "work": "Sifrei Bamidbar",
+        "section": "105",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "ספרי במדבר ק״ה:א׳"
+      },
+      "rawCitation": "ספרי בהעלותך ק\"ה",
+      "note": null,
+      "verification": "Sifrei Bamidbar 105:1: \"ויפן אהרן. שנפנה מצרעתו. ר' יהודה בן בתירה אומר: עתיד ליתן את החשבון על מי שאמר נתנגע אהרן\" = Bavli 97a:2-3."
+    },
+    {
+      "id": "ye-sha-97a-mid-04",
+      "seedIds": [
+        "ye-sha-97a-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "97a",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 97a:4"
+      },
+      "sourceAnchor": "החושד בכשרים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 3:13",
+        "work": "Shemot Rabbah",
+        "section": "3",
+        "startSegment": 13,
+        "endSegment": 13,
+        "heRef": "שמות רבה ג׳:י״ג"
+      },
+      "rawCitation": "שמ\"ר פ\"ג (הגרל\"ב) ע\"ש ר' יהושע דסכני בשם ר' לוי",
+      "note": null,
+      "verification": "Shemot Rabbah 3:13: \"רבי יהושע דסכנין בשם רבי לוי אמר, מכאן אתה למד שכל החושד חברו בדבר ואין בו, לוקה בגופו\" = Bavli 97a:4."
+    },
+    {
+      "id": "ye-sha-97b-mid-02",
+      "seedIds": [
+        "ye-sha-97b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "97b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 97b:2"
+      },
+      "sourceAnchor": "דברים הדברים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Shabbata 2:3",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Shabbata",
+        "section": "2",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְשַׁבְּתָא ב׳:ג׳"
+      },
+      "rawCitation": "מכלתא ויקהל פ\"א ע\"ש ר' כהנא",
+      "note": null,
+      "verification": "Mekhilta DeRabbi Yishmael, Tractate Shabbata 2:3: \"\"אלה הדברים אשר צוה יי לעשת אתם.\" רבי אומר: להביא שלשים ותשע אבות המלאכות\" = Bavli 97b:2 (Rabbi: \"דברים הדברים אלה הדברים — אלו שלשים ותשע מלאכות\").",
+      "numberingNote": "Yefeh Einayim cites ויקהל פ\"א; Sefaria numbers it Tractate Shabbata 2."
+    }
+  ],
+  "corroborations": [
+    {
+      "seedIds": [
+        "ye-sha-80a-yt-02"
+      ],
+      "anchorLine": "Shabbat 80a:3",
+      "sourceAnchor": "אם העבירו דרך עליו",
+      "existingId": "p-shabbat-80a.1_12--jerusalem-talmud-shabbat-1.1.7",
+      "rawCitation": "עתוס' … ולפי הירושלמי פ\"א הוא משום דבעינן שתהיה תוך ד\"א להראשונה",
+      "verification": "JT 1:1:7: \"רבי יוסי אומר. אם העבירו דרך עליה חייב\" (Bavli 80a:3 \"והעבירה דרך עליה — חייב\").",
+      "numberingNote": "Printed at the top of page טז, continuing the Batch 7 list."
+    },
+    {
+      "seedIds": [
+        "ye-sha-81a-yt-03",
+        "ye-sha-81a-yt-04"
+      ],
+      "anchorLine": "Shabbat 81a:5",
+      "sourceAnchor": "זונין",
+      "existingId": "p-shabbat-81a.1_10--jerusalem-talmud-shabbat-8.6.5",
+      "rawCitation": "ר\"ש בר' יוסי. עי' הגרי\"ב בשם התוספתא ר' ישמעאל בר' יוסי. וכ\"ה בירושלמי ביתוס בן זונין",
+      "verification": "JT 8:6:5: \"רבי ישמעאל ברבי יוסה אמר משום אביו. עד מלא היד … בייתוס בן זונין … רבי אילא בשם רבי ינאי. ישנו כמלוא רגל מדוכה קטנה שלבשם. אמר רבי יוסה. לא אמרו אלא שלבושם\" (Bavli 81a:5-7)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-82a-yt-01"
+      ],
+      "anchorLine": "Shabbat 82a:4",
+      "sourceAnchor": "בדבר שהאור שולטת בו",
+      "existingId": "p-shabbat-82a.1_13--jerusalem-talmud-shabbat-8.6.5",
+      "rawCitation": "בירושלמי איתא ולא בכל דבר שנכנס לאור ויוצא",
+      "verification": "JT 8:6:5: \"חרס כל שהוא אסור לקנח בו … וכל דבר הנכנס לאור ויוצא\" (Bavli 82a:4 \"המקנח בדבר שהאור שולטת בו\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-83b-yt-06",
+        "ye-sha-83b-yt-05"
+      ],
+      "anchorLine": "Shabbat 83b:9",
+      "sourceAnchor": "לעולם אל ימנע",
+      "existingId": "p-shabbat-83b.9--jerusalem-talmud-shabbat-4.2.9",
+      "rawCitation": "ירושלמי שבת פ\"ד ה\"ב (הגרל\"ב) ושם ע\"ש ר' יעקב בר אידי א\"ר יונתן",
+      "verification": "JT 4:2:9: \"רבי יעקב בר אידי בשם רבי יונתן. לעולם אל ימנע אדם עצמו מלילך לבית המדרש … עד שבא רבי חנינה בן אנטיגנס ודרשה\" (Bavli 83b:9; the Yerushalmi names R. Chanina b. Antigenos for R. Chanina b. Akavya)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-86a-mid-01"
+      ],
+      "anchorLine": "Shabbat 86a:4",
+      "sourceAnchor": "פולטת",
+      "existingId": "p-shabbat-86a.4--sifra-metzora-parashat-zavim-chapter-6-5",
+      "rawCitation": "ת\"ר פולטת. ת\"כ מצורע פ' זבים פ\"ו",
+      "verification": "Sifra, Metzora Parashat Zavim, Chapter 6 (ת\"כ מצורע פ' זבים פ\"ו) for the baraita on פולטת (Bavli 86a:4). Text not local; the existing link joins the anchor line to the exact cited section (D-050). Chapter 6 is added to the fetch so the credit can be re-checked (D-062)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-86a-yt-01"
+      ],
+      "anchorLine": "Shabbat 86a:4",
+      "sourceAnchor": "ראב\"ע כרבנן",
+      "existingId": "p-shabbat-86a.1_7--jerusalem-talmud-shabbat-9.3.3",
+      "rawCitation": "בירושלמי משמע דנאמר להם מצות הגבלה ופרישה ביחד",
+      "verification": "JT 9:3:3: \"הפולטת שכבת זרע ביום השלישי טהורה. דברי רבי אלעזר בן עזריה. רבי ישמעאל אומר. פעמים שהן ארבע עונות\" (Bavli 86a:4-5)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-86b-yt-01"
+      ],
+      "anchorLine": "Shabbat 86b:1",
+      "sourceAnchor": "נתנה תורה לטבולי יום",
+      "existingId": "p-shabbat-86b.1_5--jerusalem-talmud-shabbat-9.3.3",
+      "rawCitation": "לפי' הפ\"מ בירושלמי ר' יוחנן דאמר התם מדברי כולם נתנה תורה לטבו\"י",
+      "verification": "JT 9:3:3: \"אמר רבי יוחנן. מדברי כולם. טבולי יום קיבלו ישראל את התורה\" (Bavli 86b:1 \"ניתנה תורה לטבול יום\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-87b-mid-06"
+      ],
+      "anchorLine": "Shabbat 87b:6",
+      "sourceAnchor": "עשר עטרות",
+      "existingId": "p-shabbat-87b.6--bereshit-rabbah-3.9",
+      "rawCitation": "ב\"ר פ\"ג",
+      "verification": "Bereshit Rabbah 3:9: \"תני עשר עטרות נטל אותו היום, ראשון למעשה בראשית … ראשון לירידת האש\" (Bavli 87b:6)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-88a-mid-14"
+      ],
+      "anchorLine": "Shabbat 88a:6",
+      "sourceAnchor": "שהתנה הקב\"ה",
+      "existingId": "p-shabbat-88a.6--pesikta-rabbati-21.1",
+      "rawCitation": "פס\"ר פכ\"א",
+      "verification": "Pesikta Rabbati 21 (פס\"ר פכ\"א) for \"שהתנה הקב\"ה עם מעשה בראשית\" (Bavli 88a:6). Text not local; the existing link joins the anchor line to the exact cited section (D-050)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-88a-mid-36"
+      ],
+      "anchorLine": "Shabbat 88a:8",
+      "sourceAnchor": "אמר רבי חמא ברבי חנינא",
+      "existingId": "p-shabbat-88a.8--shir-hashirim-rabbah-2.3.2",
+      "rawCitation": "שהש\"ר פ\"ב ע\"ש ר' אחא בר זעירא",
+      "verification": "Shir HaShirim Rabbah 2:3:2: \"רבי אחא ברבי זעירא … מה תפוח זה נצו קודם לעליו, כך ישראל בסיני הקדימו עשיה לשמיעה\" (Bavli 88a:8, R. Chama b. R. Chanina on \"כתפוח בעצי היער\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-89b-yt-01"
+      ],
+      "anchorLine": "Shabbat 89b:5",
+      "sourceAnchor": "עשרין דלא ענשת",
+      "existingId": "p-shabbat-89b.1_9--jerusalem-talmud-bikkurim-2.1.4",
+      "rawCitation": "ירושלמי בכורים פ\"ב ה\"א",
+      "verification": "JT Bikkurim 2:1:4: \"צא מהן עשרים שנה שאין בית דין שלמעלן עונשין וכורתין\" (Bavli 89b:5 \"עשרין דלא ענשת\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-89b-yt-02"
+      ],
+      "anchorLine": "Shabbat 89b:5",
+      "sourceAnchor": "עשרין דלא ענשת",
+      "existingId": "p-shabbat-89b.1_9--jerusalem-talmud-sanhedrin-11.5.2",
+      "rawCitation": "סנהדרין פ' י\"א ה\"ה (הגרל\"ב)",
+      "verification": "JT Sanhedrin 11:5 (סנהדרין פ' י\"א ה\"ה) on twenty years without punishment (Bavli 89b:5). Text not local; the existing link joins the anchor line to the exact cited section (D-050). Sanhedrin 11 is added to the fetch so the credit can be re-checked (D-062)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-90b-yt-01"
+      ],
+      "anchorLine": "Shabbat 90b:1",
+      "sourceAnchor": "זרע קשואין שנים",
+      "existingId": "p-shabbat-90b.1--jerusalem-talmud-shabbat-9.7.1",
+      "rawCitation": "בירושלמי פ\"ט ה\"ז מוכח דטעמי' הוא משום שאינם נאכלין",
+      "verification": "JT Shabbat 9:7 (פ\"ט ה\"ז) on the seeds of the mishnah at Bavli 90b:1. Text not local; the existing link joins the anchor line to the exact cited section (D-050). Shabbat 9 is added to the fetch (D-062)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-90b-yt-03",
+        "ye-sha-90b-yt-04"
+      ],
+      "anchorLine": "Shabbat 90b:3",
+      "sourceAnchor": "כמה מלא פי חזיר",
+      "existingId": "p-shabbat-90b.3--jerusalem-talmud-shabbat-8.2.3",
+      "rawCitation": "מ\"ש בירושלמי פ\"ח ה\"ב וכמה מלא פי חזיר א' אחרים אומרים חשבון חמש",
+      "verification": "JT 8:2:3: \"זיפי חזיר. אית תניי תני. שתים … כמלוא פי חזיר. כמה הוא מלא פיו. אחת. אחרים אומרים. חשבון חמש\" (Bavli 90b:3).",
+      "numberingNote": "Yefeh Einayim prints פ\"ח ה\"ב; Sefaria/Guggenheimer 8:2:3."
+    },
+    {
+      "seedIds": [
+        "ye-sha-91b-yt-03"
+      ],
+      "anchorLine": "Shabbat 91b:10",
+      "sourceAnchor": "הגונב כיס בשבת",
+      "existingId": "p-shabbat-91b.10--jerusalem-talmud-kiddushin-1.5.12",
+      "rawCitation": "ירושלמי קדושין פ\"א ה\"ה",
+      "verification": "JT Kiddushin 1:5 (קדושין פ\"א ה\"ה) on one who steals a purse on Shabbat (Bavli 91b:10). Text not local; the existing link joins the anchor line to the exact cited section (D-050). Kiddushin 1 is added to the fetch so the credit can be re-checked (D-062).",
+      "numberingNote": "Print confirmed: ירושלמי קדושין פ\"א ה\"ה."
+    },
+    {
+      "seedIds": [
+        "ye-sha-93b-yt-01"
+      ],
+      "anchorLine": "Shabbat 93b:5",
+      "sourceAnchor": "שנים שהוציאו קנה של גרדי",
+      "existingId": "p-shabbat-93b.1_8--jerusalem-talmud-shabbat-10.5.2",
+      "rawCitation": "בירושלמי ה\"ה איתא ר' פוטר ור\"א בר\"ש מחייב",
+      "verification": "JT 10:5:2: \"קני גירדי. רבי פוטר. רבי אלעזר בירבי שמעון מחייב. אמר לו רבי. כך שמעתי מאביך. אמר לו. שימשתי את אבא עומדות\" (Bavli 93b:5-6)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-94b-yt-01"
+      ],
+      "anchorLine": "Shabbat 94b:4",
+      "sourceAnchor": "חצי זית חייב",
+      "existingId": "p-shabbat-94b.1_11--jerusalem-talmud-shabbat-10.5.4",
+      "rawCitation": "בירושלמי ה\"ה דמייתי תני חצי זית מן המת חצי זית מן הנבלה",
+      "verification": "JT 10:5:4: \"תני. חצי זית מן המת וחצי זית מן הנבילה … חייב. ורבי שמעון פוטר … בההיא דרבי יודן\" (Bavli 94b:4)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-95a-yt-01",
+        "ye-sha-95a-yt-02"
+      ],
+      "anchorLine": "Shabbat 95a:1",
+      "sourceAnchor": "גודלת ופוקסת",
+      "existingId": "p-shabbat-95a.1--jerusalem-talmud-shabbat-10.6.2",
+      "rawCitation": "בירושלמי איתא רק בגודלת משום בונה ובפוקסת משום צובעת וכוחלת משום כותבת",
+      "verification": "JT 10:6:2: \"הגודלת חייבת משום בונה. ואתיא כההיא דאמר רבי יוחנן בשם רבי בנייה. באתרין צווחין לקלעיתא בנייתא\" (Bavli 95a:1)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-95a-mid-03"
+      ],
+      "anchorLine": "Shabbat 95a:1",
+      "sourceAnchor": "מלמד שקלעה",
+      "existingId": "p-shabbat-95a.1--kohelet-rabbah-7.2.2",
+      "rawCitation": "קה\"ר פ\"ז ע\"ש ר' ברכי'",
+      "verification": "Kohelet Rabbah 7:2:2: \"מלמד שקלעה הקדוש ברוך הוא לחוה והביאה אל האדם … שכן בכרכי הים קורין לקלעיתא בניאתא\" (Bavli 95a:1)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-95a-yt-03",
+        "ye-sha-95a-yt-04"
+      ],
+      "anchorLine": "Shabbat 95a:3",
+      "sourceAnchor": "חייב משום מפרק",
+      "existingId": "p-shabbat-95a.1_8--jerusalem-talmud-shabbat-7.2.54",
+      "rawCitation": "בירושלמי פ\"ז ה\"ב משום קוצר",
+      "verification": "JT 7:2:54: \"המגבן והמחבץ חייב משום לש. החולב והרודה חלות דבש חייב משום קוצר\" (Bavli 95a:3, where the Bavli has מפרק and בורר)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-95a-yt-06"
+      ],
+      "anchorLine": "Shabbat 95a:6",
+      "sourceAnchor": "תנא אשה חכמה מרבצת",
+      "existingId": "p-shabbat-95a.1_8--jerusalem-talmud-shabbat-15.3.5",
+      "rawCitation": "בירושלמי פט\"ו ה\"ג ר' ירמיה ר' זעירא בשם ר' חייא בר אשי אשה פקחת מדיחה כוס כאן קערה כאן תמחוי כאן",
+      "verification": "JT 15:3:5: \"רבי ירמיה רבי זעורה בשם רב חייה בר אשי. אשה פיקחת מדיחה כוס כאן קערה כאן תמחוי כאן. נמצאת מרבצת ביתה בשבת\" (Bavli 95a:6)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-95b-yt-01"
+      ],
+      "anchorLine": "Shabbat 95b:2",
+      "sourceAnchor": "שורש כנגד נקב",
+      "existingId": "p-shabbat-95b.1_2--jerusalem-talmud-shabbat-10.6.3",
+      "rawCitation": "בירושלמי קאמר ר' יצחק בר אוריון בפשיטות מה פליגין כשלא תלש נגד הנקב",
+      "verification": "JT 10:6:3: \"יצחק בר אוריון אמר. מה פליגין. בשלא תלש כנגד הנקב … רבי ירמיה בעי. היה כולו בארץ ונקב חוץ לארץ\" (Bavli 95b:2)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-96b-yt-01"
+      ],
+      "anchorLine": "Shabbat 96b:1",
+      "sourceAnchor": "ויצו משה",
+      "existingId": "p-shabbat-96b.1_20--jerusalem-talmud-shevuot-1.1.2",
+      "rawCitation": "שבועות פ\"א ה\"א (הגרל\"ב) ושם ע\"ש ר' שמואל בר נחמן בשם ר' יונתן",
+      "verification": "JT Shevuot 1:1:2: \"ומניין שהוצאה קרויה מלאכה. רבי שמואל בשם רבי יוחנן. ויצו משה ויעבירו קול במחנה\" (Bavli 96b:1)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-96b-yt-02"
+      ],
+      "anchorLine": "Shabbat 96b:4",
+      "sourceAnchor": "הכנסה מנלן",
+      "existingId": "p-shabbat-96b.1_20--jerusalem-talmud-shabbat-1.1.2",
+      "rawCitation": "בירושלמי פ\"א ושם ע\"ש ר' חזקי' בשם ר' אילא אפי' הכנסה את ש\"מ כשם שנמנעו העם",
+      "verification": "JT 1:1:2: \"הכנסה והוצאה אחד הן … מניין שהוצאה קרויה מלאכה\" with the derivation from \"ויצו משה\" (Bavli 96b:4 \"הכנסה מנלן\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-96b-yt-04"
+      ],
+      "anchorLine": "Shabbat 96b:9",
+      "sourceAnchor": "שכן תופרי יריעות",
+      "existingId": "p-shabbat-96b.1_20--jerusalem-talmud-shabbat-11.1.7",
+      "rawCitation": "ירושלמי ה\"א ר' זעירא ר' יאשיה בשם ר' יוחנן מתופרי יריעות למד ר' יהודה",
+      "verification": "JT 11:1:7: \"רבי זעירא רבי יאשיה בשם רבי יוחנן. מתופרי יריעות למד רבי יהודה\" (Bavli 96b:9)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-97a-mid-05"
+      ],
+      "anchorLine": "Shabbat 97a:6",
+      "sourceAnchor": "מדה טובה ממהרת",
+      "existingId": "p-shabbat-97a.6--shemot-rabbah-3.13",
+      "rawCitation": "שמ\"ר פ\"ג",
+      "verification": "Shemot Rabbah 3:13: \"מכאן שהפרעניות שוהה על הצדיקים לבוא ומדת הטוב ממהרת לבוא\" (Bavli 97a:6)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-97a-yt-02"
+      ],
+      "anchorLine": "Shabbat 97a:20",
+      "sourceAnchor": "כמאן דמליא דמי",
+      "existingId": "p-shabbat-97a.20--jerusalem-talmud-shabbat-1.1.15",
+      "rawCitation": "בירושלמי פ\"א הלשון עבד אויר מחילת כמעשה",
+      "verification": "JT 1:1:15: \"אתייא כרבי. דרבי עבד אויר מחיצות כממשה\" (Bavli 97a:20 \"כמאן דמליא דמי\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-97a-yt-03"
+      ],
+      "anchorLine": "Shabbat 97a:20",
+      "sourceAnchor": "כמאן דמליא דמי",
+      "existingId": "p-shabbat-97a.1_21--jerusalem-talmud-gittin-8.3.9",
+      "rawCitation": "ובירושלמי כאן ה\"א גיטין פ\"ח ה\"ג",
+      "verification": "JT Gittin 8:3:9: \"רבי אומר. מקורה … מה בין גיטין ומה בין שבת\" (Bavli 97a:20)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-97b-yt-02"
+      ],
+      "anchorLine": "Shabbat 97b:13",
+      "sourceAnchor": "הזורק מרשות הרבים לרשות הרבים",
+      "existingId": "p-shabbat-97b.1_13--jerusalem-talmud-shabbat-11.1.6",
+      "rawCitation": "בירושלמי ע\"ש תני שמואל ומקשה מזה על ר\"י",
+      "verification": "JT 11:1:6: \"והתני שמואל. מרשות הרבים לרשות הרבים ורשות היחיד באמצע רואין שאם תפול נחה בתוך ארבע אמות פטור\" (Bavli 97b:13)."
+    }
+  ],
+  "deferred": []
+}

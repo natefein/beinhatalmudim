@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.10.5.4",
     "reverseId": "p-jerusalem-talmud-shabbat-10.5.4--shabbat-94b.1_11",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "חצי זית חייב"
+      }
+    ]
   },
   {
     "id": "p-shabbat-94b.5--jerusalem-talmud-shabbat-10.6.1",
@@ -156,6 +162,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.1.1.10",
     "reverseId": "p-jerusalem-talmud-avodah-zarah-1.1.10--shabbat-94b.10",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-94b.10--jerusalem-talmud-shabbat-10.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "94b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 94b:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "10:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 10:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אבל בכלי חייב",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.10.6.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-10.6.2--shabbat-94b.10",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-94b.10--tosefta-shabbat-lieberman-9.11",

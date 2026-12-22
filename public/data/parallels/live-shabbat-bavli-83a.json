@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-shabbat-83a.2--jerusalem-talmud-avodah-zarah-3.6.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "83a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 83a:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "3:6",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 3:6:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כנדה ומשמשיה כשרץ",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.3.6.4",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-3.6.4--shabbat-83a.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-83a.2--jerusalem-talmud-shabbat-9.1.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -29,5 +59,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.9.1.4",
     "reverseId": "p-jerusalem-talmud-shabbat-9.1.4--shabbat-83a.2",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-83a.3--sifra-metzora-parashat-zavim-section-1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "83a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 83a:3"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifra",
+      "sectionId": "Sifra, Metzora Parashat Zavim, Section 1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifra, Metzora Parashat Zavim, Section 1:1",
+      "heRef": "ספרא, מצורע פרשת זבים, פרשה א א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "בני ישראל מטמאין בזיבה",
+    "sefariaUrl": "https://www.sefaria.org/Sifra,_Metzora_Parashat_Zavim,_Section.1.1",
+    "reverseId": null,
+    "snippetId": "Sifra, Metzora Parashat Zavim, Section 1:1",
+    "provenance": "yefeh-einayim"
   }
 ]

@@ -1218,3 +1218,28 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `npm run audit:quality`: 0 structural, symmetry, collision, category-overlap and hygiene issues; Yefeh Einayim low-overlap / misalignment lists unchanged at 10 / 4.
   - **355/355** pass; typecheck and build are clean.
 - **Reason:** It closes the rows the Batch 7 fetch was waiting on, and replaces a D-050 credit with the exact segment once its text could be checked.
+
+#### D-063: Yefeh Einayim on Shabbat — Batch 8 (80b–98b)
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-062.
+- **Decision:**
+  - **Source.** 216 citation rows transcribed from pages טז, יז and יח (`raw/shabbat-80b-98b.yefeh-einayim.json`), including the 80a row that continues the Batch 7 list at the top of page טז; verified against local text only (`raw/shabbat-80b-98b.review.md`, `raw/shabbat-80b-98b.approved.json`).
+  - **Result:** **42 net-new** parallels and **29 corroborations** (`alsoAttestedBy` on both sides), **71 held**, **62 recorded only** (40 Yalkut, 7 phrase lists, 1 Mishnah, 13 "עי'" pointers (D-055), 1 lexical note).
+    - Net-new include the 88a Sinai cluster (Tanchuma Noach 3:4, Midrash Tehillim 1:18, 103:13, 104:1 and 106:6, Shir HaShirim Rabbah 8:5:1, Eikhah Rabbah 2:17, Shemot Rabbah 45:2, Pesikta Rabbati 10:1 and 33:1, Tanchuma Bereshit 1:8), JT Avodah Zarah 3:6 on 82b–83b, JT 8:4:4 on 80b (positions reversed), JT Taanit 4:5:2 on 89a, and Sifrei Bamidbar 105:1 on 96b–97a.
+    - Five corroborations rest on D-050 (86a:4 → Sifra Zavim 6:5; 88a:6 → Pesikta Rabbati 21:1; 89b:5 → JT Sanhedrin 11:5:2; 90b:1 → JT Shabbat 9:7:1; 91b:10 → JT Kiddushin 1:5:12); their texts are in the Batch 8b fetch so each can be re-checked (D-062).
+  - **Print checks.** The product owner's readings of pages טז–יח are folded into the seed's raw notes before commit: 81b "בירושלמי פ"ו" (JT Shabbat 6 has no such passage; held); 87a "תנחומא תשא ל'", "עי' ת"כ מצורע ספ"א" (Sifra, Metzora, Chapter 1) and "שמ"ר פי"ט"; 88a "תנחומא תשא סי' י"ג" (not תצוה); 88b "שוח"ט סי' נ"ב" (Midrash Tehillim 52 is local and has no such passage; held), "שוח"ט סי' ס"ח", "ספרי האזינו" with no siman and "מכילת' יתרו פ"ט"; 91b "ירושלמי קדושין פ"א ה"ה"; 97b "במד"ר פי"ח ע"ש ר' כהנא"; Yalkut 82a ש"ג, 84b שס"ו, 86a תתקמ"ט and 88b תתמ"ח. Rows whose page heading differs (92a; the 86a Yalkut row) stay on the Bavli line their text fixes (92a:4, 7, 8; the 86a mishnah).
+  - **Audit baseline kept (D-061).** No new pair is flagged as low overlap or misaligned; the Yefeh Einayim lists stay at 10 / 4.
+  - **Fetch.** `scripts/fetch-shabbat-ye-texts.ts` adds 40 requests for Batch 8b: JT Shabbat 9, Sanhedrin 5 and 11, Sheviit 10, Kiddushin 1; Yevamot 33a and 33b; and 29 Midrash sections (Midrash Tehillim 68, 137, 146; Sifrei Bamidbar 103, 113, 133, 145; Sifrei Devarim 356; Sifra, Metzora Parashat Zavim, Chapter 6; Sifra, Metzora, Chapter 1; Sifra, Shemini, Mekhilta DeMiluim II 1; Mekhilta Bachodesh 1, 3 and 9; Mekhilta Vayassa 1; Shemot Rabbah 2, 46, 51; Bamidbar Rabbah 6; Tanchuma Tzav, Shemini, Ki Tisa, Bamidbar; Avot DeRabbi Natan 2, 4, 9; Pirkei DeRabbi Eliezer 45, 47; Pesikta Rabbati 21; Seder Olam Rabbah 5; Derekh Eretz Rabbah 2).
+  - **Ledger (D-060).** 269 held = 22 unreadable + 194 mismatch + 53 re-check; 238 recorded only. Batch 8: 1 unreadable, 28 mismatch, 42 re-check.
+  - **Progress.** `raw/yefeh-einayim/progress.json`: Shabbat `2a-98b`, batch `80b-98b`; still 1/48 complete.
+- **Totals:**
+    - Shabbat Yefeh Einayim **265** over `2a–98b`.
+    - Yefeh Einayim **475**; **53,951** parallels; **8,444** data files.
+    - `/updates` shows Shabbat as "265 · in progress · 2a–98b" / "בתהליך · ב׳ ע״א–צ״ח ע״ב". 0 requests from `/`; no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 8 has 42 entries + 29 corroborations; the Shabbat count is 32 + 40 + 52 + 26 + 17 + 8 + 40 + 50.
+  - `tests/ui.test.tsx`: the `/updates` cell shows 265 over 2a–98b.
+  - `npm run audit:quality`: 0 structural, symmetry, collision, category-overlap and hygiene issues.
+  - **357/357** pass; typecheck and build are clean.
+- **Reason:** It extends Shabbat coverage to 98b at the same verification standard, and records the product owner's print checks in the seed so every held row and fetch title follows the print.

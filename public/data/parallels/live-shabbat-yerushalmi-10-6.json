@@ -64,6 +64,36 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-10.6.2--shabbat-94b.10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "10:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 10:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "94b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 94b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.94b.10",
+    "reverseId": "p-shabbat-94b.10--jerusalem-talmud-shabbat-10.6.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-10.6.2--shabbat-94b.11",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -123,7 +153,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.95a.1",
     "reverseId": "p-shabbat-95a.1--jerusalem-talmud-shabbat-10.6.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-10.6.2--tosefta-kelim-batra-4.1_4",
@@ -280,6 +315,11 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.95b.1-2",
     "reverseId": "p-shabbat-95b.1_2--jerusalem-talmud-shabbat-10.6.3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   }
 ]

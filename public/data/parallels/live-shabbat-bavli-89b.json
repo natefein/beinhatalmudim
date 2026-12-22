@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bikkurim.2.1.4",
     "reverseId": "p-jerusalem-talmud-bikkurim-2.1.4--shabbat-89b.1_9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "עשרין דלא ענשת"
+      }
+    ]
   },
   {
     "id": "p-shabbat-89b.1_9--jerusalem-talmud-sanhedrin-11.5.2",
@@ -59,7 +65,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.11.5.2",
     "reverseId": "p-jerusalem-talmud-sanhedrin-11.5.2--shabbat-89b.1_9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "עשרין דלא ענשת"
+      }
+    ]
   },
   {
     "id": "p-shabbat-89b.1_9--jerusalem-talmud-shabbat-9.3.7",
@@ -185,6 +197,37 @@
     "sefariaUrl": "https://www.sefaria.org/Pesikta_Rabbati.30.1",
     "reverseId": null,
     "snippetId": "Pesikta Rabbati 30:1"
+  },
+  {
+    "id": "p-shabbat-89b.6--bereshit-rabbah-86.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "89b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 89b:6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 86",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Bereshit Rabbah 86:2",
+      "heRef": "בראשית רבה פ״ו:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אמר רבי יוחנן ראוי",
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.86.2",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 86:2",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-89b.7--jerusalem-talmud-shabbat-9.5.1",
