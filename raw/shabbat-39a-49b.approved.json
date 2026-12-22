@@ -7,9 +7,10 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "19 net-new parallels and 29 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-39a-49b.review.md.",
+    "20 net-new parallels and 29 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-39a-49b.review.md.",
     "Shabbat 40b and 49a (Hebrew + English) are in raw/mh-cache for the curated reverses of the Yerushalmi Berakhot pairs.",
-    "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (D-050)."
+    "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (D-050).",
+    "D-071: 46b:2 resolved in JT Beitzah 3:4:1-2 (the print gives a halakhah with no tractate)."
   ],
   "entries": [
     {
@@ -519,6 +520,33 @@
       "rawCitation": "ירושלמי נדרים פ\"י ה\"ח",
       "note": null,
       "verification": "JT Nedarim 10:8:4: \"תמן תנינן. מפירין נדרים בשבת … ונשאלין נדרים שהן לצורך השבת\" = Bavli 46b:4 \"מפירין נדרים בשבת, ונשאלין לנדרים שהן לצורך השבת\"."
+    },
+    {
+      "id": "ye-sha-46b-yt-01",
+      "seedIds": [
+        "ye-sha-46b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "46b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 46b:2"
+      },
+      "sourceAnchor": "ר\"ש אומר כל שאין מומו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Beitzah 3:4:1-2",
+        "work": "Jerusalem Talmud Beitzah",
+        "section": "3:4",
+        "startSegment": 1,
+        "endSegment": 2
+      },
+      "rawCitation": "בירושלמי ה\"ד מקשה לר' יהודה אדר' יהודה",
+      "note": null,
+      "verification": "JT Beitzah 3:4:1-2: the mishnah \"רבי שמעון אומר כל שאין מומו נכר מערב יום טוב אין זה מן המוכן\" quoted at Bavli 46b:2, then \"מחלפה שיטתיה דרבי יודה\" — Yefeh Einayim's \"בירושלמי ה\"ד מקשה לר' יהודה אדר' יהודה\".",
+      "numberingNote": "Yefeh Einayim prints only ה\"ד; the halakhah is JT Beitzah 3:4, on the mishnah Bavli 46b quotes, not JT Shabbat."
     }
   ],
   "corroborations": [

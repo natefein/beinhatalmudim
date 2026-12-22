@@ -7,11 +7,12 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "49 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
+    "58 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
     "Batch 3b (D-052): rows resolved against the texts of the Batch 3 fetch.",
     "Shabbat 30a, 32b, 34b and 35b (Hebrew + English) are in raw/mh-cache for the curated reverses of the Yerushalmi Berakhot pairs.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1).",
-    "D-068: 32b:3-5 resolved in Tractate Kallah 4:6 (the text cached under the title Kallah Rabbati 1)."
+    "D-068: 32b:3-5 resolved in Tractate Kallah 4:6 (the text cached under the title Kallah Rabbati 1).",
+    "D-071: nine new parallels (30b ×3, 31b ×2, 32b ×2, 35a ×2) and three corroborations (32b ×2, 35a) after the wording pass over the held rows."
   ],
   "entries": [
     {
@@ -1326,6 +1327,252 @@
       "note": null,
       "verification": "Tractate Kallah 4:6: \"בעון מה בניו של אדם מתים ר\"א אומר בעון נדרים … רבי נתן אומר בעון מזוזה … רבי נהוראי אומר בעון ציצית … רבי יהושע אומר בעון ביטול תורה\" = the reasons at Bavli 32b:3-5.",
       "numberingNote": "Yefeh Einayim prints כלה פ\"א; the passage is Sefaria Tractate Kallah 4:6 (D-054)."
+    },
+    {
+      "id": "ye-sha-30b-yt-02",
+      "seedIds": [
+        "ye-sha-30b-yt-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "30b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 30b:3"
+      },
+      "sourceAnchor": "שקול זה כנגד כל העולם",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 2:8:8",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "2:8",
+        "startSegment": 8,
+        "endSegment": 8
+      },
+      "rawCitation": "ירושלמי ברכות פ\"ט ה\"ה",
+      "note": null,
+      "verification": "JT Berakhot 2:8:8, the eulogy on \"סוף דבר הכל נשמע את האלהים ירא\": \"כך היה רבי לוי בר סיסי חביב לפני הקדוש ברוך הוא ככל אדם. הדא הוא דכתיב כי זה כל האדם כי זה ככל האדם\" = Bavli 30b:3, \"שקול זה כנגד כל העולם כולו\" on the same verse.",
+      "numberingNote": "Numbering: Yefeh Einayim prints ברכות פ\"ט ה\"ה, which is not an obvious slip for פ\"ב ה\"ח. JT Berakhot 9 (complete locally) does not have the verse \"כי זה כל האדם\"; the only passage in the local Yerushalmi that expounds it is Sefaria/Guggenheimer 2:8:8, so the match rests on the wording (D-068, D-071)."
+    },
+    {
+      "id": "ye-sha-30b-mid-02",
+      "seedIds": [
+        "ye-sha-30b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "30b",
+        "startSegment": 10,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 30b:10"
+      },
+      "sourceAnchor": "פירות בכל יום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Bechukotai, Chapter 1:4",
+        "work": "Sifra, Bechukotai, Chapter",
+        "section": "1",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "ספרא, בחוקתי, פרק א ד׳"
+      },
+      "rawCitation": "ת\"כ בחקתי פ\"א",
+      "note": null,
+      "verification": "Sifra, Bechukotai, Chapter 1:4: \"ומנין שהעץ עתיד להיות ניטע ועושה פירות בן יומו … מלמד שבו ביום שהוא נטוע, בו ביום עושה פירות\" = Rabban Gamliel's \"עתידים אילנות שמוציאין פירות בכל יום\" at Bavli 30b:10. Contrast: the Sifra promises fruit on the very day of planting, from Genesis 1:11 (\"עץ פרי עושה פרי\"); the Bavli promises fruit every day, from Ezekiel 17:23 (\"ונשא ענף ועשה פרי\"). Both describe the trees of the time to come (D-071)."
+    },
+    {
+      "id": "ye-sha-30b-mid-04",
+      "seedIds": [
+        "ye-sha-30b-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "30b",
+        "startSegment": 11,
+        "endSegment": 11,
+        "canonicalRef": "Shabbat 30b:11"
+      },
+      "sourceAnchor": "עתידה א\"י שתוציא",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 104:8",
+        "work": "Midrash Tehillim",
+        "section": "104",
+        "startSegment": 8,
+        "endSegment": 8,
+        "heRef": "מדרש תהילים ק״ד:ח׳"
+      },
+      "rawCitation": "שו\"ט סי' קי\"ד",
+      "note": null,
+      "verification": "Midrash Tehillim 104:8: \"עתיד להוציא גלוסקאות מן הארץ שנאמר יהי פיסת בר בארץ\" = Bavli 30b:11, with the same verse.",
+      "numberingNote": "Yefeh Einayim prints סי' קי\"ד; psalm 114 has no such passage, and the wording is in psalm 104 (ק\"ד)."
+    },
+    {
+      "id": "ye-sha-31b-mid-02",
+      "seedIds": [
+        "ye-sha-31b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "31b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 31b:3"
+      },
+      "sourceAnchor": "שכן בלשון יוני",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 12:1",
+        "work": "Shemot Rabbah",
+        "section": "12",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "שמות רבה י״ב:א׳"
+      },
+      "rawCitation": "שמ\"ר פי\"ג",
+      "note": null,
+      "verification": "Shemot Rabbah 12:1: \"הן אחד, שכן בלשון יוני קורין לאחד הן\" = Bavli 31b:3, \"שכן בלשון יוני קורין לאחת הן\".",
+      "numberingNote": "Yefeh Einayim prints פי\"ג; the passage opens chapter 12."
+    },
+    {
+      "id": "ye-sha-31b-mid-08",
+      "seedIds": [
+        "ye-sha-31b-mid-08"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "31b",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Shabbat 31b:9"
+      },
+      "sourceAnchor": "על שלש עבירות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Kohelet Rabbah 3:2:2",
+        "work": "Kohelet Rabbah",
+        "section": "3:2",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "קוהלת רבה ג׳:ב׳:ב׳"
+      },
+      "rawCitation": "קה\"ר פ\"ג",
+      "note": null,
+      "verification": "Kohelet Rabbah 3:2:2, on \"עת ללדת\": \"על שלש עברות נשים מתות בשעת לדתן\" = the mishnah at Bavli 31b:9."
+    },
+    {
+      "id": "ye-sha-32b-mid-01",
+      "seedIds": [
+        "ye-sha-32b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "32b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 32b:2"
+      },
+      "sourceAnchor": "בעון נדרים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 37:1",
+        "work": "Vayikra Rabbah",
+        "section": "37",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "ויקרא רבה ל״ז:א׳"
+      },
+      "rawCitation": "ויק\"ר פל\"ז",
+      "note": null,
+      "verification": "Vayikra Rabbah 37:1: \"ורבנן אמרי כל מי שנודר ומשהה נדרו קובר את אשתו\" = R. Natan at Bavli 32b:2, \"בעון נדרים מתה אשה של אדם\"."
+    },
+    {
+      "id": "ye-sha-32b-mid-08",
+      "seedIds": [
+        "ye-sha-32b-mid-08"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "32b",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 32b:7"
+      },
+      "sourceAnchor": "בעון חלה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Avot DeRabbi Natan 38:1",
+        "work": "Avot DeRabbi Natan",
+        "section": "38",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "אבות דרבי נתן ל״ח:א׳"
+      },
+      "rawCitation": "אדר\"נ פל\"ו",
+      "note": null,
+      "verification": "Avot DeRabbi Natan 38:1: \"רבי יאשיה אמר בעון חלה אין הברכה נכנס בפירות\" = R. Elazar b. R. Yehudah at Bavli 32b:7, \"בעון חלה אין ברכה במכונס\".",
+      "numberingNote": "Yefeh Einayim prints פל\"ו; chapter 36 has no such passage, and the wording opens chapter 38 (פל\"ח)."
+    },
+    {
+      "id": "ye-sha-35a-mid-03",
+      "seedIds": [
+        "ye-sha-35a-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "35a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 35a:3"
+      },
+      "sourceAnchor": "מ' סאה בלח",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 11:7",
+        "work": "Bamidbar Rabbah",
+        "section": "11",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "במדבר רבה י״א:ז׳"
+      },
+      "rawCitation": "במד\"ר פי\"א",
+      "note": null,
+      "verification": "Bamidbar Rabbah 11:7: \"אלפים בת יכיל … בלח אלפים, שהם שלשת אלפים ביבש. מכאן אמרו שני כורים בלח שהם שלשת כורים ביבש\" = the heaped third of Bavli 35a:3, \"ארבעים סאה בלח שהן כוריים ביבש\"."
+    },
+    {
+      "id": "ye-sha-35a-mid-05",
+      "seedIds": [
+        "ye-sha-35a-mid-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "35a",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 35a:6"
+      },
+      "sourceAnchor": "א\"ר חייא הרוצה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 19:26",
+        "work": "Bamidbar Rabbah",
+        "section": "19",
+        "startSegment": 26,
+        "endSegment": 26,
+        "heRef": "במדבר רבה י״ט:כ״ו"
+      },
+      "rawCitation": "במד\"ר פי\"ט",
+      "note": null,
+      "verification": "Bamidbar Rabbah 19:26: \"והעומד על פני הישימן רואה בתוך הים כמלוא תנור, והוא הבאר הנשקף על פני הישימן\" = Bavli 35a:6, Miriam's well seen in the sea \"כמין כברה\"."
     }
   ],
   "corroborations": [
@@ -1663,6 +1910,39 @@
       "existingId": "p-shabbat-32a.9--jerusalem-talmud-shabbat-2.6.2",
       "rawCitation": "מהירושלמי מוכח",
       "verification": "JT 2:6:2: \"אית תניי תני. ילדות. אית תניי תני. יולדות\" (Bavli 32a:8 \"רבי אלעזר אומר נשים מתות ילדות\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-32b-mid-04"
+      ],
+      "anchorLine": "Shabbat 32b:2",
+      "sourceAnchor": "בעון נדרים",
+      "existingId": "p-shabbat-32b.2--bamidbar-rabbah-10.2",
+      "rawCitation": "במד\"ר פי\"ד",
+      "verification": "Bamidbar Rabbah 10:2: \"למה יקצף האלהים על קולך וחבל את מעשה ידיך, מעשה ידיו של אדם אלו בניו\" = Rabbi at Bavli 32b:2, \"איזה הן מעשה ידיו של אדם? הוי אומר בניו ובנותיו\".",
+      "numberingNote": "Yefeh Einayim prints פי\"ד; the passage is 10:2 (פ\"י)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-32b-mid-07"
+      ],
+      "anchorLine": "Shabbat 32b:6",
+      "sourceAnchor": "שני אלפים וח' מאות",
+      "existingId": "p-shabbat-32b.6--pesikta-rabbati-36.1",
+      "rawCitation": "פסי\"ר פי\"ו",
+      "verification": "Pesikta Rabbati 36:1: \"וכל אחד ואחד מישראל לו שני אלפים ושמונה מאות עבדים שנאמר … אשר יחזיקו עשרה אנשים מכל הלשונות הגוים\" (Bavli 32b:6).",
+      "numberingNote": "Yefeh Einayim prints פי\"ו; chapter 16 has no such passage, and the wording is in chapter 36 (פל\"ו)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-35a-yt-01"
+      ],
+      "anchorLine": "Shabbat 35a:6",
+      "sourceAnchor": "א\"ר חייא הרוצה",
+      "existingId": "p-shabbat-35a.6--jerusalem-talmud-kilayim-9.3.16",
+      "rawCitation": "ירושלמי כלאים פ\"ט ה\"ד",
+      "verification": "JT Kilayim 9:3:16: \"אמר רבי חייה בריא כל מי שהוא עולה להר ישימון ומצא כמין כברה בים טיבריא זו היא בורה של מרים\" = R. Chiya at Bavli 35a:6.",
+      "numberingNote": "Yefeh Einayim prints ה\"ד; Sefaria/Guggenheimer numbering is 9:3:16."
     }
   ],
   "deferred": []

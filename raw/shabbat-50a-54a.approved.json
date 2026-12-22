@@ -7,9 +7,10 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "12 net-new parallels and 15 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-50a-54a.review.md.",
+    "13 net-new parallels and 15 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-50a-54a.review.md.",
     "The last rows of the printed 54a page anchor on Sefaria Shabbat 54b:4-20.",
-    "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (D-050)."
+    "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (D-050).",
+    "D-071: 50b:18 resolved in JT Maasrot 5:1:7 after a full-wording search."
   ],
   "entries": [
     {
@@ -327,6 +328,33 @@
       "rawCitation": "שוח\"ט סי' י\"ב",
       "note": null,
       "verification": "Midrash Tehillim 12:2: Avner \"שהיה סיפק בידו למחות ולא מיחה\", and R. Zeira to R. Simon \"את סיפק בידך למחות למה אין אתה מוחה\" (Bavli 54b:20)."
+    },
+    {
+      "id": "ye-sha-50b-yt-01",
+      "seedIds": [
+        "ye-sha-50b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "50b",
+        "startSegment": 18,
+        "endSegment": 18,
+        "canonicalRef": "Shabbat 50b:18"
+      },
+      "sourceAnchor": "אינו חושש",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Maasrot 5:1:7",
+        "work": "Jerusalem Talmud Maasrot",
+        "section": "5:1",
+        "startSegment": 7,
+        "endSegment": 7
+      },
+      "rawCitation": "ירושלמי מעשרו' פ\"א ה\"ח",
+      "note": null,
+      "verification": "JT Maasrot 5:1:7 discusses the mishnah Bavli 50b:18 quotes: \"לא תנינן אלא אינו חושש לא משום כלאים ולא משום שביעית ולא משום מעשרות וניטלין בשבת\".",
+      "numberingNote": "Yefeh Einayim prints מעשרות פ\"א ה\"ח; JT Maasrot 1 has five halakhot and no such passage, and the discussion is 5:1:7 (פ\"ה ה\"א)."
     }
   ],
   "corroborations": [

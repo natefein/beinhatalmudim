@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 80b–98b — review (Batch 8 + 8b + 8c)
 
-Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 216 seed rows = 70 behind the 62 net-new parallels + 38 behind the 33 corroborations + 46 still needing verification + 62 recorded only. Status: approved (`raw/shabbat-80b-98b.approved.json`).
+Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 216 seed rows = 92 behind the 82 net-new parallels + 40 behind the 35 corroborations + 21 still needing verification + 63 recorded only. Status: approved (`raw/shabbat-80b-98b.approved.json`).
 
 Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (62) — provenance `yefeh-einayim`
+## Net-new parallels (82) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -70,8 +70,28 @@ Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 87a:4 | Sifra, Metzora, Section 2:11 | לאהליכם | Sifra, Metzora, Section 2:11 (Batch 8c fetch): ""אהלו" – אין אהלו אלא אשתו שנאמר "שובו לכם לאהליכם"" = Bavli 87a:4, where "שובו לכם לאהליכם" proves marital reunion; marked "עי'" but the same derashah (D-055). Yefeh Einayim prints ת"כ מצורע ספ"א; Sefaria places this passage at Metzora, Section 2:11. |
 | Shabbat 88a:6 | Midrash Tanchuma, Shmini 6:1 | מאי דכתיב משמים | Midrash Tanchuma, Shmini 6:1 (Batch 8c fetch): "וכיון שלא קבלו אמות העולם את התורה, כבר היה העולם חוזר למדידת מימיו … וכיון שקבלוה, שקט העולם, שנאמר: ארץ יראה ושקטה" = Bavli 88a:6. |
 | Shabbat 88b:2 | Tractate Derekh Eretz Rabbah 2:13 | הנעלבים | Tractate Derekh Eretz Rabbah 2:13 (Batch 8c fetch): "הנעלבין ואינן עולבין שומעין חרפתן ואינן משיבין עושין מאהבה ושמחין ביסורין עליהם הכתוב אומר … ואוהביו כצאת השמש בגבורתו" = the baraita at Bavli 88b:2. |
+| Shabbat 81b:3 | Jerusalem Talmud Shabbat 7:2:23 | היה מונח על גבי קרקע | JT 7:2:23: "רבי יוסי בירבי בון בשם רבי שמעון בן לקיש. הנותן עציץ נקוב על גבי עציץ נקובה חייב עליה משם קוצר ומשם זורע" — the words Yefeh Einayim quotes on Bavli 81b:3, the perforated pot moved between ground and pegs. Yefeh Einayim prints פ"ו (print confirmed, D-063); the passage is 7:2:23 (פ"ז). |
+| Shabbat 88a:6 | Bereshit Rabbah 66:2 | שהתנה הקב"ה | Bereshit Rabbah 66:2: "אמה שעשת שלום ביני ובין עולמי, שאלולי היא הייתי מחריב את עולמי … כיון שקבלו עליהם אנכי ה' אלהיך, תכנתי עמודיה סלה" = the condition made with creation at Bavli 88a:6. |
+| Shabbat 88a:6 | Shir HaShirim Rabbah 1:9:6 | שהתנה הקב"ה | Shir HaShirim Rabbah 1:9:6, on "לסוסתי" as Yefeh Einayim prints: "שקבלו תורתי, שאלו לא קבלוה הייתי מחזיר עולמי לתהו ובהו" = Resh Lakish at Bavli 88a:6. |
+| Shabbat 88a:6 | Shir HaShirim Rabbah 7:1:1 | שהתנה הקב"ה | Shir HaShirim Rabbah 7:1:1, on "שובי" as Yefeh Einayim prints: "שאלו לא קבלה תורתי הייתי מחזיר עולמי לתהו ובהו" = Resh Lakish at Bavli 88a:6. |
+| Shabbat 88a:7 | Midrash Tanchuma, Sh'lach 13:1 | בשעה שהקדימו | Tanchuma Sh'lach 13:1: "והייתי מוסר לכל אחד ואחד שני מלאכים. רבי יוחנן אומר, אחד חוגר זינו ואחד נותן עטרה בראשו … וכשחטאו … ויתנצלו בני ישראל את עדים מהר חורב" = the crowns given and taken at Bavli 88a:7. |
+| Shabbat 88a:7 | Shir HaShirim Rabbah 8:5:1 | בשעה שהקדימו | Shir HaShirim Rabbah 8:5:1: "תני רבי שמעון בן יוחאי זין שנתן לישראל בחורב שם המפרש היה חקוק עליו, וכשחטאו נטל מהם" — Yefeh Einayim's "רשב"י זיינות"; Bavli 88a:7, given at Horeb and taken at Horeb. |
+| Shabbat 88a:7 | Bamidbar Rabbah 16:24 | בשעה שהקדימו | Bamidbar Rabbah 16:24: "אחד חוגרו זינו ואחד נותן עטרה בראשו … ורבי סימאי אומר פורפירא הלבישן … מה כתיב ויתנצלו בני ישראל את עדים" — Yefeh Einayim notes that R. Simai is named there too (Bavli 88a:7). |
+| Shabbat 88a:7 | Pirkei DeRabbi Eliezer 47:1 | בשעה שהקדימו | Pirkei DeRabbi Eliezer 47:1: "ירדו עמו ששים רבוא של מלאכים כנגד ששים רבוא של גבורי ישראל, ובידם זינות ופטרות, ועטרו את כל ישראל" = the 600,000 angels of Bavli 88a:7; 47:2 has them taken away with "ויתנצלו". |
+| Shabbat 88a:7 | Pesikta Rabbati 21:1 | בשעה שהקדימו | Pesikta Rabbati 21:1: "ירדו עמו ששים ריבוא של מלאכים וביד כל אחד ואחד עטרה לעטר בה כל אחד ואחד מישראל … מאה ועשרים ריבוא אחד מלבישו עטרה" = Bavli 88a:7. |
+| Shabbat 88a:7 | Shemot Rabbah 51:8 | ופרקום | Shemot Rabbah 51:8: "רבי יוחנן אומר עטרות הלבישן … וכשחטאו העביר הקדוש ברוך הוא מהם כל אותו הטוב, שנאמר ויתנצלו בני ישראל את עדים מהר חורב" = Bavli 88a:7, "ופירקום". |
+| Shabbat 88a:7 | Shir HaShirim Rabbah 1:4:2 | ופרקום | Shir HaShirim Rabbah 1:4:2, on "משכני" as Yefeh Einayim prints: "זין שנתן להם לישראל בחורב ושם המפרש היה חקוק עליו, וכשחטאו במעשה העגל נטל מהם" = Bavli 88a:7, "ופירקום". |
+| Shabbat 88b:3 | Midrash Tehillim 92:2 | יתן אומר המבשרות | Midrash Tehillim 92:2: "ה' יתן אומר המבשרות צבא רב … היה הדבור יוצא ונחלק לשבעה קולות והשבעה קולות לע' לשון … כאדם שהוא מכה בפטיש על האבן וניצוצות ניתזות" = Bavli 88b:3. Yefeh Einayim prints סי' נ"ב (print confirmed, D-063); psalm 52 has nothing on the verse, and the wording is in psalm 92 (צ"ב). |
+| Shabbat 88b:4 | Shir HaShirim Rabbah 1:14:1 | שמיצר ומימר לי דודי | Shir HaShirim Rabbah 1:14:1: "אמרה כנסת ישראל לפני הקדוש ברוך הוא, רבונו של עולם הצרתה למצרים בבכוריהם, המרתה להם בנפשותיהם, ולי בין שדי ילין … הכפר, שמכפר עונותיהם של ישראל" = R. Yehoshua b. Levi at Bavli 88b:4. |
+| Shabbat 89a:7 | Shemot Rabbah 2:4 | מאי הר סיני | Shemot Rabbah 2:4: "חמשה שמות יש לו, הר אלהים, הר בשן, הר גבננים, הר חורב, הר סיני … הר סיני, שממנו ירדה שנאה לעובדי כוכבים" = Bavli 89a:7, both the name of Sinai and the five names. |
+| Shabbat 89a:7 | Shemot Rabbah 51:8 | חמשה שמות יש לו | Shemot Rabbah 51:8: "בשלשה שמות נקרא ההר הזה, הר האלהים, הר חורב, הר סיני … סיני למה, ששנא את העליונים" — Yefeh Einayim's "ג' שמות להר" (Bavli 89a:7). |
+| Shabbat 92a:7 | Avot DeRabbi Natan 9:2 | משה רבינו פרשו | Avot DeRabbi Natan 9:2: "ויפרוש את האהל על המשכן מה משכן י׳ אמות אף משה י׳ אמות קומתו" = Bavli 92a:7, "משה רבינו פרשו. מכאן אתה למד גובהן של לויים עשר אמות". |
+| Shabbat 95a:1 | Midrash Tehillim 25:10 | מלמד שקלעה | Midrash Tehillim 25:10: "ויבן ה' אלקים את הצלע. מלמד שקילעה את חוה והביאה לאדם שכן בכרכי הים קורין לקלעיתא בניתא" = R. Shimon b. Menasya at Bavli 95a:1. |
+| Shabbat 96b:19 | Sifrei Bamidbar 133:3 | מקושש זה צלפחד | Sifrei Bamidbar 133:3: R. Akiva: "נאמר כאן מדבר ונאמר להלן … מה מדבר האמור להלן צלפחד, אף מדבר האמור כאן צלפחד" = the gezerah shavah of R. Akiva at Bavli 96b:19. |
+| Shabbat 97a:7 | Shemot Rabbah 9:7 | אמר רבי אלעזר נס | Shemot Rabbah 9:7: "מהו ויבלע מטה אהרן את מטתם, אמר רבי אלעזר, נס בתוך נס" = Bavli 97a:7, word for word. |
+| Shabbat 97b:2 | Bamidbar Rabbah 18:21 | דברים הדברים | Bamidbar Rabbah 18:21: "אלה הדברים, אלה, שלשים ושש, דברים שתים, הדברים שלש, הרי ארבעים חסר אחת" = Rabbi's count of the 39 labours at Bavli 97b:2. |
 
-## Corroborations (33) — `alsoAttestedBy: yefeh-einayim` on both directions
+## Corroborations (35) — `alsoAttestedBy: yefeh-einayim` on both directions
 
 | Anchor line | Existing entry | Anchor | Evidence |
 |---|---|---|---|
@@ -108,59 +128,36 @@ Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 87b:6 | `p-shabbat-87b.6--sifra-shemini-mekhilta-demiluim-ii-1` | עשר עטרות | Sifra, Shemini, Mekhilta DeMiluim II 1 (Batch 8 fetch): "אותו היום נטל עשר עטרות" (Bavli 87b:6). Printed "ספרא שמיני" with no section. |
 | Shabbat 90a:1 | `p-shabbat-90a.1_11--jerusalem-talmud-shabbat-9.5.2` | ואמר חזקיה במיני | JT 9:5:2 (Batch 8 fetch): "רבי אילא בשם רבי אלעזר. במיני מתיקה שנו" (Bavli 90a:1 "במיני מתיקה שנו", in the Bavli Chizkiyah's). |
 | Shabbat 95a:4 | `p-shabbat-95a.4--jerusalem-talmud-sheviit-10.3.8` | מאי טעמא דרבי אליעזר | JT Shevi'it 10:3:8 (Batch 8 fetch): "רבי אבהו בשם רבי שמעון בן לקיש. טעמא דרבי ליעזר. ויבא העם אל היער" (Bavli 95a:4). |
+| Shabbat 80a:7 | `p-shabbat-80a.1_12--jerusalem-talmud-shabbat-8.3.5` | שכן צנועות | JT 8:3:5: "אמר רבי מנא … לבבתיני באחת מעיניך. רבנן דקיסרין בשם רבי בון בר חייה. שכן אשה סומה באחת מעיניה וכוחלת חבירתה ויוצא לשוק" — the words Yefeh Einayim quotes on Bavli 80a:7. |
+| Shabbat 88a:6 | `p-shabbat-88a.6--pesikta-rabbati-21.1` | שהתנה הקב"ה | Pesikta Rabbati 21:1: "משמים השמעת דין ארץ יראה ושקטה אם יראה למה שקטה ואם שקטה למה יראה" = the question of Bavli 88a:6, on the giving of the Torah. The D-064 withdrawal had not read this part of the chapter. |
 
-## Needs verification (46)
+## Needs verification (21)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
-| ye-sha-80a-yt-03 | 80a | שכן צנועות | Jerusalem Talmud Shabbat 8:3 | JT 8:3 (local) has no saying of R. Mana or the Rabbis of Caesarea on painting one eye. |
-| ye-sha-80b-mid-01 | 80b | ובת צדעא | Midrash Tehillim 137 | Midrash Tehillim 137 (local since Batch 8b) has no "בת צדעא" passage. |
-| ye-sha-81b-yt-01 | 81b | היה מונח על גבי קרקע | Jerusalem Talmud Shabbat 6 | Print confirmed: "בירושלמי פ"ו". JT Shabbat 6 (local) has no "עלין נקוב" passage. |
 | ye-sha-82b-yt-03 | 82b | מה נדה אינה לאברים | Jerusalem Talmud Avodah Zarah 3:6 | A discussion of how the Yerushalmi answers its question (JT Avodah Zarah 3:6:2), not a parallel passage for 82b:3. |
 | ye-sha-87a-mid-04 | 87a | ופירש מן האשה | Devarim Rabbah 11 | Devarim Rabbah 11 (local) has no passage on Moses separating from his wife. |
 | ye-sha-87a-mid-06 | 87a | ומה ישראל שלא | Midrash Tehillim 146 | Midrash Tehillim 146:3 (local since Batch 8b) uses the Sinai premise ("כשנגלה עליהם יום א' אסרן מתשמיש המטה שלשת ימים") for the opposite inference, that in the future it is permitted; not the same teaching as Moses's קל וחומר at 87a:4. |
-| ye-sha-87b-mid-01 | 87b | ששי ששי בחדש | Mekhilta DeRabbi Yishmael, Tractate Vayassa 1 | Mekhilta, Tractate Vayassa 1 (local since Batch 8b) covers Marah (Exodus 15:22-26) and has no date for the first of Sivan; the printed ויסע פ"א follows another division of the Mekhilta. Not forced (D-053); needs a manual look. |
-| ye-sha-87b-mid-04 | 87b | השלים ניסן | Mekhilta DeRabbi Yishmael, Tractate Vayassa 1 | Mekhilta, Tractate Vayassa 1 (local since Batch 8b) has no "השלים ניסן" reckoning; the printed ויסע פ"א follows another division of the Mekhilta (D-053). |
-| ye-sha-87b-mid-05 | 87b | ואותו היום שבת היה | Mekhilta DeRabbi Yishmael, Tractate Vayassa 1 | Mekhilta, Tractate Vayassa 1 (local since Batch 8b) has no passage dating the 15th of Iyar to Shabbat; the printed ויסע פ"א follows another division of the Mekhilta (D-053). |
-| ye-sha-87b-mid-09 | 87b | עשר עטרות | Bamidbar Rabbah 12 | Bamidbar Rabbah 12 (local) has no "ten crowns" passage; Yefeh Einayim cites it for an inference ("ונראה עפמ"ש"). |
-| ye-sha-88a-mid-10 | 88a | שהתנה הקב"ה | Bereshit Rabbah 66 | Bereshit Rabbah 66 (local) has no "התנה … עם מעשה בראשית" passage. |
-| ye-sha-88a-mid-11 | 88a | שהתנה הקב"ה | Shir HaShirim Rabbah 1 | Shir HaShirim Rabbah 1 (local) has the conditions made with Abraham (1:14:3), not the condition with creation. |
-| ye-sha-88a-mid-12 | 88a | שהתנה הקב"ה | Shir HaShirim Rabbah 7 | Shir HaShirim Rabbah 7 (local) has no "התנה … עם מעשה בראשית" passage. |
-| ye-sha-88a-mid-13 | 88a | שהתנה הקב"ה | Ruth Rabbah 1 | Ruth Rabbah 1 (local) has no "התנה … עם מעשה בראשית" passage. |
-| ye-sha-88a-mid-14 | 88a | שהתנה הקב"ה | Pesikta Rabbati 21 | Pesikta Rabbati 21:1 (local since Batch 8b) has the nations refusing the Torah and Israel answering "נעשה ונשמע", but not the condition made with creation ("שהתנה … עם מעשה בראשית"). The D-063 credit through the 88a:6 → Pesikta Rabbati 21:1 link (D-050) is withdrawn (D-062). |
-| ye-sha-88a-mid-16 | 88a | בשעה שהקדימו | Midrash Tanchuma, Ki Tisa 13 | Midrash Tanchuma, Ki Tisa 13 (local since Batch 8b) is on Bezalel's names; the printed siman follows another edition of Tanchuma; not forced onto a different siman (D-053). |
-| ye-sha-88a-mid-17 | 88a | בשעה שהקדימו | Midrash Tanchuma, Shelach 13 | Midrash Tanchuma, Sh'lach (local) has no crowns / "נעשה ונשמע" passage at siman 13. |
-| ye-sha-88a-mid-19 | 88a | בשעה שהקדימו | Shir HaShirim Rabbah 8 | Shir HaShirim Rabbah 8 (local) has no "זיינות" passage of R. Shimon b. Yochai; it is in Shemot Rabbah 45:2, credited above. |
-| ye-sha-88a-mid-21 | 88a | בשעה שהקדימו | Bamidbar Rabbah 16 | Bamidbar Rabbah 16:24 (local) cites "ויתנצלו בני ישראל את עדים" for the angel of death, not the crowns. |
-| ye-sha-88a-mid-23 | 88a | בשעה שהקדימו | Pirkei DeRabbi Eliezer 47 | Pirkei DeRabbi Eliezer 47 (local) has no passage on the crowns given for "נעשה ונשמע". |
-| ye-sha-88a-mid-25 | 88a | בשעה שהקדימו | Pesikta Rabbati 21 | Pesikta Rabbati 21:1 (local since Batch 8b) has Israel answering "נעשה ונשמע", but no angels and no crowns (Bavli 88a:7). |
-| ye-sha-88a-mid-28 | 88a | ופרקום | Shemot Rabbah 51 | Shemot Rabbah 51 (local since Batch 8b) has no "ויתנצלו" passage on the crowns. |
-| ye-sha-88a-mid-29 | 88a | ופרקום | Shir HaShirim Rabbah 1 | Shir HaShirim Rabbah 1 (local) has no "משכני" passage on the crowns. |
-| ye-sha-88a-mid-30 | 88a | ופרקום | Shir HaShirim Rabbah 8 | Shir HaShirim Rabbah 8 (local) has no passage on the crowns taken away. |
-| ye-sha-88a-mid-33 | 88a | אמר רבי אלעזר בשעה | Midrash Tanchuma, Shelach 13 | Midrash Tanchuma, Sh'lach (local) has no passage on R. Elazar's בת קול. |
+| ye-sha-87b-mid-01 | 87b | ששי ששי בחדש | Mekhilta DeRabbi Yishmael, Tractate Vayassa 1 | Mekhilta, Tractate Vayassa 1 (local) covers Marah (Exodus 15:22-26) and has no date for the first of Sivan. The date reckoning belongs to Exodus 16:1, in Tractate Vayassa 2, which is not cached and is added to the fetch (D-071). |
+| ye-sha-87b-mid-04 | 87b | השלים ניסן | Mekhilta DeRabbi Yishmael, Tractate Vayassa 1 | Mekhilta, Tractate Vayassa 1 (local) has no "השלים ניסן" reckoning; Tractate Vayassa 2 (Exodus 16:1) is not cached and is added to the fetch (D-071). |
+| ye-sha-87b-mid-05 | 87b | ואותו היום שבת היה | Mekhilta DeRabbi Yishmael, Tractate Vayassa 1 | Mekhilta, Tractate Vayassa 1 (local) does not date the 15th of Iyar to Shabbat; Tractate Vayassa 2 (Exodus 16:1) is not cached and is added to the fetch (D-071). |
+| ye-sha-87b-mid-09 | 87b | עשר עטרות | Bamidbar Rabbah 12 | Bamidbar Rabbah 12 (local) has no "ten crowns" passage; the list stands at Bamidbar Rabbah 13:6, credited on 87b:6 from another row. Yefeh Einayim cites chapter 12 for an inference ("ונראה עפמ"ש"). |
+| ye-sha-88a-mid-13 | 88a | שהתנה הקב"ה | Ruth Rabbah 1 | Neither Ruth Rabbah 1 nor its Petichta (local) has the condition made with creation; Petichta 7 quotes "תהו ובהו" for Yehoyakim only. |
+| ye-sha-88a-mid-16 | 88a | בשעה שהקדימו | Midrash Tanchuma, Ki Tisa 13 | Midrash Tanchuma, Ki Tisa 13 (local) is on Bezalel's names. Two other simanim mention the crowns, 26:5 ("אותן הכתרים שהיו להם מהר חרב") and 35:1 ("כמה רבבות מלאכים וקשרו להם עטרות"); siman י"ג fits neither, so the row is not forced onto one of them (D-053). |
+| ye-sha-88a-mid-33 | 88a | אמר רבי אלעזר בשעה | Midrash Tanchuma, Shelach 13 | Midrash Tanchuma, Sh'lach 13:1 (local) has the crowns, credited on 88a:7, but nothing on R. Elazar's בת קול (88a:8). |
 | ye-sha-88a-mid-37 | 88a | אמר רבי חמא ברבי חנינא | Shir HaShirim Rabbah 8 | Shir HaShirim Rabbah 8:5:1 explains the apple by the month of Sivan, not by fruit before leaves; Shir HaShirim Rabbah 2:3:2 is credited above. |
-| ye-sha-88b-mid-03 | 88b | יתן אומר המבשרות | Midrash Tehillim 52 | Print confirmed: "שוח"ט סי' נ"ב". Midrash Tehillim 52 (local) is on Doeg and evil speech; it has nothing on "ה' יתן אמר" or the insulted who do not insult. |
-| ye-sha-88b-mid-04 | 88b | שמיצר ומימר לי דודי | Shir HaShirim Rabbah 1 | Shir HaShirim Rabbah 1:13 (local) reads "צרור המר" of Abraham and the incense, not "שמיצר ומימר לי". |
-| ye-sha-88b-mid-05 | 88b | כל דיבור ודיבור | Midrash Tehillim 68 | Midrash Tehillim 68 (local since Batch 8b) has no "כל דבור ודבור" passage; the twelve miles are credited to Mekhilta, Bachodesh 9:9. |
-| ye-sha-88b-mid-06 | 88b | חזרו ישראל לאחוריהן | Sifrei Devarim (Haazinu) | Print confirmed: "ספרי האזינו" with no siman, and Sefaria links no Sifrei Devarim passage to 88b; needs a manual look. |
+| ye-sha-88b-mid-05 | 88b | כל דיבור ודיבור | Midrash Tehillim 68 | Midrash Tehillim 68 (local) has no "כל דבור ודבור" passage; psalm 92:2 has the seventy languages and is credited on 88b:3. |
+| ye-sha-88b-mid-06 | 88b | חזרו ישראל לאחוריהן | Sifrei Devarim (Haazinu) | Print confirmed: "ספרי האזינו" with no siman. The Sinai retreat belongs to "יסובבנהו" (Deuteronomy 32:10), Sifrei Devarim 313, which is not cached and is added to the fetch (D-071). |
 | ye-sha-89a-mid-03 | 89a | יש עבד שנותן שלום | Shemot Rabbah 41 | Shemot Rabbah 41 (local) has no "עבד שנותן שלום לרבו" passage (Sefaria links 89a:6 to 41:7, on the tablets). |
-| ye-sha-89a-mid-04 | 89a | מאי הר סיני | Shemot Rabbah 2 | Shemot Rabbah 2 (local) has no passage on why the mountain is called Sinai. |
-| ye-sha-89a-mid-05 | 89a | חמשה שמות יש לו | Shemot Rabbah 2 | Shemot Rabbah 2 (local) has no list of the names of the wilderness or the mountain. |
-| ye-sha-89a-mid-07 | 89a | חמשה שמות יש לו | Shemot Rabbah 51 | Shemot Rabbah 51 (local since Batch 8b) has no list of three names for the mountain. |
 | ye-sha-92a-yt-01 | 92a | התם למעלה משלשה | Jerusalem Talmud Eruvin 10 | A discussion: Yefeh Einayim contrasts the Yerushalmi on Eruvin 10:3 with the Bavli's reading; not a parallel passage for 92a:4. |
 | ye-sha-92a-yt-02 | 92a | התם למעלה משלשה | Jerusalem Talmud Shabbat 1:1 | A discussion of JT 1:1 (hand or vessel), not a parallel passage for 92a:4. |
-| ye-sha-92a-mid-01 | 92a | משה רבינו פרשו | Avot DeRabbi Natan 9 | Avot DeRabbi Natan 9:2 (local since Batch 8b) has Moses separating from his wife ("פירש הוא מאצל אשתו"), not Moses spreading the tent (Bavli 92a:7 "משה רבינו פרשו", on the Levites' height). |
 | ye-sha-93a-bv-01 | 93a | יחיד שעשאה חייב | Yevamot 33 | Yevamot 33a and 33b (local since Batch 8b) discuss overlapping prohibitions (זר ששימש בשבת); neither has "יחיד שעשאה … שנים שעשאוה". |
-| ye-sha-95a-mid-05 | 95a | מלמד שקלעה | Midrash Tehillim 25 | Midrash Tehillim 25 (local) has no passage on braiding Eve. |
 | ye-sha-95a-tos-01 | 95a | אין בין נקוב לשאינו נקוב | Tosefta Kilayim 4 | A new Tosefta target (Tosefta Kilayim 4) with no existing link from 95a:8; recorded in the mismatch bucket (D-052, D-060). JT Kilayim 7:6:2 has the same baraita and is credited on 95a:7. |
-| ye-sha-96b-mid-02 | 96b | מקושש זה צלפחד | Sifrei Bamidbar 133 | Sifrei Bamidbar 133 (local since Batch 8b) is on the daughters of Zelophehad; it does not name the wood-gatherer. |
 | ye-sha-97a-mid-02 | 97a | אמר לו רבי יהודה בן בתירה | Pirkei DeRabbi Eliezer 45 | Pirkei DeRabbi Eliezer 45 (local) has no passage of R. Yehuda b. Beteira. |
-| ye-sha-97a-mid-06 | 97a | אמר רבי אלעזר נס | Shemot Rabbah 9 | Shemot Rabbah 9 (local) quotes "ויבלע מטה אהרן" but has no "נס בתוך נס". |
-| ye-sha-97a-yt-01 | 97a | המשלשל דפנות | Jerusalem Talmud Sukkah 1:1 | JT Sukkah 1:1 (local) has no "לא אמר רבי יוסי אלא לענין סוכה" passage. |
-| ye-sha-97b-mid-01 | 97b | דברים הדברים | Bamidbar Rabbah 18 | Print confirmed: "במד"ר פי"ח". Bamidbar Rabbah 18 (local) has no "דברים הדברים" passage. |
+| ye-sha-97a-yt-01 | 97a | המשלשל דפנות | Jerusalem Talmud Sukkah 1:1 | JT Sukkah 1:1:4 (local) quotes the mishnah "המשלשל דפנות", but not the words Yefeh Einayim quotes ("לא אמר רבי יוסי אלא לענין סוכה"). Halakhot 1:2-3, 1:5 and 1:8-11 are not cached; the whole chapter is added to the fetch (D-071). |
 | ye-sha-97b-yt-01 | 97b | רבי יהודה מחייב | Jerusalem Talmud Shabbat 11:1 | JT 11:1 (local) has no ruling that Rabbi Yehuda makes him liable twice; Yefeh Einayim's reading is an inference. |
 
-## Recorded, not ingested (62)
+## Recorded, not ingested (63)
 
 - Yalkut Shimoni (40): 81a ילקוט פ' שופטים תתקי"א, 82a ילקוט ישעי' ש"ג, 82a ילקוט עקב תת"ן, 82b בילקוט עקב תת"ן הגי' רבא, 83b ילקוט שופטים ס"ד, 83b ילקוט משלי תתקס"ג, 83b א"ר יונתן לעולם. ילקוט חקת תשס"ב, 84a ילקוט מצורע תקס"ח, 84b ילקוט ישעיה שס"ו, 84b ילקוט שם (ישעיה שס"ו), 85a ילקוט וישלח קל"ח, 85a ילקוט עקב תתנ"ח, 86a ילקוט יתרו רע"ט ועי' מצורע תקס"ח, 86a ילקוט תהלים תתקמ"ט ועמ"ש יומא ע"ו, 86b ילקוט יתרו רע"ח, 87a ילקוט יתרו רנ"ח, 87b ילקוט בשלח רנ"ח מסעי תשפ"ז, 88a ילקוט יתרו רפ"ג, 88a ילקוט בראשית י"ז תהלים תתי"ח, 88a ילקוט תהלים תתי"ח, 88a ילקוט יתרו רע"ז ישעי' ש"ה תהלים, 88a בילקוט תהלים תתס"ה ע"ש ר' ישמעאל, 88a ילקוט משלי תתקמ"ז, 88b ילקוט שה"ש, 88b בילקוט משלי תתקמ"ח ר' חנינא בר פפא, 88b ילקוט משלי תתקמ"ח, 88b ילקוט קרח תשנ"ג תהלים תרמ"א, 89a ילקוט מלאכי תקל"ד, 89a ילקוט שלח תשד"מ, 89b ילקוט ישעי' רנ"ו, 92a ילקוט תרומה שע"ב במדבר תרל"ד, 92b ילקוט ויקרא תמ"ה, 93a ילקוט ויקרא תמ"ה ותמ"ט, 93b ילקוט פ' שופטים תתקי"ז, 94b ילקוט תצא תתק"ל, 95a ילקוט בראשית כ"ג, 95a ילקוט שמואל קי"ז, 95a ילקוט שמיני תקמ"ג, 96b ילקוט שלח תשמ"ט, 97a ילקוט וארא קפ"ב — recorded but not resolved, as for Berakhot.
 - Mishnah (1): Mishnah Oktzin 2 (95b) — no Mishnah-target category.
@@ -171,6 +168,7 @@ Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishoni
 - 95a "ולא אמר ליה ולא מידי": a cross-Shas phrase or principle list (לעיל ל"ה לקמן ק"ל ברכות כ"ז ערובין ל"ז מ"ק י"ז יבמות נ"ז כתובות ס"ט סנהדרין מ"ט תמורה ל"ד נדה ל"ט), not parallels (D-049).
 - 95b "רב אסי": a cross-Shas phrase or principle list (ועי' סוכה מ' ערובין ל"ט: ס"ד: זבחים ה'), not parallels (D-049).
 - 96a "בכלי גללים": a cross-Shas phrase or principle list (לעיל נ"ח מנחות ס"ט (הגרל"ב)), not parallels (D-049).
+- 80b "ובת צדעא" → Midrash Tehillim 137: Midrash Tehillim 137:1 has "אמר רב בת צדעה", from the teaching of Bava Batra 60b on leaving one ornament off; it shares the term only (D-049, D-071).
 - 82b "מה נדה מטמאה באבן מסמא" → Sifra, Metzora Parashat Zavim, Chapter 3: Marked "עי'": Sifra, Zavim 3:1 is on the zav's seat over an אבן מסמא, the background for the Bavli's analogy, not a parallel (D-055).
 - 84a "תיבה שנפחתה מצדה" → Sifra, Metzora Parashat Zavim, Chapter 3: Marked "עי'": a pointer to related material, not the same teaching (D-055).
 - 87a "ופירש מן האשה" → Pirkei DeRabbi Eliezer 46: Marked "עי'"; Pirkei DeRabbi Eliezer 46 (local) has no passage on Moses separating from his wife (D-055).
@@ -197,7 +195,7 @@ Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishoni
 - Print checks from the product owner (pages טז–יח): 81b פ"ו; 87a תשא ל', מצורע ספ"א, שמ"ר פי"ט; 88a תשא סי' י"ג (not תצוה); 88b שוח"ט נ"ב and ס"ח, ספרי האזינו with no siman, מכילתא יתרו פ"ט; 91b קדושין פ"א ה"ה; 97b במד"ר פי"ח ע"ש ר' כהנא; Yalkut 82a ש"ג, 84b שס"ו, 86a תתקמ"ט, 88b משלי תתקמ"ח (both 88b sub-entries, "אמר רבי חננאל בר פפא" and "שמיצר ומימר לי דודי", print it). The 92a rows sit on 92a:4, 92a:7 and 92a:8 by the Bavli text, and the 86a Yalkut row on the 86a mishnah, whatever the page headings.
 - 80b:4: the Yerushalmi gives Rabbi's ruling with the positions swapped (JT 8:4:4), as Yefeh Einayim notes.
 - Midrash rows marked "עי'" are credited only where the cited passage is the same teaching (Tanchuma Bereshit 1:8 on 88a:6; Midrash Tehillim 103:13 on 88a:8; JT Kilayim 6:2:4 on 96b:8); the others are recorded (D-055).
-- Five corroborations rested on D-050 in D-063, and their texts were added to the fetch. Batch 8b re-checked them against the local text (D-062): 86a:4 → Sifra Zavim 6:5, 89b:5 → JT Sanhedrin 11:5:2, 90b:1 → JT Shabbat 9:7:1 and 91b:10 → JT Kiddushin 1:5:12 are confirmed; 88a:6 → Pesikta Rabbati 21:1 is withdrawn (see the held row).
+- Five corroborations rested on D-050 in D-063, and their texts were added to the fetch. Batch 8b re-checked them against the local text (D-062): 86a:4 → Sifra Zavim 6:5, 89b:5 → JT Sanhedrin 11:5:2, 90b:1 → JT Shabbat 9:7:1 and 91b:10 → JT Kiddushin 1:5:12 are confirmed; 88a:6 → Pesikta Rabbati 21:1 was withdrawn there and is restored in D-071 (see below).
 - Flagged for manual spot-check (seed `verify`): ye-sha-80a-yt-02 (halakha), ye-sha-80a-yt-03 (halakha), ye-sha-80b-yt-01 (halakha), ye-sha-80b-mid-02 (siman), ye-sha-81a-yt-01 (halakha), ye-sha-81a-yt-02 (halakha), ye-sha-81a-yt-03 (halakha), ye-sha-81a-yt-04 (halakha), ye-sha-81b-yt-01 (halakha), ye-sha-82a-yt-01 (halakha), ye-sha-83a-mid-01 (Sifra node (Section 1 or Chapter 1)), ye-sha-83b-yt-01 (halakha), ye-sha-83b-yt-02 (halakha), ye-sha-83b-yt-03 (tractate / halakha), ye-sha-83b-yt-04 (halakha), ye-sha-83b-yt-05 (halakha), ye-sha-83b-mid-01 (siman), ye-sha-86a-yt-01 (halakha), ye-sha-86b-yt-01 (halakha), ye-sha-86b-mid-01 (section), ye-sha-87a-yl-01 (siman), ye-sha-87a-mid-04 (chapter), ye-sha-87b-mid-07 (Sifra node), ye-sha-88a-mid-08 (siman), ye-sha-88b-yl-01 (siman), ye-sha-88b-mid-01 (work (Derekh Eretz Rabbah or Zuta)), ye-sha-89a-yl-01 (siman), ye-sha-89b-mid-01 (chapter), ye-sha-90a-yt-01 (halakha), ye-sha-90b-yt-02 (halakha), ye-sha-91b-yt-02 (halakha), ye-sha-92a-yt-01 (chapter / halakha), ye-sha-92a-mid-01 (chapter), ye-sha-92a-yt-03 (halakha), ye-sha-93a-bv-01 (amud), ye-sha-94b-yt-02 (halakha), ye-sha-94b-yt-03 (halakha), ye-sha-95a-yt-01 (halakha), ye-sha-95a-yt-02 (halakha), ye-sha-95a-yt-05 (halakha), ye-sha-95a-yt-06 (chapter), ye-sha-95b-yt-01 (halakha), ye-sha-96a-yt-01 (halakha), ye-sha-96b-yt-02 (halakha), ye-sha-97b-yt-01 (halakha), ye-sha-97b-yt-02 (halakha).
 
 ## Batch 8b
@@ -214,8 +212,14 @@ The Batch 8 fetch landed with 2 rejected titles (`Midrash Tanchuma, Shemini`: HT
 
 The corrected titles are local, and the three rows are new parallels: 87a:4 → Sifra, Metzora, Section 2:11 (marked "עי'", but the same derashah on "שובו לכם לאהליכם", D-055), 88a:6 → Midrash Tanchuma, Shmini 6:1 and 88b:2 → Tractate Derekh Eretz Rabbah 2:13. No Batch 8 row is queued for a fetch.
 
+
+## D-071 re-check
+
+The held rows were searched by their wording in every local work, and the cited chapter was read segment by segment. Several earlier reasons were wrong: the passage was in the printed chapter in other words, or further on in a long section. 20 new parallels: 81b:3 → JT Shabbat 7:2:23 (printed פ"ו); 88a:6 → Bereshit Rabbah 66:2 and Shir HaShirim Rabbah 1:9:6 and 7:1:1; 88a:7 → Tanchuma, Sh'lach 13:1, Shir HaShirim Rabbah 8:5:1 and 1:4:2, Bamidbar Rabbah 16:24, Pirkei DeRabbi Eliezer 47:1, Pesikta Rabbati 21:1 and Shemot Rabbah 51:8; 88b:3 → Midrash Tehillim 92:2 (printed נ"ב); 88b:4 → Shir HaShirim Rabbah 1:14:1; 89a:7 → Shemot Rabbah 2:4 and 51:8; 92a:7 → Avot DeRabbi Natan 9:2; 95a:1 → Midrash Tehillim 25:10; 96b:19 → Sifrei Bamidbar 133:3; 97a:7 → Shemot Rabbah 9:7; 97b:2 → Bamidbar Rabbah 18:21. Two corroborations: 80a:7 → JT Shabbat 8:3:5, and 88a:6 → Pesikta Rabbati 21:1, withdrawn in D-064 and restored here because the chapter does ask "אם יראה למה שקטה". 80b "ובת צדעא" shares a term only and moves to recorded only.
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 46 = unreadable 0 + source/edition/chapter mismatch 46 + likely slip / re-check 0. Recorded only (non-error): 62.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 21 = unreadable 0 + source/edition/chapter mismatch 16 + likely slip / re-check 5. Recorded only (non-error): 63.
 
-- Source / edition / chapter mismatch (46): `ye-sha-80a-yt-03`, `ye-sha-80b-mid-01`, `ye-sha-81b-yt-01`, `ye-sha-82b-yt-03`, `ye-sha-87a-mid-04`, `ye-sha-87a-mid-06`, `ye-sha-87b-mid-01`, `ye-sha-87b-mid-04`, `ye-sha-87b-mid-05`, `ye-sha-87b-mid-09`, `ye-sha-88a-mid-10`, `ye-sha-88a-mid-11`, `ye-sha-88a-mid-12`, `ye-sha-88a-mid-13`, `ye-sha-88a-mid-14`, `ye-sha-88a-mid-16`, `ye-sha-88a-mid-17`, `ye-sha-88a-mid-19`, `ye-sha-88a-mid-21`, `ye-sha-88a-mid-23`, `ye-sha-88a-mid-25`, `ye-sha-88a-mid-28`, `ye-sha-88a-mid-29`, `ye-sha-88a-mid-30`, `ye-sha-88a-mid-33`, `ye-sha-88a-mid-37`, `ye-sha-88b-mid-03`, `ye-sha-88b-mid-04`, `ye-sha-88b-mid-05`, `ye-sha-88b-mid-06`, `ye-sha-89a-mid-03`, `ye-sha-89a-mid-04`, `ye-sha-89a-mid-05`, `ye-sha-89a-mid-07`, `ye-sha-92a-yt-01`, `ye-sha-92a-yt-02`, `ye-sha-92a-mid-01`, `ye-sha-93a-bv-01`, `ye-sha-95a-mid-05`, `ye-sha-95a-tos-01`, `ye-sha-96b-mid-02`, `ye-sha-97a-mid-02`, `ye-sha-97a-mid-06`, `ye-sha-97a-yt-01`, `ye-sha-97b-mid-01`, `ye-sha-97b-yt-01`
+- Source / edition / chapter mismatch (16): `ye-sha-82b-yt-03`, `ye-sha-87a-mid-04`, `ye-sha-87a-mid-06`, `ye-sha-87b-mid-09`, `ye-sha-88a-mid-13`, `ye-sha-88a-mid-16`, `ye-sha-88a-mid-33`, `ye-sha-88a-mid-37`, `ye-sha-88b-mid-05`, `ye-sha-89a-mid-03`, `ye-sha-92a-yt-01`, `ye-sha-92a-yt-02`, `ye-sha-93a-bv-01`, `ye-sha-95a-tos-01`, `ye-sha-97a-mid-02`, `ye-sha-97b-yt-01`
+- Likely slip / re-check (5): `ye-sha-87b-mid-01`, `ye-sha-87b-mid-04`, `ye-sha-87b-mid-05`, `ye-sha-88b-mid-06`, `ye-sha-97a-yt-01`

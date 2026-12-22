@@ -7,12 +7,13 @@
   "approvedDate": "2026-12-22",
   "status": "approved",
   "notes": [
-    "62 net-new parallels and 33 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-80b-98b.review.md.",
+    "82 net-new parallels and 35 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-80b-98b.review.md.",
     "One 80a row printed at the top of page טז continues the Batch 7 list.",
     "Tosefta corroborations rest on verified local text; new Tosefta targets are recorded only (D-052).",
     "Batch 8b (D-064): 16 new parallels and 5 corroborations resolved against the Batch 8 fetch; four D-050 credits confirmed against local text and the 88a:6 Pesikta Rabbati 21:1 credit withdrawn (D-062).",
     "D-065: the 87b \"ששי ששי בחדש\" row is placed on Bavli 87a:9 (Mekhilta, Bachodesh 3:7).",
-    "Batch 8c (D-066): the three rows held for corrected fetch titles are resolved (Sifra, Metzora, Section 2:11; Midrash Tanchuma, Shmini 6:1; Tractate Derekh Eretz Rabbah 2:13)."
+    "Batch 8c (D-066): the three rows held for corrected fetch titles are resolved (Sifra, Metzora, Section 2:11; Midrash Tanchuma, Shmini 6:1; Tractate Derekh Eretz Rabbah 2:13).",
+    "D-071: 20 new parallels (81b, 88a ×10, 88b ×2, 89a ×2, 92a, 95a, 96b, 97a, 97b) after the wording pass over the held rows, the 88a:6 Pesikta Rabbati 21:1 corroboration restored, and 80a:7 credited at JT Shabbat 8:3:5."
   ],
   "entries": [
     {
@@ -1690,6 +1691,549 @@
       "rawCitation": "דרך ארץ פ\"ב (הגרל\"ב)",
       "note": null,
       "verification": "Tractate Derekh Eretz Rabbah 2:13 (Batch 8c fetch): \"הנעלבין ואינן עולבין שומעין חרפתן ואינן משיבין עושין מאהבה ושמחין ביסורין עליהם הכתוב אומר … ואוהביו כצאת השמש בגבורתו\" = the baraita at Bavli 88b:2."
+    },
+    {
+      "id": "ye-sha-81b-yt-01",
+      "seedIds": [
+        "ye-sha-81b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "81b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 81b:3"
+      },
+      "sourceAnchor": "היה מונח על גבי קרקע",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 7:2:23",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "7:2",
+        "startSegment": 23,
+        "endSegment": 23
+      },
+      "rawCitation": "בירושלמי פ\"ו ר\"י בר' בון בשם רשב\"ל הניח עלין נקוב ע\"ג עלין נקוב חייב משום קוצר ומשום זורע",
+      "note": null,
+      "verification": "JT 7:2:23: \"רבי יוסי בירבי בון בשם רבי שמעון בן לקיש. הנותן עציץ נקוב על גבי עציץ נקובה חייב עליה משם קוצר ומשם זורע\" — the words Yefeh Einayim quotes on Bavli 81b:3, the perforated pot moved between ground and pegs.",
+      "numberingNote": "Yefeh Einayim prints פ\"ו (print confirmed, D-063); the passage is 7:2:23 (פ\"ז)."
+    },
+    {
+      "id": "ye-sha-88a-mid-10",
+      "seedIds": [
+        "ye-sha-88a-mid-10"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 88a:6"
+      },
+      "sourceAnchor": "שהתנה הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 66:2",
+        "work": "Bereshit Rabbah",
+        "section": "66",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "בראשית רבה ס״ו:ב׳"
+      },
+      "rawCitation": "ב\"ר פס\"ו",
+      "note": null,
+      "verification": "Bereshit Rabbah 66:2: \"אמה שעשת שלום ביני ובין עולמי, שאלולי היא הייתי מחריב את עולמי … כיון שקבלו עליהם אנכי ה' אלהיך, תכנתי עמודיה סלה\" = the condition made with creation at Bavli 88a:6."
+    },
+    {
+      "id": "ye-sha-88a-mid-11",
+      "seedIds": [
+        "ye-sha-88a-mid-11"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 88a:6"
+      },
+      "sourceAnchor": "שהתנה הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shir HaShirim Rabbah 1:9:6",
+        "work": "Shir HaShirim Rabbah",
+        "section": "1:9",
+        "startSegment": 6,
+        "endSegment": 6,
+        "heRef": "שיר השירים רבה א׳:ט׳:ו׳"
+      },
+      "rawCitation": "שהש\"ר פ\"א פ' לסוסתי",
+      "note": null,
+      "verification": "Shir HaShirim Rabbah 1:9:6, on \"לסוסתי\" as Yefeh Einayim prints: \"שקבלו תורתי, שאלו לא קבלוה הייתי מחזיר עולמי לתהו ובהו\" = Resh Lakish at Bavli 88a:6."
+    },
+    {
+      "id": "ye-sha-88a-mid-12",
+      "seedIds": [
+        "ye-sha-88a-mid-12"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 88a:6"
+      },
+      "sourceAnchor": "שהתנה הקב\"ה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shir HaShirim Rabbah 7:1:1",
+        "work": "Shir HaShirim Rabbah",
+        "section": "7:1",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "שיר השירים רבה ז׳:א׳:א׳"
+      },
+      "rawCitation": "ופ\"ז פסוק שובי",
+      "note": null,
+      "verification": "Shir HaShirim Rabbah 7:1:1, on \"שובי\" as Yefeh Einayim prints: \"שאלו לא קבלה תורתי הייתי מחזיר עולמי לתהו ובהו\" = Resh Lakish at Bavli 88a:6."
+    },
+    {
+      "id": "ye-sha-88a-mid-17",
+      "seedIds": [
+        "ye-sha-88a-mid-17"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "בשעה שהקדימו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Sh'lach 13:1",
+        "work": "Midrash Tanchuma, Sh'lach",
+        "section": "13",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, שלח י״ג:א׳"
+      },
+      "rawCitation": "שלח סי' י\"ג",
+      "note": null,
+      "verification": "Tanchuma Sh'lach 13:1: \"והייתי מוסר לכל אחד ואחד שני מלאכים. רבי יוחנן אומר, אחד חוגר זינו ואחד נותן עטרה בראשו … וכשחטאו … ויתנצלו בני ישראל את עדים מהר חורב\" = the crowns given and taken at Bavli 88a:7."
+    },
+    {
+      "id": "ye-sha-88a-mid-19",
+      "seedIds": [
+        "ye-sha-88a-mid-19",
+        "ye-sha-88a-mid-30"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "בשעה שהקדימו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shir HaShirim Rabbah 8:5:1",
+        "work": "Shir HaShirim Rabbah",
+        "section": "8:5",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "שיר השירים רבה ח׳:ה׳:א׳"
+      },
+      "rawCitation": "ובשהש\"ר פ\"ח ע\"ש רשב\"י זיינות",
+      "note": null,
+      "verification": "Shir HaShirim Rabbah 8:5:1: \"תני רבי שמעון בן יוחאי זין שנתן לישראל בחורב שם המפרש היה חקוק עליו, וכשחטאו נטל מהם\" — Yefeh Einayim's \"רשב\"י זיינות\"; Bavli 88a:7, given at Horeb and taken at Horeb."
+    },
+    {
+      "id": "ye-sha-88a-mid-21",
+      "seedIds": [
+        "ye-sha-88a-mid-21"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "בשעה שהקדימו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 16:24",
+        "work": "Bamidbar Rabbah",
+        "section": "16",
+        "startSegment": 24,
+        "endSegment": 24,
+        "heRef": "במדבר רבה ט״ז:כ״ד"
+      },
+      "rawCitation": "ובבמד\"ר פט\"ז איתא גם ר' סימאי",
+      "note": null,
+      "verification": "Bamidbar Rabbah 16:24: \"אחד חוגרו זינו ואחד נותן עטרה בראשו … ורבי סימאי אומר פורפירא הלבישן … מה כתיב ויתנצלו בני ישראל את עדים\" — Yefeh Einayim notes that R. Simai is named there too (Bavli 88a:7)."
+    },
+    {
+      "id": "ye-sha-88a-mid-23",
+      "seedIds": [
+        "ye-sha-88a-mid-23"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "בשעה שהקדימו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Pirkei DeRabbi Eliezer 47:1",
+        "work": "Pirkei DeRabbi Eliezer",
+        "section": "47",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "פרקי דרבי אליעזר מ״ז:א׳"
+      },
+      "rawCitation": "פדר\"א פמ\"ז",
+      "note": null,
+      "verification": "Pirkei DeRabbi Eliezer 47:1: \"ירדו עמו ששים רבוא של מלאכים כנגד ששים רבוא של גבורי ישראל, ובידם זינות ופטרות, ועטרו את כל ישראל\" = the 600,000 angels of Bavli 88a:7; 47:2 has them taken away with \"ויתנצלו\"."
+    },
+    {
+      "id": "ye-sha-88a-mid-25",
+      "seedIds": [
+        "ye-sha-88a-mid-25"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "בשעה שהקדימו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Pesikta Rabbati 21:1",
+        "work": "Pesikta Rabbati",
+        "section": "21",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "פסיקתא רבתי כ״א:א׳"
+      },
+      "rawCitation": "פכ\"א",
+      "note": null,
+      "verification": "Pesikta Rabbati 21:1: \"ירדו עמו ששים ריבוא של מלאכים וביד כל אחד ואחד עטרה לעטר בה כל אחד ואחד מישראל … מאה ועשרים ריבוא אחד מלבישו עטרה\" = Bavli 88a:7."
+    },
+    {
+      "id": "ye-sha-88a-mid-28",
+      "seedIds": [
+        "ye-sha-88a-mid-28"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "ופרקום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 51:8",
+        "work": "Shemot Rabbah",
+        "section": "51",
+        "startSegment": 8,
+        "endSegment": 8,
+        "heRef": "שמות רבה נ״א:ח׳"
+      },
+      "rawCitation": "ופנ\"א",
+      "note": null,
+      "verification": "Shemot Rabbah 51:8: \"רבי יוחנן אומר עטרות הלבישן … וכשחטאו העביר הקדוש ברוך הוא מהם כל אותו הטוב, שנאמר ויתנצלו בני ישראל את עדים מהר חורב\" = Bavli 88a:7, \"ופירקום\"."
+    },
+    {
+      "id": "ye-sha-88a-mid-29",
+      "seedIds": [
+        "ye-sha-88a-mid-29"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 88a:7"
+      },
+      "sourceAnchor": "ופרקום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shir HaShirim Rabbah 1:4:2",
+        "work": "Shir HaShirim Rabbah",
+        "section": "1:4",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "שיר השירים רבה א׳:ד׳:ב׳"
+      },
+      "rawCitation": "שהש\"ר פ\"א פסוק משכני",
+      "note": null,
+      "verification": "Shir HaShirim Rabbah 1:4:2, on \"משכני\" as Yefeh Einayim prints: \"זין שנתן להם לישראל בחורב ושם המפרש היה חקוק עליו, וכשחטאו במעשה העגל נטל מהם\" = Bavli 88a:7, \"ופירקום\"."
+    },
+    {
+      "id": "ye-sha-88b-mid-03",
+      "seedIds": [
+        "ye-sha-88b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 88b:3"
+      },
+      "sourceAnchor": "יתן אומר המבשרות",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 92:2",
+        "work": "Midrash Tehillim",
+        "section": "92",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "מדרש תהילים צ״ב:ב׳"
+      },
+      "rawCitation": "שוח\"ט סי' נ\"ב",
+      "note": null,
+      "verification": "Midrash Tehillim 92:2: \"ה' יתן אומר המבשרות צבא רב … היה הדבור יוצא ונחלק לשבעה קולות והשבעה קולות לע' לשון … כאדם שהוא מכה בפטיש על האבן וניצוצות ניתזות\" = Bavli 88b:3.",
+      "numberingNote": "Yefeh Einayim prints סי' נ\"ב (print confirmed, D-063); psalm 52 has nothing on the verse, and the wording is in psalm 92 (צ\"ב)."
+    },
+    {
+      "id": "ye-sha-88b-mid-04",
+      "seedIds": [
+        "ye-sha-88b-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88b",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 88b:4"
+      },
+      "sourceAnchor": "שמיצר ומימר לי דודי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shir HaShirim Rabbah 1:14:1",
+        "work": "Shir HaShirim Rabbah",
+        "section": "1:14",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "שיר השירים רבה א׳:י״ד:א׳"
+      },
+      "rawCitation": "שהש\"ר פ\"א (הגרל\"ב)",
+      "note": null,
+      "verification": "Shir HaShirim Rabbah 1:14:1: \"אמרה כנסת ישראל לפני הקדוש ברוך הוא, רבונו של עולם הצרתה למצרים בבכוריהם, המרתה להם בנפשותיהם, ולי בין שדי ילין … הכפר, שמכפר עונותיהם של ישראל\" = R. Yehoshua b. Levi at Bavli 88b:4."
+    },
+    {
+      "id": "ye-sha-89a-mid-04",
+      "seedIds": [
+        "ye-sha-89a-mid-04",
+        "ye-sha-89a-mid-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "89a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 89a:7"
+      },
+      "sourceAnchor": "מאי הר סיני",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 2:4",
+        "work": "Shemot Rabbah",
+        "section": "2",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "שמות רבה ב׳:ד׳"
+      },
+      "rawCitation": "שמ\"ר פ\"ב (הגרל\"ב)",
+      "note": null,
+      "verification": "Shemot Rabbah 2:4: \"חמשה שמות יש לו, הר אלהים, הר בשן, הר גבננים, הר חורב, הר סיני … הר סיני, שממנו ירדה שנאה לעובדי כוכבים\" = Bavli 89a:7, both the name of Sinai and the five names."
+    },
+    {
+      "id": "ye-sha-89a-mid-07",
+      "seedIds": [
+        "ye-sha-89a-mid-07"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "89a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 89a:7"
+      },
+      "sourceAnchor": "חמשה שמות יש לו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 51:8",
+        "work": "Shemot Rabbah",
+        "section": "51",
+        "startSegment": 8,
+        "endSegment": 8,
+        "heRef": "שמות רבה נ״א:ח׳"
+      },
+      "rawCitation": "ובשמ\"ר פ' נ\"א ג' שמות להר",
+      "note": null,
+      "verification": "Shemot Rabbah 51:8: \"בשלשה שמות נקרא ההר הזה, הר האלהים, הר חורב, הר סיני … סיני למה, ששנא את העליונים\" — Yefeh Einayim's \"ג' שמות להר\" (Bavli 89a:7)."
+    },
+    {
+      "id": "ye-sha-92a-mid-01",
+      "seedIds": [
+        "ye-sha-92a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "92a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 92a:7"
+      },
+      "sourceAnchor": "משה רבינו פרשו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Avot DeRabbi Natan 9:2",
+        "work": "Avot DeRabbi Natan",
+        "section": "9",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "אבות דרבי נתן ט׳:ב׳"
+      },
+      "rawCitation": "אדר\"נ פרק ט' (הגרל\"ב)",
+      "note": null,
+      "verification": "Avot DeRabbi Natan 9:2: \"ויפרוש את האהל על המשכן מה משכן י׳ אמות אף משה י׳ אמות קומתו\" = Bavli 92a:7, \"משה רבינו פרשו. מכאן אתה למד גובהן של לויים עשר אמות\"."
+    },
+    {
+      "id": "ye-sha-95a-mid-05",
+      "seedIds": [
+        "ye-sha-95a-mid-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "95a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 95a:1"
+      },
+      "sourceAnchor": "מלמד שקלעה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 25:10",
+        "work": "Midrash Tehillim",
+        "section": "25",
+        "startSegment": 10,
+        "endSegment": 10,
+        "heRef": "מדרש תהילים כ״ה:י׳"
+      },
+      "rawCitation": "שוח\"ט כ\"ה",
+      "note": null,
+      "verification": "Midrash Tehillim 25:10: \"ויבן ה' אלקים את הצלע. מלמד שקילעה את חוה והביאה לאדם שכן בכרכי הים קורין לקלעיתא בניתא\" = R. Shimon b. Menasya at Bavli 95a:1."
+    },
+    {
+      "id": "ye-sha-96b-mid-02",
+      "seedIds": [
+        "ye-sha-96b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "96b",
+        "startSegment": 19,
+        "endSegment": 19,
+        "canonicalRef": "Shabbat 96b:19"
+      },
+      "sourceAnchor": "מקושש זה צלפחד",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Bamidbar 133:3",
+        "work": "Sifrei Bamidbar",
+        "section": "133",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "ספרי במדבר קל״ג:ג׳"
+      },
+      "rawCitation": "פנחס קל\"ג",
+      "note": null,
+      "verification": "Sifrei Bamidbar 133:3: R. Akiva: \"נאמר כאן מדבר ונאמר להלן … מה מדבר האמור להלן צלפחד, אף מדבר האמור כאן צלפחד\" = the gezerah shavah of R. Akiva at Bavli 96b:19."
+    },
+    {
+      "id": "ye-sha-97a-mid-06",
+      "seedIds": [
+        "ye-sha-97a-mid-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "97a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 97a:7"
+      },
+      "sourceAnchor": "אמר רבי אלעזר נס",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Shemot Rabbah 9:7",
+        "work": "Shemot Rabbah",
+        "section": "9",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "שמות רבה ט׳:ז׳"
+      },
+      "rawCitation": "שמ\"ר פ\"ט (הגרל\"ב)",
+      "note": null,
+      "verification": "Shemot Rabbah 9:7: \"מהו ויבלע מטה אהרן את מטתם, אמר רבי אלעזר, נס בתוך נס\" = Bavli 97a:7, word for word."
+    },
+    {
+      "id": "ye-sha-97b-mid-01",
+      "seedIds": [
+        "ye-sha-97b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "97b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 97b:2"
+      },
+      "sourceAnchor": "דברים הדברים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 18:21",
+        "work": "Bamidbar Rabbah",
+        "section": "18",
+        "startSegment": 21,
+        "endSegment": 21,
+        "heRef": "במדבר רבה י״ח:כ״א"
+      },
+      "rawCitation": "במד\"ר פי\"ח",
+      "note": null,
+      "verification": "Bamidbar Rabbah 18:21: \"אלה הדברים, אלה, שלשים ושש, דברים שתים, הדברים שלש, הרי ארבעים חסר אחת\" = Rabbi's count of the 39 labours at Bavli 97b:2."
     }
   ],
   "corroborations": [
@@ -2032,6 +2576,26 @@
       "existingId": "p-shabbat-95a.4--jerusalem-talmud-sheviit-10.3.8",
       "rawCitation": "בירושלמי שביעית פ\"י אמר מתחלה מפסוק ויבא אל היער והנה הלך דבש",
       "verification": "JT Shevi'it 10:3:8 (Batch 8 fetch): \"רבי אבהו בשם רבי שמעון בן לקיש. טעמא דרבי ליעזר. ויבא העם אל היער\" (Bavli 95a:4)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-80a-yt-03"
+      ],
+      "anchorLine": "Shabbat 80a:7",
+      "sourceAnchor": "שכן צנועות",
+      "existingId": "p-shabbat-80a.1_12--jerusalem-talmud-shabbat-8.3.5",
+      "rawCitation": "בירושלמי ע\"ש ר' מנא משום לבנתי בא' מעיניך ורבנן דקסרין בשם ר' בון בר חייא שכן אשה סומא בא' מעיני'",
+      "verification": "JT 8:3:5: \"אמר רבי מנא … לבבתיני באחת מעיניך. רבנן דקיסרין בשם רבי בון בר חייה. שכן אשה סומה באחת מעיניה וכוחלת חבירתה ויוצא לשוק\" — the words Yefeh Einayim quotes on Bavli 80a:7."
+    },
+    {
+      "seedIds": [
+        "ye-sha-88a-mid-14"
+      ],
+      "anchorLine": "Shabbat 88a:6",
+      "sourceAnchor": "שהתנה הקב\"ה",
+      "existingId": "p-shabbat-88a.6--pesikta-rabbati-21.1",
+      "rawCitation": "פס\"ר פכ\"א",
+      "verification": "Pesikta Rabbati 21:1: \"משמים השמעת דין ארץ יראה ושקטה אם יראה למה שקטה ואם שקטה למה יראה\" = the question of Bavli 88a:6, on the giving of the Torah. The D-064 withdrawal had not read this part of the chapter."
     }
   ],
   "deferred": []

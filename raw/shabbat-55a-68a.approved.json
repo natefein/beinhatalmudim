@@ -7,8 +7,9 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "8 net-new parallels and 27 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
-    "Tosefta corroborations rest on verified local text (Lieberman); new Tosefta targets are recorded only (D-052)."
+    "9 net-new parallels and 30 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
+    "Tosefta corroborations rest on verified local text (Lieberman); new Tosefta targets are recorded only (D-052).",
+    "D-071: one new parallel (60a) and three corroborations (55a, 55b, 56a) after the wording pass over the held rows."
   ],
   "entries": [
     {
@@ -229,6 +230,33 @@
       "note": null,
       "verification": "Sifra, Metzora Parashat Zavim, Chapter 2:5: \"ת\"ל וכל הכלי ריבה. יכול אפילו כפה סאה וישב עליו, תרקב וישב עליה? ת\"ל אשר ישב עליו – המיוחד לישיבה, לא שאומר לו עמוד ונעשה מלאכתנו\" = Bavli 59a:3.",
       "numberingNote": "Yefeh Einayim prints ת\"כ פרש' זבים פרק ז' (first misread as שמיני, D-059); the zav passage on Lev. 15:6 is Sefaria's Parashat Zavim, Chapter 2:5."
+    },
+    {
+      "id": "ye-sha-60a-yt-01",
+      "seedIds": [
+        "ye-sha-60a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "60a",
+        "startSegment": 1,
+        "endSegment": 1,
+        "canonicalRef": "Shabbat 60a:1"
+      },
+      "sourceAnchor": "בסולם אחר שליבותיו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 6:3:3",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "6:3",
+        "startSegment": 3,
+        "endSegment": 3
+      },
+      "rawCitation": "עירובין פ\"ו ה\"ג",
+      "note": null,
+      "verification": "JT 6:3:3: \"וכן היה רבי נחמיה אומר. בטבעת אחר חותמה. בסולם אחר שליביו. בקולב אחר מעמידיו\" = R. Nechemiah at Bavli 60a:1, \"בקולב הלך אחר מסמרותיו. בסולם הלך אחר שליבותיו\".",
+      "numberingNote": "Tractate: Yefeh Einayim prints עירובין פ\"ו ה\"ג, but JT Eruvin 6:3 (local) has no ladder passage. The wording stands at the same chapter and halakhah of JT Shabbat, 6:3:3, so the print names the wrong tractate (D-071)."
     }
   ],
   "corroborations": [
@@ -513,6 +541,39 @@
       "rawCitation": "ספרי קדושים פ\"ד",
       "verification": "Sifra, Kedoshim, Chapter 1:7: \"מה קציר מיוחד שהוא אוכל ונשמר וגידולו מן הארץ ולקיטתו כאחד ומכניסו לקיום\" = the rule of פאה quoted at Bavli 68a:5.",
       "numberingNote": "The Batch 6 candidate list read ספרי קדושים פ\"ד; the page yod-dalet scan prints \"שם. בת\"כ. קדושים פ\"א\", which is Sifra, Kedoshim, Chapter 1:7 (corrected in D-061)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-55a-mid-10"
+      ],
+      "anchorLine": "Shabbat 55a:17",
+      "sourceAnchor": "אמר ר' אמי אין מיתה",
+      "existingId": "p-shabbat-55a.17_18--vayikra-rabbah-37.1",
+      "rawCitation": "ויק\"ר פכ\"ז",
+      "verification": "Vayikra Rabbah 37:1: \"אמר רבי אמי אין מיתה בלא חטא ואין יסורין בלא עון\" = Bavli 55a:17-18, with the same two verses.",
+      "numberingNote": "Yefeh Einayim prints פכ\"ז; chapter 27 has no such passage, and the wording is in chapter 37 (פל\"ז)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-55b-yt-01"
+      ],
+      "anchorLine": "Shabbat 55b:12",
+      "sourceAnchor": "כל האומר בני עלי",
+      "existingId": "p-shabbat-55b.1_20--jerusalem-talmud-sotah-1.4.5",
+      "rawCitation": "ירושלמי סוטה פ\"ה ה\"ה",
+      "verification": "JT Sotah 1:4:5: \"ישכיבון כתיב. שהיו הנשים מביאות קיניהין לטהר לבתיהן והיו משהין אותן. הקדוש ברוך הוא מעלה עליהן כאילו הן שוכבין אותן\" = the defence of the sons of Eli at Bavli 55b:12-13.",
+      "numberingNote": "Yefeh Einayim prints סוטה פ\"ה ה\"ה; JT Sotah 5 has no passage on the sons of Eli, and the wording is 1:4:5 (פ\"א ה\"ד)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-56a-yt-01"
+      ],
+      "anchorLine": "Shabbat 56a:3",
+      "sourceAnchor": "קופה יתירה",
+      "existingId": "p-shabbat-56a.1_16--jerusalem-talmud-sotah-1.4.5",
+      "rawCitation": "ירושלמי סוטה פ\"ח ה\"ה",
+      "verification": "JT Sotah 1:4:5: \"ויטו אחרי הבצע. שהיו נוטלין מעשר ודנין … והיו מניחין צרכיהן שלישראל והיו הולכין ועוסקין בפרקמטיא\" = the tannaitic readings of \"ויטו אחרי הבצע\" at Bavli 56a:3.",
+      "numberingNote": "Yefeh Einayim prints סוטה פ\"ח ה\"ה; JT Sotah 8 has no such passage, and the wording is 1:4:5 (פ\"א ה\"ד)."
     }
   ],
   "deferred": []

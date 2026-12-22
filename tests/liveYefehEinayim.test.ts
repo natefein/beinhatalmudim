@@ -28,13 +28,13 @@ const loadBatch = (pages: string) => ({
 });
 /** Batches after 1/1b, with their approved counts (D-050/D-052: 11b–26a, D-051/D-052: 26a–38b, D-054/D-055: 39a–49b, D-056/D-057: 50a–54a, D-058/D-059/D-061: 55a–68a, D-061/D-062: 68b–80a, D-063/D-064/D-065: 80b–98b, D-065: 99a–121b, D-069: 121b–129b). */
 const LATER = [
-  { ...loadBatch('11b-26a'), decision: 'D-050', entries: 31, corroborations: 37 },
-  { ...loadBatch('26a-38b'), decision: 'D-051', entries: 49, corroborations: 33 },
-  { ...loadBatch('39a-49b'), decision: 'D-054', entries: 19, corroborations: 29 },
-  { ...loadBatch('50a-54a'), decision: 'D-056', entries: 12, corroborations: 15 },
-  { ...loadBatch('55a-68a'), decision: 'D-058', entries: 8, corroborations: 27 },
+  { ...loadBatch('11b-26a'), decision: 'D-050', entries: 37, corroborations: 39 },
+  { ...loadBatch('26a-38b'), decision: 'D-051', entries: 58, corroborations: 36 },
+  { ...loadBatch('39a-49b'), decision: 'D-054', entries: 20, corroborations: 29 },
+  { ...loadBatch('50a-54a'), decision: 'D-056', entries: 13, corroborations: 15 },
+  { ...loadBatch('55a-68a'), decision: 'D-058', entries: 9, corroborations: 30 },
   { ...loadBatch('68b-80a'), decision: 'D-061', entries: 33, corroborations: 29 },
-  { ...loadBatch('80b-98b'), decision: 'D-063', entries: 62, corroborations: 33 },
+  { ...loadBatch('80b-98b'), decision: 'D-063', entries: 82, corroborations: 35 },
   { ...loadBatch('99a-121b'), decision: 'D-065', entries: 107, corroborations: 63 },
   { ...loadBatch('121b-129b'), decision: 'D-069', entries: 16, corroborations: 25 },
 ];
@@ -62,7 +62,7 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
       expect(x.verification.length).toBeGreaterThan(20);
     }
     expect(batch.entries).toHaveLength(24); // + 2 Sifra rows resolved in Batch 2b (D-052)
-    expect(batch.corroborations).toHaveLength(22);
+    expect(batch.corroborations).toHaveLength(23);
     // Batch 1b: the three Shabbat <-> Yerushalmi Berakhot pairs deferred in Batch 1 (waiting for the English text of
     // Shabbat 9b / 11a, which their curated reverse snippet needs, D-026) are now approved; nothing stays deferred.
     const deferred = (batch as unknown as { deferred: { id: string }[] }).deferred;
@@ -149,8 +149,9 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
     // Batch 4/4b: 19 + 6 on Yerushalmi Shabbat + 1 on Shabbat 157a (D-054, D-055);
     // Batch 5/5b: 12 + 4 on Yerushalmi Shabbat + 1 on Shabbat 125b (D-056, D-057); Batch 6/6b: 7 + 1 (59a, D-058, D-059, D-061);
     // Batch 7/7b: 24 + 9 on Yerushalmi Shabbat (D-061) + 7 (D-062) + 2 (D-068); Batch 8: 42 + 8 on Yerushalmi Shabbat (D-063) + 17 (D-064) + 1 (D-065) + 3 (D-066);
-    // Batch 9/9b: 58 + 6 on Yerushalmi Shabbat (D-065) + 41 + 8 on Yerushalmi Shabbat (D-066) + 4 (D-067) + 4 (D-068); Batch 10/10b: 13 + 8 on Yerushalmi Shabbat (D-069) + 3 (D-070).
-    expect(shabbat.count).toBe(32 + 40 + 53 + 26 + 17 + 8 + 42 + 71 + 121 + 24);
+    // Batch 9/9b: 58 + 6 on Yerushalmi Shabbat (D-065) + 41 + 8 on Yerushalmi Shabbat (D-066) + 4 (D-067) + 4 (D-068); Batch 10/10b: 13 + 8 on Yerushalmi Shabbat (D-069) + 3 (D-070);
+    // the D-071 wording pass over Batches 1-8: 38 + 2 on Yerushalmi Shabbat (6:3, 7:2).
+    expect(shabbat.count).toBe(32 + 40 + 53 + 26 + 17 + 8 + 42 + 71 + 121 + 24 + 40);
     expect(cov.tractates.find((t) => t.id === 'berakhot')!.sources.yefehEinayim.progress?.status).toBe('complete');
     expect(ye.entries).toBe(cov.tractates.reduce((n, t) => n + t.sources.yefehEinayim.count, 0));
     expect(amudRangeLabel('2a-129b', 'en')).toBe('2a–129b');

@@ -1470,3 +1470,34 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/ui.test.tsx`: 434 over 2a–129b.
   - **361/361** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It closes the Batch 10 queue and replaces the last link-only credits of the batch with verified text.
+
+#### D-071: Yefeh Einayim on Shabbat — wording pass over the held rows of Batches 1–8
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-070.
+- **Decision:**
+  - **Method.** The 241 held rows of Batches 1–8 were searched by their wording in every local work (D-068), and the closest segments of each cited chapter were read beside the Bavli line. Several earlier hold reasons were wrong: the passage was in the printed chapter in other words, or further on in a long section.
+  - **Rule.** Before a row is held as "not there", read a long section to its end and judge the cited chapter by sense as well as by exact phrase. When the print says פרק for the Sifra, check the פרשה of that number too. A row whose found passage shares only a phrase or a term is recorded only (D-049).
+  - **38 net-new** parallels (30 Midrash, 8 Talmud) and **11 corroborations** (51 seed rows).
+    - 13b:7 → Tanchuma, Vayikra 8:1; 14a:1 → JT Chagigah 3:2:7; 22a:5 → Pesikta Rabbati 8:1; 22b:2 → Sifra, Emor, Section 13:9; 23b:5 → Berakhot 8b:4; 24a:3 → JT Berakhot 7:4:3.
+    - 30b:3 → JT Berakhot 2:8:8; 30b:10 → Sifra, Bechukotai, Chapter 1:4; 30b:11 → Midrash Tehillim 104:8; 31b:3 → Shemot Rabbah 12:1; 31b:9 → Kohelet Rabbah 3:2:2; 32b:2 → Vayikra Rabbah 37:1; 32b:7 → Avot DeRabbi Natan 38:1; 35a:3 → Bamidbar Rabbah 11:7; 35a:6 → Bamidbar Rabbah 19:26.
+    - 46b:2 → JT Beitzah 3:4:1-2; 50b:18 → JT Maasrot 5:1:7; 60a:1 → JT Shabbat 6:3:3; 81b:3 → JT Shabbat 7:2:23.
+    - 88a:6 → Bereshit Rabbah 66:2, Shir HaShirim Rabbah 1:9:6 and 7:1:1; 88a:7 → Tanchuma, Sh'lach 13:1, Shir HaShirim Rabbah 8:5:1 and 1:4:2, Bamidbar Rabbah 16:24, Pirkei DeRabbi Eliezer 47:1, Pesikta Rabbati 21:1 and Shemot Rabbah 51:8.
+    - 88b:3 → Midrash Tehillim 92:2; 88b:4 → Shir HaShirim Rabbah 1:14:1; 89a:7 → Shemot Rabbah 2:4 and 51:8; 92a:7 → Avot DeRabbi Natan 9:2; 95a:1 → Midrash Tehillim 25:10; 96b:19 → Sifrei Bamidbar 133:3; 97a:7 → Shemot Rabbah 9:7; 97b:2 → Bamidbar Rabbah 18:21.
+    - Corroborations: 3a:2 → JT Shabbat 11:2:5; 12a:4 → JT Shabbat 6:2:11; 18b:2 → JT Shabbat 3:1:12; 32b:2 → Bamidbar Rabbah 10:2; 32b:6 → Pesikta Rabbati 36:1; 35a:6 → JT Kilayim 9:3:16; 55a:17 → Vayikra Rabbah 37:1; 55b:12 and 56a:3 → JT Sotah 1:4:5; 80a:7 → JT Shabbat 8:3:5; 88a:6 → Pesikta Rabbati 21:1.
+  - **D-064 corrected.** The 88a:6 → Pesikta Rabbati 21:1 credit withdrawn there is restored: the section does ask "אם יראה למה שקטה".
+  - **Kept by the product owner, each with its note.** 30b:3 → JT Berakhot 2:8:8 (numbering: the print has פ"ט ה"ה, not an obvious slip); 60a:1 → JT Shabbat 6:3:3 (tractate: the print names Eruvin); 30b:10 → Sifra, Bechukotai, Chapter 1:4 (contrast: fruit on the day of planting, against fruit every day).
+  - **Recorded only.** Six phrase or shared-term rows: 5a "אכפל תנא", 14a "הא שכיחא", 17a "אקפח", 29b "הדר ביה רבי עקיבא", 44a "לדברי המתיר אסור", 80b "בת צדעא".
+  - **Untouched.** 13a, 16b, and the 116b:1 and 69a:2 holds (D-061). No new D-061 hold.
+  - **Fetch.** 13 texts are added to `scripts/fetch-shabbat-ye-texts.ts` for the 16 queued rows: JT Pesachim 4 and 7, Maaser Sheni 5, Eruvin 3, Avodah Zarah 1, Gittin 9 and Sukkah 1; Niddah 34a; Sifra, Shemini, Section 6 and Dibbura DeNedavah, Section 10; Vayikra Rabbah 23; Mekhilta, Vayassa 2; Sifrei Devarim 313.
+  - **Ledger (D-060).** 202 held = 22 unreadable + 161 mismatch + 19 re-check (16 queued, 3 manual); 313 recorded only.
+- **Totals:**
+    - Shabbat Yefeh Einayim **474** over `2a–129b`.
+    - Yefeh Einayim **724**; **54,200** parallels; **8,449** data files (two more curated snippets, Shabbat 23b:5 and 24a:3).
+    - `/updates` shows Shabbat as "474 · in progress · 2a–129b" / "בתהליך · ב׳ ע״א–קכ״ט ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: new entry and corroboration counts for Batches 1–6 and 8; the Shabbat count adds 40.
+  - `tests/phase2.test.ts`: 3 more curated reverses (JT Berakhot 2:8:8 and 7:4:3, Berakhot 8b:4); `raw/mh-cache/Shabbat-23b.en.json` supplies the English of the last.
+  - `tests/dataLayer.test.ts`: 8,449 files. `tests/ui.test.tsx`: 474 over 2a–129b.
+  - **361/361** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It recovers citations that earlier passes held by mistake and leaves each remaining row with a reason that was checked against the text.

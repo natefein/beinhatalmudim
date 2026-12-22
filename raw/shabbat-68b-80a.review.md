@@ -91,7 +91,7 @@ Seed: 97 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim
 | ye-sha-76b-yt-01 | 76b | מפני שנראים כזבובים | Jerusalem Talmud Shabbat 7 | The dibbur "מפני שנראים כזבובים" is not in the William Davidson text of 76b, and no "שחורות … פורשות" passage is in JT Shabbat (local). Spot-check the reading. |
 | ye-sha-77b-mid-03 | 77b | כל מה שברא הקב"ה | Kohelet Rabbah 5 | Kohelet Rabbah 5:8:2 ("ורבנן אמרי אפלו דברים שאת רואה בעולם מיתרין, כגון זבובים ופרעושים ויתושין") states the idea in other words; the quality audit flags it as low overlap with Bavli 77b:6, so it is held. The Bereshit Rabbah 10:7, Vayikra Rabbah 22:2 and Shemot Rabbah 10:1 versions pass. |
 | ye-sha-77b-mid-08 | 77b | כל מה שברא הקב"ה | Pirkei DeRabbi Eliezer 49 | Pirkei DeRabbi Eliezer 49:5 (local) tells of Titus and the gnat to show that the mighty have no strength, not that nothing was created in vain. |
-| ye-sha-79a-mid-01 | 79a | מצה וחיפה | Sifra, Shemini, Chapter 6 | Sifra, Shemini, Chapter 6 (local) has no "מצה / חיפה" passage (printed "עת"כ שמיני פ"ו"). |
+| ye-sha-79a-mid-01 | 79a | מצה וחיפה | Sifra, Shemini, Chapter 6 | Sifra, Shemini, Chapter 6 (local) has no "מצה / חיפה" passage; the printed פ"ו may be פרשה ו' (Section 6), which is not cached and is added to the fetch (D-071). |
 | ye-sha-79a-mid-02 | 79a | מצה וחיפה | Sifra, Tazria, Chapter 3 | Printed "ותזריע פ"ג": the Sifra node is unreadable for a fetch title (Tazria has several parashot). Spot-check. |
 | ye-sha-79b-mid-02 | 79b | תפילין שבלו | Tractate Soferim ? | Citation unreadable in the scan. |
 
@@ -128,9 +128,15 @@ The 12-request fetch landed with 0 errors. Of the 15 rows waiting on it: 6 new p
 
 Two new parallels on 69a:2, "ששגג בקרבן": JT Bava Kamma 7:2:2 and 7:4:2, the "ב' פעמים" of the print, found once the whole chapter was cached. "וכ"ה בספ"א דשבת" was a misreading: a second look at the scan shows ספי"א, the end of chapter 11, and the saying is at JT Shabbat 11:6:3. That pair is held by the audit gate as low overlap (D-061).
 
+
+## D-071 re-check
+
+The held rows were searched by their wording in every local work, and the cited chapter was read segment by segment. No row moves; 79a:8 "מצה וחיפה" waits for Sifra, Shemini, Section 6.
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 14 = unreadable 2 + source/edition/chapter mismatch 12 + likely slip / re-check 0. Recorded only (non-error): 13.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 14 = unreadable 2 + source/edition/chapter mismatch 11 + likely slip / re-check 1. Recorded only (non-error): 13.
 
 - Unreadable / corrupted print (2): `ye-sha-79a-mid-02`, `ye-sha-79b-mid-02`
-- Source / edition / chapter mismatch (12): `ye-sha-68a-mid-02`, `ye-sha-69a-yt-02`, `ye-sha-70a-mid-01`, `ye-sha-70a-mid-02`, `ye-sha-70a-mid-03`, `ye-sha-70a-yt-01`, `ye-sha-70a-yt-04`, `ye-sha-75b-yt-01`, `ye-sha-76b-yt-01`, `ye-sha-77b-mid-03`, `ye-sha-77b-mid-08`, `ye-sha-79a-mid-01`
+- Source / edition / chapter mismatch (11): `ye-sha-68a-mid-02`, `ye-sha-69a-yt-02`, `ye-sha-70a-mid-01`, `ye-sha-70a-mid-02`, `ye-sha-70a-mid-03`, `ye-sha-70a-yt-01`, `ye-sha-70a-yt-04`, `ye-sha-75b-yt-01`, `ye-sha-76b-yt-01`, `ye-sha-77b-mid-03`, `ye-sha-77b-mid-08`
+- Likely slip / re-check (1): `ye-sha-79a-mid-01`

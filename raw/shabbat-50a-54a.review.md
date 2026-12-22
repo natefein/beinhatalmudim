@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 50a–54a — review (Batch 5)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 51 seed rows = 12 behind the 12 net-new parallels + 21 behind the 15 corroborations + 9 still needing verification + 9 recorded only. Status: approved (`raw/shabbat-50a-54a.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 51 seed rows = 13 behind the 13 net-new parallels + 21 behind the 15 corroborations + 8 still needing verification + 9 recorded only. Status: approved (`raw/shabbat-50a-54a.approved.json`).
 
 Seed: 51 citation rows + 4 Rashi/Tosafot anchors (`raw/shabbat-50a-54a.yefeh-einayim.json`). Pure Rishonim notes (51a "אע"פ שאמרו / כיצד הוא עושה", 51b "אבל לא קדרה / וכשם שאין טומנין", 53a "אמר שמואל והוא שקשורה") are not rows.
 
-## Net-new parallels (12) — provenance `yefeh-einayim`
+## Net-new parallels (13) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -20,6 +20,7 @@ Seed: 51 citation rows + 4 Rashi/Tosafot anchors (`raw/shabbat-50a-54a.yefeh-ein
 | Shabbat 54b:20 | Avodah Zarah 18a:3 | כל מי שאפשר למחות | Avodah Zarah 18a:3: "מכאן אמרו: כל מי שיש בידו למחות ואינו מוחה נענש עליו" (Bavli 54b:20). |
 | Shabbat 54b:20 | Jerusalem Talmud Ketubot 13:1:2 | כל מי שאפשר למחות | JT Ketubot 13:1:2: "ללמדך שכל מי שהוא ספיקה בידו למחות ואינו ממחה קלקלה תלויה בו" (Bavli 54b:20). |
 | Shabbat 54b:20 | Midrash Tehillim 12:2 | כל מי שאפשר למחות | Midrash Tehillim 12:2: Avner "שהיה סיפק בידו למחות ולא מיחה", and R. Zeira to R. Simon "את סיפק בידך למחות למה אין אתה מוחה" (Bavli 54b:20). |
+| Shabbat 50b:18 | Jerusalem Talmud Maasrot 5:1:7 | אינו חושש | JT Maasrot 5:1:7 discusses the mishnah Bavli 50b:18 quotes: "לא תנינן אלא אינו חושש לא משום כלאים ולא משום שביעית ולא משום מעשרות וניטלין בשבת". Yefeh Einayim prints מעשרות פ"א ה"ח; JT Maasrot 1 has five halakhot and no such passage, and the discussion is 5:1:7 (פ"ה ה"א). |
 
 ## Corroborations (15) — `alsoAttestedBy: yefeh-einayim` on both directions
 
@@ -41,11 +42,10 @@ Seed: 51 citation rows + 4 Rashi/Tosafot anchors (`raw/shabbat-50a-54a.yefeh-ein
 | Shabbat 54a:20 | `p-shabbat-54a.1_21--jerusalem-talmud-shabbat-5.3.4` | בחבלא דביני וביני | JT 5:3:4: "תני. טפח מידו לצואר בהמה אסור" (Bavli 54a:20-21). |
 | Shabbat 54b:4 | `p-shabbat-54b.2_4--jerusalem-talmud-shabbat-5.4.8` | שלא ברצון חכמים | JT 5:4:8: "גניבה אמר. הלכה היא היה מלמד ובא … אמר רבי אידי דחוטריה. אשתו היית … תמן אמרין. שכינתו היתה" (Bavli 54b:4 and 54b:19). |
 
-## Needs verification (9)
+## Needs verification (8)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
-| ye-sha-50b-yt-01 | 50b | אינו חושש | Jerusalem Talmud Maasrot 1:8 | JT Maasrot 1 (local since Batch 5b) has five halakhot in Sefaria/Guggenheimer; none has "הטומן לפת וצנונות" or the "אינו חושש" discussion. |
 | ye-sha-50b-tos-01 | 50b | אינו חושש | Tosefta Maasrot 1 | The Tosefta Yefeh Einayim means is quoted through the Yerushalmi ("התוספת' דמייתי שם") and is not identifiable in local text; Sefaria links 50b:18 → Tosefta Demai 5:16, which is not the cited place. New Tosefta targets cannot become live entries (D-052). |
 | ye-sha-51b-yt-01 | 51b | אמר שמואל הלכה כחנניה | Jerusalem Talmud Shabbat 5:1 | JT 5:1:5 ("רבי שמואל בשם רבי זעירא. כמה דתימר לעניין איסור") is about which animals may go out, not Shmuel's "הלכה כחנניה"; the Chananya ruling is credited through the JT 5:4:7 and JT Beitzah 2:8:2 corroborations. |
 | ye-sha-52a-bv-01 | 52a | פרה דדמי' | Shevuot 11a | Shevuot 11a (local since Batch 5b) has no "פרה" / "דמיה יקרין" passage. |
@@ -78,8 +78,12 @@ Seed: 51 citation rows + 4 Rashi/Tosafot anchors (`raw/shabbat-50a-54a.yefeh-ein
 
 The 10-request fetch (JT Maasrot 1, Shabbat 6, Ketubot 13; Shevuot 11a, Avodah Zarah 18a; Bereshit Rabbah 90, Midrash Tehillim 12, Midrash Tanchuma, Mishpatim) landed with 0 errors. Of its 8 rows, the four "כל מי שאפשר למחות" rows became new parallels on 54b:20 (Tanchuma Mishpatim 7:3, Avodah Zarah 18a:3, JT Ketubot 13:1:2, Midrash Tehillim 12:2); the other four stay held with reasons above. `Bereshit Rabbah 30` is added to the fetch script for the 53b row.
 
+## D-071 re-check
+
+The held rows were searched by their wording in every local work, and the cited chapter was read segment by segment. One new parallel: 50b:18 → JT Maasrot 5:1:7 (printed פ"א ה"ח), the discussion of "אינו חושש לא משום כלאים" that the print points to.
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 9 = unreadable 0 + source/edition/chapter mismatch 9 + likely slip / re-check 0. Recorded only (non-error): 9.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 8 = unreadable 0 + source/edition/chapter mismatch 8 + likely slip / re-check 0. Recorded only (non-error): 9.
 
-- Source / edition / chapter mismatch (9): `ye-sha-50b-yt-01`, `ye-sha-50b-tos-01`, `ye-sha-51b-yt-01`, `ye-sha-52a-bv-01`, `ye-sha-52b-yt-01`, `ye-sha-52b-yt-03`, `ye-sha-52b-yt-04`, `ye-sha-53a-mid-01`, `ye-sha-53b-mid-01`
+- Source / edition / chapter mismatch (8): `ye-sha-50b-tos-01`, `ye-sha-51b-yt-01`, `ye-sha-52a-bv-01`, `ye-sha-52b-yt-01`, `ye-sha-52b-yt-03`, `ye-sha-52b-yt-04`, `ye-sha-53a-mid-01`, `ye-sha-53b-mid-01`

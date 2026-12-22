@@ -7,10 +7,11 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "24 net-new parallels and 22 corroborations of existing parallels, each verified against local text (raw/tk-cache, raw/mh-cache, public/data/yerushalmi, raw/texts, raw/ye-cache, and the Batch 1b texts in raw/ye-sources/); see raw/shabbat-2a-11b.review.md.",
+    "24 net-new parallels and 23 corroborations of existing parallels, each verified against local text (raw/tk-cache, raw/mh-cache, public/data/yerushalmi, raw/texts, raw/ye-cache, and the Batch 1b texts in raw/ye-sources/); see raw/shabbat-2a-11b.review.md.",
     "Bavli lines are pinned to the William Davidson segmentation the reader shows (Sefaria v3).",
     "Batch 1b: the three Shabbat <-> Yerushalmi Berakhot pairs deferred in Batch 1 are resolved (English of Shabbat 9b / 11a cached in raw/mh-cache); Shabbat 3a is cached there for the new 3a:2 <-> JT Berakhot 2:6:3 pair.",
-    "Corroborations name the exact existing entry id; Yefeh Einayim is attached through alsoAttestedBy and mirrored onto the reverse entry (D-041)."
+    "Corroborations name the exact existing entry id; Yefeh Einayim is attached through alsoAttestedBy and mirrored onto the reverse entry (D-041).",
+    "D-071: 3a:2 credited at JT Shabbat 11:2:5 after a full-wording search."
   ],
   "entries": [
     {
@@ -870,6 +871,17 @@
       "rawCitation": "פ\"ד דמעשרות ה\"ג",
       "verification": "JT Maasrot 4:2:1 (mishnah): \"שותין על הגת … על החמין חייב ועל הצונין פטור מפני שהוא מחזיר את המותר\" = Bavli 11b:4.",
       "numberingNote": "Printed (Vilna) Ma'asrot 4:3; the same mishnah is Guggenheimer 4:2:1."
+    },
+    {
+      "seedIds": [
+        "ye-sha-3a-yt-02"
+      ],
+      "anchorLine": "Shabbat 3a:2",
+      "sourceAnchor": "ומפיס מורסא",
+      "existingId": "p-shabbat-3a.1_6--jerusalem-talmud-shabbat-11.2.5",
+      "rawCitation": "ירושלמי שבת פי\"ד ה\"ג",
+      "verification": "JT 11:2:5: \"המיפיס מורסא בשבת. אם לעשות לה פה חייב. אם להוציא ממנה הליחה פטור. אמר רבי יוחנן. לית כאן פטור אלא מותר\" and the snake after it (Bavli 3a:2, Shmuel's three cases of \"פטור ומותר\").",
+      "numberingNote": "Yefeh Einayim prints פי\"ד ה\"ג; JT Shabbat 14 (complete locally) has no such passage. The list of cases that are \"פטור אלא מותר\" is 11:2:5; JT Berakhot 2:6:3, credited separately on 3a:2, only mentions the abscess (D-068)."
     }
   ],
   "deferred": []

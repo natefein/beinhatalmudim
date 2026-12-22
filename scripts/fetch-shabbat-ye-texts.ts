@@ -283,6 +283,29 @@ const MIDRASH_SECTIONS_BATCH10 = [
   'Avot DeRabbi Natan 40', // 127a אלו דברים שאדם (אדר"נ פ"מ)
   'Sifrei Devarim 107', // 128a דבר שיש בו צורה (ספרי ראה, no siman; "וצרת הכסף")
 ];
+/**
+ * D-071: texts the wording pass over Batches 1-8 still needs. Whole Yerushalmi chapters (D-067), and sections the
+ * printed "פרק" may mean as "פרשה".
+ */
+const YERUSHALMI_CHAPTERS_D071 = [
+  'Pesachim 4', // 19a ומצור לצידון (פ"ד ה"א; 4:2, 4:3, 4:5, 4:6 missing)
+  'Pesachim 7', // 24b אין מדליקין בשמן שרפה (פ"ז ה"א; 7:3, 7:10 missing)
+  'Maaser Sheni 5', // 19b אין צולין (פ"ה ה"ג; 5:2 missing)
+  'Eruvin 3', // 43a טבל מוכן (פ"ג ה"ב; 3:6 missing)
+  'Avodah Zarah 1', // 56b ירד גבריאל (printed פ"ה ה"ג; Sefaria links 56b:14 to 1:2:8)
+  'Gittin 9', // 64b איידי דתנא זקינה (פ"ט ה"ח; 9:2, 9:3, 9:5-7 missing)
+  'Sukkah 1', // 97a המשלשל דפנות (פ"א ה"א; 1:2, 1:3, 1:5, 1:8-11 missing)
+];
+const OTHER_BAVLI_D071 = [
+  'Niddah 34a', // 16a עבדי בהו רבנן היכרא (printed נדה ל"ה.; Mesoret HaShas links 16a:4 to 34a:10-11)
+];
+const MIDRASH_SECTIONS_D071 = [
+  'Sifra, Shemini, Section 6', // 35a מ' סאה בלח, 79a מצה וחיפה (שמיני פ"ו; Leviticus 11:32)
+  'Sifra, Vayikra Dibbura DeNedavah, Section 10', // 38b כופח (דנדבה פ"י; Leviticus 2:4)
+  'Vayikra Rabbah 23', // 56b דר' נתן רמי (printed פי"ג; only another reading)
+  'Mekhilta DeRabbi Yishmael, Tractate Vayassa 2', // 87b ששי ששי, השלים ניסן, ואותו היום שבת (Exodus 16:1)
+  'Sifrei Devarim 313', // 88b חזרו ישראל לאחוריהן (ספרי האזינו, no siman; Deuteronomy 32:10)
+];
 /** The 59a re-check found Zavim Chapter 7 is on the niddah; the zav (Lev. 15:6) passage is earlier. */
 const MIDRASH_SECTIONS_BATCH7 = [
   'Sifra, Bechukotai, Chapter 12', // 68a דהתם נמי (בת"כ בחקתי פי"ב)
@@ -396,7 +419,7 @@ export function shabbatYeJobs(): Job[] {
     jobs.push(...davidson('bavli', `Shabbat ${amud}`, join(OUT, 'shabbat', 'bavli', amud)));
   }
 
-  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6, ...YERUSHALMI_CHAPTERS_BATCH7, ...YERUSHALMI_CHAPTERS_BATCH8, ...YERUSHALMI_CHAPTERS_BATCH9, ...YERUSHALMI_CHAPTERS_BATCH9D, ...YERUSHALMI_CHAPTERS_BATCH10]) {
+  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6, ...YERUSHALMI_CHAPTERS_BATCH7, ...YERUSHALMI_CHAPTERS_BATCH8, ...YERUSHALMI_CHAPTERS_BATCH9, ...YERUSHALMI_CHAPTERS_BATCH9D, ...YERUSHALMI_CHAPTERS_BATCH10, ...YERUSHALMI_CHAPTERS_D071]) {
     const ref = `Jerusalem Talmud ${ch}`;
     jobs.push({
       group: 'targets',
@@ -406,8 +429,8 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) ? null : 'no Guggenheimer Hebrew in response'),
     });
   }
-  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9, ...OTHER_BAVLI_BATCH9D]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9, ...MIDRASH_SECTIONS_BATCH9C, ...MIDRASH_SECTIONS_BATCH9D, ...MIDRASH_SECTIONS_BATCH10]) {
+  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9, ...OTHER_BAVLI_BATCH9D, ...OTHER_BAVLI_D071]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9, ...MIDRASH_SECTIONS_BATCH9C, ...MIDRASH_SECTIONS_BATCH9D, ...MIDRASH_SECTIONS_BATCH10, ...MIDRASH_SECTIONS_D071]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,

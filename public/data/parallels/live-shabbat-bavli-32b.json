@@ -129,7 +129,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.10.2",
     "reverseId": null,
-    "snippetId": "Bamidbar Rabbah 10:2"
+    "snippetId": "Bamidbar Rabbah 10:2",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בעון נדרים"
+      }
+    ]
   },
   {
     "id": "p-shabbat-32b.2--devarim-rabbah-6.10",
@@ -233,6 +239,37 @@
     "provenance": "yefeh-einayim"
   },
   {
+    "id": "p-shabbat-32b.2--vayikra-rabbah-37.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "32b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 32b:2"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Vayikra Rabbah",
+      "sectionId": "Vayikra Rabbah 37",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Vayikra Rabbah 37:1",
+      "heRef": "ויקרא רבה ל״ז:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "בעון נדרים",
+    "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.37.1",
+    "reverseId": null,
+    "snippetId": "Vayikra Rabbah 37:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-32b.3_5--tractate-kallah-4.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -325,7 +362,44 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Pesikta_Rabbati.36.1",
     "reverseId": null,
-    "snippetId": "Pesikta Rabbati 36:1"
+    "snippetId": "Pesikta Rabbati 36:1",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "שני אלפים וח' מאות"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-32b.7--avot-derabbi-natan-38.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "32b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 32b:7"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Avot DeRabbi Natan",
+      "sectionId": "Avot DeRabbi Natan 38",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Avot DeRabbi Natan 38:1",
+      "heRef": "אבות דרבי נתן ל״ח:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "בעון חלה",
+    "sefariaUrl": "https://www.sefaria.org/Avot_DeRabbi_Natan.38.1",
+    "reverseId": null,
+    "snippetId": "Avot DeRabbi Natan 38:1",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-32b.8--y-9.5.16",
