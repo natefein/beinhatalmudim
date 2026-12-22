@@ -7,12 +7,13 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "58 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
+    "59 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
     "Batch 3b (D-052): rows resolved against the texts of the Batch 3 fetch.",
     "Shabbat 30a, 32b, 34b and 35b (Hebrew + English) are in raw/mh-cache for the curated reverses of the Yerushalmi Berakhot pairs.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1).",
     "D-068: 32b:3-5 resolved in Tractate Kallah 4:6 (the text cached under the title Kallah Rabbati 1).",
-    "D-071: nine new parallels (30b ×3, 31b ×2, 32b ×2, 35a ×2) and three corroborations (32b ×2, 35a) after the wording pass over the held rows."
+    "D-071: nine new parallels (30b ×3, 31b ×2, 32b ×2, 35a ×2) and three corroborations (32b ×2, 35a) after the wording pass over the held rows.",
+    "D-072: 35a:3 → Sifra, Shemini, Section 6:5, from the D-071 fetch."
   ],
   "entries": [
     {
@@ -1573,6 +1574,34 @@
       "rawCitation": "במד\"ר פי\"ט",
       "note": null,
       "verification": "Bamidbar Rabbah 19:26: \"והעומד על פני הישימן רואה בתוך הים כמלוא תנור, והוא הבאר הנשקף על פני הישימן\" = Bavli 35a:6, Miriam's well seen in the sea \"כמין כברה\"."
+    },
+    {
+      "id": "ye-sha-35a-mid-02",
+      "seedIds": [
+        "ye-sha-35a-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "35a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 35a:3"
+      },
+      "sourceAnchor": "מ' סאה בלח",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Shemini, Section 6:5",
+        "work": "Sifra, Shemini, Section",
+        "section": "6",
+        "startSegment": 5,
+        "endSegment": 5,
+        "heRef": "ספרא, שמיני, פרשה ו ה׳"
+      },
+      "rawCitation": "ת\"כ שמיני פ\"ו",
+      "note": null,
+      "verification": "Sifra, Shemini, Section 6:5: \"וכוורת קש וכוורת קנים ובור ספינה אלכסנדרית שיש להם שולים והם מחזיקים … בלח שהם כוריים ביבש\" = the mishnah Abaye quotes at Bavli 35a:3.",
+      "numberingNote": "The printed פ\"ו is פרשה ו'; the earlier check had looked in Chapter (פרק) 6."
     }
   ],
   "corroborations": [

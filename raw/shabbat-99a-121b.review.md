@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 99a–121b — review (Batch 9 + 9b + 9c + 9d)
 
-Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 265 seed rows = 116 behind the 107 net-new parallels + 68 behind the 63 corroborations + 17 still needing verification + 64 recorded only. Status: approved (`raw/shabbat-99a-121b.approved.json`).
+Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 265 seed rows = 122 behind the 113 net-new parallels + 70 behind the 65 corroborations + 8 still needing verification + 65 recorded only. Status: approved (`raw/shabbat-99a-121b.approved.json`).
 
 Seed: 265 citation rows (`raw/shabbat-99a-121b.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (107) — provenance `yefeh-einayim`
+## Net-new parallels (113) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -115,8 +115,14 @@ Seed: 265 citation rows (`raw/shabbat-99a-121b.yefeh-einayim.json`). Pure Rishon
 | Shabbat 105a:2 | Jerusalem Talmud Bikkurim 1:4:5 | אב נתתיך לאומות | JT Bikkurim 1:4:5 (Batch 9d fetch): "גר עצמו מביא וקורא. מה טעמא כי אב המון גוים נתתיך … ועכשיו מיכן והילך אתה אב לכל הגוים" = the same reading of the verse at Bavli 105a:2 ("אב נתתיך לאומות"). Yefeh Einayim prints בכורים פ"א; Sefaria 1:4:5. |
 | Shabbat 108a:3 | Sifra, Vayikra Dibbura DeNedavah, Chapter 9:5 | בכנפי' להכשיר | Sifra, Vayikra Dibbura DeNedavah, Chapter 9:5 (Batch 9d fetch): "בכנפיו – להכשיר את העור" = the baraita at Bavli 108a:3. Yefeh Einayim prints ת"כ ויקרא דבורא דנדבה with no chapter; the wording fixes it as Sefaria Chapter 9:5. |
 | Shabbat 121a:1 | Yoma 8a:11 | טבילה בזמנה מצוה | Bavli Yoma 8a:11 (Batch 9d fetch): "וקיימא לן דבטבילה בזמנה מצוה קא מיפלגי … ורבי יוסי סבר: אמרינן טבילה בזמנה מצוה" = Bavli 121a:1 ("ורבי יוסי סבר טבילה בזמנה מצוה"). The print reads "ביומא דף ח' מייתי מקרא אחרינא" (D-065 had read דף פ"ח). Neither Yoma page brings a verse for this in the Gemara, so "מקרא אחרינא" seems to be a gloss on the verse Rashi cites; the Sefaria link to Yoma 88a stays without a Yefeh Einayim credit. |
+| Shabbat 100a:7 | Jerusalem Talmud Eruvin 10:6:6 | חוקקין להשלים | JT Eruvin 10:6:6: "דרבי מאיר היא. דאמר. את רואה את הכותל כגמוס", the wording Yefeh Einayim cites for R. Meir's rule at Bavli 100a:7, "חוקקין להשלים". Contrast: the Yerushalmi applies it to a slope, the Bavli to a hole in the wall. Yefeh Einayim adds that 10:9:2 asks whether R. Meir means hollowed or pierced. |
+| Shabbat 112a:8 | Vayikra Rabbah 15:4 | גמי לח דחזי למאכל בהמה | Vayikra Rabbah 15:4: "וקושר עליה גמי מהבית מפני שהוא מוכן", the second of the three things learned from Rabbi = R. Abbahu at Bavli 112a:8, a reed fit for fodder may be tied on Shabbat. Contrast: there the reed holds a sponge on Rabbi's wound, here it mends a sandal strap. |
+| Shabbat 112a:8 | Eikhah Rabbah 4:23 | גמי לח דחזי למאכל בהמה | Eikhah Rabbah 4:23, on "רוח אפינו" as Yefeh Einayim prints: "וקשר עליה גמי בחוץ … גמי מבית מוכן" = R. Abbahu at Bavli 112a:8, a reed fit for fodder may be tied on Shabbat. Contrast: there the reed holds a sponge on Rabbi's wound, here it mends a sandal strap. |
+| Shabbat 112a:8 | Jerusalem Talmud Shabbat 16:1:4 | גמי לח דחזי למאכל בהמה | JT 16:1:4: "וקשר עליה גמי מבחוץ … ממנו למדנו שלשה דברים … גמי שהוא מן המוכן", the words Yefeh Einayim quotes on Bavli 112a:8. Contrast: there the reed holds a sponge on Rabbi's wound, here it mends a sandal strap. |
+| Shabbat 114a:9 | Bereshit Rabbah 100:2 | והאמר להו ר' ינאי | Bereshit Rabbah 100:2: "רבי יוחנן מפקד ואמר, לא תלבישוני לא חיורין ולא אוכמין … אם מתבעית עם צדיקיא לא ידעין בי רשיעיא" = Bavli 114a:9, where the instruction is R. Yannai's. |
+| Shabbat 119a:2 | Bereshit Rabbah 11:2 | מיעטף וקאי אפני' | Bereshit Rabbah 11:2, near the start of the chapter as Yefeh Einayim prints: "וברכו בעטיפה. רב הונא אמר צריך להחליף" = R. Chanina at Bavli 119a:2, "מיעטף וקאי". Contrast: the Midrash finds the Sabbath's blessing in the special cloak; the Bavli tells of the sage who wraps himself to greet it. |
 
-## Corroborations (63) — `alsoAttestedBy: yefeh-einayim` on both directions
+## Corroborations (65) — `alsoAttestedBy: yefeh-einayim` on both directions
 
 | Anchor line | Existing entry | Anchor | Evidence |
 |---|---|---|---|
@@ -183,30 +189,23 @@ Seed: 265 citation rows (`raw/shabbat-99a-121b.yefeh-einayim.json`). Pure Rishon
 | Shabbat 116a:9 | `p-shabbat-116a.9--sifrei-bamidbar-16.1` | ק"ו ומה לעשות | Sifrei Bamidbar 16:1 (Batch 9b fetch): "והלא דברים קל וחומר ומה להטיל שלום בין איש לאשתו אמר המקום ספר שנכתב בקדושה ימחה על המים, ספרי מינים שמטילין איבה ושנאה וקנאה" (Bavli 116a:9). Printed "ספרי נשא" with no siman; Sefaria 16:1. |
 | Shabbat 117b:2 | `p-shabbat-117b.1_11--jerusalem-talmud-shabbat-16.3.2` | ר' יוסי אומר לעולם | JT 16:3:2 (Batch 9b fetch): "מתניתא דרבי הונדקס דאמר. לעולם מצילין מזון שלש סעודות" (Bavli 117b:2 "רבי יוסי אומר לעולם מצילין מזון שלש סעודות"). |
 | Shabbat 103b:15 | `p-shabbat-103b.15--sifrei-bamidbar-150.1` | וכתבתם שתהא כתיבה תמה | Sifrei Bamidbar 150:1 (Batch 9c fetch): "ר' יהודה בן בתירה אומר: נאמר בשני ונסכיהם, ונאמר בששי ונסכיה, ונאמר בשביעי כמשפטם; מ"ם יו"ד מ"ם הרי מים" (Bavli 103b:15). Printed "ספרי פנחס" with no siman, under "וכתבתם שתהא כתיבה תמה"; the wording fixes it as Sefaria 150:1. |
+| Shabbat 99b:7 | `p-shabbat-99b.1_14--jerusalem-talmud-eruvin-7.2.2` | כותל ברה"ר גבוה י' ואינו רחב ד' | JT Eruvin 7:2:2: "אמר רבי בא רב יהודה בשם שמואל. זרקה ונחה על ראשי מחיצות חייב … תמן את רואה אותה כילו מליאה עפר וצרורות" = Bavli 99b:6-7, the object that lands on a narrow wall, with Yefeh Einayim's chain of names. Yefeh Einayim prints only "בירושלמי"; the words are in JT Eruvin, not in JT Shabbat (D-068). |
+| Shabbat 121b:1 | `p-shabbat-121b.1_11--jerusalem-talmud-shabbat-16.8.3` | והלא היא עצמה מוכנת לכלבים | JT 16:8:3: "ועל צואה של קטן. ולא מאכל תרנוגלין אינון" = the objection at Bavli 121b:1, "והלא היא עצמה מוכנת לכלבים"; the Yerushalmi has chickens where the Bavli has dogs. |
 
-## Needs verification (17)
+## Needs verification (8)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
-| ye-sha-99b-yt-01 | 99b | כותל ברה"ר גבוה י' ואינו רחב ד' | Jerusalem Talmud Shabbat 11 | JT 11 (local) has no ruling of "רבי בא רב יהודה בשם שמואל" on the narrow wall. |
-| ye-sha-100a-yt-03 | 100a | חוקקין להשלים | Jerusalem Talmud Eruvin 10 | JT Eruvin 10:9:2 asks how R. Meir treats the wall (כגמום or כנקוב): background to his view, not the passage at 100a:7. |
 | ye-sha-100a-yt-04 | 100a | מבוי ששוה לתוכו | Jerusalem Talmud Eruvin 4:1 | JT Eruvin 4:1:2 derives four amot from "שבו איש תחתיו": background to the R. Meir–R. Yehuda measure, not the passage at 100a:8. |
-| ye-sha-103b-yt-03 | 103b | ר' יוסי אומר | Jerusalem Talmud Nazir 6 | JT Nazir 6:1:3 ("יש כאן אחת ואין כאן הנה") supports Yefeh Einayim's inference about "אחת"; it is not the passage at 103b:4. |
+| ye-sha-103b-yt-03 | 103b | ר' יוסי אומר | Jerusalem Talmud Nazir 6 | JT Nazir 6:1:3 ("יש כאן אחת ואין כאן הנה") is cited as evidence for how the Yerushalmi reads "אחת", on idolatry in one lapse; the derashah itself stands at JT Shabbat 7:1:4, credited on 103b:4. Not the passage at 103b:4. |
 | ye-sha-106b-tos-01 | 106b | אע"פ שעמד הראשון | Tosefta Shabbat 13 | A new Tosefta target (Tosefta Shabbat (Lieberman) 12:3, Zuckermandel 13:3), a related case that Yefeh Einayim raises as a difficulty, with no existing link from 106b:12; recorded in the mismatch bucket (D-052, D-060). |
 | ye-sha-107b-yt-01 | 107b | נצרר הדם אע"פ שלא יצא | Jerusalem Talmud Shabbat 7:2 | A discussion of how the commentators read JT 7:2, not a parallel passage for 107b:2. |
-| ye-sha-112a-mid-01 | 112a | גמי לח דחזי למאכל בהמה | Vayikra Rabbah 15 | Vayikra Rabbah 15:4 tells of Rabbi's wound ("גמי מהבית מפני שהוא מוכן"): a related ruling on reed, not the passage at 112a:8. |
-| ye-sha-112a-mid-02 | 112a | גמי לח דחזי למאכל בהמה | Eikhah Rabbah 4 | Eikhah Rabbah 4:23 has the same story as Vayikra Rabbah 15:4 ("גמי מבית מוכן"), not the passage at 112a:8. |
-| ye-sha-112a-yt-01 | 112a | גמי לח דחזי למאכל בהמה | Jerusalem Talmud Shabbat 16:1 | JT 16:1:4 (local since Batch 9b) tells of Rabbi's wound ("גמי שהוא מן המוכן"): the same story as the Vayikra Rabbah 15:4 and Eikhah Rabbah 4:23 rows, a related ruling and not the passage at 112a:8. |
-| ye-sha-113b-yt-01 | 113b | שלא יהא דבורך | Jerusalem Talmud Shabbat 15 | JT 15:3:4 (local since Batch 9b) has the story of R. Shimon b. Yochai's mother, which Tosafot cite on the line; it is a story about the rule, not the passage at 113b:1 (as the Vayikra Rabbah row, D-055). |
-| ye-sha-113b-mid-07 | 113b | רות דאלו נעמי | Ruth Rabbah 5 | Ruth Rabbah 5:13 (local since Batch 9b) has Ruth weighing the instruction ("שמא יבוא אחד מן הכלבים … ואף על פי כן עלי לישב הדברים") but not the point that she went down first and dressed after (Bavli 113b:6); not credited. |
-| ye-sha-114a-mid-04 | 114a | והאמר להו ר' ינאי | Bereshit Rabbah 100 | Bereshit Rabbah 100 (local) has no burial-clothes passage; it is in 96:5, credited above. |
-| ye-sha-115a-mid-01 | 115a | כל כתבי | Mekhilta DeRabbi Yishmael ? | Citation unreadable: מכילתא יתרו פט"ז follows a division Sefaria does not have, and no local Mekhilta text has "כתבי הקדש", "מצילין" or "מפני הדליקה". |
+| ye-sha-113b-mid-07 | 113b | רות דאלו נעמי | Ruth Rabbah 5 | Ruth Rabbah 5:13 has Ruth's fear of Naomi's instruction ("שמא יבוא אחד מן הכלבים … ואף על פי כן עלי לישב הדברים"), but neither it nor 5:14, on "ותרד הגרן ותעש", says that she went down first and dressed after (Bavli 113b:6). That point is Tanchuma, Behar 3:1, credited on the line. |
+| ye-sha-115a-mid-01 | 115a | כל כתבי | Mekhilta DeRabbi Yishmael ? | Citation unreadable: מכילתא יתרו פט"ז follows a division Sefaria does not have, and no local Mekhilta text has "כתבי הקדש", "מצילין" or "מפני הדליקה". The passage is in Tanchuma, Yitro 16:1, credited on 115a:3 from its own row, with the same number. |
 | ye-sha-116b-yt-01 | 116b | בן ובת שוים | Jerusalem Talmud Bava Batra 8:1 | JT Bava Batra 8:1:2 (local since Batch 9b) has the gentile sages' ruling that son and daughter inherit alike, but in different words from the story at 116b:1; the audit flags the pair as low overlap, so it is held (D-061). |
-| ye-sha-119a-mid-01 | 119a | מיעטף וקאי אפני' | Bereshit Rabbah 11 | Bereshit Rabbah 11 (local) has no passage on greeting the Sabbath ("בואו ונצא"). |
-| ye-sha-121b-yt-01 | 121b | והלא היא עצמה מוכנת לכלבים | Jerusalem Talmud Shabbat 16 | A discussion of what the Rashba reports from the Yerushalmi, not a parallel passage for 121b:1. |
 | ye-sha-121b-tos-01 | 121b | נהרות | Tosefta Bava Kamma 6 | Tosefta Bava Kamma (Lieberman) 6:15 ("הנהרות והמעינות שמושכין, הרי הן של כל אדם") is the baraita at Bavli 121b:1, but a new Tosefta target with no existing link; recorded in the mismatch bucket (D-052, D-060). |
 
-## Recorded, not ingested (64)
+## Recorded, not ingested (65)
 
 - Yalkut Shimoni (37): 103b ילקוט ויקרא תס"ד, 104a ילקוט לך ס"ד, 105a ילקוט לך פ"א, 105a ילקוט מ"א ק"ע, 105b ילקוט תהלים תתל"א, 105b ילקוט יהושע ל"ה, 107b ילקוט ירמי' רצ"ב, 108a ילקוט שמיני תקמ"ג, 108a ילקוט ויקרא תמ"ז, 108a ילקוט לך פ"א, 110b ילקוט אמור תרמ"ג, 111a ילקוט משלי תתקמ"ז, 113a ילקוט ישעי' שנ"ו, 113b ילקוט נח ישעי' שכג, 113b ילקוט שם תד"ר, 113b ילקוט שמואל צ"ח, 113b ילקוט רות תד"ר כה"ע, 114a ועי' ילקוט צו תפ"ד, 114a בילקוט משלי תתקמ"ג איתא שנאמר מרבדים רבדתי ערשי, 114a ילקוט ישעי' רפ"ח, 114a ילקוט פנחס תשפ"ב, 114b ילקוט אמור תרמ"ז, 116a ילקוט בהעלותך תשכ"ט, 116a בילקוט בהעלותך תשכ"ט ליתא א"ר יונתן, 116a ילקוט ישעי' שמ"ט, 117b ילקוט בשלח רנ"ח, 118a ילקוט בשלח רנ"ח יחזקאל שע"ו מלאכי תקל"ה, 118a ילקוט ישעי' שנ"ו, 118b בילקוט ישעי' שמ"ו ליתא ארחב"א, 118b ילקוט חיי, 119a ילקוט בראשית י"ז, 119a ילקוט בראשית ט"ז וישעי' שנ"ו, 119a ילקוט ישעי' שנ"ו, 119b בילקוט ישעי' ער"ד ליתא אר"ח, 119b ילקוט שופטים מ"ו, 119b בילקוט ירמי' רנ"ט איתא ברי' דרב שמואל בר שילת, 119b בילקוט ירמיה רע"ו אמר עולא — recorded but not resolved, as for Berakhot.
 - Mishnah (3): Mishnah Beitzah 3 (106b), Mishnah Yadayim 3 (115b), Mishnah Yadayim 3 (116a) — no Mishnah-target category.
@@ -225,6 +224,7 @@ Seed: 265 citation rows (`raw/shabbat-99a-121b.yefeh-einayim.json`). Pure Rishon
 - 111a "כל חייבי טבילות" → Pesikta Rabbati 48: Marked "עי'": a pointer to related material, not the same teaching (D-055).
 - 113a "אמרי דבי ר' ינאי" → Jerusalem Talmud Shabbat 7:2: Marked "עי'": JT 7:2 (local) has no passage on shaking or folding clothes (D-055).
 - 113b "שלא יהא דבורך" → Vayikra Rabbah ?: Marked "עי'": a pointer to related material, not the same teaching (D-055).
+- 113b "שלא יהא דבורך" → Jerusalem Talmud Shabbat 15: "ובירושלמי" continues the note that opens "עי' תוס'": JT 15:3:4 has the story of R. Shimon b. Yochai's mother, which Tosafot cite on the line; recorded with its Vayikra Rabbah sibling (D-055, D-072).
 - 113b "דכתיב בי' הלום" → Midrash Tehillim 1: Marked "עי'": Midrash Tehillim 1:2 reads David's "עד הלם", not the hint to Ruth (D-055).
 - 113b "דכתיב בי' הלום" → Midrash Tehillim 108: Marked "עי'": Midrash Tehillim 108:1 reads David's "עד הלם", not the hint to Ruth (D-055).
 - 114a "זה ששואלין אותו" → Jerusalem Talmud Bava Metzia 2: Marked "עי'": a pointer to related material, not the same teaching (D-055).
@@ -257,7 +257,7 @@ The Batch 9b fetch landed with no errors. 41 new parallels: 103a:9 → Menachot 
 - Four of the new parallels were local before this fetch and are corrected misses: 103b:13-14 → Sifrei Devarim 36:1, 114a:1 → Shir HaShirim Rabbah 5:16:4, 118b:3 → Midrash Tehillim 92:1 and 119a:9 → Vayikra Rabbah 34:16.
 - Seed corrections from a second look at the scan: 113a תנחומא בראשית סי' ב' (twice; first read as ג'); 118b שוח"ט סי' צ"ב (first read as ל"ג); 113b "רות דאלו נעמי" prints "רות שם תנחומא בהר ילקוט שמואל", so the Behar row dropped in D-065 is restored; 114b "שם בירושלמי" on "מנין ליוה"כ" is JT Pesachim 4:4.
 - Held by the audit gate (D-061): 116b:1 → JT Bava Batra 8:1:2, low overlap in both directions.
-- Held on purpose: 112a "גמי" → JT 16:1:4 (the same story as two held midrash rows) and 113b "שלא יהא דבורך" → JT 15:3:4 (the story Tosafot cite).
+- Held on purpose in D-066 (changed in D-072, see below): 112a "גמי" → JT 16:1:4 (the same story as two held midrash rows) and 113b "שלא יהא דבורך" → JT 15:3:4 (the story Tosafot cite).
 - Rows left queued for the Batch 9c fetch and the print readings left open in D-066 are settled below.
 
 ## Batch 9c (D-067)
@@ -275,9 +275,14 @@ The Batch 9d fetch completes JT Bava Kamma 3 and 7 and JT Bikkurim 1 and adds Yo
 
 - 121a: the print reads "טבילה בזמנה מצוה. ערש"י דכתיב כו'. ביומא דף ח' מייתי מקרא אחרינא". Yoma 8a:9-11 has the dispute itself, in the words of 121a:1. Neither Yoma 8a nor Yoma 88a brings a verse for it in the Gemara, so "מקרא אחרינא" seems to refer to the verse in Rashi on each page. The credit on the Yoma 88a pair is withdrawn (D-062); the Sefaria pair itself stays.
 
+
+## D-072 re-check
+
+The held rows were searched by their wording in every local work, and the cited chapter was read segment by segment (D-071). Six new parallels: 100a:7 → JT Eruvin 10:6:6; 112a:8 → Vayikra Rabbah 15:4, Eikhah Rabbah 4:23 and JT 16:1:4; 114a:9 → Bereshit Rabbah 100:2; 119a:2 → Bereshit Rabbah 11:2. Two corroborations: 99b:7 → JT Eruvin 7:2:2 and 121b:1 → JT 16:8:3. 113b "ובירושלמי" moves to recorded only with the rest of its "עי'" note. 116b:1 stays held (D-061).
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 17 = unreadable 1 + source/edition/chapter mismatch 16 + likely slip / re-check 0. Recorded only (non-error): 64.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 8 = unreadable 1 + source/edition/chapter mismatch 7 + likely slip / re-check 0. Recorded only (non-error): 65.
 
 - Unreadable / corrupted print (1): `ye-sha-115a-mid-01`
-- Source / edition / chapter mismatch (16): `ye-sha-99b-yt-01`, `ye-sha-100a-yt-03`, `ye-sha-100a-yt-04`, `ye-sha-103b-yt-03`, `ye-sha-106b-tos-01`, `ye-sha-107b-yt-01`, `ye-sha-112a-mid-01`, `ye-sha-112a-mid-02`, `ye-sha-112a-yt-01`, `ye-sha-113b-yt-01`, `ye-sha-113b-mid-07`, `ye-sha-114a-mid-04`, `ye-sha-116b-yt-01`, `ye-sha-119a-mid-01`, `ye-sha-121b-yt-01`, `ye-sha-121b-tos-01`
+- Source / edition / chapter mismatch (7): `ye-sha-100a-yt-04`, `ye-sha-103b-yt-03`, `ye-sha-106b-tos-01`, `ye-sha-107b-yt-01`, `ye-sha-113b-mid-07`, `ye-sha-116b-yt-01`, `ye-sha-121b-tos-01`

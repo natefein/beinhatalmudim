@@ -84,6 +84,11 @@ Seed: 47 citation rows (`raw/shabbat-121b-129b.yefeh-einayim.json`). Pure Rishon
 
 The Batch 10b fetch landed with no errors and completes JT Pesachim 5 and JT Challah 1. Three new parallels: 125a:8 → Sifra, Shemini, Chapter 10:7; 127a:15 → Avot DeRabbi Natan 40:1; 128a:3 → Sifrei Devarim 107:4 (printed "ספרי ראה" with no siman). Both D-050 credits are confirmed. No Batch 10 row is waiting on a fetch; 126b "ר' יוחנן ס"ל כותי'" stays held.
 
+
+## D-072 re-check
+
+The one held row, 126b "ר' יוחנן ס"ל כותי'", was read again beside JT 4:2:10 and stays held: Yefeh Einayim infers R. Yochanan's view from the segment, which is credited on 125b:7.
+
 ## Ledger buckets
 
 Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 1 = unreadable 0 + source/edition/chapter mismatch 1 + likely slip / re-check 0. Recorded only (non-error): 5.

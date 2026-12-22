@@ -1,6 +1,6 @@
 # Yefeh Einayim on Shabbat 55a–68a — review (Batch 6)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 124 seed rows = 9 behind the 9 net-new parallels + 36 behind the 30 corroborations + 39 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-55a-68a.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 124 seed rows = 9 behind the 9 net-new parallels + 37 behind the 31 corroborations + 38 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-55a-68a.approved.json`).
 
 Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
@@ -18,7 +18,7 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 59a:3 | Sifra, Metzora Parashat Zavim, Chapter 2:5 | יכול כפה סאה | Sifra, Metzora Parashat Zavim, Chapter 2:5: "ת"ל וכל הכלי ריבה. יכול אפילו כפה סאה וישב עליו, תרקב וישב עליה? ת"ל אשר ישב עליו – המיוחד לישיבה, לא שאומר לו עמוד ונעשה מלאכתנו" = Bavli 59a:3. Yefeh Einayim prints ת"כ פרש' זבים פרק ז' (first misread as שמיני, D-059); the zav passage on Lev. 15:6 is Sefaria's Parashat Zavim, Chapter 2:5. |
 | Shabbat 60a:1 | Jerusalem Talmud Shabbat 6:3:3 | בסולם אחר שליבותיו | JT 6:3:3: "וכן היה רבי נחמיה אומר. בטבעת אחר חותמה. בסולם אחר שליביו. בקולב אחר מעמידיו" = R. Nechemiah at Bavli 60a:1, "בקולב הלך אחר מסמרותיו. בסולם הלך אחר שליבותיו". Tractate: Yefeh Einayim prints עירובין פ"ו ה"ג, but JT Eruvin 6:3 (local) has no ladder passage. The wording stands at the same chapter and halakhah of JT Shabbat, 6:3:3, so the print names the wrong tractate (D-071). |
 
-## Corroborations (30) — `alsoAttestedBy: yefeh-einayim` on both directions
+## Corroborations (31) — `alsoAttestedBy: yefeh-einayim` on both directions
 
 | Anchor line | Existing entry | Anchor | Evidence |
 |---|---|---|---|
@@ -52,8 +52,9 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 55a:17 | `p-shabbat-55a.17_18--vayikra-rabbah-37.1` | אמר ר' אמי אין מיתה | Vayikra Rabbah 37:1: "אמר רבי אמי אין מיתה בלא חטא ואין יסורין בלא עון" = Bavli 55a:17-18, with the same two verses. Yefeh Einayim prints פכ"ז; chapter 27 has no such passage, and the wording is in chapter 37 (פל"ז). |
 | Shabbat 55b:12 | `p-shabbat-55b.1_20--jerusalem-talmud-sotah-1.4.5` | כל האומר בני עלי | JT Sotah 1:4:5: "ישכיבון כתיב. שהיו הנשים מביאות קיניהין לטהר לבתיהן והיו משהין אותן. הקדוש ברוך הוא מעלה עליהן כאילו הן שוכבין אותן" = the defence of the sons of Eli at Bavli 55b:12-13. Yefeh Einayim prints סוטה פ"ה ה"ה; JT Sotah 5 has no passage on the sons of Eli, and the wording is 1:4:5 (פ"א ה"ד). |
 | Shabbat 56a:3 | `p-shabbat-56a.1_16--jerusalem-talmud-sotah-1.4.5` | קופה יתירה | JT Sotah 1:4:5: "ויטו אחרי הבצע. שהיו נוטלין מעשר ודנין … והיו מניחין צרכיהן שלישראל והיו הולכין ועוסקין בפרקמטיא" = the tannaitic readings of "ויטו אחרי הבצע" at Bavli 56a:3. Yefeh Einayim prints סוטה פ"ח ה"ה; JT Sotah 8 has no such passage, and the wording is 1:4:5 (פ"א ה"ד). |
+| Shabbat 56b:14 | `p-shabbat-56b.14--jerusalem-talmud-avodah-zarah-1.2.8` | ירד גבריאל | JT Avodah Zarah 1:2:8: "יום שנתחתן שלמה לפרעה נכה מלך מצרים ירד מיכאל ונעץ קנה בים והעלה שלעטוט … וזה הוא כרך גדול שברומי" = Bavli 56b:14, where the angel is Gabriel. Yefeh Einayim prints ע"ז פ"ה ה"ג; chapter 5 has no such passage, and the story is 1:2:8 (פ"א). |
 
-## Needs verification (39)
+## Needs verification (38)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -69,10 +70,9 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | ye-sha-55b-mid-03 | 55b | ר"א אומר פותה | Devarim Rabbah 8 | Devarim Rabbah 8 (local) has no "ראובן … בלבל מצעו" passage. |
 | ye-sha-55b-mid-04 | 55b | ר"א אומר פותה | Midrash Tanchuma, Vayechi | Midrash Tanchuma, Vayechi (local) has no "פחז / בלבל מצעו" passage. |
 | ye-sha-55b-mid-05 | 55b | ר"א אומר פותה | Sifrei Devarim ? | Citation unreadable in the scan. |
-| ye-sha-56b-mid-01 | 56b | דר' נתן רמי כתיב | Vayikra Rabbah 13 | Vayikra Rabbah 13 (local) has no R. Natan contradiction on David. Chapter 23, the other reading in the candidate list, is not cached, added to the fetch (D-071). |
+| ye-sha-56b-mid-01 | 56b | דר' נתן רמי כתיב | Vayikra Rabbah 13 | Neither Vayikra Rabbah 13 nor chapter 23 (local since D-071), the other reading in the candidate list, has R. Natan's contradiction on Solomon. |
 | ye-sha-56b-mid-02 | 56b | דר' נתן רמי כתיב | Midrash Mishlei 28 | Midrash Mishlei 28 (local since Batch 6b) has no R. Natan / David passage. |
 | ye-sha-56b-mid-03 | 56b | דר' נתן רמי כתיב | Midrash Tanchuma, Shemot | Midrash Tanchuma, Shemot (local) has no matching passage. |
-| ye-sha-56b-yt-01 | 56b | ירד גבריאל | Jerusalem Talmud Avodah Zarah 5:3 | JT Avodah Zarah 5 (local) has no Gabriel passage. Sefaria links 56b:14 to JT Avodah Zarah 1:2:8; chapter 1 is not cached, added to the fetch (D-071). |
 | ye-sha-58a-yt-02 | 58a | ה"מ בתינוק | Jerusalem Talmud Shabbat 6:1 | JT Shabbat 6:1 (local) has no "בתינוק" passage; the anchor is not found on Sefaria 58a. |
 | ye-sha-58a-yt-03 | 58a | כל שהוא אריג | Jerusalem Talmud Shabbat 6:1 | JT Shabbat 6:1 (local) has no "לה לילך" / אריג passage; the anchor is not found on Sefaria 58a. |
 | ye-sha-60b-yt-01 | 60b | חמש בזה | Jerusalem Talmud Sanhedrin 1:8 | JT Sanhedrin 1 (local since Batch 6b) has no halakha 1:8 in Sefaria/Guggenheimer and no nails / משמרות passage. |
@@ -90,7 +90,7 @@ Seed: 124 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | ye-sha-64a-yt-01 | 64a | מופנה מצד א' | Jerusalem Talmud Shabbat 6:4 | JT Shabbat 6:4 (local) has no "מופנה" passage. |
 | ye-sha-64a-yt-02 | 64a | מופנה מצד א' | Jerusalem Talmud Sanhedrin 4:1 | JT Sanhedrin 4:1 (local since Batch 6b) has no "מופנה" passage. |
 | ye-sha-64a-mid-03 | 64a | מת אתקיש לש"ז | Sifrei Bamidbar ? | Citation unreadable in the scan. |
-| ye-sha-64b-yt-01 | 64b | איידי דתנא זקינה | Jerusalem Talmud Gittin 9:8 | JT Gittin 9:8 (local) has no matching passage, and halakhot 9:2-3 and 9:5-7 are not cached; the whole chapter is added to the fetch (D-071). |
+| ye-sha-64b-yt-01 | 64b | איידי דתנא זקינה | Jerusalem Talmud Gittin 9:8 | JT Gittin 9 is complete locally since D-071 and has nothing on "איידי דתנא זקנה" (64b:11). Its one passage that fits this amud is 9:11:3, "זקינים הראשונים היו אומרים", the parallel of 64b:15, which Sefaria links. The dibbur may be a misreading, and there is no scan of this page at hand; needs a look at the print. |
 | ye-sha-65a-yt-04 | 65a | מאי צינית | Jerusalem Talmud Gittin 8:8 | JT Gittin 8:8 (local) has no "צינית" passage. |
 | ye-sha-66a-yt-01 | 66a | מאי תנא אמר שמואל | Jerusalem Talmud Shabbat 6:6 | JT 6:8:2 has Shmuel on the קב as a sandal ("יוצאין בו משום סנדל"), not "מאן תנא … רבי מאיר היא" (Bavli 66a:10); not clean enough. |
 | ye-sha-67b-yt-01 | 67b | אשתה ואותיר | Jerusalem Talmud Berakhot 6:8 | JT Berakhot 6 (curated, local) has no "אשתה ואותיר" passage; the Tosefta row is credited above. |
@@ -138,10 +138,14 @@ Chapter 7 of Parashat Zavim turned out to be on the niddah (Lev. 15:24). After t
 
 The held rows were searched by their wording in every local work, and the cited chapter was read segment by segment. One new parallel: 60a:1 → JT Shabbat 6:3:3 (the print gives the same chapter and halakhah under עירובין). Three corroborations: 55a:17 → Vayikra Rabbah 37:1 (printed פכ"ז), 55b:12 → JT Sotah 1:4:5 (printed פ"ה ה"ה) and 56a:3 → JT Sotah 1:4:5 (printed פ"ח ה"ה).
 
+## D-072 re-check
+
+The D-071 fetch settles the three queued rows. One corroboration: 56b:14 → JT Avodah Zarah 1:2:8 (printed פ"ה ה"ג). 56b "דר' נתן רמי" stays held. 64b:11 waits for a look at the print: JT Gittin 9:11:3 fits 64b:15, not the recorded dibbur.
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 39 = unreadable 6 + source/edition/chapter mismatch 30 + likely slip / re-check 3. Recorded only (non-error): 40.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 38 = unreadable 6 + source/edition/chapter mismatch 31 + likely slip / re-check 1. Recorded only (non-error): 40.
 
 - Unreadable / corrupted print (6): `ye-sha-55a-mid-09`, `ye-sha-55b-mid-05`, `ye-sha-62b-mid-04`, `ye-sha-63a-mid-01`, `ye-sha-64a-mid-03`, `ye-sha-68a-yt-03`
-- Source / edition / chapter mismatch (30): `ye-sha-55a-mid-01`, `ye-sha-55a-mid-05`, `ye-sha-55a-mid-06`, `ye-sha-55a-mid-07`, `ye-sha-55a-mid-08`, `ye-sha-55a-yt-01`, `ye-sha-55b-mid-01`, `ye-sha-55b-mid-02`, `ye-sha-55b-mid-03`, `ye-sha-55b-mid-04`, `ye-sha-56b-mid-02`, `ye-sha-56b-mid-03`, `ye-sha-58a-yt-02`, `ye-sha-58a-yt-03`, `ye-sha-60b-yt-01`, `ye-sha-60b-bv-01`, `ye-sha-60b-mid-01`, `ye-sha-62a-yt-01`, `ye-sha-62b-mid-01`, `ye-sha-62b-yt-01`, `ye-sha-62b-mid-03`, `ye-sha-62b-mid-05`, `ye-sha-63a-bv-01`, `ye-sha-63b-mid-01`, `ye-sha-64a-yt-01`, `ye-sha-64a-yt-02`, `ye-sha-65a-yt-04`, `ye-sha-66a-yt-01`, `ye-sha-67b-yt-01`, `ye-sha-67b-mid-01`
-- Likely slip / re-check (3): `ye-sha-56b-mid-01`, `ye-sha-56b-yt-01`, `ye-sha-64b-yt-01`
+- Source / edition / chapter mismatch (31): `ye-sha-55a-mid-01`, `ye-sha-55a-mid-05`, `ye-sha-55a-mid-06`, `ye-sha-55a-mid-07`, `ye-sha-55a-mid-08`, `ye-sha-55a-yt-01`, `ye-sha-55b-mid-01`, `ye-sha-55b-mid-02`, `ye-sha-55b-mid-03`, `ye-sha-55b-mid-04`, `ye-sha-56b-mid-01`, `ye-sha-56b-mid-02`, `ye-sha-56b-mid-03`, `ye-sha-58a-yt-02`, `ye-sha-58a-yt-03`, `ye-sha-60b-yt-01`, `ye-sha-60b-bv-01`, `ye-sha-60b-mid-01`, `ye-sha-62a-yt-01`, `ye-sha-62b-mid-01`, `ye-sha-62b-yt-01`, `ye-sha-62b-mid-03`, `ye-sha-62b-mid-05`, `ye-sha-63a-bv-01`, `ye-sha-63b-mid-01`, `ye-sha-64a-yt-01`, `ye-sha-64a-yt-02`, `ye-sha-65a-yt-04`, `ye-sha-66a-yt-01`, `ye-sha-67b-yt-01`, `ye-sha-67b-mid-01`
+- Likely slip / re-check (1): `ye-sha-64b-yt-01`

@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 11b–26a — review (Batch 2)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 157 seed rows = 37 approved + 46 behind the 39 corroborations + 38 still needing verification + 35 recorded only. Status: approved (`raw/shabbat-11b-26a.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 157 seed rows = 38 approved + 47 behind the 40 corroborations + 36 still needing verification + 35 recorded only. Status: approved (`raw/shabbat-11b-26a.approved.json`).
 
 Seed: 157 citation rows + 6 Tosafot anchors (`raw/shabbat-11b-26a.yefeh-einayim.json`).
 
-## Net-new parallels (37) — provenance `yefeh-einayim`
+## Net-new parallels (38) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -45,8 +45,9 @@ Seed: 157 citation rows + 6 Tosafot anchors (`raw/shabbat-11b-26a.yefeh-einayim.
 | Shabbat 22b:2 | Sifra, Emor, Section 13:9 | מחוץ לפרוכת | Sifra, Emor, Section 13:9: "וכי צריכים לנר? והלא כל ארבעים שנה שעשו ישראל במדבר לא צרכו לנר … עדות לכל באי העולם שהשכינה בישראל" = the baraita of Rav Sheshet at Bavli 22b:2. The printed פי"ג is פרשה י"ג; the earlier check had looked in Chapter (פרק) 13. |
 | Shabbat 23b:5 | Berakhot 8b:4 | ובלבד שלא יקדים | Berakhot 8b:4: "סבר לאקדומינהו, אמר ליה ההוא סבא, תנינא: ובלבד שלא יקדים ושלא יאחר" = Bavli 23b:5, the same reply to Rav Yosef's wife. Yefeh Einayim prints ברכות נ"ח:; 58b has no such line, and the wording is at 8b (ח:). |
 | Shabbat 24a:3 | Jerusalem Talmud Berakhot 7:4:3 | ערבית שחרית ומנחה | JT Berakhot 7:4:3: "כל יום שיש בו קרבן מוסף כגון ראש חדש וחולו של מועד צריך להזכיר מעין המאורע אם לא הזכיר מחזירין אותו. וכל שאין בו קרבן מוסף כגון חנוכה ופורים … אין מחזירין אותו" = R. Oshaya's baraita at Bavli 24a:3. Yefeh Einayim prints פ"ד ה"א; JT Berakhot 4 (complete locally) has only the count of prayers, and the baraita is 7:4:3 (פ"ז ה"ד). |
+| Shabbat 24b:6 | Jerusalem Talmud Pesachim 7:10:3 | אין מדליקין בשמן שרפה | JT Pesachim 7:10:3: "ולא תותירו ממנו עד בוקר והנותר ממנו עד בוקר באש תשרופו. אחר שני בקרים" = Chizkiah at Bavli 24b:6, "בא הכתוב ליתן לו בקר שני לשריפתו", from the same verse. Yefeh Einayim prints פסחים פ"ז ה"א; the derashah is Sefaria/Guggenheimer 7:10:3 (ה"י). |
 
-## Corroborations (39) — `alsoAttestedBy: yefeh-einayim` on both directions
+## Corroborations (40) — `alsoAttestedBy: yefeh-einayim` on both directions
 
 | Anchor line | Existing entry | Anchor | Evidence |
 |---|---|---|---|
@@ -89,8 +90,9 @@ Seed: 157 citation rows + 6 Tosafot anchors (`raw/shabbat-11b-26a.yefeh-einayim.
 | Shabbat 13a:4 | `p-shabbat-13a.4--jerusalem-talmud-terumot-1.5.4` | העוף עולה | JT Terumot 1:5:4: "העוף עולה על השולחן עם הגבינה ואינו נאכל כדברי בית שמאי ובית הלל אומרים לא עולה ולא נאכל" (Bavli 13a:4). The seed reads תרומות פ"ח ה"ה, but JT Terumot 8 (all of it local) has no such passage; the wording is at 1:5:4 (D-054). פ"ח may be פ"א in the print; not checked against the scan. |
 | Shabbat 12a:4 | `p-shabbat-12a.4--jerusalem-talmud-shabbat-6.2.11` | תנא דבי ר' ישמעאל | JT 6:2:11: "יוצאין בתפילין ערב שבת עם חשיכה" = the baraita of the school of R. Yishmael at Bavli 12a:4. Yefeh Einayim prints פ"א ה"ג; JT Shabbat 1 (complete locally) has no tefillin passage, and the baraita is 6:2:11 (D-068). |
 | Shabbat 18b:2 | `p-shabbat-18b.2--jerusalem-talmud-shabbat-3.1.12` | לא תמלא אשה | JT 3:1:12: "לא תמלא אשה קדירה עסיסיות ותורמוסין ותתנם לתוך התנור ערב שבת עם חשיכה. ואם נתנה מוצאי שבת אסורין בכדי שייעשו" = the baraita of Bavli 18b:2. Yefeh Einayim prints פ"א ה"ה; the baraita in JT Shabbat is 3:1:12 (D-068). |
+| Shabbat 16a:4 | `p-shabbat-16a.4--niddah-34a.10_11` | עבדי בהו רבנן היכרא | Niddah 34a:11: "עבוד ביה רבנן היכרא, כי היכי דלא לשרוף עליה תרומה וקדשים" = Bavli 16a:4, in the same words. Yefeh Einayim prints נדה ל"ה.; 35a has no such passage, and the words are on 34a (ל"ד.). |
 
-## Needs verification (38)
+## Needs verification (36)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -103,19 +105,18 @@ Seed: 157 citation rows + 6 Tosafot anchors (`raw/shabbat-11b-26a.yefeh-einayim.
 | ye-sha-13b-bv-01 | 13b | מפני מה מת | Chagigah 5a | Chagigah 5a (local since Batch 2b) has no "מפני מה מת" passage. |
 | ye-sha-15b-yt-02 | 15b | על ו' ספיקות | Jerusalem Talmud Nazir 9:2 | JT Nazir 9:2 (local since Batch 2b) discusses doubtful impurity, but not the six doubts of 15b; not clean enough. |
 | ye-sha-16a-bv-01 | 16a | עבדי בהו רבנן היכרא | Bekhorot 35a | Bekhorot 35a (local since Batch 2b) has no "היכרא" passage. |
-| ye-sha-16a-bv-02 | 16a | עבדי בהו רבנן היכרא | Niddah 35a | Niddah 35a (local) has no "היכרא" passage. A Mesoret HaShas link joins 16a:4 to Niddah 34a:10-11, one daf before the printed ל"ה.; Niddah 34a is not cached, added to the fetch (D-071). |
 | ye-sha-16a-bv-03 | 16a | עבדי בהו רבנן היכרא | Shabbat 49b | No "הכירא" on Shabbat 49b or 58b (local). |
 | ye-sha-16b-yt-01 | 16b | משום גדר מי חטאת | Jerusalem Talmud Terumot 8:5 | JT Terumot 8 (all of it local; Sefaria has 8:1-4) has no "גדר מי חטאת". The term is in JT Terumot 1:5:2 ("מפני גדר מי חטאת שלא יהו מי חטאת בטילין"), as the reason for another law, on separating terumah from unfinished produce; it is not the decree on metal vessels at 16b:3. |
 | ye-sha-19a-bv-01 | 19a | אין משלחין אגרת | Eruvin 43a | Eruvin 43a (local since Batch 2b) has no matching passage. |
 | ye-sha-19a-bv-02 | 19a | אין מפליגין בספינה | Eruvin 43a | Eruvin 43a (local since Batch 2b) has no matching passage. |
 | ye-sha-19a-bv-03 | 19a | ומצור לצידון | Eruvin 43a | Eruvin 43a (local since Batch 2b) has no matching passage. |
-| ye-sha-19a-yt-04 | 19a | ומצור לצידון | Jerusalem Talmud Pesachim 4:1 | JT Pesachim 4:1 (local) has no matching passage, and halakhot 4:2-3 and 4:5-6 are not cached; the whole chapter is added to the fetch (D-071). |
+| ye-sha-19a-yt-04 | 19a | ומצור לצידון | Jerusalem Talmud Pesachim 4:1 | JT Pesachim 4 (complete locally since D-071) is on work before Pesach, sales to gentiles and local custom; it has no "מצור לצידון" passage. The words are at JT Shabbat 1:8:5. |
 | ye-sha-19a-mid-08 | 19a | אפי' בשבת | Midrash Tanchuma, Nasso 28 | Midrash Tanchuma, Nasso 28 (local since Batch 2b) has no "רדתה" passage. |
 | ye-sha-19a-mid-09 | 19a | אפי' בשבת | Midrash Tanchuma, Masei 5 | Midrash Tanchuma, Masei 5 (local since Batch 2b) has no "רדתה" passage. |
 | ye-sha-19a-yt-09 | 19a | השום והבוסר | Jerusalem Talmud Terumot 8:2 | JT Terumot 8:2 (local since Batch 2b) has no "בוסר" passage. |
 | ye-sha-19a-yt-10 | 19a | השום והבוסר | Jerusalem Talmud Maasrot 3:1 | JT Ma'asrot 3:1 (local) has no השום והבוסר passage; 3:4 (local since Batch 2b) has none either. |
 | ye-sha-19a-yt-11 | 19a | השום והבוסר | Jerusalem Talmud Maasrot 3:4 | JT Ma'asrot 3:4 (local since Batch 2b) has no "בוסר" passage. |
-| ye-sha-19b-yt-02 | 19b | אין צולין | Jerusalem Talmud Maaser Sheni 5:3 | JT Ma'aser Sheni 5:3 (local) has no roasting passage, and halakhah 5:2 is not cached; the whole chapter is added to the fetch (D-071). |
+| ye-sha-19b-yt-02 | 19b | אין צולין | Jerusalem Talmud Maaser Sheni 5:3 | JT Ma'aser Sheni 5 (complete locally since D-071) has no roasting passage; the mishnah "אין צולין" stands at JT Shabbat 1:10-11. |
 | ye-sha-22b-mid-02 | 22b | מחוץ לפרוכת | Pesikta Rabbati 8 | Pesikta Rabbati 8:1 learns from the Temple menorah that one lamp is lit from another; that is credited on 22a:5. It has nothing on "וכי לאורה הוא צריך" (22b:2). |
 | ye-sha-23a-tos-01 | 23a | הדמאי מערבין בו | Tosefta Demai 4 | Tosefta Demai 4 (Lieberman, local) has no "מערבין"; the Zuckermandel edition was not cached under a separate title, and Tosefta targets cannot become new live entries anyway. |
 | ye-sha-23a-yt-04 | 23a | רבא אמר רוב ע"ה | Jerusalem Talmud Demai 4:4 | JT Demai 4:4 (local since Batch 2b) has no matching passage. |
@@ -128,7 +129,6 @@ Seed: 157 citation rows + 6 Tosafot anchors (`raw/shabbat-11b-26a.yefeh-einayim.
 | ye-sha-24b-yt-01 | 24b | שליח צבור היורד | Jerusalem Talmud Berakhot 4:3 | No matching שליח ציבור passage in JT Berakhot 4:3 (local). |
 | ye-sha-24b-yt-02 | 24b | אין מדליקין בשמן שרפה | Jerusalem Talmud Berakhot 2:3 | JT Berakhot 2:3 (local) has no נותר / burning passage. |
 | ye-sha-24b-bv-01 | 24b | אין מדליקין בשמן שרפה | Zevachim 57a | Zevachim 57a (local) has no match; the printed נ"ז: (57b, local since Batch 2b) has no נותר / burning passage either. |
-| ye-sha-24b-yt-03 | 24b | אין מדליקין בשמן שרפה | Jerusalem Talmud Pesachim 7:1 | JT Pesachim 7:1 (local) has no נותר / burning passage, and halakhot 7:3 and 7:10 are not cached; the whole chapter is added to the fetch (D-071). |
 | ye-sha-24b-bv-02 | 24b | אין מדליקין בשמן שרפה | Megillah 20b | Megillah 20b (local) has no match. |
 | ye-sha-25a-bv-02 | 25a | דאמר ר' אבהו | Kiddushin 56a | Kiddushin 56a (local since Batch 2b) has no matching passage. |
 | ye-sha-25a-bv-03 | 25a | דאמר ר' אבהו | Bekhorot 14a | Bekhorot 14a (local since Batch 2b) has no "דאמר ר' אבהו" passage. |
@@ -166,10 +166,13 @@ The two rows on "תרומות פ"ח ה"ה" were searched by wording in every loc
 
 The held rows were searched by their wording in every local work, and the cited chapter was read segment by segment. Six new parallels: 13b:7 → Tanchuma, Vayikra 8:1 (printed ויקהל); 14a:1 → JT Chagigah 3:2:7; 22a:5 → Pesikta Rabbati 8:1; 22b:2 → Sifra, Emor, Section 13:9 (פרשה, not פרק); 23b:5 → Berakhot 8b:4 (printed נ"ח:); 24a:3 → JT Berakhot 7:4:3 (printed פ"ד ה"א). Two corroborations: 12a:4 → JT Shabbat 6:2:11 and 18b:2 → JT Shabbat 3:1:12. 14a "הא שכיחא" and 17a "אקפח" are phrases and move to recorded only (D-049). Four rows wait for texts that are only partly cached. 13a and 16b are unchanged.
 
+## D-072 re-check
+
+The D-071 fetch settles the four queued rows. One new parallel: 24b:6 → JT Pesachim 7:10:3 (printed ה"א). One corroboration: 16a:4 → Niddah 34a:10-11 (printed ל"ה.), now verified on the text. 19a and 19b stay held: both chapters are complete and lack the passage.
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 38 = unreadable 3 + source/edition/chapter mismatch 31 + likely slip / re-check 4. Recorded only (non-error): 35.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 36 = unreadable 3 + source/edition/chapter mismatch 33 + likely slip / re-check 0. Recorded only (non-error): 35.
 
 - Unreadable / corrupted print (3): `ye-sha-23b-yt-02`, `ye-sha-23b-yt-03`, `ye-sha-24a-yt-03`
-- Source / edition / chapter mismatch (31): `ye-sha-12a-yt-02`, `ye-sha-12b-mid-01`, `ye-sha-12b-bv-01`, `ye-sha-12b-bv-06`, `ye-sha-12b-bv-07`, `ye-sha-13a-mid-02`, `ye-sha-13b-bv-01`, `ye-sha-15b-yt-02`, `ye-sha-16a-bv-01`, `ye-sha-16a-bv-03`, `ye-sha-16b-yt-01`, `ye-sha-19a-bv-01`, `ye-sha-19a-bv-02`, `ye-sha-19a-bv-03`, `ye-sha-19a-mid-08`, `ye-sha-19a-mid-09`, `ye-sha-19a-yt-09`, `ye-sha-19a-yt-10`, `ye-sha-19a-yt-11`, `ye-sha-22b-mid-02`, `ye-sha-23a-tos-01`, `ye-sha-23a-yt-04`, `ye-sha-23b-yt-05`, `ye-sha-24a-yt-02`, `ye-sha-24a-yt-05`, `ye-sha-24b-yt-01`, `ye-sha-24b-yt-02`, `ye-sha-24b-bv-01`, `ye-sha-24b-bv-02`, `ye-sha-25a-bv-02`, `ye-sha-25a-bv-03`
-- Likely slip / re-check (4): `ye-sha-16a-bv-02`, `ye-sha-19a-yt-04`, `ye-sha-19b-yt-02`, `ye-sha-24b-yt-03`
+- Source / edition / chapter mismatch (33): `ye-sha-12a-yt-02`, `ye-sha-12b-mid-01`, `ye-sha-12b-bv-01`, `ye-sha-12b-bv-06`, `ye-sha-12b-bv-07`, `ye-sha-13a-mid-02`, `ye-sha-13b-bv-01`, `ye-sha-15b-yt-02`, `ye-sha-16a-bv-01`, `ye-sha-16a-bv-03`, `ye-sha-16b-yt-01`, `ye-sha-19a-bv-01`, `ye-sha-19a-bv-02`, `ye-sha-19a-bv-03`, `ye-sha-19a-yt-04`, `ye-sha-19a-mid-08`, `ye-sha-19a-mid-09`, `ye-sha-19a-yt-09`, `ye-sha-19a-yt-10`, `ye-sha-19a-yt-11`, `ye-sha-19b-yt-02`, `ye-sha-22b-mid-02`, `ye-sha-23a-tos-01`, `ye-sha-23a-yt-04`, `ye-sha-23b-yt-05`, `ye-sha-24a-yt-02`, `ye-sha-24a-yt-05`, `ye-sha-24b-yt-01`, `ye-sha-24b-yt-02`, `ye-sha-24b-bv-01`, `ye-sha-24b-bv-02`, `ye-sha-25a-bv-02`, `ye-sha-25a-bv-03`

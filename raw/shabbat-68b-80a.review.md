@@ -1,6 +1,6 @@
 # Yefeh Einayim on Shabbat 68b–80a — review (Batch 7)
 
-Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 97 seed rows = 39 behind the 33 net-new parallels + 31 behind the 29 corroborations + 14 still needing verification + 13 recorded only. Status: approved (`raw/shabbat-68b-80a.approved.json`).
+Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 97 seed rows = 39 behind the 33 net-new parallels + 31 behind the 29 corroborations + 13 still needing verification + 14 recorded only. Status: approved (`raw/shabbat-68b-80a.approved.json`).
 
 Seed: 97 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
@@ -76,7 +76,7 @@ Seed: 97 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim
 | Shabbat 71b:2 | `p-shabbat-71b.1_7--jerusalem-talmud-horayot-3.2.5` | אכל שני זיתי חלב | JT Horayot 3:2:5 (Batch 7b fetch): "דרבי יוחנן אמר. נתכפר מקצת החט נתכפר כולו. רבי שמעון בן לקיש אמר. נתכפר מקצת החט לא נתכפר כולו" — the positions reversed against Bavli 71b:2, as Yefeh Einayim notes ("בירושלמי איתא איפכא לר' יוחנן"). Printed "בירושלמי" in a discussion that cites הוריות פ"ג ה"ב; the passage is JT Horayot 3:2:5. |
 | Shabbat 75a:3 | `p-shabbat-75a.3--sifrei-devarim-170.3` | לא תלמד | Sifrei Devarim 170:3 (Batch 7b fetch): "לא תלמד לעשות … לעשות אי אתה למד, אבל אתה למד להורות ולהבין" (Bavli 75a:3). Yefeh Einayim prints "ספרי שופטים" with no siman; Sefaria 170:3. |
 
-## Needs verification (14)
+## Needs verification (13)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -91,11 +91,10 @@ Seed: 97 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim
 | ye-sha-76b-yt-01 | 76b | מפני שנראים כזבובים | Jerusalem Talmud Shabbat 7 | The dibbur "מפני שנראים כזבובים" is not in the William Davidson text of 76b, and no "שחורות … פורשות" passage is in JT Shabbat (local). Spot-check the reading. |
 | ye-sha-77b-mid-03 | 77b | כל מה שברא הקב"ה | Kohelet Rabbah 5 | Kohelet Rabbah 5:8:2 ("ורבנן אמרי אפלו דברים שאת רואה בעולם מיתרין, כגון זבובים ופרעושים ויתושין") states the idea in other words; the quality audit flags it as low overlap with Bavli 77b:6, so it is held. The Bereshit Rabbah 10:7, Vayikra Rabbah 22:2 and Shemot Rabbah 10:1 versions pass. |
 | ye-sha-77b-mid-08 | 77b | כל מה שברא הקב"ה | Pirkei DeRabbi Eliezer 49 | Pirkei DeRabbi Eliezer 49:5 (local) tells of Titus and the gnat to show that the mighty have no strength, not that nothing was created in vain. |
-| ye-sha-79a-mid-01 | 79a | מצה וחיפה | Sifra, Shemini, Chapter 6 | Sifra, Shemini, Chapter 6 (local) has no "מצה / חיפה" passage; the printed פ"ו may be פרשה ו' (Section 6), which is not cached and is added to the fetch (D-071). |
 | ye-sha-79a-mid-02 | 79a | מצה וחיפה | Sifra, Tazria, Chapter 3 | Printed "ותזריע פ"ג": the Sifra node is unreadable for a fetch title (Tazria has several parashot). Spot-check. |
 | ye-sha-79b-mid-02 | 79b | תפילין שבלו | Tractate Soferim ? | Citation unreadable in the scan. |
 
-## Recorded, not ingested (13)
+## Recorded, not ingested (14)
 
 - Yalkut Shimoni (6): 68b ילקוט שלח תשמ"ט, 70a ילקוט תשא שצ"א, 75a ילקוט ישעי' קס"ט, 75a ילקוט ואתחנן תתכ"ד, 77b ילקוט בראשית כ"ה וריש חקת, 77b ילקוט עמוס תקמ"ד — recorded but not resolved, as for Berakhot.
 - Mishnah (0):  — no Mishnah-target category.
@@ -105,6 +104,7 @@ Seed: 97 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim
 - 78b "חד שיעורא הוא": a cross-Shas phrase or principle list (לעיל ע"ו פסחים נ"ג … סוטה ד' תענית י' חגיגה י"ב כתובות ס' ב"ב ק' נדה י"ד), not parallels (D-049).
 - 79b "הלכה למשה מסיני": a cross-Shas phrase or principle list (לעיל כ"ח לקמן ק"ח סוכה ד' … ירושלמי פאה פ"א ה"ב ידים פ"ג), not parallels (D-049).
 - 73a "אבות מלאכות" → Jerusalem Talmud Shekalim 5:1: JT Shekalim 5:1:4 has "אבות מלאכות ארבעים חסר אחת" only inside a list of counts from the Mishnah; a shared phrase, not a parallel (D-049).
+- 79a "מצה וחיפה" → Sifra, Shemini, Chapter 6: Marked "ע'" ("עת"כ"): Sifra, Shemini, Section 6:11 (local since D-071) says that unworked "עור המצה ועור האיפה" do not become impure; Bavli 79a gives the measure of each hide. The two share the names of the hides (D-055, D-072).
 - 79a "אמר אביי רבעא דרבעא" → Bava Metzia 105b: Bava Metzia 105b:9 (local since Batch 7b) shares only Abaye's measure "רבעא דרבעא דפומבדיתא", applied there to a cloth on the head; a shared phrase, not a parallel (D-049).
 - Tosafot anchors (5): תוס' ד"ה ליתני (בירושלמי) (68b); תוס' ד"ה חביתא (מחייב משום בונה) (74b); תוס' ד"ה הצד (בירושלמי) (75a); תוס' ד"ה השף (וכ"מ בירושלמי) (75b); תוס' ד"ה תפלין (במס' סופרים) (79b).
 
@@ -133,10 +133,13 @@ Two new parallels on 69a:2, "ששגג בקרבן": JT Bava Kamma 7:2:2 and 7:4:2
 
 The held rows were searched by their wording in every local work, and the cited chapter was read segment by segment. No row moves; 79a:8 "מצה וחיפה" waits for Sifra, Shemini, Section 6.
 
+## D-072 re-check
+
+The D-071 fetch settles the queued row: 79a "מצה וחיפה" moves to recorded only, a "ע'" pointer to related material.
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 14 = unreadable 2 + source/edition/chapter mismatch 11 + likely slip / re-check 1. Recorded only (non-error): 13.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 13 = unreadable 2 + source/edition/chapter mismatch 11 + likely slip / re-check 0. Recorded only (non-error): 14.
 
 - Unreadable / corrupted print (2): `ye-sha-79a-mid-02`, `ye-sha-79b-mid-02`
 - Source / edition / chapter mismatch (11): `ye-sha-68a-mid-02`, `ye-sha-69a-yt-02`, `ye-sha-70a-mid-01`, `ye-sha-70a-mid-02`, `ye-sha-70a-mid-03`, `ye-sha-70a-yt-01`, `ye-sha-70a-yt-04`, `ye-sha-75b-yt-01`, `ye-sha-76b-yt-01`, `ye-sha-77b-mid-03`, `ye-sha-77b-mid-08`
-- Likely slip / re-check (1): `ye-sha-79a-mid-01`

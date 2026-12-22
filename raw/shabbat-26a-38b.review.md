@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 26a–38b — review (Batch 3)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 177 seed rows = 62 behind the 58 net-new parallels + 40 behind the 36 corroborations + 34 still needing verification + 41 recorded only. Status: approved (`raw/shabbat-26a-38b.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 177 seed rows = 63 behind the 59 net-new parallels + 40 behind the 36 corroborations + 32 still needing verification + 42 recorded only. Status: approved (`raw/shabbat-26a-38b.approved.json`).
 
 Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.json`).
 
-## Net-new parallels (58) — provenance `yefeh-einayim`
+## Net-new parallels (59) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -66,6 +66,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 32b:7 | Avot DeRabbi Natan 38:1 | בעון חלה | Avot DeRabbi Natan 38:1: "רבי יאשיה אמר בעון חלה אין הברכה נכנס בפירות" = R. Elazar b. R. Yehudah at Bavli 32b:7, "בעון חלה אין ברכה במכונס". Yefeh Einayim prints פל"ו; chapter 36 has no such passage, and the wording opens chapter 38 (פל"ח). |
 | Shabbat 35a:3 | Bamidbar Rabbah 11:7 | מ' סאה בלח | Bamidbar Rabbah 11:7: "אלפים בת יכיל … בלח אלפים, שהם שלשת אלפים ביבש. מכאן אמרו שני כורים בלח שהם שלשת כורים ביבש" = the heaped third of Bavli 35a:3, "ארבעים סאה בלח שהן כוריים ביבש". |
 | Shabbat 35a:6 | Bamidbar Rabbah 19:26 | א"ר חייא הרוצה | Bamidbar Rabbah 19:26: "והעומד על פני הישימן רואה בתוך הים כמלוא תנור, והוא הבאר הנשקף על פני הישימן" = Bavli 35a:6, Miriam's well seen in the sea "כמין כברה". |
+| Shabbat 35a:3 | Sifra, Shemini, Section 6:5 | מ' סאה בלח | Sifra, Shemini, Section 6:5: "וכוורת קש וכוורת קנים ובור ספינה אלכסנדרית שיש להם שולים והם מחזיקים … בלח שהם כוריים ביבש" = the mishnah Abaye quotes at Bavli 35a:3. The printed פ"ו is פרשה ו'; the earlier check had looked in Chapter (פרק) 6. |
 
 ## Corroborations (36) — `alsoAttestedBy: yefeh-einayim` on both directions
 
@@ -108,7 +109,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 32b:6 | `p-shabbat-32b.6--pesikta-rabbati-36.1` | שני אלפים וח' מאות | Pesikta Rabbati 36:1: "וכל אחד ואחד מישראל לו שני אלפים ושמונה מאות עבדים שנאמר … אשר יחזיקו עשרה אנשים מכל הלשונות הגוים" (Bavli 32b:6). Yefeh Einayim prints פי"ו; chapter 16 has no such passage, and the wording is in chapter 36 (פל"ו). |
 | Shabbat 35a:6 | `p-shabbat-35a.6--jerusalem-talmud-kilayim-9.3.16` | א"ר חייא הרוצה | JT Kilayim 9:3:16: "אמר רבי חייה בריא כל מי שהוא עולה להר ישימון ומצא כמין כברה בים טיבריא זו היא בורה של מרים" = R. Chiya at Bavli 35a:6. Yefeh Einayim prints ה"ד; Sefaria/Guggenheimer numbering is 9:3:16. |
 
-## Needs verification (34)
+## Needs verification (32)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -135,7 +136,6 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | ye-sha-33b-mid-02 | 33b | תינוקות | Midrash Tanchuma, Vayigash 2 | Midrash Tanchuma, Vayigash 2 (local since Batch 3b) has no matching passage. |
 | ye-sha-33b-mid-07 | 33b | טשו במערתא | Midrash Tehillim 17 | Midrash Tehillim 17 (local) has no cave passage. |
 | ye-sha-34b-bv-01 | 34b | שפני מזרח מאדימין | Niddah 53a | Niddah 53a (now local) has no "מאדימין" passage. |
-| ye-sha-35a-mid-02 | 35a | מ' סאה בלח | Sifra, Shemini, Chapter 6 | Sifra, Shemini, Chapter 6 (local) has no "ארבעים סאה" passage; the printed פ"ו may be פרשה ו' (Section 6), which is not cached and is added to the fetch (D-071). |
 | ye-sha-35a-mid-07 | 35a | א"ר חייא הרוצה | Pirkei DeRabbi Eliezer 49 | Pirkei DeRabbi Eliezer 49 (local since Batch 3b) has no matching passage. |
 | ye-sha-35a-mid-08 | 35a | א"ר חייא הרוצה | Midrash Tanchuma, Chukat | Midrash Tanchuma, Chukat (local since Batch 3b) speaks of the well but not of the "כברה" sighting. |
 | ye-sha-35a-mid-09 | 35a | כמין כברה בים | Bereshit Rabbah 89 | Bereshit Rabbah 89 (local) has no "כברה" passage. |
@@ -145,9 +145,8 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | ye-sha-35b-yt-03 | 35b | מקום צנוע יש | Jerusalem Talmud Shabbat 17:? | Citation unreadable in the scan. |
 | ye-sha-35b-yt-04 | 35b | מקום צנוע יש | Jerusalem Talmud Shabbat 6:1 | Local JT Shabbat 6:1 has no "מקום צנוע" passage. |
 | ye-sha-35b-tos-02 | 35b | מקום צנוע יש | Tosefta Sukkah 4 | Tosefta Sukkah 4:7 (local since Batch 3b) does match "מקום צנוע", but Tosefta targets cannot become new live entries (only corroborations), and no existing link joins 35b:8 to it; recorded for a later pipeline change. |
-| ye-sha-38b-mid-01 | 38b | כופה | Sifra, Vayikra Dibbura DeNedavah, Chapter 10 | Sifra, Dibbura DeNedavah, Chapter 10 (local) has no כופח passage; the printed פרק י' may be פרשה י' (Section 10), which is not cached and is added to the fetch (D-071). |
 
-## Recorded, not ingested (41)
+## Recorded, not ingested (42)
 
 - Yalkut Shimoni (34): recorded but not resolved, as for Berakhot and Batch 1.
 - Mishnah (2): Kelim 28:8, Avot 5:8 — no Mishnah-target category (only Shared Mishnah between the Talmuds).
@@ -155,6 +154,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 - 37a ופליג עלי' בחדא (1 row): lexical list of "ופליג עליה בחדא" — לק' קכ"ו, סוכה ל"ג/נ"ד, יבמות קי"ג, כתובות ל"ו, גיטין ס"ז/פ"ו, נדרים ט"ו, נזיר ח', ב"מ ל"ח, ע"ז כ', ב"ב ס"ח, סנהדרין קי"ח, הוריות ט'/י"ב, זבחים ט"ו/ל"ט/ע"ד, מנחות ע"ב/פ"ו/ק"ב, כריתות ט"ז/ע"ז/ע"ח, נדה ע'.
 - 29b "הדר ביה רבי עקיבא" (Pesachim 36b:1 and 36b:6, another retraction; D-071) (1 row: Pesachim 36a): a stock phrase or formula shared across Shas, not a parallel of this sugya (D-049).
 - 32a "מגלגלין זכות על ידי זכאי" (2 rows: Bava Batra 119b, Sanhedrin 8a): a stock phrase or formula shared across Shas, not a parallel of this sugya (D-049).
+- 38b Sifra, Dibbura DeNedavah, Section 10:3 (local since D-071) asks whether a meal offering may be baked in a כופח; Bavli 38b defines the כופח for Shabbat. The two share the term only (D-049, D-072). (1 row: Sifra, Vayikra Dibbura DeNedavah, Chapter 10): a stock phrase or formula shared across Shas, not a parallel of this sugya (D-049).
 - Tosafot anchors (3): תוס' ד"ה ואפי' (ולית הלכתא) (35a); תוס' ד"ה וירד (ובירושלמי משמע) (35a); תוס' ד"ה הא ר' נחמי' (ונראה לר"ת) (36a).
 
 ## Anchor placements
@@ -173,10 +173,13 @@ Batch 3b checked the held rows against the texts the Batch 3 fetch cached in `ra
 
 The held rows were searched by their wording in every local work, and the cited chapter was read segment by segment. Nine new parallels: 30b:3 → JT Berakhot 2:8:8 (printed פ"ט ה"ה); 30b:10 → Sifra, Bechukotai, Chapter 1:4; 30b:11 → Midrash Tehillim 104:8 (printed קי"ד); 31b:3 → Shemot Rabbah 12:1 (printed פי"ג); 31b:9 → Kohelet Rabbah 3:2:2; 32b:2 → Vayikra Rabbah 37:1; 32b:7 → Avot DeRabbi Natan 38:1 (printed פל"ו); 35a:3 → Bamidbar Rabbah 11:7; 35a:6 → Bamidbar Rabbah 19:26. Three corroborations: 32b:2 → Bamidbar Rabbah 10:2, 32b:6 → Pesikta Rabbati 36:1 and 35a:6 → JT Kilayim 9:3:16. Four 30a rows point to stories already credited from other rows, and say so. 29b "הדר ביה" is a phrase and moves to recorded only (D-049).
 
+## D-072 re-check
+
+The D-071 fetch settles both queued rows. One new parallel: 35a:3 → Sifra, Shemini, Section 6:5. 38b "כופח" moves to recorded only: the Sifra passage is on the meal offering and shares the term only.
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 34 = unreadable 4 + source/edition/chapter mismatch 28 + likely slip / re-check 2. Recorded only (non-error): 41.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 32 = unreadable 4 + source/edition/chapter mismatch 28 + likely slip / re-check 0. Recorded only (non-error): 42.
 
 - Unreadable / corrupted print (4): `ye-sha-32a-mid-04`, `ye-sha-32b-mid-09`, `ye-sha-32b-mid-13`, `ye-sha-35b-yt-03`
 - Source / edition / chapter mismatch (28): `ye-sha-29b-yt-02`, `ye-sha-30a-mid-03`, `ye-sha-30a-mid-05`, `ye-sha-30a-mid-08`, `ye-sha-30a-mid-10`, `ye-sha-30a-mid-13`, `ye-sha-30a-yt-05`, `ye-sha-31a-mid-02`, `ye-sha-31a-mid-03`, `ye-sha-31b-mid-01`, `ye-sha-31b-mid-03`, `ye-sha-31b-mid-05`, `ye-sha-32a-mid-01`, `ye-sha-32a-yt-01`, `ye-sha-32a-mid-02`, `ye-sha-32b-mid-05`, `ye-sha-33b-mid-01`, `ye-sha-33b-mid-02`, `ye-sha-33b-mid-07`, `ye-sha-34b-bv-01`, `ye-sha-35a-mid-07`, `ye-sha-35a-mid-08`, `ye-sha-35a-mid-09`, `ye-sha-35b-bv-01`, `ye-sha-35b-bv-02`, `ye-sha-35b-tos-01`, `ye-sha-35b-yt-04`, `ye-sha-35b-tos-02`
-- Likely slip / re-check (2): `ye-sha-35a-mid-02`, `ye-sha-38b-mid-01`

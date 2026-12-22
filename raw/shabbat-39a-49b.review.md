@@ -72,7 +72,7 @@ Seed: 84 citation rows + 10 Tosafot anchors (`raw/shabbat-39a-49b.yefeh-einayim.
 | ye-sha-41b-bv-03 | 41b | והלא מצרף | Bekhorot 54a | Bekhorot 54a (local since Batch 4b) has no "מצרף" / "דבר שאין מתכוין" passage. |
 | ye-sha-42a-yt-01 | 42a | אפי' של עץ נמי | Jerusalem Talmud Yoma 3:5 | JT Yoma 3:5:4 (local since Batch 4b) has R. Yehudah's "אין תולדת האש כאש" on the heated iron bars (the Yoma 34b baraita), not Shmuel's ruling on extinguishing a coal; related, not a parallel of 42a:2. |
 | ye-sha-42a-bv-01 | 42a | אפי' של עץ נמי | Pesachim 75a | Pesachim 75a:11 (local) discusses whether a metal coal is "גחלת", not Shmuel's ruling on extinguishing it; related, not clean enough. |
-| ye-sha-43a-yt-01 | 43a | טבל מוכן | Jerusalem Talmud Eruvin 3:2 | JT Eruvin 3:2:3 (local) lets one move "טבל שיש עליו תניי"; related, but not the "טבל מוכן הוא אצל שבת" reasoning. Halakhah 3:6 is not cached; the whole chapter is added to the fetch (D-071). |
+| ye-sha-43a-yt-01 | 43a | טבל מוכן | Jerusalem Talmud Eruvin 3:2 | JT Eruvin 3 is complete locally since D-071. 3:2:3 lets one move "טבל שיש עליו תניי"; related, but not the "טבל מוכן הוא אצל שבת" reasoning. |
 | ye-sha-43a-yt-02 | 43a | טבל מוכן | Jerusalem Talmud Shabbat 18:1 | JT Shabbat 18:1:7 (local since Batch 4b) has "טבל שיש עליו תני מותר לטלטלו", like JT Eruvin 3:2:3: related, but not the "טבל מוכן הוא אצל שבת" reasoning; not clean enough. |
 | ye-sha-45a-bv-02 | 45a | ושוין בסוכת החג | Kiddushin 18b | Kiddushin 18b (local since Batch 4b) has only "ושוין שמוכרה …"; no sukkah or הוקצה passage. |
 | ye-sha-45a-mid-01 | 45a | ושוין בסוכת החג | Midrash Tanchuma, Nasso 29 | Midrash Tanchuma, Nasso 29:1 (local) is on leftover Chanukah oil ("כיון שהקצה למצוה, אסור להשתמש ממנו"): the same principle, not the sukkah passage; not clean enough. The scan cites it ("ועי' … לענין נ"ח") for the הוקצה למצוה analogy on Chanukah oil, not as a sukkah parallel (D-055). |
@@ -118,9 +118,13 @@ The 19-request fetch (JT Avodah Zarah 3, Yoma 3, Shabbat 18, Beitzah 5, Nedarim 
 
 The held rows were searched by their wording in every local work, and the cited chapter was read segment by segment. One new parallel: 46b:2 → JT Beitzah 3:4:1-2; the print gives "ה"ד" with no tractate, and the halakhah is on the mishnah the Bavli quotes, with the contradiction between R. Yehudah's rulings that Yefeh Einayim describes. 44a "לדברי המתיר אסור" is found at Eruvin 8b:17 and moves to recorded only, like its neighbour from Chullin 75a.
 
+## D-072 re-check
+
+JT Eruvin 3 is now complete; it has no "טבל מוכן" reasoning, so 43a:5 stays held.
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 13 = unreadable 0 + source/edition/chapter mismatch 11 + likely slip / re-check 2. Recorded only (non-error): 18.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 13 = unreadable 0 + source/edition/chapter mismatch 12 + likely slip / re-check 1. Recorded only (non-error): 18.
 
-- Source / edition / chapter mismatch (11): `ye-sha-39b-bv-01`, `ye-sha-41b-bv-02`, `ye-sha-41b-bv-03`, `ye-sha-42a-yt-01`, `ye-sha-42a-bv-01`, `ye-sha-43a-yt-02`, `ye-sha-45a-bv-02`, `ye-sha-45a-mid-01`, `ye-sha-45a-mid-02`, `ye-sha-45b-bv-02`, `ye-sha-49a-yt-02`
-- Likely slip / re-check (2): `ye-sha-43a-yt-01`, `ye-sha-45a-yt-04`
+- Source / edition / chapter mismatch (12): `ye-sha-39b-bv-01`, `ye-sha-41b-bv-02`, `ye-sha-41b-bv-03`, `ye-sha-42a-yt-01`, `ye-sha-42a-bv-01`, `ye-sha-43a-yt-01`, `ye-sha-43a-yt-02`, `ye-sha-45a-bv-02`, `ye-sha-45a-mid-01`, `ye-sha-45a-mid-02`, `ye-sha-45b-bv-02`, `ye-sha-49a-yt-02`
+- Likely slip / re-check (1): `ye-sha-45a-yt-04`

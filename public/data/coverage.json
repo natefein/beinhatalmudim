@@ -327,12 +327,12 @@
     {
       "id": "shabbat",
       "mode": "live",
-      "totalParallels": 4244,
+      "totalParallels": 4258,
       "categories": {
         "sharedMishnah": 363,
-        "directTalmud": 2358,
+        "directTalmud": 2363,
         "tosefta": 981,
-        "midrash": 542
+        "midrash": 551
       },
       "sources": {
         "baseline": {
@@ -349,7 +349,7 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 474,
+          "count": 488,
           "progress": {
             "status": "in-progress",
             "pages": "2a-129b"
@@ -360,10 +360,10 @@
     {
       "id": "eruvin",
       "mode": "live",
-      "totalParallels": 2125,
+      "totalParallels": 2126,
       "categories": {
         "sharedMishnah": 250,
-        "directTalmud": 1278,
+        "directTalmud": 1279,
         "tosefta": 496,
         "midrash": 101
       },
@@ -382,17 +382,17 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 5
+          "count": 6
         }
       }
     },
     {
       "id": "pesachim",
       "mode": "live",
-      "totalParallels": 2549,
+      "totalParallels": 2550,
       "categories": {
         "sharedMishnah": 201,
-        "directTalmud": 1458,
+        "directTalmud": 1459,
         "tosefta": 591,
         "midrash": 299
       },
@@ -411,7 +411,7 @@
         },
         "yefehEinayim": {
           "active": true,
-          "count": 2
+          "count": 3
         }
       }
     },
@@ -476,10 +476,10 @@
     {
       "id": "sukkah",
       "mode": "live",
-      "totalParallels": 1116,
+      "totalParallels": 1117,
       "categories": {
         "sharedMishnah": 138,
-        "directTalmud": 633,
+        "directTalmud": 634,
         "tosefta": 206,
         "midrash": 139
       },
@@ -497,8 +497,8 @@
           "count": 22
         },
         "yefehEinayim": {
-          "active": false,
-          "count": 0
+          "active": true,
+          "count": 1
         }
       }
     },
@@ -1404,12 +1404,12 @@
   ],
   "totals": {
     "tractatesLive": 48,
-    "totalParallels": 54200,
+    "totalParallels": 54217,
     "byCategory": {
       "sharedMishnah": 5011,
-      "directTalmud": 29350,
+      "directTalmud": 29358,
       "tosefta": 11764,
-      "midrash": 8075
+      "midrash": 8084
     },
     "bySource": {
       "baseline": {
@@ -1428,7 +1428,7 @@
       },
       "yefehEinayim": {
         "tractates": 1,
-        "entries": 724,
+        "entries": 741,
         "inProgress": 1
       }
     }

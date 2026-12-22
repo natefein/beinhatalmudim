@@ -7,9 +7,10 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "9 net-new parallels and 30 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
+    "9 net-new parallels and 31 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
     "Tosefta corroborations rest on verified local text (Lieberman); new Tosefta targets are recorded only (D-052).",
-    "D-071: one new parallel (60a) and three corroborations (55a, 55b, 56a) after the wording pass over the held rows."
+    "D-071: one new parallel (60a) and three corroborations (55a, 55b, 56a) after the wording pass over the held rows.",
+    "D-072: 56b:14 credited at JT Avodah Zarah 1:2:8, from the D-071 fetch."
   ],
   "entries": [
     {
@@ -574,6 +575,17 @@
       "rawCitation": "ירושלמי סוטה פ\"ח ה\"ה",
       "verification": "JT Sotah 1:4:5: \"ויטו אחרי הבצע. שהיו נוטלין מעשר ודנין … והיו מניחין צרכיהן שלישראל והיו הולכין ועוסקין בפרקמטיא\" = the tannaitic readings of \"ויטו אחרי הבצע\" at Bavli 56a:3.",
       "numberingNote": "Yefeh Einayim prints סוטה פ\"ח ה\"ה; JT Sotah 8 has no such passage, and the wording is 1:4:5 (פ\"א ה\"ד)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-56b-yt-01"
+      ],
+      "anchorLine": "Shabbat 56b:14",
+      "sourceAnchor": "ירד גבריאל",
+      "existingId": "p-shabbat-56b.14--jerusalem-talmud-avodah-zarah-1.2.8",
+      "rawCitation": "ירושלמי ע\"ז פ\"ה ה\"ג",
+      "verification": "JT Avodah Zarah 1:2:8: \"יום שנתחתן שלמה לפרעה נכה מלך מצרים ירד מיכאל ונעץ קנה בים והעלה שלעטוט … וזה הוא כרך גדול שברומי\" = Bavli 56b:14, where the angel is Gabriel.",
+      "numberingNote": "Yefeh Einayim prints ע\"ז פ\"ה ה\"ג; chapter 5 has no such passage, and the story is 1:2:8 (פ\"א)."
     }
   ],
   "deferred": []

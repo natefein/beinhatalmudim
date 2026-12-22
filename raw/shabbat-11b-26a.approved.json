@@ -7,11 +7,12 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "37 net-new parallels and 39 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
+    "38 net-new parallels and 40 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
     "Batch 2b (D-052): rows resolved against the texts of the Batch 2b fetch; Shabbat 24a (Hebrew + English) is in raw/mh-cache for the curated reverse of the 24a:5 <-> JT Berakhot 4:1:26 pair.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1).",
     "D-068: 13a:4 credited at JT Terumot 1:5:4 after a full-wording search.",
-    "D-071: six new parallels (13b, 14a, 22a, 22b, 23b, 24a) and two corroborations (12a, 18b) after the wording pass over the held rows; the English of Shabbat 23b is in raw/mh-cache for the curated reverse on Berakhot 8b."
+    "D-071: six new parallels (13b, 14a, 22a, 22b, 23b, 24a) and two corroborations (12a, 18b) after the wording pass over the held rows; the English of Shabbat 23b is in raw/mh-cache for the curated reverse on Berakhot 8b.",
+    "D-072: 24b:6 → JT Pesachim 7:10:3 and the 16a:4 credit on Niddah 34a, both from the D-071 fetch."
   ],
   "entries": [
     {
@@ -1004,6 +1005,33 @@
       "note": null,
       "verification": "JT Berakhot 7:4:3: \"כל יום שיש בו קרבן מוסף כגון ראש חדש וחולו של מועד צריך להזכיר מעין המאורע אם לא הזכיר מחזירין אותו. וכל שאין בו קרבן מוסף כגון חנוכה ופורים … אין מחזירין אותו\" = R. Oshaya's baraita at Bavli 24a:3.",
       "numberingNote": "Yefeh Einayim prints פ\"ד ה\"א; JT Berakhot 4 (complete locally) has only the count of prayers, and the baraita is 7:4:3 (פ\"ז ה\"ד)."
+    },
+    {
+      "id": "ye-sha-24b-yt-03",
+      "seedIds": [
+        "ye-sha-24b-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "24b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 24b:6"
+      },
+      "sourceAnchor": "אין מדליקין בשמן שרפה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Pesachim 7:10:3",
+        "work": "Jerusalem Talmud Pesachim",
+        "section": "7:10",
+        "startSegment": 3,
+        "endSegment": 3
+      },
+      "rawCitation": "פסחים פ\"ז ה\"א",
+      "note": null,
+      "verification": "JT Pesachim 7:10:3: \"ולא תותירו ממנו עד בוקר והנותר ממנו עד בוקר באש תשרופו. אחר שני בקרים\" = Chizkiah at Bavli 24b:6, \"בא הכתוב ליתן לו בקר שני לשריפתו\", from the same verse.",
+      "numberingNote": "Yefeh Einayim prints פסחים פ\"ז ה\"א; the derashah is Sefaria/Guggenheimer 7:10:3 (ה\"י)."
     }
   ],
   "corroborations": [
@@ -1414,6 +1442,17 @@
       "rawCitation": "פ\"א ה\"ה",
       "verification": "JT 3:1:12: \"לא תמלא אשה קדירה עסיסיות ותורמוסין ותתנם לתוך התנור ערב שבת עם חשיכה. ואם נתנה מוצאי שבת אסורין בכדי שייעשו\" = the baraita of Bavli 18b:2.",
       "numberingNote": "Yefeh Einayim prints פ\"א ה\"ה; the baraita in JT Shabbat is 3:1:12 (D-068)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-16a-bv-02"
+      ],
+      "anchorLine": "Shabbat 16a:4",
+      "sourceAnchor": "עבדי בהו רבנן היכרא",
+      "existingId": "p-shabbat-16a.4--niddah-34a.10_11",
+      "rawCitation": "נדה ל\"ה.",
+      "verification": "Niddah 34a:11: \"עבוד ביה רבנן היכרא, כי היכי דלא לשרוף עליה תרומה וקדשים\" = Bavli 16a:4, in the same words.",
+      "numberingNote": "Yefeh Einayim prints נדה ל\"ה.; 35a has no such passage, and the words are on 34a (ל\"ד.)."
     }
   ],
   "deferred": []

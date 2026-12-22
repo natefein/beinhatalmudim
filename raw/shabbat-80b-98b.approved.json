@@ -7,13 +7,14 @@
   "approvedDate": "2026-12-22",
   "status": "approved",
   "notes": [
-    "82 net-new parallels and 35 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-80b-98b.review.md.",
+    "87 net-new parallels and 35 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-80b-98b.review.md.",
     "One 80a row printed at the top of page טז continues the Batch 7 list.",
     "Tosefta corroborations rest on verified local text; new Tosefta targets are recorded only (D-052).",
     "Batch 8b (D-064): 16 new parallels and 5 corroborations resolved against the Batch 8 fetch; four D-050 credits confirmed against local text and the 88a:6 Pesikta Rabbati 21:1 credit withdrawn (D-062).",
     "D-065: the 87b \"ששי ששי בחדש\" row is placed on Bavli 87a:9 (Mekhilta, Bachodesh 3:7).",
     "Batch 8c (D-066): the three rows held for corrected fetch titles are resolved (Sifra, Metzora, Section 2:11; Midrash Tanchuma, Shmini 6:1; Tractate Derekh Eretz Rabbah 2:13).",
-    "D-071: 20 new parallels (81b, 88a ×10, 88b ×2, 89a ×2, 92a, 95a, 96b, 97a, 97b) after the wording pass over the held rows, the 88a:6 Pesikta Rabbati 21:1 corroboration restored, and 80a:7 credited at JT Shabbat 8:3:5."
+    "D-071: 20 new parallels (81b, 88a ×10, 88b ×2, 89a ×2, 92a, 95a, 96b, 97a, 97b) after the wording pass over the held rows, the 88a:6 Pesikta Rabbati 21:1 corroboration restored, and 80a:7 credited at JT Shabbat 8:3:5.",
+    "D-072: five new parallels (87a, 87b ×2, 88b, 97a) from the D-071 fetch."
   ],
   "entries": [
     {
@@ -2234,6 +2235,145 @@
       "rawCitation": "במד\"ר פי\"ח",
       "note": null,
       "verification": "Bamidbar Rabbah 18:21: \"אלה הדברים, אלה, שלשים ושש, דברים שתים, הדברים שלש, הרי ארבעים חסר אחת\" = Rabbi's count of the 39 labours at Bavli 97b:2."
+    },
+    {
+      "id": "ye-sha-87b-mid-01",
+      "seedIds": [
+        "ye-sha-87b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "87a",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Shabbat 87a:9"
+      },
+      "sourceAnchor": "ששי ששי בחדש",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Vayassa 2:4",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Vayassa",
+        "section": "2",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְוַיַּסַּע ב׳:ד׳"
+      },
+      "rawCitation": "מכילת' בשלח פ' ויסע פ\"א ושם מבואר דר\"ח סיון בא' בשבת היה",
+      "note": null,
+      "verification": "Mekhilta, Vayassa 2:4: \"ארע סיון להיות באחד בשבת … נמצאת אומר, בחדש השלישי, בששי בחדש, בששי בשבת\" = the baraita \"ששי בחודש, ששי בשבת\" at Bavli 87a:9; Yefeh Einayim notes that the first of Sivan is Sunday there.",
+      "numberingNote": "Yefeh Einayim prints ויסע פ\"א; the comment on Exodus 16:1 is Sefaria Tractate Vayassa 2."
+    },
+    {
+      "id": "ye-sha-87b-mid-04",
+      "seedIds": [
+        "ye-sha-87b-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "87b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 87b:3"
+      },
+      "sourceAnchor": "השלים ניסן",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Vayassa 2:4",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Vayassa",
+        "section": "2",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְוַיַּסַּע ב׳:ד׳"
+      },
+      "rawCitation": "מכילתא ויסע פ\"א (הגרל\"ב)",
+      "note": null,
+      "verification": "Mekhilta, Vayassa 2:4: \"ניסן שיצאו בו ישראל ממצרים, ארע להיות בחמשה בשבת. השלים ניסן, ארע איר להיות בשבת\" = the baraita at Bavli 87b:3.",
+      "numberingNote": "Yefeh Einayim prints ויסע פ\"א; the comment on Exodus 16:1 is Sefaria Tractate Vayassa 2."
+    },
+    {
+      "id": "ye-sha-87b-mid-05",
+      "seedIds": [
+        "ye-sha-87b-mid-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "87b",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 87b:5"
+      },
+      "sourceAnchor": "ואותו היום שבת היה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Vayassa 2:3",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Vayassa",
+        "section": "2",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְוַיַּסַּע ב׳:ג׳"
+      },
+      "rawCitation": "עי' מכילתא שם",
+      "note": null,
+      "verification": "Mekhilta, Vayassa 2:3, on the fifteenth of the second month: \"למה נאמר יום? מגיד שבאותו היום ארעה להיות שבת\" = Rav Pappa at Bavli 87b:5, \"ואותו היום שבת היה\". Marked \"עי'\", but the same teaching (D-055).",
+      "numberingNote": "Yefeh Einayim prints ויסע פ\"א; the comment on Exodus 16:1 is Sefaria Tractate Vayassa 2."
+    },
+    {
+      "id": "ye-sha-88b-mid-06",
+      "seedIds": [
+        "ye-sha-88b-mid-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "88b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 88b:6"
+      },
+      "sourceAnchor": "חזרו ישראל לאחוריהן",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Devarim 313:9",
+        "work": "Sifrei Devarim",
+        "section": "313",
+        "startSegment": 9,
+        "endSegment": 9,
+        "heRef": "ספרי דברים קקקי״ג:ט׳"
+      },
+      "rawCitation": "ספרי האזינו",
+      "note": null,
+      "verification": "Sifrei Devarim 313:9: \"הולכים שנים עשר מיל וחוזרים שנים עשר מיל על כל דבור ודבור\" = R. Yehoshua b. Levi at Bavli 88b:6.",
+      "numberingNote": "Yefeh Einayim prints ספרי האזינו with no siman; the wording fixes it at Sifrei Devarim 313:9 (D-070)."
+    },
+    {
+      "id": "ye-sha-97a-yt-01",
+      "seedIds": [
+        "ye-sha-97a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "97a",
+        "startSegment": 18,
+        "endSegment": 18,
+        "canonicalRef": "Shabbat 97a:18"
+      },
+      "sourceAnchor": "המשלשל דפנות",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sukkah 1:10:1-2",
+        "work": "Jerusalem Talmud Sukkah",
+        "section": "1:10",
+        "startSegment": 1,
+        "endSegment": 2
+      },
+      "rawCitation": "בירושלמי סוכה פ\"א ה\"א והי' איתא א\"ר יוחנן לא א\"ר יוסי אלא לענין סוכה אבל לענין שבת לא",
+      "note": null,
+      "verification": "JT Sukkah 1:10:1-2: the mishnah \"המשלשל דפנות מלמעלן למטן\" quoted at Bavli 97a:18, then \"אמר רבי יוחנן. לא אמר רבי יוסה אלא לעניין סוכה. אבל לעניין שבת אף רבי יוסי מודה\", the words Yefeh Einayim quotes.",
+      "numberingNote": "Yefeh Einayim prints סוכה פ\"א ה\"א; the passage is 1:10:1-2 (ה\"י)."
     }
   ],
   "corroborations": [

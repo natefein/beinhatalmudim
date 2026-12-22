@@ -1501,3 +1501,26 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/dataLayer.test.ts`: 8,449 files. `tests/ui.test.tsx`: 474 over 2a–129b.
   - **361/361** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It recovers citations that earlier passes held by mistake and leaves each remaining row with a reason that was checked against the text.
+
+#### D-072: Yefeh Einayim on Shabbat — wording pass over Batches 9–10 and the D-071 fetch
+
+- **Date:** 2026-12-22
+- **Extends:** D-048 – D-071.
+- **Decision:**
+  - **Scope.** The 18 held rows of Batches 9–10 were searched by wording in every local work and read beside the cited chapters (D-071). The D-071 fetch (13 texts) had landed, so the 16 queued rows were resolved in the same pass (D-065).
+  - **13 net-new** parallels.
+    - Batch 9: 100a:7 → JT Eruvin 10:6:6; 112a:8 → Vayikra Rabbah 15:4, Eikhah Rabbah 4:23 and JT Shabbat 16:1:4; 114a:9 → Bereshit Rabbah 100:2; 119a:2 → Bereshit Rabbah 11:2.
+    - Queued rows: 24b:6 → JT Pesachim 7:10:3; 35a:3 → Sifra, Shemini, Section 6:5; 87a:9 and 87b:3 → Mekhilta, Vayassa 2:4; 87b:5 → Mekhilta, Vayassa 2:3; 88b:6 → Sifrei Devarim 313:9; 97a:18 → JT Sukkah 1:10:1-2.
+  - **4 corroborations.** 16a:4 → Niddah 34a:10-11; 56b:14 → JT Avodah Zarah 1:2:8; 99b:7 → JT Eruvin 7:2:2; 121b:1 → JT Shabbat 16:8:3.
+  - **Kept by the product owner, each with a contrast note.** 112a:8 (three rows; this reverses the D-066 hold): the rule that reed counts as prepared is the same, but there it holds a sponge on a wound and here it mends a sandal strap. 100a:7: R. Meir's hollowed wall is applied to a slope in the Yerushalmi and to a hole in the Bavli. 119a:2: the Midrash finds the Sabbath's blessing in the special cloak; the Bavli has R. Chanina wrap himself to greet it.
+  - **Recorded only.** 38b "כופח" and 79a "מצה וחיפה" (the Sifra shares the terms only) and 113b "ובירושלמי" (part of an "עי'" note, D-055).
+  - **Still held.** 7b:9 cites the passage credited on 100a:7 and stays held for now. 64b "איידי דתנא זקנה" waits for a scan: JT Gittin 9:11:3 fits 64b:15, not the recorded dibbur. 13a, 16b, 116b:1 and 69a:2 are untouched. No row is waiting on a fetch.
+  - **Ledger (D-060).** 182 held = 22 unreadable + 156 mismatch + 4 re-check; 316 recorded only.
+- **Totals:**
+    - Shabbat Yefeh Einayim **488** over `2a–129b`.
+    - Yefeh Einayim **741**; **54,217** parallels; **8,449** data files.
+    - `/updates` shows Shabbat as "488 · in progress · 2a–129b" / "בתהליך · ב׳ ע״א–קכ״ט ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: new counts for Batches 2, 3, 6, 8 and 9; the Shabbat count adds 14. `tests/ui.test.tsx`: 488 over 2a–129b.
+  - **361/361** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It finishes the wording pass over every held Shabbat row and empties the fetch queue.
