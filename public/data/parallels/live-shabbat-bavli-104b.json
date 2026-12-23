@@ -125,13 +125,7 @@
     "sefariaUrl": "https://www.sefaria.org/Gittin.19a.4-7",
     "reverseId": "p-gittin-19a.4_7--shabbat-104b.1_4",
     "snippetId": null,
-    "provenance": "mesorat-hashas",
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "וכתב ע\"ג כתב"
-      }
-    ]
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-shabbat-104b.1_11--jerusalem-talmud-shabbat-12.4.2",
@@ -225,6 +219,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.57",
     "reverseId": "p-jerusalem-talmud-shabbat-7.2.57--shabbat-104b.1_11",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-104b.2--gittin-19a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "104b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 104b:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "19a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Gittin 19a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "וכתב ע\"ג כתב",
+    "sefariaUrl": "https://www.sefaria.org/Gittin.19a.8",
+    "reverseId": "p-gittin-19a.8--shabbat-104b.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-104b.2--jerusalem-talmud-gittin-2.3.2",

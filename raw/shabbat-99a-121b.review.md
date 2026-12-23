@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 99a–121b — review (Batch 9 + 9b + 9c + 9d)
 
-Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 265 seed rows = 122 behind the 113 net-new parallels + 70 behind the 65 corroborations + 8 still needing verification + 65 recorded only. Status: approved (`raw/shabbat-99a-121b.approved.json`).
+Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 265 seed rows = 123 behind the 114 net-new parallels + 69 behind the 64 corroborations + 8 still needing verification + 65 recorded only. Status: approved (`raw/shabbat-99a-121b.approved.json`).
 
 Seed: 265 citation rows (`raw/shabbat-99a-121b.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (113) — provenance `yefeh-einayim`
+## Net-new parallels (114) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Seed: 265 citation rows (`raw/shabbat-99a-121b.yefeh-einayim.json`). Pure Rishon
 | Shabbat 100b:2 | Jerusalem Talmud Shabbat 11:4:2 | הזורק בים | JT 11:4:2: "לא סוף דבר ארבע אמות בים. אלא אפילו זרק בכל הים פטור. שכל הים נקרא כרמלית" = the mishnah at Bavli 100b:2 ("הזורק בים ארבע אמות — פטור"). |
 | Shabbat 100b:9 | Eruvin 87b:17 | עושה מקום ארבע | Bavli Eruvin 87b:17: "חנניא בן עקביא אומר: גזוזטרא שיש בה ארבע על ארבע אמות חוקק בה ארבעה על ארבעה, וממלא" = "עושה מקום ארבעה וממלא" at Bavli 100b:9, as Yefeh Einayim notes ("והוא כמנוי' בן עקבי' בערובין דפ"ז:"). |
 | Shabbat 101a:1 | Jerusalem Talmud Shabbat 11:5:4 | מתוכה לים נמי | JT 11:5:4: "רבי יהודה אומר. אם היתה עמוקה … מטלטלין מתוכה לים … ולמה מתוכה לים מותר. מפני סכנה" = R. Yehuda at Bavli 101a:1. |
-| Shabbat 102a:11 | Jerusalem Talmud Bava Kamma 3:4:5 | יש אוכל אכילה א' | JT Bava Kamma 3:4:5: "הא אוכל אכילה אחת וחייב עליה ארבע חטאות ואשם אחד" = Bavli 102a:11. |
+| Shabbat 102a:11 | Jerusalem Talmud Bava Kamma 3:4:5 | יש אוכל אכילה א' | JT Bava Kamma 3:4:5: "יש אוכל אכילה אחת וחייב עליה ארבע חטאות ואשם אחד" = Bavli 102a:11. |
 | Shabbat 103b:3-4 | Sifra, Vayikra Dibbura DeChovah, Chapter 1:6 | יכול עד שיכתוב | Sifra, Vayikra Dibbura DeChovah, Chapter 1:6: "ר' שמעון אומר ועשה אחת – יכול עד שיכתב את כל השם … ר' יוסי אומר: ועשה אחת ועשה הנה" = Bavli 103b:3-4. Yefeh Einayim prints ת"כ דבורא דחובה פ"א; Sefaria Chapter 1:6. |
 | Shabbat 103b:7 | Jerusalem Talmud Pesachim 6:1:12 | הקודח כ"ש | JT Pesachim 6:1:12: "הגורר הקודח הקוצץ כל שהוא בשבת חייב. רבי שמעון בן אלעזר אומר … הקודח עד שיקדח כל צורכו" = the baraita at Bavli 103b:7. |
 | Shabbat 104a:3 | Jerusalem Talmud Megillah 1:9:4 | מ"ם וסמ"ך שבלוחות | JT Megillah 1:9:4: "רבי לוי. מאן דאמר. בדעץ ניתנה התורה. עי״ן מעשה ניסים. מאן דאמר. אשורי ניתנה התורה. סמ״ך מעשה ניסים" = Bavli 104a:3 ("מ״ם וסמ״ך שבלוחות בנס היו עומדין"); marked "עי'" but the same teaching (D-055). |
@@ -21,6 +21,7 @@ Seed: 265 citation rows (`raw/shabbat-99a-121b.yefeh-einayim.json`). Pure Rishon
 | Shabbat 104b:1 | Midrash Tanchuma, Ki Tisa 33:1 | הכותב שתי אותיות | Midrash Tanchuma, Ki Tisa 33:1: "הכותב שתי אותיות בהעלם אחד בשבת … חיב, שהוא רושם" = the mishnah at Bavli 104b:1. |
 | Shabbat 104b:2 | Jerusalem Talmud Shabbat 12:4:4 | וכתב ע"ג כתב | JT 12:4:4: "רבי יוחנן ורבי שמעון בן לקיש תרוויהון אמרין. והוא שכתב דיו על גבי דיו וסיקרא על גבי סיקרא. אבל אם כתב דיו על גבי סיקרא … חייב" = "וכתב על גבי כתב" in the mishnah at Bavli 104b:2. |
 | Shabbat 104b:2 | Jerusalem Talmud Gittin 2:3:2 | וכתב ע"ג כתב | JT Gittin 2:3:2: "תמן תנינן. כתב על גבי כתב פטור. רבי יוחנן ורבי שמעון בן לקיש … והוא שכתב דיו על גבי דיו" = Bavli 104b:2. |
+| Shabbat 104b:2 | Gittin 19a:8 | וכתב ע"ג כתב | Gittin 19a:8: "המעביר דיו על גבי סיקרא, בשבת; רבי יוחנן וריש לקיש דאמרי תרוייהו – חייב שתים: אחת משום כותב, ואחת משום מוחק. דיו על גבי דיו, סיקרא על גבי סיקרא – פטור" = the rule "וכתב על גבי כתב" in the mishnah at Bavli 104b:2. Contrast: sikra over ink is disputed here ("אמרי לה: חייב, ואמרי לה: פטור") and liable in the Yerushalmi (12:4:4), the difference Yefeh Einayim notes. |
 | Shabbat 105a:2 | Bereshit Rabbah 46:7 | מנין ללשון נוטריקון | Bereshit Rabbah 46:7: "רבי אבא ורבי ברכיה ורבי שמואל בר אמי … מנין נוטריקון מן התורה, שנאמר והיית לאב המון גוים" = Bavli 105a:2. |
 | Shabbat 105a:3 | Pesikta Rabbati 21:1 | אנא נפשי | Pesikta Rabbati 21:1: "אנכי … רבי יוחנן אמר אנא נפשי כתבית יהבית" = Bavli 105a:3. |
 | Shabbat 105a:4 | Midrash Tehillim 3:3 | רב אחא בר יעקב אמר והוא | Midrash Tehillim 3:3: "והוא קללני קללה נמרצת" read as נוטריקון (נואף, מואבי, רוצח, צורר, תועבה) = Rav Acha b. Yaakov at Bavli 105a:4. |
@@ -56,7 +57,7 @@ Seed: 265 citation rows (`raw/shabbat-99a-121b.yefeh-einayim.json`). Pure Rishon
 | Shabbat 114b:2 | Jerusalem Talmud Pesachim 1:5:4 | שלש להבטיל | JT Pesachim 1:5:4: "והא תנינן. שלש להבטיל את העם מן המלאכה. ושלש להבדיל בין קודש לחול" = Bavli 114b:2. |
 | Shabbat 115a:3 | Midrash Tanchuma, Yitro 16:1 | כל כתבי | Midrash Tanchuma, Yitro 16:1: "כל כתבי הקדש מצילין אותן מפני הדלקה בשבת, בין שקורין בהן בין שאין קורין בהן" = the mishnah at Bavli 115a:3. Yefeh Einayim prints תנחומא יתרו with no siman; Sefaria Yitro 16:1. |
 | Shabbat 116a:3 | Jerusalem Talmud Taanit 4:5:8 | שסרו מאחרי ה' | JT Taanit 4:5:8: "ויסעו מהר יי דרך שלשת ימים. רבי זכריה חתניה דרבי לוי. לאילין טלייא דמיתפניי מן סיפרא" = "שסרו מאחרי ה'" at Bavli 116a:3. |
-| Shabbat 116a:9 | Jerusalem Talmud Sotah 1:4:3 | ק"ו ומה לעשות | JT Sotah 1:4:3: R. Meir and the woman, with "שמי שנכתב בקדושה ימחה על המים" to make peace between husband and wife = the premise of R. Ishmael's קל וחומר at Bavli 116a:9 (Yefeh Einayim: there R. Meir applies it to his own honor). |
+| Shabbat 116a:9 | Jerusalem Talmud Sotah 1:4:3 | ק"ו ומה לעשות | JT Sotah 1:4:3: R. Meir and the woman, with "שם הקודש שנכתב בקדושה אמר הכתוב שיימחה על המים" to make peace between husband and wife = the premise of R. Ishmael's קל וחומר at Bavli 116a:9 (Yefeh Einayim: there R. Meir applies it to his own honor). |
 | Shabbat 116b:5 | Vayikra Rabbah 15:4 | אע"פ שאמרו | Vayikra Rabbah 15:4: "ואין קורין בכתבי הקדש אלא מן המנחה ולמעלה, אבל שונין בהן ודורשין בהן, אם צריך לדבר לבדק, נוטל ובודק" = Bavli 116b:5. |
 | Shabbat 116b:6 | Jerusalem Talmud Chagigah 2:1:10 | מצילין תיק הספר | JT Chagigah 2:1:10: "ולא כן תנינן. מצילין תיק הספר עם הספר, תיק תפילין עם התפילין" = the mishnah at Bavli 116b:6. |
 | Shabbat 118b:4 | Shemot Rabbah 25:12 | אלמלי משמרין ישראל | Shemot Rabbah 25:12: "אמר רבי לוי, אם משמרים ישראל את השבת כראוי אפלו יום אחד בן דוד בא" = Bavli 118b:4. |
@@ -122,7 +123,7 @@ Seed: 265 citation rows (`raw/shabbat-99a-121b.yefeh-einayim.json`). Pure Rishon
 | Shabbat 114a:9 | Bereshit Rabbah 100:2 | והאמר להו ר' ינאי | Bereshit Rabbah 100:2: "רבי יוחנן מפקד ואמר, לא תלבישוני לא חיורין ולא אוכמין … אם מתבעית עם צדיקיא לא ידעין בי רשיעיא" = Bavli 114a:9, where the instruction is R. Yannai's. |
 | Shabbat 119a:2 | Bereshit Rabbah 11:2 | מיעטף וקאי אפני' | Bereshit Rabbah 11:2, near the start of the chapter as Yefeh Einayim prints: "וברכו בעטיפה. רב הונא אמר צריך להחליף" = R. Chanina at Bavli 119a:2, "מיעטף וקאי". Contrast: the Midrash finds the Sabbath's blessing in the special cloak; the Bavli tells of the sage who wraps himself to greet it. |
 
-## Corroborations (65) — `alsoAttestedBy: yefeh-einayim` on both directions
+## Corroborations (64) — `alsoAttestedBy: yefeh-einayim` on both directions
 
 | Anchor line | Existing entry | Anchor | Evidence |
 |---|---|---|---|
@@ -139,7 +140,6 @@ Seed: 265 citation rows (`raw/shabbat-99a-121b.yefeh-einayim.json`). Pure Rishon
 | Shabbat 103a:6 | `p-shabbat-103a.1_13--jerusalem-talmud-beitzah-1.3.2` | אם ליפות את הקרקע | JT Beitzah 1:3:2: "קצר לייפות את הקרקע מהו שיהא חייב משם קוצר ומשם שהוא מייפה את הקרקע" (Bavli 103a:6). |
 | Shabbat 103b:4 | `p-shabbat-103b.4--jerusalem-talmud-shabbat-7.1.4` | ר' יוסי אומר | JT 7:1:4: "ועשה אחת. ועשה הנה … ועשה אחת. לחייב על כל אחת ואחת. הנה. לחייב על כולהן אחת" (Bavli 103b:4). |
 | Shabbat 104a:2 | `p-shabbat-104a.1_13--jerusalem-talmud-megillah-1.5.3` | שאין הנביא רשאי לחדש | JT Megillah 1:5:3: "אלה המצות … אין נביא אחר עתיד לחדש לכם דבר מעתה" (Bavli 104a:2). Yefeh Einayim prints מגילה פ"א ה"ט; the passage is Sefaria 1:5:3 (D-054). |
-| Shabbat 104b:2 | `p-shabbat-104b.1_4--gittin-19a.4_7` | וכתב ע"ג כתב | Bavli Gittin 19a:4-7, "כתב על גבי כתב", which Yefeh Einayim contrasts with the Yerushalmi (Bavli 104b:2). |
 | Shabbat 105a:9 | `p-shabbat-105a.9--jerusalem-talmud-shabbat-13.1.1` | ר' אליעזר אומר האורג שלשה | JT 13:1:1, the mishnah: "רבי אליעזר אומר האורג שלשה חוטין בתחילה ואחד על האריג חייב" (Bavli 105a:9). |
 | Shabbat 105a:12 | `p-shabbat-105a.1_15--jerusalem-talmud-shabbat-13.1.3` | האורג ב' חוטין על הגס | JT 13:1:3: "האורג שני חוטין על גבי הגב על גבי אימרא אפילו כל שהוא חייב" (Bavli 105a:12; Yefeh Einayim notes "אפילו כל שהוא"). |
 | Shabbat 106a:2 | `p-shabbat-106a.1_7--jerusalem-talmud-shabbat-2.5.5` | וכל המקלקלין פטורין | JT 2:5:5: "כל המקלקלין פטורין חוץ מן המבעיר ומן העושה חבורה" = the baraita at Bavli 106a:2, which Yefeh Einayim cites on the 105b mishnah. |

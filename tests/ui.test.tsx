@@ -346,12 +346,12 @@ describe('UpdatesPage at /updates (D-033)', () => {
     await waitFor(() => expect(loader).toHaveBeenCalledWith('coverage.json'));
     expect(loader.mock.calls.map((c) => c[0])).toEqual(['coverage.json']);
 
-    // Stat strip (D-045): 48 / 48 Shas, total parallels, TK 33 / 33, YE 1 / 48
+    // Stat strip (D-045): 48 / 48 Shas, total parallels, TK 33 / 33, YE 2 / 48
     const main = screen.getByRole('main');
     await waitFor(() => expect(main.textContent).toContain('33 / 33'));
     expect(main.textContent).toContain('48 / 48');
     expect(main.textContent).toContain('Shas complete');
-    expect(main.textContent).toContain('1 / 48');
+    expect(main.textContent).toContain('2 / 48');
 
     // What's live: 4 categories + 3 classical indices
     const liveSec = screen.getByRole('region', { name: 'What’s live' });
@@ -360,12 +360,12 @@ describe('UpdatesPage at /updates (D-033)', () => {
     }
     expect(liveSec.textContent).toContain('37 / 37');
     expect(liveSec.textContent).toContain('33 / 33');
-    expect(liveSec.textContent).toContain('1 / 48');
+    expect(liveSec.textContent).toContain('2 / 48');
 
     // Coming next: exactly three roadmap bullets, no search, no completed checkboxes
     const nextSec = screen.getByRole('region', { name: 'Coming next' });
     expect(within(nextSec).getAllByRole('listitem')).toHaveLength(3);
-    expect(nextSec.textContent).toContain('Expanding Yefeh Einayim beyond Berakhot (1/48 → full Shas)');
+    expect(nextSec.textContent).toContain('Expanding Yefeh Einayim beyond Berakhot and Shabbat (2/48 → full Shas)');
     expect(nextSec.textContent).toContain('Deeper Midrash Halakhah and Aggadah parallel mining');
     expect(nextSec.textContent).toContain('Masoret HaTosefta, Mareh HaPanim, Gilyon HaShas');
     expect(main.textContent).not.toContain('search');
@@ -454,7 +454,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(main.textContent).toContain('מסורת הש״ס');
     expect(main.textContent).toContain('הש״ס הושלם');
     expect(main.textContent).toContain('בקרוב');
-    expect(main.textContent).toContain('הרחבת יפה עיניים מעבר למסכת ברכות');
+    expect(main.textContent).toContain('הרחבת יפה עיניים מעבר למסכתות ברכות ושבת');
     expect(main.textContent).toContain('כיסוי לפי סדר');
     expect(main.textContent).toContain('סדר זרעים');
     expect(main.textContent).toContain('11 / 11');
@@ -2679,7 +2679,7 @@ describe('Whole-section parallels in the margin rail, and a source on every para
   });
 });
 
-// ---------------------------------------------------------------- D-048 – D-076: Yefeh Einayim on Shabbat (2a–157b) in the reader and on /updates
+// ---------------------------------------------------------------- D-048 – D-077: Yefeh Einayim on Shabbat (2a–157b) in the reader and on /updates
 describe('Yefeh Einayim on Shabbat (D-048)', () => {
   const header = () => document.querySelector<HTMLElement>('[data-companion-header]');
   const renderShabbat = (url: string) => {
@@ -2752,16 +2752,17 @@ describe('Yefeh Einayim on Shabbat (D-048)', () => {
     expect(multiHe.querySelector('[data-provenance="yefeh-einayim"]')!.textContent).toBe('יפה עיניים');
   });
 
-  it('keeps 1/48 complete on /updates and marks Shabbat in progress in the Seder Moed table', async () => {
+  it('shows 2/48 complete on /updates, with no in-progress note on Shabbat in the Seder Moed table (D-077)', async () => {
     renderAt('/updates');
     const main = screen.getByRole('main');
-    await waitFor(() => expect(main.textContent).toContain('1 / 48'));
+    await waitFor(() => expect(main.textContent).toContain('2 / 48'));
     const cov = within(screen.getByRole('region', { name: 'Coverage by Seder' }));
     fireEvent.click(cov.getByRole('button', { name: /Seder Moed/ }));
     const row = cov.getByRole('link', { name: /Shabbat/ }).closest('tr')!;
     const yeCell = row.querySelectorAll('td')[4]!;
-    expect(yeCell.textContent).toMatch(/^612in progress · 2a–157b$/);
-    // Berakhot is complete: no in-progress note
+    expect(yeCell.textContent).toBe('639');
+    // Berakhot and Shabbat are complete: no in-progress note
+    expect(yeCell.querySelector('[data-ye-progress]')).toBeNull();
     fireEvent.click(cov.getByRole('button', { name: /Seder Zeraim/ }));
     expect(cov.getByRole('link', { name: /Berakhot/ }).closest('tr')!.querySelector('[data-ye-progress]')).toBeNull();
     cleanup();
@@ -2769,10 +2770,9 @@ describe('Yefeh Einayim on Shabbat (D-048)', () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
     renderAt('/updates');
     const mainHe = screen.getByRole('main');
-    await waitFor(() => expect(mainHe.textContent).toContain('1 / 48'));
+    await waitFor(() => expect(mainHe.textContent).toContain('2 / 48'));
     fireEvent.click(screen.getByRole('button', { name: /סדר מועד/ }));
-    const prog = mainHe.querySelector('[data-ye-progress]')!;
-    expect(prog.textContent).toBe('בתהליך · ב׳ ע״א–קנ״ז ע״ב');
+    expect(mainHe.querySelector('[data-ye-progress]')).toBeNull();
     expect(mainHe.textContent).not.toMatch(/[A-Za-z]/);
   });
 });

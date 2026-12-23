@@ -219,12 +219,7 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.104b.1-4",
     "reverseId": "p-shabbat-104b.1_4--gittin-19a.4_7",
     "snippetId": null,
-    "provenance": "mesorat-hashas",
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim"
-      }
-    ]
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-gittin-19a.5--tosefta-gittin-2.6",
@@ -289,5 +284,35 @@
     "reverseId": "p-megillah-18b.18--gittin-19a.6",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-gittin-19a.8--shabbat-104b.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "19a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Gittin 19a:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "104b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 104b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.104b.2",
+    "reverseId": "p-shabbat-104b.2--gittin-19a.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   }
 ]

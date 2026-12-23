@@ -276,7 +276,7 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
     // Lieberman boundary preserved: post-Lieberman Nezikin, Kodashim & Niddah stay outside TK scope (D-042, D-043)
     expect(fromRepo!.totals.bySource.toseftaKifshutah.tractates).toBe(33);
     expect(fromRepo!.totals.bySource.toseftaKifshutah.applicable).toBe(33);
-    expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(1);
+    expect(fromRepo!.totals.bySource.yefehEinayim.tractates).toBe(2);
     expect(fromRepo!.totals.bySource.yefehEinayim.entries).toBeGreaterThan(100);
   });
 });

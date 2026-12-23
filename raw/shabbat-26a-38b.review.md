@@ -72,7 +72,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 
 | Anchor line | Existing entry | Anchor | Evidence |
 |---|---|---|---|
-| Shabbat 27b:2 | `p-shabbat-27b.2--bamidbar-rabbah-17.5` | וראיתם אותו | Sefaria links 27b:2 → Bamidbar Rabbah 17:5; Yefeh Einayim cites Bamidbar Rabbah 17 (no local text). |
+| Shabbat 27b:2 | `p-shabbat-27b.2--bamidbar-rabbah-17.5` | וראיתם אותו | Bamidbar Rabbah 17:5: "וראיתם אתו, פרט לכסות לילה, או אינו אלא פרט לסומא" (Bavli 27b:2). Here the blind man is included from "למען תזכרו"; in the Bavli, from "אשר תכסה בה". Credited through the existing link (D-050); confirmed against the local text in D-077 (D-062). |
 | Shabbat 28b:6 | `p-shabbat-28b.6--bamidbar-rabbah-6.3` | ארשב"ל | Bamidbar Rabbah 6:3: "אמר רבי שמעון בן לקיש אומר היה רבי מאיר תחש שהיה בימי משה בריה בפני עצמה היתה … וקרן אחת היתה לה במצחה" (Bavli 28b:6). Credited through the existing link (D-050); confirmed against the local text in D-075 (D-062). |
 | Shabbat 28b:7 | `p-shabbat-28b.7--jerusalem-talmud-shabbat-2.3.3` | מקרן כתיב | JT 2:3:3 (now local): R. Shimon ben Lakish in the name of R. Meir on the תחש, its single horn, and "מקרין … מקרן" (Bavli 28b:6-7). |
 | Shabbat 26a:9 | `p-shabbat-26a.9--jerusalem-talmud-shabbat-2.3.2` | רשב"א אומר כל היוצא | JT Shabbat 2:3:2 (now local): "רבי שמעון בן אלעזר אומר. כל היוצא מן העץ אין בו משום שלש על שלש … עשו אותו כעבים הרכים" (Bavli 26a:9; Yefeh Einayim quotes "עשו אותם כעצים"). Yefeh Einayim prints פ"ב ה"ב; Sefaria/Guggenheimer numbering is 2:3:2. |
@@ -100,8 +100,8 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 38a:1 | `p-shabbat-38a.1_10--jerusalem-talmud-terumot-2.1.19` | בשוגג יאכל | JT Terumot 2:1:19: "המעשר והמבשל בשבת שוגג יאכל מזיד לא יאכל" (Bavli 38a:1). |
 | Shabbat 38a:1 | `p-shabbat-38a.1_2--jerusalem-talmud-eruvin-4.1.4` | בשוגג יאכל | JT Eruvin 4:1:4: "המעשר והמבשל בשבת. שוגג יאכל. מזיד לא יאכל. דברי רבי מאיר" (Bavli 38a:1). |
 | Shabbat 38b:1 | `p-shabbat-38b.1_12--jerusalem-talmud-shabbat-3.1.13` | דא"ר אושעי' | JT 3:1:13: "רבי לעזר בשם רבי הושעיה. משרת הייתי את רבי חייה הגדול והייתי מעלה לו חמין מדיוטי התחתונה" (Bavli 38b:1, R. Oshaya). |
-| Shabbat 31a:12 | `p-shabbat-31a.12--tosefta-bava-metzia-3.15` | מערב אדם | Sefaria links 31a:12 → Tosefta Bava Metzia 3:15; Yefeh Einayim cites Tosefta Bava Metzia ch. 3 (no local text). |
-| Shabbat 34a:3 | `p-shabbat-34a.3--pesikta-rabbati-25.1` | ג' דברים צריך | Sefaria links 34a:3 → Pesikta Rabbati 25:1; Yefeh Einayim cites Pesikta Rabbati 25 (no local text). |
+| Shabbat 31a:12 | `p-shabbat-31a.12--tosefta-bava-metzia-3.15` | מערב אדם | Tosefta Bava Metzia 3:15: "מערבין חומטין בתבואה קב בכור ואינו חושש" (Bavli 31a:12, "מערב אדם קב חומטון בכור של תבואה, ואינו חושש"). Credited through the existing link (D-050); confirmed against the local text in D-077 (D-062). |
+| Shabbat 34a:3 | `p-shabbat-34a.3--pesikta-rabbati-25.1` | ג' דברים צריך | Pesikta Rabbati 25:1: "אחד מג' דברים צריך אדם לומר בתוך ביתו ערב שבת עם חשיכה עשרתם עירבתם הדליקו את הנר" (the mishnah at Bavli 34a:3). Credited through the existing link (D-050); confirmed against the local text in D-077 (D-062). |
 | Shabbat 35b:8 | `p-shabbat-35b.1_9--jerusalem-talmud-beitzah-1.12.4` | מקום צנוע יש | JT Beitzah 1:12:4: "מטלטלין את השופר להשקות בו את התינוק" (Bavli 35b:8, on moving the shofar, with the answer at 35b:9, "הואיל וראוי לגמע בו מים"). Credited through the existing link (D-050); confirmed against the local text in D-075 (D-062). |
 | Shabbat 28a:4 | `p-shabbat-28a.1_8--jerusalem-talmud-shabbat-2.3.3` | עור בהמה טמאה | JT 2:3:3: the תחש and the coverings of the Tabernacle, R. Yehudah and R. Nechemiah (Bavli 28a:3-4). |
 | Shabbat 32a:8 | `p-shabbat-32a.9--jerusalem-talmud-shabbat-2.6.2` | ילדות | JT 2:6:2: "אית תניי תני. ילדות. אית תניי תני. יולדות" (Bavli 32a:8 "רבי אלעזר אומר נשים מתות ילדות"). |

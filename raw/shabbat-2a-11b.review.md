@@ -54,7 +54,7 @@ Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-eina
 | Shabbat 2a:1 | `p-shabbat-2a.1_7--jerusalem-talmud-shabbat-1.1.2` | יציאות השבת | JT 1:1:2 opens the halakha on "שתים שהן ארבע". |
 | Shabbat 5a:7 | `p-shabbat-5a.7--jerusalem-talmud-shabbat-1.1.18` | ר' יוסי בר"י | JT 1:1:18: "תני רבי הושעיה. מנורה שהיא עומדת ברשות הרבים". |
 | Shabbat 5a:15 | `p-shabbat-5a.1_18--jerusalem-talmud-shabbat-1.1.14` | בעי ר' יוחנן | JT 1:1:14: "רבי יוחנן בעי. היה עומד ברשות הרבים וזרק וקידם וקלטה". |
-| Shabbat 5a:12 | `p-shabbat-5a.11_12--zevachim-15a.8_9` | אכפל תנא | Sefaria Mesoret HaShas link 5a:11-12 → Zevachim 15a:8-9; Yefeh Einayim cites Zevachim 15a. |
+| Shabbat 5a:12 | `p-shabbat-5a.11_12--zevachim-15a.8_9` | אכפל תנא | Zevachim 15a:8-9: "במקום מדרון. איבעית אימא: בגומא. ואיבעית אימא: בסמיכא. ואיכפל תנא לאשמועינן כל הני" (Bavli 5a:11-12, the same objection to a string of forced cases). Read against the local text in D-077. |
 | Shabbat 6a:8 | `p-shabbat-6a.1_16--jerusalem-talmud-shabbat-1.1.11` | המוציא מחנות לפלטיא | Anchor is Sefaria 6a:8 (Vilna 5b). JT 1:1:11: Ben Azzai and the Sages dispute. |
 | Shabbat 6a:9 | `p-shabbat-6a.9--jerusalem-talmud-shabbat-1.1.23` | ארבע רשויות לשבת | JT 1:1:23 opens "ארבע רשויות לשבת". |
 | Shabbat 6a:15 | `p-shabbat-6a.1_16--jerusalem-talmud-shabbat-1.1.26` | ואם היתה אסקופה | JT 1:1:26: "ואמר רבי יוסה. איסקופה שאמרו רחבה ארבעה". |
@@ -65,7 +65,7 @@ Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-eina
 | Shabbat 8b:10 | `p-shabbat-8b.1_15--jerusalem-talmud-shabbat-1.1.26` | אי אסקופה מאי | The only JT Shabbat 1:1 parallel covering 8b:10; JT 1:1:26 discusses the threshold. |
 | Shabbat 9b:4 | `p-shabbat-9b.1_8--jerusalem-talmud-shabbat-1.2.2` | סמוך למנחה גדולה | JT 1:2:2: "אנן תנינן סמוך למנחה. תני רבי חייה סמוך לחשיכה". |
 | Shabbat 9b:6 | `p-shabbat-9b.1_8--jerusalem-talmud-shabbat-1.2.4` | התחלת מרחץ | JT 1:2:4: "התחלת המרחץ … רבי זריקן בשם רבי חנינא אמר משיתיר חגורו". |
-| Shabbat 10a:3 | `p-shabbat-10a.3--devarim-rabbah-10.1` | מסיר אזנו | Sefaria links 10a:3 → Devarim Rabbah 10:1; Yefeh Einayim cites Devarim Rabbah 10. |
+| Shabbat 10a:3 | `p-shabbat-10a.3--devarim-rabbah-10.1` | מסיר אזנו | Devarim Rabbah 10:1: "כל מי שמסיר אזנו משמע תורה תפלתו נמאסת, שנאמר (משלי כח, ט): מסיר אזנו משמע תורה גם תפלתו תועבה" = the verse R. Zera applies at Bavli 10a:3 to one who leaves his study to pray; the midrash speaks of any refusal to hear Torah. Credited through the existing link (D-050); confirmed against the local text in D-077 (D-062). |
 | Shabbat 11a:8 | `p-shabbat-11a.8--jerusalem-talmud-shabbat-1.2.11` | א"ר יוחנן לא שנו | JT Shabbat 1:2:11: R. Yochanan in the name of R. Shimon bar Yochai. |
 | Shabbat 11b:6 | `p-shabbat-11b.1_13--jerusalem-talmud-shabbat-1.3.2` | דתניא לא יצא | JT 1:3:2: the tailor's-needle baraita with R. Meir and R. Yehuda. |
 

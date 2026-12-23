@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-22",
   "status": "approved",
   "notes": [
-    "113 net-new parallels and 65 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-99a-121b.review.md.",
+    "114 net-new parallels and 64 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi) or, where marked, allowed by D-050; see raw/shabbat-99a-121b.review.md.",
     "Tosefta corroborations rest on verified local text; new Tosefta targets are recorded only (D-052).",
     "The Batch 8 carryover checks are recorded in the Batch 8 files (raw/shabbat-80b-98b.*), not here.",
     "Batch 9b (D-066): rows queued in D-065 resolved against the Batch 9b fetch; both D-050 credits (106b:2, 121a:4) confirmed against local text (D-062).",
@@ -172,7 +172,7 @@
       },
       "rawCitation": "ירושלמי ב\"ק פ\"ג ה\"ד (הגרל\"ב)",
       "note": null,
-      "verification": "JT Bava Kamma 3:4:5: \"הא אוכל אכילה אחת וחייב עליה ארבע חטאות ואשם אחד\" = Bavli 102a:11."
+      "verification": "JT Bava Kamma 3:4:5: \"יש אוכל אכילה אחת וחייב עליה ארבע חטאות ואשם אחד\" = Bavli 102a:11."
     },
     {
       "id": "ye-sha-103b-mid-01",
@@ -360,6 +360,32 @@
       "rawCitation": "ובגיטין פ\"ב",
       "note": null,
       "verification": "JT Gittin 2:3:2: \"תמן תנינן. כתב על גבי כתב פטור. רבי יוחנן ורבי שמעון בן לקיש … והוא שכתב דיו על גבי דיו\" = Bavli 104b:2."
+    },
+    {
+      "id": "ye-sha-104b-bv-01",
+      "seedIds": [
+        "ye-sha-104b-bv-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "104b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 104b:2"
+      },
+      "sourceAnchor": "וכתב ע\"ג כתב",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Gittin 19a:8",
+        "work": "Gittin",
+        "section": "19a",
+        "startSegment": 8,
+        "endSegment": 8
+      },
+      "rawCitation": "וזה חלוק הבבלי מהירושלמי דבבלי גיטין י\"ט",
+      "note": null,
+      "verification": "Gittin 19a:8: \"המעביר דיו על גבי סיקרא, בשבת; רבי יוחנן וריש לקיש דאמרי תרוייהו – חייב שתים: אחת משום כותב, ואחת משום מוחק. דיו על גבי דיו, סיקרא על גבי סיקרא – פטור\" = the rule \"וכתב על גבי כתב\" in the mishnah at Bavli 104b:2. Contrast: sikra over ink is disputed here (\"אמרי לה: חייב, ואמרי לה: פטור\") and liable in the Yerushalmi (12:4:4), the difference Yefeh Einayim notes."
     },
     {
       "id": "ye-sha-105a-mid-01",
@@ -1318,7 +1344,7 @@
       },
       "rawCitation": "ובירושלמי סוטה פ\"א דן ר\"מ ק\"ו זה על עצמו שלא לחוש על כבודו למען השלום",
       "note": null,
-      "verification": "JT Sotah 1:4:3: R. Meir and the woman, with \"שמי שנכתב בקדושה ימחה על המים\" to make peace between husband and wife = the premise of R. Ishmael's קל וחומר at Bavli 116a:9 (Yefeh Einayim: there R. Meir applies it to his own honor)."
+      "verification": "JT Sotah 1:4:3: R. Meir and the woman, with \"שם הקודש שנכתב בקדושה אמר הכתוב שיימחה על המים\" to make peace between husband and wife = the premise of R. Ishmael's קל וחומר at Bavli 116a:9 (Yefeh Einayim: there R. Meir applies it to his own honor)."
     },
     {
       "id": "ye-sha-116b-mid-02",
@@ -3181,16 +3207,6 @@
       "rawCitation": "ירושלמי מגילה פ\"א ה\"ט (הגרל\"ב)",
       "verification": "JT Megillah 1:5:3: \"אלה המצות … אין נביא אחר עתיד לחדש לכם דבר מעתה\" (Bavli 104a:2).",
       "numberingNote": "Yefeh Einayim prints מגילה פ\"א ה\"ט; the passage is Sefaria 1:5:3 (D-054)."
-    },
-    {
-      "seedIds": [
-        "ye-sha-104b-bv-01"
-      ],
-      "anchorLine": "Shabbat 104b:2",
-      "sourceAnchor": "וכתב ע\"ג כתב",
-      "existingId": "p-shabbat-104b.1_4--gittin-19a.4_7",
-      "rawCitation": "וזה חלוק הבבלי מהירושלמי דבבלי גיטין י\"ט",
-      "verification": "Bavli Gittin 19a:4-7, \"כתב על גבי כתב\", which Yefeh Einayim contrasts with the Yerushalmi (Bavli 104b:2)."
     },
     {
       "seedIds": [

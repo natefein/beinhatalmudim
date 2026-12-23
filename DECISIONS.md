@@ -1628,3 +1628,30 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/liveYefehEinayim.test.ts`: Batch 12 with 47 entries + 29 corroborations; the Shabbat count adds 52. `tests/ui.test.tsx`: 612 over 2a–157b. `tests/phase2.test.ts`: 3 more JT Berakhot reverses. `tests/dataLayer.test.ts`: 8,456 files.
   - **365/365** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It finishes the transcription of Yefeh Einayim on Shabbat and leaves one fetch and one reading pass before the tractate can be marked complete.
+
+#### D-077: Yefeh Einayim on Shabbat — Batches 12b and 12c; Shabbat is complete (2/48)
+
+- **Date:** 2026-12-23
+- **Extends:** D-048 – D-076.
+- **Decision:**
+  - **Source.** Two Mac fetches, 32 texts (12b) and 5 texts (12c), with no errors. The 29 waiting rows of Batch 12 were read against them: 27 rows give 26 net-new parallels, 2 are recorded only.
+  - **26 net-new** parallels in Batch 12.
+    - Midrash (22): Sifrei Devarim 230:6 on 144b:5, 112:1 on 148b:11-12 and 96:4 on 151b:14; Eikhah Rabbah, Petichta 34 on 145b:12; Bereshit Rabbah 36:4 on 147b:10; Semachot 1:4 on 151b:7 and 3:6 on 153a:4; Shemot Rabbah 31:14 on 151b:13; Vayikra Rabbah 18:1 on 151b:15, 152a:8, 152a:11 and 152a:13; Kohelet Rabbah 12:2:1 on 151b:15 and 12:5:1 on 152a:7, 152a:11 and 152a:13; Avot DeRabbi Natan 12:5 on 152b:6-7; Midrash Tehillim 116:9 on 152b:6; Sifrei Bamidbar 112:1 on 153b:13; Tanchuma, Pinchas 13:1 and Midrash Mishlei 13:5 on 155b:3; Pesikta Rabbati 43:1 on 156a:13-14.
+    - Talmud (4): Sanhedrin 101a:7 on 147b:8; JT Makkot 1:2:2 and JT Nedarim 6:8:9 on 148b:8; JT Yevamot 16:3:5 on 151b:5.
+  - **147b:10 → Bereshit Rabbah 36:4.** Yefeh Einayim prints פל"ג; chapter 33 does not have the passage and 36:4 does (D-054). Contrast note: the Bavli blames the wine of Perugita and the waters of Diomset, the midrash wine alone.
+  - **Recorded only (2).** 148b → Sifra, Tzav, Section 9. 156a → Pirkei DeRabbi Eliezer: the printed chapter 27 has nothing on the stars; the passage meant is 28:2, the same scene of Abraham and the stars without the teaching that Israel has no star (D-055, D-071).
+  - **104b:2 re-pointed.** The credit on the Mesoret HaShas pair with Gittin 19a:4-7 is withdrawn: those lines are the mishnah on inks and do not have the words its evidence quoted. Yefeh Einayim cites 19a:8 ("המעביר דיו על גבי סיקרא"), now a parallel of its own with a contrast note. The Mesoret HaShas pair stays, without the credit.
+  - **No unread credit is left (D-050, D-062).** Read for the first time and confirmed: the 5 credits of Batch 12, the 9 older D-050 credits listed in D-075, and two on Mesoret HaShas links, 15a:8 → Pesachim 118b:10-11 (the same request; the sayings that follow differ) and 15a:9 → Avodah Zarah 8b:10-11.
+  - **Quote sweep.** A script checked the quotation behind every Shabbat parallel and credit against its target, and the mismatches were read one by one. 65b:10: in JT 6:8:1 the names are reversed (R. Yose permits, R. Meir forbids), and the evidence now says so. 88a:7, 102a:11 and 116a:9 now quote word for word.
+  - **Completion.** `raw/yefeh-einayim/progress.json` marks Shabbat complete, 2a–157b. `/updates` shows 2/48 and no in-progress pill on Shabbat. The About dialog and the roadmap line name Berakhot and Shabbat in English and Hebrew.
+  - **Unchanged holds.** All D-061 holds, with 149b:2 → JT Bava Metzia 5:5:8 kept as the prime candidate for a curated audit allowlist; 131b "למצה שנוהגת בנשים" and 141b → Tosefta Eduyot 2:1; 13a and 16b.
+  - **Ledger (D-060).** 189 held = 22 unreadable + 163 mismatch + 4 re-check (6a, 9b, 45a and 64b, print checks); 338 recorded only.
+  - **Next.** Contrast notes in the reader, then the Berakhot commentary pilot: local Guggenheimer notes, *Mareh HaPanim* links, *Sha'arei Torat Eretz Yisrael* (see `TASKS.md`).
+- **Totals:**
+    - Shabbat Yefeh Einayim **639** over `2a–157b`.
+    - Yefeh Einayim **931**; **54,407** parallels; **8,456** data files.
+    - 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 12 with 73 entries + 29 corroborations, Batch 9 with 114 + 64, Shabbat complete, 2 tractates complete and none in progress. `tests/ui.test.tsx`: 639, `2 / 48`, no progress pill. `tests/dataLayer.test.ts`: 2 complete tractates.
+  - **365/365** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It closes Yefeh Einayim on Shabbat with every published parallel and credit read against its text.

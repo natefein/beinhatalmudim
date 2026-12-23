@@ -29,7 +29,7 @@ Seed: 216 citation rows (`raw/shabbat-80b-98b.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 88a:7 | Shemot Rabbah 45:2 | בשעה שהקדימו | Shemot Rabbah 45:2: "ויתנצלו בני ישראל את עדים, רבי חנין דצפורין אמר עטרה שנתן בראשם … ורבי שמעון בן יוחאי אומר זינאות שחגר להם" = Bavli 88a:7 (the crowns, and "ופירקום" from "ויתנצלו"). |
 | Shabbat 88a:7 | Pesikta Rabbati 10:1 | בשעה שהקדימו | Pesikta Rabbati 10:1: "כשעמדו בסיני ואמרו נעשה ונשמע ניתן להם עטרת בראשם … ירדו מאה ועשרים ריבוא מלאכי השרת וזוניאות ועטרות בידיהם" = Bavli 88a:7. |
 | Shabbat 88a:7 | Pesikta Rabbati 33:1 | בשעה שהקדימו | Pesikta Rabbati 33:1: "בשעה שעמדו ישראל לפני הר סיני אמרו כל אשר דבר ה' נעשה ונשמע מיד ירדו ששים ריבוא של מלאכי השרת … ונותנים לכל אחד ואחד מישראל עטרה" = Bavli 88a:7. |
-| Shabbat 88a:7 | Midrash Tehillim 106:6 | ופרקום | Midrash Tehillim 106:6: "אמר רבי שמעון בחורב טענו ובחורב פרקו שנאמר ויתנצלו בני ישראל את עדים" = Bavli 88a:7 ("ופירקום"). |
+| Shabbat 88a:7 | Midrash Tehillim 106:6 | ופרקום | Midrash Tehillim 106:6: "אמר רבי שמעון בחורב טענו ובחורב פרקו שנאמר … וינצלו בני ישראל את עדים" = Bavli 88a:7 ("ופירקום"). |
 | Shabbat 88a:8 | Midrash Tehillim 103:13 | אמר רבי אלעזר בשעה | Midrash Tehillim 103:13: "גבורי כח עושי דברו לשמוע בקול דברו. שהקדימו עשייה לשמיעה. שנאמר כל אשר דבר ה' נעשה ונשמע" = Bavli 88a:8 (R. Elazar, on the same verse). |
 | Shabbat 88a:8 | Midrash Tehillim 104:1 | אמר רבי אלעזר בשעה | Midrash Tehillim 104:1: "בישראל הכתוב מדבר שעמדו בסיני והקדימו עשייה לשמיעה … משמקלסין ישראל מקלסין המלאכים אחריהם" = Bavli 88a:8. |
 | Shabbat 89a:6 | Jerusalem Talmud Taanit 4:5:2 | באו שש | JT Taanit 4:5:2: "וירא העם כי בושש משה לרדת מן ההר. וכיון שהגיע שש שעות ולא בא. מיד ויקהל העם על אהרן" = Bavli 89a:6 ("אל תקרי בושש אלא באו שש"). |

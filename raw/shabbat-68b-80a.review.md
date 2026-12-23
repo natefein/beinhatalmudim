@@ -47,7 +47,7 @@ Seed: 97 citation rows (`raw/shabbat-68b-80a.yefeh-einayim.json`). Pure Rishonim
 | Anchor line | Existing entry | Anchor | Evidence |
 |---|---|---|---|
 | Shabbat 68a:8 | `p-shabbat-68a.8--jerusalem-talmud-shabbat-7.1.3` | בתינוק שנשבה | JT 7:1:3: "מן מה דרב תני מתניתן ופתר לה. אי זהו שאינו יודע עיקר שבת. קטן שנשבה בין הגוים" (Bavli 68a:8 Rav and Shmuel, "בתינוק שנשבה"). |
-| Shabbat 69a:1 | `p-shabbat-69a.1--sifrei-bamidbar-112.1` | הוקשו כולם לע"ג | Sifrei Bamidbar 112 (ספרי שלח קי"ב) for "הוקשו כולן לעבודה זרה" (Bavli 69a:1). Text not local; the existing link joins the anchor line to the exact cited section (D-050). |
+| Shabbat 69a:1 | `p-shabbat-69a.1--sifrei-bamidbar-112.1` | הוקשו כולם לע"ג | Sifrei Bamidbar 112:1: "מה עבודת גלולים מיוחדת מעשה שחייבין על זדונה כרת ושגגתה חטאת, אף כל העושה מעשה בשגגה מעשה שחייבים על זדונה כרת ועל שגגתה חטאת" (Bavli 69a:1, "הוקשו כולם לעבודה זרה"). Credited through the existing link (D-050); confirmed against the local text in D-077 (D-062). |
 | Shabbat 69b:4 | `p-shabbat-69b.1_10--jerusalem-talmud-shabbat-7.1.5` | היה מהלך | JT 7:1:5: "רב ושמואל. חד אמר. מונה ששה ועושה שבת … רבי יצחק בר אלעזר בשם רב נחמן בר יעקב. מונה ששה ועושה שבת" (Bavli 69b:4-5, "היה מהלך בדרך"). |
 | Shabbat 70a:3 | `p-shabbat-70a.1_7--jerusalem-talmud-shabbat-7.2.4` | דברים הדברים | JT 7:2:4: "אלה הדברים. דבר דברי דברים … רבי חנינא דציפורין בשם רבי אבהו … רבנן דקיסרין אמרין" (Bavli 70a:3 "דברים הדברים אלה הדברים"). |
 | Shabbat 70a:4 | `p-shabbat-70a.4--jerusalem-talmud-nazir-6.1.3` | הבערה בכלל היתה | JT Nazir 6:1:3: "לא תבערו אש בכל מושבותיכם פרט. והלא הבערה בכלל היה ויצא מן הכלל ללמד" (Bavli 70a:4). Yefeh Einayim prints נזיר פ"ו ה"ו, corrected in the print to ה"א; Sefaria/Guggenheimer 6:1:3. |
