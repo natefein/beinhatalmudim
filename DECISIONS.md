@@ -1550,3 +1550,30 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/liveYefehEinayim.test.ts`: a Batch 11 block (44 entries + 45 corroborations; two more tests); the Shabbat count adds 49. `tests/phase2.test.ts`: three more curated Yerushalmi Berakhot reverses. `tests/dataLayer.test.ts`: 8,452 files. `tests/ui.test.tsx`: 537 over 2a–142b.
   - **363/363** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It extends Shabbat coverage to 142b at the same verification standard.
+
+#### D-074: Yefeh Einayim on Shabbat — Batch 11b (resolving the fetched rows)
+
+- **Date:** 2026-12-23
+- **Extends:** D-048 – D-073.
+- **Decision:**
+  - **Fetch.** All 29 Batch 11b texts landed with no errors. The 26 queued rows were read against them, and the 13 D-050 credits of D-073 were re-checked (D-062).
+  - **18 net-new** parallels (from 19 rows).
+    - Midrash (9): Sifrei Devarim 76:3 on 130a:13-14; Sifrei Bamidbar 90:1 and Midrash Lekach Tov, Numbers 11:10:1 on 130a:13; Tractate Soferim 3:13 on 133b:5-6; Midrash Tanchuma, Tetzaveh 1:1 on 137a:20; Devarim Rabbah 4:6 on 137b:15; Mekhilta, Pischa 12:31 and Midrash Lekach Tov, Exodus 12:26:1 on 138b:9; Bereshit Rabbah 98:20 on 139a:12-13.
+    - Talmud (9): JT Rosh Hashanah 2:3:3 on 130a:2; JT Megillah 2:7:3 on 130a:3; JT Shabbat 19:1:3 on 130b:4 and 130b:7-8, 20:2:3 on 140a:4-5, 20:4:2 on 140b:24-25; Bavli Eruvin 74a:1 on 130b:9; JT Beitzah 1:12:3 on 134a:10; JT Kilayim 6:1:5 on 139a:18.
+  - **5 corroborations.** 130b:5 and 131a:4 → JT Shabbat 19:1:2; 137b:14 → JT Shabbat 20:1:2; 139b:14 → JT Shabbat 20:2:2; 140b:20 → JT Shabbat 20:4:2.
+  - **"ספרי ראה" with no siman (D-070).** 130a is Sifrei Devarim 76:3: both sayings of 130a:13-14 stand there side by side. The Sifrei gives the first to R. Shimon and the second to Rabban Shimon ben Gamliel; the Bavli gives them to Rabban Shimon ben Gamliel and R. Shimon ben Elazar.
+  - **Other numbering notes (D-054, D-070).** 130b prints ערובין ע"א (74a:1); 134a prints ביצה פ"א with no halakha (1:12:3).
+  - **D-050 credits.** 12 are confirmed on the exact segment. 136b:5 → Sifra, Bechukotai, Chapter 3:4 is **withdrawn**: the segment is on Leviticus 26, with nothing on "הזכר". The printed פ"ג fits Section 3 (פרשה ג) on Leviticus 27, which Sefaria links to 136b:5 at 3:9; the row is held until that text is read. A D-050 credit therefore stays provisional until its text is local and read.
+  - **Kept by the product owner, each with a note.** 133a:11 → Sifrei Bamidbar 144:2 expounds the same words but excludes another Sabbath's offering, not a weekday one. 137b:15 → Devarim Rabbah 4:6 quotes the rule for covering the blood on a festival. 138b:9 → Mekhilta, Pischa 12:31 and Lekach Tov, Exodus 12:26:1 have the same teaching from another verse. 139a:12-13 → Bereshit Rabbah 98:20 has it from R. Levi and gives R. Yitzchak of Magdala another reading.
+  - **Recorded only.** 133a "ונותנין עלי' אספלנית" → Midrash Tanchuma, Beshalach 24:1 forbids a bandage on a wound, where the mishnah allows one for a circumcision (D-055).
+  - **Still held.** 130a "כלל אר"ע" → Menachot: 72b does not quote the rule, and the printed ע"ב can name folio 72, so 72a is queued. The D-061 holds (116b:1, 69a:2, 135a:4 → JT Yevamot 4:2:5, 137b:1 → Bereshit Rabbah 46:12 and Devarim Rabbah 6:1), 131b "למצה שנוהגת בנשים" and 141b → Tosefta Eduyot 2:1 are unchanged. 13a and 16b are untouched.
+  - **Fetch (Batch 11c).** `scripts/fetch-shabbat-ye-texts.ts` adds Menachot 72a and Sifra, Bechukotai, Section 3. In the same batch, 10 older D-050 credits from Batches 2, 3 and 7 whose texts are now cached will be read (listed in `TASKS.md`).
+  - **Ledger (D-060).** 189 held = 22 unreadable + 161 mismatch + 6 re-check; 329 recorded only. Batch 11: 5 mismatch, 2 re-check.
+- **Totals:**
+    - Shabbat Yefeh Einayim **559** over `2a–142b`.
+    - Yefeh Einayim **832**; **54,308** parallels; **8,452** data files.
+    - `/updates` shows Shabbat as "559 · in progress · 2a–142b" / "בתהליך · ב׳ ע״א–קמ״ב ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 11 has 62 entries + 49 corroborations; the Shabbat count adds 22. `tests/ui.test.tsx`: 559 over 2a–142b.
+  - **363/363** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It resolves the Batch 11 fetch queue and removes a credit that rested on a wrong link.

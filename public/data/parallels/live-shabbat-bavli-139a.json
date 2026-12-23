@@ -202,6 +202,37 @@
     "snippetId": "Sifrei Zuta; Midrashah shel Lod, Talmud of Caesarea 25"
   },
   {
+    "id": "p-shabbat-139a.12_13--bereshit-rabbah-98.20",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "139a",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 139a:12-13"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 98",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Bereshit Rabbah 98:20",
+      "heRef": "בראשית רבה צ״ח:כ׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "וא\"ר מלאי משום ר' יצחק מגדלאה מיום שפירש",
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.98.20",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 98:20",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-139a.13--bereshit-rabbah-92.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -384,6 +415,36 @@
     "sourceAnchor": "כל המקיל בארץ",
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kilayim.4.6.5",
     "reverseId": "p-jerusalem-talmud-kilayim-4.6.5--shabbat-139a.18",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-139a.18--jerusalem-talmud-kilayim-6.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "139a",
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Shabbat 139a:18"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kilayim",
+      "sectionId": "6:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Kilayim 6:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כל המקיל בארץ",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kilayim.6.1.5",
+    "reverseId": "p-jerusalem-talmud-kilayim-6.1.5--shabbat-139a.18",
     "snippetId": null,
     "provenance": "yefeh-einayim"
   },

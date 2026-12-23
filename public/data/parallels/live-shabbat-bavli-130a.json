@@ -32,6 +32,66 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-130a.2--jerusalem-talmud-rosh-hashanah-2.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "130a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 130a:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Rosh Hashanah",
+      "sectionId": "2:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Rosh Hashanah 2:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ועוד אר\"א כורתים עצים",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.2.3.3",
+    "reverseId": "p-jerusalem-talmud-rosh-hashanah-2.3.3--shabbat-130a.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-130a.3--jerusalem-talmud-megillah-2.7.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "130a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 130a:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "2:7",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Megillah 2:7:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כלל אר\"ע",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.2.7.3",
+    "reverseId": "p-jerusalem-talmud-megillah-2.7.3--shabbat-130a.3",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-130a.3--tosefta-pesachim-5.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -218,6 +278,99 @@
     "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.15.24",
     "reverseId": null,
     "snippetId": "Bamidbar Rabbah 15:24",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-130a.13--midrash-lekach-tov-numbers-11.10.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "130a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 130a:13"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Lekach Tov",
+      "sectionId": "Midrash Lekach Tov, Numbers 11:10",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Midrash Lekach Tov, Numbers 11:10:1",
+      "heRef": "מדרש לקח טוב, במדבר י״א:י׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "על עסקי משפחתו",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Lekach_Tov,_Numbers.11.10.1",
+    "reverseId": null,
+    "snippetId": "Midrash Lekach Tov, Numbers 11:10:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-130a.13--sifrei-bamidbar-90.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "130a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 130a:13"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Bamidbar",
+      "sectionId": "Sifrei Bamidbar 90",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sifrei Bamidbar 90:1",
+      "heRef": "ספרי במדבר צ׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "על עסקי משפחתו",
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.90.1",
+    "reverseId": null,
+    "snippetId": "Sifrei Bamidbar 90:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-130a.13_14--sifrei-devarim-76.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "130a",
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Shabbat 130a:13-14"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Sifrei Devarim",
+      "sectionId": "Sifrei Devarim 76",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Sifrei Devarim 76:3",
+      "heRef": "ספרי דברים ע״ו:ג׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "רשבג\"א כל מצוה",
+    "sefariaUrl": "https://www.sefaria.org/Sifrei_Devarim.76.3",
+    "reverseId": null,
+    "snippetId": "Sifrei Devarim 76:3",
     "provenance": "yefeh-einayim"
   },
   {

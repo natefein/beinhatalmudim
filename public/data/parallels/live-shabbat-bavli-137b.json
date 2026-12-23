@@ -60,7 +60,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.20.1.2",
     "reverseId": "p-jerusalem-talmud-shabbat-20.1.2--shabbat-137b.1_19",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ואמר רבב\"ח אר\"י הכל מודים"
+      }
+    ]
   },
   {
     "id": "p-shabbat-137b.1_19--jerusalem-talmud-shabbat-20.1.3",
@@ -486,6 +492,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Megillah.1.8",
     "reverseId": null,
     "snippetId": "Tosefta Megillah 1:8"
+  },
+  {
+    "id": "p-shabbat-137b.15--devarim-rabbah-4.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "137b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Shabbat 137b:15"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Devarim Rabbah",
+      "sectionId": "Devarim Rabbah 4",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Devarim Rabbah 4:6",
+      "heRef": "דברים רבה ד׳:ו׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אין בין יו\"ט לשבת",
+    "sefariaUrl": "https://www.sefaria.org/Devarim_Rabbah.4.6",
+    "reverseId": null,
+    "snippetId": "Devarim Rabbah 4:6",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-137b.18--shabbat-140a.13_14",

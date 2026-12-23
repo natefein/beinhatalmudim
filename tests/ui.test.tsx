@@ -2679,7 +2679,7 @@ describe('Whole-section parallels in the margin rail, and a source on every para
   });
 });
 
-// ---------------------------------------------------------------- D-048 – D-073: Yefeh Einayim on Shabbat (2a–142b) in the reader and on /updates
+// ---------------------------------------------------------------- D-048 – D-074: Yefeh Einayim on Shabbat (2a–142b) in the reader and on /updates
 describe('Yefeh Einayim on Shabbat (D-048)', () => {
   const header = () => document.querySelector<HTMLElement>('[data-companion-header]');
   const renderShabbat = (url: string) => {
@@ -2760,7 +2760,7 @@ describe('Yefeh Einayim on Shabbat (D-048)', () => {
     fireEvent.click(cov.getByRole('button', { name: /Seder Moed/ }));
     const row = cov.getByRole('link', { name: /Shabbat/ }).closest('tr')!;
     const yeCell = row.querySelectorAll('td')[4]!;
-    expect(yeCell.textContent).toMatch(/^537in progress · 2a–142b$/);
+    expect(yeCell.textContent).toMatch(/^559in progress · 2a–142b$/);
     // Berakhot is complete: no in-progress note
     fireEvent.click(cov.getByRole('button', { name: /Seder Zeraim/ }));
     expect(cov.getByRole('link', { name: /Berakhot/ }).closest('tr')!.querySelector('[data-ye-progress]')).toBeNull();
