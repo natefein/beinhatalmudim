@@ -100,6 +100,36 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-64b.10_11--jerusalem-talmud-shabbat-6.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "64b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 64b:10-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "6:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 6:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "איידי דתנא זקינה",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.5.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-6.5.2--shabbat-64b.10_11",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-64b.15--jerusalem-talmud-gittin-9.11.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -128,7 +158,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.9.11.3",
     "reverseId": "p-jerusalem-talmud-gittin-9.11.3--shabbat-64b.15",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "והדוה בנדתה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-64b.16--jerusalem-talmud-eruvin-8.9.4",

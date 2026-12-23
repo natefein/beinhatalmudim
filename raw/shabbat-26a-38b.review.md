@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 26a–38b — review (Batch 3)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 177 seed rows = 63 behind the 59 net-new parallels + 40 behind the 36 corroborations + 32 still needing verification + 42 recorded only. Status: approved (`raw/shabbat-26a-38b.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 177 seed rows = 64 behind the 60 net-new parallels + 40 behind the 36 corroborations + 31 still needing verification + 42 recorded only. Status: approved (`raw/shabbat-26a-38b.approved.json`).
 
 Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.json`).
 
-## Net-new parallels (59) — provenance `yefeh-einayim`
+## Net-new parallels (60) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -48,6 +48,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 30b:11 | Bereshit Rabbah 15:7 | עתידה א"י שתוציא | Bereshit Rabbah 15:7: "שהוא עתיד להוציא לחם מן הארץ, שנאמר יהי פסת בר בארץ" (Bavli 30b:11). |
 | Shabbat 31a:11 | Shemot Rabbah 30:14 | אי יראת ה' | Shemot Rabbah 30:14: "והיה אמונת עתיך וגו' יראת ה' היא אוצרו" (Bavli 31a:10-11). |
 | Shabbat 31b:3 | Midrash Tanchuma, Emor 11:1 | שכן בלשון יוני | Midrash Tanchuma, Emor 11:1: "הן … לשון יוני הוא, הן, חד" (Bavli 31b:3 "שכן בלשון יוני קורין לאחת הן"). |
+| Shabbat 31b:3 | Vayikra Rabbah 27:7 | שכן בלשון יוני | Vayikra Rabbah 27:7: "אמר רבי ברכיה הן לשון יוני הוא אחד" (Bavli 31b:3 "שכן בלשון יוני קורין לאחת הן"). The print reads פכ"ז (D-079). |
 | Shabbat 31b:9-10 | Midrash Tanchuma, Noach 1:2 | על שלש עבירות | Midrash Tanchuma, Noach 1:2: the three commandments of women and their sources — "נדה … חלה … הדלקת הנר" (Bavli 31b:9-10). |
 | Shabbat 31b:9 | Midrash Tanchuma, Vayigash 1:3 | על שלש עבירות | Midrash Tanchuma, Vayigash 1:3: "על שלש עברות נשים מתות בשעת לדתם. למה בשעת לידתן, שהשטן מקטרג בשעת הסכנה" (Bavli 31b:9). |
 | Shabbat 31b:9-10 | Midrash Tanchuma, Metzora 9:1 | אמר הקב"ה | Midrash Tanchuma, Metzora 9:1: "על שלש עברות נשים מתות בשעת לדתן, על שאינן זהירות בנדה ובחלה ובהדלקת הנר … ושלשתן מן התורה" (Bavli 31b:9-10). |
@@ -60,7 +61,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 30b:3 | Jerusalem Talmud Berakhot 2:8:8 | שקול זה כנגד כל העולם | JT Berakhot 2:8:8, the eulogy on "סוף דבר הכל נשמע את האלהים ירא": "כך היה רבי לוי בר סיסי חביב לפני הקדוש ברוך הוא ככל אדם. הדא הוא דכתיב כי זה כל האדם כי זה ככל האדם" = Bavli 30b:3, "שקול זה כנגד כל העולם כולו" on the same verse. Numbering: Yefeh Einayim prints ברכות פ"ט ה"ה, which is not an obvious slip for פ"ב ה"ח. JT Berakhot 9 (complete locally) does not have the verse "כי זה כל האדם"; the only passage in the local Yerushalmi that expounds it is Sefaria/Guggenheimer 2:8:8, so the match rests on the wording (D-068, D-071). |
 | Shabbat 30b:10 | Sifra, Bechukotai, Chapter 1:4 | פירות בכל יום | Sifra, Bechukotai, Chapter 1:4: "ומנין שהעץ עתיד להיות ניטע ועושה פירות בן יומו … מלמד שבו ביום שהוא נטוע, בו ביום עושה פירות" = Rabban Gamliel's "עתידים אילנות שמוציאין פירות בכל יום" at Bavli 30b:10. Contrast: the Sifra promises fruit on the very day of planting, from Genesis 1:11 ("עץ פרי עושה פרי"); the Bavli promises fruit every day, from Ezekiel 17:23 ("ונשא ענף ועשה פרי"). Both describe the trees of the time to come (D-071). |
 | Shabbat 30b:11 | Midrash Tehillim 104:8 | עתידה א"י שתוציא | Midrash Tehillim 104:8: "עתיד להוציא גלוסקאות מן הארץ שנאמר יהי פיסת בר בארץ" = Bavli 30b:11, with the same verse. Yefeh Einayim prints סי' קי"ד; psalm 114 has no such passage, and the wording is in psalm 104 (ק"ד). |
-| Shabbat 31b:3 | Shemot Rabbah 12:1 | שכן בלשון יוני | Shemot Rabbah 12:1: "הן אחד, שכן בלשון יוני קורין לאחד הן" = Bavli 31b:3, "שכן בלשון יוני קורין לאחת הן". Yefeh Einayim prints פי"ג; the passage opens chapter 12. |
+| Shabbat 31b:3 | Shemot Rabbah 12:1 | שכן בלשון יוני | Shemot Rabbah 12:1: "הן אחד, שכן בלשון יוני קורין לאחד הן" = Bavli 31b:3, "שכן בלשון יוני קורין לאחת הן". |
 | Shabbat 31b:9 | Kohelet Rabbah 3:2:2 | על שלש עבירות | Kohelet Rabbah 3:2:2, on "עת ללדת": "על שלש עברות נשים מתות בשעת לדתן" = the mishnah at Bavli 31b:9. |
 | Shabbat 32b:2 | Vayikra Rabbah 37:1 | בעון נדרים | Vayikra Rabbah 37:1: "ורבנן אמרי כל מי שנודר ומשהה נדרו קובר את אשתו" = R. Natan at Bavli 32b:2, "בעון נדרים מתה אשה של אדם". |
 | Shabbat 32b:7 | Avot DeRabbi Natan 38:1 | בעון חלה | Avot DeRabbi Natan 38:1: "רבי יאשיה אמר בעון חלה אין הברכה נכנס בפירות" = R. Elazar b. R. Yehudah at Bavli 32b:7, "בעון חלה אין ברכה במכונס". Yefeh Einayim prints פל"ו; chapter 36 has no such passage, and the wording opens chapter 38 (פל"ח). |
@@ -86,7 +87,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 30a:9 | `p-shabbat-30a.9--kohelet-rabbah-5.10.2` | אמר דוד לפני הקב"ה | Kohelet Rabbah 5:10:2 quotes Rav Yehuda in the name of Rav: "הודיעני ה' קצי … אמר דוד לפני הקדוש ברוך הוא" (Bavli 30a:9). |
 | Shabbat 30a:1 | `p-shabbat-30a.1_9--jerusalem-talmud-shabbat-2.5.2` | מותר מיבעי לי' | JT 2:5:2: "אי מפני ליסטין של סכנה ניתני מותר" (Bavli 30a:1 "מותר מיבעי ליה"). |
 | Shabbat 31a:6 | `p-shabbat-31a.1--bereshit-rabbah-24.7` | דעלך סני לחברך לא תעביד | Bereshit Rabbah 24:7: "ואהבת לרעך כמוך, זה כלל גדול בתורה" — Hillel's "דעלך סני לחברך לא תעביד, זו היא כל התורה כולה" (Bavli 31a:6); the existing link is anchored on 31a:1. |
-| Shabbat 31b:10 | `p-shabbat-31b.1_10--jerusalem-talmud-shabbat-2.6.10` | אמר הקב"ה | JT Shabbat 2:6:10: "אדם הראשון דמו של עולם … וגרמה לו חוה מיתה. לפיכך מסרו מצות נדה לאשה" (Bavli 31b:10, "רביעית דם נתתי בכם"). Both tie the three commandments to blood, the first of the dough and the lamp (JT 2:6:11-12, Bavli 32a:1); the Yerushalmi speaks of Adam and Eve, the Bavli of what was given to each person. Credited through the existing link (D-050); confirmed against the local text in D-075 (D-062). |
+| Shabbat 31b:10 | `p-shabbat-31b.1_10--jerusalem-talmud-shabbat-2.6.10` | אמר הקב"ה | JT Shabbat 2:6:10: "אדם הראשון דמו של עולם … וגרמה לו חוה מיתה. לפיכך מסרו מצות נדה לאשה" (Bavli 31b:10, "רביעית דם נתתי בכם"). Both tie the three commandments to blood, the first of the dough and the lamp (JT 2:6:11-12, Bavli 32a:1); the Yerushalmi gives the reason they were given to women, the Bavli the reason their neglect is punished so gravely, as Yefeh Einayim says (D-079). Credited through the existing link (D-050); confirmed against the local text in D-075 (D-062). |
 | Shabbat 32a:7 | `p-shabbat-32a.7--jerusalem-talmud-kiddushin-1.9.3` | ואפי' תשע מאות | JT Kiddushin 1:9:3: "אפילו תשע מאות ותשעים ותשעה מלאכים מלמדין עליו חובה ומלאך אחד מלמד עליו זכות", with the saying of R. Eliezer son of R. Yose HaGelili (Bavli 32a:7). Credited through the existing link (D-050); confirmed against the local text in D-075 (D-062). |
 | Shabbat 32b:2 | `p-shabbat-32b.2--kohelet-rabbah-5.5.1` | בעון נדרים | Kohelet Rabbah 5:5:1 reads "אל תתן את פיך … וחבל את מעשה ידיך" of the vower (Bavli 32b:2, R. Natan / Rabbi on בעון נדרים). |
 | Shabbat 32b:2 | `p-shabbat-32b.1_9--jerusalem-talmud-shabbat-2.6.2` | בעון נדרים | JT Shabbat 2:6:2: "תני בשם רבי יודה. בעון הנדרים הבנים מתים. ומה טעמא. לשוא הכיתי את בניכם" (Bavli 32b:2, "בעון נדרים בנים מתים"; the verse is at 32b:3). Credited through the existing link (D-050); confirmed against the local text in D-075 (D-062). |
@@ -109,7 +110,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 32b:6 | `p-shabbat-32b.6--pesikta-rabbati-36.1` | שני אלפים וח' מאות | Pesikta Rabbati 36:1: "וכל אחד ואחד מישראל לו שני אלפים ושמונה מאות עבדים שנאמר … אשר יחזיקו עשרה אנשים מכל הלשונות הגוים" (Bavli 32b:6). Yefeh Einayim prints פי"ו; chapter 16 has no such passage, and the wording is in chapter 36 (פל"ו). |
 | Shabbat 35a:6 | `p-shabbat-35a.6--jerusalem-talmud-kilayim-9.3.16` | א"ר חייא הרוצה | JT Kilayim 9:3:16: "אמר רבי חייה בריא כל מי שהוא עולה להר ישימון ומצא כמין כברה בים טיבריא זו היא בורה של מרים" = R. Chiya at Bavli 35a:6. Yefeh Einayim prints ה"ד; Sefaria/Guggenheimer numbering is 9:3:16. |
 
-## Needs verification (32)
+## Needs verification (31)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -122,9 +123,8 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | ye-sha-30a-yt-05 | 30a | אמר לו כי טוב | Jerusalem Talmud Shabbat 2:5 | Local JT Shabbat 2:5 has no "עשה משפט וצדקה" passage. |
 | ye-sha-31a-mid-02 | 31a | דעלך סני לחברך לא תעביד | Sifra, Kedoshim, Chapter 4 | Sifra, Kedoshim, Chapter 4 (local since Batch 3b) has R. Akiva's "ואהבת לרעך כמוך, כלל גדול", not Hillel's "דעלך סני"; the Hillel line is credited at 31a:1 via an existing link. |
 | ye-sha-31a-mid-03 | 31a | אמונת זה סדר זרעים | Shemot Rabbah 19 | Shemot Rabbah 19 (local since Batch 3b) has no matching passage. |
-| ye-sha-31b-mid-01 | 31b | שכן בלשון יוני | Bereshit Rabbah 89 | No "בלשון יוני" passage in local Bereshit Rabbah 89. |
-| ye-sha-31b-mid-03 | 31b | שכן בלשון יוני | Vayikra Rabbah 26 | No "בלשון יוני" passage in local Vayikra Rabbah 26. |
-| ye-sha-31b-mid-05 | 31b | שכן בלשון יוני | Bamidbar Rabbah 14 | No "בלשון יוני" passage in local Bamidbar Rabbah 14. |
+| ye-sha-31b-mid-01 | 31b | שכן בלשון יוני | Bereshit Rabbah 99 | The print reads ב"ר פצ"ט (D-079). Bereshit Rabbah 99 is not cached, added to the fetch (D-079). |
+| ye-sha-31b-mid-05 | 31b | שכן בלשון יוני | Aggadat Bereshit 15 | The print reads אגד"ב פט"ו, Aggadat Bereshit, not Bamidbar Rabbah (D-079). Aggadat Bereshit 15 is not cached, added to the fetch (D-079). |
 | ye-sha-32a-mid-01 | 32a | נפל תורא | Bereshit Rabbah 91 | Bereshit Rabbah 91 (local) has no "נפל תורא" passage. |
 | ye-sha-32a-yt-01 | 32a | נפל תורא | Jerusalem Talmud Shabbat 2:6 | JT Shabbat 2:6 (local since Batch 3b) has no "נפל תורא" passage. |
 | ye-sha-32a-mid-02 | 32a | לעולם אל יעמוד אדם | Midrash Tanchuma, Vayishlach 8 | Midrash Tanchuma, Vayishlach 8 (local since Batch 3b) has the vow and the crumbling-house lines (used for 32b:2), but not "לעולם אל יעמוד אדם במקום סכנה". |
@@ -179,7 +179,8 @@ The D-071 fetch settles both queued rows. One new parallel: 35a:3 → Sifra, She
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 32 = unreadable 4 + source/edition/chapter mismatch 28 + likely slip / re-check 0. Recorded only (non-error): 42.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 31 = unreadable 4 + source/edition/chapter mismatch 25 + likely slip / re-check 2. Recorded only (non-error): 42.
 
 - Unreadable / corrupted print (4): `ye-sha-32a-mid-04`, `ye-sha-32b-mid-09`, `ye-sha-32b-mid-13`, `ye-sha-35b-yt-03`
-- Source / edition / chapter mismatch (28): `ye-sha-29b-yt-02`, `ye-sha-30a-mid-03`, `ye-sha-30a-mid-05`, `ye-sha-30a-mid-08`, `ye-sha-30a-mid-10`, `ye-sha-30a-mid-13`, `ye-sha-30a-yt-05`, `ye-sha-31a-mid-02`, `ye-sha-31a-mid-03`, `ye-sha-31b-mid-01`, `ye-sha-31b-mid-03`, `ye-sha-31b-mid-05`, `ye-sha-32a-mid-01`, `ye-sha-32a-yt-01`, `ye-sha-32a-mid-02`, `ye-sha-32b-mid-05`, `ye-sha-33b-mid-01`, `ye-sha-33b-mid-02`, `ye-sha-33b-mid-07`, `ye-sha-34b-bv-01`, `ye-sha-35a-mid-07`, `ye-sha-35a-mid-08`, `ye-sha-35a-mid-09`, `ye-sha-35b-bv-01`, `ye-sha-35b-bv-02`, `ye-sha-35b-tos-01`, `ye-sha-35b-yt-04`, `ye-sha-35b-tos-02`
+- Source / edition / chapter mismatch (25): `ye-sha-29b-yt-02`, `ye-sha-30a-mid-03`, `ye-sha-30a-mid-05`, `ye-sha-30a-mid-08`, `ye-sha-30a-mid-10`, `ye-sha-30a-mid-13`, `ye-sha-30a-yt-05`, `ye-sha-31a-mid-02`, `ye-sha-31a-mid-03`, `ye-sha-32a-mid-01`, `ye-sha-32a-yt-01`, `ye-sha-32a-mid-02`, `ye-sha-32b-mid-05`, `ye-sha-33b-mid-01`, `ye-sha-33b-mid-02`, `ye-sha-33b-mid-07`, `ye-sha-34b-bv-01`, `ye-sha-35a-mid-07`, `ye-sha-35a-mid-08`, `ye-sha-35a-mid-09`, `ye-sha-35b-bv-01`, `ye-sha-35b-bv-02`, `ye-sha-35b-tos-01`, `ye-sha-35b-yt-04`, `ye-sha-35b-tos-02`
+- Likely slip / re-check (2): `ye-sha-31b-mid-01`, `ye-sha-31b-mid-05`

@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "9 net-new parallels and 31 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
+    "10 net-new parallels and 32 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-55a-68a.review.md.",
     "Tosefta corroborations rest on verified local text (Lieberman); new Tosefta targets are recorded only (D-052).",
     "D-071: one new parallel (60a) and three corroborations (55a, 55b, 56a) after the wording pass over the held rows.",
     "D-072: 56b:14 credited at JT Avodah Zarah 1:2:8, from the D-071 fetch."
@@ -123,6 +123,33 @@
       "note": null,
       "verification": "Vayikra Rabbah 16:1 reads Isaiah 3:16 phrase by phrase: \"יען כי גבהו בנות ציון ותלכנה נטויות גרון ומשקרות עינים … שהיתה אחת מהן לובשת תכשיטיה והיתה מטה גרונה\" = Bavli 62b:19 (Rava son of Rav Ilai on the same verse).",
       "numberingNote": "Yefeh Einayim prints פ\"ט ויקרא רבה; the passage on \"ומשקרות עינים\" is Vayikra Rabbah 16:1."
+    },
+    {
+      "id": "ye-sha-64b-yt-05",
+      "seedIds": [
+        "ye-sha-64b-yt-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "64b",
+        "startSegment": 10,
+        "endSegment": 11,
+        "canonicalRef": "Shabbat 64b:10-11"
+      },
+      "sourceAnchor": "איידי דתנא זקינה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 6:5:2",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "6:5",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "ובירושלמי ה\"א מבואר דשניהם לאיסור",
+      "note": null,
+      "verification": "JT Shabbat 6:5:2: \"ובלבד שלא תצא לא ילדה בשלזקינה ולא זקינה בשלילדה\" = the baraita at Bavli 64b:10, \"ובלבד שלא תצא ילדה בשל זקנה וזקנה בשל ילדה\", which 64b:11 explains. Yefeh Einayim: in the Yerushalmi both are forbidden (D-079).",
+      "numberingNote": "Yefeh Einayim prints ה\"א; Sefaria/Guggenheimer numbering is 6:5:2."
     },
     {
       "id": "ye-sha-64b-yt-04",
@@ -393,8 +420,18 @@
       "anchorLine": "Shabbat 64b:13",
       "sourceAnchor": "ר' ענני בר ששון",
       "existingId": "p-shabbat-64b.3_7--jerusalem-talmud-shabbat-6.1.11",
-      "rawCitation": "ירושלמי (לעיל נ\"ח)",
+      "rawCitation": "בירושלמי ר' אינני בר סיסיי משמיה דר' אליעזר ובר פלוגתי' ר' לייא בשם ר\"ש בר חייא",
       "verification": "JT 6:1:11: \"רבי אנייני בר סוסיי אמר משום רבי ליעזר. כל מקום שאמרו. לא תצא … מותרת לצאת בו בחצר … ובכבול ובפיאה נכרית בחצר\" (Bavli 64b:12-14, \"רבי ענני בר ששון\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-64b-yt-01"
+      ],
+      "anchorLine": "Shabbat 64b:15",
+      "sourceAnchor": "והדוה בנדתה",
+      "existingId": "p-shabbat-64b.15--jerusalem-talmud-gittin-9.11.3",
+      "rawCitation": "ירושלמי גיטין פ\"ט הי\"א (הגרל\"ב)",
+      "verification": "JT Gittin 9:11:3: \"כתיב והדוה בנידתה … זקינים הראשונים היו אומרים. תהא בנידתה. לא תכחול ולא תפקוס עד שתבוא במים. אמר להן רבי עקיבה\" (Bavli 64b:15). The print has this citation at \"והדוה בנדתה\", פ\"ט הי\"א (D-079)."
     },
     {
       "seedIds": [
@@ -403,9 +440,8 @@
       "anchorLine": "Shabbat 64b:16",
       "sourceAnchor": "כ\"מ שאסרו",
       "existingId": "p-shabbat-64b.16--jerusalem-talmud-kilayim-9.1.9",
-      "rawCitation": "כלאים פ\"ט ה\"ה",
-      "verification": "JT Kilayim 9:1:9: \"רב אמר כל שהוא אסור מפני מראית העין אפילו בחדרי חדרים אסור\" (Bavli 64b:16).",
-      "numberingNote": "Yefeh Einayim prints כלאים פ\"ט ה\"ה; Sefaria/Guggenheimer numbering is 9:1:9."
+      "rawCitation": "ירושלמי כלאים פ\"ט ה\"א",
+      "verification": "JT Kilayim 9:1:9: \"רב אמר כל שהוא אסור מפני מראית העין אפילו בחדרי חדרים אסור\" (Bavli 64b:16)."
     },
     {
       "seedIds": [

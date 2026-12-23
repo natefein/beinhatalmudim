@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "38 net-new parallels and 40 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
+    "39 net-new parallels and 40 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-11b-26a.review.md.",
     "Batch 2b (D-052): rows resolved against the texts of the Batch 2b fetch; Shabbat 24a (Hebrew + English) is in raw/mh-cache for the curated reverse of the 24a:5 <-> JT Berakhot 4:1:26 pair.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1).",
     "D-068: 13a:4 credited at JT Terumot 1:5:4 after a full-wording search.",
@@ -844,6 +844,33 @@
       "verification": "Mekhilta DeRabbi Yishmael, Tractate Pischa 6:21-23: \"והנתר ממנו עד בקר באש תשרפו … בא הכתוב לתן תחום לבקרו שלבקר\", and R. Yonatan: \"אין שרפת נותר דוחה את יום טוב\" = Bavli 24b:6 \"עד בקר … בא הכתוב ליתן לו בקר שני לשריפתו\" (the reason for the mishnah \"אין מדליקין בשמן שריפה ביום טוב\", 24b:5)."
     },
     {
+      "id": "ye-sha-13a-mid-02",
+      "seedIds": [
+        "ye-sha-13a-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "13a",
+        "startSegment": 10,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 13a:10"
+      },
+      "sourceAnchor": "אפי' שום קורבה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Acharei Mot, Chapter 13:15",
+        "work": "Sifra, Acharei Mot, Chapter",
+        "section": "13",
+        "startSegment": 15,
+        "endSegment": 15,
+        "heRef": "ספרא, אחרי מות, פרק יג ט״ו"
+      },
+      "rawCitation": "בת\"כ אחרי פי\"ג דריש לא תקרב דאפי' קריבה אסור",
+      "note": null,
+      "verification": "Sifra, Acharei Mot, Chapter 13:15: \"אין לי אלא שלא יגלה, מנין שלא יקרב? תלמוד לומר לא תקרב … מנין לכל העריות בל תקרבו בל תגלו? תלמוד לומר לא תקרבו לגלות\" (Bavli 13a:10, Ulla: \"אפילו שום קורבה אסור\"). The print reads פי\"ג and quotes \"דריש לא תקרב דאפי' קריבה אסור\" (D-079)."
+    },
+    {
       "id": "ye-sha-13b-mid-01",
       "seedIds": [
         "ye-sha-13b-mid-01"
@@ -1064,7 +1091,7 @@
       "anchorLine": "Shabbat 13a:2",
       "sourceAnchor": "רשב\"ג אומר",
       "existingId": "p-shabbat-13a.2--jerusalem-talmud-shabbat-1.3.9",
-      "rawCitation": "פלוגתא דר\"מ ור\"ש",
+      "rawCitation": "בירושלמי איתא גבי זב פרוש עם זב ע\"ה פלוגתא דב\"ש וב\"ה",
       "verification": "JT 1:3:9: \"רבי שמעון בן לעזר אומר. ראה עד איכן פרצה טהרה\" (Bavli 13a:2)."
     },
     {
@@ -1417,9 +1444,8 @@
       "anchorLine": "Shabbat 13a:4",
       "sourceAnchor": "העוף עולה",
       "existingId": "p-shabbat-13a.4--jerusalem-talmud-terumot-1.5.4",
-      "rawCitation": "תרומות פ\"ח ה\"ה",
-      "verification": "JT Terumot 1:5:4: \"העוף עולה על השולחן עם הגבינה ואינו נאכל כדברי בית שמאי ובית הלל אומרים לא עולה ולא נאכל\" (Bavli 13a:4).",
-      "numberingNote": "The seed reads תרומות פ\"ח ה\"ה, but JT Terumot 8 (all of it local) has no such passage; the wording is at 1:5:4 (D-054). פ\"ח may be פ\"א in the print; not checked against the scan."
+      "rawCitation": "ירושלמי תרומות פ\"א ה\"ה (הגרל\"ב)",
+      "verification": "JT Terumot 1:5:4: \"העוף עולה על השולחן עם הגבינה ואינו נאכל כדברי בית שמאי ובית הלל אומרים לא עולה ולא נאכל\" (Bavli 13a:4)."
     },
     {
       "seedIds": [

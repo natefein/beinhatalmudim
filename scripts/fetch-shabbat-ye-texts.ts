@@ -400,6 +400,12 @@ const MIDRASH_SECTIONS_BATCH12C = [
 ];
 /** D-078: the Bavli's own discussion of Rav's saying in 149b:2, needed for its contrast note. */
 const OTHER_BAVLI_D078 = ['Bava Metzia 75a'];
+/** D-079: three Midrash citations read correctly for the first time in the photographed print. */
+const MIDRASH_SECTIONS_D079 = [
+  'Bereshit Rabbah 99', // 31b שכן בלשון יוני (פצ"ט; first transcribed as פ"ט)
+  'Aggadat Bereshit 15', // 31b שכן בלשון יוני (אגד"ב פט"ו; first transcribed as Bamidbar Rabbah 14)
+  'Sifra, Metzora Parashat Zavim, Chapter 9', // 64b והדוה בנדתה (ספרא מצורע, בסופו)
+];
 /** The 59a re-check found Zavim Chapter 7 is on the niddah; the zav (Lev. 15:6) passage is earlier. */
 const MIDRASH_SECTIONS_BATCH7 = [
   'Sifra, Bechukotai, Chapter 12', // 68a דהתם נמי (בת"כ בחקתי פי"ב)
@@ -524,7 +530,7 @@ export function shabbatYeJobs(): Job[] {
     });
   }
   for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9, ...OTHER_BAVLI_BATCH9D, ...OTHER_BAVLI_D071, ...OTHER_BAVLI_BATCH11, ...OTHER_BAVLI_BATCH11C, ...OTHER_BAVLI_BATCH12, ...OTHER_BAVLI_BATCH12C, ...OTHER_BAVLI_D078]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9, ...MIDRASH_SECTIONS_BATCH9C, ...MIDRASH_SECTIONS_BATCH9D, ...MIDRASH_SECTIONS_BATCH10, ...MIDRASH_SECTIONS_D071, ...MIDRASH_SECTIONS_BATCH11, ...MIDRASH_SECTIONS_BATCH11C, ...MIDRASH_SECTIONS_BATCH12, ...MIDRASH_SECTIONS_BATCH12C]) {
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9, ...MIDRASH_SECTIONS_BATCH9C, ...MIDRASH_SECTIONS_BATCH9D, ...MIDRASH_SECTIONS_BATCH10, ...MIDRASH_SECTIONS_D071, ...MIDRASH_SECTIONS_BATCH11, ...MIDRASH_SECTIONS_BATCH11C, ...MIDRASH_SECTIONS_BATCH12, ...MIDRASH_SECTIONS_BATCH12C, ...MIDRASH_SECTIONS_D079]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,

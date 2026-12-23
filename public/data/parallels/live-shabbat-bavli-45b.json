@@ -65,7 +65,12 @@
         "source": "yefeh-einayim",
         "note": "אלו הן מדבריות"
       }
-    ]
+    ],
+    "contrast": {
+      "kind": "details",
+      "en": "On animals grazing far off: in the Bavli Rabbi counts even those away from Passover until the rains as domestic. In the Yerushalmi he permits slaughtering either kind once inside the limit after dark; R. Zeira extends this to vessels.",
+      "he": "על בהמות הרועות מחוץ לתחום: בבבלי רבי מונה בין הבייתות גם את היוצאות בפסח ונכנסות ברביעה. בירושלמי הוא מתיר לשחוט אלו ואלו אם נכנסו לתחום משחשיכה, ורבי זעירא לומד מזה שגם כלי מותר בטלטול."
+    }
   },
   {
     "id": "p-shabbat-45b.1_11--jerusalem-talmud-maasrot-1.5.4_5",
@@ -136,7 +141,7 @@
     ]
   },
   {
-    "id": "p-shabbat-45b.2--beitzah-40a.14_16",
+    "id": "p-shabbat-45b.2--beitzah-40a.14",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Shabbat",
@@ -150,20 +155,22 @@
       "book": "Beitzah",
       "sectionId": "40a",
       "startSegment": 14,
-      "endSegment": 16,
-      "canonicalRef": "Beitzah 40a:14-16"
+      "endSegment": 14,
+      "canonicalRef": "Beitzah 40a:14"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
     "note": null,
-    "sourceAnchor": "אין משקין",
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.40a.14-16",
-    "reverseId": "p-beitzah-40a.14_16--shabbat-45b.2",
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.40a.14",
+    "reverseId": "p-beitzah-40a.14--shabbat-45b.2",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-shabbat-45b.2--tosefta-avodah-zarah-7.4",

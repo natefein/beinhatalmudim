@@ -38,7 +38,15 @@ const PRIMARY_MISHNAH_TYPE: Record<Talmud, string> = {
 };
 
 const BLOCKED_MIDRASH = new Set<string>(MIDRASH_BLOCKLIST);
-const isShippable = (c: Cluster) => isOption1(c) && c.links.every((l) => l.src.start != null && l.tgt.start != null);
+/**
+ * Single-line Mesoret HaShas links, published one by one after both texts were read (D-079). Option 1 (D-026) leaves
+ * single-line links out as a rule; this list is the only way around it. Keyed by Sefaria link id.
+ */
+export const VERIFIED_SINGLE_LINE_LINKS: ReadonlyMap<string, string> = new Map([
+  ['5b225c7a87ca670017e7a2f6', 'Shabbat 45b:2 <> Beitzah 40a:14'], // the mishnah "אין משקין ושוחטין את המדבריות", quoted on 45b
+]);
+const isVerifiedSingleLine = (c: Cluster) => c.links.length === 1 && VERIFIED_SINGLE_LINE_LINKS.has(c.links[0]!.id);
+const isShippable = (c: Cluster) => (isOption1(c) || isVerifiedSingleLine(c)) && c.links.every((l) => l.src.start != null && l.tgt.start != null);
 const lines = (amud: string, [lo, hi]: readonly [number, number]) => (lo === hi ? `${amud}:${lo}` : `${amud}:${lo}-${hi}`);
 
 export interface LiveTractateBundle {

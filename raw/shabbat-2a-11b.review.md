@@ -1,6 +1,6 @@
 # Yefeh Einayim on Shabbat 2a–11b — review (Batches 1 and 1b)
 
-Reviewed 2026-12-21 against local text only (no network). Batch 1b re-checked the held rows against the texts fetched by `scripts/fetch-shabbat-ye-texts.ts` into `raw/ye-sources/` (gitignored). 91 seed rows = 24 approved + 25 behind the 23 corroborations + 20 still needing verification + 12 Yalkut/Mishnah + 13 rows in lexical or principle lists. Status: approved (`raw/shabbat-2a-11b.approved.json`).
+Reviewed 2026-12-21 against local text only (no network). Batch 1b re-checked the held rows against the texts fetched by `scripts/fetch-shabbat-ye-texts.ts` into `raw/ye-sources/` (gitignored). 91 seed rows = 24 approved + 25 behind the 23 corroborations + 18 still needing verification + 12 Yalkut/Mishnah + 13 rows in lexical or principle lists + 2 rows closed from the print (D-079). Status: approved (`raw/shabbat-2a-11b.approved.json`).
 
 Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-einayim.json`).
 
@@ -80,19 +80,16 @@ Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-eina
 | Shabbat 11b:4 | `p-shabbat-11b.1_13--jerusalem-talmud-maasrot-4.2.1` | מפני שהוא מחזיר | JT Maasrot 4:2:1 (mishnah): "שותין על הגת … על החמין חייב ועל הצונין פטור מפני שהוא מחזיר את המותר" = Bavli 11b:4. Printed (Vilna) Ma'asrot 4:3; the same mishnah is Guggenheimer 4:2:1. |
 | Shabbat 3a:2 | `p-shabbat-3a.1_6--jerusalem-talmud-shabbat-11.2.5` | ומפיס מורסא | JT 11:2:5: "המיפיס מורסא בשבת. אם לעשות לה פה חייב. אם להוציא ממנה הליחה פטור. אמר רבי יוחנן. לית כאן פטור אלא מותר" and the snake after it (Bavli 3a:2, Shmuel's three cases of "פטור ומותר"). Yefeh Einayim prints פי"ד ה"ג; JT Shabbat 14 (complete locally) has no such passage. The list of cases that are "פטור אלא מותר" is 11:2:5; JT Berakhot 2:6:3, credited separately on 3a:2, only mentions the abscess (D-068). |
 
-## Needs verification (17)
+## Needs verification (14)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
 | ye-sha-3b-yt-02 | 3b | היתה ידו מלאה פירות | Jerusalem Talmud Eruvin 10:3 | JT Eruvin 10:3:2 / 10:3:4 state R. Yehudah's rule on the air of ten handbreadths, but not the hand-full-of-fruit case. Not clean enough to pin. |
-| ye-sha-6a-bv-01 | 6a | צדי רה"ר | Ketubot ? | Ketubot daf unreadable in the scan (פ"ו. or ל"א:). |
-| ye-sha-6a-yt-02 | 6a | ארבע רשויות לשבת | Jerusalem Talmud Shabbat 11:1 | Local JT Shabbat 11 never mentions the four domains; the passage is JT 1:1:23 (already corroborated at 6a:9). |
+| ye-sha-6a-bv-01 | 6a | צדי רה"ר | Ketubot 86a | The print reads כתובות פ"ו. (הגרל"ב) clearly (D-079). Ketubot 86a (local) has nothing on the sides of the public domain. |
 | ye-sha-6b-bv-01 | 6b | הבקעה בימות החמה | ? | Work unreadable ("top of page ג"). |
 | ye-sha-7b-yt-04 | 7b | באנו למחלוקת ר"מ ורבנן | Jerusalem Talmud Eruvin 10:6 | Best JT Eruvin 10:6 candidate is 10:6:6 (R. Meir, "את רואה את הכותל כגמוס"); JT Shabbat 11:3:2 states the same R. Meir / Sages dispute. Not clean enough to pin. |
 | ye-sha-8b-yt-02 | 8b | אי אסקופה מאי | Jerusalem Talmud Shabbat 11:2 | Local JT Shabbat 11 never mentions the threshold (אסקופה). |
 | ye-sha-8b-yt-03 | 8b | ובלבד שלא יחליפו | Jerusalem Talmud Eruvin 9:? | JT Eruvin 9 (complete locally) has no "יחליפו". R. Yochanan's ruling with "ובלבד שלא יחליף" stands twice in JT Eruvin: 1:1:26, on a threshold ten high and less than four wide (the closer one), and 10:4:2. The print gives only the chapter name כל גגות, which fits neither, so the row is not forced onto one of them. |
-| ye-sha-9b-yt-03 | 9b | אסור לטעום | Jerusalem Talmud Shabbat 1:2 | No tasting-before-Minchah passage in JT Shabbat 1:2 (it is JT Berakhot 4:1:16, approved). |
-| ye-sha-9b-yt-06 | 9b | סמוך למנחה גדולה | Jerusalem Talmud Berakhot 4:1 | JT Berakhot 4:1:16 (six hours = מנחה גדולה) is inferred only; the approved 9b:3 pair already points there. |
 | ye-sha-10a-yt-01 | 10a | מרחץ שאמרו | Jerusalem Talmud Berakhot ? | "מרחץ שאמרו" not found in local JT Berakhot. |
 | ye-sha-10a-yt-02 | 10a | מרחץ שאמרו | Jerusalem Talmud Shabbat 1:2 | "מרחץ שאמרו" not found in JT Shabbat 1:2 (1:2:4 is about when bathing begins, Bavli 9b:6, already corroborated). |
 | ye-sha-10a-yt-03 | 10a | אבל הזומי והיגי | Jerusalem Talmud Shabbat 1:2 | The anchor is Bavli 7a:7 (היזמי והיגי); no matching segment in local JT Shabbat 1. |
@@ -102,10 +99,12 @@ Seed: 91 citation rows + 3 Rashi/Tosafot anchors (`raw/shabbat-2a-11b.yefeh-eina
 | ye-sha-11a-mid-04 | 11a | יפה תענית | Bereshit Rabbah 17 | No matching passage in local Bereshit Rabbah 17 (the parallel is BR 44:12, approved). |
 | ye-sha-11a-mid-06 | 11a | יפה תענית | Midrash Tanchuma ? | Tanchuma parasha unreadable. The same saying is in Tanchuma, Bereshit 2:10, with the printed siman ב'; a look at the parasha name in the scan would settle it. |
 
-## Recorded, not ingested (25)
+## Recorded, not ingested (27)
 
 - Yalkut Shimoni (10): recorded but not resolved, as for Berakhot.
 - Mishnah Eduyot 2:5, 2:3 (2): no Mishnah-target category (only Shared Mishnah between the Talmuds).
+- 6a "ארבע רשויות לשבת" → JT Shabbat 11:5 (1 row): the print reads פ' הזורק ה"ה, not ה"א. It is cited inside a discussion of Rashi, for carrying from one karmelit to another (JT 11:5:5), not as a parallel of 6a:9 (D-079).
+- 9b "סמוך למנחה גדולה" → JT Berakhot 4:1 (1 row): the print has no Berakhot citation at this dibbur; the row came from an earlier misreading (D-079).
 - 11a "באמת אמרו" cross-Shas list (1 row): a lexical list of "באמת אמרו" occurrences, not parallels (Berakhot threshold).
 - 3a "אר"ח בר גמדא" — Pesachim 64a; Chullin 30b; ? (3 rows): A list of R. Chiyya bar Gamda's formula "נזרקה מפי חבורה": Pesachim 64a:10 shares only the formula (about Pesach, not Shabbat); Chullin 30b has no occurrence locally; the third ref is unreadable.
 - 3b "בקנסו שוגג אטו מזיד" — Eruvin 108b; Eruvin 100a; Gittin 53b; JT Terumot 2:3; JT Peah 4:2; JT Peah 1:?; JT Orlah 3:6; JT Shabbat 3:1 (8 rows): A cross-Shas list of the principle "קנסו שוגג אטו מזיד" (e.g. the same stock line on Eruvin 100a:15 and Gittin 53b:7; JT Orlah 3:6:2 "קנסו בשוגג מפני מזיד"), not parallels of this sugya. Eruvin 108b does not exist (Eruvin ends at 105a): likely Eruvin 100a/100b or 101b, not guessed.
@@ -129,8 +128,7 @@ The held rows were searched by their wording in every local work, and the cited 
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 17 = unreadable 6 + source/edition/chapter mismatch 9 + likely slip / re-check 2. Recorded only (non-error): 25.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 14 = unreadable 5 + source/edition/chapter mismatch 9 + likely slip / re-check 0. Recorded only (non-error): 27.
 
-- Unreadable / corrupted print (6): `ye-sha-6a-bv-01`, `ye-sha-6b-bv-01`, `ye-sha-8b-yt-03`, `ye-sha-10a-yt-01`, `ye-sha-11a-mid-03`, `ye-sha-11a-mid-06`
-- Source / edition / chapter mismatch (9): `ye-sha-3b-yt-02`, `ye-sha-7b-yt-04`, `ye-sha-8b-yt-02`, `ye-sha-9b-yt-06`, `ye-sha-10a-yt-02`, `ye-sha-10a-yt-03`, `ye-sha-10b-mid-01`, `ye-sha-11a-mid-02`, `ye-sha-11a-mid-04`
-- Likely slip / re-check (2): `ye-sha-6a-yt-02`, `ye-sha-9b-yt-03`
+- Unreadable / corrupted print (5): `ye-sha-6b-bv-01`, `ye-sha-8b-yt-03`, `ye-sha-10a-yt-01`, `ye-sha-11a-mid-03`, `ye-sha-11a-mid-06`
+- Source / edition / chapter mismatch (9): `ye-sha-3b-yt-02`, `ye-sha-6a-bv-01`, `ye-sha-7b-yt-04`, `ye-sha-8b-yt-02`, `ye-sha-10a-yt-02`, `ye-sha-10a-yt-03`, `ye-sha-10b-mid-01`, `ye-sha-11a-mid-02`, `ye-sha-11a-mid-04`

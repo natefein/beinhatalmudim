@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 39a–49b — review (Batch 4)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 84 seed rows = 23 behind the 20 net-new parallels + 30 behind the 29 corroborations + 13 still needing verification + 18 recorded only. Status: approved (`raw/shabbat-39a-49b.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 84 seed rows = 22 behind the 19 net-new parallels + 31 behind the 29 corroborations + 11 still needing verification + 20 recorded only. Status: approved (`raw/shabbat-39a-49b.approved.json`).
 
 Seed: 84 citation rows + 10 Tosafot anchors (`raw/shabbat-39a-49b.yefeh-einayim.json`). The 39a note "כל ששורין / בחמה כ\"ע" is Rishonim discussion with an internal reference to 38b and is not a row.
 
-## Net-new parallels (20) — provenance `yefeh-einayim`
+## Net-new parallels (19) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -14,7 +14,6 @@ Seed: 84 citation rows + 10 Tosafot anchors (`raw/shabbat-39a-49b.yefeh-einayim.
 | Shabbat 43a:9 | Jerusalem Talmud Shabbat 18:2:2 | כופין את הסל | Bavli 43a:9 "כופין את הסל לפני האפרוחין שיעלו וירדו … והתניא, אסור לטלטלו" = JT 18:2:2 "כופין סל לפני האפרוחין שיעלו ושירדו. ותני עלה. עלו מאיליהן אסור לטלטלה". Yefeh Einayim prints פי"ח ה"ג; Sefaria/Guggenheimer numbering is 18:2:2. |
 | Shabbat 45a:3 | Jerusalem Talmud Shabbat 3:6:2 | חיטים שזרען בקרקע | Bavli 45a:3 (Resh Lakish asks R. Yochanan about "חטים שזרען בקרקע וביצים שתחת תרנגולת") = JT 3:6:2 "התיב ריש לקיש. הרי חטין בזריעה … הרי בצים לאפרוחים" (with "עיטורי סוכה", Yefeh Einayim's second 45a row). |
 | Shabbat 45a:5 | Jerusalem Talmud Beitzah 4:2:2 | ושוין בסוכת החג | Bavli 45a:5 "אין נוטלין עצים מן הסוכה ביום טוב אלא מן הסמוך לה … ואם התנה עליה הכל לפי תנאו" = JT Beitzah 4:2:2 "אין נוטלין עצים מן הסוכה אלא מן הסמוך לה … אבל אם היתנה. מותר". Yefeh Einayim prints ביצה פ"ד ה"א; the passage is Sefaria/Guggenheimer 4:2:2. |
-| Shabbat 45b:2 | Beitzah 40a:14-16 | אין משקין | Bavli 45b:2 quotes the mishnah "אין משקין ושוחטין את המדבריות, אבל משקין ושוחטין את הבייתות" and the baraita "אלו הן מדבריות … רבי אומר: אלו ואלו בייתות הן" = Beitzah 40a:14 (mishnah) and 40a:16 (baraita). |
 | Shabbat 46b:4 | Shabbat 157a:5 | מפירין נדרים | Bavli 46b:4 quotes "מפירין נדרים בשבת ונשאלין לנדרים שהן לצורך השבת" = the mishnah at Shabbat 157a:5. |
 | Shabbat 47a:7 | Devarim Rabbah 3:1 | המחזיר קני מנורה | Devarim Rabbah 3:1: "המרכיב קני מנורה בשבת חיב חטאת … כאדם שבונה בשבת" = Bavli 47a:7 "המחזיר קנה מנורה בשבת — חייב חטאת". |
 | Shabbat 47b:4 | Jerusalem Talmud Shabbat 3:8:2 | ניצוצות אין בהם ממש | Bavli 47b:4 "והא קמבטל כלי מהיכנו! … ניצוצות אין בהן ממש" = JT 3:8:2 "כאן שיש לו צורך בשמן. וכאן אין לו צורך בניצוצות". Yefeh Einayim prints פ"ג ה"ו; Sefaria/Guggenheimer numbering is 3:8:2. |
@@ -60,10 +59,10 @@ Seed: 84 citation rows + 10 Tosafot anchors (`raw/shabbat-39a-49b.yefeh-einayim.
 | Shabbat 49a:2 | `p-shabbat-49a.1_14--jerusalem-talmud-shabbat-4.1.7` | לחין מחמת עצמן | JT 4:1:7: "לא סוף דבר לחין. אפילו יבישין שנתלחלחו" (Bavli 49a:2). |
 | Shabbat 49a:12 | `p-shabbat-49a.11_12--jerusalem-talmud-shabbat-4.2.1` | ראב"ע אומר | JT 4:2:1 (mishnah): "אלעזר בן עזריה אומר. קופה מטה על צדה ונוטל" (Bavli 49a:12). |
 | Shabbat 49b:1 | `p-shabbat-49b.1_15--jerusalem-talmud-shabbat-4.2.8` | אמר רבי ישמעאל ברבי יוסי | JT 4:2:8: "רבי חנינה בשם רבי ישמעאל בירבי יוסי. אבא שלחא הוה … קשרו לכם ראשי גיזיות ואתם מותרין לטלטלן למחר" — "למחר" shows it was on Shabbat, as Yefeh Einayim reads it (Bavli 49a:14-49b:1). |
-| Shabbat 45b:2 | `p-shabbat-45b.1_11--jerusalem-talmud-beitzah-5.8.2` | אלו הן מדבריות | JT Beitzah 5:8:2: "אילו הן המדבריות. אילו שהן יוצאות בפסח ונכנסות ברביעה … רבי אומר" — the baraita "בשינוי" — after the mishnah "אין משקין ושוחטין את המדבריות" (5:8:1) (Bavli 45b:2). Yefeh Einayim cites "סוף ביצה" (seeded as 5:7, and the mishnah row as 5:1); Sefaria/Guggenheimer numbering is 5:8:1-2. |
+| Shabbat 45b:2 | `p-shabbat-45b.1_11--jerusalem-talmud-beitzah-5.8.2` | אלו הן מדבריות | JT Beitzah 5:8:2: "אילו הן המדבריות. אילו שהן יוצאות בפסח ונכנסות ברביעה … רבי אומר" — the baraita "בשינוי" — after the mishnah "אין משקין ושוחטין את המדבריות" (5:8:1) (Bavli 45b:2). |
 | Shabbat 49b:7 | `p-shabbat-49b.8--jerusalem-talmud-shabbat-7.2.2` | כנגד מלאכה מלאכתו | JT 7:2:2: "כנגד ארבעים חסר אחת מלאכה שכתוב בתורה … וביום השביעי עצרת … לא תעשה מלאכה. הרי זה בא להשלים" (Bavli 49b:7-8). |
 
-## Needs verification (13)
+## Needs verification (11)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -77,11 +76,9 @@ Seed: 84 citation rows + 10 Tosafot anchors (`raw/shabbat-39a-49b.yefeh-einayim.
 | ye-sha-45a-bv-02 | 45a | ושוין בסוכת החג | Kiddushin 18b | Kiddushin 18b (local since Batch 4b) has only "ושוין שמוכרה …"; no sukkah or הוקצה passage. |
 | ye-sha-45a-mid-01 | 45a | ושוין בסוכת החג | Midrash Tanchuma, Nasso 29 | Midrash Tanchuma, Nasso 29:1 (local) is on leftover Chanukah oil ("כיון שהקצה למצוה, אסור להשתמש ממנו"): the same principle, not the sukkah passage; not clean enough. The scan cites it ("ועי' … לענין נ"ח") for the הוקצה למצוה analogy on Chanukah oil, not as a sukkah parallel (D-055). |
 | ye-sha-45a-mid-02 | 45a | ושוין בסוכת החג | Pesikta Rabbati 3 | Pesikta Rabbati 3:1 (local since Batch 4b) has the same leftover-Chanukah-oil passage as Tanchuma Nasso 29:1 ("כיון שהוקצה למצוה אסור להשתמש הימנו"): the same principle, not the sukkah passage; held with it. The scan cites it ("ועי' … לענין נ"ח") for the הוקצה למצוה analogy on Chanukah oil, not as a sukkah parallel (D-055). |
-| ye-sha-45a-yt-04 | 45a | בעא מיניה ר"ש פצעילי | Jerusalem Talmud Shabbat 3:6 | JT Shabbat 3 (local) has no "פצעילי" passage; the passage is JT Beitzah 4:1:5, credited through the corroboration above. |
-| ye-sha-45b-bv-02 | 45b | אלו הן מדבריות | Eruvin 48b | Eruvin 48b (local) has no מדבריות / בייתות passage. The baraita stands at Beitzah 40a:16, credited on 45b:2 from the row above (ביצה מ.). |
 | ye-sha-49a-yt-02 | 49a | לא בתבן | Jerusalem Talmud Shabbat 4:1 | JT 4:1:5 (local) explains why straw is barred ("ההן תבן בעל פקדון הוא"); Bavli 49a:3 asks only whether "לחין" means wet of itself; related, not clean enough. |
 
-## Recorded, not ingested (18)
+## Recorded, not ingested (20)
 
 - Yalkut Shimoni (4): 40b ילקוט עקב תתנ"ד, 49a ילקוט תהלים תשע"ה, 49b ילקוט וישב קמ"ו, 49b ילקוט ויקהל ת"ח — recorded but not resolved, as for Berakhot.
 - Mishnah (1): Mishnah Parah 12:9 (48b) — no Mishnah-target category.
@@ -97,14 +94,17 @@ Seed: 84 citation rows + 10 Tosafot anchors (`raw/shabbat-39a-49b.yefeh-einayim.
 - 43a "מיגו דאתקצאי" → Sukkah 46b: "מיגו דאיתקצאי לבין השמשות איתקצאי לכולי יומא" (Sukkah 46b:7) is a principle applied to a different case, not a parallel of this sugya (D-049).
 - 44a "לדברי המתיר אסור" → Eruvin 8a: "לדברי המתיר אסור, לדברי האוסר מותר" (Eruvin 8b:17) is the same formula about a different case (D-049, D-071).
 - 44a "לדברי המתיר אסור" → Chullin 75a: "לדברי האוסר מתיר, לדברי המתיר אוסר" (Chullin 75a:15, local since Batch 4b) is the same formula about a different case (D-049).
+- 45b "אין משקין" → Beitzah 40a: The print has no Bavli citation at this dibbur, only ביצה פ"ה ה"ח; the row came from an earlier misreading (D-079). The parallel is real and is published from Mesoret HaShas, Shabbat 45b:2 ↔ Beitzah 40a:14.
+- 45b "אלו הן מדבריות" → Eruvin 41b: The print cites the Ramban on Eruvin 41b, a Rishon, not a passage of Eruvin 48b (D-079).
 - 46b "מוכרי כסות" → Jerusalem Talmud Kilayim 9:3: "מוכרי כסות" is Mishnah Kilayim 9:5 (JT Kilayim 9:3:1), quoted as a mishnah; Mishnah-only.
 - Tosafot anchors (10): תוס' ד"ה וב"ה מתירין (וכ"מ בירושלמי) (39b); תוס' ד"ה מיחם (דבפ' ספק אכל) (41b); תוס' ד"ה אבל נותן (אשר תבושל בו כו') (42b); שם בתוס' (ובירושלמי פ' כירה) (42b); תוס' ד"ה הצלה (דלא גרסי' כו' טבל) (42b); תוס' ד"ה אלא (בירושלמי) (45a); בתוס' ישנים (ורב סבר איפכא) (46a); תוס' ד"ה במה טומנין (בשיל ולא בשיל) (47b); תוס' ד"ה כאלישע (והא דאמר במדרש) (49a); תוס' ד"ה לא אמרו (וא"ת הא אמר) (49b).
 
 ## Folded rows
 
 - 41a "מפני שנחושתה מחממתה" (ye-sha-41a-yt-02) rides with the 41a:7-8 ↔ JT 3:3:14-15 entry, which covers both segments.
-- 40b "ובהכ"ס" → JT Avodah Zarah 3:4 (ye-sha-40b-yt-05) rides with the 40b:9-10 entry; 45b "אין משקין" → JT Beitzah 5:1 (ye-sha-45b-yt-01) rides with the JT Beitzah 5:8:2 corroboration (the mishnah is 5:8:1).
+- 40b "ובהכ"ס" → JT Avodah Zarah 3:4 (ye-sha-40b-yt-05) rides with the 40b:9-10 entry; 45b "אין משקין" → JT Beitzah 5:8 (ye-sha-45b-yt-01) rides with the JT Beitzah 5:8:2 corroboration (the mishnah is 5:8:1).
 - 45a "ושוין בסוכת החג" → JT Shabbat 3:6 (ye-sha-45a-yt-02) is the "עיטורי סוכה" line of JT 3:6:2 and rides with the 45a:3 entry.
+- 45a "בעא מיניה ר"ש פצעילי" → "בירושלמי שם" (ye-sha-45a-yt-04) is the same citation as ye-sha-45a-yt-05: "שם" is ביצה פ"ד ה"א, named in the entry before it (print read in D-079).
 
 ## Anchor placements
 
@@ -124,7 +124,6 @@ JT Eruvin 3 is now complete; it has no "טבל מוכן" reasoning, so 43a:5 sta
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 13 = unreadable 0 + source/edition/chapter mismatch 12 + likely slip / re-check 1. Recorded only (non-error): 18.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 11 = unreadable 0 + source/edition/chapter mismatch 11 + likely slip / re-check 0. Recorded only (non-error): 20.
 
-- Source / edition / chapter mismatch (12): `ye-sha-39b-bv-01`, `ye-sha-41b-bv-02`, `ye-sha-41b-bv-03`, `ye-sha-42a-yt-01`, `ye-sha-42a-bv-01`, `ye-sha-43a-yt-01`, `ye-sha-43a-yt-02`, `ye-sha-45a-bv-02`, `ye-sha-45a-mid-01`, `ye-sha-45a-mid-02`, `ye-sha-45b-bv-02`, `ye-sha-49a-yt-02`
-- Likely slip / re-check (1): `ye-sha-45a-yt-04`
+- Source / edition / chapter mismatch (11): `ye-sha-39b-bv-01`, `ye-sha-41b-bv-02`, `ye-sha-41b-bv-03`, `ye-sha-42a-yt-01`, `ye-sha-42a-bv-01`, `ye-sha-43a-yt-01`, `ye-sha-43a-yt-02`, `ye-sha-45a-bv-02`, `ye-sha-45a-mid-01`, `ye-sha-45a-mid-02`, `ye-sha-49a-yt-02`

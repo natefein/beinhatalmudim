@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "59 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
+    "60 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
     "Batch 3b (D-052): rows resolved against the texts of the Batch 3 fetch.",
     "Shabbat 30a, 32b, 34b and 35b (Hebrew + English) are in raw/mh-cache for the curated reverses of the Yerushalmi Berakhot pairs.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1).",
@@ -1086,6 +1086,33 @@
       "verification": "Midrash Tanchuma, Emor 11:1: \"הן … לשון יוני הוא, הן, חד\" (Bavli 31b:3 \"שכן בלשון יוני קורין לאחת הן\")."
     },
     {
+      "id": "ye-sha-31b-mid-03",
+      "seedIds": [
+        "ye-sha-31b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "31b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 31b:3"
+      },
+      "sourceAnchor": "שכן בלשון יוני",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 27:7",
+        "work": "Vayikra Rabbah",
+        "section": "27",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "ויקרא רבה כ״ז:ז׳"
+      },
+      "rawCitation": "ויק\"ר פכ\"ז",
+      "note": null,
+      "verification": "Vayikra Rabbah 27:7: \"אמר רבי ברכיה הן לשון יוני הוא אחד\" (Bavli 31b:3 \"שכן בלשון יוני קורין לאחת הן\"). The print reads פכ\"ז (D-079)."
+    },
+    {
       "id": "ye-sha-31b-mid-09",
       "seedIds": [
         "ye-sha-31b-mid-09",
@@ -1434,10 +1461,9 @@
         "endSegment": 1,
         "heRef": "שמות רבה י״ב:א׳"
       },
-      "rawCitation": "שמ\"ר פי\"ג",
+      "rawCitation": "שמ\"ר פי\"ב (הגרל\"ב)",
       "note": null,
-      "verification": "Shemot Rabbah 12:1: \"הן אחד, שכן בלשון יוני קורין לאחד הן\" = Bavli 31b:3, \"שכן בלשון יוני קורין לאחת הן\".",
-      "numberingNote": "Yefeh Einayim prints פי\"ג; the passage opens chapter 12."
+      "verification": "Shemot Rabbah 12:1: \"הן אחד, שכן בלשון יוני קורין לאחד הן\" = Bavli 31b:3, \"שכן בלשון יוני קורין לאחת הן\"."
     },
     {
       "id": "ye-sha-31b-mid-08",
@@ -1755,8 +1781,8 @@
       "anchorLine": "Shabbat 31b:10",
       "sourceAnchor": "אמר הקב\"ה",
       "existingId": "p-shabbat-31b.1_10--jerusalem-talmud-shabbat-2.6.10",
-      "rawCitation": "וכ\"ה בירושלמי",
-      "verification": "JT Shabbat 2:6:10: \"אדם הראשון דמו של עולם … וגרמה לו חוה מיתה. לפיכך מסרו מצות נדה לאשה\" (Bavli 31b:10, \"רביעית דם נתתי בכם\"). Both tie the three commandments to blood, the first of the dough and the lamp (JT 2:6:11-12, Bavli 32a:1); the Yerushalmi speaks of Adam and Eve, the Bavli of what was given to each person. Credited through the existing link (D-050); confirmed against the local text in D-075 (D-062)."
+      "rawCitation": "בב\"ר פי\"ז ותנחומא נח ומצורע הטעם בענין אחר ע\"ש דשם הטעם על שנמסרו מצות אלו לאשה וכ\"ה בירושלמי. והכא על עיקר המצות למה הם חמורות ליענש כ\"כ עליהן",
+      "verification": "JT Shabbat 2:6:10: \"אדם הראשון דמו של עולם … וגרמה לו חוה מיתה. לפיכך מסרו מצות נדה לאשה\" (Bavli 31b:10, \"רביעית דם נתתי בכם\"). Both tie the three commandments to blood, the first of the dough and the lamp (JT 2:6:11-12, Bavli 32a:1); the Yerushalmi gives the reason they were given to women, the Bavli the reason their neglect is punished so gravely, as Yefeh Einayim says (D-079). Credited through the existing link (D-050); confirmed against the local text in D-075 (D-062)."
     },
     {
       "seedIds": [

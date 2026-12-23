@@ -7,6 +7,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { TRACTATES, hasTalmud, isCuratedTractate, tractateIdForBookTitle, getTractateSectionIds } from '../src/app/tractates';
+import { VERIFIED_SINGLE_LINE_LINKS } from '../scripts/build-live-tractate-parallels';
 import { ParallelService } from '../src/core/parallelService';
 import { liveParallelsFile, parallelsFile } from '../src/core/paths';
 import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
@@ -153,5 +154,20 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
       expect(rev!.entry.targetRef.book).toBe('Berakhot');
       expect(rev!.entry.reverseId).toBe(fwd.id);
     }
+  });
+
+  it('publishes the verified single-line Mesoret HaShas links on both sides, without a Yefeh Einayim credit (D-079)', () => {
+    expect([...VERIFIED_SINGLE_LINE_LINKS.values()]).toEqual(['Shabbat 45b:2 <> Beitzah 40a:14']);
+    const fwd = allEntriesById.get('p-shabbat-45b.2--beitzah-40a.14')!.entry;
+    const rev = allEntriesById.get('p-beitzah-40a.14--shabbat-45b.2')!.entry;
+    for (const e of [fwd, rev]) {
+      expect(e.provenance, e.id).toBe('mesorat-hashas');
+      expect(e.linkTypes, e.id).toEqual(['mesorat hashas']);
+      expect(e.alsoAttestedBy ?? [], e.id).toEqual([]);
+    }
+    expect([fwd.reverseId, rev.reverseId]).toEqual([rev.id, fwd.id]);
+    // The Yefeh Einayim pair it replaces is gone; other single-line links stay out (D-026).
+    expect(allEntriesById.has('p-shabbat-45b.2--beitzah-40a.14_16')).toBe(false);
+    expect(allEntriesById.has('p-shabbat-45b.2--shabbat-157a.2')).toBe(false);
   });
 });

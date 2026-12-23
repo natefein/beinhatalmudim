@@ -1681,3 +1681,29 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/contrastNotes.test.ts` (new): the notes, the Berakhot notes and the gate. `tests/ui.test.tsx`: the chip, and the same note from both sides in both languages. `tests/liveYefehEinayim.test.ts`: Batch 12 with 74 entries.
   - **375/375** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues and 0 gate violations.
 - **Reason:** A reader who opens a parallel should see at once that the two sources differ, and how.
+
+#### D-079: The remaining Shabbat contrast notes, read against the print
+
+- **Date:** 2026-12-23
+- **Extends:** D-026, D-049, D-055, D-061, D-062, D-077, D-078.
+- **Decision:**
+  - **Notes.** 42 new contrast notes, 93 in all: 10 ruling, 18 names, 9 reason, 56 details. They cover the 30 queued pairs, 11 of the 13 rereads, and 13a:10. The product owner photographed the pages, and every reread was read in full before its note was written.
+  - **No note.** 128a:14 → JT Shevi'it 7:1:10 differs only in the spelling of herb names. 136a:13 → JT Yevamot 11:7:5 has the same ruling, and the Yerushalmi only adds R. Ba's limit.
+  - **What the full entries changed.** 31b:10 is `details`: Yefeh Einayim says that the Bavli explains why neglect of the three commandments is punished so gravely, and the Yerushalmi why they were given to women. 24b:7, 133a:11 and 131b:4 moved from `reason` to `details`. 137a:18 gives each Talmud its own wording ("אמרי דבי רבי ינאי" in the Bavli, "מילתיה דרבי ינאי" in the Yerushalmi).
+  - **Where Yefeh Einayim and the displayed text differ.** 78a:6 → JT 8:1:17 follows the displayed Yerushalmi, whose attributions are reversed, and names his reading that there is no dispute. 87a:9 → Mekhilta, Vayassa 2:4 states only what both passages say; his remark on the seventh of Sivan is left out.
+  - **New pairs.** 31b:3 → Vayikra Rabbah 27:7 (the print reads פכ"ז, not פכ"ו). 64b:10-11 ↔ JT Shabbat 6:5:2, a citation missing from the first transcription. 13a:10 → Sifra, Acharei Mot, Chapter 13:15, which passes the audit gate and carries a `reason` note. One corroboration: 64b:15 → JT Gittin 9:11:3, which the print cites at "והדוה בנדתה", not at "איידי דתנא זקנה".
+  - **A credit withdrawn.** The print has no Bavli citation at 45b "אין משקין", so 45b:2 ↔ Beitzah 40a:14-16 was wrongly credited to Yefeh Einayim. The parallel is real, and Sefaria's Mesoret HaShas has it as 45b:2 ↔ 40a:14, a single-line link that Option 1 (D-026) leaves out.
+  - **Verified single-line links.** `VERIFIED_SINGLE_LINE_LINKS` (`scripts/build-live-tractate-parallels.ts`) names single-line Mesoret HaShas links that ship, by Sefaria link id, each after both texts were read. It has one entry. Option 1 itself is unchanged.
+  - **Rows closed from the print.** 6a → JT Shabbat 11:5 is cited for a point about Rashi. 9b "אסור לטעום" and 45a "ר"ש פצעילי" were each recorded twice. 9b "סמוך למנחה גדולה" → Berakhot is not in the print. 16b "גדר מי חטאת" → JT Terumot 1:5:2 is the same reason for another law (D-049). 45b cites the Ramban on Eruvin 41b, a Rishon.
+  - **95b:2.** The print has this entry under the heading דף צ"ה ע"א, with no separate heading for צ"ה ע"ב; the sugya is on 95b.
+  - **Queued fetch.** Bereshit Rabbah 99 and Aggadat Bereshit 15 (31b:3; first transcribed as chapter 89 and as Bamidbar Rabbah 14), and Sifra, Metzora Parashat Zavim, Chapter 9 (64b:15; missing from the first transcription).
+  - **Ledger (D-060).** 180 held = 21 unreadable + 156 mismatch + 3 re-check; 343 recorded only.
+  - **Next.** D-080, the Berakhot commentary pilot.
+- **Totals:**
+    - Shabbat Yefeh Einayim **643** over `2a–157b`.
+    - Yefeh Einayim **935**; **54,413** parallels; **8,456** data files.
+    - `/updates` stays at 2/48. 0 external or data requests from `/`, in English and in Hebrew.
+- **Tests:**
+  - `tests/contrastNotes.test.ts`: 93 notes. `tests/liveYefehEinayim.test.ts`: the counts of the four batches that changed. `tests/liveBaselineParallels.test.ts` (new case): 45b:2 ↔ Beitzah 40a:14 on both sides, with no Yefeh Einayim credit.
+  - **376/376** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** A shortened citation hides what the author says. Reading the print settled the notes and corrected several earlier misreadings.

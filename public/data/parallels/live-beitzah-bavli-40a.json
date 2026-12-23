@@ -385,6 +385,38 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.4.10.1"
   },
   {
+    "id": "p-beitzah-40a.14--shabbat-45b.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "40a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Beitzah 40a:14"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "45b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 45b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.45b.2",
+    "reverseId": "p-shabbat-45b.2--beitzah-40a.14",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-beitzah-40a.14--jerusalem-talmud-beitzah-5.8.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -415,36 +447,6 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.5.8.1",
     "reverseId": "p-jerusalem-talmud-beitzah-5.8.1--beitzah-40a.14",
     "snippetId": null
-  },
-  {
-    "id": "p-beitzah-40a.14_16--shabbat-45b.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "40a",
-      "startSegment": 14,
-      "endSegment": 16,
-      "canonicalRef": "Beitzah 40a:14-16"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "45b",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Shabbat 45b:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.45b.2",
-    "reverseId": "p-shabbat-45b.2--beitzah-40a.14_16",
-    "snippetId": null,
-    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-beitzah-40a.16--jerusalem-talmud-beitzah-5.8.2",

@@ -22,11 +22,11 @@ for (const [path, raw] of builtFiles()) {
   for (const e of JSON.parse(raw) as ParallelEntry[]) byId.set(e.id, e);
 }
 
-describe('Contrast notes (D-078)', () => {
-  it('has the first 50 Shabbat notes and the one for 149b:2', () => {
-    expect(notes).toHaveLength(51);
+describe('Contrast notes (D-078, D-079)', () => {
+  it('has the 51 notes of D-078 and the 42 of D-079', () => {
+    expect(notes).toHaveLength(93);
     const count = (k: string) => notes.filter((n) => n.kind === k).length;
-    expect(CONTRAST_KINDS.map((k) => [k, count(k)])).toEqual([['ruling', 9], ['names', 15], ['reason', 2], ['details', 25]]);
+    expect(CONTRAST_KINDS.map((k) => [k, count(k)])).toEqual([['ruling', 10], ['names', 18], ['reason', 9], ['details', 56]]);
   });
 
   it('has both languages, no Latin letters in Hebrew, and at most 40 words', () => {
@@ -44,7 +44,7 @@ describe('Contrast notes (D-078)', () => {
   it('names both sources, so the text reads the same from either side', () => {
     for (const n of notes) {
       const e = byId.get(n.id)!;
-      const target = e.targetRef.corpus === 'yerushalmi' ? 'Yerushalmi' : e.targetRef.book.replace('Midrash Tanchuma', 'Tanchuma').split(',')[0]!;
+      const target = e.targetRef.corpus === 'yerushalmi' ? 'Yerushalmi' : e.targetRef.book.replace('Midrash Tanchuma', 'Tanchuma').replace('Mekhilta DeRabbi Yishmael', 'Mekhilta').split(',')[0]!;
       expect(n.en, n.id).toContain(target);
       expect(n.en, n.id).toMatch(/Bavli|Shabbat/);
     }
