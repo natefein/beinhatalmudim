@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 142b–157b — review (Batch 12 + 12b + 12c)
 
-Reviewed 2026-12-23 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 119 seed rows = 75 behind the 73 net-new parallels + 33 behind the 29 corroborations + 2 still needing verification + 9 recorded only. Status: approved (`raw/shabbat-142b-157b.approved.json`).
+Reviewed 2026-12-23 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 119 seed rows = 76 behind the 74 net-new parallels + 33 behind the 29 corroborations + 1 still needing verification + 9 recorded only. Status: approved (`raw/shabbat-142b-157b.approved.json`).
 
 Seed: 119 citation rows (`raw/shabbat-142b-157b.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (73) — provenance `yefeh-einayim`
+## Net-new parallels (74) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Seed: 119 citation rows (`raw/shabbat-142b-157b.yefeh-einayim.json`). Pure Risho
 | Shabbat 148b:8 | Jerusalem Talmud Sanhedrin 1:2:29 | אם היה החדש מעובר | JT Sanhedrin 1:2:29: "רב אמר. תשרי לא נתעבר מימיו. והתנינן. אם היה החדש מעובר. אם היה. לא היה" = the mishnah quoted at Bavli 148b:8 ("אם היה חדש מעובר"). Contrast: the Yerushalmi quotes it about whether the month was ever lengthened, the Bavli about claiming a festival loan. |
 | Shabbat 148b:15 | Mekhilta DeRabbi Yishmael, Tractate Pischa 3:14 | בממנה אחרים עמו | Mekhilta DeRabbi Yishmael, Tractate Pischa 3:14: "שאם ירצה אדם למנות עמו אחרים על פסחו, שהוא רשי" = the case at Bavli 148b:15 ("בממנה אחרים עמו על פסחו"). The Mekhilta gives the source of the right; the Bavli relies on it. |
 | Shabbat 149a:13 | Jerusalem Talmud Avodah Zarah 3:1:4 | כתב המהלך תחת הצורה | JT Avodah Zarah 3:1:4: "כתב המהלך תחת הצורות או תחת האיקוניות אין מסתכלין בהן בשבת. ולא עוד אלא אף בחול אין מסתכלין באיקונות. ומה טעם. אל תפנו אל האלילים" = the baraita at Bavli 149a:13. |
+| Shabbat 149b:2 | Jerusalem Talmud Bava Metzia 5:5:8 | מותר להלוות בניו | JT Bava Metzia 5:5:8: "לווה אדם מבניו ובנתיו בריבית אלא שמחנכן בריבית" beside Rav's saying at Bavli 149b:2, "מותר להלוות בניו ובני ביתו ברבית כדי להטעימן טעם רבית". Yefeh Einayim (print read again in D-078) settles the seeming contradiction by the direction of the loan: in the Bavli the household pays the interest and learns its cost; in the Yerushalmi it receives the interest and tastes the profit. Bava Metzia 75a:10, read in D-078, brings Rav's saying and rejects it: "ולאו מילתא היא, משום דאתי למיסרך". A verified counterpart in the audit gate (D-078): the two share few words. |
 | Shabbat 149b:15 | Vayikra Rabbah 15:9 | אומה זו שאומרת | Vayikra Rabbah 15:9: "איך שבת נגש שבתה מדהבה, רבי אבא בר כהנא אמר שבתה מדהבה, מלכות שהיא אומרת מדד והבא" = Rav's reading of the verse at Bavli 149b:15 (completed at 150a:1, "מדוד והבא"). |
 | Shabbat 150a:11 | Midrash Tanchuma, Bereshit 2:8 | פוסקין צדקה | Midrash Tanchuma, Bereshit 2:8: "דאמר רבי אלעזר, פוסקים צדקה לעניים בשבת. ואמר רבי יעקב בר אידי אמר רבי יוחנן, הולכין לבתי כנסיות" = Bavli 150a:11. Yefeh Einayim prints תנחומא בראשית with no siman; the wording fixes it as 2:8 (D-070). |
 | Shabbat 150b:4 | Vayikra Rabbah 34:16 | מעשה בחסיד א' | Vayikra Rabbah 34:16: "מעשה בחסיד אחד שיצא לתוך כרמו לידע מה היא צריכה ומצא שם פרצה אחת וחשב עליה לגדרה בשבת, אמר איני גודרה … זמן אילן של נצפה" = the story at Bavli 150b:4. Contrast: here he leaves it open for good because he thought of it on Shabbat, as Yefeh Einayim notes. |
@@ -116,12 +117,11 @@ Seed: 119 citation rows (`raw/shabbat-142b-157b.yefeh-einayim.json`). Pure Risho
 | Shabbat 154b:10 | `p-shabbat-154b.12--jerusalem-talmud-eruvin-3.3.3` | וצדדין ל"ג בהו רבנן | JT Eruvin 3:3:3: "רבי שמעון בן אלעזר אומר. מותר להשתמש על צדדי בהמה בשבת. היא צידדי בהמה היא צידדי אילן" (the use of the sides at Bavli 154b:10-16). |
 | Shabbat 154b:10 | `p-shabbat-154b.1_17--jerusalem-talmud-sukkah-2.4.5` | וצדדין ל"ג בהו רבנן | JT Sukkah 2:4:5: "שתים בידי אדם ואחת באילן … כשירה ואין עולין לה ביום טוב … רבי שמעון בן אלעזר אומר. מותר להשתמש על צידדי בהמה בשבת" (Bavli 154b:12-16). |
 
-## Needs verification (2)
+## Needs verification (1)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
 | ye-sha-145a-tos-01 | 145a | המפצע בזיתים | Tosefta Tahorot 10 | A new Tosefta target, recorded only (D-052, D-060); its text is not local. The same baraita is credited at JT Ma'asrot 1:5:3. |
-| ye-sha-149b-yt-01 | 149b | מותר להלוות בניו | Jerusalem Talmud Bava Metzia 5:5 | JT Bava Metzia 5:5:8 is the counterpart ("לווה אדם מבניו ובנתיו בריבית אלא שמחנכן בריבית. אמר רב. כגון אנא לרבה בר בר חנה"): the Bavli permits lending to one's family at interest so that they taste it, the Yerushalmi objects that it trains them in it. The audit reports 149b:2 as a low-overlap pair; held under the audit gate (D-061). |
 
 ## Recorded, not ingested (9)
 
@@ -164,8 +164,15 @@ The five texts landed with no errors.
 - Three older credits on Mesoret HaShas links were read for the first time. 15a:8 → Pesachim 118b:10-11 and 15a:9 → Avodah Zarah 8b:10-11 are confirmed. 104b:2 → Gittin 19a:4-7 is withdrawn, because those lines are the mishnah on inks; the passage Yefeh Einayim cites is 19a:8, now a parallel of its own (see the Batch 9 review).
 - The quotations behind all Shabbat parallels and credits were checked by script against their targets, and the mismatches read one by one. Three were put back word for word (88a:7, 102a:11, 116a:9) and one was wrong: the mishnah at JT 6:8:1 (65b:10) has the names of R. Meir and R. Yose the other way round, and its evidence now says so. No credit on Shabbat rests on an unread text.
 
+## D-078: contrast notes and the audit gate
+
+- 149b:2 → JT Bava Metzia 5:5:8, held in D-076 by the audit gate, is now a parallel. It is the one verified counterpart in `raw/yefeh-einayim/audit-gate.json`.
+- The earlier evidence said that the Bavli permits what the Yerushalmi objects to. The print, read again in full, explains that the cases differ: a loan to the household in the Bavli, a loan from it in the Yerushalmi. The shortened citation in the seed hid this; the seed now has the whole entry.
+- Bava Metzia 75a:10 brings the same saying of Rav and rejects it, "ולאו מילתא היא, משום דאתי למיסרך". Yefeh Einayim does not mention 75a; the contrast note does.
+- The contrast notes shown to readers are in `raw/yefeh-einayim/contrast-notes.json`, one per pair, in English and Hebrew.
+
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 2 = unreadable 0 + source/edition/chapter mismatch 2 + likely slip / re-check 0. Recorded only (non-error): 9.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 1 = unreadable 0 + source/edition/chapter mismatch 1 + likely slip / re-check 0. Recorded only (non-error): 9.
 
-- Source / edition / chapter mismatch (2): `ye-sha-145a-tos-01`, `ye-sha-149b-yt-01`
+- Source / edition / chapter mismatch (1): `ye-sha-145a-tos-01`

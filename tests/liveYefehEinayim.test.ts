@@ -38,7 +38,7 @@ const LATER = [
   { ...loadBatch('99a-121b'), decision: 'D-065', entries: 114, corroborations: 64 },
   { ...loadBatch('121b-129b'), decision: 'D-069', entries: 16, corroborations: 25 },
   { ...loadBatch('129b-142b'), decision: 'D-073', entries: 63, corroborations: 50 },
-  { ...loadBatch('142b-157b'), decision: 'D-076', entries: 73, corroborations: 29 },
+  { ...loadBatch('142b-157b'), decision: 'D-076', entries: 74, corroborations: 29 },
 ];
 const batch2 = LATER[0]!.batch;
 const laterEntries = LATER.reduce((n, b) => n + b.batch.entries.length, 0);
@@ -154,8 +154,8 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
     // Batch 9/9b: 58 + 6 on Yerushalmi Shabbat (D-065) + 41 + 8 on Yerushalmi Shabbat (D-066) + 4 (D-067) + 4 (D-068); Batch 10/10b: 13 + 8 on Yerushalmi Shabbat (D-069) + 3 (D-070);
     // the D-071 wording pass over Batches 1-8: 38 + 2 on Yerushalmi Shabbat (6:3, 7:2);
     // the D-072 pass over Batches 9-10 and the D-071 fetch: 13 + 1 on Yerushalmi Shabbat (16:1).
-    // Batch 11/11b: 44 + 5 on Yerushalmi Shabbat (D-073) + 18 + 4 on Yerushalmi Shabbat (D-074) + 1 (D-075); Batch 12: 47 + 5 on Yerushalmi Shabbat (2:6, 3:3, 4:1, 14:3; D-076); Batches 12b and 12c: 26, and Shabbat 104b:2 <-> Gittin 19a:8 (D-077).
-    expect(shabbat.count).toBe(32 + 40 + 53 + 26 + 17 + 8 + 42 + 71 + 121 + 24 + 40 + 14 + 49 + 22 + 1 + 52 + 26 + 1);
+    // Batch 11/11b: 44 + 5 on Yerushalmi Shabbat (D-073) + 18 + 4 on Yerushalmi Shabbat (D-074) + 1 (D-075); Batch 12: 47 + 5 on Yerushalmi Shabbat (2:6, 3:3, 4:1, 14:3; D-076); Batches 12b and 12c: 26, and Shabbat 104b:2 <-> Gittin 19a:8 (D-077); 149b:2 <-> JT Bava Metzia 5:5:8 (D-078).
+    expect(shabbat.count).toBe(32 + 40 + 53 + 26 + 17 + 8 + 42 + 71 + 121 + 24 + 40 + 14 + 49 + 22 + 1 + 52 + 26 + 1 + 1);
     expect(cov.tractates.find((t) => t.id === 'berakhot')!.sources.yefehEinayim.progress?.status).toBe('complete');
     expect(ye.entries).toBe(cov.tractates.reduce((n, t) => n + t.sources.yefehEinayim.count, 0));
     expect(amudRangeLabel('2a-157b', 'en')).toBe('2a–157b');

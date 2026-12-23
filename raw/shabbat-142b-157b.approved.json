@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-23",
   "status": "approved",
   "notes": [
-    "73 net-new parallels and 29 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-142b-157b.review.md.",
+    "74 net-new parallels and 29 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-142b-157b.review.md.",
     "The last batch on Shabbat (142b cont. - 157b).",
     "Batch 12b (D-077): the 29 waiting rows are read against the fetched texts, and the five D-050 credits are confirmed (D-062).",
     "Batch 12c (D-077): 147b:10 is paired with Bereshit Rabbah 36:4."
@@ -250,6 +250,32 @@
       "rawCitation": "ירושלמי ע\"ג פ\"ג ה\"א (הגרל\"ב)",
       "note": null,
       "verification": "JT Avodah Zarah 3:1:4: \"כתב המהלך תחת הצורות או תחת האיקוניות אין מסתכלין בהן בשבת. ולא עוד אלא אף בחול אין מסתכלין באיקונות. ומה טעם. אל תפנו אל האלילים\" = the baraita at Bavli 149a:13."
+    },
+    {
+      "id": "ye-sha-149b-yt-01",
+      "seedIds": [
+        "ye-sha-149b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "149b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 149b:2"
+      },
+      "sourceAnchor": "מותר להלוות בניו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Bava Metzia 5:5:8",
+        "work": "Jerusalem Talmud Bava Metzia",
+        "section": "5:5",
+        "startSegment": 8,
+        "endSegment": 8
+      },
+      "rawCitation": "עי' מה\"פ ב\"מ פ\"ה ה\"ה שנדחק בישוב הסתירה מהתם דאיתא לוה אדם מב\"ב ברבית אלא שמחנכן הרבית דמשמע שיש איסור משום שמחנכן ובענ\"ד נ' פשוט דהכא להלוות וידעו עי\"ז צער נתינת הרבית ע\"כ ידעו להזהר אח\"כ מענין רבית ובירושלמי אמר לוה אדם מב\"ב ויקחו רבית א\"כ לא ידעו הצער רק אדרבה יטעמו טעם הריוח מרבית ע\"כ אסור",
+      "note": null,
+      "verification": "JT Bava Metzia 5:5:8: \"לווה אדם מבניו ובנתיו בריבית אלא שמחנכן בריבית\" beside Rav's saying at Bavli 149b:2, \"מותר להלוות בניו ובני ביתו ברבית כדי להטעימן טעם רבית\". Yefeh Einayim (print read again in D-078) settles the seeming contradiction by the direction of the loan: in the Bavli the household pays the interest and learns its cost; in the Yerushalmi it receives the interest and tastes the profit. Bava Metzia 75a:10, read in D-078, brings Rav's saying and rejects it: \"ולאו מילתא היא, משום דאתי למיסרך\". A verified counterpart in the audit gate (D-078): the two share few words."
     },
     {
       "id": "ye-sha-149b-mid-01",

@@ -398,6 +398,8 @@ const MIDRASH_SECTIONS_BATCH12C = [
   'Bereshit Rabbah 36', // 147b חמרא דפורגייתא (printed פל"ג; chapter 33 does not have it)
   'Pirkei DeRabbi Eliezer 28', // 156a אמר לפניו רבש"ע (printed פכ"ז; chapter 27 does not have it)
 ];
+/** D-078: the Bavli's own discussion of Rav's saying in 149b:2, needed for its contrast note. */
+const OTHER_BAVLI_D078 = ['Bava Metzia 75a'];
 /** The 59a re-check found Zavim Chapter 7 is on the niddah; the zav (Lev. 15:6) passage is earlier. */
 const MIDRASH_SECTIONS_BATCH7 = [
   'Sifra, Bechukotai, Chapter 12', // 68a דהתם נמי (בת"כ בחקתי פי"ב)
@@ -521,7 +523,7 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) ? null : 'no Guggenheimer Hebrew in response'),
     });
   }
-  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9, ...OTHER_BAVLI_BATCH9D, ...OTHER_BAVLI_D071, ...OTHER_BAVLI_BATCH11, ...OTHER_BAVLI_BATCH11C, ...OTHER_BAVLI_BATCH12, ...OTHER_BAVLI_BATCH12C]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9, ...OTHER_BAVLI_BATCH9D, ...OTHER_BAVLI_D071, ...OTHER_BAVLI_BATCH11, ...OTHER_BAVLI_BATCH11C, ...OTHER_BAVLI_BATCH12, ...OTHER_BAVLI_BATCH12C, ...OTHER_BAVLI_D078]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
   for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9, ...MIDRASH_SECTIONS_BATCH9C, ...MIDRASH_SECTIONS_BATCH9D, ...MIDRASH_SECTIONS_BATCH10, ...MIDRASH_SECTIONS_D071, ...MIDRASH_SECTIONS_BATCH11, ...MIDRASH_SECTIONS_BATCH11C, ...MIDRASH_SECTIONS_BATCH12, ...MIDRASH_SECTIONS_BATCH12C]) {
     jobs.push({
       group: 'targets',

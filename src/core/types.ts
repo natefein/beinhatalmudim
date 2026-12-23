@@ -102,6 +102,17 @@ export interface Section {
   isLive?: boolean;
 }
 
+/** What a contrast note is about (D-078): the law, who says it, the reason or verse, or the setting and details. */
+export type ContrastKind = 'ruling' | 'names' | 'reason' | 'details';
+
+/** How the two passages of a pair differ (D-078). One neutral text for both directions; it names each source. */
+export interface ContrastNote {
+  kind: ContrastKind;
+  en: string;
+  /** Contains no Latin characters. */
+  he: string;
+}
+
 export interface ParallelEntry {
   /** Deterministic id derived from source + target canonical refs (used in URLs). */
   id: string;
@@ -115,6 +126,10 @@ export interface ParallelEntry {
   linkTypes: string[];
   /** e.g. "Mishnah Berakhot 1:1" for shared-Mishnah pairs. */
   note: string | null;
+  /** Hebrew text of a curated note, shown in the Hebrew interface (D-078). */
+  noteHe?: string;
+  /** Identical on both entries of a pair (D-078). Omitted when the pair has no contrast note. */
+  contrast?: ContrastNote;
   /** Yefeh Einayim dibbur hamatchil, on the entry anchored in the Bavli line it quotes (D-026). */
   sourceAnchor: string | null;
   /** How the link was found (D-026, D-032). Omitted = 'sefaria'; set only for curated/mined sources. */

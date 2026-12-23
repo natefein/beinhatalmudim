@@ -1344,6 +1344,9 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     note = await waitFor(() => companion().querySelector<HTMLElement>('[data-curated-note]')!);
     expect(note.textContent).toContain('ד״ה דא"ר אחא');
     expect(note.getAttribute('dir')).toBe('rtl');
+    // The note is in Hebrew too (D-078).
+    expect(note.textContent).toContain('כינורו של דוד בחצות הלילה');
+    expect(note.textContent).not.toMatch(/[A-Za-z]/);
   });
 
   it('credits Mesoret HaShas in Hebrew, and names the Shared Mishnah mapping as the source of a Sefaria-graph pair (D-046)', async () => {
@@ -2711,6 +2714,38 @@ describe('Yefeh Einayim on Shabbat (D-048)', () => {
     );
   };
 
+  it('shows the contrast chip on the card and the same note above the passage from both sides, in English and Hebrew (D-078)', async () => {
+    const list = '/bavli/shabbat/65b?span=10&cat=shared-mishnah';
+    const fromBavli = `${list}&parallel=p-shabbat-65b.10--jerusalem-talmud-shabbat-6.8.1`;
+    const fromYerushalmi = '/yerushalmi/shabbat/6:8?span=1&parallel=p-jerusalem-talmud-shabbat-6.8.1--shabbat-65b.10&cat=shared-mishnah';
+    const read = async (url: string) => {
+      renderShabbat(url);
+      const note = await waitFor(() => {
+        const el = document.querySelector<HTMLElement>('[data-curated-note] [data-contrast="names"]');
+        expect(el).toBeTruthy();
+        return el!;
+      });
+      expect(note.closest('[data-companion-header]')).toBeNull();
+      const text = note.textContent;
+      cleanup();
+      return text;
+    };
+
+    const en = await read(fromBavli);
+    expect(en).toContain('≠ Different names');
+    expect(en).toContain('In the Bavli’s mishnah R. Meir');
+    expect(await read(fromYerushalmi)).toBe(en);
+    renderShabbat(list);
+    await waitFor(() => expect(document.querySelector('[data-group] [data-contrast="names"]')?.textContent).toBe('≠ Different names'));
+    cleanup();
+
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    const he = await read(fromBavli);
+    expect(he).toContain('≠ שמות שונים');
+    expect(he).not.toMatch(/[A-Za-z]/);
+    expect(await read(fromYerushalmi)).toBe(he);
+  });
+
   it('credits a new Shabbat parallel to Yefeh Einayim with its dibbur hamatchil, in English and Hebrew', async () => {
     const url = '/bavli/shabbat/2a?span=3&parallel=p-shabbat-2a.3--jerusalem-talmud-shabbat-1.1.17&cat=direct-talmud';
     renderShabbat(url);
@@ -2760,7 +2795,7 @@ describe('Yefeh Einayim on Shabbat (D-048)', () => {
     fireEvent.click(cov.getByRole('button', { name: /Seder Moed/ }));
     const row = cov.getByRole('link', { name: /Shabbat/ }).closest('tr')!;
     const yeCell = row.querySelectorAll('td')[4]!;
-    expect(yeCell.textContent).toBe('639');
+    expect(yeCell.textContent).toBe('640');
     // Berakhot and Shabbat are complete: no in-progress note
     expect(yeCell.querySelector('[data-ye-progress]')).toBeNull();
     fireEvent.click(cov.getByRole('button', { name: /Seder Zeraim/ }));

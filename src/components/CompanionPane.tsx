@@ -68,28 +68,40 @@ export function useSelectedEntry(loc: ReaderLocation) {
 }
 
 /**
- * Dibbur hamatchil and note of a curated parallel (D-027): quiet lines at the top of the scrolling body,
- * so the sticky title bar and the Diff toggle keep their height.
+ * Dibbur hamatchil and note of a curated parallel (D-027), and the contrast note of any parallel that has one (D-078):
+ * quiet lines at the top of the scrolling body, so the sticky title bar and the Diff toggle keep their height.
  */
 function CuratedNote({ entry }: { entry: ParallelEntry }) {
-  const { t, dir } = useI18n();
-  if (!curatedProvenance(entry) || (!entry.sourceAnchor && !entry.note)) return null;
+  const { t, lang, dir } = useI18n();
+  const curated = Boolean(curatedProvenance(entry));
+  const anchor = curated ? entry.sourceAnchor : null;
+  const note = curated ? (lang === 'he' ? entry.noteHe : entry.note) : null;
+  const { contrast } = entry;
+  if (!anchor && !note && !contrast) return null;
   return (
     <div data-curated-note dir={dir} className="mx-3 mb-4 space-y-1 border-s-2 border-rule ps-3 text-sm text-ink-soft">
-      {entry.sourceAnchor && (
+      {anchor && (
         <p>
           <span className="text-muted">{t.dibburHamatchil}</span>{' '}
           <bdi dir="rtl" lang="he" className="font-hebrew text-base text-ink">
-            {entry.sourceAnchor}
+            {anchor}
           </bdi>
         </p>
       )}
-      {entry.note && (
-        <p>
-          <bdi dir="ltr" lang="en">
-            {entry.note}
-          </bdi>
+      {note && (
+        <p dir={dir} lang={lang}>
+          {note}
         </p>
+      )}
+      {contrast && (
+        <div data-contrast={contrast.kind} className="pt-0.5">
+          <p className="text-[13px] font-semibold text-ink">
+            <span aria-hidden>≠</span> {t.contrastLabel[contrast.kind]}
+          </p>
+          <p dir={dir} lang={lang} className="leading-normal text-pretty">
+            {contrast[lang]}
+          </p>
+        </div>
       )}
     </div>
   );

@@ -50,6 +50,7 @@ import { SharedMishnahStrategy } from './strategies/sharedMishnahStrategy';
 import type { BuildContext, BuildNotes, BuildStrategy } from './strategies/strategy.interface';
 import { ToseftaStrategy } from './strategies/toseftaStrategy';
 import { YefehEinayimStrategy } from './strategies/yefehEinayimStrategy';
+import { attachContrastNotes } from './lib/contrastNotes';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
 
 /** Pinned primary editions (D-010). */
@@ -267,6 +268,7 @@ function mergeEntries(entries: ParallelEntry[], notes: Notes): ParallelEntry[] {
       prev.reverseId = e.reverseId;
       notes.count('remediation.reverseIdExactSymmetryPreferred');
     }
+    if (e.noteHe) prev.noteHe ??= e.noteHe;
     prev.sourceAnchor ??= e.sourceAnchor;
     // Provenance (D-026, D-032, D-041): preserve primary precedence ('sefaria' baseline stays primary
     // when present) while capturing every other attesting source in `alsoAttestedBy`.
@@ -528,6 +530,8 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   // D-048: live-tractate Yefeh Einayim corroborations name the exact existing entry they credit.
   attachLiveYefehEinayimCorroborations([...entries, ...liveEntries], opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
+  // D-078: one bilingual contrast note per pair, on both of its directions.
+  attachContrastNotes([...entries, ...liveEntries], opts.rawDir, notes);
 
   // Only keep snippets that some entry still references.
   const usedSnippets = new Set(entries.map((e) => e.snippetId).filter((x): x is string => !!x));

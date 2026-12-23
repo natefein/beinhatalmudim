@@ -30,6 +30,7 @@ import type {
 } from '../src/core/types';
 import { cleanHebrewText, cleanText, isBlank, plainText } from '../src/lib/sanitizeSefariaText';
 import { contentSequence, contentWords } from './lib/hebrewScoring';
+import { type FlaggedEntry, auditGateViolations, readAuditGate } from './lib/yefehEinayimGate';
 import { parseToseftaRef } from './strategies/toseftaStrategy';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -544,7 +545,8 @@ function isFormulaicBoilerplate(he: string): boolean {
   return BOILERPLATE_PATTERNS.some((re) => re.test(stripped));
 }
 
-function main() {
+/** Runs the whole audit and returns the violations of the Yefeh Einayim gate (D-061, D-078). */
+export function runCatalogAudit(opts: { report: boolean }): { lowOverlap: string[]; misaligned: string[]; violations: string[] } {
   const t0 = Date.now();
   const store = new OfflineTextStore();
 
@@ -1097,6 +1099,8 @@ function main() {
   const strongMisalign1Narrow: MisalignItem[] = [];
   const strongMisalign1Wide: MisalignItem[] = [];
   const strongMisalign2Narrow: MisalignItem[] = [];
+  const gateLow: FlaggedEntry[] = [];
+  const gateMisaligned: FlaggedEntry[] = [];
 
   const coverageByCategory: Record<ParallelCategory, { total: number; bothCached: number }> = {
     'shared-mishnah': { total: 0, bothCached: 0 },
@@ -1174,6 +1178,7 @@ function main() {
       ts.lowOverlapCount++;
       if (isShortOrBp) ts.lowOverlapBoilerplate++;
       else ts.lowOverlapSubstantive++;
+      if (provenance === 'yefeh-einayim') gateLow.push({ entry, sourceText: srcText, targetText: tgtText });
       lowOverlapItems.push({
         tractate,
         category: entry.category,
@@ -1291,6 +1296,7 @@ function main() {
           strongMisalign1Wide.push(best1);
         } else {
           strongMisalign1Narrow.push(best1);
+          if (provenance === 'yefeh-einayim') gateMisaligned.push({ entry, sourceText: srcText, targetText: tgtText });
           ts.strongMisalign1Count++;
           if (best1.side === 'source') ts.strongMisalign1Source++;
           else ts.strongMisalign1Target++;
@@ -1571,6 +1577,14 @@ function main() {
   strongMisalign1Narrow.sort((a, b) => b.jump - a.jump || b.bestScore - a.bestScore);
   strongMisalign1Wide.sort((a, b) => b.jump - a.jump || b.bestScore - a.bestScore);
   strongMisalign2Narrow.sort((a, b) => b.jump - a.jump || b.bestScore - a.bestScore);
+
+  const gate = readAuditGate(RAW_DIR);
+  const gateResult = {
+    lowOverlap: gateLow.map((f) => f.entry.id),
+    misaligned: gateMisaligned.map((f) => f.entry.id),
+    violations: auditGateViolations(gate, gateLow, gateMisaligned),
+  };
+  if (!opts.report) return gateResult;
 
   const elapsedMs = Date.now() - t0;
 
@@ -1965,8 +1979,16 @@ function main() {
   console.log(`  Ultra-short (≤2 CW): ${t.ultraShortHazards} | Low-overlap: ${t.lowOverlapTotal} (${t.lowOverlapBoilerplate} short/BP, ${t.lowOverlapSubstantive} substantive)`);
   console.log(`  Strong ±1 narrow misalign: ${t.strongMisalign1NarrowTotal} (source=${t.strongMisalign1NarrowSource}, target=${t.strongMisalign1NarrowTarget}, non-colliding=${t.strongMisalign1NarrowNoCollision}) | wide-span: ${t.strongMisalign1WideTotal} | ±2 narrow: ${t.strongMisalign2NarrowTotal}`);
   console.log(`  Hygiene: provenance=${t.provenanceHygieneIssues}, meta=${t.metaFieldIssues}, staticHeDisallowed=${textHygiene.staticSectionHeDisallowedTagSegs + textHygiene.staticSnippetHeDisallowedTagSegs}, liveHeBoldAfterSanitize=${textHygiene.liveCachedHeBoldAfterSanitize}`);
+  const exceptions = gate.verifiedCounterparts.length;
+  console.log(
+    `  Yefeh Einayim gate: ${gate.pinned.lowOverlap.length} low / ${gate.pinned.misaligned.length} misaligned pinned, ${exceptions} verified counterpart${exceptions === 1 ? '' : 's'}, ${gateResult.violations.length} violations`,
+  );
+  for (const v of gateResult.violations) console.error(`    ✗ ${v}`);
   console.log(`  Wrote: ${jsonPath}`);
   console.log(`  Wrote: ${mdPath}\n`);
+  return gateResult;
 }
 
-main();
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  if (runCatalogAudit({ report: true }).violations.length > 0) process.exitCode = 1;
+}

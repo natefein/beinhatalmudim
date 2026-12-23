@@ -21,6 +21,8 @@ export interface ApprovedYefehEinayimEntry {
   targetRef: { sefariaRef: string; work: string; section: string; startSegment?: number; endSegment?: number };
   rawCitation: string;
   note: string | null;
+  /** Hebrew text of the note; every note has one (D-078). */
+  noteHe?: string;
 }
 
 export interface ApprovedBatch {
@@ -50,6 +52,8 @@ export class YefehEinayimStrategy implements BuildStrategy {
         const srcSpan = parseTalmudRef(ctx.bavli, a.sourceRef.canonicalRef);
         if (!srcSpan) throw new RawDataError(`raw/${file}: entry ${a.id} source ${a.sourceRef.canonicalRef} is out of bounds`);
         const note = a.note?.trim() || null;
+        const noteHe = a.noteHe?.trim() || undefined;
+        if (Boolean(note) !== Boolean(noteHe)) throw new RawDataError(`raw/${file}: entry ${a.id} needs its note in English and Hebrew`);
         ctx.notes.count('yefehEinayim.approvedIn');
 
         if (a.targetCategory === 'direct-talmud') {
@@ -57,7 +61,7 @@ export class YefehEinayimStrategy implements BuildStrategy {
           if (!tgtSpan) throw new RawDataError(`raw/${file}: entry ${a.id} target ${a.targetRef.sefariaRef} is not in Yerushalmi Berakhot`);
           const bavli = { pieces: splitIntoPieces(ctx.bavli, srcSpan), cap: capToFirstSection(ctx.bavli, srcSpan) };
           const yer = { pieces: splitIntoPieces(ctx.yerushalmi, tgtSpan), cap: capToFirstSection(ctx.yerushalmi, tgtSpan) };
-          for (const e of pairEntries('direct-talmud', bavli, yer, { linkTypes: [], note, provenance: 'yefeh-einayim' })) {
+          for (const e of pairEntries('direct-talmud', bavli, yer, { linkTypes: [], note, noteHe, provenance: 'yefeh-einayim' })) {
             // The dibbur hamatchil quotes the Bavli line, so only the Bavli-anchored direction carries it.
             if (e.sourceRef.corpus === 'bavli') e.sourceAnchor = a.sourceAnchor;
             out.entries.push(e);
@@ -82,6 +86,7 @@ export class YefehEinayimStrategy implements BuildStrategy {
             sources: ['midrash'],
             linkTypes: [],
             note,
+            ...(noteHe ? { noteHe } : {}),
             sourceAnchor: a.sourceAnchor,
             sefariaUrl: r.snippet.sefariaUrl,
             reverseId: null,

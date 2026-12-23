@@ -27,7 +27,7 @@ export function useResolved(entry: ParallelEntry | null) {
 
 export function ParallelCard({ entry, mode, onSelect }: { entry: ParallelEntry; mode: DisplayMode; onSelect: () => void }) {
   const { data } = useResolved(entry);
-  const { lang, dir } = useI18n();
+  const { t, lang, dir } = useI18n();
   const cite = citationLabel(entry, lang);
   const first = data?.passage?.kind === 'talmud' ? data.passage.segments[0] : data?.passage?.kind === 'companion' ? data.passage.snippet.segments[0] : undefined;
   return (
@@ -49,8 +49,17 @@ export function ParallelCard({ entry, mode, onSelect }: { entry: ParallelEntry; 
         )}
       </button>
       {/* Every parallel names its source (D-046). */}
-      <div dir={dir} className="-mt-1 px-3 pb-2.5 text-xs text-muted">
+      <div dir={dir} className="-mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 px-3 pb-2.5 text-xs text-muted">
         <ProvenanceCredits entry={entry} placement="card" />
+        {/* The two passages differ (D-078); the note itself opens with the parallel. */}
+        {entry.contrast && (
+          <span
+            data-contrast={entry.contrast.kind}
+            className="inline-flex shrink-0 items-center gap-1 rounded border border-ink-soft/40 bg-white px-1.5 py-0.5 text-[11px] font-medium leading-tight text-ink"
+          >
+            <span aria-hidden>≠</span> {t.contrastLabel[entry.contrast.kind]}
+          </span>
+        )}
       </div>
     </div>
   );

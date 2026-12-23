@@ -1655,3 +1655,29 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/liveYefehEinayim.test.ts`: Batch 12 with 73 entries + 29 corroborations, Batch 9 with 114 + 64, Shabbat complete, 2 tractates complete and none in progress. `tests/ui.test.tsx`: 639, `2 / 48`, no progress pill. `tests/dataLayer.test.ts`: 2 complete tractates.
   - **365/365** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It closes Yefeh Einayim on Shabbat with every published parallel and credit read against its text.
+
+#### D-078: Contrast notes in the reader; the audit gate is enforced
+
+- **Date:** 2026-12-23
+- **Extends:** D-027, D-046, D-055, D-061, D-071, D-077.
+- **Decision:**
+  - **Schema.** `ParallelEntry` gains an optional `contrast: { kind, en, he }`. The kinds are `ruling` (Different ruling / דין שונה), `names` (Different names / שמות שונים), `reason` (Different reason / טעם שונה, also another verse) and `details` (Different details / פרטים שונים, also another setting). `note` is unchanged; it holds the 5,017 Mishnah references.
+  - **One neutral text per pair.** Each note is written once in `raw/yefeh-einayim/contrast-notes.json` under the exact entry id. `scripts/lib/contrastNotes.ts` puts it unchanged on both directions and on every piece of a pair that crosses sections. It names both sources and never says "here" or "there". The build fails on a missing language, Latin letters in the Hebrew, more than 40 words, or an id that is not a built parallel.
+  - **Reader.** A "≠" chip with the kind stands beside the source credit on the card. The note opens at the top of the parallel, under the dibbur hamatchil and above the passage, on desktop and in the phone drawer.
+  - **Scope.** 51 notes on Shabbat (9 ruling, 15 names, 2 reason, 25 details): the 28 pairs already marked as contrasts, 22 more where the ruling or the names differ, and 149b:2. Each was checked against the local text of both passages. The 30 remaining notes and 13 rereads are queued as D-079.
+  - **149b:2 → JT Bava Metzia 5:5:8.** Released from the D-061 holds and published. The print was read again in full: Yefeh Einayim answers Mareh HaPanim that the cases differ. In the Bavli a man lends to his household, who pay the interest and learn its cost; in the Yerushalmi he borrows from them, and they collect it and taste the profit. The seed had shortened the entry and hid this; it now has the whole text. Bava Metzia 75a:10, fetched for this note, brings Rav's saying and rejects it: "ולאו מילתא היא, משום דאתי למיסרך". Yefeh Einayim does not mention 75a.
+  - **Corrections found while writing.** 145a → JT Ma'asrot 1:5:3: the baraita is about cutting olives in order to dip them in salt. 154a:7 and 104b:2 are `details`, not `ruling`. The note on 104b:2 stays with Gittin 19a:8, where R. Yochanan and Resh Lakish agree on ink over red and only red over ink is disputed.
+  - **Audit gate (D-061).** The 10 low / 4 misaligned count was checked by hand; `audit:quality` never failed on it. `raw/yefeh-einayim/audit-gate.json` now pins the 14 flagged entries by id, and `audit:quality` and the tests fail on any new flagged Yefeh Einayim entry, and on a pin or exception that is no longer needed.
+  - **Verified counterparts.** A flagged pair is let in only if all four hold: both passages address the same question and are read locally and quoted; the only flag is low overlap, never misalignment; it carries a published contrast note; it is approved by name in a decision. 149b:2 is the only one.
+  - **Still held (D-061).** 116b:1 → JT Bava Batra 8:1:2 (the same claim, but a story against a legal discussion), 69a:2 → JT Shabbat 11:6:3, 135a:4 → JT Yevamot 4:2:5, and 137b:1 → Bereshit Rabbah 46:12 and Devarim Rabbah 6:1.
+  - **Berakhot notes.** The 13 built entries with a Yefeh Einayim note showed it in English in the Hebrew interface. Each now has a Hebrew text (`noteHe`), and the internal working note on 5a:2 is removed.
+  - **Ledger (D-060).** 188 held = 22 unreadable + 162 mismatch + 4 re-check; 338 recorded only.
+  - **Next.** D-079, the remaining Shabbat contrast notes, then the Berakhot commentary pilot.
+- **Totals:**
+    - Shabbat Yefeh Einayim **640** over `2a–157b`.
+    - Yefeh Einayim **933**; **54,409** parallels (149b:2 adds one entry in each direction); **8,456** data files.
+    - `/updates` stays at 2/48. 0 external or data requests from `/`; the browser check of the Hebrew homepage had been loading the English page and is corrected.
+- **Tests:**
+  - `tests/contrastNotes.test.ts` (new): the notes, the Berakhot notes and the gate. `tests/ui.test.tsx`: the chip, and the same note from both sides in both languages. `tests/liveYefehEinayim.test.ts`: Batch 12 with 74 entries.
+  - **375/375** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues and 0 gate violations.
+- **Reason:** A reader who opens a parallel should see at once that the two sources differ, and how.

@@ -9,7 +9,7 @@
 import { createContext, useContext } from 'react';
 
 import { hebrewNumeral } from '../core/hebrewNumerals';
-import type { ConnectionCorpus, ParallelCategory, ParallelEntry, Provenance, Talmud } from '../core/types';
+import type { ConnectionCorpus, ContrastKind, ParallelCategory, ParallelEntry, Provenance, Talmud } from '../core/types';
 import { targetTalmud } from './categories';
 import { type TractateId, tractateIdForBookTitle } from './tractates';
 
@@ -168,6 +168,8 @@ export interface Messages {
   sefariaLinkType: Record<SefariaLinkType, string>;
   /** "s.v." before a Yefeh Einayim dibbur hamatchil. */
   dibburHamatchil: string;
+  /** Chip and heading of a contrast note (D-078). */
+  contrastLabel: Record<ContrastKind, string>;
   sameMishnahIn: Record<Talmud, string>;
   // reader
   primaryText: string;
@@ -439,6 +441,7 @@ const en: Messages = {
     'ein mishpat': 'Ein Mishpat',
   },
   dibburHamatchil: 's.v.',
+  contrastLabel: { ruling: 'Different ruling', names: 'Different names', reason: 'Different reason', details: 'Different details' },
   sameMishnahIn: { bavli: 'Same Mishnah in the Bavli', yerushalmi: 'Same Mishnah in the Yerushalmi' },
   primaryText: 'Primary text',
   sectionNavigation: (p) => `Section navigation (${p})`,
@@ -708,6 +711,7 @@ const he: Messages = {
     'ein mishpat': 'עין משפט',
   },
   dibburHamatchil: 'ד״ה',
+  contrastLabel: { ruling: 'דין שונה', names: 'שמות שונים', reason: 'טעם שונה', details: 'פרטים שונים' },
   sameMishnahIn: { bavli: 'אותה משנה בבבלי', yerushalmi: 'אותה משנה בירושלמי' },
   primaryText: 'הטקסט הראשי',
   sectionNavigation: (p) => `ניווט בין קטעים (${p === 'top' ? 'למעלה' : 'למטה'})`,
