@@ -59,7 +59,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.3.9.3",
     "reverseId": "p-jerusalem-talmud-nedarim-3.9.3--shabbat-132a.1_25",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "וביום השמיני ימול אפי' בשבת"
+      }
+    ]
   },
   {
     "id": "p-shabbat-132a.2--chullin-120b.1_2",
@@ -193,6 +199,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-shabbat-132a.22--midrash-tanchuma-masei-1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "132a",
+      "startSegment": 22,
+      "endSegment": 22,
+      "canonicalRef": "Shabbat 132a:22"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Masei 1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Midrash Tanchuma, Masei 1:1",
+      "heRef": "מדרש תנחומא, מסעי א׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ת\"כ דר' יוחנן כו' ימול",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Masei.1.1",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Masei 1:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-132a.22--sifra-tazria-parashat-yoledet-chapter-1-3",
     "sourceRef": {
       "corpus": "bavli",
@@ -220,6 +257,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Tazria_Parashat_Yoledet,_Chapter_1.3",
     "reverseId": null,
-    "snippetId": "Sifra, Tazria Parashat Yoledet, Chapter 1 3"
+    "snippetId": "Sifra, Tazria Parashat Yoledet, Chapter 1 3",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ת\"כ דר' יוחנן כו' ימול"
+      }
+    ]
   }
 ]

@@ -59,7 +59,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.10.1.22",
     "reverseId": "p-jerusalem-talmud-sanhedrin-10.1.22--shabbat-141b.1_28",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אין מגרדין לא מנעל חדש"
+      }
+    ]
   },
   {
     "id": "p-shabbat-141b.1_28--jerusalem-talmud-shabbat-10.5.4",
@@ -152,7 +158,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.2.3",
     "reverseId": "p-jerusalem-talmud-shabbat-6.2.3--shabbat-141b.1_28",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אין מגרדין לא מנעל חדש"
+      }
+    ]
   },
   {
     "id": "p-shabbat-141b.1_28--jerusalem-talmud-shabbat-6.2.4",
@@ -183,7 +195,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.2.4",
     "reverseId": "p-jerusalem-talmud-shabbat-6.2.4--shabbat-141b.1_28",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ל\"ש אלא שלא יצתה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-141b.1_28--jerusalem-talmud-sheviit-8.8.3",
@@ -346,6 +364,67 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Terumot.10.11",
     "reverseId": null,
     "snippetId": "Tosefta Terumot 10:11"
+  },
+  {
+    "id": "p-shabbat-141b.19--jerusalem-talmud-shabbat-17.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "141b",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Shabbat 141b:19"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "17:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 17:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "נוטל אדם את בנו",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.17.6.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-17.6.2--shabbat-141b.19",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-141b.19--bamidbar-rabbah-16.26",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "141b",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Shabbat 141b:19"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 16",
+      "startSegment": 26,
+      "endSegment": 26,
+      "canonicalRef": "Bamidbar Rabbah 16:26",
+      "heRef": "במדבר רבה ט״ז:כ״ו"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "נוטל אדם את בנו",
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.16.26",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 16:26",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-141b.19_20--jerusalem-talmud-shabbat-21.1.1",

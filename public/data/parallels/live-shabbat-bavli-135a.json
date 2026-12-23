@@ -92,7 +92,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.8.1.14",
     "reverseId": "p-jerusalem-talmud-yevamot-8.1.14--shabbat-135a.1_2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ולא ספק דוחה את השבת"
+      }
+    ]
   },
   {
     "id": "p-shabbat-135a.1_2--sifra-tazria-parashat-yoledet-chapter-1-5",
@@ -246,7 +252,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.8.1.13",
     "reverseId": "p-jerusalem-talmud-yevamot-8.1.13--shabbat-135a.1_13",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ארשב\"א"
+      }
+    ]
   },
   {
     "id": "p-shabbat-135a.2_3--bereshit-rabbah-46.12",
@@ -278,7 +290,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.46.12",
     "reverseId": null,
-    "snippetId": "Bereshit Rabbah 46:12"
+    "snippetId": "Bereshit Rabbah 46:12",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ארשב\"א"
+      }
+    ]
   },
   {
     "id": "p-shabbat-135a.3--jerusalem-talmud-shabbat-19.2.4",
@@ -315,6 +333,10 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Shabbat 15:9:14",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.15.9.14"
+      },
+      {
+        "source": "yefeh-einayim",
+        "note": "ארשב\"א"
       }
     ]
   },
@@ -388,6 +410,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.16.8",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 16:8"
+  },
+  {
+    "id": "p-shabbat-135a.3--devarim-rabbah-6.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "135a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 135a:3"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Devarim Rabbah",
+      "sectionId": "Devarim Rabbah 6",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Devarim Rabbah 6:1",
+      "heRef": "דברים רבה ו׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ארשב\"א",
+    "sefariaUrl": "https://www.sefaria.org/Devarim_Rabbah.6.1",
+    "reverseId": null,
+    "snippetId": "Devarim Rabbah 6:1",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-135a.4--tosefta-shabbat-16.4",
@@ -483,7 +536,44 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.14.2",
     "reverseId": null,
-    "snippetId": "Bereshit Rabbah 14:2"
+    "snippetId": "Bereshit Rabbah 14:2",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בן ז' מחללין עליו את השבת"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-135a.4--bereshit-rabbah-20.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "135a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 135a:4"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 20",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Bereshit Rabbah 20:6",
+      "heRef": "בראשית רבה כ׳:ו׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "בן ז' מחללין עליו את השבת",
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.20.6",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 20:6",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-135a.4--pesikta-rabbati-14.1",
@@ -553,6 +643,10 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Shabbat 15:5:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.15.5.1"
+      },
+      {
+        "source": "yefeh-einayim",
+        "note": "בן שמנה ה\"ה כאבן"
       }
     ]
   },
@@ -589,6 +683,37 @@
     "snippetId": "Tosefta Shabbat 16:4"
   },
   {
+    "id": "p-shabbat-135a.4_5--bamidbar-rabbah-4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "135a",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 135a:4-5"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bamidbar Rabbah 4:3",
+      "heRef": "במדבר רבה ד׳:ג׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "בן ז' מחללין עליו את השבת",
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.4.3",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 4:3",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-135a.4_5--midrash-tanchuma-bamidbar-18.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -618,7 +743,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Bamidbar.18.1",
     "reverseId": null,
-    "snippetId": "Midrash Tanchuma, Bamidbar 18:1"
+    "snippetId": "Midrash Tanchuma, Bamidbar 18:1",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בן ז' מחללין עליו את השבת"
+      }
+    ]
   },
   {
     "id": "p-shabbat-135a.5--yevamot-80a.15",

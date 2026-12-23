@@ -62,6 +62,68 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-134b.1--bereshit-rabbah-80.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "134b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 134b:1"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 80",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Bereshit Rabbah 80:9",
+      "heRef": "בראשית רבה פ׳:ט׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מרחיצין את הקטן",
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.80.9",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 80:9",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-134b.1--pirkei-derabbi-eliezer-29.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "134b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 134b:1"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Pirkei DeRabbi Eliezer",
+      "sectionId": "Pirkei DeRabbi Eliezer 29",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Pirkei DeRabbi Eliezer 29:3",
+      "heRef": "פרקי דרבי אליעזר כ״ט:ג׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מרחיצין את הקטן",
+    "sefariaUrl": "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.29.3",
+    "reverseId": null,
+    "snippetId": "Pirkei DeRabbi Eliezer 29:3",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-134b.1_2--jerusalem-talmud-shabbat-19.3.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -90,7 +152,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.19.3.2",
     "reverseId": "p-jerusalem-talmud-shabbat-19.3.2--shabbat-134b.1_2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מרחיצין את הקטן"
+      }
+    ]
   },
   {
     "id": "p-shabbat-134b.1_2--jerusalem-talmud-shabbat-9.3.4",
@@ -218,6 +286,97 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-134b.2--jerusalem-talmud-shabbat-19.3.4_5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "134b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 134b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "19:3",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Shabbat 19:3:4-5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ספק ואנדרוגינוס",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.19.3.4-5",
+    "reverseId": "p-jerusalem-talmud-shabbat-19.3.4_5--shabbat-134b.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-134b.18--jerusalem-talmud-shabbat-19.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "134b",
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Shabbat 134b:18"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "19:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 19:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "דאמר רב אין מונעין חמין",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.19.3.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-19.3.2--shabbat-134b.18",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-134b.18--bereshit-rabbah-80.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "134b",
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Shabbat 134b:18"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 80",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Bereshit Rabbah 80:9",
+      "heRef": "בראשית רבה פ׳:ט׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "דאמר רב אין מונעין חמין",
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.80.9",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 80:9",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-134b.22--tosefta-shabbat-lieberman-12.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -289,6 +448,68 @@
     "snippetId": "Tosefta Shabbat 13:11"
   },
   {
+    "id": "p-shabbat-134b.22--eikhah-rabbah-4.23",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "134b",
+      "startSegment": 22,
+      "endSegment": 22,
+      "canonicalRef": "Shabbat 134b:22"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Eikhah Rabbah",
+      "sectionId": "Eikhah Rabbah 4",
+      "startSegment": 23,
+      "endSegment": 23,
+      "canonicalRef": "Eikhah Rabbah 4:23",
+      "heRef": "איכה רבה ד׳:כ״ג"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "וספוג יבש",
+    "sefariaUrl": "https://www.sefaria.org/Eikhah_Rabbah.4.23",
+    "reverseId": null,
+    "snippetId": "Eikhah Rabbah 4:23",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-134b.22--vayikra-rabbah-15.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "134b",
+      "startSegment": 22,
+      "endSegment": 22,
+      "canonicalRef": "Shabbat 134b:22"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Vayikra Rabbah",
+      "sectionId": "Vayikra Rabbah 15",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Vayikra Rabbah 15:4",
+      "heRef": "ויקרא רבה ט״ו:ד׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "וספוג יבש",
+    "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.15.4",
+    "reverseId": null,
+    "snippetId": "Vayikra Rabbah 15:4",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-134b.23--jerusalem-talmud-yevamot-8.1.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -317,7 +538,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.8.1.14",
     "reverseId": "p-jerusalem-talmud-yevamot-8.1.14--shabbat-134b.23",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ספק ואנדרוגינוס"
+      }
+    ]
   },
   {
     "id": "p-shabbat-134b.23--tosefta-beitzah-1.6",

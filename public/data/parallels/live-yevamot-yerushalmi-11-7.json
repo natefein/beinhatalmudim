@@ -252,7 +252,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.136a.1-20",
     "reverseId": "p-shabbat-136a.1_20--jerusalem-talmud-yevamot-11.7.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-yevamot-11.7.4--tosefta-shabbat-lieberman-15.5",
@@ -318,6 +323,36 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-yevamot-11.7.5--shabbat-135b.13",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "11:7",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Yevamot 11:7:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "135b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 135b:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.135b.13",
+    "reverseId": "p-shabbat-135b.13--jerusalem-talmud-yevamot-11.7.5",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-jerusalem-talmud-yevamot-11.7.5--shabbat-136a.1_20",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -346,7 +381,12 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.136a.1-20",
     "reverseId": "p-shabbat-136a.1_20--jerusalem-talmud-yevamot-11.7.5",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-yevamot-11.7.5--tosefta-beitzah-lieberman-1.1",

@@ -306,6 +306,42 @@ const MIDRASH_SECTIONS_D071 = [
   'Mekhilta DeRabbi Yishmael, Tractate Vayassa 2', // 87b ששי ששי, השלים ניסן, ואותו היום שבת (Exodus 16:1)
   'Sifrei Devarim 313', // 88b חזרו ישראל לאחוריהן (ספרי האזינו, no siman; Deuteronomy 32:10)
 ];
+/** Batch 11b (129b–142b, D-073): whole Yerushalmi chapters (D-067), then the sections the held rows and the D-050 credits need. */
+const YERUSHALMI_CHAPTERS_BATCH11 = [
+  'Shabbat 19', // 130b, 131a (five rows printed only בירושלמי; 19:1 and 19:5 are not cached)
+  'Shabbat 20', // 137b הכל מודים, 139b ובלבד שלא יעשה גומא, 140a א' זה וא' זה, 140b הרעי, נוטלין מלפני בהמה
+  'Shabbat 21', // 141b נוטל אדם את בנו (chapter mishnah)
+  'Rosh Hashanah 2', // 130a כורתים עצים (פ"ב סוף ה"ג)
+  'Megillah 2', // 130a כלל אר"ע (פ"ב ה"ז)
+  'Nedarim 3', // re-check 132a:1, 132b:4 → 3:9 (D-050)
+  'Beitzah 1', // 134a מהו לגבן (no halakha; 1:7, 1:8, 1:11, 1:12 missing)
+  'Kilayim 6', // 139a כל המקיל בארץ (פ"ו ה"א)
+  'Demai 7', // re-check 142a:6 → 7:2 (D-050)
+  'Orlah 2', // re-check 142a:12, 142b:1 → 2:1 (D-050)
+];
+const OTHER_BAVLI_BATCH11 = [
+  'Menachot 72b', // 130a כלל אר"ע
+  'Eruvin 74a', // 130b אפי' חורבה (printed ערובין ע"א)
+  'Moed Katan 8a', // re-check 131b:4 (D-050)
+];
+const MIDRASH_SECTIONS_BATCH11 = [
+  'Sifrei Devarim 76', // 130a רשב"ג אומר כל מצוה (ספרי ראה, no siman)
+  'Sifrei Bamidbar 90', // 130a על עסקי משפחתו (בהעלותך צ')
+  'Midrash Lekach Tov, Numbers 11', // 130a על עסקי משפחתו (לקח טוב, ר' יהודה)
+  'Sifra, Tazria Parashat Yoledet, Chapter 1', // re-check 132a:22, 132b:4 (D-050)
+  'Sifrei Bamidbar 144', // re-check 133a:11 (D-050)
+  'Midrash Tanchuma, Beshalach', // 133a אספלנית (בשלח כ"ד; only siman 2 is cached)
+  'Mekhilta DeRabbi Yishmael, Tractate Shirah 3', // re-check 133b:5 (D-050)
+  'Tractate Soferim 3', // 133b התנאה לפניו
+  'Sifra, Shemini, Section 10', // re-check 136a:5 (D-050)
+  'Sifra, Bechukotai, Chapter 3', // re-check 136b:5 (D-050)
+  'Midrash Tanchuma, Tetzaveh', // 137a קטן נימול לשמנה (ריש תצוה)
+  'Devarim Rabbah 4', // 137b אין בין יו"ט לשבת
+  'Mekhilta DeRabbi Yishmael, Tractate Pischa 12', // 138b עתידה תורה שתשתכח (בא פי"ב)
+  'Midrash Lekach Tov, Exodus 12', // 138b עתידה תורה שתשתכח (בא, והיה כי יאמרו)
+  'Bamidbar Rabbah 7', // re-check 139a:3 (D-050)
+  'Bereshit Rabbah 98', // 139a מיום שפירש (פצ"ח)
+];
 /** The 59a re-check found Zavim Chapter 7 is on the niddah; the zav (Lev. 15:6) passage is earlier. */
 const MIDRASH_SECTIONS_BATCH7 = [
   'Sifra, Bechukotai, Chapter 12', // 68a דהתם נמי (בת"כ בחקתי פי"ב)
@@ -419,7 +455,7 @@ export function shabbatYeJobs(): Job[] {
     jobs.push(...davidson('bavli', `Shabbat ${amud}`, join(OUT, 'shabbat', 'bavli', amud)));
   }
 
-  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6, ...YERUSHALMI_CHAPTERS_BATCH7, ...YERUSHALMI_CHAPTERS_BATCH8, ...YERUSHALMI_CHAPTERS_BATCH9, ...YERUSHALMI_CHAPTERS_BATCH9D, ...YERUSHALMI_CHAPTERS_BATCH10, ...YERUSHALMI_CHAPTERS_D071]) {
+  for (const ch of [...YERUSHALMI_CHAPTERS, ...YERUSHALMI_CHAPTERS_BATCH2, ...YERUSHALMI_CHAPTERS_BATCH3, ...YERUSHALMI_CHAPTERS_BATCH4, ...YERUSHALMI_CHAPTERS_BATCH5, ...YERUSHALMI_CHAPTERS_BATCH6, ...YERUSHALMI_CHAPTERS_BATCH7, ...YERUSHALMI_CHAPTERS_BATCH8, ...YERUSHALMI_CHAPTERS_BATCH9, ...YERUSHALMI_CHAPTERS_BATCH9D, ...YERUSHALMI_CHAPTERS_BATCH10, ...YERUSHALMI_CHAPTERS_D071, ...YERUSHALMI_CHAPTERS_BATCH11]) {
     const ref = `Jerusalem Talmud ${ch}`;
     jobs.push({
       group: 'targets',
@@ -429,8 +465,8 @@ export function shabbatYeJobs(): Job[] {
       check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) ? null : 'no Guggenheimer Hebrew in response'),
     });
   }
-  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9, ...OTHER_BAVLI_BATCH9D, ...OTHER_BAVLI_D071]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9, ...MIDRASH_SECTIONS_BATCH9C, ...MIDRASH_SECTIONS_BATCH9D, ...MIDRASH_SECTIONS_BATCH10, ...MIDRASH_SECTIONS_D071]) {
+  for (const ref of [...OTHER_BAVLI, ...OTHER_BAVLI_BATCH2, ...OTHER_BAVLI_BATCH3, ...OTHER_BAVLI_BATCH4, ...OTHER_BAVLI_BATCH5, ...OTHER_BAVLI_BATCH6, ...OTHER_BAVLI_BATCH7, ...OTHER_BAVLI_BATCH8, ...OTHER_BAVLI_BATCH9, ...OTHER_BAVLI_BATCH9D, ...OTHER_BAVLI_D071, ...OTHER_BAVLI_BATCH11]) jobs.push(...davidson('targets', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...MIDRASH_SECTIONS, ...MIDRASH_SECTIONS_BATCH2, ...SIFRA_SECTIONS, ...MIDRASH_SECTIONS_BATCH3, ...MIDRASH_SECTIONS_BATCH4, ...MIDRASH_SECTIONS_BATCH5, ...MIDRASH_SECTIONS_BATCH6, ...MIDRASH_SECTIONS_BATCH7, ...MIDRASH_SECTIONS_BATCH8, ...MIDRASH_SECTIONS_BATCH9, ...MIDRASH_SECTIONS_BATCH9C, ...MIDRASH_SECTIONS_BATCH9D, ...MIDRASH_SECTIONS_BATCH10, ...MIDRASH_SECTIONS_D071, ...MIDRASH_SECTIONS_BATCH11]) {
     jobs.push({
       group: 'targets',
       label: `${ref} (Hebrew + English)`,

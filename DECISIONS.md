@@ -1524,3 +1524,29 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/liveYefehEinayim.test.ts`: new counts for Batches 2, 3, 6, 8 and 9; the Shabbat count adds 14. `tests/ui.test.tsx`: 488 over 2a–129b.
   - **361/361** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It finishes the wording pass over every held Shabbat row and empties the fetch queue.
+
+#### D-073: Yefeh Einayim on Shabbat — Batch 11 (129b–142b)
+
+- **Date:** 2026-12-23
+- **Extends:** D-048 – D-072.
+- **Decision:**
+  - **Source.** 136 citation rows from eight digital page images, 129b (continued from Batch 10) to 142b (`raw/shabbat-129b-142b.yefeh-einayim.json`), verified against local text only (`raw/shabbat-129b-142b.review.md`, `.approved.json`). Yefeh Einayim's own cross-references and notes on Rishonim are in the seed's scope notes, not rows. The dibburim of 141b are printed under 141a and are filed under 141b, where Sefaria has the lines. The last image stops inside 142b "מאן תנא דכל היכי", which waits for the next page.
+  - **Result:** **44 net-new** parallels and **45 corroborations** (`alsoAttestedBy` on both sides), **31 held**, **12 recorded only**.
+    - Midrash (24): Bamidbar Rabbah 15:24 on 130a:13, 4:3 on 135a:4-5 and 135b:13, 16:26 on 141b:19; Pesikta Rabbati 22:1 on 130a:15; Mekhilta, Pischa 6:21 on 133a:10; Bereshit Rabbah 80:9 on 134b:1 and 134b:18, 20:6 on 135a:4; Pirkei DeRabbi Eliezer 29:3 on 134b:1; Vayikra Rabbah 15:4 and Eikhah Rabbah 4:23 on 134b:22; Devarim Rabbah 6:1 on 135a:3; Sifrei Devarim 48:9 on 138b:17; Shemot Rabbah 3:17 and Shir HaShirim Rabbah 1:10:1 on 139a:14; Midrash Tanchuma, Masei 1:1 on 132a:22, Bamidbar 18:1 on 135b:13 and 136a:3, Vayera 6:1 on 137a:5, Lech Lecha 20:4 on 137b:8, Vayishlach 5:1 on 138a:6, Shemot 27:3 and Shmini 3:1 on 139a:14.
+    - Talmud (20): JT Shabbat 19:6:3 on 133b:2 and 133b:11-13, 19:3:4-5 on 134b:2, 19:3:2 on 134b:18, 17:6:2 on 141b:19; JT Berakhot 2:3:3 on 130a:15, 1:1:33 on 134a:3-4, 9:3:5 on 137b:6-7; JT Eruvin 6:8:7 on 130b:7-8, 1:1:19 on 130b:9; JT Beitzah 1:3:5 on 132b:15, 1:1:5 on 136a:11; JT Taanit 4:5:8 on 130a:13; JT Terumot 5:2:2 on 130b:5; JT Challah 2:1:5 on 132b:15; JT Pesachim 6:1:11 on 133b:3; JT Yoma 1:1:13 on 133b:9-10; JT Yevamot 11:7:5 on 135b:13; JT Demai 6:2:7 on 139a:3; JT Kilayim 4:6:5 on 139a:18.
+    - 13 corroborations rest on D-050 and are in the Batch 11b fetch so they can be re-checked (D-062): 131b:4 Moed Katan 8a; 132a:1 and 132b:4 JT Nedarim 3:9; 132a:22 and 132b:4 Sifra, Tazria, Chapter 1; 133a:11 Sifrei Bamidbar 144; 133b:5 Mekhilta, Shirah 3; 136a:5 Sifra, Shemini, Section 10; 136b:5 Sifra, Bechukotai, Chapter 3; 139a:3 Bamidbar Rabbah 7; 142a:6 JT Demai 7:2; 142a:12 and 142b:1 JT Orlah 2:1.
+  - **Kept by the product owner with a note.** 137b:8 → Midrash Tanchuma, Lech Lecha 20:4 reads the same verse of circumcision, without the clause that heaven and earth stand on it. 135a:4 → Bereshit Rabbah 20:6 has the same teaching as the existing link to 14:2.
+  - **Numbering notes (D-054, D-070).** 135b prints תנחומא נח (Bamidbar 18:1); 137a prints תנחומא וירא with no siman (6:1) and יבמות פ"ק ה"א (8:1:16); 138a prints תנחומא וישלח סי' ב' (5:1) and ביצה פ"ה ה"י (1:10:5); 139a prints תנחומא שמות כ"ד (27:3); 130a prints תענית and 135b prints יבמות with no chapter (4:5:8, 11:7:5). 137a "קטן נימול לשמנה" prints תנחומא ריש תצוה (Tetzaveh), not תזריע.
+  - **Held under the audit gate (D-061).** 135a:4 → JT Yevamot 4:2:5, 137b:1 → Bereshit Rabbah 46:12 and 137b:1 → Devarim Rabbah 6:1 were reported as low overlap; they join 116b:1 and 69a:2.
+  - **Held otherwise.** 131b "למצה שנוהגת בנשים": JT Berakhot 3:3 does not mention matzah; the wording is in JT Kiddushin 1:7:17 and JT Pesachim 8:1:6. 141b → Tosefta Eduyot 2:1 is a new Tosefta target (D-052) with the two opinions reversed. 26 rows wait for a fetch. 13a and 16b are untouched.
+  - **Fetch (Batch 11b).** `scripts/fetch-shabbat-ye-texts.ts` adds 29 texts: JT Shabbat 19, 20 and 21, Rosh Hashanah 2, Megillah 2, Nedarim 3, Beitzah 1, Kilayim 6, Demai 7 and Orlah 2; Menachot 72b, Eruvin 74a and Moed Katan 8a; and 16 Midrash sections. Sifrei Devarim 76 is a guess for "ספרי ראה", printed with no siman, to be checked against the wording.
+  - **Ledger (D-060).** 213 held = 22 unreadable + 161 mismatch + 30 re-check; 328 recorded only. Batch 11: 5 mismatch, 26 re-check.
+  - **Progress.** `raw/yefeh-einayim/progress.json`: Shabbat `2a-142b`, batch `129b-142b`; still 1/48 complete.
+- **Totals:**
+    - Shabbat Yefeh Einayim **537** over `2a–142b`.
+    - Yefeh Einayim **805**; **54,281** parallels; **8,452** data files (three more curated snippets, Shabbat 130a:15, 134a:3-4 and 137b:6-7).
+    - `/updates` shows Shabbat as "537 · in progress · 2a–142b" / "בתהליך · ב׳ ע״א–קמ״ב ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: a Batch 11 block (44 entries + 45 corroborations; two more tests); the Shabbat count adds 49. `tests/phase2.test.ts`: three more curated Yerushalmi Berakhot reverses. `tests/dataLayer.test.ts`: 8,452 files. `tests/ui.test.tsx`: 537 over 2a–142b.
+  - **363/363** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It extends Shabbat coverage to 142b at the same verification standard.

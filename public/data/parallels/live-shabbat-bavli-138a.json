@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.10.5",
     "reverseId": "p-jerusalem-talmud-beitzah-1.10.5--shabbat-138a.1_16",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "משום מאי מתרינן"
+      }
+    ]
   },
   {
     "id": "p-shabbat-138a.1_16--jerusalem-talmud-shabbat-20.1.3",
@@ -185,6 +191,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.5.6",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 5:6"
+  },
+  {
+    "id": "p-shabbat-138a.6--midrash-tanchuma-vayishlach-5.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "138a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 138a:6"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Vayishlach 5",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Midrash Tanchuma, Vayishlach 5:1",
+      "heRef": "מדרש תנחומא, וישלח ה׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "לא תצא אשה בעיר של זהב",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Vayishlach.5.1",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Vayishlach 5:1",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-138a.8_9--moed-katan-2b.3_4",

@@ -63,6 +63,36 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-shabbat-135b.13--jerusalem-talmud-yevamot-11.7.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "135b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 135b:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "11:7",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Yevamot 11:7:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ר\"ש בן יוחי אומר כל ששהה",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.11.7.5",
+    "reverseId": "p-jerusalem-talmud-yevamot-11.7.5--shabbat-135b.13",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-135b.13--tosefta-shabbat-lieberman-15.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -132,5 +162,67 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.16.4",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 16:4"
+  },
+  {
+    "id": "p-shabbat-135b.13--bamidbar-rabbah-4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "135b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 135b:13"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bamidbar Rabbah",
+      "sectionId": "Bamidbar Rabbah 4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bamidbar Rabbah 4:3",
+      "heRef": "במדבר רבה ד׳:ג׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ר\"ש בן יוחי אומר כל ששהה",
+    "sefariaUrl": "https://www.sefaria.org/Bamidbar_Rabbah.4.3",
+    "reverseId": null,
+    "snippetId": "Bamidbar Rabbah 4:3",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-135b.13--midrash-tanchuma-bamidbar-18.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "135b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 135b:13"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Bamidbar 18",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Midrash Tanchuma, Bamidbar 18:1",
+      "heRef": "מדרש תנחומא, במדבר י״ח:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ר\"ש בן יוחי אומר כל ששהה",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Bamidbar.18.1",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Bamidbar 18:1",
+    "provenance": "yefeh-einayim"
   }
 ]

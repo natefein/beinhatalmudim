@@ -62,6 +62,36 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-133b.2--jerusalem-talmud-shabbat-19.6.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "133b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 133b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "19:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 19:6:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "פירש על ציצין המעכבים",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.19.6.3",
+    "reverseId": "p-jerusalem-talmud-shabbat-19.6.3--shabbat-133b.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-133b.2--tosefta-shabbat-lieberman-15.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -127,6 +157,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.16.3",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 16:3"
+  },
+  {
+    "id": "p-shabbat-133b.3--jerusalem-talmud-pesachim-6.1.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "133b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 133b:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "6:1",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Pesachim 6:1:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ארבעה עשר שחל",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.6.1.11",
+    "reverseId": "p-jerusalem-talmud-pesachim-6.1.11--shabbat-133b.3",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-133b.3_4--menachot-63b.14_15",
@@ -221,7 +281,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Peah.1.1.15",
     "reverseId": "p-jerusalem-talmud-peah-1.1.15--shabbat-133b.5_6",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "התנאה לפניו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-133b.5_6--mekhilta-derabbi-yishmael-tractate-shirah-3.11",
@@ -253,7 +319,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael,_Tractate_Shirah.3.11",
     "reverseId": null,
-    "snippetId": "Mekhilta DeRabbi Yishmael, Tractate Shirah 3:11"
+    "snippetId": "Mekhilta DeRabbi Yishmael, Tractate Shirah 3:11",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "התנאה לפניו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-133b.6--mekhilta-derabbi-shimon-ben-yochai-15.2",
@@ -382,6 +454,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Menachot.11.7",
     "reverseId": null,
     "snippetId": "Tosefta Menachot 11:7"
+  },
+  {
+    "id": "p-shabbat-133b.9_10--jerusalem-talmud-yoma-1.1.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "133b",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 133b:9-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "1:1",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Jerusalem Talmud Yoma 1:1:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אלו מושכין ואלו מניחין",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.1.13",
+    "reverseId": "p-jerusalem-talmud-yoma-1.1.13--shabbat-133b.9_10",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-133b.9_10--menachot-99b.10_12",
@@ -540,5 +642,35 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.16.2",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 16:2"
+  },
+  {
+    "id": "p-shabbat-133b.11_13--jerusalem-talmud-shabbat-19.6.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "133b",
+      "startSegment": 11,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 133b:11-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "19:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 19:6:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אנא עבדי פלגא דמצוה",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.19.6.3",
+    "reverseId": "p-jerusalem-talmud-shabbat-19.6.3--shabbat-133b.11_13",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   }
 ]

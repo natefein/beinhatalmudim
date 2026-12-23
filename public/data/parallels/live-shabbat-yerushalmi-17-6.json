@@ -62,6 +62,36 @@
     "provenance": "yefeh-einayim"
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-17.6.2--shabbat-141b.19",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "17:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 17:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "141b",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Shabbat 141b:19"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.141b.19",
+    "reverseId": "p-shabbat-141b.19--jerusalem-talmud-shabbat-17.6.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-17.6.2--shabbat-142a.1_20",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -90,6 +120,11 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.142a.1-20",
     "reverseId": "p-shabbat-142a.1_20--jerusalem-talmud-shabbat-17.6.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   }
 ]

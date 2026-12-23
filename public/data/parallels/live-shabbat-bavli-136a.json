@@ -28,7 +28,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.11.7.4",
     "reverseId": "p-jerusalem-talmud-yevamot-11.7.4--shabbat-136a.1_20",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "נמהלי' ממ\"נ"
+      }
+    ]
   },
   {
     "id": "p-shabbat-136a.1_20--jerusalem-talmud-yevamot-11.7.5",
@@ -59,7 +65,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.11.7.5",
     "reverseId": "p-jerusalem-talmud-yevamot-11.7.5--shabbat-136a.1_20",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "הלכה כרשב\"ג"
+      }
+    ]
   },
   {
     "id": "p-shabbat-136a.3--tosefta-shabbat-lieberman-15.5",
@@ -97,6 +109,37 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.15.5.2"
   },
   {
+    "id": "p-shabbat-136a.3--midrash-tanchuma-bamidbar-18.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "136a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 136a:3"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Bamidbar 18",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Midrash Tanchuma, Bamidbar 18:1",
+      "heRef": "מדרש תנחומא, במדבר י״ח:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ספק בן ז'",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Bamidbar.18.1",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Bamidbar 18:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-136a.5--sifra-shemini-section-10-5",
     "sourceRef": {
       "corpus": "bavli",
@@ -124,7 +167,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Shemini,_Section_10.5",
     "reverseId": null,
-    "snippetId": "Sifra, Shemini, Section 10 5"
+    "snippetId": "Sifra, Shemini, Section 10 5",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "וכי ימות מן הבהמה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-136a.8--bava-metzia-71b.14",
@@ -221,6 +270,36 @@
     "reverseId": "p-bava-metzia-24a.8_9--shabbat-136a.10",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-136a.11--jerusalem-talmud-beitzah-1.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "136a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 136a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "1:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Beitzah 1:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "עגל שנולד ביו\"ט",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.1.5",
+    "reverseId": "p-jerusalem-talmud-beitzah-1.1.5--shabbat-136a.11",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-136a.20--yevamot-36b.13",
