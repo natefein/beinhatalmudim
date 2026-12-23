@@ -1,10 +1,10 @@
-# Yefeh Einayim on Shabbat 129b–142b — review (Batch 11 + 11b)
+# Yefeh Einayim on Shabbat 129b–142b — review (Batch 11 + 11b + 11c)
 
-Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 136 seed rows = 64 behind the 62 net-new parallels + 52 behind the 49 corroborations + 7 still needing verification + 13 recorded only. Status: approved (`raw/shabbat-129b-142b.approved.json`).
+Reviewed 2026-12-22 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 136 seed rows = 65 behind the 63 net-new parallels + 53 behind the 50 corroborations + 5 still needing verification + 13 recorded only. Status: approved (`raw/shabbat-129b-142b.approved.json`).
 
 Seed: 136 citation rows (`raw/shabbat-129b-142b.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (62) — provenance `yefeh-einayim`
+## Net-new parallels (63) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -70,8 +70,9 @@ Seed: 136 citation rows (`raw/shabbat-129b-142b.yefeh-einayim.json`). Pure Risho
 | Shabbat 139a:18 | Jerusalem Talmud Kilayim 6:1:5 | כל המקיל בארץ | JT Kilayim 6:1:5 (Batch 11b fetch): "רבי יעקב בר אידי בשם רבי יהושע בן לוי הלכה כדברי מי שהוא מיקל בחוצה לארץ. אמר רבי יעקב בר אחא ותניי תמן" = the rule quoted at Bavli 139a:18. |
 | Shabbat 140a:4-5 | Jerusalem Talmud Shabbat 20:2:3 | ר"א אומר א' זה וא' זה אסור | JT 20:2:3 (Batch 11b fetch): "רבי יוסי בשם רבי אלעזר. ממעך ביד אבל לא בכלי … רבי חזקיה רבי אבהו בשם רבי יוחנן. ממעך בין ביד בין בכלי" = the views of R. Elazar and R. Yochanan on mustard at Bavli 140a:4-5. |
 | Shabbat 140b:24-25 | Jerusalem Talmud Shabbat 20:4:2 | נוטלין מלפני בהמה שפיה רעה | JT 20:4:2 (Batch 11b fetch): "נוטל אדם מלפני החמור ונותן לפני פרה. מלפני בהמה שפיה רע ונותן לפני בהמה שפיה יפה" = the baraita and Abaye's explanation at Bavli 140b:24-25. |
+| Shabbat 130a:3 | Menachot 72a:11 | כלל אר"ע | Menachot 72a:11 (Batch 11c fetch): "דתנן: כלל אמר רבי עקיבא: כל מלאכה שאפשר לו לעשותה מערב שבת אינה דוחה את השבת" = the mishnah at Bavli 130a:3; Menachot applies it to reaping the omer (72a:13), as Yefeh Einayim notes. Yefeh Einayim prints מנחות ע"ב, that is folio 72; the rule is on its first side, 72a:11. |
 
-## Corroborations (49) — `alsoAttestedBy: yefeh-einayim` on both directions
+## Corroborations (50) — `alsoAttestedBy: yefeh-einayim` on both directions
 
 | Anchor line | Existing entry | Anchor | Evidence |
 |---|---|---|---|
@@ -124,15 +125,14 @@ Seed: 136 citation rows (`raw/shabbat-129b-142b.yefeh-einayim.json`). Pure Risho
 | Shabbat 137b:14 | `p-shabbat-137b.1_19--jerusalem-talmud-shabbat-20.1.2` | ואמר רבב"ח אר"י הכל מודים | JT 20:1:2 (Batch 11b fetch): "לא נחלק רבי אליעזר וחכמים שנוטעין אוהלין כתחילה ביום טוב. ועל מה נחלקו. על מוסיפין" (Bavli 137b:14). |
 | Shabbat 139b:14 | `p-shabbat-139b.1_19--jerusalem-talmud-shabbat-20.2.2` | ובלבד שלא יעשה גומא | JT 20:2:2 (Batch 11b fetch): "רבי בא בשם רב יהודה בשם רב. ובלבד שלא יעשה אותה כמין חיק" (Bavli 139b:14; Yefeh Einayim reads כמין תיק). |
 | Shabbat 140b:20 | `p-shabbat-140b.20_21--jerusalem-talmud-shabbat-20.4.2` | ומסלקין לצדדין מפני הרעי | JT 20:4:2 (Batch 11b fetch): "גורפין מלפני הפטם וכו׳. מפני שהפטם מותיר הרעי אוכל" (Bavli 140b:20). |
+| Shabbat 136b:5 | `p-shabbat-136b.5--sifra-bechukotai-section-3-9` | דתניא הזכר | Sifra, Bechukotai, Section 3:9 (Batch 11c fetch): "'זכר' – ולא טומטום ואנדרוגינוס. יכול לא יהיו בכלל איש אבל יהיו בכלל אשה? תלמוד לומר" (Bavli 136b:5). Yefeh Einayim prints ת"כ בחקתי פ"ג, which is Section 3 (פרשה ג), not Chapter 3 (D-071). It replaces the credit to Chapter 3:4 withdrawn in D-074. |
 
-## Needs verification (7)
+## Needs verification (5)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
-| ye-sha-130a-bv-01 | 130a | כלל אר"ע | Menachot 72b | Printed מנחות ע"ב, which names folio 72. 72b (local since Batch 11b) only continues the discussion ("קצירת העומר לא דחיא שבת", 72b:3-13) and does not quote R. Akiva's rule; 72a is not in the local cache and is added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 11c). |
 | ye-sha-131b-yt-01 | 131b | למצה שנוהגת בנשים כבאנשים | Jerusalem Talmud Berakhot 3:3 | JT Berakhot 3:3 is local in full and has only the general rule (3:3:8, women are exempt from time-bound commandments), with no mention of matzah. The wording is in JT Kiddushin 1:7:17 and JT Pesachim 8:1:6 ("ונשים הרי הן בבל תאכל חמץ הרי הן בקום אכול מצה"); held for a decision. |
 | ye-sha-135a-yt-04 | 135a | בן ז' מחללין עליו את השבת | Jerusalem Talmud Yevamot 4:2 | JT Yevamot 4:2:5 has the same teaching ("נוצר לתשעה ונולד לשמונה אינו חייה … מניין לבן שבעה שהוא חייה"), but the audit reports 135a:4 as a low-overlap pair; held under the audit gate (D-061). The same teaching is linked at Bereshit Rabbah 14:2 and 20:6. |
-| ye-sha-136b-mid-01 | 136b | דתניא הזכר | Sifra, Bechukotai, Chapter 3 | D-050 credit withdrawn in D-074: Sifra, Bechukotai, Chapter 3:4 (local since Batch 11b) is on Leviticus 26, with nothing on "הזכר". Printed פ"ג fits Section 3 (פרשה ג) on Leviticus 27, which Sefaria links to 136b:5 at 3:9; Section 3 is not in the local cache and is added to `scripts/fetch-shabbat-ye-texts.ts` (Batch 11c). |
 | ye-sha-137b-mid-01 | 137b | מל ולא פרע | Bereshit Rabbah 46 | Bereshit Rabbah 46:12 derives the uncovering from the verse ("המול ימול, מילה ופריעה"); it does not have the rule of 137b:1, and the audit reports the pair as low-overlap; held under the audit gate (D-061). |
 | ye-sha-137b-mid-02 | 137b | מל ולא פרע | Devarim Rabbah 6 | Devarim Rabbah 6:1 derives the uncovering from the verse ("שתי מילות, מילה ופריעה"); it does not have the rule of 137b:1, and the audit reports the pair as low-overlap; held under the audit gate (D-061). |
 | ye-sha-141b-tos-01 | 141b | מנעל שע"ג אימום | Tosefta Eduyot 2 | A new Tosefta target, recorded only (D-052, D-060): Tosefta Eduyot 2:1 has the shoe on the last with the two opinions reversed (R. Eliezer impure, the Sages pure). |
@@ -165,14 +165,17 @@ The Batch 11b fetch landed in full (29 texts, no errors). The 26 queued rows wer
 
 - 19 rows give 18 new parallels: 130a:2 → JT Rosh Hashanah 2:3:3; 130a:3 → JT Megillah 2:7:3; 130a:13-14 → Sifrei Devarim 76:3; 130a:13 → Sifrei Bamidbar 90:1 and Midrash Lekach Tov, Numbers 11:10:1; 130b:4 (two rows) and 130b:7-8 → JT 19:1:3; 130b:9 → Eruvin 74a:1; 133b:5-6 → Tractate Soferim 3:13; 134a:10 → JT Beitzah 1:12:3; 137a:20 → Midrash Tanchuma, Tetzaveh 1:1; 137b:15 → Devarim Rabbah 4:6; 138b:9 → Mekhilta, Pischa 12:31 and Midrash Lekach Tov, Exodus 12:26:1; 139a:12-13 → Bereshit Rabbah 98:20; 139a:18 → JT Kilayim 6:1:5; 140a:4-5 → JT 20:2:3; 140b:24-25 → JT 20:4:2.
 - 5 rows credit existing links: 130b:5 and 131a:4 → JT 19:1:2; 137b:14 → JT 20:1:2; 139b:14 → JT 20:2:2; 140b:20 → JT 20:4:2.
-- 133a "ונותנין עלי' אספלנית" → Tanchuma, Beshalach 24 is recorded only; 130a → Menachot stays queued for 72a.
+- 133a "ונותנין עלי' אספלנית" → Tanchuma, Beshalach 24 is recorded only; 130a → Menachot waited for 72a (Batch 11c below).
 - 130a "ספרי ראה" (no siman) is Sifrei Devarim 76:3: both sayings of 130a:13-14 stand there side by side, under other names.
 
-D-050 credits (D-062): 12 of 13 confirmed on the exact segment — 131b:4 Moed Katan 8a:7-8; 132a:1 and 132b:4 JT Nedarim 3:9:3 and 3:9:6; 132a:22 and 132b:4 Sifra, Tazria Parashat Yoledet, Chapter 1:3 and 1:4; 133a:11 Sifrei Bamidbar 144:2; 133b:5 Mekhilta, Shirah 3:11; 136a:5 Sifra, Shemini, Section 10:5; 139a:3 Bamidbar Rabbah 7:10; 142a:6 JT Demai 7:2:3; 142a:12 and 142b:1 JT Orlah 2:1:6. The credit of 136b:5 to Sifra, Bechukotai, Chapter 3:4 is withdrawn: the segment is another passage.
+D-050 credits (D-062): 12 of 13 confirmed on the exact segment — 131b:4 Moed Katan 8a:7-8; 132a:1 and 132b:4 JT Nedarim 3:9:3 and 3:9:6; 132a:22 and 132b:4 Sifra, Tazria Parashat Yoledet, Chapter 1:3 and 1:4; 133a:11 Sifrei Bamidbar 144:2; 133b:5 Mekhilta, Shirah 3:11; 136a:5 Sifra, Shemini, Section 10:5; 139a:3 Bamidbar Rabbah 7:10; 142a:6 JT Demai 7:2:3; 142a:12 and 142b:1 JT Orlah 2:1:6. The credit of 136b:5 to Sifra, Bechukotai, Chapter 3:4 is withdrawn: the segment is another passage (re-pointed in Batch 11c below).
+
+## Batch 11c (D-075)
+
+Menachot 72a and Sifra, Bechukotai, Section 3 landed with no errors, and both queued rows are resolved: 130a:3 → Menachot 72a:11 is a new parallel, and 136b:5 credits the existing link to Sifra, Bechukotai, Section 3:9. No Batch 11 row is waiting on a fetch.
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 7 = unreadable 0 + source/edition/chapter mismatch 5 + likely slip / re-check 2. Recorded only (non-error): 13.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 5 = unreadable 0 + source/edition/chapter mismatch 5 + likely slip / re-check 0. Recorded only (non-error): 13.
 
 - Source / edition / chapter mismatch (5): `ye-sha-131b-yt-01`, `ye-sha-135a-yt-04`, `ye-sha-137b-mid-01`, `ye-sha-137b-mid-02`, `ye-sha-141b-tos-01`
-- Likely slip / re-check (2): `ye-sha-130a-bv-01`, `ye-sha-136b-mid-01`

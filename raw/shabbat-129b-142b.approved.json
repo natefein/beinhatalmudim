@@ -7,9 +7,10 @@
   "approvedDate": "2026-12-22",
   "status": "approved",
   "notes": [
-    "62 net-new parallels and 49 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-129b-142b.review.md.",
+    "63 net-new parallels and 50 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-129b-142b.review.md.",
     "The 129b row continues the 129b rows of Batch 10 (raw/shabbat-121b-129b.*).",
-    "Batch 11b (D-074): the queued rows are resolved against the fetched texts, 12 of the 13 D-050 credits are confirmed (D-062), and the credit of 136b:5 to Sifra, Bechukotai, Chapter 3:4 is withdrawn."
+    "Batch 11b (D-074): the queued rows are resolved against the fetched texts, 12 of the 13 D-050 credits are confirmed (D-062), and the credit of 136b:5 to Sifra, Bechukotai, Chapter 3:4 is withdrawn.",
+    "Batch 11c (D-075): 130a:3 is paired with Menachot 72a:11, and 136b:5 is credited to Sifra, Bechukotai, Section 3:9."
   ],
   "entries": [
     {
@@ -1668,6 +1669,33 @@
       "rawCitation": "בירושלמי נוטלין מלפני חמור ונותנין לפי פרה",
       "note": null,
       "verification": "JT 20:4:2 (Batch 11b fetch): \"נוטל אדם מלפני החמור ונותן לפני פרה. מלפני בהמה שפיה רע ונותן לפני בהמה שפיה יפה\" = the baraita and Abaye's explanation at Bavli 140b:24-25."
+    },
+    {
+      "id": "ye-sha-130a-bv-01",
+      "seedIds": [
+        "ye-sha-130a-bv-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "130a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 130a:3"
+      },
+      "sourceAnchor": "כלל אר\"ע",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Menachot 72a:11",
+        "work": "Menachot",
+        "section": "72a",
+        "startSegment": 11,
+        "endSegment": 11
+      },
+      "rawCitation": "וכדמדייק הגמ' בבלי מנחות ע\"ב",
+      "note": null,
+      "verification": "Menachot 72a:11 (Batch 11c fetch): \"דתנן: כלל אמר רבי עקיבא: כל מלאכה שאפשר לו לעשותה מערב שבת אינה דוחה את השבת\" = the mishnah at Bavli 130a:3; Menachot applies it to reaping the omer (72a:13), as Yefeh Einayim notes.",
+      "numberingNote": "Yefeh Einayim prints מנחות ע\"ב, that is folio 72; the rule is on its first side, 72a:11."
     }
   ],
   "corroborations": [
@@ -2169,6 +2197,17 @@
       "existingId": "p-shabbat-140b.20_21--jerusalem-talmud-shabbat-20.4.2",
       "rawCitation": "בירושלמי נותן טעם מפני מה שהפטם מותר אוכל הרעי",
       "verification": "JT 20:4:2 (Batch 11b fetch): \"גורפין מלפני הפטם וכו׳. מפני שהפטם מותיר הרעי אוכל\" (Bavli 140b:20)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-136b-mid-01"
+      ],
+      "anchorLine": "Shabbat 136b:5",
+      "sourceAnchor": "דתניא הזכר",
+      "existingId": "p-shabbat-136b.5--sifra-bechukotai-section-3-9",
+      "rawCitation": "ת\"כ בחקתי פ\"ג (הגרל\"ב)",
+      "verification": "Sifra, Bechukotai, Section 3:9 (Batch 11c fetch): \"'זכר' – ולא טומטום ואנדרוגינוס. יכול לא יהיו בכלל איש אבל יהיו בכלל אשה? תלמוד לומר\" (Bavli 136b:5).",
+      "numberingNote": "Yefeh Einayim prints ת\"כ בחקתי פ\"ג, which is Section 3 (פרשה ג), not Chapter 3 (D-071). It replaces the credit to Chapter 3:4 withdrawn in D-074."
     }
   ],
   "deferred": []

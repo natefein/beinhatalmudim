@@ -1577,3 +1577,26 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/liveYefehEinayim.test.ts`: Batch 11 has 62 entries + 49 corroborations; the Shabbat count adds 22. `tests/ui.test.tsx`: 559 over 2a–142b.
   - **363/363** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It resolves the Batch 11 fetch queue and removes a credit that rested on a wrong link.
+
+#### D-075: Yefeh Einayim on Shabbat — Batch 11c and the older D-050 credits
+
+- **Date:** 2026-12-23
+- **Extends:** D-048 – D-074.
+- **Decision:**
+  - **Fetch.** Menachot 72a and Sifra, Bechukotai, Section 3 landed with no errors; both queued Batch 11 rows are resolved.
+  - **1 net-new.** 130a:3 → Menachot 72a:11 quotes R. Akiva's rule and applies it to reaping the omer. Yefeh Einayim prints מנחות ע"ב, which is folio 72; the rule is on its first side.
+  - **1 corroboration.** 136b:5 → Sifra, Bechukotai, Section 3:9. The printed פ"ג is פרשה ג (D-071). It replaces the credit to Chapter 3:4 withdrawn in D-074.
+  - **Older D-050 credits (D-062).** The 10 whose texts are now cached were read and are all confirmed: 15a:9 → JT Sanhedrin 1:1:9; 19a:9 → Sifrei Devarim 203:4; 24b:7 → Sifrei Bamidbar 144:2; 28b:6 → Bamidbar Rabbah 6:3; 30a:4 → JT Kilayim 9:3:2; 31b:10 → JT Shabbat 2:6:10; 32a:7 → JT Kiddushin 1:9:3; 32b:2 → JT Shabbat 2:6:2; 35b:8 → JT Beitzah 1:12:4; 75b:6 → JT Shabbat 12:1:8. Each now quotes its text.
+    - Notes: 24b:7, the Sifrei expounds the same words but excludes another Sabbath's offering, not a weekday one. 31b:10, both tie the three commandments to blood, dough and lamp, but the Yerushalmi speaks of Adam and Eve and the Bavli of what each person was given. 35b:8, the closest line on moving the shofar is 35b:9.
+  - **Batch 8 evidence.** 86a:4, 89b:5, 90b:1 and 91b:10, confirmed in D-064, now quote their text instead of saying it is not local. The "Print confirmed" note on 91b:10 stays.
+  - **Still provisional.** 9 older credits have no local text: 13b:6, 14b:5, 17b:1, 27b:2, 31a:12, 34a:3, 40a:2, 45a:5 and 69a:1. Their texts join the Batch 12b fetch, so that every D-050 credit is read before Shabbat is marked complete.
+  - **Still held.** The D-061 holds (116b:1, 69a:2, 135a:4 → JT Yevamot 4:2:5, 137b:1 → Bereshit Rabbah 46:12 and Devarim Rabbah 6:1), 131b "למצה שנוהגת בנשים" and 141b → Tosefta Eduyot 2:1 are unchanged. 13a and 16b are untouched.
+  - **Ledger (D-060).** 187 held = 22 unreadable + 161 mismatch + 4 re-check; 329 recorded only. Batch 11: 5 mismatch.
+- **Totals:**
+    - Shabbat Yefeh Einayim **560** over `2a–142b`.
+    - Yefeh Einayim **834**; **54,310** parallels; **8,452** data files.
+    - `/updates` shows Shabbat as "560 · in progress · 2a–142b" / "בתהליך · ב׳ ע״א–קמ״ב ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 11 has 63 entries + 50 corroborations; the Shabbat count adds 1. `tests/ui.test.tsx`: 560 over 2a–142b.
+  - **363/363** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It empties the Batch 11 fetch queue and puts quoted evidence behind every D-050 credit whose text is local.
