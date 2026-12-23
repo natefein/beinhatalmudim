@@ -59,7 +59,74 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.15.3.3",
     "reverseId": "p-jerusalem-talmud-shabbat-15.3.3--shabbat-150b.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מעשה בחסיד א'"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-150b.4--vayikra-rabbah-34.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "150b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 150b:4"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Vayikra Rabbah",
+      "sectionId": "Vayikra Rabbah 34",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Vayikra Rabbah 34:16",
+      "heRef": "ויקרא רבה ל״ד:ט״ז"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מעשה בחסיד א'",
+    "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.34.16",
+    "reverseId": null,
+    "snippetId": "Vayikra Rabbah 34:16",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-150b.8--y-3.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "150b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 150b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "3:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Berakhot 3:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מחשיכין על התחום",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.5",
+    "reverseId": "p-y-3.1.5--shabbat-150b.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-150b.8--tosefta-shabbat-lieberman-17.13",
@@ -124,5 +191,35 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.18.7",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 18:7"
+  },
+  {
+    "id": "p-shabbat-150b.11--y-5.2.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "150b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 150b:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "5:2",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Jerusalem Talmud Berakhot 5:2:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "והאר\"א בן אנטיגנוס",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.5.2.13",
+    "reverseId": "p-y-5.2.13--shabbat-150b.11",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   }
 ]

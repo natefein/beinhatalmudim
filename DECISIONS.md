@@ -1600,3 +1600,31 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/liveYefehEinayim.test.ts`: Batch 11 has 63 entries + 50 corroborations; the Shabbat count adds 1. `tests/ui.test.tsx`: 560 over 2a–142b.
   - **363/363** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
 - **Reason:** It empties the Batch 11 fetch queue and puts quoted evidence behind every D-050 credit whose text is local.
+
+#### D-076: Yefeh Einayim on Shabbat — Batch 12 (142b–157b), the last pages
+
+- **Date:** 2026-12-23
+- **Extends:** D-048 – D-075.
+- **Decision:**
+  - **Source.** Two page scans (142b cont. – 157b), ending "סליקא בעז"ה מסכת שבת". The whole tractate is transcribed. 119 seed rows: 47 net-new, 29 corroborations (33 rows), 31 held, 7 recorded only.
+  - **47 net-new** parallels.
+    - Midrash (29): Sifra, Shemini, Section 9:4 on 144b:9; Pesikta Rabbati 1:1 on 145b:12; Mekhilta, Pischa 3:14 on 148b:15; Vayikra Rabbah 15:9 on 149b:15, 34:16 on 150b:4 and 27:1 on 152a:13; Tanchuma, Bereshit 2:8 on 150a:11, Miketz 4:2 on 151b:5 and 152a:15, Miketz 10:1 on 152a:9 and Chayei Sara 6:3 on 156a:13-14; Ruth Rabbah 3:2 on 151a:11 and 156b:7; Bereshit Rabbah 100:7 on 151b:5, 63:12 on 155b:3 and 44:12 on 156a:13-14; Kohelet Rabbah 3:2:2 on 151b:10, 4:9:1 on 151b:13 and 3:21:1 on 152b:6; Eikhah Rabbah, Petichta 23 on 151b:15 and 152a:8, and 2:15 on 151b:17; Devarim Rabbah 10:4 on 152b:6-7; Sifrei Bamidbar 139:1, Midrash Tehillim 30:3 and Pesikta Rabbati 2:1 on 152b:6; Bamidbar Rabbah 14:10 and 21:20 and Pesikta Rabbati 16:1 on 155b:3.
+    - Talmud (18): JT Berakhot 2:6:3 on 146a:3, 3:1:5 on 150b:8 and 5:2:13 on 150b:11; JT Shabbat 3:3:8 on 147a:11, 14:3:5 on 147b:8, 4:1:5 on 151a:11, 3:3:11 on 151b:2 and 2:6:9 on 151b:10; JT Eruvin 8:9:4 on 146b:14; JT Sanhedrin 1:2:29 on 148b:8; JT Avodah Zarah 3:1:4 on 149a:13; JT Kilayim 9:3:2 and JT Ketubot 12:3:2 on 151b:8; JT Gittin 3:7:4 on 151b:13; JT Megillah 1:6:4 on 154a:7; JT Beitzah 3:4:2 on 156b:7 and 3:5:2 on 156b:8-10; JT Nedarim 10:8:4 on 157a:9-10.
+  - **29 corroborations**, 24 confirmed on the exact segment. Five rest on D-050 and are provisional: 145b:12 → Seder Olam Rabbah 27:1, 148a:5 → JT Ma'aser Sheni 3:1:2, 151b:11 → Kohelet Rabbah 12:1:1, 152a:7 → Vayikra Rabbah 18:1 and 152a:8 → Kohelet Rabbah 12:4:1.
+  - **142b "מאן תנא דכל היכי" is recorded only.** It cites בש"ק פי"ז ה"ו, a comment of Sheyarei Korban on the Yerushalmi, not a parallel. This corrects the scope note of D-073.
+  - **144a.** Tosefta Mikvaot 8 and Kelim 8 are printed under "תוס' ד"ה לא לרצון" and are listed with the Tosafot anchors.
+  - **Numbering (D-054, D-070).** 146a prints JT Berakhot פ"ב ה"ה and corrects it to ה"ו; 150b prints ברכות פ"ה ה"א (3:1:5); 153b prints פ"א ה"ג (1:4:2); 155b prints פס"ר פט"ו (16:1); 156a prints תנחומא חיי סי' ז' (6:3). 148b, 150a, 151b and 157a have citations with no halakha or siman, fixed by the wording.
+  - **Contrast notes.** Direct counterparts that disagree, or that use the same words for something else, are kept with a note in the approved and review files. The loosest four are 148b:8 → JT Sanhedrin 1:2:29 (the same mishnah, quoted for another question), 147b:8 → JT Shabbat 14:3:5 (the same condition, about oil used with a charm), and 151b:15 and 152a:8 → Eikhah Rabbah, Petichta 23 (the same verses, read of the destruction and not of old age). The reader does not show these notes yet.
+  - **Held by the audit gate (D-061).** 149b:2 → JT Bava Metzia 5:5:8 is the real counterpart: Rav permits lending to one's children at interest so that they taste it, and the Yerushalmi objects that it trains them in it. The audit reports it as a low-overlap pair. It is a prime candidate if a curated audit allowlist is ever added together with contrast notes in the reader.
+  - **Still held.** The earlier D-061 holds (116b:1, 69a:2, 135a:4 → JT Yevamot 4:2:5, 137b:1 → Bereshit Rabbah 46:12 and Devarim Rabbah 6:1), 131b "למצה שנוהגת בנשים" and 141b → Tosefta Eduyot 2:1 are unchanged. 13a and 16b are untouched. 145a → Tosefta Tahorot 10 is a new Tosefta target (D-052).
+  - **Completion.** `/updates` shows Shabbat as 2a–157b, still in progress, and the total stays at 1/48 until Batch 12b resolves the 29 waiting rows and all 14 provisional D-050 credits (5 here, 9 older).
+  - **Fetch.** Batch 12b adds 32 texts to `scripts/fetch-shabbat-ye-texts.ts`: 8 Yerushalmi chapters, 2 Bavli pages and 22 Midrash and Tosefta sections.
+  - **Ledger (D-060).** 218 held = 22 unreadable + 163 mismatch + 33 re-check; 336 recorded only. Batch 12: 2 mismatch, 29 re-check.
+- **Totals:**
+    - Shabbat Yefeh Einayim **612** over `2a–157b`.
+    - Yefeh Einayim **899**; **54,375** parallels; **8,456** data files (a new section file for Shabbat 154a and three curated snippets for the JT Berakhot reverses).
+    - `/updates` shows Shabbat as "612 · in progress · 2a–157b" / "בתהליך · ב׳ ע״א–קנ״ז ע״ב". 0 external or data requests from `/` (EN and HE); no Latin characters in `MESSAGES.he`.
+- **Tests:**
+  - `tests/liveYefehEinayim.test.ts`: Batch 12 with 47 entries + 29 corroborations; the Shabbat count adds 52. `tests/ui.test.tsx`: 612 over 2a–157b. `tests/phase2.test.ts`: 3 more JT Berakhot reverses. `tests/dataLayer.test.ts`: 8,456 files.
+  - **365/365** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues, and the Yefeh Einayim lists stay at 10 / 4.
+- **Reason:** It finishes the transcription of Yefeh Einayim on Shabbat and leaves one fetch and one reading pass before the tractate can be marked complete.

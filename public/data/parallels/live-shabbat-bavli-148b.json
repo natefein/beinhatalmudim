@@ -32,6 +32,36 @@
     "snippetId": "Tosefta Sotah 15:5"
   },
   {
+    "id": "p-shabbat-148b.8--jerusalem-talmud-sanhedrin-1.2.29",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "148b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 148b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sanhedrin",
+      "sectionId": "1:2",
+      "startSegment": 29,
+      "endSegment": 29,
+      "canonicalRef": "Jerusalem Talmud Sanhedrin 1:2:29"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אם היה החדש מעובר",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.1.2.29",
+    "reverseId": "p-jerusalem-talmud-sanhedrin-1.2.29--shabbat-148b.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-148b.11_12--gittin-37b.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -62,6 +92,37 @@
     "reverseId": "p-gittin-37b.1--shabbat-148b.11_12",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-148b.15--mekhilta-derabbi-yishmael-tractate-pischa-3.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "148b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Shabbat 148b:15"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Mekhilta DeRabbi Yishmael",
+      "sectionId": "Mekhilta DeRabbi Yishmael, Tractate Pischa 3",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Mekhilta DeRabbi Yishmael, Tractate Pischa 3:14",
+      "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְפִסְחָא ג׳:י״ד"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "בממנה אחרים עמו",
+    "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael,_Tractate_Pischa.3.14",
+    "reverseId": null,
+    "snippetId": "Mekhilta DeRabbi Yishmael, Tractate Pischa 3:14",
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-148b.17--jerusalem-talmud-beitzah-5.2.13",
@@ -155,7 +216,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.8.3.4",
     "reverseId": "p-jerusalem-talmud-pesachim-8.3.4--shabbat-148b.18",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אצל רועה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-148b.18--pesachim-66b.2_3",

@@ -91,7 +91,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.3.5.7",
     "reverseId": "p-jerusalem-talmud-moed-katan-3.5.7--shabbat-151b.1_17",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "לאחר ג' ימים"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-151b.2--jerusalem-talmud-shabbat-3.3.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 151b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "3:3",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Shabbat 3:3:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מעשה בתלמידו של ר\"מ",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.3.11",
+    "reverseId": "p-jerusalem-talmud-shabbat-3.3.11--shabbat-151b.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-151b.3--tosefta-shabbat-lieberman-17.18",
@@ -161,6 +197,68 @@
     "snippetId": "Kohelet Rabbah 12:6:1"
   },
   {
+    "id": "p-shabbat-151b.5--bereshit-rabbah-100.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 151b:5"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Bereshit Rabbah",
+      "sectionId": "Bereshit Rabbah 100",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Bereshit Rabbah 100:7",
+      "heRef": "בראשית רבה ק׳:ז׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "לאחר ג' ימים",
+    "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.100.7",
+    "reverseId": null,
+    "snippetId": "Bereshit Rabbah 100:7",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-151b.5--midrash-tanchuma-miketz-4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 151b:5"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Midrash Tanchuma",
+      "sectionId": "Midrash Tanchuma, Miketz 4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Midrash Tanchuma, Miketz 4:2",
+      "heRef": "מדרש תנחומא, מקץ ד׳:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "לאחר ג' ימים",
+    "sefariaUrl": "https://www.sefaria.org/Midrash_Tanchuma,_Miketz.4.2",
+    "reverseId": null,
+    "snippetId": "Midrash Tanchuma, Miketz 4:2",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-151b.6--jerusalem-talmud-shabbat-23.5.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -228,8 +326,72 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Shabbat 17:19:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.17.19.1"
+      },
+      {
+        "source": "yefeh-einayim",
+        "note": "תניא רשב\"ג אומר"
       }
     ]
+  },
+  {
+    "id": "p-shabbat-151b.8--jerusalem-talmud-ketubot-12.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 151b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "12:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Ketubot 12:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "דא\"ר יוחנן במתים חפשי",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.12.3.2",
+    "reverseId": "p-jerusalem-talmud-ketubot-12.3.2--shabbat-151b.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-151b.8--jerusalem-talmud-kilayim-9.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 151b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kilayim",
+      "sectionId": "9:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Kilayim 9:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "דא\"ר יוחנן במתים חפשי",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kilayim.9.3.2",
+    "reverseId": "p-jerusalem-talmud-kilayim-9.3.2--shabbat-151b.8",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-151b.8--tosefta-shabbat-lieberman-15.5",
@@ -360,7 +522,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.5.10.2",
     "reverseId": null,
-    "snippetId": "Kohelet Rabbah 5:10:2"
+    "snippetId": "Kohelet Rabbah 5:10:2",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "תניא רשב\"ג אומר"
+      }
+    ]
   },
   {
     "id": "p-shabbat-151b.8--pesikta-rabbati-14.1",
@@ -456,7 +624,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.34.12",
     "reverseId": null,
-    "snippetId": "Bereshit Rabbah 34:12"
+    "snippetId": "Bereshit Rabbah 34:12",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "תניא רשב\"ג אומר"
+      }
+    ]
   },
   {
     "id": "p-shabbat-151b.9--tosefta-shabbat-lieberman-17.19",
@@ -494,6 +668,67 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.17.19.3"
   },
   {
+    "id": "p-shabbat-151b.10--jerusalem-talmud-shabbat-2.6.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 151b:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "2:6",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Shabbat 2:6:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אסור לישן בבית יחידי",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.6.9",
+    "reverseId": "p-jerusalem-talmud-shabbat-2.6.9--shabbat-151b.10",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-151b.10--kohelet-rabbah-3.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 151b:10"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Kohelet Rabbah",
+      "sectionId": "Kohelet Rabbah 3:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Kohelet Rabbah 3:2:2",
+      "heRef": "קוהלת רבה ג׳:ב׳:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "אסור לישן בבית יחידי",
+    "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.3.2.2",
+    "reverseId": null,
+    "snippetId": "Kohelet Rabbah 3:2:2",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-151b.11--eikhah-rabbah-petichta-23",
     "sourceRef": {
       "corpus": "bavli",
@@ -521,7 +756,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Eikhah_Rabbah,_Petichta.23",
     "reverseId": null,
-    "snippetId": "Eikhah Rabbah, Petichta 23"
+    "snippetId": "Eikhah Rabbah, Petichta 23",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "עד אשר לא יבאו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-151b.11--kohelet-rabbah-12.1.1",
@@ -553,7 +794,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.12.1.1",
     "reverseId": null,
-    "snippetId": "Kohelet Rabbah 12:1:1"
+    "snippetId": "Kohelet Rabbah 12:1:1",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "עד אשר לא יבאו"
+      }
+    ]
   },
   {
     "id": "p-shabbat-151b.11--vayikra-rabbah-18.1",
@@ -588,6 +835,67 @@
     "snippetId": "Vayikra Rabbah 18:1"
   },
   {
+    "id": "p-shabbat-151b.13--jerusalem-talmud-gittin-3.7.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 151b:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "3:7",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Gittin 3:7:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "תניא ר\"א הקפר אומר לעולם",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.3.7.4",
+    "reverseId": "p-jerusalem-talmud-gittin-3.7.4--shabbat-151b.13",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-151b.13--kohelet-rabbah-4.9.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 151b:13"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Kohelet Rabbah",
+      "sectionId": "Kohelet Rabbah 4:9",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Kohelet Rabbah 4:9:1",
+      "heRef": "קוהלת רבה ד׳:ט׳:א׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "תניא ר\"א הקפר אומר לעולם",
+    "sefariaUrl": "https://www.sefaria.org/Kohelet_Rabbah.4.9.1",
+    "reverseId": null,
+    "snippetId": "Kohelet Rabbah 4:9:1",
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-151b.14--ruth-rabbah-5.9",
     "sourceRef": {
       "corpus": "bavli",
@@ -617,7 +925,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Ruth_Rabbah.5.9",
     "reverseId": null,
-    "snippetId": "Ruth Rabbah 5:9"
+    "snippetId": "Ruth Rabbah 5:9",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "גלגל הוא שחוזר בעולם"
+      }
+    ]
   },
   {
     "id": "p-shabbat-151b.14--vayikra-rabbah-34.3",
@@ -649,6 +963,72 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.34.3",
     "reverseId": null,
-    "snippetId": "Vayikra Rabbah 34:3"
+    "snippetId": "Vayikra Rabbah 34:3",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "גלגל הוא שחוזר בעולם"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-151b.15--eikhah-rabbah-petichta-23",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Shabbat 151b:15"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Eikhah Rabbah",
+      "sectionId": "Eikhah Rabbah, Petichta 23",
+      "canonicalRef": "Eikhah Rabbah, Petichta 23",
+      "heRef": "איכה רבה, פתיחתא כ״ג"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "עד אשר לא תחשך",
+    "sefariaUrl": "https://www.sefaria.org/Eikhah_Rabbah,_Petichta.23",
+    "reverseId": null,
+    "snippetId": "Eikhah Rabbah, Petichta 23",
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-151b.17--eikhah-rabbah-2.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Shabbat 151b:17"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Eikhah Rabbah",
+      "sectionId": "Eikhah Rabbah 2",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Eikhah Rabbah 2:15",
+      "heRef": "איכה רבה ב׳:ט״ו"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "שש דמעות הן",
+    "sefariaUrl": "https://www.sefaria.org/Eikhah_Rabbah.2.15",
+    "reverseId": null,
+    "snippetId": "Eikhah Rabbah 2:15",
+    "provenance": "yefeh-einayim"
   }
 ]

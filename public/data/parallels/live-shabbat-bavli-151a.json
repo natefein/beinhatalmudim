@@ -273,6 +273,36 @@
     "snippetId": "Tosefta Shabbat 18:7"
   },
   {
+    "id": "p-shabbat-151a.11--jerusalem-talmud-shabbat-4.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 151a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "4:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Shabbat 4:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ומטילין אותו על החול",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.4.1.5",
+    "reverseId": "p-jerusalem-talmud-shabbat-4.1.5--shabbat-151a.11",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
     "id": "p-shabbat-151a.11--jerusalem-talmud-shabbat-23.5.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -303,5 +333,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.23.5.1",
     "reverseId": "p-jerusalem-talmud-shabbat-23.5.1--shabbat-151a.11",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-151a.11--ruth-rabbah-3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "151a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 151a:11"
+    },
+    "targetRef": {
+      "corpus": "midrash",
+      "book": "Ruth Rabbah",
+      "sectionId": "Ruth Rabbah 3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Ruth Rabbah 3:2",
+      "heRef": "רות רבה ג׳:ב׳"
+    },
+    "category": "midrash",
+    "sources": [
+      "midrash"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "סכין ומדיחין ובלבד",
+    "sefariaUrl": "https://www.sefaria.org/Ruth_Rabbah.3.2",
+    "reverseId": null,
+    "snippetId": "Ruth Rabbah 3:2",
+    "provenance": "yefeh-einayim"
   }
 ]

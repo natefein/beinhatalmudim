@@ -232,7 +232,8 @@ describe('refRange helpers', () => {
     // + 4 curated Shabbat snippets (3a, 9b.1, 9b.3, 11a.8) for Yerushalmi Berakhot reverses (D-049),
     // + 5 more (30a.7, 32b.8, 34b.3, 35b.2, 35b.3) from Batch 3 (D-051).
     // + 2 more (23b.5, 24a.3) from the D-071 wording pass.
-    expect(builtFiles().size).toBe(8452);
+    // + 1 newly populated section (Shabbat 154a) and 3 curated Shabbat snippets (146a.3, 150b.8, 150b.11) from Batch 12 (D-076).
+    expect(builtFiles().size).toBe(8456);
   });
 });
 

@@ -60,7 +60,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.1.8",
     "reverseId": "p-jerusalem-talmud-shabbat-6.1.8--shabbat-149a.10",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אין רואין במראה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-149a.10--tosefta-shabbat-lieberman-13.16",
@@ -125,6 +131,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.14.15",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 14:15"
+  },
+  {
+    "id": "p-shabbat-149a.13--jerusalem-talmud-avodah-zarah-3.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "149a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 149a:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Avodah Zarah",
+      "sectionId": "3:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Avodah Zarah 3:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "כתב המהלך תחת הצורה",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.3.1.4",
+    "reverseId": "p-jerusalem-talmud-avodah-zarah-3.1.4--shabbat-149a.13",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-shabbat-149a.13--tosefta-shabbat-lieberman-17.1",

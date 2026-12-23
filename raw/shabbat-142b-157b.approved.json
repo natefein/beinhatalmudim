@@ -1,0 +1,1572 @@
+{
+  "schemaVersion": "1.1",
+  "source": "Yefeh Einayim on Shabbat (R. Aryeh Leib Yellin)",
+  "tractate": "shabbat",
+  "sourcePages": "142b-157b",
+  "seed": "raw/shabbat-142b-157b.yefeh-einayim.json",
+  "approvedDate": "2026-12-23",
+  "status": "approved",
+  "notes": [
+    "47 net-new parallels and 29 corroborations of existing parallels, verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); the corroborations marked D-050 are provisional until their text is fetched and read (D-062). See raw/shabbat-142b-157b.review.md.",
+    "The last batch on Shabbat (142b cont. - 157b). The rows waiting for the Batch 12b fetch are listed in the review."
+  ],
+  "entries": [
+    {
+      "id": "ye-sha-144b-mid-02",
+      "seedIds": [
+        "ye-sha-144b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "144b",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Shabbat 144b:9"
+      },
+      "sourceAnchor": "נפל לתוכו יין",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifra, Shemini, Section 9:4",
+        "work": "Sifra, Shemini, Section",
+        "section": "9",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "ספרא, שמיני, פרשה ט ד׳"
+      },
+      "rawCitation": "עי' ת\"כ שמיני פרשה ט'",
+      "note": null,
+      "verification": "Sifra, Shemini, Section 9:4: \"פרט לשנפל לתוכו מי כבשים ומי צבעים ושינו את מראיו, דברי רבי מאיר\" = the ritual bath made unfit by a change of its appearance at Bavli 144b:9 (\"נפל לתוכו יין או חומץ ומוחל, ושינה מראיו — פסול\"). Contrast: the Sifra names pickling and dye water, and R. Yose there disagrees."
+    },
+    {
+      "id": "ye-sha-145b-mid-02",
+      "seedIds": [
+        "ye-sha-145b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "145b",
+        "startSegment": 12,
+        "endSegment": 12,
+        "canonicalRef": "Shabbat 145b:12"
+      },
+      "sourceAnchor": "ר' יהודה אומר נ\"ב שנה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Pesikta Rabbati 1:1",
+        "work": "Pesikta Rabbati",
+        "section": "1",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "פסיקתא רבתי א׳:א׳"
+      },
+      "rawCitation": "וכן בפס\"ר פ\"א ע\"ש ר' יוסי בן חלפתא",
+      "note": null,
+      "verification": "Pesikta Rabbati 1:1: \"א\"ר יוסי בן חלפתא חמשים ושתים שנים לאחר חורבן הבית לא עבר אדם בארץ ישראל\" = R. Yehuda's saying at Bavli 145b:12, from the same verse, under R. Yose b. Chalafta's name, as Yefeh Einayim notes."
+    },
+    {
+      "id": "ye-sha-146a-yt-01",
+      "seedIds": [
+        "ye-sha-146a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "146a",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 146a:3"
+      },
+      "sourceAnchor": "שובר אדם את החבית",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 2:6:3",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "2:6",
+        "startSegment": 3,
+        "endSegment": 3
+      },
+      "rawCitation": "ירושלמי ברכות פ\"ב ה\"ה (הגרל\"ב) וצ\"ל ה\"ו וש\"נ",
+      "note": null,
+      "verification": "JT Berakhot 2:6:3: \"מה בינה לבין שובר את החבית לאכול ממנה גרוגרות. אמר ליה ומור דבתרה ובלבד שלא יתכוין לעשותה כלי\" = the mishnah at Bavli 146a:3.",
+      "numberingNote": "Yefeh Einayim corrects the printed ברכות פ\"ב ה\"ה to ה\"ו; the words are at 2:6:3."
+    },
+    {
+      "id": "ye-sha-146b-yt-01",
+      "seedIds": [
+        "ye-sha-146b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "146b",
+        "startSegment": 14,
+        "endSegment": 14,
+        "canonicalRef": "Shabbat 146b:14"
+      },
+      "sourceAnchor": "כל מקום שאסרו חכמים",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Eruvin 8:9:4",
+        "work": "Jerusalem Talmud Eruvin",
+        "section": "8:9",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "ערובין פ\"ח ה\"ט (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Eruvin 8:9:4: \"דרב אמר. כל שאסור משום מראית העין אפילו בחדרי חדרים אסור\" = Rav's rule at Bavli 146b:14."
+    },
+    {
+      "id": "ye-sha-147a-yt-01",
+      "seedIds": [
+        "ye-sha-147a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "147a",
+        "startSegment": 11,
+        "endSegment": 11,
+        "canonicalRef": "Shabbat 147a:11"
+      },
+      "sourceAnchor": "הרוחץ במי מערה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 3:3:8",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "3:3",
+        "startSegment": 8,
+        "endSegment": 8
+      },
+      "rawCitation": "בירושלמי פ\"ג ה\"ג שם אמר שמואל ע\"ז דמשנה זו נשנית קודם שהתירו הבאת לונטית",
+      "note": null,
+      "verification": "JT 3:3:8: \"הרוחץ במערה או במי טיבריא מסתפג אפילו בעשר לונטיות ולא יביאם בידו … והדא מתניתא קודם עד שלא התירו הבאת לונטיות\" = the mishnah at Bavli 147a:11, with Shmuel's remark that it was taught before bringing the towels was allowed."
+    },
+    {
+      "id": "ye-sha-147b-yt-01",
+      "seedIds": [
+        "ye-sha-147b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "147b",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 147b:8"
+      },
+      "sourceAnchor": "ובלבד שלא יעשה כדרך",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 14:3:5",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "14:3",
+        "startSegment": 5,
+        "endSegment": 5
+      },
+      "rawCitation": "בירושלמי פי\"ד ה\"ג קאמר הכי על נתינת השמן בין ביד בין בכלי דפליגי בזה אמוראי",
+      "note": null,
+      "verification": "JT 14:3:5: \"בלבד שלא יעשה בשבת כדרך שהוא עושה בחול\" = the condition in the baraita at Bavli 147b:8 on oiling and rubbing on Shabbat. Contrast: the Yerushalmi states it of putting oil on the head for a charm, and its dispute is over oil in the hand or in a vessel, as Yefeh Einayim notes."
+    },
+    {
+      "id": "ye-sha-148b-yt-03",
+      "seedIds": [
+        "ye-sha-148b-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "148b",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 148b:8"
+      },
+      "sourceAnchor": "אם היה החדש מעובר",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Sanhedrin 1:2:29",
+        "work": "Jerusalem Talmud Sanhedrin",
+        "section": "1:2",
+        "startSegment": 29,
+        "endSegment": 29
+      },
+      "rawCitation": "סנהדרין פ\"א ה\"ב (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Sanhedrin 1:2:29: \"רב אמר. תשרי לא נתעבר מימיו. והתנינן. אם היה החדש מעובר. אם היה. לא היה\" = the mishnah quoted at Bavli 148b:8 (\"אם היה חדש מעובר\"). Contrast: the Yerushalmi quotes it about whether the month was ever lengthened, the Bavli about claiming a festival loan."
+    },
+    {
+      "id": "ye-sha-148b-mid-03",
+      "seedIds": [
+        "ye-sha-148b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "148b",
+        "startSegment": 15,
+        "endSegment": 15,
+        "canonicalRef": "Shabbat 148b:15"
+      },
+      "sourceAnchor": "בממנה אחרים עמו",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Mekhilta DeRabbi Yishmael, Tractate Pischa 3:14",
+        "work": "Mekhilta DeRabbi Yishmael, Tractate Pischa",
+        "section": "3",
+        "startSegment": 14,
+        "endSegment": 14,
+        "heRef": "מכילתא דרבי ישמעאל, מַסֶּכְתָּא דְפִסְחָא ג׳:י״ד"
+      },
+      "rawCitation": "ועי' מכילתא בא פ\"ג",
+      "note": null,
+      "verification": "Mekhilta DeRabbi Yishmael, Tractate Pischa 3:14: \"שאם ירצה אדם למנות עמו אחרים על פסחו, שהוא רשי\" = the case at Bavli 148b:15 (\"בממנה אחרים עמו על פסחו\"). The Mekhilta gives the source of the right; the Bavli relies on it."
+    },
+    {
+      "id": "ye-sha-149a-yt-03",
+      "seedIds": [
+        "ye-sha-149a-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "149a",
+        "startSegment": 13,
+        "endSegment": 13,
+        "canonicalRef": "Shabbat 149a:13"
+      },
+      "sourceAnchor": "כתב המהלך תחת הצורה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Avodah Zarah 3:1:4",
+        "work": "Jerusalem Talmud Avodah Zarah",
+        "section": "3:1",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "ירושלמי ע\"ג פ\"ג ה\"א (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Avodah Zarah 3:1:4: \"כתב המהלך תחת הצורות או תחת האיקוניות אין מסתכלין בהן בשבת. ולא עוד אלא אף בחול אין מסתכלין באיקונות. ומה טעם. אל תפנו אל האלילים\" = the baraita at Bavli 149a:13."
+    },
+    {
+      "id": "ye-sha-149b-mid-01",
+      "seedIds": [
+        "ye-sha-149b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "149b",
+        "startSegment": 15,
+        "endSegment": 15,
+        "canonicalRef": "Shabbat 149b:15"
+      },
+      "sourceAnchor": "אומה זו שאומרת",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 15:9",
+        "work": "Vayikra Rabbah",
+        "section": "15",
+        "startSegment": 9,
+        "endSegment": 9,
+        "heRef": "ויקרא רבה ט״ו:ט׳"
+      },
+      "rawCitation": "ויקרא רבה פ' ט\"ו (הגרל\"ב)",
+      "note": null,
+      "verification": "Vayikra Rabbah 15:9: \"איך שבת נגש שבתה מדהבה, רבי אבא בר כהנא אמר שבתה מדהבה, מלכות שהיא אומרת מדד והבא\" = Rav's reading of the verse at Bavli 149b:15 (completed at 150a:1, \"מדוד והבא\")."
+    },
+    {
+      "id": "ye-sha-150a-mid-01",
+      "seedIds": [
+        "ye-sha-150a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "150a",
+        "startSegment": 11,
+        "endSegment": 11,
+        "canonicalRef": "Shabbat 150a:11"
+      },
+      "sourceAnchor": "פוסקין צדקה",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Bereshit 2:8",
+        "work": "Midrash Tanchuma, Bereshit",
+        "section": "2",
+        "startSegment": 8,
+        "endSegment": 8,
+        "heRef": "מדרש תנחומא, בראשית ב׳:ח׳"
+      },
+      "rawCitation": "תנחומא בראשית (הגרל\"ב)",
+      "note": null,
+      "verification": "Midrash Tanchuma, Bereshit 2:8: \"דאמר רבי אלעזר, פוסקים צדקה לעניים בשבת. ואמר רבי יעקב בר אידי אמר רבי יוחנן, הולכין לבתי כנסיות\" = Bavli 150a:11.",
+      "numberingNote": "Yefeh Einayim prints תנחומא בראשית with no siman; the wording fixes it as 2:8 (D-070)."
+    },
+    {
+      "id": "ye-sha-150b-mid-01",
+      "seedIds": [
+        "ye-sha-150b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "150b",
+        "startSegment": 4,
+        "endSegment": 4,
+        "canonicalRef": "Shabbat 150b:4"
+      },
+      "sourceAnchor": "מעשה בחסיד א'",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 34:16",
+        "work": "Vayikra Rabbah",
+        "section": "34",
+        "startSegment": 16,
+        "endSegment": 16,
+        "heRef": "ויקרא רבה ל״ד:ט״ז"
+      },
+      "rawCitation": "ויק\"ר פל\"ד ושם מבואר דגם בחול בעבור שחשב עלי' בשבת אין לגדרה",
+      "note": null,
+      "verification": "Vayikra Rabbah 34:16: \"מעשה בחסיד אחד שיצא לתוך כרמו לידע מה היא צריכה ומצא שם פרצה אחת וחשב עליה לגדרה בשבת, אמר איני גודרה … זמן אילן של נצפה\" = the story at Bavli 150b:4. Contrast: here he leaves it open for good because he thought of it on Shabbat, as Yefeh Einayim notes."
+    },
+    {
+      "id": "ye-sha-150b-yt-02",
+      "seedIds": [
+        "ye-sha-150b-yt-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "150b",
+        "startSegment": 11,
+        "endSegment": 11,
+        "canonicalRef": "Shabbat 150b:11"
+      },
+      "sourceAnchor": "והאר\"א בן אנטיגנוס",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 5:2:13",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "5:2",
+        "startSegment": 13,
+        "endSegment": 13
+      },
+      "rawCitation": "ירושלמי ברכות פ\"ה ה\"ב (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Berakhot 5:2:13: \"רבי אלעזר בן אנטיגנס בשם רבי אלעזר בירבי ינאי זאת אומרת שאסור לעשות מלאכה עד שיבדיל … אסור לו לאדם לתבוע צרכיו עד שיבדיל\" = R. Elazar b. Antigonos at Bavli 150b:11."
+    },
+    {
+      "id": "ye-sha-150b-yt-03",
+      "seedIds": [
+        "ye-sha-150b-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "150b",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 150b:8"
+      },
+      "sourceAnchor": "מחשיכין על התחום",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Berakhot 3:1:5",
+        "work": "Jerusalem Talmud Berakhot",
+        "section": "3:1",
+        "startSegment": 5,
+        "endSegment": 5
+      },
+      "rawCitation": "ירושלמי ברכות פ\"ה ה\"א (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Berakhot 3:1:5: \"כיי דתנינן תמן מחשיכין על התחום לפקח על עיסקי הכלה ועל עיסקי המת להביא לו ארון ותכריכין\" = the text quoted at Bavli 150b:8 (the mishnah at 151a:5).",
+      "numberingNote": "Yefeh Einayim prints ברכות פ\"ה ה\"א; chapter 5 is local in full and does not have it, and the words are at פ\"ג ה\"א, 3:1:5 (D-054)."
+    },
+    {
+      "id": "ye-sha-151a-mid-01",
+      "seedIds": [
+        "ye-sha-151a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151a",
+        "startSegment": 11,
+        "endSegment": 11,
+        "canonicalRef": "Shabbat 151a:11"
+      },
+      "sourceAnchor": "סכין ומדיחין ובלבד",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Ruth Rabbah 3:2",
+        "work": "Ruth Rabbah",
+        "section": "3",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "רות רבה ג׳:ב׳"
+      },
+      "rawCitation": "רות רבה פ\"ג",
+      "note": null,
+      "verification": "Ruth Rabbah 3:2: \"ולאו מתניתא היא סכין ומדיחין ובלבד שלא יזיז אבר\" = the mishnah at Bavli 151a:11, quoted to Solomon about David's body."
+    },
+    {
+      "id": "ye-sha-151a-yt-01",
+      "seedIds": [
+        "ye-sha-151a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151a",
+        "startSegment": 11,
+        "endSegment": 11,
+        "canonicalRef": "Shabbat 151a:11"
+      },
+      "sourceAnchor": "ומטילין אותו על החול",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 4:1:5",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "4:1",
+        "startSegment": 5,
+        "endSegment": 5
+      },
+      "rawCitation": "בירושלמי פ\"ד מקשה מזה אהא דתני ולא בחול דמשמע דהחול מרתח והכא משמע דמצנן ומשני מרתח רתחא ומצין צננא",
+      "note": null,
+      "verification": "JT 4:1:5: \"תמן תנינן. מטילין אותו לחול בשביל שימתין. ההן חלא מירתח רתחא ומיצן צוננה\" = the mishnah at Bavli 151a:11, with the question and the answer Yefeh Einayim reports."
+    },
+    {
+      "id": "ye-sha-151b-yt-01",
+      "seedIds": [
+        "ye-sha-151b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 2,
+        "endSegment": 2,
+        "canonicalRef": "Shabbat 151b:2"
+      },
+      "sourceAnchor": "מעשה בתלמידו של ר\"מ",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 3:3:11",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "3:3",
+        "startSegment": 11,
+        "endSegment": 11
+      },
+      "rawCitation": "ירושלמי פ\"ג מבואר שם דר\"ש בן אלעזר הוא תלמידי עאל מיסחי עם ר\"מ",
+      "note": null,
+      "verification": "JT 3:3:11: \"רבי שמעון בן אלעזר עאל מיסחי עם רבי מאיר. אמר ליה. מהו לקנח. אמר ליה. אסור. מהו להדיח. אמר ליה. אסור\" = the story of R. Meir's pupil in the bathhouse at Bavli 151b:2; the Yerushalmi names him.",
+      "numberingNote": "Yefeh Einayim prints ירושלמי פ\"ג with no halakha; the wording fixes it as 3:3:11 (D-070)."
+    },
+    {
+      "id": "ye-sha-151b-mid-01",
+      "seedIds": [
+        "ye-sha-151b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 151b:5"
+      },
+      "sourceAnchor": "לאחר ג' ימים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 100:7",
+        "work": "Bereshit Rabbah",
+        "section": "100",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "בראשית רבה ק׳:ז׳"
+      },
+      "rawCitation": "ב\"ר פ' ק'",
+      "note": null,
+      "verification": "Bereshit Rabbah 100:7: \"ולאחר שלשה ימים היא נבקעת והיא אומרת לו הא לך כל מה שגזלת וחמסת\" = Bavli 151b:5 (\"לאחר שלשה ימים כריסו נבקעת\")."
+    },
+    {
+      "id": "ye-sha-151b-mid-02",
+      "seedIds": [
+        "ye-sha-151b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 5,
+        "endSegment": 5,
+        "canonicalRef": "Shabbat 151b:5"
+      },
+      "sourceAnchor": "לאחר ג' ימים",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Miketz 4:2",
+        "work": "Midrash Tanchuma, Miketz",
+        "section": "4",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "מדרש תנחומא, מקץ ד׳:ב׳"
+      },
+      "rawCitation": "תנחומא מקץ (הגרל\"ב)",
+      "note": null,
+      "verification": "Midrash Tanchuma, Miketz 4:2: \"אחר שלשה ימים הבשר נסרח ופניו משתנות\" = the change in the body after three days at Bavli 151b:5. Contrast: the Tanchuma has the flesh decay and the face change, not the belly burst.",
+      "numberingNote": "Yefeh Einayim prints תנחומא מקץ with no siman; the wording fixes it as 4:2, the siman he cites for 152a (D-070)."
+    },
+    {
+      "id": "ye-sha-151b-yt-04",
+      "seedIds": [
+        "ye-sha-151b-yt-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 151b:8"
+      },
+      "sourceAnchor": "דא\"ר יוחנן במתים חפשי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Kilayim 9:3:2",
+        "work": "Jerusalem Talmud Kilayim",
+        "section": "9:3",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "ירושלמי כלאים פ\"ט ה\"ג",
+      "note": null,
+      "verification": "JT Kilayim 9:3:2: \"כתיב במתים חפשי כיון שאדם מת נעשה חפשי מן המצות\" = R. Yochanan's saying at Bavli 151b:8."
+    },
+    {
+      "id": "ye-sha-151b-yt-05",
+      "seedIds": [
+        "ye-sha-151b-yt-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 151b:8"
+      },
+      "sourceAnchor": "דא\"ר יוחנן במתים חפשי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Ketubot 12:3:2",
+        "work": "Jerusalem Talmud Ketubot",
+        "section": "12:3",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "כתובות פי\"ב ה\"ג (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Ketubot 12:3:2: \"כתיב במתים חפשי כיון שמת אדם נעשה חפשי מן המצות\" = R. Yochanan's saying at Bavli 151b:8."
+    },
+    {
+      "id": "ye-sha-151b-yt-06",
+      "seedIds": [
+        "ye-sha-151b-yt-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 10,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 151b:10"
+      },
+      "sourceAnchor": "אסור לישן בבית יחידי",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Shabbat 2:6:9",
+        "work": "Jerusalem Talmud Shabbat",
+        "section": "2:6",
+        "startSegment": 9,
+        "endSegment": 9
+      },
+      "rawCitation": "בירושלמי פ\"ב ע\"ש ר' לוי בג' מקומות השטן מצוי לקטרג המהלך בדרך לעצמו והישן בבית אפל לעצמו",
+      "note": null,
+      "verification": "JT 2:6:9: \"אמר רבי לוי. בשלשה מקומות השטן מצוי לקטרג. המהלך בדרך בעצמו. והישן בבית אפל לעצמו\" = the warning against sleeping alone in a house at Bavli 151b:10 (\"אסור לישן בבית יחידי\"). Contrast: the Bavli has it from R. Chanina and speaks of Lilith; the Yerushalmi has it from R. Levi and speaks of the accuser.",
+      "numberingNote": "Yefeh Einayim prints ירושלמי פ\"ב with no halakha; the wording fixes it as 2:6:9 (D-070)."
+    },
+    {
+      "id": "ye-sha-151b-mid-07",
+      "seedIds": [
+        "ye-sha-151b-mid-07"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 10,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 151b:10"
+      },
+      "sourceAnchor": "אסור לישן בבית יחידי",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Kohelet Rabbah 3:2:2",
+        "work": "Kohelet Rabbah",
+        "section": "3:2",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "קוהלת רבה ג׳:ב׳:ב׳"
+      },
+      "rawCitation": "ובקה\"ר פ\"ג מאמר ר' לוי משונה ממ\"ש בירושלמי ושם מונה תחת הישן בבית אפל לעצמו השרוי בבית מרועע",
+      "note": null,
+      "verification": "Kohelet Rabbah 3:2:2: \"דאמר רבי לוי בשלשה מקומות השטן מצוי לקטרג, השרוי בבית המרעע, והמהלך בדרך יחידי\" = the warning against sleeping alone in a house at Bavli 151b:10 (\"אסור לישן בבית יחידי\"). Contrast: Kohelet Rabbah has a dilapidated house where the Yerushalmi (2:6:9) has sleeping alone in a dark one, as Yefeh Einayim notes."
+    },
+    {
+      "id": "ye-sha-151b-yt-07",
+      "seedIds": [
+        "ye-sha-151b-yt-07"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 13,
+        "endSegment": 13,
+        "canonicalRef": "Shabbat 151b:13"
+      },
+      "sourceAnchor": "תניא ר\"א הקפר אומר לעולם",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Gittin 3:7:4",
+        "work": "Jerusalem Talmud Gittin",
+        "section": "3:7",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "גיטין פ\"ג ה\"ז (הגרל\"ב) … וכן בירושלמי גיטין פ\"ג בר קפרא",
+      "note": null,
+      "verification": "JT Gittin 3:7:4: \"תני בר קפרא. אין לך אדם שאינו בא לידי מידה זו. אם לא הוא בנו. אם לא בנו בן בנו\" = R. Elazar HaKappar at Bavli 151b:13, under Bar Kappara's name, as Yefeh Einayim notes."
+    },
+    {
+      "id": "ye-sha-151b-mid-10",
+      "seedIds": [
+        "ye-sha-151b-mid-10"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 13,
+        "endSegment": 13,
+        "canonicalRef": "Shabbat 151b:13"
+      },
+      "sourceAnchor": "תניא ר\"א הקפר אומר לעולם",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Kohelet Rabbah 4:9:1",
+        "work": "Kohelet Rabbah",
+        "section": "4:9",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "קוהלת רבה ד׳:ט׳:א׳"
+      },
+      "rawCitation": "בקה\"ר פ\"ד הוא ע\"ש בר קפרא",
+      "note": null,
+      "verification": "Kohelet Rabbah 4:9:1: \"היינו דאמר בר קפרא אם לא הוא, בא בנו, אם לא בנו, בא בן בנו\" = R. Elazar HaKappar at Bavli 151b:13, under Bar Kappara's name, as Yefeh Einayim notes."
+    },
+    {
+      "id": "ye-sha-151b-mid-16",
+      "seedIds": [
+        "ye-sha-151b-mid-16"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 15,
+        "endSegment": 15,
+        "canonicalRef": "Shabbat 151b:15"
+      },
+      "sourceAnchor": "עד אשר לא תחשך",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Eikhah Rabbah, Petichta 23",
+        "work": "Eikhah Rabbah, Petichta",
+        "section": "23",
+        "heRef": "איכה רבה, פתיחתא כ״ג"
+      },
+      "rawCitation": "ועי' פתיח' דאיכה כ\"ג",
+      "note": null,
+      "verification": "Eikhah Rabbah, Petichta 23: \"עד אשר לא תחשך השמש, למלכות בית דוד … והאור, זו התורה … והירח זו סנהדרין\" on the verse read at Bavli 151b:15. Contrast: the Bavli reads the verse of the aging body (\"זו פדחת והחוטם\"), the Petichta of the exile and the destruction, as Yefeh Einayim notes."
+    },
+    {
+      "id": "ye-sha-151b-mid-18",
+      "seedIds": [
+        "ye-sha-151b-mid-18"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "151b",
+        "startSegment": 17,
+        "endSegment": 17,
+        "canonicalRef": "Shabbat 151b:17"
+      },
+      "sourceAnchor": "שש דמעות הן",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Eikhah Rabbah 2:15",
+        "work": "Eikhah Rabbah",
+        "section": "2",
+        "startSegment": 15,
+        "endSegment": 15,
+        "heRef": "איכה רבה ב׳:ט״ו"
+      },
+      "rawCitation": "איכ\"ר פ\"ב פסוק כלו בדמעות ע\"ש",
+      "note": null,
+      "verification": "Eikhah Rabbah 2:15: \"דמעת הסם, ודמעת החרדל, ודמעת קילורית, ודמעת השחוק יפה מכלן. שלשה דמעות רעות: דמעת העשן, ודמעת הבכיה, ודמעת בית הכסא, ושל תשחרת קשה מכלם\" = the good and the bad tears at Bavli 151b:17."
+    },
+    {
+      "id": "ye-sha-152a-mid-05",
+      "seedIds": [
+        "ye-sha-152a-mid-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "152a",
+        "startSegment": 8,
+        "endSegment": 8,
+        "canonicalRef": "Shabbat 152a:8"
+      },
+      "sourceAnchor": "אלו נקביו של אדם",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Eikhah Rabbah, Petichta 23",
+        "work": "Eikhah Rabbah, Petichta",
+        "section": "23",
+        "heRef": "איכה רבה, פתיחתא כ״ג"
+      },
+      "rawCitation": "ובפתיחה דאיכ\"ר כ\"ג דריש לקרא לענין החורבן",
+      "note": null,
+      "verification": "Eikhah Rabbah, Petichta 23: \"וסגרו דלתים בשוק, אלו דלתות נחושתא בר אלנתן … בשפל קול הטחנה, על ידי שלא נתעסקו בדברי תורה\" on the verse read at Bavli 152a:8. Contrast: the Bavli reads the verse of the aging body (\"אלו נקביו של אדם\"), the Petichta of the destruction, as Yefeh Einayim notes."
+    },
+    {
+      "id": "ye-sha-152a-mid-06",
+      "seedIds": [
+        "ye-sha-152a-mid-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "152a",
+        "startSegment": 9,
+        "endSegment": 9,
+        "canonicalRef": "Shabbat 152a:9"
+      },
+      "sourceAnchor": "מכאן ששפתותיהם",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Miketz 10:1",
+        "work": "Midrash Tanchuma, Miketz",
+        "section": "10",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "מדרש תנחומא, מקץ י׳:א׳"
+      },
+      "rawCitation": "תנחומא מקץ י'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Miketz 10:1: \"ופיו אינו אוכל, שכן מצינו ברזלי אומר לדוד, אם יטעם עבדך את אשר אכל ואת אשר אשתה\" = the inference about the old from Barzillai's words at Bavli 152a:9."
+    },
+    {
+      "id": "ye-sha-152a-mid-10",
+      "seedIds": [
+        "ye-sha-152a-mid-10"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "152a",
+        "startSegment": 13,
+        "endSegment": 13,
+        "canonicalRef": "Shabbat 152a:13"
+      },
+      "sourceAnchor": "מלמד שכל צדיק",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Vayikra Rabbah 27:1",
+        "work": "Vayikra Rabbah",
+        "section": "27",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "ויקרא רבה כ״ז:א׳"
+      },
+      "rawCitation": "ופכ\"ז",
+      "note": null,
+      "verification": "Vayikra Rabbah 27:1: \"מלמד שכל צדיק וצדיק יש לו עדן בפני עצמו\" = R. Yitzchak's teaching at Bavli 152a:13 (\"מלמד שכל צדיק וצדיק נותנין לו מדור לפי כבודו\"), from another verse."
+    },
+    {
+      "id": "ye-sha-152a-mid-12",
+      "seedIds": [
+        "ye-sha-152a-mid-12"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "152a",
+        "startSegment": 15,
+        "endSegment": 15,
+        "canonicalRef": "Shabbat 152a:15"
+      },
+      "sourceAnchor": "נפשו של אדם",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Miketz 4:2",
+        "work": "Midrash Tanchuma, Miketz",
+        "section": "4",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "מדרש תנחומא, מקץ ד׳:ב׳"
+      },
+      "rawCitation": "עי' תנחומא מקץ ד'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Miketz 4:2: \"ונפשו מתאבלת עליו, שנאמר: אך בשרו עליו יכאב\" = R. Chisda's saying at Bavli 152a:15 (\"נפשו של אדם מתאבלת עליו\"). Contrast: the Bavli counts seven days of mourning; the Tanchuma speaks of what happens after three."
+    },
+    {
+      "id": "ye-sha-152b-mid-01",
+      "seedIds": [
+        "ye-sha-152b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "152b",
+        "startSegment": 6,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 152b:6-7"
+      },
+      "sourceAnchor": "יבא שלום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Devarim Rabbah 10:4",
+        "work": "Devarim Rabbah",
+        "section": "10",
+        "startSegment": 4,
+        "endSegment": 4,
+        "heRef": "דברים רבה י׳:ד׳"
+      },
+      "rawCitation": "עדב\"ר פ\"י",
+      "note": null,
+      "verification": "Devarim Rabbah 10:4: \"היכן היא מנחת תחת כסא הכבוד בשמים, שכן אביגיל אומרת (שמואל א כה, כט): והיתה נפש אדני צרורה בצרור החיים\" = the souls of the righteous at Bavli 152b:6-7 (\"צרורה בצרור החיים\", \"תחת כסא הכבוד\"); the midrash says it of Moses."
+    },
+    {
+      "id": "ye-sha-152b-mid-03",
+      "seedIds": [
+        "ye-sha-152b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "152b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 152b:6"
+      },
+      "sourceAnchor": "יבא שלום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Kohelet Rabbah 3:21:1",
+        "work": "Kohelet Rabbah",
+        "section": "3:21",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "קוהלת רבה ג׳:כ״א:א׳"
+      },
+      "rawCitation": "קה\"ר פ\"ג",
+      "note": null,
+      "verification": "Kohelet Rabbah 3:21:1: \"נשמותיהן של צדיקים הן נתונות באוצר … והיתה נפש אדני צרורה בצרור החיים, יכול אף של רשעים כן, תלמוד לומר: ואת נפש איביך יקלענה\" = the souls of the righteous and the wicked at Bavli 152b:6, from the same verses."
+    },
+    {
+      "id": "ye-sha-152b-mid-04",
+      "seedIds": [
+        "ye-sha-152b-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "152b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 152b:6"
+      },
+      "sourceAnchor": "יבא שלום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Sifrei Bamidbar 139:1",
+        "work": "Sifrei Bamidbar",
+        "section": "139",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "ספרי במדבר קל״ט:א׳"
+      },
+      "rawCitation": "ספרי פנחס קלט",
+      "note": null,
+      "verification": "Sifrei Bamidbar 139:1: \"נתונה באוצר, שנאמר (שמואל א כה) והיתה נפש אדוני צרורה בצרור החיים. שומע אני בין צדיקים בין רשעים? ת\"ל ואת נפש אויביך יקלענה בכף הקלע\" = the souls of the righteous and the wicked at Bavli 152b:6, from the same verses."
+    },
+    {
+      "id": "ye-sha-152b-mid-06",
+      "seedIds": [
+        "ye-sha-152b-mid-06"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "152b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 152b:6"
+      },
+      "sourceAnchor": "יבא שלום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tehillim 30:3",
+        "work": "Midrash Tehillim",
+        "section": "30",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "מדרש תהילים ל׳:ג׳"
+      },
+      "rawCitation": "ועי' סי' ל' שם",
+      "note": null,
+      "verification": "Midrash Tehillim 30:3: \"אחת אומרת (ישעיה נז ב) יבא שלום … אין שלום אמר ה' לרשעים. אם לרשעים אמר קל וחומר לצדיקים\" = the words said of the righteous and of the wicked at Bavli 152b:6, from the same two verses; the midrash adds the companies of angels."
+    },
+    {
+      "id": "ye-sha-152b-mid-07",
+      "seedIds": [
+        "ye-sha-152b-mid-07"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "152b",
+        "startSegment": 6,
+        "endSegment": 6,
+        "canonicalRef": "Shabbat 152b:6"
+      },
+      "sourceAnchor": "יבא שלום",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Pesikta Rabbati 2:1",
+        "work": "Pesikta Rabbati",
+        "section": "2",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "פסיקתא רבתי ב׳:א׳"
+      },
+      "rawCitation": "פס\"ר פ\"ב",
+      "note": null,
+      "verification": "Pesikta Rabbati 2:1: \"אחת אומרת יבא שלום (ישעיה נ\"ז ב') ואחת אומרת ינוח על משכבו … אין שלום אומר ה' לרשעים\" = the words said of the righteous and of the wicked at Bavli 152b:6, from the same two verses; the midrash adds the companies of angels."
+    },
+    {
+      "id": "ye-sha-154a-yt-01",
+      "seedIds": [
+        "ye-sha-154a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "154a",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 154a:7"
+      },
+      "sourceAnchor": "לאו שניתן לאזהרת מיתת ב\"ד",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Megillah 1:6:4",
+        "work": "Jerusalem Talmud Megillah",
+        "section": "1:6",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "בירושלמי מגילה פ\"א ה\"ו ועוד בכמה דוכתי פלוגתא דר\"י ור\"ל בדבר שיש בו מיתה ומלקות",
+      "note": null,
+      "verification": "JT Megillah 1:6:4: \"אם התרו בו לשם אותו ואת בנו לוקה. לשם עבודה זרה נסקל … תמן לשני דברים והכא לדבר אחד\" on lashes for an act that also carries death, the rule at Bavli 154a:7 (\"כל לאו שניתן לאזהרת מיתת בית דין אין לוקין עליו\"). Contrast: in the Yerushalmi R. Yochanan and Resh Lakish dispute an act forbidden on two grounds; on a single ground both agree there are no lashes, as Yefeh Einayim notes."
+    },
+    {
+      "id": "ye-sha-155b-mid-01",
+      "seedIds": [
+        "ye-sha-155b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "155b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 155b:3"
+      },
+      "sourceAnchor": "אין אובסין את הגמל",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 63:12",
+        "work": "Bereshit Rabbah",
+        "section": "63",
+        "startSegment": 12,
+        "endSegment": 12,
+        "heRef": "בראשית רבה ס״ג:י״ב"
+      },
+      "rawCitation": "ב\"ר פס\"ג (הגרל\"ב)",
+      "note": null,
+      "verification": "Bereshit Rabbah 63:12: \"כהדא דתנינן אין אובסין את הגמל ולא דורסין, אבל מלעיטין\" = the mishnah at Bavli 155b:3."
+    },
+    {
+      "id": "ye-sha-155b-mid-02",
+      "seedIds": [
+        "ye-sha-155b-mid-02"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "155b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 155b:3"
+      },
+      "sourceAnchor": "אין אובסין את הגמל",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 14:10",
+        "work": "Bamidbar Rabbah",
+        "section": "14",
+        "startSegment": 10,
+        "endSegment": 10,
+        "heRef": "במדבר רבה י״ד:י׳"
+      },
+      "rawCitation": "במד\"ר פי\"ד",
+      "note": null,
+      "verification": "Bamidbar Rabbah 14:10: \"כמה דתימא אין אובסין את הגמל אלא מלעיטין אותו\" = the mishnah at Bavli 155b:3."
+    },
+    {
+      "id": "ye-sha-155b-mid-03",
+      "seedIds": [
+        "ye-sha-155b-mid-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "155b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 155b:3"
+      },
+      "sourceAnchor": "אין אובסין את הגמל",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bamidbar Rabbah 21:20",
+        "work": "Bamidbar Rabbah",
+        "section": "21",
+        "startSegment": 20,
+        "endSegment": 20,
+        "heRef": "במדבר רבה כ״א:כ׳"
+      },
+      "rawCitation": "ופכ\"א",
+      "note": null,
+      "verification": "Bamidbar Rabbah 21:20: \"התם תנינן אין אובסים את הגמל ולא דורסים אבל מלעיטין\" = the mishnah at Bavli 155b:3."
+    },
+    {
+      "id": "ye-sha-155b-mid-05",
+      "seedIds": [
+        "ye-sha-155b-mid-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "155b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 155b:3"
+      },
+      "sourceAnchor": "אין אובסין את הגמל",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Pesikta Rabbati 16:1",
+        "work": "Pesikta Rabbati",
+        "section": "16",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "פסיקתא רבתי ט״ז:א׳"
+      },
+      "rawCitation": "פס\"ר פט\"ו",
+      "note": null,
+      "verification": "Pesikta Rabbati 16:1: \"תנינן תמן אין אובסין את הגמל ולא דורסים אבל מלעיטים אותו\" = the mishnah at Bavli 155b:3.",
+      "numberingNote": "Yefeh Einayim prints פס\"ר פט\"ו; the words are in Pesikta Rabbati 16:1 (D-054)."
+    },
+    {
+      "id": "ye-sha-156a-mid-01",
+      "seedIds": [
+        "ye-sha-156a-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "156a",
+        "startSegment": 13,
+        "endSegment": 14,
+        "canonicalRef": "Shabbat 156a:13-14"
+      },
+      "sourceAnchor": "אמר לפניו רבש\"ע",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 44:12",
+        "work": "Bereshit Rabbah",
+        "section": "44",
+        "startSegment": 12,
+        "endSegment": 12,
+        "heRef": "בראשית רבה מ״ד:י״ב"
+      },
+      "rawCitation": "עב\"ר פמ\"ד",
+      "note": null,
+      "verification": "Bereshit Rabbah 44:12, on \"ויוצא אתו החוצה\": \"רבנן אמרי נביא את ואין את אסטרולוגוס\" = God's answer to Abraham at Bavli 156a:13-14 (\"צא מאיצטגנינות שלך\"), from the same verse. Abraham's claim that the star told him he would not father a child is at 44:10."
+    },
+    {
+      "id": "ye-sha-156a-mid-04",
+      "seedIds": [
+        "ye-sha-156a-mid-04"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "156a",
+        "startSegment": 13,
+        "endSegment": 14,
+        "canonicalRef": "Shabbat 156a:13-14"
+      },
+      "sourceAnchor": "אמר לפניו רבש\"ע",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Midrash Tanchuma, Chayei Sara 6:3",
+        "work": "Midrash Tanchuma, Chayei Sara",
+        "section": "6",
+        "startSegment": 3,
+        "endSegment": 3,
+        "heRef": "מדרש תנחומא, חיי שרה ו׳:ג׳"
+      },
+      "rawCitation": "תנחומא חיי סי' ז'",
+      "note": null,
+      "verification": "Midrash Tanchuma, Chayei Sara 6:3: \"ויוצא אתו החוצה ויאמר הבט נא השמימה … מי שתחת המזל מתירא הימנו\" = God's answer to Abraham at Bavli 156a:13-14 (\"שאין מזל לישראל\"), from the same verse.",
+      "numberingNote": "Yefeh Einayim prints תנחומא חיי סי' ז'; siman 7 does not have it, and the words are in siman 6 (D-054)."
+    },
+    {
+      "id": "ye-sha-156b-mid-01",
+      "seedIds": [
+        "ye-sha-156b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "156b",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 156b:7"
+      },
+      "sourceAnchor": "מחתכין את הדלועין",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Ruth Rabbah 3:2",
+        "work": "Ruth Rabbah",
+        "section": "3",
+        "startSegment": 2,
+        "endSegment": 2,
+        "heRef": "רות רבה ג׳:ב׳"
+      },
+      "rawCitation": "רות רבה פ\"ג (הגרל\"ב)",
+      "note": null,
+      "verification": "Ruth Rabbah 3:2: \"ולא מתניתא היא מחתכין את הדלועים לפני הבהמה ואת הנבלה לפני הכלבים\" = the mishnah at Bavli 156b:7."
+    },
+    {
+      "id": "ye-sha-156b-yt-01",
+      "seedIds": [
+        "ye-sha-156b-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "156b",
+        "startSegment": 7,
+        "endSegment": 7,
+        "canonicalRef": "Shabbat 156b:7"
+      },
+      "sourceAnchor": "ר' יהודה אומר אם לא היתה",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Beitzah 3:4:2",
+        "work": "Jerusalem Talmud Beitzah",
+        "section": "3:4",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "בירושלמי ביצה פ\"ג ה\"ד מקשה דר' יהודה אדר' יהודה דאמר התם בבכור שנפל לבור",
+      "note": null,
+      "verification": "JT Beitzah 3:4:2: \"דתנינן תמן. רבי יהודה אומר. אם לא היתה נבילה מערב שבת. אסורה. לפי שאינה מן המוכן. והכא הוא אמר הכין\" = R. Yehuda in the mishnah at Bavli 156b:7, set against his ruling on the firstborn in the pit, as Yefeh Einayim describes."
+    },
+    {
+      "id": "ye-sha-156b-yt-02",
+      "seedIds": [
+        "ye-sha-156b-yt-02",
+        "ye-sha-156b-yt-03"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "156b",
+        "startSegment": 8,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 156b:8-10"
+      },
+      "sourceAnchor": "ושמואל אמר הלכה כרבי שמעון",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Beitzah 3:5:2",
+        "work": "Jerusalem Talmud Beitzah",
+        "section": "3:5",
+        "startSegment": 2,
+        "endSegment": 2
+      },
+      "rawCitation": "בירושלמי פ' אין צדין ה\"ה פליג אמוראי אליבא דשמואל בהא (הגרל\"ב)",
+      "note": null,
+      "verification": "JT Beitzah 3:5:2: \"אמר רב מתנה. בבכור הוה עובדא … בעון קומי לוי. מהו לראות את הטרפה … אמר רבי בא רב יהודה בשם שמואל. הלכה כרבי יודה\" = the discussion at Bavli 156b:8-10: Shmuel's ruling, Levi and the animal shown to him on a festival, and the mishnah limited to a consecrated animal. Contrast: the Bavli has Shmuel rule like R. Shimon, here he rules like R. Yehuda; the Bavli speaks of consecrated animals and here Rav Mattana of a firstborn, as Yefeh Einayim notes."
+    },
+    {
+      "id": "ye-sha-157a-yt-01",
+      "seedIds": [
+        "ye-sha-157a-yt-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "157a",
+        "startSegment": 9,
+        "endSegment": 10,
+        "canonicalRef": "Shabbat 157a:9-10"
+      },
+      "sourceAnchor": "אבעי' להו",
+      "category": "yefeh-einayim",
+      "targetCategory": "direct-talmud",
+      "targetRef": {
+        "sefariaRef": "Jerusalem Talmud Nedarim 10:8:4",
+        "work": "Jerusalem Talmud Nedarim",
+        "section": "10:8",
+        "startSegment": 4,
+        "endSegment": 4
+      },
+      "rawCitation": "בירושלמי נדרים פ\"י מפירין כו' תני בין לצורך השבת בין שלא לצורך השבת",
+      "note": null,
+      "verification": "JT Nedarim 10:8:4: \"תמן תנינן. מפירין נדרים בשבת. תני. בין נדרים שהן לצורך השבת בין נדרים שאין לצורך השבת\" = the question at Bavli 157a:9-10. Contrast: the Bavli's baraita allows annulling only vows needed for Shabbat; the Yerushalmi's allows both, as Yefeh Einayim notes.",
+      "numberingNote": "Yefeh Einayim prints נדרים פ\"י with no halakha; the wording fixes it as 10:8:4 (D-070)."
+    }
+  ],
+  "corroborations": [
+    {
+      "seedIds": [
+        "ye-sha-144b-yt-01"
+      ],
+      "anchorLine": "Shabbat 144b:5",
+      "sourceAnchor": "המקיים קוצים בכרם",
+      "existingId": "p-shabbat-144b.5--jerusalem-talmud-kilayim-1.1.3",
+      "rawCitation": "ירושלמי כלאים פ\"א ה\"א",
+      "verification": "JT Kilayim 1:1:3: \"המקיים קוצים בכרם רבי ליעזר אומר קידש. וחכמים אומרים לא קידש … טעמא דרבי ליעזר שכן מקומות מקיימין אותן לגמלים בערביא\" (Bavli 144b:5)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-145a-yt-01"
+      ],
+      "anchorLine": "Shabbat 145a:3",
+      "sourceAnchor": "המפצע בזיתים",
+      "existingId": "p-shabbat-145a.1_15--jerusalem-talmud-maasrot-1.5.3",
+      "rawCitation": "ובירושלמי מעשרות פ\"א מובאה בהפך המפצע זיתים בידים טמאות לא הוכשר לסופתן במלח הוכשר",
+      "verification": "JT Ma'asrot 1:5:3: \"דתני זית שפיצעו בידים מסואבות לא הוכשרו. לסופגן במלח הוכשרו. לידע אם יש בו מים לא הוכשרו. רבי יודן אמר הוכשרו\" (Bavli 145a:3-4). Yefeh Einayim notes that the first two rulings are the reverse of the Bavli's."
+    },
+    {
+      "seedIds": [
+        "ye-sha-145a-yt-02",
+        "ye-sha-145a-yt-03"
+      ],
+      "anchorLine": "Shabbat 145a:10",
+      "sourceAnchor": "כבשים שסחטן",
+      "existingId": "p-shabbat-145a.1_15--jerusalem-talmud-shabbat-7.2.29",
+      "rawCitation": "בירושלמי פ' כלל גדול ה\"ב גרס למחלוקתן בלי אחר (הגרל\"ב)",
+      "verification": "JT 7:2:29: \"רבי חייה בשם רבי יוחנן. דגים שסחטן. אם לגופן פטור. ואם להוציא ציר חייב … כבשים שסחטן. אם לגופן מותר. ואם למימיהן אסור. שלקות בין לגופן בין למימיהן אסור\" (Bavli 145a:10). Yefeh Einayim lists the differences: Rav on boiled food, Shmuel, and R. Yochanan on fish are stricter here."
+    },
+    {
+      "seedIds": [
+        "ye-sha-145b-yt-01"
+      ],
+      "anchorLine": "Shabbat 145b:12",
+      "sourceAnchor": "ר' יהודה אומר נ\"ב שנה",
+      "existingId": "p-shabbat-145b.12--jerusalem-talmud-taanit-4.5.22",
+      "rawCitation": "ובירושלמי תענית פ\"ד ע\"ש ר' יוסי סתם",
+      "verification": "JT Taanit 4:5:22: \"רבי יוסי אומר. חמשים ושתים שנה לא נראה עוף טס בארץ ישראל. מה טעם. מעוף ועד בהמה נדדו הלכו\" (Bavli 145b:12, under R. Yehuda's name)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-145b-mid-03"
+      ],
+      "anchorLine": "Shabbat 145b:12",
+      "sourceAnchor": "ר' יהודה אומר נ\"ב שנה",
+      "existingId": "p-shabbat-145b.12--seder-olam-rabbah-27.1",
+      "rawCitation": "סע\"ר פכ\"ז",
+      "verification": "Sefaria links 145b:12 to Seder Olam Rabbah 27:1, the chapter cited. The text is not in the local cache; the existing link joins this line to the section Yefeh Einayim cites (D-050). Batch 12b fetches it for the check (D-062)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-146a-yt-02"
+      ],
+      "anchorLine": "Shabbat 146a:7",
+      "sourceAnchor": "חותלות של גרוגרות",
+      "existingId": "p-shabbat-146a.7--jerusalem-talmud-shabbat-6.1.2",
+      "rawCitation": "בירושלמי פ\"ו תני ר' הושעי' חותל של תמרים קולט ומתיר ובלבד שלא יקשור. וצ\"ל קורע ומתיר",
+      "verification": "JT 6:1:2: \"תני רבי הושעיה. חותל של תמרים קורע ומתיר ובלבד שלא יקשור\" (Bavli 146a:7)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-146a-yt-03"
+      ],
+      "anchorLine": "Shabbat 146a:7",
+      "sourceAnchor": "חותלות של גרוגרות",
+      "existingId": "p-shabbat-146a.7--jerusalem-talmud-shabbat-7.2.47",
+      "rawCitation": "וכ\"ה בפ\"ז ה\"ב",
+      "verification": "JT 7:2:47: \"תני רבי הושעיה. חותל שלתמרים ופטילייא שלתמרים קורע ומתיר. ובלבד שלא יקשור\" (Bavli 146a:7)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-146a-yt-04"
+      ],
+      "anchorLine": "Shabbat 146a:7",
+      "sourceAnchor": "חותלות של גרוגרות",
+      "existingId": "p-shabbat-146a.7--jerusalem-talmud-shabbat-15.1.3",
+      "rawCitation": "ובפט\"ו",
+      "verification": "JT 15:1:3: \"תני רבי הושעיא. חותל שלתמרים ופטילייא שלתמרים קורע ומתיר. ובלבד שלא יקשור\" (Bavli 146a:7)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-148a-yt-01"
+      ],
+      "anchorLine": "Shabbat 148a:5",
+      "sourceAnchor": "שואל אדם מחברו",
+      "existingId": "p-shabbat-148a.5--jerusalem-talmud-sheviit-8.4.2",
+      "rawCitation": "ירושלמי שביעית פ\"ח ה\"ד",
+      "verification": "JT Shevi'it 8:4:2: \"תמן תנינן שואל אדם מחבירו כדי יין וכדי שמן. ובלבד שלא יאמר לו הלוני. מה בין האומר הלויני מה בין האומר השאיליני … מהלכות של עימעום היא\" (Bavli 148a:5-6)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-148a-yt-02"
+      ],
+      "anchorLine": "Shabbat 148a:5",
+      "sourceAnchor": "שואל אדם מחברו",
+      "existingId": "p-shabbat-148a.5--jerusalem-talmud-maaser-sheni-3.1.2",
+      "rawCitation": "ממע\"ש פ\"ג ה\"א (הגרל\"ב) וחשיב ליה התם בין הלכות של עמעום",
+      "verification": "Sefaria links 148a:5 to JT Ma'aser Sheni 3:1:2, the halakha cited. The text is not in the local cache; the existing link joins this line to the section Yefeh Einayim cites (D-050). Batch 12b fetches it for the check (D-062)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-148b-yt-04"
+      ],
+      "anchorLine": "Shabbat 148b:17",
+      "sourceAnchor": "אצל רועה",
+      "existingId": "p-shabbat-148b.18--jerusalem-talmud-pesachim-8.3.4",
+      "rawCitation": "ירושלמי פסחים פ\"ח אית תני תני הולך אצל מוכרי טלאים אית תני תני מוכרי פסחים",
+      "verification": "JT Pesachim 8:3:4: \"אית תניי תני. הולך לו אצל מוכרי טלאים. אית תניי תני. הולך לו אצל מוכרי פסחים. מאן דאמר. הולך אצל מוכרי טלאים. כמאן דאמר. מקדישין\" (Bavli 148b:17, the baraita on going to a shepherd). The existing link stands on the next line, where the same dispute over consecrating on a festival continues.",
+      "numberingNote": "Yefeh Einayim prints פסחים פ\"ח with no halakha; the wording fixes it as 8:3:4 (D-070)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-149a-yt-01",
+        "ye-sha-149a-yt-02"
+      ],
+      "anchorLine": "Shabbat 149a:10",
+      "sourceAnchor": "אין רואין במראה",
+      "existingId": "p-shabbat-149a.10--jerusalem-talmud-shabbat-6.1.8",
+      "rawCitation": "ירושלמי פ\"ו ה\"א (הגרל\"ב) ושם איתא רבי מתיר",
+      "verification": "JT 6:1:8: \"אין רואין במראה בשבת. אם היתה קבועה בכותל. רבי מתיר. וחכמים אוסרין … פעמים שהיא רואה נימא אחת לבנה והיא תולשתה\" (Bavli 149a:10 and the reason at 149a:12). The Bavli names R. Meir, as Yefeh Einayim notes."
+    },
+    {
+      "seedIds": [
+        "ye-sha-150b-yt-01"
+      ],
+      "anchorLine": "Shabbat 150b:4",
+      "sourceAnchor": "מעשה בחסיד א'",
+      "existingId": "p-shabbat-150b.4--jerusalem-talmud-shabbat-15.3.3",
+      "rawCitation": "וכ\"ה בירושלמי פט\"ו",
+      "verification": "JT 15:3:3: \"מעשה בחסיד אחד שיצא לטייל בכרמו בשבת וראה שם פירצה אחת וחשב לגדרו במוצאי שבת. אמר. הואיל וחשבתי לגדרה איני גודרה עולמית\" (Bavli 150b:4)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-151b-yt-02"
+      ],
+      "anchorLine": "Shabbat 151b:5",
+      "sourceAnchor": "לאחר ג' ימים",
+      "existingId": "p-shabbat-151b.1_17--jerusalem-talmud-moed-katan-3.5.7",
+      "rawCitation": "ירושלמי מ\"ק פ\"ג ה\"ה",
+      "verification": "JT Moed Katan 3:5:7: \"לאחר שלשה ימים הכרס נבקעת על פניו ואומרת לו. הא [לך] מה שגזלתה וחמסתה ונתת בי … וזיריתי פרש על פניכם\" (Bavli 151b:5)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-151b-mid-04"
+      ],
+      "anchorLine": "Shabbat 151b:8",
+      "sourceAnchor": "תניא רשב\"ג אומר",
+      "existingId": "p-shabbat-151b.8_9--bereshit-rabbah-34.12",
+      "rawCitation": "ב\"ר פל\"ד (הגרל\"ב)",
+      "verification": "Bereshit Rabbah 34:12: \"תני רבי שמעון בן אלעזר אומר תינוק בן יומו חי מחללין עליו השבת, אבל דוד מלך ישראל מת אין מחללין עליו את השבת\" (Bavli 151b:8-9)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-151b-mid-05",
+        "ye-sha-151b-mid-06"
+      ],
+      "anchorLine": "Shabbat 151b:8",
+      "sourceAnchor": "תניא רשב\"ג אומר",
+      "existingId": "p-shabbat-151b.8--kohelet-rabbah-5.10.2",
+      "rawCitation": "קה\"ר פ\"ה ע\"ש רשב\"א",
+      "verification": "Kohelet Rabbah 5:10:2: \"ותינוק בן יומו חי מחללין עליו את השבת, דוד מלך ישראל מת אין מחללין עליו את השבת\" (Bavli 151b:8) and \"שמעון בן אלעזר אומר אפלו בן יומו חי אינו צריך שמור לא מן החלדה ולא מן העכברים\" (Bavli 151b:9)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-151b-tos-01"
+      ],
+      "anchorLine": "Shabbat 151b:8",
+      "sourceAnchor": "תניא רשב\"ג אומר",
+      "existingId": "p-shabbat-151b.7_8--tosefta-shabbat-lieberman-17.19",
+      "rawCitation": "וכן בתוספתא שבת פי\"ח",
+      "verification": "Tosefta Shabbat (Lieberman) 17:19: \"ר' שמעון בן לעזר אומ' אפי' קטן בן יומו חי מחללין עליו את השבת, ואפי' דוד מלך ישראל מת אין מחללין עליו את השבת\" (Bavli 151b:8).",
+      "numberingNote": "Yefeh Einayim cites תוספתא שבת פי\"ח (another edition's numbering); Lieberman 17:19."
+    },
+    {
+      "seedIds": [
+        "ye-sha-151b-mid-08"
+      ],
+      "anchorLine": "Shabbat 151b:11",
+      "sourceAnchor": "עד אשר לא יבאו",
+      "existingId": "p-shabbat-151b.11--kohelet-rabbah-12.1.1",
+      "rawCitation": "קה\"ר פי\"ב",
+      "verification": "Sefaria links 151b:11 to Kohelet Rabbah 12:1:1, in the chapter cited. The text is not in the local cache; the existing link joins this line to the section Yefeh Einayim cites (D-050). Batch 12b fetches it for the check (D-062)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-151b-mid-09"
+      ],
+      "anchorLine": "Shabbat 151b:11",
+      "sourceAnchor": "עד אשר לא יבאו",
+      "existingId": "p-shabbat-151b.11--eikhah-rabbah-petichta-23",
+      "rawCitation": "ועי' פתיחתה דאיכ\"ר כ\"ג דדריש לה לענין רבים",
+      "verification": "Eikhah Rabbah, Petichta 23: \"עד אשר לא יבאו ימי הרעה, אלו ימי הגלות\" on the verse read at Bavli 151b:11. Contrast: the Bavli reads it of old age (\"אלו ימי הזקנה\"), the Petichta of the exile, as Yefeh Einayim notes."
+    },
+    {
+      "seedIds": [
+        "ye-sha-151b-mid-13"
+      ],
+      "anchorLine": "Shabbat 151b:13",
+      "sourceAnchor": "גלגל הוא שחוזר בעולם",
+      "existingId": "p-shabbat-151b.14--ruth-rabbah-5.9",
+      "rawCitation": "וברות רבה פ\"ה ומסיק שם דדמי לגלגל אנטילי' דמלא מתרוקן והריקן מתמלא",
+      "verification": "Ruth Rabbah 5:9: \"אמר רב נחמן כתיב (דברים טו, י): כי בגלל הדבר הזה, גלגל הוא שחוזר בעולם על הכל, דמי לגלגל אנטילייא דמלא מתרוקן דמתרוקן מתמלי\" (Bavli 151b:13-14)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-151b-mid-11"
+      ],
+      "anchorLine": "Shabbat 151b:13",
+      "sourceAnchor": "גלגל הוא שחוזר בעולם",
+      "existingId": "p-shabbat-151b.14--vayikra-rabbah-34.3",
+      "rawCitation": "ויק\"ר פל\"ד ע\"ש רב נחמן … וכ\"ה בויק\"ר עוד פ' הנ\"ל לקמן שם",
+      "verification": "Vayikra Rabbah 34:3: \"אמר רבי נחמן כתיב (דברים טו, י): כי בגלל הדבר הזה, גלגל הוא שחוזר בעולם\" (Bavli 151b:13-14). The second place Yefeh Einayim counts in the same chapter is 34:9 (\"אהן עלמא מדמי לגלגלא דאנטילא\")."
+    },
+    {
+      "seedIds": [
+        "ye-sha-152a-mid-01"
+      ],
+      "anchorLine": "Shabbat 152a:7",
+      "sourceAnchor": "קרובים נעשו רחוקים",
+      "existingId": "p-shabbat-152a.7--vayikra-rabbah-18.1",
+      "rawCitation": "בויק\"ר פי\"ח … מפרש אילן אודניא כו'",
+      "verification": "Sefaria links 152a:7 to Vayikra Rabbah 18:1, in the chapter cited. The text is not in the local cache; the existing link joins this line to the section Yefeh Einayim cites (D-050). Batch 12b fetches it for the check (D-062)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-152a-mid-04"
+      ],
+      "anchorLine": "Shabbat 152a:8",
+      "sourceAnchor": "אלו נקביו של אדם",
+      "existingId": "p-shabbat-152a.8--kohelet-rabbah-12.4.1",
+      "rawCitation": "קה\"ר פי\"ב",
+      "verification": "Sefaria links 152a:8 to Kohelet Rabbah 12:4:1, in the chapter cited. The text is not in the local cache; the existing link joins this line to the section Yefeh Einayim cites (D-050). Batch 12b fetches it for the check (D-062)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-153a-mid-02",
+        "ye-sha-153a-mid-03"
+      ],
+      "anchorLine": "Shabbat 153a:5",
+      "sourceAnchor": "ר\"א אומר שוב",
+      "existingId": "p-shabbat-153a.5--kohelet-rabbah-9.8.1",
+      "rawCitation": "קה\"ר פ\"ט סתם תני",
+      "verification": "Kohelet Rabbah 9:8:1: \"תני ושוב יום אחד לפני מיתתך, שאלו תלמידיו את רבי אליעזר\" (Bavli 153a:5) and \"רבי יהודה הנשיא משלו משל למה הדבר דומה למלך שעשה סעודה וזמן אצלו אורחים\" (Bavli 153a:6-7, under R. Yochanan b. Zakkai's name)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-153b-yt-01"
+      ],
+      "anchorLine": "Shabbat 153b:6",
+      "sourceAnchor": "משל דר\"א",
+      "existingId": "p-shabbat-153b.5_6--jerusalem-talmud-shabbat-1.4.2",
+      "rawCitation": "בירושלמי פ\"א ה\"ג ר\"א עצמו אמר משל לחבית מלאה אגוזים … ור' יהושע מדמה לחבית מלאה שמן",
+      "verification": "JT 1:4:2: \"לחבית שהיא מליאה אגוזין. כל מה שאתה נותן לתוכה שומשמין היא מחזקת … לחבית שהיתה מליאה שמן. כל מה שאתה נותן לתוכה מים היא מפזרת את השמן\" (Bavli 153b:6, with other parables).",
+      "numberingNote": "Yefeh Einayim prints פ\"א ה\"ג; the words are at 1:4:2 (D-054)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-154b-yt-01"
+      ],
+      "anchorLine": "Shabbat 154b:10",
+      "sourceAnchor": "וצדדין ל\"ג בהו רבנן",
+      "existingId": "p-shabbat-154b.12--jerusalem-talmud-shabbat-5.2.2",
+      "rawCitation": "בירושלמי פ\"ה ה\"ב",
+      "verification": "JT 5:2:2: \"רבי שמעון בן אלעזר אומר. מותר לשתמש על צדדי בהמה בשבת. היא צדדי בהמה היא צדדי אילן\" (the use of the sides at Bavli 154b:10-16)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-154b-yt-02"
+      ],
+      "anchorLine": "Shabbat 154b:10",
+      "sourceAnchor": "וצדדין ל\"ג בהו רבנן",
+      "existingId": "p-shabbat-154b.1_17--jerusalem-talmud-shabbat-13.7.3",
+      "rawCitation": "פי\"ג ה\"ז",
+      "verification": "JT 13:7:3: \"רבי שמעון בן אלעזר. מותר להשתמש על צידדי בהמה בשבת. היא צידדי בהמה היא צידדי אילן\" (the use of the sides at Bavli 154b:10-16)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-154b-yt-03"
+      ],
+      "anchorLine": "Shabbat 154b:10",
+      "sourceAnchor": "וצדדין ל\"ג בהו רבנן",
+      "existingId": "p-shabbat-154b.12--jerusalem-talmud-eruvin-3.3.3",
+      "rawCitation": "ובערובין פ\"ג ה\"ג איתא ברייתא רשב\"א אומר מותר להשתמש בצדדי בהמה (הגרל\"ב)",
+      "verification": "JT Eruvin 3:3:3: \"רבי שמעון בן אלעזר אומר. מותר להשתמש על צדדי בהמה בשבת. היא צידדי בהמה היא צידדי אילן\" (the use of the sides at Bavli 154b:10-16)."
+    },
+    {
+      "seedIds": [
+        "ye-sha-154b-yt-04"
+      ],
+      "anchorLine": "Shabbat 154b:10",
+      "sourceAnchor": "וצדדין ל\"ג בהו רבנן",
+      "existingId": "p-shabbat-154b.1_17--jerusalem-talmud-sukkah-2.4.5",
+      "rawCitation": "דבסוכה פ\"ב ה\"ד דאיתא שם ג\"כ הירושלמי",
+      "verification": "JT Sukkah 2:4:5: \"שתים בידי אדם ואחת באילן … כשירה ואין עולין לה ביום טוב … רבי שמעון בן אלעזר אומר. מותר להשתמש על צידדי בהמה בשבת\" (Bavli 154b:12-16)."
+    }
+  ],
+  "deferred": []
+}
