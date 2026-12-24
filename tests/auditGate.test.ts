@@ -147,14 +147,14 @@ describe('Yefeh Einayim comments behind a narrowed link (D-081)', () => {
 describe('Commentary audit gate (D-061, D-081)', () => {
   const gate = readAuditGate(RAW);
 
-  it('passes on the published catalog with 10 low / 4 misaligned pinned and 35 verified counterparts', () => {
+  it('passes on the published catalog with 10 low / 4 misaligned pinned and 37 verified counterparts', () => {
     const audit = runCatalogAudit({ report: false });
     expect(audit.violations).toEqual([]);
     expect(gate.pinned.lowOverlap).toHaveLength(10);
     expect(gate.pinned.misaligned).toHaveLength(4);
-    expect(gate.verifiedCounterparts).toHaveLength(35);
+    expect(gate.verifiedCounterparts).toHaveLength(37);
     expect(gate.verifiedCounterparts[0]!.id).toBe(LEND);
-    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085')]);
+    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085'), 'D-086', 'D-086']);
     // Everything flagged is pinned, except the two directions of each verified counterpart and the one verified alignment.
     expect(audit.misaligned.sort()).toEqual([...gate.pinned.misaligned, ALIGNED].sort());
     expect(gate.verifiedAlignments!.map((v) => v.id)).toEqual([ALIGNED]);

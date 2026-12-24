@@ -32,6 +32,7 @@ import {
   BuildOfflineTextLookup,
   applyGatedSnapRescue,
   applyGatedSpanExpansion,
+  applyReviewedToseftaSnaps,
   deduplicateAdjacentToseftaEditions,
 } from './lib/catalogRemediation';
 import { buildConnectionsGraph } from './lib/connectionsGraph';
@@ -509,11 +510,13 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     lookup: remediationLookup,
     notes,
   });
+  // D-086: off-by-one Tosefta links that the gate leaves alone, read by hand.
+  const corrected = applyReviewedToseftaSnaps(expanded.berakhotEntries, { ctx, snippetMap, lookup: remediationLookup, notes });
   // D-081: pairs whose Bavli lines were read and set by hand, dropped links with their reasons, and Guggenheimer's additions.
   // D-084: the same for the comments of Tosefta Kifshutah that name both Talmuds. D-085: and for Mareh HaPanim.
   const reviewed = [applyReviewedPairs, applyTkReviewedPairs, applyMhpReviewedPairs].reduce(
     (list, apply) => apply(list, ctx, opts.rawDir, notes),
-    expanded.berakhotEntries,
+    corrected,
   );
   const dedupedBerakhot = deduplicateAdjacentToseftaEditions(reviewed, remediationLookup, notes);
   const dedupedLive = deduplicateAdjacentToseftaEditions(expanded.liveEntries, remediationLookup, notes);

@@ -6,6 +6,7 @@
 //   - Tier 1.4: Mesoret HaShas 1-word intro-header anchor guard ("מֵיתִיבִי:", etc.)
 //   - Tier 2:   Strictly gated ±1 baseline segment snap-rescue (atomic symmetry + static snippet synthesis)
 //   - D-039:    Strictly gated ±1 baseline companion split-baraita span expansion
+//   - D-086:    Reviewed ±1 baseline Tosefta corrections that the strict gate leaves alone
 
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -933,6 +934,64 @@ export function applyGatedSnapRescue(params: SnapRescueParams): {
     berakhotEntries: all.filter((x) => x.pool === 'berakhot').map((x) => x.entry),
     liveEntries: all.filter((x) => x.pool === 'live').map((x) => x.entry),
   };
+}
+
+// =============================================================================
+// D-086: Reviewed ±1 Baseline Tosefta Corrections
+// =============================================================================
+
+/**
+ * Off-by-one Sefaria links to the Tosefta that the strict gate above leaves alone, because the wrong halakhah shares a few
+ * words with the passage. Each one was read against both halakhot. The link keeps its source, so this is a correction of a
+ * baseline link and not a new Tosefta target (D-052).
+ */
+export const REVIEWED_TOSEFTA_SNAPS: readonly { talmud: string; from: string; to: string }[] = [
+  {
+    talmud: 'Jerusalem Talmud Berakhot 1:2:6',
+    from: 'Tosefta Berakhot (Lieberman) 1:3',
+    to: 'Tosefta Berakhot (Lieberman) 1:2',
+  },
+];
+
+export class ReviewedSnapError extends Error {}
+
+/** Applies REVIEWED_TOSEFTA_SNAPS. The build fails if a row matches no link, or if the new halakhah does not fit clearly better. */
+export function applyReviewedToseftaSnaps(
+  entries: ParallelEntry[],
+  opts: { ctx: BuildContext; snippetMap: Map<string, ExternalSnippet>; lookup: BuildOfflineTextLookup; notes: BuildNotes },
+): ParallelEntry[] {
+  const { ctx, snippetMap, lookup, notes } = opts;
+  const resolver = new CompanionResolver(ctx, 'tosefta');
+  const moved = new Map<ParallelEntry, ParallelEntry>();
+  for (const { talmud, from, to } of REVIEWED_TOSEFTA_SNAPS) {
+    const name = `${talmud} -> ${from}`;
+    const at = (target: string) => entries.filter((e) => e.sourceRef.canonicalRef === talmud && e.targetRef.canonicalRef === target);
+    const [entry, ...more] = at(from);
+    if (!entry || more.length > 0 || !isBaseline(entry)) throw new ReviewedSnapError(`${name} is not one baseline link`);
+    if (at(to).length > 0) throw new ReviewedSnapError(`${talmud} -> ${to} is already linked`);
+    const resolved = resolver.resolve(to, entry.targetRef.book);
+    if (!resolved.ok) throw new ReviewedSnapError(`${to} has no cached text`);
+    const { target, snippet } = resolved;
+    if (target.sectionId !== entry.targetRef.sectionId || Math.abs(target.startSegment! - entry.targetRef.startSegment!) !== 1) {
+      throw new ReviewedSnapError(`${name}: ${to} is not the next halakhah`);
+    }
+    if (!snippetMap.has(snippet.snippetId)) snippetMap.set(snippet.snippetId, snippet);
+    const text = lookup.getSpanText(entry.sourceRef)!;
+    const before = scorePair(text, lookup.getSpanText(entry.targetRef, entry.snippetId)!);
+    const after = scorePair(text, lookup.getSpanText(target, snippet.snippetId)!);
+    if (after.compositeScore < SNAP_MIN_ADJUSTED_SCORE || after.compositeScore - before.compositeScore < SNAP_MIN_JUMP || after.phraseWords < SNAP_MIN_PHRASE_WORDS) {
+      throw new ReviewedSnapError(`${name}: ${to} does not fit clearly better (${before.compositeScore} -> ${after.compositeScore})`);
+    }
+    moved.set(entry, {
+      ...entry,
+      id: parallelId(entry.sourceRef, target),
+      targetRef: target,
+      snippetId: snippet.snippetId,
+      sefariaUrl: sefariaUrl(target.canonicalRef),
+    });
+    notes.count('remediation.reviewedToseftaSnaps');
+  }
+  return entries.map((e) => moved.get(e) ?? e);
 }
 
 // =============================================================================

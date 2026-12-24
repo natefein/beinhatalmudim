@@ -1851,3 +1851,47 @@ Use this file to record finalized product choices, architectural trade-offs, and
     - 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
 - **Tests:** `tests/marehHapanimReviewed.test.ts` checks that every one of the 389 comments has a place, that each pair and mark is built on both sides, that the narrowed links keep their marks, and that the number of Tosefta links is unchanged. **417/417** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** *Mareh HaPanim* compares the two Talmuds passage by passage, often without a daf, so Sefaria's links miss much of it. A classical witness on each pair also shows the reader which links do not rest on Sefaria alone.
+
+#### D-086: The last *Mareh HaPanim* comments, one Tosefta link, and the close of the Berakhot commentary pilot
+
+- **Date:** 2026-12-24
+- **Extends:** D-034, D-052, D-080, D-081, D-083, D-084, D-085.
+- **Decision:**
+  - ***Mareh HaPanim* is finished on Berakhot.** The 16 waiting comments (18 passages) were read against the fetched pages. **16** passages are new pairs, all with another tractate:
+
+    | JT Berakhot | Bavli | | JT Berakhot | Bavli |
+    |---|---|---|---|---|
+    | 1:2:9 | Moed Katan 9b:2-3 | | 5:1:15 | Eruvin 54a:1 |
+    | 2:3:7-8 | Menachot 36b:4-6 | | 5:2:3 | Taanit 3a:14 |
+    | 2:3:15 | Megillah 29a:15 | | 7:3:4 | Rosh Hashanah 29a:1 |
+    | 2:4:6 | Megillah 24b:10 | | 8:1:4 | Pesachim 107a:3-6 |
+    | 3:2:5 | Sanhedrin 19a:10-12 | | 8:2:5 | Pesachim 46a:10-12 |
+    | 3:3:3 | Chagigah 4a:10 | | 8:2:5 | Chullin 122b:20-123a:2 |
+    | 3:3:9 | Rosh Hashanah 29a:17 | | 8:5:6 | Chullin 79a:11-13 |
+    | 4:1:12-13 | Bava Kamma 82b:16-18 | | 8:6:10 | Eruvin 53a:2-3 |
+
+  - **Two passages are left out.** Moed Katan 16a:23-16b:1 on JT 5:1:15: the Bavli bans teaching in the market, and the Yerushalmi says that private study is not soon forgotten. The product owner judged that too thin. Chullin 94a on JT 8:2:8: *Mareh HaPanim* himself calls it another story. Both comments keep their other links.
+  - **All 389 comments are settled:** 42 pairs (15 inside Berakhot, 27 with another tractate), 15 links on exact lines, 224 pairs and 38 Tosefta links with a second source, 135 comments without a link. None waits.
+  - **A range opens on its first page.** A card for a range that crosses the page shows the first amud. So a pair names the line that holds the substance: Eruvin 54a:1 and Rosh Hashanah 29a:1, not the lead-in lines on 53b:25 and 28b:25.
+  - **Audit gate.** Two new verified counterparts, 37 in all: Eruvin 54a:1 ↔ JT 5:1:15 and Rosh Hashanah 29a:1 ↔ JT 7:3:4. Neither is misaligned.
+  - **JT 1:2:6 → Tosefta Berakhot (Lieberman) 1:2, not 1:3.** Sefaria's link was one halakhah off. The automatic correction of D-034 needs an old score below 10, and this one is 18, because 1:3 also has the words העסוקין במצות; 1:2 scores 73. The gate stays as it was. The link is corrected by name in `REVIEWED_TOSEFTA_SNAPS` (`scripts/lib/catalogRemediation.ts`), and the build fails if the link is gone or if 1:2 no longer fits clearly better. It is still a Sefaria link, with *Mareh HaPanim* 1:2:6:1 as second source, and not a new Tosefta target (D-052). Sefaria's link from 1:2:5-6 to the same halakhah stays beside it.
+  - ***Sha'arei Torat Eretz Yisrael* is not mined.** The work by R' Zeev Wolf Rabinowitz (Jerusalem, 1940, public domain) is on Sefaria, by chapter, halakhah, segment and comment. All 190 comments on JT Berakhot were read. Most correct the text of the Yerushalmi or identify a rabbi, and about 50 cite the Bavli. They give 3 clear new pairs (JT 2:5:7 and Bava Metzia 42a:2-3, 5:1:20 and Eruvin 54b:4, 7:3:8 and Megillah 21b:15-16), one line that extends a linked passage (Berakhot 51a:1, JT 6:1:15), and 7 more to check (Niddah 43a and 52b, Sotah 40a, Pesachim 85b, Shabbat 140a, Berakhot 45a, Beitzah 17a). None of them is built.
+  - **The Berakhot commentary pilot (D-080 – D-086) is closed.** Its yield:
+
+    | | Guggenheimer | *Tosefta Kifshutah* | *Mareh HaPanim* | *Sha'arei Torat Eretz Yisrael* |
+    |---|---|---|---|---|
+    | Material | 681 notes that name the Bavli | 245 comments that name both Talmuds | all 389 comments | all 190 comments, read only |
+    | New pairs inside Berakhot | 8 | 6 | 15 | 0 |
+    | New pairs with other tractates | 158 | 10 | 27 | 3 clear, up to 7 more |
+    | Links moved to exact lines | 236 | 5 | 15 | — |
+    | Pairs confirmed | 9 | 111 | 224 | — |
+    | Tosefta links confirmed | — | 106 | 38 | — |
+
+    They were read in this order, so a later work could add only what the earlier ones had missed.
+  - **Next (D-087): Shabbat**, in the order Guggenheimer, *Mareh HaPanim*, *Tosefta Kifshutah*. Yerushalmi Shabbat has 24 chapters on Sefaria and 16 of them are cached with Guggenheimer's notes. One fetch of 32 requests (`npx tsx scripts/fetch-shabbat-ye-texts.ts --only shabbat-commentary`) brings the other 8 (4, 5, 7, 8, 10, 22, 23, 24) and *Mareh HaPanim* on all 24 chapters (328 comments). The whole of Bavli Shabbat and the 530 *Tosefta Kifshutah* comments that name both Talmuds are cached.
+- **Totals:**
+    - *Mareh HaPanim* **85** entries (57 on Berakhot), and a second source on **494** entries; *Tosefta Kifshutah* **2,002**; Guggenheimer **346**; Yefeh Einayim **968**.
+    - **54,843** parallels, 2,394 of them on Berakhot; **8,646** data files. `/updates` stays at 33/33 and 2/48.
+    - 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
+- **Tests:** `tests/marehHapanimReviewed.test.ts` checks that no comment waits, that each amud of a range that crosses the page points back, and that JT 1:2:6 has one Tosefta link, to 1:2, with its two sources. **418/418** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** The pilot asked which commentaries are worth reading on more tractates. Guggenheimer finds the most new parallels and fixes the lines. *Mareh HaPanim* adds the most confirmations, and he may confirm Sefaria's own links. A work on the text of the Yerushalmi adds little after them.

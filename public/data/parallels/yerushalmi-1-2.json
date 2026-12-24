@@ -443,7 +443,7 @@
     ]
   },
   {
-    "id": "p-y-1.2.6--tosefta-berakhot-lieberman-1.3",
+    "id": "p-y-1.2.6--tosefta-berakhot-lieberman-1.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
@@ -456,10 +456,10 @@
       "corpus": "tosefta",
       "book": "Tosefta Berakhot (Lieberman)",
       "sectionId": "Tosefta Berakhot (Lieberman) 1",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Tosefta Berakhot (Lieberman) 1:3",
-      "heRef": "תוספתא ברכות (ליברמן) א׳:ג׳"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Tosefta Berakhot (Lieberman) 1:2",
+      "heRef": "תוספתא ברכות (ליברמן) א׳:ב׳"
     },
     "category": "tosefta",
     "sources": [
@@ -470,9 +470,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).1.3",
+    "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).1.2",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot (Lieberman) 1:3"
+    "snippetId": "Tosefta Berakhot (Lieberman) 1:2",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 1:2:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.2.6.1"
+      }
+    ]
   },
   {
     "id": "p-y-1.2.7--b-10b.31",
@@ -754,6 +761,39 @@
         "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.2.9.2"
       }
     ]
+  },
+  {
+    "id": "p-y-1.2.9--moed-katan-9b.2_3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:2",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:9"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Moed Katan",
+      "sectionId": "Moed Katan 9b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Moed Katan 9b:2-3",
+      "heRef": "מועד קטן ט׳ ב:ב׳-ג׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.9b.2-3",
+    "reverseId": "p-moed-katan-9b.2_3--y-1.2.9",
+    "snippetId": "Moed Katan 9b:2-3",
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Berakhot 1:2:9:3",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.2.9.3"
   },
   {
     "id": "p-y-1.2.9--shabbat-11a.8",

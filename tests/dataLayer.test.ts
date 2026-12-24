@@ -234,7 +234,7 @@ describe('refRange helpers', () => {
     // + 2 more (23b.5, 24a.3) from the D-071 wording pass.
     // + 1 newly populated section (Shabbat 154a) and 3 curated Shabbat snippets (146a.3, 150b.8, 150b.11) from Batch 12 (D-076).
     // + 15 more curated Bavli snippets for the pairs of D-084.
-    expect(builtFiles().size).toBe(8630);
+    expect(builtFiles().size).toBe(8646);
   });
 });
 
