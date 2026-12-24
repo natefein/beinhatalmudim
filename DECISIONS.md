@@ -755,6 +755,8 @@ Use this file to record finalized product choices, architectural trade-offs, and
 
 #### D-045: Streamlined `/updates` Page, Larger Sefaria Badge & Berakhot 30a Home Preview
 
+> **Superseded in part by D-082:** the Home preview now shows four passages, of which Berakhot 30a is one.
+
 - **Date:** 2026-12-21
 - **Extends:** D-033 (public progress page), D-040 (bundled Sefaria badge), D-043 (48 / 48 Shas), D-044 (Home reader preview), D-026 / D-041 (provenance).
 - **Decision:**
@@ -1763,3 +1765,23 @@ Use this file to record finalized product choices, architectural trade-offs, and
     - 0 external or data requests from `/`, in English and in Hebrew.
 - **Tests:** `tests/auditGate.test.ts` replaces `tests/contrastNotes.test.ts`: no prose in any built file, the reviewed pairs, the comments behind narrowed links, and the gate. **381/381** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** What a similarity or a difference means is for the reader to decide. A reference is useful when it is accurate, points to the exact lines and names its source.
+
+#### D-082: Home preview of four passages
+
+- **Date:** 2026-12-24
+- **Extends:** D-020, D-031, D-044, D-045, D-081. It replaces the single Berakhot 30a preview of D-045.
+- **Decision:**
+  - **Four passages.** A tab list at the top of the card switches the whole card: primary passage, parallel, sources, counts and link.
+    1. Shabbat 39a:5 beside JT Shabbat 3:3:6 (default): "Heat from the sun" / "תולדות החמה".
+    2. Berakhot 33b:21-22 beside JT Berakhot 9:1:6: "Praises in prayer" / "שבחים בתפילה".
+    3. Shabbat 149b:2 beside JT Bava Metzia 5:5:8: "Interest within a household" / "ריבית בבני הבית".
+    4. Berakhot 30a, with the four parallels it had: "Direction of prayer" / "כיוון התפילה".
+  - **Labels.** A citation and a neutral topic. No caption says what differs (D-081).
+  - **From the data, not by hand.** `src/app/homePreview.ts` holds each built `ParallelEntry` whole. The citation, the source line, the link and the badge come from it through the reader's own functions. The hand-set Diff marks on 30a are gone; `diffHebrewLines()` marks all four passages.
+  - **Verbatim.** Hebrew and English are word for word from the editions that the reader shows, with "…" where words are left out. The English of 30a, part of which was a working translation, now follows the editions. Editions and licenses are listed at the top of the file. `raw/home-preview/english.json` keeps the English of the four live-tractate passages for the test.
+  - **Highlighting agrees with the reader.** A card shows marks only if the reader shows them for the full pair behind the link. Otherwise it shows the reader's line, "Few words in common, so differences are not highlighted". Berakhot 33b:21-22 and JT 9:1:6 share one running phrase of four words, האל הגדול הגבור והנורא. That is 4 of the 78 words of the shorter side (5%, against a threshold of 15%), although it was 4 of 25 (16%) in the excerpt. So 33b and 149b are not highlighted. `LOW_OVERLAP_THRESHOLD` is unchanged, because it applies to every pair on the site.
+  - **Rail.** Each row switches the card, or opens a real parallel of that category in the reader when the card does not hold one.
+- **Totals:** no parallel changed. **54,395** parallels, **968** Yefeh Einayim, **8,456** data files. 0 external and 0 data requests from `/` on all four tabs, in English and in Hebrew, on desktop and phone.
+- **Tests:** `tests/homePreview.test.ts` checks every entry, count, link, source line and excerpt against `public/data/` and the editions, and the highlighting of each card against the full pair. `tests/ui.test.tsx` opens all seven links in the reader, turns Diff on, and checks that it shows what the card showed. **397/397** pass; typecheck and build are clean.
+- **Next.** The queue moves by one: D-083 is Guggenheimer's 217 unpaired references to other tractates (called D-082 in D-081), and D-084 is the 245 *Tosefta Kifshutah* comments. D-083 needs no fetch.
+- **Reason:** The preview is a promise about the reader. A visitor who follows the link must find the same passages, the same source and the same marks.

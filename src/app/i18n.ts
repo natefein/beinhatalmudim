@@ -45,11 +45,14 @@ export interface Messages {
   homeLead: string;
   homeNavUpdates: string;
   homeNavLabel: string;
-  homePreviewAria: string;
+  homePreviewAria: (ref: string) => string;
+  /** Name of the tab list that switches the four passages (D-082). */
+  homePreviewPassages: string;
+  /** "line 5" / "lines 21-22" */
+  homePreviewLines: (first: number, last: number) => string;
   homePreviewParallelGroup: string;
   homePreviewShowParallel: (name: string) => string;
   homePreviewOnAmud: string;
-  homePreviewOpenIn: (ref: string) => string;
   homePreviewSource: string;
   homeStartTitle: string;
   updatesLink: string;
@@ -252,11 +255,12 @@ const en: Messages = {
     'All 48 tractates, each line opened beside its parallels in the Mishnah, the other Talmud, the Tosefta and the Midrash, with the words that differ highlighted.',
   homeNavUpdates: 'What’s new',
   homeNavLabel: 'Site',
-  homePreviewAria: 'A preview of the reader: Berakhot 30a beside its parallels',
+  homePreviewAria: (ref) => `A preview of the reader: ${ref} beside its parallels`,
+  homePreviewPassages: 'Passages',
+  homePreviewLines: (a, b) => (a === b ? `line ${a}` : `lines ${a}-${b}`),
   homePreviewParallelGroup: 'Parallel shown',
   homePreviewShowParallel: (name) => `Show the ${name} parallel`,
   homePreviewOnAmud: 'On this amud',
-  homePreviewOpenIn: (ref) => `Open ${ref} with this parallel`,
   homePreviewSource: 'Source',
   homeStartTitle: 'Start with a famous passage',
   updatesLink: 'Updates',
@@ -526,11 +530,12 @@ const he: Messages = {
   homeLead: 'כל 48 המסכתות, וכל שורה נפתחת לצד מקבילותיה במשנה, בתלמוד השני, בתוספתא ובמדרש, עם הדגשת המילים השונות.',
   homeNavUpdates: 'מה חדש',
   homeNavLabel: 'ניווט באתר',
-  homePreviewAria: 'תצוגה מקדימה של הקורא: ברכות ל׳ ע״א לצד מקבילותיו',
+  homePreviewAria: (ref) => `תצוגה מקדימה של הקורא: ${ref} לצד מקבילותיו`,
+  homePreviewPassages: 'קטעים',
+  homePreviewLines: (a, b) => (a === b ? `שורה ${a}` : `שורות ${a}–${b}`),
   homePreviewParallelGroup: 'המקבילה המוצגת',
   homePreviewShowParallel: (name) => `הצגת המקבילה מן ה${name}`,
   homePreviewOnAmud: 'בעמוד זה',
-  homePreviewOpenIn: (ref) => `פתיחת ${ref} עם מקבילה זו`,
   homePreviewSource: 'מקור',
   homeStartTitle: 'התחילו בסוגיה מפורסמת',
   updatesLink: 'עדכונים',

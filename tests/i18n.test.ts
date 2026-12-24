@@ -39,7 +39,8 @@ const SAMPLES: Record<string, unknown[][]> = {
   notInTractate: [['X']],
   goToSection: [['X']],
   homePreviewShowParallel: [['X']],
-  homePreviewOpenIn: [['X']],
+  homePreviewAria: [['X']],
+  homePreviewLines: [[5, 5], [21, 22]],
   updatesStatOfShas: [
     [38, 48],
     [48, 48],

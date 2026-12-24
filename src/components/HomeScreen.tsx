@@ -1,6 +1,6 @@
 // Dedicated Home Screen at `/` (D-031, redesigned in D-044):
 // a dark ink band (brand, quiet nav, headline and a one-row passage picker) over a working preview of the
-// reader (HomePreviewCard: Berakhot 30a:9 beside its Yerushalmi, Tosefta or Midrash parallel, or the amud's Shared Mishnah), famous-passage shortcuts,
+// reader (HomePreviewCard: four passages, each beside its parallel, D-082), famous-passage shortcuts,
 // and the Sefaria attribution footer. No Reader TopBar chrome and zero network requests on `/`.
 
 import { type MouseEvent, useState } from 'react';
