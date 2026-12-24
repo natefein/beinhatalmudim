@@ -232,20 +232,21 @@ describe('provenance and visibility (D-026, D-027)', () => {
   it('keeps the four categories; existing Sefaria entries carry no provenance field', () => {
     expect(new Set(result.entries.map((e) => e.category))).toEqual(new Set(['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash']));
     const provenances = new Set(result.entries.map((e) => e.provenance));
-    expect(provenances).toEqual(new Set([undefined, 'mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'guggenheimer']));
+    expect(provenances).toEqual(new Set([undefined, 'mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer']));
     expect(result.counts['provenance.mesorat-hashas.direct-talmud']).toBe(190);
     expect(result.counts['provenance.yefeh-einayim.direct-talmud']).toBe(50 + 4 + 11 + 3 + 3 + 3 + 36); // 36: 18 pairs on the exact lines of his comments (D-081). + Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
     expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(94);
     expect(result.counts['provenance.tosefta-kifshutah.tosefta']).toBe(32);
-    expect(result.counts['provenance.tosefta-kifshutah.direct-talmud']).toBe(2 + 12 + 7); // 6 pairs inside Berakhot and 7 from the Yerushalmi to other tractates (D-084)
+    expect(result.counts['provenance.tosefta-kifshutah.direct-talmud']).toBe(2 + 12 + 10); // 6 pairs inside Berakhot and 10 from the Yerushalmi to other tractates (D-084, D-085)
+    expect(result.counts['provenance.mareh-hapanim.direct-talmud']).toBe(30 + 11); // 15 pairs inside Berakhot and 11 from the Yerushalmi to other tractates (D-085)
     expect(result.counts['provenance.guggenheimer.direct-talmud']).toBe(16 + 158); // 8 pairs inside Berakhot (D-081), 158 from the Yerushalmi to other tractates (D-083, D-084)
   });
 
-  it('shows every Mesoret HaShas, Yefeh Einayim, Tosefta Kifshutah and Guggenheimer entry in the reader (D-027, D-032), with the switch-off still working', async () => {
+  it('shows every Mesoret HaShas, Yefeh Einayim, Tosefta Kifshutah, Mareh HaPanim and Guggenheimer entry in the reader (D-027, D-032), with the switch-off still working', async () => {
     expect(HIDDEN_PROVENANCE).toEqual([]);
     const repo = new StaticJsonRepository(inMemoryLoader());
     const service = new ParallelService(repo);
-    const off = new ParallelService(repo, { hiddenProvenance: ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'guggenheimer'] });
+    const off = new ParallelService(repo, { hiddenProvenance: ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer'] });
     let curated = 0;
     for (const t of ['bavli', 'yerushalmi'] as const) {
       for (const s of (await repo.getManifest()).sections[t]) {
@@ -257,7 +258,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
         expect(hidden.filter((e) => e.provenance)).toEqual([]);
       }
     }
-    expect(curated).toBe(190 + 204 + 34 + 19 + 16 + 158); // Tosefta Kifshutah: 34 + 19 (D-084). Guggenheimer: 16 (D-081) + 158 (D-083, D-084). Yefeh Einayim: 180 Berakhot + 24 Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
+    expect(curated).toBe(190 + 204 + 34 + 22 + 41 + 16 + 158); // Tosefta Kifshutah: 34 + 22 (D-084, D-085). Mareh HaPanim: 41 (D-085). Guggenheimer: 16 (D-081) + 158 (D-083, D-084). Yefeh Einayim: 180 Berakhot + 24 Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
     const yer = await service.getParallelsCovering('yerushalmi', '2:8', 6, 7);
     expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(true);
   });

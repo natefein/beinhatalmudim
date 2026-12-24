@@ -204,8 +204,8 @@ describe('Sources and licenses in About (D-047)', () => {
     expect(lic.textContent).toContain('Talmud Yerushalmi:');
     expect(lic.textContent).toContain('Guggenheimer');
     expect(lic.textContent).toContain('(CC-BY)');
-    // D-081: the two CC-BY commentaries, by their exact edition titles
-    expect(lic.textContent).toContain('The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (CC-BY); Tosefta Kifshuta. Third Augmented Edition, JTS 2001 (CC-BY)');
+    // D-081: the two CC-BY commentaries, by their exact edition titles. D-085: and Mareh HaPanim, in the public domain
+    expect(lic.textContent).toContain('The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (CC-BY); Tosefta Kifshuta. Third Augmented Edition, JTS 2001 (CC-BY); Mareh HaPanim, Piotrków, 1898-1900 (Public Domain)');
     expect(lic.textContent).toContain('reproduce none of their commentary');
     expect(lic.textContent).toContain('Live tractates request these same Talmud editions from the Sefaria API');
     expect(lic.textContent).toMatch(/Snapshot exported \d{4}-\d{2}-\d{2}\./);
@@ -931,6 +931,29 @@ describe('Interface language (ע / E)', () => {
     expect(document.querySelector('[data-companion-header]')!.textContent).not.toMatch(/[A-Za-z]/);
   });
 
+  it('credits Mareh HaPanim by a link to the comment, alone on his own pair and beside the others on a shared one (D-085)', async () => {
+    const at = async (path: string) => {
+      renderAt(path);
+      return waitFor(() => {
+        const b = document.querySelector<HTMLAnchorElement>('[data-companion-header] a[data-provenance="mareh-hapanim"]');
+        expect(b).toBeTruthy();
+        return b!;
+      });
+    };
+    const own = '/bavli/42b?span=3&parallel=p-b-42b.3--y-6.5.2&cat=direct-talmud';
+    const alone = await at(own);
+    expect(alone.textContent).toContain('via Mareh HaPanim 6:5');
+    expect(alone.getAttribute('href')).toBe('https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.6.5.2.2');
+    expect(alone.hasAttribute('data-corroborating')).toBe(false);
+    cleanup();
+    const shared = await at('/bavli/21a?span=13&parallel=p-b-21a.13--y-1.1.4&cat=direct-talmud');
+    expect([shared.textContent, shared.getAttribute('data-corroborating')]).toEqual(['Mareh HaPanim 1:1↗', 'true']);
+    cleanup();
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    expect((await at(own)).textContent).toContain('עפ״י מראה הפנים ו׳:ה׳');
+    expect(document.querySelector('[data-companion-header]')!.textContent).not.toMatch(/[A-Za-z]/);
+  });
+
   it('uses Sefaria’s Hebrew citation for Midrash and translates the list view and Sefaria link', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
     renderAt('/bavli/2a?span=13-13&cat=midrash');
@@ -980,7 +1003,7 @@ describe('Interface language (ע / E)', () => {
     expect(ids).toContain('Guggenheimer');
     expect(ids).toContain('(CC-BY)');
     expect(ids).toContain('Tosefta Kifshuta. Third Augmented Edition, JTS 2001 (CC-BY)');
-    expect(lic.textContent).toContain('פירושים (גוגנהיימר, תוספתא כפשוטה)');
+    expect(lic.textContent).toContain('פירושים (גוגנהיימר, תוספתא כפשוטה, מראה הפנים)');
     // Outside those LTR identifiers, the Hebrew About contains zero Latin letters
     const body = d.querySelector('[data-about-body="he"]')!.cloneNode(true) as HTMLElement;
     body.querySelectorAll('bdi[lang="en"]').forEach((e) => e.remove());
@@ -2393,7 +2416,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
       ref: 'Berakhot 33b',
       line: 'lines 21-22',
       heading: 'Talmud · Yerushalmi Berakhot 9:1:6',
-      source: 'Source: Sefaria link index (Mesorat HaShas link) · Yefeh Einayim',
+      source: 'Source: Sefaria link index (Mesorat HaShas link) · Yefeh Einayim · Mareh HaPanim 9:1',
       href: '/bavli/berakhot/33b?span=21-22&parallel=p-b-33b.21_22--y-9.1.6&cat=direct-talmud',
       bavli: /Have you concluded all of the praises of your Master/,
       parallel: /you are not permitted to add to the formula the Sages coined/,
@@ -2422,7 +2445,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
       ref: 'Berakhot 30a',
       line: 'line 9',
       heading: 'Talmud · Yerushalmi Berakhot 4:5:4-5',
-      source: 'Source: Yefeh Einayim',
+      source: 'Source: Yefeh Einayim · Mareh HaPanim 4:5',
       href: '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--y-4.5.4_5&cat=direct-talmud',
       bavli: /in the Diaspora should focus his heart toward Eretz Yisrael/,
       parallel: /turn their faces towards the Temple Mount/,
@@ -2434,7 +2457,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
 
   /** The four parallels of Berakhot 30a. */
   const VIEWS = [
-    { view: 'yerushalmi', rail: 'Talmud 7', pill: 'Yerushalmi 4:5', margin: 'Show the Talmud parallel', heading: 'Talmud · Yerushalmi Berakhot 4:5:4-5', source: 'Source: Yefeh Einayim', line: 'line 9', href: PASSAGES[3].href, readerCitation: 'Yerushalmi Berakhot 4:5:4-5', english: PASSAGES[3].parallel },
+    { view: 'yerushalmi', rail: 'Talmud 7', pill: 'Yerushalmi 4:5', margin: 'Show the Talmud parallel', heading: 'Talmud · Yerushalmi Berakhot 4:5:4-5', source: 'Source: Yefeh Einayim · Mareh HaPanim 4:5', line: 'line 9', href: PASSAGES[3].href, readerCitation: 'Yerushalmi Berakhot 4:5:4-5', english: PASSAGES[3].parallel },
     {
       view: 'tosefta',
       rail: 'Tosefta 5',
@@ -2710,9 +2733,9 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
     ]);
     const heads = [
       ['תלמוד · ירושלמי שבת ג׳:ג׳:ו׳', 'מקור: מפתח הקישורים של ספריא · תוספתא כפשוטה ב׳:כ״ב · יפה עיניים'],
-      ['תלמוד · ירושלמי ברכות ט׳:א׳:ו׳', 'מקור: מפתח הקישורים של ספריא (קישור מסורת הש״ס) · יפה עיניים'],
+      ['תלמוד · ירושלמי ברכות ט׳:א׳:ו׳', 'מקור: מפתח הקישורים של ספריא (קישור מסורת הש״ס) · יפה עיניים · מראה הפנים ט׳:א׳'],
       ['תלמוד · ירושלמי בבא מציעא ה׳:ה׳:ח׳', 'מקור: יפה עיניים'],
-      ['תלמוד · ירושלמי ברכות ד׳:ה׳:ד׳–ה׳', 'מקור: יפה עיניים'],
+      ['תלמוד · ירושלמי ברכות ד׳:ה׳:ד׳–ה׳', 'מקור: יפה עיניים · מראה הפנים ד׳:ה׳'],
     ] as const;
     heads.forEach(([head, src], i) => {
       fireEvent.click(tabs()[i]!);
@@ -2811,7 +2834,8 @@ describe('Whole-section parallels in the margin rail, and a source on every para
   it.each([
     ['Sefaria-graph Talmud', '/bavli/berakhot/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah', /^· Source: Shared Mishnah mapping$/],
     ['Mesoret HaShas', '/bavli/2b?span=8-10&parallel=p-b-2b.8_10--megillah-20b.4_5&cat=direct-talmud', /^· via Mesoret HaShas$/],
-    ['Yefeh Einayim', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--y-4.5.4_5&cat=direct-talmud', /^· via Yefeh Einayim$/],
+    ['Yefeh Einayim', '/bavli/berakhot/6b?span=8&parallel=p-b-6b.8--y-4.1.8&cat=direct-talmud', /^· via Yefeh Einayim$/],
+    ['Yefeh Einayim that Mareh HaPanim confirms (D-085)', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--y-4.5.4_5&cat=direct-talmud', /^·Yefeh EinayimMareh HaPanim 4:5↗$/],
     ['Sefaria-graph Tosefta', '/bavli/berakhot/54a?span=8&parallel=p-b-54a.8--tosefta-berakhot-6.27&cat=tosefta', /^· Source: Sefaria link index \(Mesorat HaShas link\)$/],
     ['Sefaria-graph Tosefta that Tosefta Kifshutah confirms (D-084)', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.8_9--tosefta-berakhot-3.16&cat=tosefta', /^·Sefaria link index \(Mesorat HaShas link\)Tosefta Kifshutah 3:16↗$/],
     ['Sefaria-graph Midrash', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--shir-hashirim-rabbah-4.4.8&cat=midrash', /^· Source: Sefaria link index \(Mesorat HaShas link\)$/],

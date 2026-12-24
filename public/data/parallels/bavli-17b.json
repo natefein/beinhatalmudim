@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-17b.1_17--y-2.9.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "17b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 17b:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "2:9",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 2:9:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.9.2",
-    "reverseId": "p-y-2.9.2--b-17b.1_17",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "רב ושמואל ואמרי לה"
-      }
-    ]
-  },
-  {
     "id": "p-b-17b.1_17--y-2.9.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -137,6 +100,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim.3.12",
     "reverseId": null,
     "snippetId": "Tosefta Pesachim 3:12"
+  },
+  {
+    "id": "p-b-17b.7_10--y-2.9.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "17b",
+      "startSegment": 7,
+      "endSegment": 10,
+      "canonicalRef": "Berakhot 17b:7-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:9",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:9:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.9.2",
+    "reverseId": "p-y-2.9.2--b-17b.7_10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 2:9:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.2.9.4.1"
+      }
+    ]
   },
   {
     "id": "p-b-17b.10--bava-batra-102b.5_6",
@@ -365,6 +366,11 @@
       {
         "source": "yefeh-einayim",
         "note": "מי שמתו מוטל לפניו אוכל כו'"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:1:10:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.1.10.2"
       }
     ]
   },

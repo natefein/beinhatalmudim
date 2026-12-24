@@ -31,43 +31,6 @@
     "snippetId": null
   },
   {
-    "id": "p-b-14b.1_25--y-2.3.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "14b",
-      "startSegment": 1,
-      "endSegment": 25,
-      "canonicalRef": "Berakhot 14b:1-25"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "2:3",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 2:3:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.2",
-    "reverseId": "p-y-2.3.2--b-14b.1_25",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "שזה ללמוד"
-      }
-    ]
-  },
-  {
     "id": "p-b-14b.4_10--y-1.6.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -106,6 +69,11 @@
       {
         "source": "yefeh-einayim",
         "note": "קסברי במערבא"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 1:6:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.6.3.1"
       }
     ]
   },
@@ -241,6 +209,48 @@
     "reverseId": "p-b-13a.19_21--b-14b.12_15",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-14b.16_23--y-2.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "14b",
+      "startSegment": 16,
+      "endSegment": 23,
+      "canonicalRef": "Berakhot 14b:16-23"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.2",
+    "reverseId": "p-y-2.3.2--b-14b.16_23",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "רב משי ידיה"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 2:3:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.2.3.2.1"
+      }
+    ]
   },
   {
     "id": "p-b-14b.21--y-1.5.8",

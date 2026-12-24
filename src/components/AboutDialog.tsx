@@ -25,6 +25,9 @@ interface AboutDialogProps {
 /** Saul Lieberman's commentary: only links come from it, so it has no entry in the data manifest. */
 const TOSEFTA_KIFSHUTAH_EDITION: Edition = { versionTitle: 'Tosefta Kifshuta. Third Augmented Edition, JTS 2001', license: 'CC-BY' };
 
+/** Mareh HaPanim (D-085): the same, by R' Moshe Margolies on the Yerushalmi. */
+const MAREH_HAPANIM_EDITION: Edition = { versionTitle: 'Mareh HaPanim, Piotrków, 1898-1900', license: 'Public Domain' };
+
 const withLicense = (e: Edition) => (e.license && e.license !== 'unknown' ? `${e.versionTitle} (${e.license})` : e.versionTitle);
 
 /** Official edition / license identifiers: always English, always LTR, even inside Hebrew prose. */
@@ -60,7 +63,7 @@ function Licenses({ t, manifest }: { t: Messages; manifest: DataManifest | undef
       <p>
         <span className="text-ink-soft">{t.licenseCommentaries}:</span>{' '}
         <Id>
-          {withLicense(yerushalmi.en)}; {withLicense(TOSEFTA_KIFSHUTAH_EDITION)}
+          {withLicense(yerushalmi.en)}; {withLicense(TOSEFTA_KIFSHUTAH_EDITION)}; {withLicense(MAREH_HAPANIM_EDITION)}
         </Id>
         . {t.commentariesNotice}
       </p>
@@ -271,7 +274,7 @@ function AboutEn({ t, counts: c, manifest }: { t: Messages; counts: Counts; mani
           <strong>Sefaria’s open link graph:</strong> We begin from Sefaria’s structured connections across Shared Mishnah, direct Bavli↔Yerushalmi links, Tosefta, and Midrash—filtering out later commentaries and halakhic codes, and deduplicating overlapping Tosefta editions (such as Lieberman and Vilna).
         </li>
         <li>
-          <strong>Classical rabbinic cross-reference traditions:</strong> We mine traditional parallel indices—including <em>Mesoret HaShas</em> (within and across Bavli tractates), <em>Yefeh Einayim</em> (R’ Aryeh Leib Yellin, complete across <em>Berakhot</em> and <em>Shabbat</em>, with its <em>dibbur hamatchil</em>), and <em>Tosefta Kifshutah</em> (R’ Saul Lieberman, complete across all thirty-three published tractates—all eleven of <em>Seder Zeraim</em>, all twelve of <em>Seder Moed</em>, all seven of <em>Seder Nashim</em>, and the three <em>Bavot</em> of <em>Seder Nezikin</em>, where Lieberman’s published work ends—with direct provenance links), and Heinrich Guggenheimer’s notes on the Yerushalmi (<em>Berakhot</em>)—to uncover parallels missing from automated link graphs.
+          <strong>Classical rabbinic cross-reference traditions:</strong> We mine traditional parallel indices—including <em>Mesoret HaShas</em> (within and across Bavli tractates), <em>Yefeh Einayim</em> (R’ Aryeh Leib Yellin, complete across <em>Berakhot</em> and <em>Shabbat</em>, with its <em>dibbur hamatchil</em>), and <em>Tosefta Kifshutah</em> (R’ Saul Lieberman, complete across all thirty-three published tractates—all eleven of <em>Seder Zeraim</em>, all twelve of <em>Seder Moed</em>, all seven of <em>Seder Nashim</em>, and the three <em>Bavot</em> of <em>Seder Nezikin</em>, where Lieberman’s published work ends—with direct provenance links), <em>Mareh HaPanim</em> (R’ Moshe Margolies, author of <em>Pnei Moshe</em>) and Heinrich Guggenheimer’s notes on the Yerushalmi (both on <em>Berakhot</em>)—to uncover parallels missing from automated link graphs.
         </li>
         <li>
           <strong>Offline alignment and verification:</strong> All parallel indexes are precomputed offline with segment-level clamping (anchoring Mishnah blocks precisely rather than whole chapters, and excluding <em>hadran</em> dividers), Hebrew verbal-overlap scoring (ignoring <em>nikud</em> and <em>ktiv malei / chaser</em> spelling), and manual review for mined scholarly references, so parallels open directly to the matching passage with word-level Hebrew diffing.
@@ -335,7 +338,7 @@ function AboutHe({ t, counts: c, manifest }: { t: Messages; counts: Counts; mani
           <strong>גרף הקישורים הפתוח של ספריא:</strong> אנו מתחילים מן הקישורים המובנים של ספריא למשנה משותפת, למקבילות ישירות בין הבבלי לירושלמי, לתוספתא ולמדרש — תוך סינון פרשנים מאוחרים וספרי הלכה וניפוי כפילויות בין מהדורות תוספתא חופפות (כגון ליברמן מול וילנה).
         </li>
         <li>
-          <strong>מסורות ההפניות הקלאסיות של חז״ל והפרשנים:</strong> אנו ממפים ספרי הפניות מסורתיים — בהם <strong>מסורת הש״ס</strong> (בתוך מסכתות הבבלי וביניהן), ״יפה עיניים״ לרבי אריה לייב ילין (מושלם במסכתות ברכות ושבת, עם הדיבור המתחיל), ו״תוספתא כפשוטה״ לרבי שאול ליברמן (מושלם בכל שלושים־ושלוש המסכתות שפרסם — כל אחת־עשרה מסכתות סדר זרעים, כל שתים־עשרה מסכתות סדר מועד, כל שבע מסכתות סדר נשים ושלוש הבבות בסדר נזיקין, שבהן מסתיים חיבורו שיצא לאור — עם קישורי מקור ישירים), והערותיו של היינריך גוגנהיימר על הירושלמי (במסכת ברכות) — כדי לחשוף מקבילות שאינן מופיעות בקישורים אוטומטיים.
+          <strong>מסורות ההפניות הקלאסיות של חז״ל והפרשנים:</strong> אנו ממפים ספרי הפניות מסורתיים — בהם <strong>מסורת הש״ס</strong> (בתוך מסכתות הבבלי וביניהן), ״יפה עיניים״ לרבי אריה לייב ילין (מושלם במסכתות ברכות ושבת, עם הדיבור המתחיל), ו״תוספתא כפשוטה״ לרבי שאול ליברמן (מושלם בכל שלושים־ושלוש המסכתות שפרסם — כל אחת־עשרה מסכתות סדר זרעים, כל שתים־עשרה מסכתות סדר מועד, כל שבע מסכתות סדר נשים ושלוש הבבות בסדר נזיקין, שבהן מסתיים חיבורו שיצא לאור — עם קישורי מקור ישירים), ״מראה הפנים״ לרבי משה מרגלית, בעל ״פני משה״, והערותיו של היינריך גוגנהיימר על הירושלמי (שניהם במסכת ברכות) — כדי לחשוף מקבילות שאינן מופיעות בקישורים אוטומטיים.
         </li>
         <li>
           <strong>יישור ואימות מראש:</strong> כל מפתחות המקבילות מחושבים מראש ברמת השורה (כולל מיקוד מדויק בקטעי משנה ולא בפרקים שלמים והוצאת שורות ״הדרן״), ניקוד חפיפה מילולית בעברית המתעלם מניקוד ומכתיב מלא וחסר, וביקורת ידנית להפניות פרשניות — כך שכל מקבילה נפתחת ישירות אל הקטע התואם עם השוואת מילים בעברית.

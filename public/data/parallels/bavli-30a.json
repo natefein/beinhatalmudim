@@ -31,43 +31,6 @@
     "snippetId": null
   },
   {
-    "id": "p-b-30a.1_19--y-4.5.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "30a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Berakhot 30a:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "4:5",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Berakhot 4:5:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.5.5",
-    "reverseId": "p-y-4.5.5--b-30a.1_19",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "היה רוכב"
-      }
-    ]
-  },
-  {
     "id": "p-b-30a.4--y-4.4.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -102,6 +65,11 @@
       {
         "source": "yefeh-einayim",
         "note": "בתפלה קצרה לא בעי"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 4:3:15:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.4.3.15.1"
       }
     ]
   },
@@ -359,7 +327,14 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.5.4-5",
     "reverseId": "p-y-4.5.4_5--b-30a.9",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 4:5:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.4.5.5.1"
+      }
+    ]
   },
   {
     "id": "p-b-30a.9--shir-hashirim-rabbah-4.4.8",
@@ -392,6 +367,48 @@
     "sefariaUrl": "https://www.sefaria.org/Shir_HaShirim_Rabbah.4.4.8",
     "reverseId": null,
     "snippetId": "Shir HaShirim Rabbah 4:4:8"
+  },
+  {
+    "id": "p-b-30a.10--y-4.5.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "30a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Berakhot 30a:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:5",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:5:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.5.5",
+    "reverseId": "p-y-4.5.5--b-30a.10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "א\"ר אבין"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 4:5:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.4.5.5.1"
+      }
+    ]
   },
   {
     "id": "p-b-30a.10--pesikta-rabbati-33.1",
@@ -530,6 +547,11 @@
       {
         "source": "yefeh-einayim",
         "note": "הלכה כר' יהודה"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 4:6:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.4.6.2.1"
       }
     ]
   }

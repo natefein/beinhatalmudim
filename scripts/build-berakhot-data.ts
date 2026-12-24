@@ -52,6 +52,7 @@ import { ToseftaStrategy } from './strategies/toseftaStrategy';
 import { YefehEinayimStrategy } from './strategies/yefehEinayimStrategy';
 import { applyReviewedPairs } from './lib/reviewedPairs';
 import { attachGuggenheimerAttestations, buildGuggenheimerCrossEntries } from './lib/guggenheimerCross';
+import { applyMhpReviewedPairs, attachMhpAttestations, buildMhpCrossEntries } from './lib/marehHapanimReviewed';
 import { applyTkReviewedPairs, attachTkAttestations, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
 
@@ -461,9 +462,10 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   allLiveEntries.push(...liveYe.liveEntries);
   for (const s of liveYe.snippets) snippetMap.set(s.snippetId, s);
 
-  // D-083 / D-084: pairs from Yerushalmi Berakhot to other Bavli tractates, from Guggenheimer and Tosefta Kifshutah.
+  // D-083 / D-084 / D-085: pairs from Yerushalmi Berakhot to other Bavli tractates, from Guggenheimer, Tosefta Kifshutah
+  // and Mareh HaPanim.
   const crossOpts = { rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes };
-  for (const cross of [buildGuggenheimerCrossEntries(crossOpts), buildTkCrossEntries(crossOpts)]) {
+  for (const cross of [buildGuggenheimerCrossEntries(crossOpts), buildTkCrossEntries(crossOpts), buildMhpCrossEntries(crossOpts)]) {
     allEntries.push(...cross.entries);
     allLiveEntries.push(...cross.liveEntries);
     for (const s of cross.snippets) snippetMap.set(s.snippetId, s);
@@ -508,8 +510,11 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     notes,
   });
   // D-081: pairs whose Bavli lines were read and set by hand, dropped links with their reasons, and Guggenheimer's additions.
-  // D-084: the same for the comments of Tosefta Kifshutah that name both Talmuds.
-  const reviewed = applyTkReviewedPairs(applyReviewedPairs(expanded.berakhotEntries, ctx, opts.rawDir, notes), ctx, opts.rawDir, notes);
+  // D-084: the same for the comments of Tosefta Kifshutah that name both Talmuds. D-085: and for Mareh HaPanim.
+  const reviewed = [applyReviewedPairs, applyTkReviewedPairs, applyMhpReviewedPairs].reduce(
+    (list, apply) => apply(list, ctx, opts.rawDir, notes),
+    expanded.berakhotEntries,
+  );
   const dedupedBerakhot = deduplicateAdjacentToseftaEditions(reviewed, remediationLookup, notes);
   const dedupedLive = deduplicateAdjacentToseftaEditions(expanded.liveEntries, remediationLookup, notes);
 
@@ -543,6 +548,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   attachLiveYefehEinayimCorroborations([...entries, ...liveEntries], opts.rawDir, notes);
   attachGuggenheimerAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   attachTkAttestations([...entries, ...liveEntries], opts.rawDir, notes);
+  attachMhpAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
 
   // Only keep snippets that some entry still references.
@@ -556,7 +562,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     notes.count(`entries.${cat}`, list.length);
     notes.count(`uniqueTargets.${cat}`, new Set(list.map((e) => e.targetRef.canonicalRef)).size);
   }
-  for (const p of ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'guggenheimer'] as const) {
+  for (const p of ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer'] as const) {
     for (const cat of CATEGORY_ORDER) {
       const n = entries.filter((e) => e.provenance === p && e.category === cat).length;
       if (n) notes.count(`provenance.${p}.${cat}`, n);
@@ -688,6 +694,7 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
     let mesoratHashas = 0;
     let toseftaKifshutah = 0;
     let yefehEinayim = 0;
+    let marehHapanim = 0;
     let guggenheimer = 0;
 
     for (const e of list) {
@@ -700,6 +707,7 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
       else if (e.provenance === 'mesorat-hashas') mesoratHashas++;
       else if (e.provenance === 'tosefta-kifshutah') toseftaKifshutah++;
       else if (e.provenance === 'yefeh-einayim') yefehEinayim++;
+      else if (e.provenance === 'mareh-hapanim') marehHapanim++;
       else if (e.provenance === 'guggenheimer') guggenheimer++;
     }
 
@@ -718,6 +726,7 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
           count: yefehEinayim,
           ...(yeProgress.has(id) ? { progress: yeProgress.get(id)! } : {}),
         },
+        ...(marehHapanim > 0 ? { marehHapanim: { active: true, count: marehHapanim } } : {}),
         ...(guggenheimer > 0 ? { guggenheimer: { active: true, count: guggenheimer } } : {}),
       },
     };

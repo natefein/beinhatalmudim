@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-21b.1_19--y-3.2.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "21b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Berakhot 21b:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "3:2",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Berakhot 3:2:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.2.4",
-    "reverseId": "p-y-3.2.4--b-21b.1_19",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "עד שלא יגיע"
-      }
-    ]
-  },
-  {
     "id": "p-b-21b.1_19--y-4.6.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -103,6 +66,48 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.3.6",
     "reverseId": "p-y-7.3.6--b-21b.1_19",
     "snippetId": null
+  },
+  {
+    "id": "p-b-21b.2--y-3.2.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "21b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Berakhot 21b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "3:2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Berakhot 3:2:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.2.4",
+    "reverseId": "p-y-3.2.4--b-21b.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "עד שלא יגיע"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:2:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.2.4.1"
+      }
+    ]
   },
   {
     "id": "p-b-21b.4_5--megillah-23b.6_7",

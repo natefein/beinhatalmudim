@@ -234,7 +234,7 @@ describe('refRange helpers', () => {
     // + 2 more (23b.5, 24a.3) from the D-071 wording pass.
     // + 1 newly populated section (Shabbat 154a) and 3 curated Shabbat snippets (146a.3, 150b.8, 150b.11) from Batch 12 (D-076).
     // + 15 more curated Bavli snippets for the pairs of D-084.
-    expect(builtFiles().size).toBe(8617);
+    expect(builtFiles().size).toBe(8630);
   });
 });
 
@@ -264,6 +264,7 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
         tr.sources.mesoratHashas.count +
         tr.sources.toseftaKifshutah.count +
         tr.sources.yefehEinayim.count +
+        (tr.sources.marehHapanim?.count ?? 0) +
         (tr.sources.guggenheimer?.count ?? 0);
       expect(catSum).toBe(tr.totalParallels);
       expect(srcSum).toBe(tr.totalParallels);
@@ -375,6 +376,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:chullin--yerushalmi:berakhot': 2,
       'bavli:menachot--yerushalmi:berakhot': 3,
       'bavli:niddah--yerushalmi:berakhot': 1,
+      'bavli:zevachim--yerushalmi:yoma': 1, // D-085
     };
     // D-042: Seder Nezikin Batch 2 (post-Lieberman: baseline + Mesoret HaShas only, no TK of its own)
     for (const t of ['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot']) {
@@ -420,7 +422,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     for (const e of fromRepo!.edges) {
       expect(e.total).toBeGreaterThan(0);
       const catSum = e.byCategory.sharedMishnah + e.byCategory.directTalmud + e.byCategory.tosefta + e.byCategory.midrash;
-      const provSum = e.byProvenance.baseline + e.byProvenance.mesoratHashas + e.byProvenance.toseftaKifshutah + e.byProvenance.yefehEinayim + (e.byProvenance.guggenheimer ?? 0);
+      const provSum = e.byProvenance.baseline + e.byProvenance.mesoratHashas + e.byProvenance.toseftaKifshutah + e.byProvenance.yefehEinayim + (e.byProvenance.marehHapanim ?? 0) + (e.byProvenance.guggenheimer ?? 0);
       expect(catSum, e.id).toBe(e.total);
       expect(provSum, e.id).toBeGreaterThanOrEqual(e.total);
       expect(e.byProvenance.baseline, e.id).toBeLessThanOrEqual(e.total);

@@ -2,7 +2,7 @@
 // Every parallel shows where it came from (D-046): plain Sefaria-graph entries read "Source: Sefaria link index (…)"
 // or "Source: Shared Mishnah mapping"; single curated entries keep the classic quiet "via …" credit;
 // multi-source corroborated entries render compact inline badges for every attesting source (with links to the comment itself for
-// Tosefta Kifshutah and Guggenheimer).
+// Tosefta Kifshutah, Mareh HaPanim and Guggenheimer).
 
 import { entryAttestations, sefariaSourceLabel, useI18n } from '../app/i18n';
 import type { ParallelEntry, Provenance } from '../core/types';
@@ -14,7 +14,7 @@ interface ProvenanceCreditsProps {
 }
 
 /** Sources whose badge links to the exact comment on Sefaria. */
-const LINKED: ReadonlySet<Provenance> = new Set(['tosefta-kifshutah', 'guggenheimer']);
+const LINKED: ReadonlySet<Provenance> = new Set(['tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer']);
 
 const badgeCls =
   'inline-flex shrink-0 items-center gap-0.5 rounded border border-rule bg-chrome/60 px-1.5 py-0.5 text-[11px] font-normal not-italic leading-tight text-ink-soft';

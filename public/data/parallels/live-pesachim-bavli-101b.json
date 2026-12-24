@@ -1,5 +1,44 @@
 [
   {
+    "id": "p-pesachim-101b.1--y-6.8.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "101b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Pesachim 101b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "6:8",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:8:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.8.2",
+    "reverseId": "p-y-6.8.2--pesachim-101b.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Berakhot 4:20:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.4.20.2",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 6:8:2:3",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.6.8.2.3"
+      }
+    ]
+  },
+  {
     "id": "p-pesachim-101b.6--tosefta-berakhot-4.13",
     "sourceRef": {
       "corpus": "bavli",

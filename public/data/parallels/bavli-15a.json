@@ -37,43 +37,6 @@
     ]
   },
   {
-    "id": "p-b-15a.1_26--y-2.4.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "15a",
-      "startSegment": 1,
-      "endSegment": 26,
-      "canonicalRef": "Berakhot 15a:1-26"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "2:4",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Berakhot 2:4:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.4.4",
-    "reverseId": "p-y-2.4.4--b-15a.1_26",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "מתני' הקורא את שמע"
-      }
-    ]
-  },
-  {
     "id": "p-b-15a.5--y-2.3.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -300,5 +263,75 @@
     "reverseId": "p-chullin-15b.11_12--b-15a.21_22",
     "snippetId": "Chullin 15b:11-12",
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-15a.24_26--y-2.4.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "15a",
+      "startSegment": 24,
+      "endSegment": 26,
+      "canonicalRef": "Berakhot 15a:24-26"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:4",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:4:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.4.4",
+    "reverseId": "p-y-2.4.4--b-15a.24_26",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 2:4:3:3",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.2.4.3.3"
+      }
+    ]
+  },
+  {
+    "id": "p-b-15a.25--y-2.4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "15a",
+      "startSegment": 25,
+      "endSegment": 25,
+      "canonicalRef": "Berakhot 15a:25"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:4:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.4.3",
+    "reverseId": "p-y-2.4.3--b-15a.25",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Berakhot 2:4:3:3",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.2.4.3.3"
   }
 ]

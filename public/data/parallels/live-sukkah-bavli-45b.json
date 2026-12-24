@@ -92,7 +92,14 @@
     "snippetId": null,
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 9:2:18",
-    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.18"
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.18",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 9:2:18:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.9.2.18.1"
+      }
+    ]
   },
   {
     "id": "p-sukkah-45b.5_6--sanhedrin-97b.11_12",
@@ -125,6 +132,38 @@
     "reverseId": "p-sanhedrin-97b.11_12--sukkah-45b.5_6",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-sukkah-45b.10--y-9.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "45b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Sukkah 45b:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.3.3",
+    "reverseId": "p-y-9.3.3--sukkah-45b.10",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Berakhot 9:3:3:2",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.9.3.3.2"
   },
   {
     "id": "p-sukkah-45b.10_13--y-3.3.10",
@@ -162,6 +201,11 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Berakhot 6:10:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.6.10.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:3:10:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.3.10.1"
       }
     ]
   }

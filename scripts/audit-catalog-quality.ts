@@ -30,6 +30,7 @@ import type {
 } from '../src/core/types';
 import { cleanHebrewText, cleanText, isBlank, plainText } from '../src/lib/sanitizeSefariaText';
 import { contentSequence, contentWords } from './lib/hebrewScoring';
+import { readMhpReviewed } from './lib/marehHapanimReviewed';
 import { readReviewedPairs, reviewedPairKeys } from './lib/reviewedPairs';
 import { readTkReviewed } from './lib/toseftaKifshutahReviewed';
 import { type FlaggedEntry, auditGateViolations, isGated, readAuditGate } from './lib/yefehEinayimGate';
@@ -41,7 +42,7 @@ const PARALLELS_DIR = join(PUBLIC_DATA, 'parallels');
 const RAW_DIR = join(ROOT, 'raw');
 const AUDIT_DIR = join(RAW_DIR, 'audits');
 
-type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim' | 'guggenheimer';
+type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim' | 'mareh-hapanim' | 'guggenheimer';
 const ALL_CATEGORIES: readonly ParallelCategory[] = [
   'shared-mishnah',
   'direct-talmud',
@@ -53,6 +54,7 @@ const ALL_PROVENANCES: readonly AuditProvenance[] = [
   'mesorat-hashas',
   'tosefta-kifshutah',
   'yefeh-einayim',
+  'mareh-hapanim',
   'guggenheimer',
 ];
 
@@ -616,7 +618,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
       {
         total: 0,
         byCategory: { 'shared-mishnah': 0, 'direct-talmud': 0, tosefta: 0, midrash: 0 },
-        byProvenance: { baseline: 0, 'mesorat-hashas': 0, 'tosefta-kifshutah': 0, 'yefeh-einayim': 0, guggenheimer: 0 },
+        byProvenance: { baseline: 0, 'mesorat-hashas': 0, 'tosefta-kifshutah': 0, 'yefeh-einayim': 0, 'mareh-hapanim': 0, guggenheimer: 0 },
         bothCachedCount: 0,
         sourceCachedCount: 0,
         structuralIssues: 0,
@@ -1110,7 +1112,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
   const strongMisalign2Narrow: MisalignItem[] = [];
   const gateLow: FlaggedEntry[] = [];
   const gateMisaligned: FlaggedEntry[] = [];
-  const reviewed = new Set([...reviewedPairKeys(readReviewedPairs(RAW_DIR)), ...reviewedPairKeys({ added: [], reanchored: readTkReviewed(RAW_DIR).reanchored })]);
+  const reviewed = new Set([...reviewedPairKeys(readReviewedPairs(RAW_DIR)), ...reviewedPairKeys({ added: [], reanchored: [...readTkReviewed(RAW_DIR).reanchored, ...readMhpReviewed(RAW_DIR).reanchored] })]);
 
   const coverageByCategory: Record<ParallelCategory, { total: number; bothCached: number }> = {
     'shared-mishnah': { total: 0, bothCached: 0 },
@@ -1123,6 +1125,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
     'mesorat-hashas': { total: 0, bothCached: 0 },
     'tosefta-kifshutah': { total: 0, bothCached: 0 },
     'yefeh-einayim': { total: 0, bothCached: 0 },
+    'mareh-hapanim': { total: 0, bothCached: 0 },
     guggenheimer: { total: 0, bothCached: 0 },
   };
 

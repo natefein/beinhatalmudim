@@ -147,14 +147,14 @@ describe('Yefeh Einayim comments behind a narrowed link (D-081)', () => {
 describe('Commentary audit gate (D-061, D-081)', () => {
   const gate = readAuditGate(RAW);
 
-  it('passes on the published catalog with 10 low / 4 misaligned pinned and 31 verified counterparts', () => {
+  it('passes on the published catalog with 10 low / 4 misaligned pinned and 35 verified counterparts', () => {
     const audit = runCatalogAudit({ report: false });
     expect(audit.violations).toEqual([]);
     expect(gate.pinned.lowOverlap).toHaveLength(10);
     expect(gate.pinned.misaligned).toHaveLength(4);
-    expect(gate.verifiedCounterparts).toHaveLength(31);
+    expect(gate.verifiedCounterparts).toHaveLength(35);
     expect(gate.verifiedCounterparts[0]!.id).toBe(LEND);
-    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084']);
+    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085')]);
     // Everything flagged is pinned, except the two directions of each verified counterpart and the one verified alignment.
     expect(audit.misaligned.sort()).toEqual([...gate.pinned.misaligned, ALIGNED].sort());
     expect(gate.verifiedAlignments!.map((v) => v.id)).toEqual([ALIGNED]);
@@ -164,10 +164,10 @@ describe('Commentary audit gate (D-061, D-081)', () => {
     expect(audit.lowOverlap.filter((id) => !gate.pinned.lowOverlap.includes(id)).sort()).toEqual(verified.sort());
   }, 60_000);
 
-  it('covers Guggenheimer, Tosefta Kifshutah and every pair set by hand, not only Yefeh Einayim', () => {
+  it('covers Guggenheimer, Tosefta Kifshutah, Mareh HaPanim and every pair set by hand, not only Yefeh Einayim', () => {
     const reviewed = reviewedPairKeys(readReviewedPairs(RAW));
     const all = [...byId.values()];
-    for (const p of ['yefeh-einayim', 'tosefta-kifshutah', 'guggenheimer'] as const) {
+    for (const p of ['yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer'] as const) {
       const some = all.filter((e) => e.provenance === p);
       expect(some.length, p).toBeGreaterThan(0);
       expect(some.every((e) => isGated(e, new Set())), p).toBe(true);

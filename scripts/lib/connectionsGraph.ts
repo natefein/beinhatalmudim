@@ -163,6 +163,7 @@ function provenanceKey(prov?: Provenance): ConnectionProvenanceKey {
   if (prov === 'mesorat-hashas') return 'mesoratHashas';
   if (prov === 'tosefta-kifshutah') return 'toseftaKifshutah';
   if (prov === 'yefeh-einayim') return 'yefehEinayim';
+  if (prov === 'mareh-hapanim') return 'marehHapanim';
   if (prov === 'guggenheimer') return 'guggenheimer';
   return 'baseline';
 }

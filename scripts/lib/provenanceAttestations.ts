@@ -15,6 +15,7 @@ export const PROVENANCE_ORDER: readonly Provenance[] = [
   'mesorat-hashas',
   'tosefta-kifshutah',
   'yefeh-einayim',
+  'mareh-hapanim',
   'guggenheimer',
 ];
 

@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-50b.1_15--y-7.5.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "50b",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Berakhot 50b:1-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "7:5",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Berakhot 7:5:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.5.5",
-    "reverseId": "p-y-7.5.5--b-50b.1_15",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "יין עד שלא"
-      }
-    ]
-  },
-  {
     "id": "p-b-50b.4--y-7.5.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -65,7 +28,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.5.4",
     "reverseId": "p-y-7.5.4--b-50b.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 7:5:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.7.5.4.1"
+      }
+    ]
   },
   {
     "id": "p-b-50b.5--y-6.1.5",
@@ -141,6 +111,48 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Berakhot 4:3:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.4.3.1"
+      }
+    ]
+  },
+  {
+    "id": "p-b-50b.5_7--y-7.5.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "50b",
+      "startSegment": 5,
+      "endSegment": 7,
+      "canonicalRef": "Berakhot 50b:5-7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "7:5",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Berakhot 7:5:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.5.5",
+    "reverseId": "p-y-7.5.5--b-50b.5_7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "יין עד שלא"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 7:5:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.7.5.5.1"
       }
     ]
   },
@@ -269,6 +281,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.15",
     "reverseId": "p-y-6.1.15--b-50b.13_15",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 6:1:15:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.6.1.15.1"
+      }
+    ]
   }
 ]

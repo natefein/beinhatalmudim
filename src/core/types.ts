@@ -16,7 +16,7 @@ export type ParallelCategory =
  * How a parallel was found (D-026) — tracked separately from its category, so curated sources slot into
  * the four existing groups instead of adding new ones. Omitted on an entry = 'sefaria' (Sefaria's link graph).
  */
-export type Provenance = 'sefaria' | 'mesorat-hashas' | 'yefeh-einayim' | 'tosefta-kifshutah' | 'guggenheimer';
+export type Provenance = 'sefaria' | 'mesorat-hashas' | 'yefeh-einayim' | 'tosefta-kifshutah' | 'mareh-hapanim' | 'guggenheimer';
 
 /**
  * Additional independent source that corroborates an already-emitted canonical parallel (D-041).
@@ -217,6 +217,8 @@ export interface TractateCoverage {
     mesoratHashas: CoverageSourceStat;
     toseftaKifshutah: CoverageSourceStat;
     yefehEinayim: CoverageSourceStat;
+    /** Parallels that only Mareh HaPanim points out (D-085); omitted when there are none. */
+    marehHapanim?: CoverageSourceStat;
     /** Parallels that only Guggenheimer points out (D-081); omitted when there are none. */
     guggenheimer?: CoverageSourceStat;
   };
@@ -254,7 +256,7 @@ export interface CoverageReport {
 }
 
 export type ConnectionCorpus = 'bavli' | 'yerushalmi' | 'tosefta' | 'midrash';
-export type ConnectionProvenanceKey = 'baseline' | 'mesoratHashas' | 'toseftaKifshutah' | 'yefehEinayim' | 'guggenheimer';
+export type ConnectionProvenanceKey = 'baseline' | 'mesoratHashas' | 'toseftaKifshutah' | 'yefehEinayim' | 'marehHapanim' | 'guggenheimer';
 export type ConnectionCategoryKey = 'sharedMishnah' | 'directTalmud' | 'tosefta' | 'midrash';
 
 export interface ConnectionBookNode {
@@ -280,8 +282,8 @@ export interface ConnectionBookEdge {
   /** Deduplicated unique parallel count (bidirectional pairs counted once). */
   total: number;
   byCategory: Record<ConnectionCategoryKey, number>;
-  /** `guggenheimer` is present only on an edge that has such a parallel (D-081). */
-  byProvenance: Record<Exclude<ConnectionProvenanceKey, 'guggenheimer'>, number> & { guggenheimer?: number };
+  /** `marehHapanim` and `guggenheimer` are present only on an edge that has such a parallel (D-081, D-085). */
+  byProvenance: Record<Exclude<ConnectionProvenanceKey, 'marehHapanim' | 'guggenheimer'>, number> & { marehHapanim?: number; guggenheimer?: number };
   /** Exact sparse counts keyed by "<categoryKey>:<provenanceKey>", present only when an edge spans multiple categories and provenances. */
   byCell?: Partial<Record<`${ConnectionCategoryKey}:${ConnectionProvenanceKey}`, number>>;
   /** Deep link into the comparative reader opening a representative parallel on this edge. */

@@ -32,6 +32,39 @@
     "snippetId": null
   },
   {
+    "id": "p-y-2.6.2--ketubot-6b.1_2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Ketubot",
+      "sectionId": "Ketubot 6b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Ketubot 6b:1-2",
+      "heRef": "כתובות ו׳ ב:א׳-ב׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.6b.1-2",
+    "reverseId": "p-ketubot-6b.1_2--y-2.6.2",
+    "snippetId": "Ketubot 6b:1-2",
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Berakhot 2:6:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.2.6.2.1"
+  },
+  {
     "id": "p-y-2.6.3--ketubot-6b.13",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -223,7 +256,14 @@
     "snippetId": "Niddah 65a:8-9",
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 2:6:4",
-    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.6.4"
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.6.4",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 2:6:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.2.6.2.1"
+      }
+    ]
   },
   {
     "id": "p-y-2.6.4--tosefta-ketubot-lieberman-1.1",

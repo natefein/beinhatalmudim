@@ -17,13 +17,18 @@ import { join } from 'node:path';
 import type { TractateId } from '../../src/app/tractates';
 import type { ParallelEntry } from '../../src/core/types';
 import type { LiveTractateBundle } from '../build-live-tractate-parallels';
-import { sefariaUrl } from '../refs';
 import type { BuildContext, BuildNotes } from '../strategies/strategy.interface';
-import { type CrossEntries, buildCrossEntries } from './guggenheimerCross';
-import { attachAttestation } from './provenanceAttestations';
-import { applyPairLists } from './reviewedPairs';
+import { type CommentaryLists, type CommentaryPair, type CommentarySource, applyCommentaryPairs, attachCommentaryWitness, buildCommentaryCross, commentaryCredit } from './commentaryPairs';
+import type { CrossEntries } from './guggenheimerCross';
 
 export const TK_REVIEWED_FILE = join('tosefta-kifshutah', 'berakhot-pairs.json');
+
+const SOURCE: CommentarySource = {
+  file: TK_REVIEWED_FILE,
+  provenance: 'tosefta-kifshutah',
+  title: 'Tosefta Kifshutah on Berakhot',
+  counter: 'toseftaKifshutah',
+};
 
 /**
  * one-side:         he says that the passage is in one Talmud only, or a Talmud is named only in passing.
@@ -34,16 +39,8 @@ export const TK_REVIEWED_FILE = join('tosefta-kifshutah', 'berakhot-pairs.json')
  */
 export const TK_REJECT_CODES = ['one-side', 'text-only', 'outside-berakhot', 'not-a-parallel', 'already-credited'] as const;
 
-export interface TkPair {
-  bavli: string;
-  yerushalmi: string;
-  comments: string[];
-}
-export interface TkReviewed {
-  pairs: TkPair[];
-  reanchored: { yerushalmi: string; from: string; to: string; comments: string[] }[];
-  corroborated: TkPair[];
-  corroboratedTosefta: { talmud: string; tosefta: string; comments: string[] }[];
+export type TkPair = CommentaryPair;
+export interface TkReviewed extends CommentaryLists {
   rejected: { comment: string; code: (typeof TK_REJECT_CODES)[number]; reason: string }[];
   deferred: { comment: string; yerushalmi: string; cited: string; needs: string[]; reason: string }[];
 }
@@ -63,65 +60,19 @@ export function readTkReviewed(rawDir: string): TkReviewed {
   return doc;
 }
 
-/** The comment that is linked, as a reference and a Sefaria address. */
-export function tkCredit(row: { comments: string[] }): { ref: string; url: string } {
-  const ref = `Tosefta Kifshutah on Berakhot ${row.comments[0]}`;
-  return { ref, url: sefariaUrl(ref) };
-}
-
-const inBerakhot = (p: { bavli: string }) => p.bavli.startsWith('Berakhot ');
+export const tkCredit = (row: { comments: string[] }) => commentaryCredit(SOURCE, row);
 
 /** His pairs inside Berakhot, and the links whose lines he fixes. Runs after Guggenheimer's reviewed pairs. */
 export function applyTkReviewedPairs(entries: ParallelEntry[], ctx: BuildContext, rawDir: string, notes: BuildNotes): ParallelEntry[] {
-  const { pairs, reanchored } = readTkReviewed(rawDir);
-  return applyPairLists(entries, ctx, { reanchored, dropped: [], added: pairs.filter(inBerakhot) }, notes, {
-    file: TK_REVIEWED_FILE,
-    provenance: 'tosefta-kifshutah',
-    credit: tkCredit,
-  });
+  return applyCommentaryPairs(entries, ctx, readTkReviewed(rawDir), SOURCE, notes);
 }
 
 /** His pairs from Yerushalmi Berakhot to another Bavli tractate. */
 export function buildTkCrossEntries(opts: { rawDir: string; ctx: BuildContext; bundles: Map<TractateId, LiveTractateBundle>; notes: BuildNotes }): CrossEntries {
-  const pairs = readTkReviewed(opts.rawDir)
-    .pairs.filter((p) => !inBerakhot(p))
-    .map((p) => ({ yerushalmi: p.yerushalmi, bavli: p.bavli, provenance: 'tosefta-kifshutah' as const, credit: tkCredit(p) }));
-  return buildCrossEntries({ ...opts, pairs, file: TK_REVIEWED_FILE, count: 'toseftaKifshutah.crossPairs' });
+  return buildCommentaryCross(opts, readTkReviewed(opts.rawDir), SOURCE);
 }
 
 /** Adds him as a witness of the pairs in `corroborated` and `corroboratedTosefta`, on every entry of each pair. */
 export function attachTkAttestations(allEntries: ParallelEntry[], rawDir: string, notes: BuildNotes): void {
-  const { corroborated, corroboratedTosefta } = readTkReviewed(rawDir);
-  const bySource = new Map<string, ParallelEntry[]>();
-  const byReverse = new Map<string, ParallelEntry[]>();
-  const push = (map: Map<string, ParallelEntry[]>, key: string, e: ParallelEntry) => map.set(key, [...(map.get(key) ?? []), e]);
-  for (const e of allEntries) {
-    push(bySource, e.sourceRef.canonicalRef, e);
-    if (e.reverseId) push(byReverse, e.reverseId, e);
-  }
-  const mark = (found: ParallelEntry[], row: { comments: string[] }, name: string) => {
-    if (found.length === 0) throw new TkReviewedError(`${TK_REVIEWED_FILE}: ${name} is not a built pair`);
-    for (const e of found) {
-      if (e.provenance === 'tosefta-kifshutah' || e.alsoAttestedBy?.some((a) => a.source === 'tosefta-kifshutah')) throw new TkReviewedError(`${TK_REVIEWED_FILE}: ${name} already names him`);
-    }
-    for (const e of found) attachAttestation(e, { source: 'tosefta-kifshutah', ...tkCredit(row) });
-  };
-  for (const p of corroborated) {
-    // A range that crosses the page is opened at its first amud, so match its start and let the reverse ids find the rest.
-    const [, book, amud, start, cross] = p.bavli.match(/^(.+) (\d+[ab]):(\d+)(?:-(\d+[ab]):\d+)?/)!;
-    const forward = (bySource.get(p.yerushalmi) ?? []).filter((e) => {
-      const t = e.targetRef;
-      if (t.book !== book || t.corpus === 'yerushalmi') return false;
-      return cross ? t.canonicalRef.startsWith(`${book} ${amud}:`) && t.startSegment === Number(start) : t.canonicalRef === p.bavli;
-    });
-    if (forward.length !== 1) throw new TkReviewedError(`${TK_REVIEWED_FILE}: ${p.bavli} <> ${p.yerushalmi} matches ${forward.length} pairs`);
-    const back = byReverse.get(forward[0]!.id) ?? [];
-    if (back.length === 0) throw new TkReviewedError(`${TK_REVIEWED_FILE}: ${p.bavli} <> ${p.yerushalmi} has no reverse entry`);
-    mark([...forward, ...back], p, `${p.bavli} <> ${p.yerushalmi}`);
-    notes.count('toseftaKifshutah.corroboratedPairs');
-  }
-  for (const p of corroboratedTosefta) {
-    mark((bySource.get(p.talmud) ?? []).filter((e) => e.targetRef.canonicalRef === p.tosefta), p, `${p.talmud} -> ${p.tosefta}`);
-    notes.count('toseftaKifshutah.corroboratedTosefta');
-  }
+  attachCommentaryWitness(allEntries, readTkReviewed(rawDir), SOURCE, notes);
 }

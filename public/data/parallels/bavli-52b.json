@@ -61,7 +61,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.2.4",
     "reverseId": "p-y-8.2.4--b-52b.2_4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 8:2:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.8.2.4.1"
+      }
+    ]
   },
   {
     "id": "p-b-52b.5_6--y-1.1.30",
@@ -133,6 +140,11 @@
       {
         "source": "yefeh-einayim",
         "note": "שאם אתה אומר"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 8:3:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.8.3.2.1"
       }
     ]
   },
@@ -587,5 +599,43 @@
     "reverseId": "p-bava-metzia-43b.1_2--b-52b.28",
     "snippetId": "Bava Metzia 43b:1-2",
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-52b.31_33--y-8.6.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "52b",
+      "startSegment": 31,
+      "endSegment": 33,
+      "canonicalRef": "Berakhot 52b:31-33"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "8:6",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Berakhot 8:6:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.6.8",
+    "reverseId": "p-y-8.6.8--b-52b.31_33",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Berakhot 8:6:8:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.8.6.8.1",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מה טעם קאמר"
+      }
+    ]
   }
 ]

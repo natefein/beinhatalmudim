@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-b-21a.1_17--y-1.2.9",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "21a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 21a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "1:2",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.9",
-    "reverseId": "p-y-1.2.9--b-21a.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-b-21a.1_17--y-2.3.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -158,6 +127,11 @@
       {
         "source": "yefeh-einayim",
         "note": "מנין לבהמ\"ז"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 7:1:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.7.1.6.1"
       }
     ]
   },
@@ -225,6 +199,49 @@
       {
         "source": "yefeh-einayim",
         "note": "ספק התפלל"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 1:1:4:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.1.4.2"
+      }
+    ]
+  },
+  {
+    "id": "p-b-21a.13--y-1.2.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "21a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Berakhot 21a:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:2",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.9",
+    "reverseId": "p-y-1.2.9--b-21a.13",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 1:2:9:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.2.9.2"
       }
     ]
   },
@@ -293,6 +310,11 @@
       {
         "source": "yefeh-einayim",
         "note": "ספק התפלל"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 4:4:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.4.4.4.1"
       }
     ]
   },
@@ -404,6 +426,11 @@
       {
         "source": "yefeh-einayim",
         "note": "אם יכול לחדש בה"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 4:6:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.4.6.5.1"
       }
     ]
   }

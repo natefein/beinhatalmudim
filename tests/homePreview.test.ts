@@ -118,9 +118,9 @@ describe('Home preview data (D-045, D-082)', () => {
     const lines = (lang: 'en' | 'he') => HOME_PREVIEWS.flatMap((p) => p.views.map((v) => entrySources(v.entry, lang).map((s) => s.shortLabel).join(' · ')));
     expect(lines('en')).toEqual([
       'Sefaria link index · Tosefta Kifshutah 2:22 · Yefeh Einayim',
-      'Sefaria link index (Mesorat HaShas link) · Yefeh Einayim',
+      'Sefaria link index (Mesorat HaShas link) · Yefeh Einayim · Mareh HaPanim 9:1',
       'Yefeh Einayim',
-      'Yefeh Einayim',
+      'Yefeh Einayim · Mareh HaPanim 4:5',
       'Sefaria link index (Mesorat HaShas link) · Tosefta Kifshutah 3:16',
       'Sefaria link index (Mesorat HaShas link)',
       'Shared Mishnah mapping',

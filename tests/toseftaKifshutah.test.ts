@@ -30,7 +30,9 @@ import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
 // The pairs that were read by hand (D-084) have their own tests in toseftaKifshutahReviewed.test.ts. The tests here cover
 // the automatic pass over the 33 tractates, so its entries keep the exact limits that they had.
 const reviewed = readTkReviewed(resolve(__dirname, '..', 'raw'));
-const reviewedPairs = new Set(reviewed.pairs.flatMap((p) => [`${p.yerushalmi}|${p.bavli}`, `${p.bavli}|${p.yerushalmi}`]));
+/** The one passage that crosses the page (Pesachim 105a:11-105b:1) is built as the last line of one amud and the first of the next. */
+const linesOf = (bavli: string) => bavli.replace(/^(.+) (\d+[ab]:\d+)-(\d+[ab]:\d+)$/, '$1 $2|$1 $3').split('|');
+const reviewedPairs = new Set(reviewed.pairs.flatMap((p) => linesOf(p.bavli).flatMap((b) => [`${p.yerushalmi}|${b}`, `${b}|${p.yerushalmi}`])));
 const isReviewed = (e: ParallelEntry) => reviewedPairs.has(`${e.sourceRef.canonicalRef}|${e.targetRef.canonicalRef}`);
 const reviewedRefs = new Set([...reviewed.pairs, ...reviewed.corroborated].map((p) => tkCredit(p).ref));
 
@@ -116,7 +118,7 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
     }
   });
 
-  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry TK credit only from a reviewed comment on Berakhot (D-042, D-043, D-084)', () => {
+  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry TK credit only from a reviewed comment on Berakhot (D-042, D-043, D-084, D-085)', () => {
     const credited: string[] = [];
     const postLieberman = [
       'sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot',
@@ -150,6 +152,7 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
       'p-menachot-43b.10_15--y-9.5.21',
       'p-menachot-43b.17_18--y-9.1.27',
       'p-niddah-8a.16_17--y-5.2.10',
+      'p-zevachim-20b.1_17--jerusalem-talmud-yoma-3.2.6',
     ]);
   });
 

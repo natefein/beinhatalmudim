@@ -141,6 +141,76 @@
     ]
   },
   {
+    "id": "p-y-3.3.6--kiddushin-34a.8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "3:3",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Berakhot 3:3:6"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Kiddushin",
+      "sectionId": "Kiddushin 34a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Kiddushin 34a:8",
+      "heRef": "קידושין ל״ד א:ח׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.34a.8",
+    "reverseId": "p-kiddushin-34a.8--y-3.3.6",
+    "snippetId": "Kiddushin 34a:8",
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:3:6:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.3.6.1"
+  },
+  {
+    "id": "p-y-3.3.7--b-20b.11",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "3:3",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Berakhot 3:3:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "20b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Berakhot 20b:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.20b.11",
+    "reverseId": "p-b-20b.11--y-3.3.7",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:3:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.3.7.1",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
+  },
+  {
     "id": "p-y-3.3.8--kiddushin-33b.17",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -335,6 +405,11 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Berakhot 6:10:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.6.10.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:3:10:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.3.10.1"
       }
     ]
   },
@@ -368,7 +443,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).6.9-10",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot (Lieberman) 6:9-10"
+    "snippetId": "Tosefta Berakhot (Lieberman) 6:9-10",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:3:10:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.3.10.1"
+      }
+    ]
   },
   {
     "id": "p-y-3.3.11--b-20b.12_14",
@@ -408,6 +490,11 @@
       },
       {
         "source": "yefeh-einayim"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:3:7:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.3.7.1"
       }
     ]
   },

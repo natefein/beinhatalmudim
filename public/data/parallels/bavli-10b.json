@@ -28,7 +28,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.4.11",
     "reverseId": "p-y-4.4.11--b-10b.3_4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 4:4:11:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.4.4.11.1"
+      }
+    ]
   },
   {
     "id": "p-b-10b.3_4--kohelet-rabbah-5.6.1",
@@ -398,6 +405,11 @@
       {
         "source": "yefeh-einayim",
         "note": "ואריב\"ח כו' המתפלל"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 1:1:18:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.1.18.1"
       }
     ]
   },
@@ -435,8 +447,45 @@
       {
         "source": "yefeh-einayim",
         "note": "הלכה כר' יהושע"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 1:2:7:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.2.7.2"
       }
     ]
+  },
+  {
+    "id": "p-b-10b.36--y-1.2.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "10b",
+      "startSegment": 36,
+      "endSegment": 36,
+      "canonicalRef": "Berakhot 10b:36"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:2",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.9",
+    "reverseId": "p-y-1.2.9--b-10b.36",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Berakhot 1:2:9:4",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.2.9.4"
   },
   {
     "id": "p-b-10b.37_41--y-1.3.1",

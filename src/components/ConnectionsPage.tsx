@@ -333,6 +333,7 @@ export function ConnectionsPage({
     { id: 'mesoratHashas', label: t.connectionsProvMesorat },
     { id: 'toseftaKifshutah', label: t.connectionsProvTk },
     { id: 'yefehEinayim', label: t.connectionsProvYe },
+    { id: 'marehHapanim', label: t.connectionsProvMarehHapanim },
     { id: 'guggenheimer', label: t.connectionsProvGuggenheimer },
   ];
 

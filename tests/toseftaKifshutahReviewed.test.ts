@@ -34,7 +34,7 @@ describe('Tosefta Kifshutah on Berakhot (D-084)', () => {
       corroboratedTosefta: tk.corroboratedTosefta.length,
       rejected: tk.rejected.length,
       deferred: tk.deferred.length,
-    }).toEqual({ pairs: 13, reanchored: 5, corroborated: 109, corroboratedTosefta: 106, rejected: 51, deferred: 7 });
+    }).toEqual({ pairs: 16, reanchored: 5, corroborated: 111, corroboratedTosefta: 106, rejected: 51, deferred: 0 });
     const accepted = new Set([...tk.pairs, ...tk.reanchored, ...tk.corroborated].flatMap((r) => r.comments));
     const rejected = tk.rejected.map((r) => r.comment);
     for (const r of tk.rejected) {
@@ -48,18 +48,25 @@ describe('Tosefta Kifshutah on Berakhot (D-084)', () => {
   it('builds every new pair in both directions with a link to his comment', () => {
     for (const p of tk.pairs) {
       const { ref, url } = tkCredit(p);
+      // A passage that crosses the page (105a:11-105b:1) is opened at its first amud, and the second one points back too.
+      const second = p.bavli.match(/^(.+) \d+[ab]:\d+-(\d+[ab]:\d+)$/);
+      const opened = second ? p.bavli.slice(0, p.bavli.lastIndexOf('-')) : p.bavli;
+      if (second) {
+        const tail = all.filter((x) => x.sourceRef.canonicalRef === `${second[1]} ${second[2]}` && x.targetRef.canonicalRef === p.yerushalmi);
+        expect(tail.map((x) => [x.provenance, x.provenanceRef]), p.bavli).toEqual([['tosefta-kifshutah', ref]]);
+      }
       expect(url).toMatch(/^https:\/\/www\.sefaria\.org\/Tosefta_Kifshutah_on_Berakhot\.\d+\.\d+\.\d+$/);
-      const [e, ...more] = result.entries.filter((x) => x.sourceRef.canonicalRef === p.yerushalmi && x.targetRef.canonicalRef === p.bavli);
+      const [e, ...more] = result.entries.filter((x) => x.sourceRef.canonicalRef === p.yerushalmi && x.targetRef.canonicalRef === opened);
       expect(e, `${p.yerushalmi} -> ${p.bavli}`).toBeTruthy();
       expect(more).toEqual([]);
       const back = byId.get(e!.reverseId!)!;
-      expect([back.sourceRef.canonicalRef, back.targetRef.canonicalRef, back.reverseId]).toEqual([p.bavli, p.yerushalmi, e!.id]);
+      expect([back.sourceRef.canonicalRef, back.targetRef.canonicalRef, back.reverseId]).toEqual([opened, p.yerushalmi, e!.id]);
       for (const x of [e!, back]) {
         expect([x.provenance, x.provenanceRef, x.provenanceUrl]).toEqual(['tosefta-kifshutah', ref, url]);
         expect(x.category).toBe('direct-talmud');
       }
       if (!p.bavli.startsWith('Berakhot ')) {
-        const s = result.snippets.find((x) => x.snippetId === p.bavli)!;
+        const s = result.snippets.find((x) => x.snippetId === opened)!;
         for (const seg of s.segments) expect([/[א-ת]/.test(seg.he), /[A-Za-z]/.test(seg.en ?? '')], seg.ref).toEqual([true, true]);
       }
     }

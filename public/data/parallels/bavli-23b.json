@@ -68,6 +68,38 @@
     "snippetId": null
   },
   {
+    "id": "p-b-23b.2--y-2.5.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "23b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Berakhot 23b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:5",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:5:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.5.7",
+    "reverseId": "p-y-2.5.7--b-23b.2",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Berakhot 2:5:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.2.5.7.1"
+  },
+  {
     "id": "p-b-23b.2--sukkah-41b.10_11",
     "sourceRef": {
       "corpus": "bavli",
@@ -161,7 +193,14 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.12",
     "reverseId": "p-y-2.3.12--b-23b.15",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 2:3:12:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.2.3.12.1"
+      }
+    ]
   },
   {
     "id": "p-b-23b.18_19--sanhedrin-48a.5_6",

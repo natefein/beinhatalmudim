@@ -79,6 +79,7 @@ export interface Messages {
   connectionsProvMesorat: string;
   connectionsProvTk: string;
   connectionsProvYe: string;
+  connectionsProvMarehHapanim: string;
   connectionsProvGuggenheimer: string;
   connectionsReset: string;
   connectionsCorpusName: Record<ConnectionCorpus, string>;
@@ -287,6 +288,7 @@ const en: Messages = {
   connectionsProvMesorat: 'Mesoret HaShas',
   connectionsProvTk: 'Tosefta Kifshutah',
   connectionsProvYe: 'Yefeh Einayim',
+  connectionsProvMarehHapanim: 'Mareh HaPanim',
   connectionsProvGuggenheimer: 'Guggenheimer',
   connectionsReset: 'Reset filters',
   connectionsCorpusName: {
@@ -425,6 +427,7 @@ const en: Messages = {
     'mesorat-hashas': 'via Mesoret HaShas',
     'yefeh-einayim': 'via Yefeh Einayim',
     'tosefta-kifshutah': 'via Tosefta Kifshutah',
+    'mareh-hapanim': 'via Mareh HaPanim',
     guggenheimer: 'via Guggenheimer',
   },
   sourceName: {
@@ -432,6 +435,7 @@ const en: Messages = {
     'mesorat-hashas': 'Mesoret HaShas',
     'yefeh-einayim': 'Yefeh Einayim',
     'tosefta-kifshutah': 'Tosefta Kifshutah',
+    'mareh-hapanim': 'Mareh HaPanim',
     guggenheimer: 'Guggenheimer',
   },
   sourcePrefix: (label) => `Source: ${label}`,
@@ -503,7 +507,7 @@ const en: Messages = {
   companionEditions: (n) => `Tosefta & Midrash editions (${n})`,
   snapshotExported: (d) => `Snapshot exported ${d}.`,
   licenseTalmud: { bavli: 'Talmud Bavli', yerushalmi: 'Talmud Yerushalmi' },
-  licenseCommentaries: 'Commentaries (Guggenheimer, Tosefta Kifshutah)',
+  licenseCommentaries: 'Commentaries (Guggenheimer, Tosefta Kifshutah, Mareh HaPanim)',
   commentariesNotice: 'We use their references to parallel passages, and reproduce none of their commentary.',
   aboutLiveEditionsNote:
     'Live tractates request these same Talmud editions from the Sefaria API, and every parallel lists its own text editions and licenses in the parallel panel.',
@@ -562,6 +566,7 @@ const he: Messages = {
   connectionsProvMesorat: 'מסורת הש״ס',
   connectionsProvTk: 'תוספתא כפשוטה',
   connectionsProvYe: 'יפה עיניים',
+  connectionsProvMarehHapanim: 'מראה הפנים',
   connectionsProvGuggenheimer: 'גוגנהיימר',
   connectionsReset: 'איפוס מסננים',
   connectionsCorpusName: {
@@ -700,6 +705,7 @@ const he: Messages = {
     'mesorat-hashas': 'עפ״י מסורת הש״ס',
     'yefeh-einayim': 'עפ״י יפה עיניים',
     'tosefta-kifshutah': 'עפ״י תוספתא כפשוטה',
+    'mareh-hapanim': 'עפ״י מראה הפנים',
     guggenheimer: 'עפ״י גוגנהיימר',
   },
   sourceName: {
@@ -707,6 +713,7 @@ const he: Messages = {
     'mesorat-hashas': 'מסורת הש״ס',
     'yefeh-einayim': 'יפה עיניים',
     'tosefta-kifshutah': 'תוספתא כפשוטה',
+    'mareh-hapanim': 'מראה הפנים',
     guggenheimer: 'גוגנהיימר',
   },
   sourcePrefix: (label) => `מקור: ${label}`,
@@ -779,7 +786,7 @@ const he: Messages = {
   companionEditions: (n) => `מהדורות התוספתא והמדרש (${n})`,
   snapshotExported: (d) => `הנתונים נלקחו מספריא בתאריך ${d}.`,
   licenseTalmud: { bavli: 'תלמוד בבלי', yerushalmi: 'תלמוד ירושלמי' },
-  licenseCommentaries: 'פירושים (גוגנהיימר, תוספתא כפשוטה)',
+  licenseCommentaries: 'פירושים (גוגנהיימר, תוספתא כפשוטה, מראה הפנים)',
   commentariesNotice: 'אנו משתמשים בהפניותיהם למקבילות בלבד, ואיננו מביאים מדברי הפירוש.',
   aboutLiveEditionsNote:
     'המסכתות החיות טוענות את אותן מהדורות תלמוד ישירות מממשק ספריא, וכל מקבילה מפרטת את מהדורות הטקסט ואת רישיונותיהן בחלונית המקבילה.',
@@ -927,7 +934,7 @@ export const curatedProvenance = (entry: ParallelEntry): CuratedProvenance | nul
 /** Append localized chapter:halakha suffix when a provenance ref carries one (D-032). */
 function appendProvenanceLocation(base: string, ref: string | null | undefined, lang: UiLang): string {
   if (!ref) return base;
-  const m = ref.match(/(\d+):(\d+)(?::\d+)?$/);
+  const m = ref.match(/(\d+):(\d+)(?::\d+)*$/);
   if (!m) return base;
   const loc = lang === 'he' ? `${hebrewNumeral(Number(m[1]))}:${hebrewNumeral(Number(m[2]))}` : `${m[1]}:${m[2]}`;
   return `${base} ${loc}`;

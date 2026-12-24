@@ -63,6 +63,38 @@
     "snippetId": null
   },
   {
+    "id": "p-y-3.2.3--b-19a.19",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "3:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 3:2:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "19a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Berakhot 19a:19"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.19a.19",
+    "reverseId": "p-b-19a.19--y-3.2.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:2:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.2.3.1"
+  },
+  {
     "id": "p-y-3.2.3--tosefta-berakhot-lieberman-2.11",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -92,10 +124,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).2.11",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot (Lieberman) 2:11"
+    "snippetId": "Tosefta Berakhot (Lieberman) 2:11",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:2:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.2.3.1"
+      }
+    ]
   },
   {
-    "id": "p-y-3.2.4--b-21b.1_19",
+    "id": "p-y-3.2.4--b-21b.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
@@ -108,9 +147,9 @@
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "21b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Berakhot 21b:1-19"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Berakhot 21b:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -121,12 +160,17 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Berakhot.21b.1-19",
-    "reverseId": "p-b-21b.1_19--y-3.2.4",
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.21b.2",
+    "reverseId": "p-b-21b.2--y-3.2.4",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:2:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.2.4.1"
       }
     ]
   },
@@ -199,6 +243,11 @@
       },
       {
         "source": "yefeh-einayim"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:2:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.2.5.1"
       }
     ]
   },
@@ -238,6 +287,11 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Berakhot 2:11:2",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.2.11.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:2:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.2.5.1"
       }
     ]
   },

@@ -1,7 +1,7 @@
 // The commentary audit gate (D-061, automated in D-078, widened in D-081). `npm run audit:quality` fails on any violation.
 //
-// It covers every entry that rests on a commentary (see isGated): Yefeh Einayim, Tosefta Kifshutah and Guggenheimer
-// entries, and the Berakhot pairs whose lines were set by hand from Guggenheimer's notes.
+// It covers every entry that rests on a commentary (see isGated): Yefeh Einayim, Tosefta Kifshutah, Mareh HaPanim and
+// Guggenheimer entries, and the Berakhot pairs whose lines were set by hand from a commentary.
 //
 // raw/yefeh-einayim/audit-gate.json holds three lists:
 //   - pinned:               entries that were already flagged when the gate was set. Nothing is added.
@@ -62,7 +62,7 @@ export function readAuditGate(rawDir: string): AuditGate {
   return JSON.parse(readFileSync(path, 'utf8')) as AuditGate;
 }
 
-const GATED: ReadonlySet<Provenance> = new Set(['yefeh-einayim', 'tosefta-kifshutah', 'guggenheimer']);
+const GATED: ReadonlySet<Provenance> = new Set(['yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer']);
 
 /** True for an entry that the gate covers. `reviewed` holds "bavli ref|yerushalmi ref" keys (reviewedPairKeys). */
 export function isGated(entry: ParallelEntry, reviewed: ReadonlySet<string>): boolean {

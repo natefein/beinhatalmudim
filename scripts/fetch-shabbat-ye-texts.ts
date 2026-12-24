@@ -17,7 +17,8 @@
 //                 build's text lookup reads first, so adding them here changes no other parallel.
 //
 //   4. berakhot — the Bavli amudim that Guggenheimer cites in his notes on JT Berakhot (D-081, D-082, D-083),
-//                 and pages that comments of Tosefta Kifshutah on Berakhot need (D-084) -> raw/ye-sources/targets/
+//                 and pages that comments of Tosefta Kifshutah (D-084) and Mareh HaPanim (D-085) on Berakhot need
+//                 -> raw/ye-sources/targets/
 //   5. mareh-hapanim — Mareh HaPanim on JT Berakhot, one request per chapter, for D-085. Sefaria's sections are chapter,
 //                 halakhah, segment and comment, and the segments are those of the Yerushalmi on this site
 //                 -> raw/ye-sources/mareh-hapanim/berakhot-<chapter>.json
@@ -561,6 +562,30 @@ const BERAKHOT_BAVLI_ENGLISH_TK = [
   'Pesachim 101b', // 4:20:2
   'Gittin 59b', // 5:7:2
 ];
+/** D-085: pages that comments of Mareh HaPanim on Berakhot need (chapter:halakhah:segment:comment). */
+const BERAKHOT_BAVLI_MHP = [
+  'Moed Katan 9a', // 1:2:9:3: the passage ends on 9b:3
+  'Menachot 36b', // 2:3:7:2
+  'Sanhedrin 19a', // 3:2:5:2
+  'Moed Katan 16a', // 5:1:15:1: the passage ends on 16b
+  'Taanit 3a', // 5:2:3:1
+  'Pesachim 107a', // 8:1:4:1
+  'Chullin 122b', // 8:2:5:1: the passage ends on 123a
+  'Chullin 94a', // 8:2:8:1
+  'Chullin 79a', // 8:5:6:1
+];
+const BERAKHOT_BAVLI_ENGLISH_MHP = [
+  'Moed Katan 9b', // 1:2:9:3
+  'Megillah 29a', // 2:3:15:1
+  'Megillah 24b', // 2:4:6:1
+  'Chagigah 4a', // 3:3:3:1
+  'Rosh Hashanah 29a', // 3:3:9:1, 7:3:4:2
+  'Bava Kamma 82b', // 4:1:12:2
+  'Moed Katan 16b', 'Eruvin 53b', 'Eruvin 54a', // 5:1:15:1
+  'Rosh Hashanah 28b', // 7:3:4:2
+  'Pesachim 46a', 'Chullin 123a', // 8:2:5:1
+  'Eruvin 53a', // 8:6:10:1
+];
 /** D-081 / D-082: amudim he cites whose Hebrew is cached elsewhere; a Berakhot snippet also needs the English (D-026). */
 const BERAKHOT_BAVLI_ENGLISH = [
   'Avodah Zarah 4a', 'Avodah Zarah 7b', 'Avodah Zarah 8a', 'Bava Batra 25a', 'Bava Kamma 81b', 'Bava Metzia 33a', 'Beitzah 16a',
@@ -618,8 +643,8 @@ export function shabbatYeJobs(): Job[] {
   for (const amud of ['9b', '11a']) {
     jobs.push(...davidson('snippets', `Shabbat ${amud}`, join(RAW, MH_CACHE_DIR, mhCacheStem('Shabbat', amud))));
   }
-  for (const ref of [...BERAKHOT_BAVLI, ...BERAKHOT_BAVLI_D084, ...BERAKHOT_BAVLI_TK]) jobs.push(...davidson('berakhot', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...BERAKHOT_BAVLI_ENGLISH, ...BERAKHOT_BAVLI_ENGLISH_D084, ...BERAKHOT_BAVLI_ENGLISH_TK]) jobs.push(davidson('berakhot', ref, join(OUT, 'targets', slug(ref)))[1]!);
+  for (const ref of [...BERAKHOT_BAVLI, ...BERAKHOT_BAVLI_D084, ...BERAKHOT_BAVLI_TK, ...BERAKHOT_BAVLI_MHP]) jobs.push(...davidson('berakhot', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...BERAKHOT_BAVLI_ENGLISH, ...BERAKHOT_BAVLI_ENGLISH_D084, ...BERAKHOT_BAVLI_ENGLISH_TK, ...BERAKHOT_BAVLI_ENGLISH_MHP]) jobs.push(davidson('berakhot', ref, join(OUT, 'targets', slug(ref)))[1]!);
   for (let ch = 1; ch <= 9; ch++) {
     const ref = `Mareh HaPanim on Jerusalem Talmud Berakhot ${ch}`;
     jobs.push({

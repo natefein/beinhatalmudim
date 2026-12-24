@@ -31,43 +31,6 @@
     "provenance": "yefeh-einayim"
   },
   {
-    "id": "p-b-9b.1_31--y-1.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "9b",
-      "startSegment": 1,
-      "endSegment": 31,
-      "canonicalRef": "Berakhot 9b:1-31"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "1:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.2",
-    "reverseId": "p-y-1.2.2--b-9b.1_31",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "שכן דרכן"
-      }
-    ]
-  },
-  {
     "id": "p-b-9b.5_6--pesachim-119a.7_8",
     "sourceRef": {
       "corpus": "bavli",
@@ -235,6 +198,48 @@
       {
         "source": "yefeh-einayim",
         "note": "הקורא מכאן ואילך"
+      }
+    ]
+  },
+  {
+    "id": "p-b-9b.11--y-1.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "9b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Berakhot 9b:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.2",
+    "reverseId": "p-y-1.2.2--b-9b.11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בין תכלת שבה"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 1:2:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.2.2.1"
       }
     ]
   },
@@ -434,6 +439,11 @@
       {
         "source": "yefeh-einayim",
         "note": "כל הסומך גאולה"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 1:1:30:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.1.1.30.2"
       }
     ]
   },
@@ -466,7 +476,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.4.3",
     "reverseId": "p-y-4.4.3--b-9b.19_26",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 4:4:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.4.4.3.1"
+      }
+    ]
   },
   {
     "id": "p-b-9b.29--pirkei-derabbi-eliezer-19.10",

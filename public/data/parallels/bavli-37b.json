@@ -105,39 +105,13 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Berakhot 4:7:2",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.4.7.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 6:1:17:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.6.1.17.1"
       }
     ]
-  },
-  {
-    "id": "p-b-37b.1_13--y-6.1.16",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "37b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 37b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "6:1",
-      "startSegment": 16,
-      "endSegment": 16,
-      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:16"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.16",
-    "reverseId": "p-y-6.1.16--b-37b.1_13",
-    "snippetId": null
   },
   {
     "id": "p-b-37b.5_6--menachot-75b.5_6",
@@ -202,7 +176,52 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.11",
     "reverseId": "p-y-6.1.11--b-37b.5_10",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 6:1:11:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.6.1.11.1"
+      }
+    ]
+  },
+  {
+    "id": "p-b-37b.5_10--y-6.1.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "37b",
+      "startSegment": 5,
+      "endSegment": 10,
+      "canonicalRef": "Berakhot 37b:5-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "6:1",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.16",
+    "reverseId": "p-y-6.1.16--b-37b.5_10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 6:1:16:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.6.1.16.2"
+      }
+    ]
   },
   {
     "id": "p-b-37b.6--tosefta-berakhot-5.22",
