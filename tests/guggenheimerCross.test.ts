@@ -33,10 +33,10 @@ const forward = (p: { yerushalmi: string; bavli: string }) =>
 describe('Guggenheimer on other tractates (D-083)', () => {
   it('settles each reference once, with a code and a reason for every one that is not linked', () => {
     expect({ pairs: cross.pairs.length, attested: cross.attested.length, rejected: cross.rejected.length, deferred: cross.deferred.length }).toEqual({
-      pairs: 150,
+      pairs: 158,
       attested: 9,
-      rejected: 54,
-      deferred: 9,
+      rejected: 55,
+      deferred: 0,
     });
     const keys = cross.pairs.map((p) => `${p.yerushalmi}|${p.bavli}`);
     expect(new Set(keys).size).toBe(keys.length);

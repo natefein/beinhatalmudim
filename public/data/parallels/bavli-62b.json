@@ -159,14 +159,14 @@
     "snippetId": "Shemot Rabbah 29:9"
   },
   {
-    "id": "p-b-62b.24--y-9.5.13",
+    "id": "p-b-62b.23_24--y-9.5.13",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "62b",
-      "startSegment": 24,
+      "startSegment": 23,
       "endSegment": 24,
-      "canonicalRef": "Berakhot 62b:24"
+      "canonicalRef": "Berakhot 62b:23-24"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -186,8 +186,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.13",
-    "reverseId": "p-y-9.5.13--b-62b.24",
-    "snippetId": null
+    "reverseId": "p-y-9.5.13--b-62b.23_24",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 6:19:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.6.19.2"
+      }
+    ]
   },
   {
     "id": "p-b-62b.24--tosefta-berakhot-6.25",
@@ -219,6 +226,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.6.25",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot 6:25"
+    "snippetId": "Tosefta Berakhot 6:25",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 6:19:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.6.19.2"
+      }
+    ]
   }
 ]

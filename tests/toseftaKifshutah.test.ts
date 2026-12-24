@@ -12,6 +12,8 @@
 //   - ±1 segment snapping rescued drifted links across tractates, and 1-word false positives are rejected.
 //   - Localized provenanceCreditLabel formats EN & pure-Hebrew HE credits cleanly.
 
+import { resolve } from 'node:path';
+
 import { describe, expect, it } from 'vitest';
 
 import { provenanceCreditLabel } from '../src/app/i18n';
@@ -22,7 +24,15 @@ import { HybridTextRepository } from '../src/core/repositories/hybridTextReposit
 import { StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
 import type { ParallelEntry } from '../src/core/types';
 import { MemoryLiveCache, SefariaLiveClient } from '../src/lib/sefariaLiveClient';
+import { readTkReviewed, tkCredit } from '../scripts/lib/toseftaKifshutahReviewed';
 import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
+
+// The pairs that were read by hand (D-084) have their own tests in toseftaKifshutahReviewed.test.ts. The tests here cover
+// the automatic pass over the 33 tractates, so its entries keep the exact limits that they had.
+const reviewed = readTkReviewed(resolve(__dirname, '..', 'raw'));
+const reviewedPairs = new Set(reviewed.pairs.flatMap((p) => [`${p.yerushalmi}|${p.bavli}`, `${p.bavli}|${p.yerushalmi}`]));
+const isReviewed = (e: ParallelEntry) => reviewedPairs.has(`${e.sourceRef.canonicalRef}|${e.targetRef.canonicalRef}`);
+const reviewedRefs = new Set([...reviewed.pairs, ...reviewed.corroborated].map((p) => tkCredit(p).ref));
 
 const ACTIVE_TK_TRACTATES = [
   { id: 'berakhot', book: 'Berakhot', curated: true, hasBavli: true, minTosefta: 28, minDirect: 2 },
@@ -71,7 +81,7 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
     const entries = JSON.parse(raw) as ParallelEntry[];
     for (const entry of entries) {
       byId.set(entry.id, { file: path, entry });
-      if (entry.provenance === 'tosefta-kifshutah') {
+      if (entry.provenance === 'tosefta-kifshutah' && !isReviewed(entry)) {
         const matched = ACTIVE_TK_TRACTATES.find((t) =>
           t.curated
             ? path.startsWith('parallels/bavli-') || path.startsWith('parallels/yerushalmi-')
@@ -106,7 +116,8 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
     }
   });
 
-  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry zero TK entries or attestations (D-042, D-043)', () => {
+  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry TK credit only from a reviewed comment on Berakhot (D-042, D-043, D-084)', () => {
+    const credited: string[] = [];
     const postLieberman = [
       'sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot',
       'zevachim', 'menachot', 'chullin', 'bekhorot', 'arakhin', 'temurah', 'keritot', 'meilah', 'tamid', 'niddah',
@@ -119,11 +130,27 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
       expect(liveFiles.length, t).toBeGreaterThan(t === 'tamid' ? 10 : 30);
       for (const p of liveFiles) {
         for (const e of JSON.parse(files.get(p)!) as ParallelEntry[]) {
-          expect(e.provenance, e.id).not.toBe('tosefta-kifshutah');
-          expect(e.alsoAttestedBy?.some((x) => x.source === 'tosefta-kifshutah') ?? false, e.id).toBe(false);
+          const refs = [e.provenance === 'tosefta-kifshutah' ? e.provenanceRef : undefined, e.alsoAttestedBy?.find((x) => x.source === 'tosefta-kifshutah')?.ref].filter((r) => r != null);
+          for (const ref of refs) {
+            expect(ref, e.id).toMatch(/^Tosefta Kifshutah on Berakhot \d+:\d+:\d+$/);
+            expect(reviewedRefs.has(ref!), e.id).toBe(true);
+            credited.push(e.id);
+          }
         }
       }
     }
+    expect(credited.sort()).toEqual([
+      'p-avodah-zarah-20a.10--jerusalem-talmud-avodah-zarah-1.9.5',
+      'p-avodah-zarah-20a.10_11--y-9.1.31',
+      'p-chullin-105a.15--y-8.2.7',
+      'p-chullin-106a.2_4--y-8.2.8',
+      'p-jerusalem-talmud-avodah-zarah-1.9.5--avodah-zarah-20a.10',
+      'p-menachot-42a.22_23--y-9.3.3',
+      'p-menachot-42b.1_3--y-9.3.3',
+      'p-menachot-43b.10_15--y-9.5.21',
+      'p-menachot-43b.17_18--y-9.1.27',
+      'p-niddah-8a.16_17--y-5.2.10',
+    ]);
   });
 
   it('gives 100% of TK entries structured provenanceRef + provenanceUrl, pure Hebrew heRef on Tosefta, and zero commentary prose', () => {

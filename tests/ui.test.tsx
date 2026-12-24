@@ -2426,7 +2426,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
       href: '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--y-4.5.4_5&cat=direct-talmud',
       bavli: /in the Diaspora should focus his heart toward Eretz Yisrael/,
       parallel: /turn their faces towards the Temple Mount/,
-      rail: ['Shared Mishnah1', 'Talmud6', 'Tosefta5', 'Midrash2'],
+      rail: ['Shared Mishnah1', 'Talmud7', 'Tosefta5', 'Midrash2'],
       links: [],
       low: false,
     },
@@ -2434,14 +2434,14 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
 
   /** The four parallels of Berakhot 30a. */
   const VIEWS = [
-    { view: 'yerushalmi', rail: 'Talmud 6', pill: 'Yerushalmi 4:5', margin: 'Show the Talmud parallel', heading: 'Talmud · Yerushalmi Berakhot 4:5:4-5', source: 'Source: Yefeh Einayim', line: 'line 9', href: PASSAGES[3].href, readerCitation: 'Yerushalmi Berakhot 4:5:4-5', english: PASSAGES[3].parallel },
+    { view: 'yerushalmi', rail: 'Talmud 7', pill: 'Yerushalmi 4:5', margin: 'Show the Talmud parallel', heading: 'Talmud · Yerushalmi Berakhot 4:5:4-5', source: 'Source: Yefeh Einayim', line: 'line 9', href: PASSAGES[3].href, readerCitation: 'Yerushalmi Berakhot 4:5:4-5', english: PASSAGES[3].parallel },
     {
       view: 'tosefta',
       rail: 'Tosefta 5',
       pill: 'Tosefta 3:16',
       margin: 'Show the Tosefta parallel',
       heading: 'Tosefta · Tosefta Berakhot 3:16',
-      source: 'Source: Sefaria link index (Mesorat HaShas link)',
+      source: 'Source: Sefaria link index (Mesorat HaShas link) · Tosefta Kifshutah 3:16',
       line: 'line 9',
       href: '/bavli/berakhot/30a?span=9&parallel=p-b-30a.8_9--tosefta-berakhot-3.16&cat=tosefta',
       readerCitation: 'Tosefta Berakhot 3:16',
@@ -2720,7 +2720,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
     });
     const cases = [
       ['משנה משותפת 1', 'משנה משותפת · ירושלמי ברכות ד׳:ו׳:א׳', 'מקור: התאמת משנה משותפת'],
-      ['תוספתא 5', 'תוספתא · תוספתא ברכות ג׳:ט״ז', 'מקור: מפתח הקישורים של ספריא (קישור מסורת הש״ס)'],
+      ['תוספתא 5', 'תוספתא · תוספתא ברכות ג׳:ט״ז', 'מקור: מפתח הקישורים של ספריא (קישור מסורת הש״ס) · תוספתא כפשוטה ג׳:ט״ז'],
       ['מדרש 2', 'מדרש · שיר השירים רבה ד׳:ד׳:ח׳', 'מקור: מפתח הקישורים של ספריא (קישור מסורת הש״ס)'],
     ] as const;
     for (const [row, head, src] of cases) {
@@ -2812,7 +2812,8 @@ describe('Whole-section parallels in the margin rail, and a source on every para
     ['Sefaria-graph Talmud', '/bavli/berakhot/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah', /^· Source: Shared Mishnah mapping$/],
     ['Mesoret HaShas', '/bavli/2b?span=8-10&parallel=p-b-2b.8_10--megillah-20b.4_5&cat=direct-talmud', /^· via Mesoret HaShas$/],
     ['Yefeh Einayim', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--y-4.5.4_5&cat=direct-talmud', /^· via Yefeh Einayim$/],
-    ['Sefaria-graph Tosefta', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.8_9--tosefta-berakhot-3.16&cat=tosefta', /^· Source: Sefaria link index \(Mesorat HaShas link\)$/],
+    ['Sefaria-graph Tosefta', '/bavli/berakhot/54a?span=8&parallel=p-b-54a.8--tosefta-berakhot-6.27&cat=tosefta', /^· Source: Sefaria link index \(Mesorat HaShas link\)$/],
+    ['Sefaria-graph Tosefta that Tosefta Kifshutah confirms (D-084)', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.8_9--tosefta-berakhot-3.16&cat=tosefta', /^·Sefaria link index \(Mesorat HaShas link\)Tosefta Kifshutah 3:16↗$/],
     ['Sefaria-graph Midrash', '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--shir-hashirim-rabbah-4.4.8&cat=midrash', /^· Source: Sefaria link index \(Mesorat HaShas link\)$/],
     ['multi-source (Sefaria + TK + YE)', '/bavli/berakhot/13a?span=1-3&parallel=p-b-13a.1_3--tosefta-berakhot-lieberman-1.11&cat=tosefta', /Sefaria link index.*Tosefta Kifshutah 1:11.*Yefeh Einayim/],
   ] as const)('shows a source line for a %s parallel', async (_kind, url, expected) => {

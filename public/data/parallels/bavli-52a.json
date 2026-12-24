@@ -74,43 +74,6 @@
     ]
   },
   {
-    "id": "p-b-52a.1_19--y-8.5.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "52a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Berakhot 52a:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "8:5",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 8:5:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.5.2",
-    "reverseId": "p-y-8.5.2--b-52a.1_19",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "א\"ר יהודה"
-      }
-    ]
-  },
-  {
     "id": "p-b-52a.2--tosefta-berakhot-5.32",
     "sourceRef": {
       "corpus": "bavli",
@@ -140,7 +103,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.5.32",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot 5:32"
+    "snippetId": "Tosefta Berakhot 5:32",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:30:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.30.2"
+      }
+    ]
   },
   {
     "id": "p-b-52a.2_4--y-8.1.7",
@@ -174,8 +144,55 @@
     "snippetId": null,
     "alsoAttestedBy": [
       {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:30:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.30.2"
+      },
+      {
         "source": "yefeh-einayim",
         "note": "ואם אין לו"
+      }
+    ]
+  },
+  {
+    "id": "p-b-52a.4--y-8.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "52a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Berakhot 52a:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "8:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Berakhot 8:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.5.2",
+    "reverseId": "p-y-8.5.2--b-52a.4",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:30:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.30.2"
+      },
+      {
+        "source": "yefeh-einayim",
+        "note": "א\"ר יהודה"
       }
     ]
   },
@@ -280,7 +297,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.5.26",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot 5:26"
+    "snippetId": "Tosefta Berakhot 5:26",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:26:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.26.1"
+      }
+    ]
   },
   {
     "id": "p-b-52a.14--tosefta-berakhot-5.27",
@@ -312,7 +336,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.5.27",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot 5:27"
+    "snippetId": "Tosefta Berakhot 5:27",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:26:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.26.1"
+      }
+    ]
   },
   {
     "id": "p-b-52a.14--tosefta-kelim-batra-3.3",
@@ -375,7 +406,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.2.3",
     "reverseId": "p-y-8.2.3--b-52a.14_19",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:26:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.26.1"
+      }
+    ]
   },
   {
     "id": "p-b-52a.19--chagigah-22b.15",

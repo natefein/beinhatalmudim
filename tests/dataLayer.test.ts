@@ -233,7 +233,8 @@ describe('refRange helpers', () => {
     // + 5 more (30a.7, 32b.8, 34b.3, 35b.2, 35b.3) from Batch 3 (D-051).
     // + 2 more (23b.5, 24a.3) from the D-071 wording pass.
     // + 1 newly populated section (Shabbat 154a) and 3 curated Shabbat snippets (146a.3, 150b.8, 150b.11) from Batch 12 (D-076).
-    expect(builtFiles().size).toBe(8602);
+    // + 15 more curated Bavli snippets for the pairs of D-084.
+    expect(builtFiles().size).toBe(8617);
   });
 });
 
@@ -366,19 +367,28 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(0);
     expect(edgeById.get('bavli:bava-batra--tosefta:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
     expect(edgeById.get('tosefta:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
-    // D-042: Seder Nezikin Batch 2 (post-Lieberman: baseline + Mesoret HaShas only, zero TK)
+    // Lieberman wrote no volume on the tractates below. The only Tosefta Kifshutah credits there come from comments of his
+    // on Berakhot that were read by hand (D-084), so they are listed one by one.
+    const TK_FROM_BERAKHOT: Record<string, number> = {
+      'bavli:avodah-zarah--yerushalmi:avodah-zarah': 1,
+      'bavli:avodah-zarah--yerushalmi:berakhot': 1,
+      'bavli:chullin--yerushalmi:berakhot': 2,
+      'bavli:menachot--yerushalmi:berakhot': 3,
+      'bavli:niddah--yerushalmi:berakhot': 1,
+    };
+    // D-042: Seder Nezikin Batch 2 (post-Lieberman: baseline + Mesoret HaShas only, no TK of its own)
     for (const t of ['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot']) {
       const bvJt = edgeById.get(`bavli:${t}--yerushalmi:${t}`);
       expect(bvJt?.sameTractate, t).toBe(true);
       expect(bvJt!.total, t).toBeGreaterThan(50);
-      expect(bvJt!.byProvenance.toseftaKifshutah, t).toBe(0);
+      expect(bvJt!.byProvenance.toseftaKifshutah, t).toBe(TK_FROM_BERAKHOT[bvJt!.id] ?? 0);
     }
     expect(edgeById.get('bavli:sanhedrin--yerushalmi:sanhedrin')!.total).toBeGreaterThan(300);
     expect(edgeById.get('bavli:berakhot--bavli:sanhedrin')!.byProvenance.mesoratHashas).toBeGreaterThanOrEqual(10);
     for (const e of fromRepo!.edges) {
-      if (/(sanhedrin|makkot|shevuot|avodah-zarah|horayot)/.test(e.id)) expect(e.byProvenance.toseftaKifshutah, e.id).toBe(0);
+      if (/(sanhedrin|makkot|shevuot|avodah-zarah|horayot)/.test(e.id)) expect(e.byProvenance.toseftaKifshutah, e.id).toBe(TK_FROM_BERAKHOT[e.id] ?? 0);
     }
-    // D-043: Seder Kodashim (Bavli-only) and Niddah (post-Lieberman: zero TK)
+    // D-043: Seder Kodashim (Bavli-only) and Niddah (post-Lieberman: no TK of their own)
     for (const t of ['zevachim', 'menachot', 'chullin', 'bekhorot', 'arakhin', 'temurah', 'keritot', 'meilah', 'tamid']) {
       expect(fromRepo!.nodes.some((n) => n.id === `yerushalmi:${t}`), t).toBe(false);
       expect(fromRepo!.nodes.find((n) => n.id === `bavli:${t}`)?.readerPath, t).toBe(`/bavli/${t}/${t === 'tamid' ? '25b' : '2a'}`);
@@ -387,7 +397,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:menachot--bavli:zevachim')!.byProvenance.mesoratHashas).toBeGreaterThan(50);
     expect(edgeById.get('bavli:niddah--yerushalmi:niddah')!.total).toBeGreaterThan(100);
     for (const e of fromRepo!.edges) {
-      if (/(zevachim|menachot|chullin|bekhorot|arakhin|temurah|keritot|meilah|tamid|niddah)/.test(e.id)) expect(e.byProvenance.toseftaKifshutah, e.id).toBe(0);
+      if (/(zevachim|menachot|chullin|bekhorot|arakhin|temurah|keritot|meilah|tamid|niddah)/.test(e.id)) expect(e.byProvenance.toseftaKifshutah, e.id).toBe(TK_FROM_BERAKHOT[e.id] ?? 0);
     }
     // 3. Same-tractate Yerushalmi <-> Tosefta (Zeraim; undirected edge id sorts alphabetically: tosefta < yerushalmi)
     const sheviitJtTos = edgeById.get('tosefta:sheviit--yerushalmi:sheviit');

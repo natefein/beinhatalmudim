@@ -123,6 +123,11 @@
     "snippetId": null,
     "alsoAttestedBy": [
       {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 1:10:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.1.10.1"
+      },
+      {
         "source": "yefeh-einayim"
       }
     ]
@@ -191,9 +196,46 @@
     "snippetId": null,
     "alsoAttestedBy": [
       {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 3:9:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.9.5"
+      },
+      {
         "source": "yefeh-einayim"
       }
     ]
+  },
+  {
+    "id": "p-y-1.6.7--b-49a.4",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:6",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:6:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "49a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Berakhot 49a:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.49a.4",
+    "reverseId": "p-b-49a.4--y-1.6.7",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Berakhot 3:9:5",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.9.5"
   },
   {
     "id": "p-y-1.6.7--tosefta-berakhot-lieberman-3.9",
@@ -492,7 +534,7 @@
     "snippetId": "Pirkei DeRabbi Eliezer 32"
   },
   {
-    "id": "p-y-1.6.11--b-12b.28",
+    "id": "p-y-1.6.11--b-12b.26_28",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
@@ -505,9 +547,9 @@
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "12b",
-      "startSegment": 28,
+      "startSegment": 26,
       "endSegment": 28,
-      "canonicalRef": "Berakhot 12b:28"
+      "canonicalRef": "Berakhot 12b:26-28"
     },
     "category": "direct-talmud",
     "sources": [
@@ -518,9 +560,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Berakhot.12b.28",
-    "reverseId": "p-b-12b.28--y-1.6.11",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.12b.26-28",
+    "reverseId": "p-b-12b.26_28--y-1.6.11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 1:10:8",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.1.10.8"
+      },
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-y-1.6.11--b-13a.1_4",
@@ -553,6 +605,11 @@
     "reverseId": "p-b-13a.1_4--y-1.6.11",
     "snippetId": null,
     "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 1:11:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.1.11.1"
+      },
       {
         "source": "yefeh-einayim"
       }
@@ -588,7 +645,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).1.10",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot (Lieberman) 1:10"
+    "snippetId": "Tosefta Berakhot (Lieberman) 1:10",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 1:10:8",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.1.10.8"
+      }
+    ]
   },
   {
     "id": "p-y-1.6.11--tosefta-berakhot-lieberman-1.11",
@@ -620,7 +684,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).1.11",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot (Lieberman) 1:11"
+    "snippetId": "Tosefta Berakhot (Lieberman) 1:11",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 1:11:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.1.11.1"
+      }
+    ]
   },
   {
     "id": "p-y-1.6.11--mekhilta-derabbi-yishmael-tractate-pischa-16.10_11",

@@ -52,6 +52,7 @@ import { ToseftaStrategy } from './strategies/toseftaStrategy';
 import { YefehEinayimStrategy } from './strategies/yefehEinayimStrategy';
 import { applyReviewedPairs } from './lib/reviewedPairs';
 import { attachGuggenheimerAttestations, buildGuggenheimerCrossEntries } from './lib/guggenheimerCross';
+import { applyTkReviewedPairs, attachTkAttestations, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
 
 /** Pinned primary editions (D-010). */
@@ -460,11 +461,13 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   allLiveEntries.push(...liveYe.liveEntries);
   for (const s of liveYe.snippets) snippetMap.set(s.snippetId, s);
 
-  // D-083: Guggenheimer's references from Yerushalmi Berakhot to other Bavli tractates.
-  const cross = buildGuggenheimerCrossEntries({ rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes });
-  allEntries.push(...cross.entries);
-  allLiveEntries.push(...cross.liveEntries);
-  for (const s of cross.snippets) snippetMap.set(s.snippetId, s);
+  // D-083 / D-084: pairs from Yerushalmi Berakhot to other Bavli tractates, from Guggenheimer and Tosefta Kifshutah.
+  const crossOpts = { rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes };
+  for (const cross of [buildGuggenheimerCrossEntries(crossOpts), buildTkCrossEntries(crossOpts)]) {
+    allEntries.push(...cross.entries);
+    allLiveEntries.push(...cross.liveEntries);
+    for (const s of cross.snippets) snippetMap.set(s.snippetId, s);
+  }
 
   const sectionMaps: Record<Talmud, Map<string, Section>> = {
     bavli: new Map(bavli.map((s) => [s.sectionId, s])),
@@ -505,7 +508,8 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     notes,
   });
   // D-081: pairs whose Bavli lines were read and set by hand, dropped links with their reasons, and Guggenheimer's additions.
-  const reviewed = applyReviewedPairs(expanded.berakhotEntries, ctx, opts.rawDir, notes);
+  // D-084: the same for the comments of Tosefta Kifshutah that name both Talmuds.
+  const reviewed = applyTkReviewedPairs(applyReviewedPairs(expanded.berakhotEntries, ctx, opts.rawDir, notes), ctx, opts.rawDir, notes);
   const dedupedBerakhot = deduplicateAdjacentToseftaEditions(reviewed, remediationLookup, notes);
   const dedupedLive = deduplicateAdjacentToseftaEditions(expanded.liveEntries, remediationLookup, notes);
 
@@ -538,6 +542,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   // D-048: live-tractate Yefeh Einayim corroborations name the exact existing entry they credit.
   attachLiveYefehEinayimCorroborations([...entries, ...liveEntries], opts.rawDir, notes);
   attachGuggenheimerAttestations([...entries, ...liveEntries], opts.rawDir, notes);
+  attachTkAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
 
   // Only keep snippets that some entry still references.
@@ -719,7 +724,9 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
   });
 
   const sumSource = (key: 'baseline' | 'mesoratHashas' | 'toseftaKifshutah', applicable?: number) => ({
-    tractates: tractates.filter((t) => t.sources[key].active).length,
+    // Out of 33 for Tosefta Kifshutah: his comments on Berakhot also credit a pair on Avodah Zarah and on Chullin, which
+    // have no volume of his own (D-084).
+    tractates: tractates.filter((t) => t.sources[key].active && (key !== 'toseftaKifshutah' || hasToseftaKifshutah(t.id as TractateId))).length,
     entries: tractates.reduce((acc, t) => acc + t.sources[key].count, 0),
     ...(applicable !== undefined ? { applicable } : {}),
   });

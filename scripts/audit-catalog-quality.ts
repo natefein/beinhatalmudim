@@ -31,6 +31,7 @@ import type {
 import { cleanHebrewText, cleanText, isBlank, plainText } from '../src/lib/sanitizeSefariaText';
 import { contentSequence, contentWords } from './lib/hebrewScoring';
 import { readReviewedPairs, reviewedPairKeys } from './lib/reviewedPairs';
+import { readTkReviewed } from './lib/toseftaKifshutahReviewed';
 import { type FlaggedEntry, auditGateViolations, isGated, readAuditGate } from './lib/yefehEinayimGate';
 import { parseToseftaRef } from './strategies/toseftaStrategy';
 
@@ -1109,7 +1110,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
   const strongMisalign2Narrow: MisalignItem[] = [];
   const gateLow: FlaggedEntry[] = [];
   const gateMisaligned: FlaggedEntry[] = [];
-  const reviewed = reviewedPairKeys(readReviewedPairs(RAW_DIR));
+  const reviewed = new Set([...reviewedPairKeys(readReviewedPairs(RAW_DIR)), ...reviewedPairKeys({ added: [], reanchored: readTkReviewed(RAW_DIR).reanchored })]);
 
   const coverageByCategory: Record<ParallelCategory, { total: number; bothCached: number }> = {
     'shared-mishnah': { total: 0, bothCached: 0 },

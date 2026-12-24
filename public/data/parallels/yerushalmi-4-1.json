@@ -131,6 +131,11 @@
     "snippetId": null,
     "alsoAttestedBy": [
       {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 3:6:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.6.1"
+      },
+      {
         "source": "yefeh-einayim"
       }
     ]
@@ -165,7 +170,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).3.6",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot (Lieberman) 3:6"
+    "snippetId": "Tosefta Berakhot (Lieberman) 3:6",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 3:6:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.6.1"
+      }
+    ]
   },
   {
     "id": "p-y-4.1.3--devarim-rabbah-2.1",
@@ -523,7 +535,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).3.1",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot (Lieberman) 3:1"
+    "snippetId": "Tosefta Berakhot (Lieberman) 3:1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 3:1:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.1.3"
+      }
+    ]
   },
   {
     "id": "p-y-4.1.8_9--bereshit-rabbah-68.9",
@@ -586,7 +605,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Berakhot.26b.8-10",
     "reverseId": "p-b-26b.8_10--y-4.1.9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 3:1:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.1.3"
+      }
+    ]
   },
   {
     "id": "p-y-4.1.9_10--b-27a.9_10",
@@ -924,6 +950,39 @@
     "sefariaUrl": "https://www.sefaria.org/Tamid.31b.12-14",
     "reverseId": "p-tamid-31b.12_14--y-4.1.15",
     "snippetId": "Tamid 31b:12-14",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 4:1:15",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.15"
+  },
+  {
+    "id": "p-y-4.1.15--yoma-62b.12_14",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:1",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:1:15"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Yoma",
+      "sectionId": "Yoma 62b",
+      "startSegment": 12,
+      "endSegment": 14,
+      "canonicalRef": "Yoma 62b:12-14",
+      "heRef": "יומא ס״ב ב:י״ב-י״ד"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.62b.12-14",
+    "reverseId": "p-yoma-62b.12_14--y-4.1.15",
+    "snippetId": "Yoma 62b:12-14",
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 4:1:15",
     "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.15"
@@ -1590,6 +1649,11 @@
     "reverseId": "p-b-27b.11_12--y-4.1.31",
     "snippetId": null,
     "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 3:2:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.2.4"
+      },
       {
         "source": "yefeh-einayim"
       }

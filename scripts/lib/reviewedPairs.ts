@@ -9,7 +9,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import type { ParallelEntry, RefRange } from '../../src/core/types';
+import type { ParallelEntry, Provenance, RefRange } from '../../src/core/types';
 import { type TalmudCorpus, capToFirstSection, parallelId, parseTalmudRef, sefariaUrl, splitIntoPieces } from '../refs';
 import type { BuildContext, BuildNotes } from '../strategies/strategy.interface';
 import { pairEntries } from '../strategies/talmudPairs';
@@ -44,19 +44,41 @@ export function readReviewedPairs(rawDir: string): ReviewedPairs {
 }
 
 /** Refs of every pair whose lines were read and set by hand; the audit gate holds these to its strict limits. */
-export function reviewedPairKeys(pairs: ReviewedPairs): Set<string> {
+export function reviewedPairKeys(pairs: Pick<ReviewedPairs, 'reanchored' | 'added'>): Set<string> {
   return new Set([...pairs.reanchored.map((r) => `${r.to}|${r.yerushalmi}`), ...pairs.added.map((a) => `${a.bavli}|${a.yerushalmi}`)]);
 }
 
-function oneSection(corpus: TalmudCorpus, ref: string): RefRange {
+function oneSection(corpus: TalmudCorpus, ref: string, file: string): RefRange {
   const span = parseTalmudRef(corpus, ref);
   const pieces = span ? splitIntoPieces(corpus, span) : [];
-  if (pieces.length !== 1) throw new ReviewedPairError(`${REVIEWED_PAIRS_FILE}: ${ref} is not a range inside one section`);
+  if (pieces.length !== 1) throw new ReviewedPairError(`${file}: ${ref} is not a range inside one section`);
   return pieces[0]!;
 }
 
+/** Who the added pairs are credited to, and the file that a failed row is reported from. */
+export interface PairCredit<A extends { bavli: string; yerushalmi: string }> {
+  file: string;
+  provenance: Provenance;
+  credit: (row: A) => { ref: string; url: string };
+}
+
 export function applyReviewedPairs(entries: ParallelEntry[], ctx: BuildContext, rawDir: string, notes: BuildNotes): ParallelEntry[] {
-  const pairs = readReviewedPairs(rawDir);
+  return applyPairLists(entries, ctx, readReviewedPairs(rawDir), notes, {
+    file: REVIEWED_PAIRS_FILE,
+    provenance: 'guggenheimer',
+    credit: (a) => ({ ref: `Guggenheimer on ${a.yerushalmi}`, url: sefariaUrl(a.yerushalmi) }),
+  });
+}
+
+/** Applies three lists of hand-read pairs to the Berakhot entries (D-081; also used for Tosefta Kifshutah, D-084). */
+export function applyPairLists<A extends { bavli: string; yerushalmi: string }>(
+  entries: ParallelEntry[],
+  ctx: BuildContext,
+  pairs: Pick<ReviewedPairs, 'reanchored' | 'dropped'> & { added: A[] },
+  notes: BuildNotes,
+  source: PairCredit<A>,
+): ParallelEntry[] {
+  const { file } = source;
   if (pairs.reanchored.length + pairs.dropped.length + pairs.added.length === 0) return entries;
   const talmud = (e: ParallelEntry) => (e.targetRef.corpus === 'bavli' || e.targetRef.corpus === 'yerushalmi') && e.sourceRef.corpus !== e.targetRef.corpus;
   const bavliOf = (e: ParallelEntry) => (e.sourceRef.corpus === 'bavli' ? e.sourceRef : e.targetRef);
@@ -70,7 +92,7 @@ export function applyReviewedPairs(entries: ParallelEntry[], ctx: BuildContext, 
   const take = (bavli: string, yerushalmi: string): ParallelEntry[] => {
     const found = byPair.get(`${bavli}|${yerushalmi}`) ?? [];
     if (!found.some((e) => e.sourceRef.corpus === 'bavli') || !found.some((e) => e.sourceRef.corpus === 'yerushalmi')) {
-      throw new ReviewedPairError(`${REVIEWED_PAIRS_FILE}: ${bavli} <> ${yerushalmi} is not a built pair in both directions`);
+      throw new ReviewedPairError(`${file}: ${bavli} <> ${yerushalmi} is not a built pair in both directions`);
     }
     return found;
   };
@@ -100,7 +122,7 @@ export function applyReviewedPairs(entries: ParallelEntry[], ctx: BuildContext, 
   for (const r of pairs.reanchored) {
     const found = take(r.from, r.yerushalmi);
     dropTails(found);
-    const to = oneSection(ctx.bavli, r.to);
+    const to = oneSection(ctx.bavli, r.to, file);
     for (const e of found) {
       const before = e.id;
       if (e.sourceRef.corpus === 'bavli') {
@@ -117,19 +139,19 @@ export function applyReviewedPairs(entries: ParallelEntry[], ctx: BuildContext, 
   const kept = entries.filter((e) => !gone.has(e));
   for (const e of kept) if (e.reverseId) e.reverseId = renamed.get(e.reverseId) ?? e.reverseId;
   for (const a of pairs.added) {
-    if (byPair.has(`${a.bavli}|${a.yerushalmi}`)) throw new ReviewedPairError(`${REVIEWED_PAIRS_FILE}: ${a.bavli} <> ${a.yerushalmi} is already linked`);
+    if (byPair.has(`${a.bavli}|${a.yerushalmi}`)) throw new ReviewedPairError(`${file}: ${a.bavli} <> ${a.yerushalmi} is already linked`);
     const anchor = (corpus: TalmudCorpus, ref: string) => {
       const span = parseTalmudRef(corpus, ref);
-      if (!span) throw new ReviewedPairError(`${REVIEWED_PAIRS_FILE}: ${ref} cannot be read`);
+      if (!span) throw new ReviewedPairError(`${file}: ${ref} cannot be read`);
       return { pieces: splitIntoPieces(corpus, span), cap: capToFirstSection(corpus, span) };
     };
     kept.push(
       ...pairEntries('direct-talmud', anchor(ctx.bavli, a.bavli), anchor(ctx.yerushalmi, a.yerushalmi), {
         linkTypes: [],
         note: null,
-        provenance: 'guggenheimer',
-        provenanceRef: `Guggenheimer on ${a.yerushalmi}`,
-        provenanceUrl: sefariaUrl(a.yerushalmi),
+        provenance: source.provenance,
+        provenanceRef: source.credit(a).ref,
+        provenanceUrl: source.credit(a).url,
       }),
     );
     notes.count('reviewedPairs.added');

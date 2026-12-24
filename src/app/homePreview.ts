@@ -186,7 +186,7 @@ export const HOME_PREVIEWS: readonly PreviewPassage[] = [
         he: 'היה עומד בחו"ל יכוין את לבו כנגד ארץ ישראל… היה עומד בא"י יכוין את לבו כנגד ירושלים… העומדים בירושלים מתפללין כנגד בית המקדש… העומדים במקדש יכונו את לבן כנגד בית קדשי הקדשים… ונמצאו כל ישראל מתפללין למקום אחד.',
         en: 'Those that are standing outside of the Land of Israel [should] direct their hearts towards the Land of Israel… Those that are standing in the Land of Israel [should] direct their hearts towards Yerushalayim… Those that are standing in Yerushalayim [should] direct their hearts towards Bet Hamikdash (Temple)… Those that are standing inside the Bet Hamikdash [should] direct their hearts towards the Holy of Holies… And it will come out that all of the Jewish people will be praying towards one place.',
         lowOverlap: false,
-        entry: {"id": "p-b-30a.8_9--tosefta-berakhot-3.16", "sourceRef": {"corpus": "bavli", "book": "Berakhot", "sectionId": "30a", "startSegment": 8, "endSegment": 9, "canonicalRef": "Berakhot 30a:8-9"}, "targetRef": {"corpus": "tosefta", "book": "Tosefta Berakhot", "sectionId": "Tosefta Berakhot 3", "startSegment": 16, "endSegment": 16, "canonicalRef": "Tosefta Berakhot 3:16", "heRef": "תוספתא ברכות ג׳:ט״ז"}, "category": "tosefta", "sources": ["tosefta"], "linkTypes": ["mesorat hashas"], "note": null, "sourceAnchor": null, "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.3.16", "reverseId": null, "snippetId": "Tosefta Berakhot 3:16"},
+        entry: {"id": "p-b-30a.8_9--tosefta-berakhot-3.16", "sourceRef": {"corpus": "bavli", "book": "Berakhot", "sectionId": "30a", "startSegment": 8, "endSegment": 9, "canonicalRef": "Berakhot 30a:8-9"}, "targetRef": {"corpus": "tosefta", "book": "Tosefta Berakhot", "sectionId": "Tosefta Berakhot 3", "startSegment": 16, "endSegment": 16, "canonicalRef": "Tosefta Berakhot 3:16", "heRef": "תוספתא ברכות ג׳:ט״ז"}, "category": "tosefta", "sources": ["tosefta"], "linkTypes": ["mesorat hashas"], "note": null, "sourceAnchor": null, "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.3.16", "reverseId": null, "snippetId": "Tosefta Berakhot 3:16", "alsoAttestedBy": [{"source": "tosefta-kifshutah", "ref": "Tosefta Kifshutah on Berakhot 3:16:1", "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.16.1"}]},
       },
       {
         id: 'midrash',
@@ -208,7 +208,7 @@ export const HOME_PREVIEWS: readonly PreviewPassage[] = [
     ],
     rail: [
       { category: 'shared-mishnah', count: 1, glyph: 'מ', view: 'mishnah' },
-      { category: 'direct-talmud', count: 6, glyph: 'י', view: 'yerushalmi' },
+      { category: 'direct-talmud', count: 7, glyph: 'י', view: 'yerushalmi' },
       { category: 'tosefta', count: 5, glyph: 'ת', view: 'tosefta' },
       { category: 'midrash', count: 2, glyph: 'מד', view: 'midrash' },
     ],

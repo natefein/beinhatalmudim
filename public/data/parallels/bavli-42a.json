@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-b-42a.3--y-6.5.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "42a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Berakhot 42a:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "6:5",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:5:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.5.4",
+    "reverseId": "p-y-6.5.4--b-42a.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Berakhot 5:12:3",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.12.3"
+  },
+  {
     "id": "p-b-42a.3--tosefta-berakhot-5.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -29,7 +61,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.5.13",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot 5:13"
+    "snippetId": "Tosefta Berakhot 5:13",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:12:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.12.3"
+      }
+    ]
   },
   {
     "id": "p-b-42a.3_4--y-6.5.3",
@@ -60,7 +99,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.5.3",
     "reverseId": "p-y-6.5.3--b-42a.3_4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:12:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.12.3"
+      }
+    ]
   },
   {
     "id": "p-b-42a.7--y-1.1.30",

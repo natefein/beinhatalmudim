@@ -121,7 +121,7 @@ describe('Home preview data (D-045, D-082)', () => {
       'Sefaria link index (Mesorat HaShas link) · Yefeh Einayim',
       'Yefeh Einayim',
       'Yefeh Einayim',
-      'Sefaria link index (Mesorat HaShas link)',
+      'Sefaria link index (Mesorat HaShas link) · Tosefta Kifshutah 3:16',
       'Sefaria link index (Mesorat HaShas link)',
       'Shared Mishnah mapping',
     ]);

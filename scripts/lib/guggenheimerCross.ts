@@ -13,7 +13,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { type TractateId, tractateIdForBookTitle } from '../../src/app/tractates';
-import type { ExternalSnippet, ParallelEntry } from '../../src/core/types';
+import type { ExternalSnippet, ParallelEntry, Provenance } from '../../src/core/types';
 import type { LiveTractateBundle } from '../build-live-tractate-parallels';
 import { type TalmudCorpus, capToFirstSection, parseTalmudRef, sefariaUrl, splitIntoPieces } from '../refs';
 import type { BuildContext, BuildNotes } from '../strategies/strategy.interface';
@@ -60,45 +60,69 @@ export function readGuggenheimerCross(rawDir: string): GuggenheimerCross {
 
 const credit = (yerushalmi: string) => ({ ref: `Guggenheimer on ${yerushalmi}`, url: sefariaUrl(yerushalmi) });
 
+export interface CrossPair {
+  yerushalmi: string;
+  bavli: string;
+  provenance: Provenance;
+  /** The commentary passage that points at the pair, and its Sefaria link. */
+  credit: { ref: string; url: string };
+}
+export interface CrossEntries {
+  entries: ParallelEntry[];
+  liveEntries: ParallelEntry[];
+  snippets: ExternalSnippet[];
+}
+
 export function buildGuggenheimerCrossEntries(opts: {
   rawDir: string;
   ctx: BuildContext;
   bundles: Map<TractateId, LiveTractateBundle>;
   notes: BuildNotes;
-}): { entries: ParallelEntry[]; liveEntries: ParallelEntry[]; snippets: ExternalSnippet[] } {
-  const { rawDir, ctx, bundles, notes } = opts;
-  const out = { entries: [] as ParallelEntry[], liveEntries: [] as ParallelEntry[], snippets: [] as ExternalSnippet[] };
-  const { pairs } = readGuggenheimerCross(rawDir);
+}): CrossEntries {
+  const pairs = readGuggenheimerCross(opts.rawDir).pairs.map((p): CrossPair => ({ ...p, provenance: 'guggenheimer', credit: credit(p.yerushalmi) }));
+  return buildCrossEntries({ ...opts, pairs, file: GUGGENHEIMER_CROSS_FILE, count: 'guggenheimer.crossPairs' });
+}
+
+/** Pairs from Yerushalmi Berakhot to another Bavli tractate, both ways: a static snippet one way, a live entry back. */
+export function buildCrossEntries(opts: {
+  pairs: CrossPair[];
+  file: string;
+  count: string;
+  ctx: BuildContext;
+  bundles: Map<TractateId, LiveTractateBundle>;
+  notes: BuildNotes;
+}): CrossEntries {
+  const { pairs, file, ctx, bundles, notes } = opts;
+  const out: CrossEntries = { entries: [], liveEntries: [], snippets: [] };
   if (pairs.length === 0) return out;
   const toCurated = curatedBavliTarget(ctx);
   const snippets = new Map<string, ExternalSnippet>();
 
   const anchor = (corpus: TalmudCorpus | undefined, ref: string) => {
     const span = corpus && parseTalmudRef(corpus, ref);
-    if (!span) throw new GuggenheimerCrossError(`${GUGGENHEIMER_CROSS_FILE}: ${ref} is not in the catalog or is out of bounds`);
+    if (!span) throw new GuggenheimerCrossError(`${file}: ${ref} is not in the catalog or is out of bounds`);
     return { pieces: splitIntoPieces(corpus, span), cap: capToFirstSection(corpus, span) };
   };
   for (const p of pairs) {
     const book = p.bavli.replace(/ \d+[ab]:.*$/, '');
     const tractate = tractateIdForBookTitle(book);
-    const { ref, url } = credit(p.yerushalmi);
     const built = pairEntries('direct-talmud', anchor(tractate ? bundles.get(tractate)?.bavli : undefined, p.bavli), anchor(ctx.yerushalmi, p.yerushalmi), {
       linkTypes: [],
       note: null,
-      provenance: 'guggenheimer',
-      provenanceRef: ref,
-      provenanceUrl: url,
+      provenance: p.provenance,
+      provenanceRef: p.credit.ref,
+      provenanceUrl: p.credit.url,
     });
     for (const e of built) {
       if (e.sourceRef.corpus === 'bavli') {
         out.liveEntries.push(e);
         continue;
       }
-      const curated = toCurated(e, GUGGENHEIMER_CROSS_FILE);
+      const curated = toCurated(e, file);
       out.entries.push(curated.entry);
       snippets.set(curated.snippet.snippetId, curated.snippet);
     }
-    notes.count('guggenheimer.crossPairs');
+    notes.count(opts.count);
   }
   out.snippets.push(...snippets.values());
   return out;

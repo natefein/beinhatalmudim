@@ -60,7 +60,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Berakhot.52a.14-19",
     "reverseId": "p-b-52a.14_19--y-8.2.3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:26:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.26.1"
+      }
+    ]
   },
   {
     "id": "p-y-8.2.4--b-52b.2_4",
@@ -125,6 +132,39 @@
     "snippetId": null
   },
   {
+    "id": "p-y-8.2.7--chullin-105a.15",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "8:2",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Berakhot 8:2:7"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Chullin",
+      "sectionId": "Chullin 105a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Chullin 105a:15",
+      "heRef": "חולין ק״ה א:ט״ו"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.105a.15",
+    "reverseId": "p-chullin-105a.15--y-8.2.7",
+    "snippetId": "Chullin 105a:15",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Berakhot 5:13:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.13.1"
+  },
+  {
     "id": "p-y-8.2.7--tosefta-berakhot-lieberman-5.13",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -154,7 +194,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).5.13",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot (Lieberman) 5:13"
+    "snippetId": "Tosefta Berakhot (Lieberman) 5:13",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:13:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.13.1"
+      }
+    ]
   },
   {
     "id": "p-y-8.2.7--bamidbar-rabbah-20.21",
@@ -281,7 +328,14 @@
     "snippetId": "Chullin 106a:2-4",
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 8:2:8",
-    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.2.8"
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.2.8",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:13:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.13.2"
+      }
+    ]
   },
   {
     "id": "p-y-8.2.8--yoma-83b.15_16",
@@ -538,7 +592,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Berakhot.46a.1-2",
     "reverseId": "p-b-46a.1_2--y-8.2.13",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:7:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.7.3"
+      }
+    ]
   },
   {
     "id": "p-y-8.2.13--b-46b.8_12",
@@ -571,6 +632,11 @@
     "reverseId": "p-b-46b.8_12--y-8.2.13",
     "snippetId": null,
     "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:6:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.6.2"
+      },
       {
         "source": "yefeh-einayim"
       }
@@ -638,6 +704,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).5.6",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot (Lieberman) 5:6"
+    "snippetId": "Tosefta Berakhot (Lieberman) 5:6",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 5:6:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.5.6.2"
+      }
+    ]
   }
 ]

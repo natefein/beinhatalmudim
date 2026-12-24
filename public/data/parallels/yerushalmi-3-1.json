@@ -62,7 +62,14 @@
     "snippetId": "Moed Katan 21a:10",
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 3:1:2",
-    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.2"
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.2",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 3:23:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.23.1"
+      }
+    ]
   },
   {
     "id": "p-y-3.1.2--bereshit-rabbah-100.7",
@@ -194,6 +201,39 @@
     "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.7"
   },
   {
+    "id": "p-y-3.1.8--sanhedrin-20a.16",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "3:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Berakhot 3:1:8"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sanhedrin",
+      "sectionId": "Sanhedrin 20a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Sanhedrin 20a:16",
+      "heRef": "סנהדרין כ׳ א:ט״ז"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.20a.16",
+    "reverseId": "p-sanhedrin-20a.16--y-3.1.8",
+    "snippetId": "Sanhedrin 20a:16",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 3:1:8",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.8"
+  },
+  {
     "id": "p-y-3.1.10--b-17b.17",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -293,7 +333,14 @@
     "snippetId": "Ketubot 8b:12-13",
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 3:1:14",
-    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.14"
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.14",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 3:24:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.24.1"
+      }
+    ]
   },
   {
     "id": "p-y-3.1.18--avodah-zarah-13a.8_12",

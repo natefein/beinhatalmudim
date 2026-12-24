@@ -580,14 +580,14 @@
     "provenance": "yefeh-einayim"
   },
   {
-    "id": "p-b-12b.28--y-1.6.11",
+    "id": "p-b-12b.26_28--y-1.6.11",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "12b",
-      "startSegment": 28,
+      "startSegment": 26,
       "endSegment": 28,
-      "canonicalRef": "Berakhot 12b:28"
+      "canonicalRef": "Berakhot 12b:26-28"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -607,8 +607,19 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.6.11",
-    "reverseId": "p-y-1.6.11--b-12b.28",
-    "snippetId": null
+    "reverseId": "p-y-1.6.11--b-12b.26_28",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 1:10:8",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.1.10.8"
+      },
+      {
+        "source": "yefeh-einayim",
+        "note": "ולא יאמרו"
+      }
+    ]
   },
   {
     "id": "p-b-12b.28--tosefta-berakhot-lieberman-1.11",

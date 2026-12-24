@@ -1,7 +1,8 @@
 // Batch 1b / 2 / 3 / 4 / 5 / 6 fetch for Yefeh Einayim on Shabbat (D-048 – D-063). Run once from a machine that can reach Sefaria; the build
 // never reads what this writes except the two raw/mh-cache/ files noted below, so re-running it changes no output.
 //
-//   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only bavli|targets|snippets|berakhot]
+//   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only <group>[,<group>…]]
+//   groups: bavli, targets, snippets, berakhot, mareh-hapanim
 //
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
@@ -15,8 +16,11 @@
 //                 other-tractate snippet carries full English). Shabbat 9b/11a are already in raw/tk-cache/, which the
 //                 build's text lookup reads first, so adding them here changes no other parallel.
 //
-//   4. berakhot — the Bavli amudim that Guggenheimer cites in his notes on JT Berakhot (D-081, D-082, D-083)
-//                 -> raw/ye-sources/targets/
+//   4. berakhot — the Bavli amudim that Guggenheimer cites in his notes on JT Berakhot (D-081, D-082, D-083),
+//                 and pages that comments of Tosefta Kifshutah on Berakhot need (D-084) -> raw/ye-sources/targets/
+//   5. mareh-hapanim — Mareh HaPanim on JT Berakhot, one request per chapter, for D-085. Sefaria's sections are chapter,
+//                 halakhah, segment and comment, and the segments are those of the Yerushalmi on this site
+//                 -> raw/ye-sources/mareh-hapanim/berakhot-<chapter>.json
 //
 // Requests are at least 400 ms apart and retried with back-off on 429 / 5xx; other failures are cached as
 // <file>.error.json (retry with --refetch-errors). --offline only reports what is missing. Sefaria headers come from
@@ -37,12 +41,14 @@ const OUT = join(RAW, 'ye-sources');
 const args = process.argv.slice(2);
 const OFFLINE = args.includes('--offline');
 const REFETCH_ERRORS = args.includes('--refetch-errors');
-const ONLY = args.includes('--only') ? args[args.indexOf('--only') + 1] : null;
+const ONLY = args.includes('--only') ? (args[args.indexOf('--only') + 1] ?? '').split(',') : null;
 const API = process.env.SEFARIA_API ?? 'https://www.sefaria.org/api'; // override only for testing
 const DELAY_MS = 400;
 const USER_AGENT = 'bein-hatalmudim-ye-fetch/1.0';
 const GUGGENHEIMER_HE = 'The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015';
 const GUGGENHEIMER_EN = 'The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015';
+/** The only edition on Sefaria; public domain. */
+const MAREH_HAPANIM_HE = 'Piotrków, 1898-1900';
 const enc = encodeURIComponent;
 
 interface SefariaBody {
@@ -51,7 +57,7 @@ interface SefariaBody {
   versions?: { language?: string; versionTitle?: string; text?: unknown }[];
 }
 interface Job {
-  group: 'bavli' | 'targets' | 'snippets' | 'berakhot';
+  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim';
   label: string;
   /** Absolute cache path without ".json". */
   base: string;
@@ -530,7 +536,7 @@ const BERAKHOT_BAVLI = [
   'Sotah 39b', 'Sukkah 10b', 'Sukkah 38b', 'Sukkah 42b', 'Tamid 31b', 'Temurah 32b', 'Yevamot 61a',
   'Yoma 62a', 'Yoma 69b', 'Yoma 77b',
 ];
-/** D-083: the pages beside (or meant by) nine of his references that no cached page settles; read at the start of D-084. */
+/** D-083: the pages beside (or meant by) nine of his references that no cached page settles; read in D-084. */
 const BERAKHOT_BAVLI_D084 = [
   'Nazir 52a', // 1:1:34 (printed 52b)
   'Menachot 29a', // 2:3:16 (printed 49a)
@@ -544,6 +550,16 @@ const BERAKHOT_BAVLI_D084 = [
 const BERAKHOT_BAVLI_ENGLISH_D084 = [
   'Yoma 62b', // 4:1:15 (printed 62a)
   'Beitzah 39a', // 8:6:4 (printed 29a)
+];
+/** D-084: pages that comments of Tosefta Kifshutah on Berakhot need (his chapter:halakhah:comment). */
+const BERAKHOT_BAVLI_TK = [
+  'Pesachim 105a', // 3:8:2: the passage starts at the end of it and ends on 105b:1
+  'Pesachim 100a', // 5:1:3, 5:2:1-2: already linked to Yerushalmi Pesachim 10:1:2
+  'Zevachim 20b', // 4:20:2: already linked to Yerushalmi Yoma 3:2:6
+];
+const BERAKHOT_BAVLI_ENGLISH_TK = [
+  'Pesachim 101b', // 4:20:2
+  'Gittin 59b', // 5:7:2
 ];
 /** D-081 / D-082: amudim he cites whose Hebrew is cached elsewhere; a Berakhot snippet also needs the English (D-026). */
 const BERAKHOT_BAVLI_ENGLISH = [
@@ -602,9 +618,19 @@ export function shabbatYeJobs(): Job[] {
   for (const amud of ['9b', '11a']) {
     jobs.push(...davidson('snippets', `Shabbat ${amud}`, join(RAW, MH_CACHE_DIR, mhCacheStem('Shabbat', amud))));
   }
-  for (const ref of [...BERAKHOT_BAVLI, ...BERAKHOT_BAVLI_D084]) jobs.push(...davidson('berakhot', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of [...BERAKHOT_BAVLI_ENGLISH, ...BERAKHOT_BAVLI_ENGLISH_D084]) jobs.push(davidson('berakhot', ref, join(OUT, 'targets', slug(ref)))[1]!);
-  return ONLY ? jobs.filter((j) => j.group === ONLY) : jobs;
+  for (const ref of [...BERAKHOT_BAVLI, ...BERAKHOT_BAVLI_D084, ...BERAKHOT_BAVLI_TK]) jobs.push(...davidson('berakhot', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...BERAKHOT_BAVLI_ENGLISH, ...BERAKHOT_BAVLI_ENGLISH_D084, ...BERAKHOT_BAVLI_ENGLISH_TK]) jobs.push(davidson('berakhot', ref, join(OUT, 'targets', slug(ref)))[1]!);
+  for (let ch = 1; ch <= 9; ch++) {
+    const ref = `Mareh HaPanim on Jerusalem Talmud Berakhot ${ch}`;
+    jobs.push({
+      group: 'mareh-hapanim',
+      label: `${ref} (Hebrew)`,
+      base: join(OUT, 'mareh-hapanim', `berakhot-${ch}`),
+      url: `${API}/v3/texts/${enc(ref)}?version=${enc(`hebrew|${MAREH_HAPANIM_HE}`)}`,
+      check: (b) => (hasVersion(b, 'he', MAREH_HAPANIM_HE) ? null : 'no Mareh HaPanim Hebrew in response'),
+    });
+  }
+  return ONLY ? jobs.filter((j) => ONLY.includes(j.group)) : jobs;
 }
 
 // ---------------------------------------------------------------- fetching

@@ -461,6 +461,39 @@
     "snippetId": "Sifrei Devarim 36"
   },
   {
+    "id": "p-y-2.4.7--megillah-17a.14",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:4",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:4:7"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Megillah",
+      "sectionId": "Megillah 17a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Megillah 17a:14",
+      "heRef": "מגילה י״ז א:י״ד"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Megillah.17a.14",
+    "reverseId": "p-megillah-17a.14--y-2.4.7",
+    "snippetId": "Megillah 17a:14",
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Berakhot 2:3:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.2.3.2"
+  },
+  {
     "id": "p-y-2.4.7--tosefta-berakhot-lieberman-2.3",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -490,7 +523,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).2.3",
     "reverseId": null,
-    "snippetId": "Tosefta Berakhot (Lieberman) 2:3"
+    "snippetId": "Tosefta Berakhot (Lieberman) 2:3",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 2:3:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.2.3.2"
+      }
+    ]
   },
   {
     "id": "p-y-2.4.7--tosefta-megillah-lieberman-2.1",
@@ -651,7 +691,14 @@
     "snippetId": "Megillah 17b:8",
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 2:4:9",
-    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.4.9"
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.4.9",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Berakhot 3:25:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.25.1"
+      }
+    ]
   },
   {
     "id": "p-y-2.4.9--megillah-18a.1",
