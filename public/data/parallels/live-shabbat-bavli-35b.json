@@ -126,7 +126,14 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.6",
     "reverseId": "p-y-1.1.6--shabbat-35b.2",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:6",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.6"
+      }
+    ]
   },
   {
     "id": "p-shabbat-35b.2--shemot-rabbah-14.3",
@@ -189,6 +196,38 @@
     "reverseId": "p-y-1.1.7--shabbat-35b.3",
     "snippetId": null,
     "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-35b.3--y-1.1.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "35b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 35b:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.8",
+    "reverseId": "p-y-1.1.8--shabbat-35b.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:8",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.8"
   },
   {
     "id": "p-shabbat-35b.7--midrash-tanchuma-matot-2.1",

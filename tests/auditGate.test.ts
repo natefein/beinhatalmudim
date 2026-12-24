@@ -106,13 +106,14 @@ describe('Reviewed Berakhot pairs (D-081)', () => {
     }
   });
 
-  it('credits Guggenheimer only on the 8 pairs that no other source has', () => {
-    const credited = [...byId.values()].filter((e) => e.provenance === 'guggenheimer');
+  it('credits Guggenheimer inside Berakhot only on the 8 pairs that no other source has', () => {
+    const inside = [...byId.values()].filter((e) => e.sourceRef.book.endsWith('Berakhot') && e.targetRef.book.endsWith('Berakhot'));
+    const credited = inside.filter((e) => e.provenance === 'guggenheimer');
     expect(credited).toHaveLength(16);
     for (const a of pairs.added) for (const e of find(a.bavli, a.yerushalmi)) expect(e.provenance, e.id).toBe('guggenheimer');
     for (const e of credited) expect(e.provenanceRef, e.id).toMatch(/^Guggenheimer on Jerusalem Talmud Berakhot \d+:\d+:\d+$/);
-    // He is not counted as a second witness on a pair that Sefaria already links.
-    expect([...byId.values()].some((e) => e.alsoAttestedBy?.some((x) => x.source === 'guggenheimer'))).toBe(false);
+    // He is not counted as a second witness on a pair that Sefaria already links (his references to other tractates: D-083).
+    expect(inside.some((e) => e.alsoAttestedBy?.some((x) => x.source === 'guggenheimer'))).toBe(false);
   });
 });
 
@@ -146,18 +147,20 @@ describe('Yefeh Einayim comments behind a narrowed link (D-081)', () => {
 describe('Commentary audit gate (D-061, D-081)', () => {
   const gate = readAuditGate(RAW);
 
-  it('passes on the published catalog with 10 low / 4 misaligned pinned and 20 verified counterparts', () => {
+  it('passes on the published catalog with 10 low / 4 misaligned pinned and 29 verified counterparts', () => {
     const audit = runCatalogAudit({ report: false });
     expect(audit.violations).toEqual([]);
     expect(gate.pinned.lowOverlap).toHaveLength(10);
     expect(gate.pinned.misaligned).toHaveLength(4);
-    expect(gate.verifiedCounterparts).toHaveLength(20);
+    expect(gate.verifiedCounterparts).toHaveLength(29);
     expect(gate.verifiedCounterparts[0]!.id).toBe(LEND);
-    expect(gate.verifiedCounterparts.slice(1).every((v) => v.decision === 'D-081')).toBe(true);
+    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083')]);
     // Everything flagged is pinned, except the two directions of each verified counterpart and the one verified alignment.
     expect(audit.misaligned.sort()).toEqual([...gate.pinned.misaligned, ALIGNED].sort());
     expect(gate.verifiedAlignments!.map((v) => v.id)).toEqual([ALIGNED]);
-    const verified = gate.verifiedCounterparts.flatMap((v) => [v.id, byId.get(v.id)!.reverseId!]);
+    // A pair of two Talmud passages is flagged in both directions; a Midrash target has no reverse entry.
+    const verified = gate.verifiedCounterparts.flatMap((v) => [v.id, byId.get(v.id)!.reverseId]).filter((id) => id !== null);
+    expect(gate.verifiedCounterparts.filter((v) => byId.get(v.id)!.reverseId === null).map((v) => v.id)).toEqual(['p-shabbat-35a.6--bamidbar-rabbah-19.26']);
     expect(audit.lowOverlap.filter((id) => !gate.pinned.lowOverlap.includes(id)).sort()).toEqual(verified.sort());
   }, 60_000);
 

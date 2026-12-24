@@ -74,6 +74,27 @@ export function readLiveYefehEinayimBatches(rawDir: string): { file: string; bat
 }
 
 /**
+ * A curated entry may only point at another tractate's Bavli as 'bavli-other' with a static snippet (validate()). Returns the
+ * entry with that target, and its snippet built from raw/mh-cache/ in the William Davidson editions.
+ */
+export function curatedBavliTarget(ctx: BuildContext): (e: ParallelEntry, file: string) => { entry: ParallelEntry; snippet: ExternalSnippet } {
+  const otherBavli = new CompanionResolver(ctx, 'bavli-other', {
+    editions: [OTHER_BAVLI_EDITIONS.he, OTHER_BAVLI_EDITIONS.en],
+    heTitle: OTHER_BAVLI_EDITIONS.he.versionTitle,
+    enTitle: OTHER_BAVLI_EDITIONS.en.versionTitle,
+    truncate: false, // the whole range, as when it is loaded live
+  });
+  return (e, file) => {
+    const t = e.targetRef;
+    if (t.corpus !== 'bavli') throw new LiveYefehEinayimError(`raw/${file}: curated reverse ${e.id} must point at a Bavli line`);
+    const r = otherBavli.resolve(t.canonicalRef, t.book);
+    if (!r.ok) throw new LiveYefehEinayimError(`raw/${file}: no local text for ${t.canonicalRef} (${r.reason}); add raw/mh-cache/${t.book.replace(/ /g, '_')}-${t.sectionId}.json`);
+    if (r.target.canonicalRef !== t.canonicalRef) throw new LiveYefehEinayimError(`raw/${file}: snippet for ${t.canonicalRef} resolved to ${r.target.canonicalRef}`);
+    return { entry: { ...e, targetRef: r.target, snippetId: r.snippet.snippetId, sefariaUrl: r.snippet.sefariaUrl }, snippet: r.snippet };
+  };
+}
+
+/**
  * Net-new Yefeh Einayim parallels for live tractates. Returns live entries (sources in live tractates) and curated
  * entries (reverse entries whose source is Yerushalmi Berakhot, pointing at the live Bavli as 'bavli-other' with a
  * static snippet, exactly like the curated Mesoret HaShas entries of D-029).
@@ -89,11 +110,7 @@ export function buildLiveYefehEinayimEntries(opts: {
   const batches = readLiveYefehEinayimBatches(rawDir);
   if (batches.length === 0) return out;
 
-  const otherBavli = new CompanionResolver(ctx, 'bavli-other', {
-    editions: [OTHER_BAVLI_EDITIONS.he, OTHER_BAVLI_EDITIONS.en],
-    heTitle: OTHER_BAVLI_EDITIONS.he.versionTitle,
-    enTitle: OTHER_BAVLI_EDITIONS.en.versionTitle,
-  });
+  const resolveCurated = curatedBavliTarget(ctx);
   const snippets = new Map<string, ExternalSnippet>();
 
   const corpusFor = (talmud: 'bavli' | 'yerushalmi', book: string): TalmudCorpus | null => {
@@ -103,15 +120,10 @@ export function buildLiveYefehEinayimEntries(opts: {
     return bundles.get(tractate)?.[talmud] ?? null;
   };
 
-  /** A curated entry may only point at another tractate's Bavli as 'bavli-other' with a static snippet (validate()). */
   const toCurated = (e: ParallelEntry, file: string): ParallelEntry => {
-    const t = e.targetRef;
-    if (t.corpus !== 'bavli') throw new LiveYefehEinayimError(`raw/${file}: curated reverse ${e.id} must point at a Bavli line`);
-    const r = otherBavli.resolve(t.canonicalRef, t.book);
-    if (!r.ok) throw new LiveYefehEinayimError(`raw/${file}: no local text for ${t.canonicalRef} (${r.reason}); add raw/mh-cache/${t.book.replace(/ /g, '_')}-${t.sectionId}.json`);
-    if (r.target.canonicalRef !== t.canonicalRef) throw new LiveYefehEinayimError(`raw/${file}: snippet for ${t.canonicalRef} resolved to ${r.target.canonicalRef}`);
-    snippets.set(r.snippet.snippetId, r.snippet);
-    return { ...e, targetRef: r.target, snippetId: r.snippet.snippetId, sefariaUrl: r.snippet.sefariaUrl };
+    const { entry, snippet } = resolveCurated(e, file);
+    snippets.set(snippet.snippetId, snippet);
+    return entry;
   };
 
   for (const { file, batch } of batches) {

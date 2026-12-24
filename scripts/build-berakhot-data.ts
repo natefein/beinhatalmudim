@@ -51,6 +51,7 @@ import type { BuildContext, BuildNotes, BuildStrategy } from './strategies/strat
 import { ToseftaStrategy } from './strategies/toseftaStrategy';
 import { YefehEinayimStrategy } from './strategies/yefehEinayimStrategy';
 import { applyReviewedPairs } from './lib/reviewedPairs';
+import { attachGuggenheimerAttestations, buildGuggenheimerCrossEntries } from './lib/guggenheimerCross';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
 
 /** Pinned primary editions (D-010). */
@@ -459,6 +460,12 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   allLiveEntries.push(...liveYe.liveEntries);
   for (const s of liveYe.snippets) snippetMap.set(s.snippetId, s);
 
+  // D-083: Guggenheimer's references from Yerushalmi Berakhot to other Bavli tractates.
+  const cross = buildGuggenheimerCrossEntries({ rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes });
+  allEntries.push(...cross.entries);
+  allLiveEntries.push(...cross.liveEntries);
+  for (const s of cross.snippets) snippetMap.set(s.snippetId, s);
+
   const sectionMaps: Record<Talmud, Map<string, Section>> = {
     bavli: new Map(bavli.map((s) => [s.sectionId, s])),
     yerushalmi: new Map(yerushalmi.map((s) => [s.sectionId, s])),
@@ -530,6 +537,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   attachYefehEinayimCorroborations(entries, bavli, opts.rawDir, notes);
   // D-048: live-tractate Yefeh Einayim corroborations name the exact existing entry they credit.
   attachLiveYefehEinayimCorroborations([...entries, ...liveEntries], opts.rawDir, notes);
+  attachGuggenheimerAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
 
   // Only keep snippets that some entry still references.

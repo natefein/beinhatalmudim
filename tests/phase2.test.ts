@@ -238,7 +238,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
     expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(94);
     expect(result.counts['provenance.tosefta-kifshutah.tosefta']).toBe(32);
     expect(result.counts['provenance.tosefta-kifshutah.direct-talmud']).toBe(2);
-    expect(result.counts['provenance.guggenheimer.direct-talmud']).toBe(16); // 8 pairs that no other source has (D-081)
+    expect(result.counts['provenance.guggenheimer.direct-talmud']).toBe(16 + 150); // 8 pairs inside Berakhot (D-081), 150 from the Yerushalmi to other tractates (D-083)
   });
 
   it('shows every Mesoret HaShas, Yefeh Einayim, Tosefta Kifshutah and Guggenheimer entry in the reader (D-027, D-032), with the switch-off still working', async () => {
@@ -257,7 +257,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
         expect(hidden.filter((e) => e.provenance)).toEqual([]);
       }
     }
-    expect(curated).toBe(190 + 204 + 34 + 16); // Guggenheimer: 16 (D-081). Yefeh Einayim: 180 Berakhot + 24 Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
+    expect(curated).toBe(190 + 204 + 34 + 16 + 150); // Guggenheimer: 16 (D-081) + 150 (D-083). Yefeh Einayim: 180 Berakhot + 24 Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
     const yer = await service.getParallelsCovering('yerushalmi', '2:8', 6, 7);
     expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(true);
   });

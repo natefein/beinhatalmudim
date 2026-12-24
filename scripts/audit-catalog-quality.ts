@@ -803,10 +803,12 @@ export function runCatalogAudit(opts: { report: boolean }): {
               ts.symmetryIssues++;
             } else if (revEntry.reverseId !== entry.id) {
               // Check if intentional multi-section cap (revEntry points back to first section of same source pair)
+              // A 'bavli-other' target spells its section "Eruvin 47a"; resolveCatalogTarget() gives the amud alone.
+              const backSection = resolveCatalogTarget(revEntry)?.sectionId ?? revEntry.targetRef.sectionId;
               const revBack = revEntry.reverseId ? entryByFileAndId.get(
                 (isCuratedTractate(parsed.tractate)
-                  ? parallelsFile(parsed.talmud, revEntry.targetRef.sectionId)
-                  : liveParallelsFile(parsed.tractate, parsed.talmud, revEntry.targetRef.sectionId)
+                  ? parallelsFile(parsed.talmud, backSection)
+                  : liveParallelsFile(parsed.tractate, parsed.talmud, backSection)
                 ).replace(/^parallels\//, ''),
               )?.get(revEntry.reverseId) : null;
               if (revBack && revBack.targetRef.canonicalRef === entry.targetRef.canonicalRef) {

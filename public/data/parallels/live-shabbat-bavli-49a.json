@@ -99,6 +99,38 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-49a.6--y-2.3.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "49a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 49a:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:3",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:3:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.14",
+    "reverseId": "p-y-2.3.14--shabbat-49a.6",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 2:3:14",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.14"
+  },
+  {
     "id": "p-shabbat-49a.6--y-2.3.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -126,7 +158,14 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.3",
     "reverseId": "p-y-2.3.3--shabbat-49a.6",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Berakhot 2:3:3",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.3"
+      }
+    ]
   },
   {
     "id": "p-shabbat-49a.6--pesikta-rabbati-22.1",

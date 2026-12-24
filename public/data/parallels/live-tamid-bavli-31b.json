@@ -63,14 +63,46 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-tamid-31b.14--sifrei-bamidbar-142.3",
+    "id": "p-tamid-31b.12_14--y-4.1.15",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Tamid",
       "sectionId": "31b",
-      "startSegment": 14,
+      "startSegment": 12,
       "endSegment": 14,
-      "canonicalRef": "Tamid 31b:14"
+      "canonicalRef": "Tamid 31b:12-14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:1",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:1:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.15",
+    "reverseId": "p-y-4.1.15--tamid-31b.12_14",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 4:1:15",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.15"
+  },
+  {
+    "id": "p-tamid-31b.13_14--sifrei-bamidbar-142.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "31b",
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Tamid 31b:13-14"
     },
     "targetRef": {
       "corpus": "midrash",

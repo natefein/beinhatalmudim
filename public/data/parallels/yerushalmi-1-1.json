@@ -292,7 +292,14 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.35b.2",
     "reverseId": "p-shabbat-35b.2--y-1.1.6",
     "snippetId": "Shabbat 35b:2",
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:6",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.6"
+      }
+    ]
   },
   {
     "id": "p-y-1.1.7--shabbat-35b.3",
@@ -324,6 +331,39 @@
     "reverseId": "p-shabbat-35b.3--y-1.1.7",
     "snippetId": "Shabbat 35b:3",
     "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-y-1.1.8--shabbat-35b.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:8"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Shabbat",
+      "sectionId": "Shabbat 35b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 35b:3",
+      "heRef": "שבת ל״ה ב:ג׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.35b.3",
+    "reverseId": "p-shabbat-35b.3--y-1.1.8",
+    "snippetId": "Shabbat 35b:3",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:8",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.8"
   },
   {
     "id": "p-y-1.1.8--tosefta-shabbat-lieberman-10.15",
@@ -386,7 +426,113 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.34b.3",
     "reverseId": "p-shabbat-34b.3--y-1.1.11",
     "snippetId": "Shabbat 34b:3",
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:11",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.11"
+      }
+    ]
+  },
+  {
+    "id": "p-y-1.1.13--shabbat-35a.5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:13"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Shabbat",
+      "sectionId": "Shabbat 35a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 35a:5",
+      "heRef": "שבת ל״ה א:ה׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.35a.5",
+    "reverseId": "p-shabbat-35a.5--y-1.1.13",
+    "snippetId": "Shabbat 35a:5",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:13",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.13"
+  },
+  {
+    "id": "p-y-1.1.14--shabbat-34b.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:14"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Shabbat",
+      "sectionId": "Shabbat 34b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 34b:3",
+      "heRef": "שבת ל״ד ב:ג׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.34b.3",
+    "reverseId": "p-shabbat-34b.3--y-1.1.14",
+    "snippetId": "Shabbat 34b:3",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:14",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.14"
+  },
+  {
+    "id": "p-y-1.1.15--shabbat-35a.7_8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:15"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Shabbat",
+      "sectionId": "Shabbat 35a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 35a:7-8",
+      "heRef": "שבת ל״ה א:ז׳-ח׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.35a.7-8",
+    "reverseId": "p-shabbat-35a.7_8--y-1.1.15",
+    "snippetId": "Shabbat 35a:7-8",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:15",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.15"
   },
   {
     "id": "p-y-1.1.15_24--pirkei-derabbi-eliezer-5.3",
@@ -617,6 +763,105 @@
     "snippetId": "Shemot Rabbah 43:4"
   },
   {
+    "id": "p-y-1.1.19--sotah-39b.10_12",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:19"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sotah",
+      "sectionId": "Sotah 39b",
+      "startSegment": 10,
+      "endSegment": 12,
+      "canonicalRef": "Sotah 39b:10-12",
+      "heRef": "סוטה ל״ט ב:י׳-י״ב"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.39b.10-12",
+    "reverseId": "p-sotah-39b.10_12--y-1.1.19",
+    "snippetId": "Sotah 39b:10-12",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:19",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.19"
+  },
+  {
+    "id": "p-y-1.1.20--pesachim-93b.13",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:20"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Pesachim",
+      "sectionId": "Pesachim 93b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Pesachim 93b:13",
+      "heRef": "פסחים צ״ג ב:י״ג"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.93b.13",
+    "reverseId": "p-pesachim-93b.13--y-1.1.20",
+    "snippetId": "Pesachim 93b:13",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:20",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.20"
+  },
+  {
+    "id": "p-y-1.1.20--pesachim-94a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:20"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Pesachim",
+      "sectionId": "Pesachim 94a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 94a:6",
+      "heRef": "פסחים צ״ד א:ו׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.94a.6",
+    "reverseId": "p-pesachim-94a.6--y-1.1.20",
+    "snippetId": "Pesachim 94a:6",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:20",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.20"
+  },
+  {
     "id": "p-y-1.1.20--bereshit-rabbah-50.10",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -745,6 +990,39 @@
     "snippetId": "Shir HaShirim Rabbah 6:10:1"
   },
   {
+    "id": "p-y-1.1.22--pesachim-94a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 22,
+      "endSegment": 22,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:22"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Pesachim",
+      "sectionId": "Pesachim 94a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 94a:6",
+      "heRef": "פסחים צ״ד א:ו׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.94a.6",
+    "reverseId": "p-pesachim-94a.6--y-1.1.22",
+    "snippetId": "Pesachim 94a:6",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:22",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.22"
+  },
+  {
     "id": "p-y-1.1.22--bereshit-rabbah-4.5",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -807,6 +1085,39 @@
     "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.6.9",
     "reverseId": null,
     "snippetId": "Bereshit Rabbah 6:9"
+  },
+  {
+    "id": "p-y-1.1.23--taanit-10a.8_9",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 23,
+      "endSegment": 23,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:23"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Taanit",
+      "sectionId": "Taanit 10a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Taanit 10a:8-9",
+      "heRef": "תענית י׳ א:ח׳-ט׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Taanit.10a.8-9",
+    "reverseId": "p-taanit-10a.8_9--y-1.1.23",
+    "snippetId": "Taanit 10a:8-9",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:23",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.23"
   },
   {
     "id": "p-y-1.1.23--bereshit-rabbah-15.2",
@@ -1249,6 +1560,39 @@
     "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.12.13",
     "reverseId": null,
     "snippetId": "Bereshit Rabbah 12:13"
+  },
+  {
+    "id": "p-y-1.1.26--avodah-zarah-4a.19",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 26,
+      "endSegment": 26,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:26"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Avodah Zarah",
+      "sectionId": "Avodah Zarah 4a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Avodah Zarah 4a:19",
+      "heRef": "עבודה זרה ד׳ א:י״ט"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.4a.19",
+    "reverseId": "p-avodah-zarah-4a.19--y-1.1.26",
+    "snippetId": "Avodah Zarah 4a:19",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:26",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.26"
   },
   {
     "id": "p-y-1.1.26--b-7a.8",
@@ -1875,6 +2219,39 @@
     ]
   },
   {
+    "id": "p-y-1.1.30--shevuot-15b.10_11",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 30,
+      "endSegment": 30,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:30"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Shevuot",
+      "sectionId": "Shevuot 15b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Shevuot 15b:10-11",
+      "heRef": "שבועות ט״ו ב:י׳-י״א"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.15b.10-11",
+    "reverseId": "p-shevuot-15b.10_11--y-1.1.30",
+    "snippetId": "Shevuot 15b:10-11",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:30",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.30"
+  },
+  {
     "id": "p-y-1.1.30--tosefta-berakhot-lieberman-3.6",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -2034,6 +2411,39 @@
     "snippetId": null
   },
   {
+    "id": "p-y-1.1.31--yoma-37b.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 31,
+      "endSegment": 31,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:31"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Yoma",
+      "sectionId": "Yoma 37b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 37b:3",
+      "heRef": "יומא ל״ז ב:ג׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.37b.3",
+    "reverseId": "p-yoma-37b.3--y-1.1.31",
+    "snippetId": "Yoma 37b:3",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:31",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.31"
+  },
+  {
     "id": "p-y-1.1.31--tosefta-berakhot-lieberman-1.1",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -2191,6 +2601,39 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Oholot.4.2",
     "reverseId": null,
     "snippetId": "Tosefta Oholot 4:2"
+  },
+  {
+    "id": "p-y-1.1.35--pesachim-51b.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 35,
+      "endSegment": 35,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:35"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Pesachim",
+      "sectionId": "Pesachim 51b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Pesachim 51b:2",
+      "heRef": "פסחים נ״א ב:ב׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.51b.2",
+    "reverseId": "p-pesachim-51b.2--y-1.1.35",
+    "snippetId": "Pesachim 51b:2",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:35",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.35"
   },
   {
     "id": "p-y-1.1.35--bereshit-rabbah-79.6",
@@ -2355,5 +2798,38 @@
         "source": "yefeh-einayim"
       }
     ]
+  },
+  {
+    "id": "p-y-1.1.37--pesachim-120b.4_6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 37,
+      "endSegment": 37,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:37"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Pesachim",
+      "sectionId": "Pesachim 120b",
+      "startSegment": 4,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 120b:4-6",
+      "heRef": "פסחים ק״כ ב:ד׳-ו׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.120b.4-6",
+    "reverseId": "p-pesachim-120b.4_6--y-1.1.37",
+    "snippetId": "Pesachim 120b:4-6",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:1:37",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.37"
   }
 ]

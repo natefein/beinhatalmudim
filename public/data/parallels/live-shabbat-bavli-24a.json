@@ -101,6 +101,38 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-24a.2--y-7.5.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "24a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 24a:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "7:5",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Berakhot 7:5:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.5.10",
+    "reverseId": "p-y-7.5.10--shabbat-24a.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 7:5:10",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.5.10"
+  },
+  {
     "id": "p-shabbat-24a.3--y-7.4.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -190,6 +222,13 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.26",
     "reverseId": "p-y-4.1.26--shabbat-24a.5_6",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Berakhot 4:1:26",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.26"
+      }
+    ]
   }
 ]

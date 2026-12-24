@@ -1785,3 +1785,24 @@ Use this file to record finalized product choices, architectural trade-offs, and
 - **Tests:** `tests/homePreview.test.ts` checks every entry, count, link, source line and excerpt against `public/data/` and the editions, and the highlighting of each card against the full pair. `tests/ui.test.tsx` opens all seven links in the reader, turns Diff on, and checks that it shows what the card showed. **397/397** pass; typecheck and build are clean.
 - **Next.** The queue moves by one: D-083 is Guggenheimer's 217 unpaired references to other tractates (called D-082 in D-081), and D-084 is the 245 *Tosefta Kifshutah* comments. D-083 needs no fetch.
 - **Reason:** The preview is a promise about the reader. A visitor who follows the link must find the same passages, the same source and the same marks.
+
+#### D-083: Guggenheimer on other tractates
+
+- **Date:** 2026-12-24
+- **Extends:** D-026, D-029, D-055, D-061, D-080, D-081.
+- **Decision:**
+  - **What was read.** Guggenheimer's notes on JT Berakhot hold 217 references to other Bavli tractates that had no pair. Both passages were read for each. `raw/guggenheimer/jt-berakhot-other-tractates.json` gives every one a place: **154** are true parallels, **54** are not, and **9** wait for a page or a translation. Two more came from outside the list: JT 9:1:3 ↔ Horayot 5b:14-16, which D-081 had dropped as a wrong page of Berakhot, and JT 7:5:10 ↔ Shabbat 24a:2, which he spells "Šabbath".
+  - **150 new pairs.** Each has exact lines on both sides, the provenance "via Guggenheimer" with a link to his passage, a static snippet in Hebrew and English with its edition and license (the amudim are in `raw/mh-cache/`), and a reverse entry on the live Bavli amud. A passage that crosses the page also points back from its second amud. No other source had linked any of them.
+  - **Second witness.** **9** Yefeh Einayim pairs with Shabbat now also name Guggenheimer. He is still not a second witness on a pair that Sefaria links (D-080).
+  - **Printed pages.** In 6 pairs the passage is not on the page that his note prints (Sukkah 45b for "35b"). The pair has the true page, and `citedAs` keeps the printed one.
+  - **Rejected.** 46 are background (a definition, a biography, a general rule, a contrast, or a Mishnah that both only quote), 4 repeat a pair of a neighbouring line, 3 give a wrong page, and 1 is cited for Rashi. A bare "Cf." is not a parallel, like "ועי'" (D-055).
+  - **A different ruling is still a parallel.** When both passages address the same question, they are linked even if practice differs. So JT 9:3:3 ↔ Menachot 42b:2-3 (the blessing on making an object for a commandment) and JT 4:1:29 ↔ Megillah 29b:22 (the reading on a New Moon that falls on the Sabbath) are in. JT 8:1:4 ↔ Pesachim 106b is out, because the Yerushalmi there does not mention Kiddush over bread.
+  - **Audit gate.** **9** new verified counterparts, 29 in all. Eight are new pairs that share few words: JT 1:5:2 ↔ Menachot 99b:17, 1:5:23 ↔ Pesachim 104a:1, 2:5:5 ↔ Yoma 19b:7, 2:7:4 ↔ Yoma 77b:4, 3:1:7 ↔ Nedarim 56a:7, 4:5:3 ↔ Bava Batra 25a:10, 5:4:3 ↔ Yoma 37a:10 and 9:1:9 ↔ Niddah 31a:9. The ninth is an older Yefeh Einayim pair, Shabbat 35a:6 → Bamidbar Rabbah 19:26, which the gate can read now that Shabbat 35a is cached. None is misaligned.
+  - **Side effect.** With more text cached, the D-034 alignment rule moved two Sefaria links to better lines: Chullin 107b:22 → 107b:21 (Tosefta Pesachim 2:12) and Tamid 31b:14 → 31b:13-14 (Sifrei Bamidbar 142:3).
+  - **Next.** One small fetch, `scripts/fetch-shabbat-ye-texts.ts --only berakhot`, for the 9 waiting references: Nazir 52a, Menachot 29a, Ketubot 6a and 7a, Niddah 64b and 65b, Moed Katan 23a, Sanhedrin 20b, and the English of Yoma 62b and Beitzah 39a. It also brings Menachot 42a, where the discussion of 42b:2-3 begins. D-084 opens with these and goes on to the 245 *Tosefta Kifshutah* comments.
+- **Totals:**
+    - Guggenheimer **326** entries (8 pairs inside Berakhot, 150 to other tractates); Yefeh Einayim **968**.
+    - **54,705** parallels, 2,307 of them on Berakhot; **8,602** data files (144 new snippets and 2 new section files). `/updates` stays at 2/48.
+    - 0 external and 0 data requests from `/`, in English and in Hebrew.
+- **Tests:** `tests/guggenheimerCross.test.ts` checks the four lists, the snippets and their editions, the reverse entries, the second amud of a passage that crosses the page, the second witnesses, and that no rejected or waiting reference is built. **404/404** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** His notes lead from the Yerushalmi to the rest of the Bavli, where JT Berakhot had almost no links. Each reference had to be read, because about a quarter of them are not parallels.

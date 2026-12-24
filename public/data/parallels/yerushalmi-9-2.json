@@ -128,7 +128,14 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.77b.6",
     "reverseId": "p-shabbat-77b.6--y-9.2.5",
     "snippetId": "Shabbat 77b:6",
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Berakhot 9:2:5",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.5"
+      }
+    ]
   },
   {
     "id": "p-y-9.2.5--shemot-rabbah-10.1",
@@ -261,6 +268,39 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).5.32",
     "reverseId": null,
     "snippetId": "Tosefta Berakhot (Lieberman) 5:32"
+  },
+  {
+    "id": "p-y-9.2.7--sukkah-10b.12_14",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:2",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:2:7"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sukkah",
+      "sectionId": "Sukkah 10b",
+      "startSegment": 12,
+      "endSegment": 14,
+      "canonicalRef": "Sukkah 10b:12-14",
+      "heRef": "סוכה י׳ ב:י״ב-י״ד"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.10b.12-14",
+    "reverseId": "p-sukkah-10b.12_14--y-9.2.7",
+    "snippetId": "Sukkah 10b:12-14",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 9:2:7",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.7"
   },
   {
     "id": "p-y-9.2.8--b-59a.1_15",
@@ -429,6 +469,39 @@
         "source": "yefeh-einayim"
       }
     ]
+  },
+  {
+    "id": "p-y-9.2.12--bava-batra-110a.3_6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:2",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:2:12"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Bava Batra",
+      "sectionId": "Bava Batra 110a",
+      "startSegment": 3,
+      "endSegment": 6,
+      "canonicalRef": "Bava Batra 110a:3-6",
+      "heRef": "בבא בתרא ק״י א:ג׳-ו׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Batra.110a.3-6",
+    "reverseId": "p-bava-batra-110a.3_6--y-9.2.12",
+    "snippetId": "Bava Batra 110a:3-6",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 9:2:12",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.12"
   },
   {
     "id": "p-y-9.2.12--tosefta-sanhedrin-14.1_4",
@@ -689,6 +762,39 @@
     "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.23.8",
     "reverseId": null,
     "snippetId": "Vayikra Rabbah 23:8"
+  },
+  {
+    "id": "p-y-9.2.14--sanhedrin-42a.4",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:2",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:2:14"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sanhedrin",
+      "sectionId": "Sanhedrin 42a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Sanhedrin 42a:4",
+      "heRef": "סנהדרין מ״ב א:ד׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.42a.4",
+    "reverseId": "p-sanhedrin-42a.4--y-9.2.14",
+    "snippetId": "Sanhedrin 42a:4",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 9:2:14",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.14"
   },
   {
     "id": "p-y-9.2.15--bereshit-rabbah-6.3",
@@ -955,6 +1061,72 @@
         "source": "yefeh-einayim"
       }
     ]
+  },
+  {
+    "id": "p-y-9.2.18--sanhedrin-97b.12",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:2",
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:2:18"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sanhedrin",
+      "sectionId": "Sanhedrin 97b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Sanhedrin 97b:12",
+      "heRef": "סנהדרין צ״ז ב:י״ב"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.97b.12",
+    "reverseId": "p-sanhedrin-97b.12--y-9.2.18",
+    "snippetId": "Sanhedrin 97b:12",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 9:2:18",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.18"
+  },
+  {
+    "id": "p-y-9.2.18--sukkah-45b.4_5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:2",
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:2:18"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sukkah",
+      "sectionId": "Sukkah 45b",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Sukkah 45b:4-5",
+      "heRef": "סוכה מ״ה ב:ד׳-ה׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.45b.4-5",
+    "reverseId": "p-sukkah-45b.4_5--y-9.2.18",
+    "snippetId": "Sukkah 45b:4-5",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 9:2:18",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.18"
   },
   {
     "id": "p-y-9.2.18--bereshit-rabbah-35.2",
@@ -1247,6 +1419,39 @@
     ]
   },
   {
+    "id": "p-y-9.2.21--taanit-6b.16",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:2",
+      "startSegment": 21,
+      "endSegment": 21,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:2:21"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Taanit",
+      "sectionId": "Taanit 6b",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Taanit 6b:16",
+      "heRef": "תענית ו׳ ב:ט״ז"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Taanit.6b.16",
+    "reverseId": "p-taanit-6b.16--y-9.2.21",
+    "snippetId": "Taanit 6b:16",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 9:2:21",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.21"
+  },
+  {
     "id": "p-y-9.2.21--bereshit-rabbah-13.15",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -1373,6 +1578,39 @@
     "sefariaUrl": "https://www.sefaria.org/Midrash_Tehillim.18.16",
     "reverseId": null,
     "snippetId": "Midrash Tehillim 18:16"
+  },
+  {
+    "id": "p-y-9.2.22--taanit-25b.6_8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:2",
+      "startSegment": 22,
+      "endSegment": 22,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:2:22"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Taanit",
+      "sectionId": "Taanit 25b",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Taanit 25b:6-8",
+      "heRef": "תענית כ״ה ב:ו׳-ח׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Taanit.25b.6-8",
+    "reverseId": "p-taanit-25b.6_8--y-9.2.22",
+    "snippetId": "Taanit 25b:6-8",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 9:2:22",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.22"
   },
   {
     "id": "p-y-9.2.22--tosefta-taanit-lieberman-1.4",
@@ -1532,6 +1770,39 @@
     "sefariaUrl": "https://www.sefaria.org/Berakhot.59b.6",
     "reverseId": "p-b-59b.6--y-9.2.23",
     "snippetId": null
+  },
+  {
+    "id": "p-y-9.2.23--taanit-6b.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:2",
+      "startSegment": 23,
+      "endSegment": 23,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:2:23"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Taanit",
+      "sectionId": "Taanit 6b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Taanit 6b:7",
+      "heRef": "תענית ו׳ ב:ז׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Taanit.6b.7",
+    "reverseId": "p-taanit-6b.7--y-9.2.23",
+    "snippetId": "Taanit 6b:7",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 9:2:23",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.2.23"
   },
   {
     "id": "p-y-9.2.23--tosefta-berakhot-lieberman-1.4",

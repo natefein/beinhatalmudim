@@ -233,7 +233,7 @@ describe('refRange helpers', () => {
     // + 5 more (30a.7, 32b.8, 34b.3, 35b.2, 35b.3) from Batch 3 (D-051).
     // + 2 more (23b.5, 24a.3) from the D-071 wording pass.
     // + 1 newly populated section (Shabbat 154a) and 3 curated Shabbat snippets (146a.3, 150b.8, 150b.11) from Batch 12 (D-076).
-    expect(builtFiles().size).toBe(8456);
+    expect(builtFiles().size).toBe(8602);
   });
 });
 
@@ -410,7 +410,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     for (const e of fromRepo!.edges) {
       expect(e.total).toBeGreaterThan(0);
       const catSum = e.byCategory.sharedMishnah + e.byCategory.directTalmud + e.byCategory.tosefta + e.byCategory.midrash;
-      const provSum = e.byProvenance.baseline + e.byProvenance.mesoratHashas + e.byProvenance.toseftaKifshutah + e.byProvenance.yefehEinayim;
+      const provSum = e.byProvenance.baseline + e.byProvenance.mesoratHashas + e.byProvenance.toseftaKifshutah + e.byProvenance.yefehEinayim + (e.byProvenance.guggenheimer ?? 0);
       expect(catSum, e.id).toBe(e.total);
       expect(provSum, e.id).toBeGreaterThanOrEqual(e.total);
       expect(e.byProvenance.baseline, e.id).toBeLessThanOrEqual(e.total);

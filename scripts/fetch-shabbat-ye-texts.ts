@@ -15,7 +15,7 @@
 //                 other-tractate snippet carries full English). Shabbat 9b/11a are already in raw/tk-cache/, which the
 //                 build's text lookup reads first, so adding them here changes no other parallel.
 //
-//   4. berakhot — the Bavli amudim that Guggenheimer cites in his notes on JT Berakhot (D-081, D-082)
+//   4. berakhot — the Bavli amudim that Guggenheimer cites in his notes on JT Berakhot (D-081, D-082, D-083)
 //                 -> raw/ye-sources/targets/
 //
 // Requests are at least 400 ms apart and retried with back-off on 429 / 5xx; other failures are cached as
@@ -530,6 +530,21 @@ const BERAKHOT_BAVLI = [
   'Sotah 39b', 'Sukkah 10b', 'Sukkah 38b', 'Sukkah 42b', 'Tamid 31b', 'Temurah 32b', 'Yevamot 61a',
   'Yoma 62a', 'Yoma 69b', 'Yoma 77b',
 ];
+/** D-083: the pages beside (or meant by) nine of his references that no cached page settles; read at the start of D-084. */
+const BERAKHOT_BAVLI_D084 = [
+  'Nazir 52a', // 1:1:34 (printed 52b)
+  'Menachot 29a', // 2:3:16 (printed 49a)
+  'Ketubot 7a', // 2:6:3 (starts on 6b)
+  'Ketubot 6a', // 2:6:4 (printed 5b)
+  'Niddah 64b', 'Niddah 65b', // 2:6:5 (printed 65a)
+  'Moed Katan 23a', // 2:7:8 (printed Megillah 23a)
+  'Sanhedrin 20b', // 3:1:8 (starts on 20a)
+  'Menachot 42a', // 9:3:3: where the discussion on 42b:2-3 begins
+];
+const BERAKHOT_BAVLI_ENGLISH_D084 = [
+  'Yoma 62b', // 4:1:15 (printed 62a)
+  'Beitzah 39a', // 8:6:4 (printed 29a)
+];
 /** D-081 / D-082: amudim he cites whose Hebrew is cached elsewhere; a Berakhot snippet also needs the English (D-026). */
 const BERAKHOT_BAVLI_ENGLISH = [
   'Avodah Zarah 4a', 'Avodah Zarah 7b', 'Avodah Zarah 8a', 'Bava Batra 25a', 'Bava Kamma 81b', 'Bava Metzia 33a', 'Beitzah 16a',
@@ -587,8 +602,8 @@ export function shabbatYeJobs(): Job[] {
   for (const amud of ['9b', '11a']) {
     jobs.push(...davidson('snippets', `Shabbat ${amud}`, join(RAW, MH_CACHE_DIR, mhCacheStem('Shabbat', amud))));
   }
-  for (const ref of BERAKHOT_BAVLI) jobs.push(...davidson('berakhot', ref, join(OUT, 'targets', slug(ref))));
-  for (const ref of BERAKHOT_BAVLI_ENGLISH) jobs.push(davidson('berakhot', ref, join(OUT, 'targets', slug(ref)))[1]!);
+  for (const ref of [...BERAKHOT_BAVLI, ...BERAKHOT_BAVLI_D084]) jobs.push(...davidson('berakhot', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of [...BERAKHOT_BAVLI_ENGLISH, ...BERAKHOT_BAVLI_ENGLISH_D084]) jobs.push(davidson('berakhot', ref, join(OUT, 'targets', slug(ref)))[1]!);
   return ONLY ? jobs.filter((j) => j.group === ONLY) : jobs;
 }
 

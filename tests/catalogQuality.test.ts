@@ -81,10 +81,12 @@ describe('Cross-catalog data quality & segment alignment (D-034)', () => {
             e.sourceRef.corpus === 'yerushalmi'
               ? tractateIdForYerushalmiBook(e.sourceRef.book)
               : tractateIdForBookTitle(e.sourceRef.book);
+          // A 'bavli-other' target spells its section "Eruvin 47a"
+          const capSection = revEntry.targetRef.sectionId.split(' ').at(-1)!;
           const capFile =
             srcTractate && !isCuratedTractate(srcTractate)
-              ? liveParallelsFile(srcTractate, e.sourceRef.corpus as Talmud, revEntry.targetRef.sectionId)
-              : parallelsFile(e.sourceRef.corpus as Talmud, revEntry.targetRef.sectionId);
+              ? liveParallelsFile(srcTractate, e.sourceRef.corpus as Talmud, capSection)
+              : parallelsFile(e.sourceRef.corpus as Talmud, capSection);
           const capEntry = revEntry.reverseId ? entryByFileAndId.get(capFile)?.get(revEntry.reverseId) : undefined;
           if (!capEntry || capEntry.targetRef.canonicalRef !== e.targetRef.canonicalRef) {
             brokenReverse.push(`${file}:${e.id} -> ${e.reverseId} points back to ${revEntry.reverseId}`);

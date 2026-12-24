@@ -103,6 +103,105 @@
     ]
   },
   {
+    "id": "p-y-1.2.3--chullin-89a.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:3"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Chullin",
+      "sectionId": "Chullin 89a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Chullin 89a:3",
+      "heRef": "חולין פ״ט א:ג׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.89a.3",
+    "reverseId": "p-chullin-89a.3--y-1.2.3",
+    "snippetId": "Chullin 89a:3",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:2:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.3"
+  },
+  {
+    "id": "p-y-1.2.3--menachot-43b.13",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:3"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Menachot",
+      "sectionId": "Menachot 43b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Menachot 43b:13",
+      "heRef": "מנחות מ״ג ב:י״ג"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.43b.13",
+    "reverseId": "p-menachot-43b.13--y-1.2.3",
+    "snippetId": "Menachot 43b:13",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:2:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.3"
+  },
+  {
+    "id": "p-y-1.2.3--sotah-17a.23_24",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:3"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sotah",
+      "sectionId": "Sotah 17a",
+      "startSegment": 23,
+      "endSegment": 24,
+      "canonicalRef": "Sotah 17a:23-24",
+      "heRef": "סוטה י״ז א:כ״ג-כ״ד"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.17a.23-24",
+    "reverseId": "p-sotah-17a.23_24--y-1.2.3",
+    "snippetId": "Sotah 17a:23-24",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:2:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.3"
+  },
+  {
     "id": "p-y-1.2.4--b-9b.12_13",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -428,7 +527,14 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.9b.1",
     "reverseId": "p-shabbat-9b.1--y-1.2.8",
     "snippetId": "Shabbat 9b:1",
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Berakhot 1:2:8",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.8"
+      }
+    ]
   },
   {
     "id": "p-y-1.2.8--tosefta-berakhot-lieberman-2.6",
@@ -461,6 +567,39 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot_(Lieberman).2.6",
     "reverseId": null,
     "snippetId": "Tosefta Berakhot (Lieberman) 2:6"
+  },
+  {
+    "id": "p-y-1.2.9--bava-metzia-33a.18",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:2",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:9"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Bava Metzia",
+      "sectionId": "Bava Metzia 33a",
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Bava Metzia 33a:18",
+      "heRef": "בבא מציעא ל״ג א:י״ח"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.33a.18",
+    "reverseId": "p-bava-metzia-33a.18--y-1.2.9",
+    "snippetId": "Bava Metzia 33a:18",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:2:9",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.9"
   },
   {
     "id": "p-y-1.2.9--b-17a.1_17",
@@ -559,6 +698,39 @@
     "reverseId": "p-shabbat-11a.8--y-1.2.9",
     "snippetId": "Shabbat 11a:8",
     "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-y-1.2.9--sukkah-26a.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:2",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:9"
+    },
+    "targetRef": {
+      "corpus": "bavli-other",
+      "book": "Sukkah",
+      "sectionId": "Sukkah 26a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Sukkah 26a:2",
+      "heRef": "סוכה כ״ו א:ב׳"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.26a.2",
+    "reverseId": "p-sukkah-26a.2--y-1.2.9",
+    "snippetId": "Sukkah 26a:2",
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:2:9",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.9"
   },
   {
     "id": "p-y-1.2.9--tosefta-berakhot-lieberman-2.6",
