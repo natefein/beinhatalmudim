@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 55a–68a — review (Batch 6)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 126 seed rows = 10 behind the 10 net-new parallels + 38 behind the 32 corroborations + 38 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-55a-68a.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 126 seed rows = 11 behind the 11 net-new parallels + 38 behind the 32 corroborations + 37 still needing verification + 40 recorded only. Status: approved (`raw/shabbat-55a-68a.approved.json`).
 
 Seed: 126 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishonim notes and internal cross-references listed in the seed's scope notes are not rows.
 
-## Net-new parallels (10) — provenance `yefeh-einayim`
+## Net-new parallels (11) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Seed: 126 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 59b:2 | Midrash Tanchuma, Vayishlach 5:1 | לא תצא אשה | Midrash Tanchuma, Vayishlach 5:1: "מהו שתצא אשה בעיר של זהב בשבת. כך שנו רבותינו, לא תצא אשה בעיר של זהב … ואם יצאה בהן לרשות הרבים, חיבת חטאת" = Bavli 59b:2 "לא תצא אשה בעיר של זהב, ואם יצתה חייבת חטאת". Yefeh Einayim prints סי' ו'; the passage is Sefaria's Vayishlach 5:1. |
 | Shabbat 60b:4 | Bamidbar Rabbah 14:4 | לא יצא האיש בסנדל המסומר | Bamidbar Rabbah 14:4: "כמה מסמרין יהיו בו בסנדל, רבי יוחנן אמר חמשה … רב הונא אמר שבעה … רבי היה נותן אחד עשר על זה ושלשה עשר על זה" = Bavli 60b:4 ("רבי יוחנן אמר: חמש בזה וחמש בזה. ורבי חנינא אמר: שבע"). Yefeh Einayim prints פי"ג פי"ד; the passage is Bamidbar Rabbah 14:4. Listed under the mishnah at 60a:7; the matching lines are 60b:4. |
 | Shabbat 62b:19 | Vayikra Rabbah 16:1 | ומשקרות עינים | Vayikra Rabbah 16:1 reads Isaiah 3:16 phrase by phrase: "יען כי גבהו בנות ציון ותלכנה נטויות גרון ומשקרות עינים … שהיתה אחת מהן לובשת תכשיטיה והיתה מטה גרונה" = Bavli 62b:19 (Rava son of Rav Ilai on the same verse). Yefeh Einayim prints פ"ט ויקרא רבה; the passage on "ומשקרות עינים" is Vayikra Rabbah 16:1. |
+| Shabbat 64b:15 | Sifra, Metzora Parashat Zavim, Chapter 9:12 | והדוה בנדתה | Sifra, Metzora Parashat Zavim, Chapter 9:12: "זקנים הראשונים היו אומרים תהיה בנדתה, לא תכחול ולא תפקוס עד שתבא במים. עד שבא רבי עקיבא ולמד" = the baraita at Bavli 64b:15. The print cites "ספרא מצורע, בסופו" (D-079); read in the D-079 fetch (D-080). |
 | Shabbat 64b:10-11 | Jerusalem Talmud Shabbat 6:5:2 | איידי דתנא זקינה | JT Shabbat 6:5:2: "ובלבד שלא תצא לא ילדה בשלזקינה ולא זקינה בשלילדה" = the baraita at Bavli 64b:10, "ובלבד שלא תצא ילדה בשל זקנה וזקנה בשל ילדה", which 64b:11 explains. Yefeh Einayim: in the Yerushalmi both are forbidden (D-079). Yefeh Einayim prints ה"א; Sefaria/Guggenheimer numbering is 6:5:2. |
 | Shabbat 64b:16 | Jerusalem Talmud Eruvin 8:9:4 | כ"מ שאסרו | Bavli 64b:16 "כל מקום שאסרו חכמים מפני מראית העין — אפילו בחדרי חדרים אסור" (Rav) = JT Eruvin 8:9:4 "דרב אמר. כל שאסור משום מראית העין אפילו בחדרי חדרים אסור". |
 | Shabbat 64a:3-5 | Sifrei Bamidbar 157:8 | ת"ר שק אין לי | Sifrei Bamidbar 157:8: "או עור או שק, אין לי אלא שק. מנין לעשות כל מעשה עזים כשק? אמרת ק"ו: ומה המת חמור … שרץ הקל" = Bavli 64a:3-5 ("שק — אין לי אלא שק … הרי הוא אומר במת … טימא בשרץ, וטימא במת"). |
@@ -56,7 +57,7 @@ Seed: 126 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | Shabbat 56a:3 | `p-shabbat-56a.1_16--jerusalem-talmud-sotah-1.4.5` | קופה יתירה | JT Sotah 1:4:5: "ויטו אחרי הבצע. שהיו נוטלין מעשר ודנין … והיו מניחין צרכיהן שלישראל והיו הולכין ועוסקין בפרקמטיא" = the tannaitic readings of "ויטו אחרי הבצע" at Bavli 56a:3. Yefeh Einayim prints סוטה פ"ח ה"ה; JT Sotah 8 has no such passage, and the wording is 1:4:5 (פ"א ה"ד). |
 | Shabbat 56b:14 | `p-shabbat-56b.14--jerusalem-talmud-avodah-zarah-1.2.8` | ירד גבריאל | JT Avodah Zarah 1:2:8: "יום שנתחתן שלמה לפרעה נכה מלך מצרים ירד מיכאל ונעץ קנה בים והעלה שלעטוט … וזה הוא כרך גדול שברומי" = Bavli 56b:14, where the angel is Gabriel. Yefeh Einayim prints ע"ז פ"ה ה"ג; chapter 5 has no such passage, and the story is 1:2:8 (פ"א). |
 
-## Needs verification (38)
+## Needs verification (37)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -92,7 +93,6 @@ Seed: 126 citation rows (`raw/shabbat-55a-68a.yefeh-einayim.json`). Pure Rishoni
 | ye-sha-64a-yt-01 | 64a | מופנה מצד א' | Jerusalem Talmud Shabbat 6:4 | JT Shabbat 6:4 (local) has no "מופנה" passage. |
 | ye-sha-64a-yt-02 | 64a | מופנה מצד א' | Jerusalem Talmud Sanhedrin 4:1 | JT Sanhedrin 4:1 (local since Batch 6b) has no "מופנה" passage. |
 | ye-sha-64a-mid-03 | 64a | מת אתקיש לש"ז | Sifrei Bamidbar ? | Citation unreadable in the scan. |
-| ye-sha-64b-mid-01 | 64b | והדוה בנדתה | Sifra, Metzora Parashat Zavim, Chapter 9 | Cited in the print beside JT Gittin 9:11, and missing from the first transcription (D-079). Sifra, Metzora Parashat Zavim, Chapter 9 is not cached, added to the fetch (D-079). |
 | ye-sha-65a-yt-04 | 65a | מאי צינית | Jerusalem Talmud Gittin 8:8 | JT Gittin 8:8 (local) has no "צינית" passage. |
 | ye-sha-66a-yt-01 | 66a | מאי תנא אמר שמואל | Jerusalem Talmud Shabbat 6:6 | JT 6:8:2 has Shmuel on the קב as a sandal ("יוצאין בו משום סנדל"), not "מאן תנא … רבי מאיר היא" (Bavli 66a:10); not clean enough. |
 | ye-sha-67b-yt-01 | 67b | אשתה ואותיר | Jerusalem Talmud Berakhot 6:8 | JT Berakhot 6 (curated, local) has no "אשתה ואותיר" passage; the Tosefta row is credited above. |
@@ -146,8 +146,7 @@ The D-071 fetch settles the three queued rows. One corroboration: 56b:14 → JT 
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 38 = unreadable 6 + source/edition/chapter mismatch 31 + likely slip / re-check 1. Recorded only (non-error): 40.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 37 = unreadable 6 + source/edition/chapter mismatch 31 + likely slip / re-check 0. Recorded only (non-error): 40.
 
 - Unreadable / corrupted print (6): `ye-sha-55a-mid-09`, `ye-sha-55b-mid-05`, `ye-sha-62b-mid-04`, `ye-sha-63a-mid-01`, `ye-sha-64a-mid-03`, `ye-sha-68a-yt-03`
 - Source / edition / chapter mismatch (31): `ye-sha-55a-mid-01`, `ye-sha-55a-mid-05`, `ye-sha-55a-mid-06`, `ye-sha-55a-mid-07`, `ye-sha-55a-mid-08`, `ye-sha-55a-yt-01`, `ye-sha-55b-mid-01`, `ye-sha-55b-mid-02`, `ye-sha-55b-mid-03`, `ye-sha-55b-mid-04`, `ye-sha-56b-mid-01`, `ye-sha-56b-mid-02`, `ye-sha-56b-mid-03`, `ye-sha-58a-yt-02`, `ye-sha-58a-yt-03`, `ye-sha-60b-yt-01`, `ye-sha-60b-bv-01`, `ye-sha-60b-mid-01`, `ye-sha-62a-yt-01`, `ye-sha-62b-mid-01`, `ye-sha-62b-yt-01`, `ye-sha-62b-mid-03`, `ye-sha-62b-mid-05`, `ye-sha-63a-bv-01`, `ye-sha-63b-mid-01`, `ye-sha-64a-yt-01`, `ye-sha-64a-yt-02`, `ye-sha-65a-yt-04`, `ye-sha-66a-yt-01`, `ye-sha-67b-yt-01`, `ye-sha-67b-mid-01`
-- Likely slip / re-check (1): `ye-sha-64b-mid-01`

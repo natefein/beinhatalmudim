@@ -7,7 +7,7 @@
   "approvedDate": "2026-12-21",
   "status": "approved",
   "notes": [
-    "60 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
+    "62 net-new parallels and 36 corroborations of existing parallels, each verified against local text (raw/ye-sources/, raw/tk-cache, raw/mh-cache, raw/texts, raw/ye-cache, public/data/yerushalmi); see raw/shabbat-26a-38b.review.md.",
     "Batch 3b (D-052): rows resolved against the texts of the Batch 3 fetch.",
     "Shabbat 30a, 32b, 34b and 35b (Hebrew + English) are in raw/mh-cache for the curated reverses of the Yerushalmi Berakhot pairs.",
     "A corroboration without local target text is made only where an existing Sefaria or Mesoret HaShas link joins the anchor line to the exact section Yefeh Einayim cites (as for Batch 1).",
@@ -1111,6 +1111,60 @@
       "rawCitation": "ויק\"ר פכ\"ז",
       "note": null,
       "verification": "Vayikra Rabbah 27:7: \"אמר רבי ברכיה הן לשון יוני הוא אחד\" (Bavli 31b:3 \"שכן בלשון יוני קורין לאחת הן\"). The print reads פכ\"ז (D-079)."
+    },
+    {
+      "id": "ye-sha-31b-mid-01",
+      "seedIds": [
+        "ye-sha-31b-mid-01"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "31b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 31b:3"
+      },
+      "sourceAnchor": "שכן בלשון יוני",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Bereshit Rabbah 99:7",
+        "work": "Bereshit Rabbah",
+        "section": "99",
+        "startSegment": 7,
+        "endSegment": 7,
+        "heRef": "בראשית רבה צ״ט:ז׳"
+      },
+      "rawCitation": "ב\"ר פצ\"ט",
+      "note": null,
+      "verification": "Bereshit Rabbah 99:7: \"הן גוים כמר מדלי וגו', ומהו הן, לשון יוני הן אחד\" (Bavli 31b:3 \"שכן בלשון יוני קורין לאחת הן\"). The print reads פצ\"ט (D-079); read in the D-079 fetch (D-080)."
+    },
+    {
+      "id": "ye-sha-31b-mid-05",
+      "seedIds": [
+        "ye-sha-31b-mid-05"
+      ],
+      "sourceRef": {
+        "work": "Shabbat",
+        "section": "31b",
+        "startSegment": 3,
+        "endSegment": 3,
+        "canonicalRef": "Shabbat 31b:3"
+      },
+      "sourceAnchor": "שכן בלשון יוני",
+      "category": "yefeh-einayim",
+      "targetCategory": "midrash",
+      "targetRef": {
+        "sefariaRef": "Aggadat Bereshit 15:1",
+        "work": "Aggadat Bereshit",
+        "section": "15",
+        "startSegment": 1,
+        "endSegment": 1,
+        "heRef": "אגדת בראשית ט״ו:א׳"
+      },
+      "rawCitation": "אגד\"ב פט\"ו",
+      "note": null,
+      "verification": "Aggadat Bereshit 15:1: \"הן גור יגור אפס מאותי, מה הוא הן, לשון יונית הן אחד\" (Bavli 31b:3 \"שכן בלשון יוני קורין לאחת הן\"). The print reads אגד\"ב פט\"ו (D-079); read in the D-079 fetch (D-080)."
     },
     {
       "id": "ye-sha-31b-mid-09",

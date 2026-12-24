@@ -1707,3 +1707,30 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - `tests/contrastNotes.test.ts`: 93 notes. `tests/liveYefehEinayim.test.ts`: the counts of the four batches that changed. `tests/liveBaselineParallels.test.ts` (new case): 45b:2 ↔ Beitzah 40a:14 on both sides, with no Yefeh Einayim credit.
   - **376/376** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural, symmetry, collision or category-overlap issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** A shortened citation hides what the author says. Reading the print settled the notes and corrected several earlier misreadings.
+
+#### D-080: The last Shabbat re-check rows, and a first sample of commentaries on Berakhot
+
+- **Date:** 2026-12-24
+- **Extends:** D-012, D-046, D-049, D-052, D-061, D-078, D-079.
+- **Decision:**
+  - **Shabbat.** The three texts of the D-079 fetch settle the last re-check rows, each word for word. 31b:3 → Bereshit Rabbah 99:7 ("ומהו הן, לשון יוני הן אחד") and Aggadat Bereshit 15:1 ("מה הוא הן, לשון יונית הן אחד"). 64b:15 → Sifra, Metzora Parashat Zavim, Chapter 9:12 (the baraita of "זקנים הראשונים").
+  - **Ledger (D-060).** 177 held = 21 unreadable + 156 mismatch + 0 re-check; 343 recorded only.
+  - **Stage 1 sample.** 100 random rows on Berakhot, judged by hand against both passages where the text was local. The rows are in `raw/pilot/`, which is gitignored. Nothing from the sample is in the build.
+
+    | Sample | Rows | Contrast on an existing pair | New pair | New pair, text missing | Corroboration only | Rejected |
+    |---|---|---|---|---|---|---|
+    | Guggenheimer, inside Berakhot | 30 | 19 | – | – | – | 11 |
+    | Guggenheimer, other tractates | 20 | – | 8 | 6 | – | 6 |
+    | *Tosefta Kifshutah* | 50 | 10 | 2 | 1 | 10 | 27 |
+
+  - **Guggenheimer is not a second witness inside Berakhot.** Every amud that he cites there is already paired, and 214 of the 271 whole-amud links between JT and Bavli Berakhot match one of his page references. Those links probably come from his notes. He can prompt a contrast note, but he earns no credit on such a pair.
+  - **Whole-amud pairs.** 271 of the 421 pairs between JT and Bavli Berakhot cover a whole amud. 18 of the 29 usable contrast rows fall on one. A new note needs its pair narrowed to the lines it speaks of.
+  - **False pairs.** JT 9:1:3 → Berakhot 5b is a misread reference: he means Horayot 5b. JT 3:2:3 → Berakhot 19a is doubtful: he says that the two baraitot have nothing in common.
+  - **Attribution.** Both works are CC-BY on Sefaria: "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015" and "Tosefta Kifshuta. Third Augmented Edition, JTS 2001". Notes are written in our own words from both passages.
+  - **Next.** One fetch for all missing pages, then D-081 (gate, attribution, Guggenheimer inside Berakhot), D-082 (his references to other tractates) and D-083 (*Tosefta Kifshutah* and Tosafot on Berakhot). *Mareh HaPanim* follows, from its text and not from links alone.
+- **Totals:**
+    - Shabbat Yefeh Einayim **646** over `2a–157b`.
+    - Yefeh Einayim **938**; **54,416** parallels; 93 contrast notes; **8,456** data files.
+    - `/updates` stays at 2/48.
+- **Tests:** the counts of the two batches that changed (`tests/liveYefehEinayim.test.ts`) and of Shabbat (`tests/ui.test.tsx`). **376/376** pass; typecheck and build are clean; `npm run audit:quality` reports 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** A small sample read by hand shows what each work yields before any code is written for it.

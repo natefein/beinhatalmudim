@@ -29,10 +29,10 @@ const loadBatch = (pages: string) => ({
 /** Batches after 1/1b, with their approved counts (D-050/D-052: 11b–26a, D-051/D-052: 26a–38b, D-054/D-055: 39a–49b, D-056/D-057: 50a–54a, D-058/D-059/D-061: 55a–68a, D-061/D-062: 68b–80a, D-063/D-064/D-065: 80b–98b, D-065: 99a–121b, D-069: 121b–129b, D-073 – D-075: 129b–142b, D-076 – D-077: 142b–157b). */
 const LATER = [
   { ...loadBatch('11b-26a'), decision: 'D-050', entries: 39, corroborations: 40 },
-  { ...loadBatch('26a-38b'), decision: 'D-051', entries: 60, corroborations: 36 },
+  { ...loadBatch('26a-38b'), decision: 'D-051', entries: 62, corroborations: 36 },
   { ...loadBatch('39a-49b'), decision: 'D-054', entries: 19, corroborations: 29 },
   { ...loadBatch('50a-54a'), decision: 'D-056', entries: 13, corroborations: 15 },
-  { ...loadBatch('55a-68a'), decision: 'D-058', entries: 10, corroborations: 32 },
+  { ...loadBatch('55a-68a'), decision: 'D-058', entries: 11, corroborations: 32 },
   { ...loadBatch('68b-80a'), decision: 'D-061', entries: 33, corroborations: 29 },
   { ...loadBatch('80b-98b'), decision: 'D-063', entries: 87, corroborations: 35 },
   { ...loadBatch('99a-121b'), decision: 'D-065', entries: 114, corroborations: 64 },
@@ -156,8 +156,9 @@ describe('Yefeh Einayim on Shabbat 2a–11b (D-048)', () => {
     // the D-072 pass over Batches 9-10 and the D-071 fetch: 13 + 1 on Yerushalmi Shabbat (16:1).
     // Batch 11/11b: 44 + 5 on Yerushalmi Shabbat (D-073) + 18 + 4 on Yerushalmi Shabbat (D-074) + 1 (D-075); Batch 12: 47 + 5 on Yerushalmi Shabbat (2:6, 3:3, 4:1, 14:3; D-076); Batches 12b and 12c: 26, and Shabbat 104b:2 <-> Gittin 19a:8 (D-077); 149b:2 <-> JT Bava Metzia 5:5:8 (D-078);
     // two citations read in the print: 31b:3 -> Vayikra Rabbah 27:7, and 64b:10-11 <-> JT Shabbat 6:5:2 on both sides; 13a:10 -> Sifra, Acharei Mot 13:15;
-    // 45b:2 <-> Beitzah 40a is not in the print and is now a Mesoret HaShas pair (D-079).
-    expect(shabbat.count).toBe(32 + 40 + 53 + 26 + 17 + 8 + 42 + 71 + 121 + 24 + 40 + 14 + 49 + 22 + 1 + 52 + 26 + 1 + 1 + 3 + 1 - 1);
+    // 45b:2 <-> Beitzah 40a is not in the print and is now a Mesoret HaShas pair (D-079);
+    // the D-079 fetch: 31b:3 -> Bereshit Rabbah 99:7 and Aggadat Bereshit 15:1, 64b:15 -> Sifra, Zavim 9:12 (D-080).
+    expect(shabbat.count).toBe(32 + 40 + 53 + 26 + 17 + 8 + 42 + 71 + 121 + 24 + 40 + 14 + 49 + 22 + 1 + 52 + 26 + 1 + 1 + 3 + 1 - 1 + 3);
     expect(cov.tractates.find((t) => t.id === 'berakhot')!.sources.yefehEinayim.progress?.status).toBe('complete');
     expect(ye.entries).toBe(cov.tractates.reduce((n, t) => n + t.sources.yefehEinayim.count, 0));
     expect(amudRangeLabel('2a-157b', 'en')).toBe('2a–157b');

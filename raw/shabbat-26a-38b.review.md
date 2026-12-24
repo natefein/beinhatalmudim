@@ -1,10 +1,10 @@
 # Yefeh Einayim on Shabbat 26a–38b — review (Batch 3)
 
-Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 177 seed rows = 64 behind the 60 net-new parallels + 40 behind the 36 corroborations + 31 still needing verification + 42 recorded only. Status: approved (`raw/shabbat-26a-38b.approved.json`).
+Reviewed 2026-12-21 against local text only (no network): Bavli Shabbat from `raw/ye-sources/` and every cached target. 177 seed rows = 66 behind the 62 net-new parallels + 40 behind the 36 corroborations + 29 still needing verification + 42 recorded only. Status: approved (`raw/shabbat-26a-38b.approved.json`).
 
 Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.json`).
 
-## Net-new parallels (60) — provenance `yefeh-einayim`
+## Net-new parallels (62) — provenance `yefeh-einayim`
 
 | Bavli | Target | Anchor | Evidence |
 |---|---|---|---|
@@ -49,6 +49,8 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 31a:11 | Shemot Rabbah 30:14 | אי יראת ה' | Shemot Rabbah 30:14: "והיה אמונת עתיך וגו' יראת ה' היא אוצרו" (Bavli 31a:10-11). |
 | Shabbat 31b:3 | Midrash Tanchuma, Emor 11:1 | שכן בלשון יוני | Midrash Tanchuma, Emor 11:1: "הן … לשון יוני הוא, הן, חד" (Bavli 31b:3 "שכן בלשון יוני קורין לאחת הן"). |
 | Shabbat 31b:3 | Vayikra Rabbah 27:7 | שכן בלשון יוני | Vayikra Rabbah 27:7: "אמר רבי ברכיה הן לשון יוני הוא אחד" (Bavli 31b:3 "שכן בלשון יוני קורין לאחת הן"). The print reads פכ"ז (D-079). |
+| Shabbat 31b:3 | Bereshit Rabbah 99:7 | שכן בלשון יוני | Bereshit Rabbah 99:7: "הן גוים כמר מדלי וגו', ומהו הן, לשון יוני הן אחד" (Bavli 31b:3 "שכן בלשון יוני קורין לאחת הן"). The print reads פצ"ט (D-079); read in the D-079 fetch (D-080). |
+| Shabbat 31b:3 | Aggadat Bereshit 15:1 | שכן בלשון יוני | Aggadat Bereshit 15:1: "הן גור יגור אפס מאותי, מה הוא הן, לשון יונית הן אחד" (Bavli 31b:3 "שכן בלשון יוני קורין לאחת הן"). The print reads אגד"ב פט"ו (D-079); read in the D-079 fetch (D-080). |
 | Shabbat 31b:9-10 | Midrash Tanchuma, Noach 1:2 | על שלש עבירות | Midrash Tanchuma, Noach 1:2: the three commandments of women and their sources — "נדה … חלה … הדלקת הנר" (Bavli 31b:9-10). |
 | Shabbat 31b:9 | Midrash Tanchuma, Vayigash 1:3 | על שלש עבירות | Midrash Tanchuma, Vayigash 1:3: "על שלש עברות נשים מתות בשעת לדתם. למה בשעת לידתן, שהשטן מקטרג בשעת הסכנה" (Bavli 31b:9). |
 | Shabbat 31b:9-10 | Midrash Tanchuma, Metzora 9:1 | אמר הקב"ה | Midrash Tanchuma, Metzora 9:1: "על שלש עברות נשים מתות בשעת לדתן, על שאינן זהירות בנדה ובחלה ובהדלקת הנר … ושלשתן מן התורה" (Bavli 31b:9-10). |
@@ -110,7 +112,7 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | Shabbat 32b:6 | `p-shabbat-32b.6--pesikta-rabbati-36.1` | שני אלפים וח' מאות | Pesikta Rabbati 36:1: "וכל אחד ואחד מישראל לו שני אלפים ושמונה מאות עבדים שנאמר … אשר יחזיקו עשרה אנשים מכל הלשונות הגוים" (Bavli 32b:6). Yefeh Einayim prints פי"ו; chapter 16 has no such passage, and the wording is in chapter 36 (פל"ו). |
 | Shabbat 35a:6 | `p-shabbat-35a.6--jerusalem-talmud-kilayim-9.3.16` | א"ר חייא הרוצה | JT Kilayim 9:3:16: "אמר רבי חייה בריא כל מי שהוא עולה להר ישימון ומצא כמין כברה בים טיבריא זו היא בורה של מרים" = R. Chiya at Bavli 35a:6. Yefeh Einayim prints ה"ד; Sefaria/Guggenheimer numbering is 9:3:16. |
 
-## Needs verification (31)
+## Needs verification (29)
 
 | Seed | Amud | Anchor | Cited | Why |
 |---|---|---|---|---|
@@ -123,8 +125,6 @@ Seed: 177 citation rows + 3 Tosafot anchors (`raw/shabbat-26a-38b.yefeh-einayim.
 | ye-sha-30a-yt-05 | 30a | אמר לו כי טוב | Jerusalem Talmud Shabbat 2:5 | Local JT Shabbat 2:5 has no "עשה משפט וצדקה" passage. |
 | ye-sha-31a-mid-02 | 31a | דעלך סני לחברך לא תעביד | Sifra, Kedoshim, Chapter 4 | Sifra, Kedoshim, Chapter 4 (local since Batch 3b) has R. Akiva's "ואהבת לרעך כמוך, כלל גדול", not Hillel's "דעלך סני"; the Hillel line is credited at 31a:1 via an existing link. |
 | ye-sha-31a-mid-03 | 31a | אמונת זה סדר זרעים | Shemot Rabbah 19 | Shemot Rabbah 19 (local since Batch 3b) has no matching passage. |
-| ye-sha-31b-mid-01 | 31b | שכן בלשון יוני | Bereshit Rabbah 99 | The print reads ב"ר פצ"ט (D-079). Bereshit Rabbah 99 is not cached, added to the fetch (D-079). |
-| ye-sha-31b-mid-05 | 31b | שכן בלשון יוני | Aggadat Bereshit 15 | The print reads אגד"ב פט"ו, Aggadat Bereshit, not Bamidbar Rabbah (D-079). Aggadat Bereshit 15 is not cached, added to the fetch (D-079). |
 | ye-sha-32a-mid-01 | 32a | נפל תורא | Bereshit Rabbah 91 | Bereshit Rabbah 91 (local) has no "נפל תורא" passage. |
 | ye-sha-32a-yt-01 | 32a | נפל תורא | Jerusalem Talmud Shabbat 2:6 | JT Shabbat 2:6 (local since Batch 3b) has no "נפל תורא" passage. |
 | ye-sha-32a-mid-02 | 32a | לעולם אל יעמוד אדם | Midrash Tanchuma, Vayishlach 8 | Midrash Tanchuma, Vayishlach 8 (local since Batch 3b) has the vow and the crumbling-house lines (used for 32b:2), but not "לעולם אל יעמוד אדם במקום סכנה". |
@@ -179,8 +179,7 @@ The D-071 fetch settles both queued rows. One new parallel: 35a:3 → Sifra, She
 
 ## Ledger buckets
 
-Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 31 = unreadable 4 + source/edition/chapter mismatch 25 + likely slip / re-check 2. Recorded only (non-error): 42.
+Mirrors the Held / Unresolved Citations Ledger in `TASKS.md`. Held 29 = unreadable 4 + source/edition/chapter mismatch 25 + likely slip / re-check 0. Recorded only (non-error): 42.
 
 - Unreadable / corrupted print (4): `ye-sha-32a-mid-04`, `ye-sha-32b-mid-09`, `ye-sha-32b-mid-13`, `ye-sha-35b-yt-03`
 - Source / edition / chapter mismatch (25): `ye-sha-29b-yt-02`, `ye-sha-30a-mid-03`, `ye-sha-30a-mid-05`, `ye-sha-30a-mid-08`, `ye-sha-30a-mid-10`, `ye-sha-30a-mid-13`, `ye-sha-30a-yt-05`, `ye-sha-31a-mid-02`, `ye-sha-31a-mid-03`, `ye-sha-32a-mid-01`, `ye-sha-32a-yt-01`, `ye-sha-32a-mid-02`, `ye-sha-32b-mid-05`, `ye-sha-33b-mid-01`, `ye-sha-33b-mid-02`, `ye-sha-33b-mid-07`, `ye-sha-34b-bv-01`, `ye-sha-35a-mid-07`, `ye-sha-35a-mid-08`, `ye-sha-35a-mid-09`, `ye-sha-35b-bv-01`, `ye-sha-35b-bv-02`, `ye-sha-35b-tos-01`, `ye-sha-35b-yt-04`, `ye-sha-35b-tos-02`
-- Likely slip / re-check (2): `ye-sha-31b-mid-01`, `ye-sha-31b-mid-05`
