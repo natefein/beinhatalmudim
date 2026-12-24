@@ -70,43 +70,6 @@
     "snippetId": "Tosefta Berakhot 4:5"
   },
   {
-    "id": "p-b-35a.1_21--y-6.1.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "35a",
-      "startSegment": 1,
-      "endSegment": 21,
-      "canonicalRef": "Berakhot 35a:1-21"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "6:1",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.2",
-    "reverseId": "p-y-6.1.2--b-35a.1_21",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "חוץ מן היין"
-      }
-    ]
-  },
-  {
     "id": "p-b-35a.1_21--y-7.1.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -142,6 +105,36 @@
         "note": "כשהוא שבע"
       }
     ]
+  },
+  {
+    "id": "p-b-35a.2--y-6.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "35a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Berakhot 35a:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "6:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "מלמד שטעונים",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.2",
+    "reverseId": "p-y-6.1.2--b-35a.2",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-b-35a.2--sifra-kedoshim-section-3-9",
@@ -205,5 +198,36 @@
     "reverseId": "p-bava-metzia-87b.7--b-35a.10_11",
     "snippetId": "Bava Metzia 87b:7",
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-35a.21--y-6.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "35a",
+      "startSegment": 21,
+      "endSegment": 21,
+      "canonicalRef": "Berakhot 35a:21"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "6:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.2",
+    "reverseId": "p-y-6.1.2--b-35a.21",
+    "snippetId": null
   }
 ]

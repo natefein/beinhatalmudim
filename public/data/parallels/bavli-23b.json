@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-23b.1_23--y-2.3.12",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "23b",
-      "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Berakhot 23b:1-23"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "2:3",
-      "startSegment": 12,
-      "endSegment": 12,
-      "canonicalRef": "Jerusalem Talmud Berakhot 2:3:12"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.12",
-    "reverseId": "p-y-2.3.12--b-23b.1_23",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "א\"ר יצחק הנכנס"
-      }
-    ]
-  },
-  {
     "id": "p-b-23b.1_23--y-3.5.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -72,6 +35,37 @@
         "note": "אמר שמואל"
       }
     ]
+  },
+  {
+    "id": "p-b-23b.2--y-2.3.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "23b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Berakhot 23b:2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:3",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:3:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.12",
+    "reverseId": "p-y-2.3.12--b-23b.2",
+    "snippetId": null
   },
   {
     "id": "p-b-23b.2--sukkah-41b.10_11",
@@ -138,6 +132,36 @@
     "reverseId": "p-sanhedrin-85a.5_6--b-23b.6",
     "snippetId": "Sanhedrin 85a:5-6",
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-23b.15--y-2.3.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "23b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Berakhot 23b:15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:3",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:3:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "א\"ר יצחק הנכנס",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.12",
+    "reverseId": "p-y-2.3.12--b-23b.15",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
   },
   {
     "id": "p-b-23b.18_19--sanhedrin-48a.5_6",

@@ -15,6 +15,7 @@ export const PROVENANCE_ORDER: readonly Provenance[] = [
   'mesorat-hashas',
   'tosefta-kifshutah',
   'yefeh-einayim',
+  'guggenheimer',
 ];
 
 const provRank = (p: Provenance): number => {
@@ -34,10 +35,13 @@ export function entryPrimaryAttestation(entry: ParallelEntry): CorroboratingAtte
   const source: Provenance = entry.provenance ?? 'sefaria';
   const ref = cleanMeta(entry.provenanceRef);
   const url = entry.provenanceUrl?.trim() || undefined;
+  // Yefeh Einayim's dibbur hamatchil stays with his mark when the pair merges into one that Sefaria already links (D-081).
+  const note = source === 'yefeh-einayim' ? cleanMeta(entry.sourceAnchor) : undefined;
   return {
     source,
     ...(ref ? { ref } : {}),
     ...(url ? { url } : {}),
+    ...(note ? { note } : {}),
   };
 }
 

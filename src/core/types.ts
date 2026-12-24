@@ -16,7 +16,7 @@ export type ParallelCategory =
  * How a parallel was found (D-026) — tracked separately from its category, so curated sources slot into
  * the four existing groups instead of adding new ones. Omitted on an entry = 'sefaria' (Sefaria's link graph).
  */
-export type Provenance = 'sefaria' | 'mesorat-hashas' | 'yefeh-einayim' | 'tosefta-kifshutah';
+export type Provenance = 'sefaria' | 'mesorat-hashas' | 'yefeh-einayim' | 'tosefta-kifshutah' | 'guggenheimer';
 
 /**
  * Additional independent source that corroborates an already-emitted canonical parallel (D-041).
@@ -28,7 +28,7 @@ export interface CorroboratingAttestation {
   ref?: string;
   /** Direct Sefaria URL to the corroborating comment when available. */
   url?: string;
-  /** Optional dibbur hamatchil or brief scholarly note (e.g. from Yefeh Einayim). */
+  /** Yefeh Einayim's dibbur hamatchil: the words of the Bavli he comments on. Never prose (D-081). */
   note?: string;
 }
 
@@ -102,17 +102,6 @@ export interface Section {
   isLive?: boolean;
 }
 
-/** What a contrast note is about (D-078): the law, who says it, the reason or verse, or the setting and details. */
-export type ContrastKind = 'ruling' | 'names' | 'reason' | 'details';
-
-/** How the two passages of a pair differ (D-078). One neutral text for both directions; it names each source. */
-export interface ContrastNote {
-  kind: ContrastKind;
-  en: string;
-  /** Contains no Latin characters. */
-  he: string;
-}
-
 export interface ParallelEntry {
   /** Deterministic id derived from source + target canonical refs (used in URLs). */
   id: string;
@@ -124,12 +113,8 @@ export interface ParallelEntry {
   sources: ParallelCategory[];
   /** Sefaria link types seen for this pair (informational). */
   linkTypes: string[];
-  /** e.g. "Mishnah Berakhot 1:1" for shared-Mishnah pairs. */
+  /** A bare Mishnah reference on shared-Mishnah pairs, e.g. "Mishnah Berakhot 1:1"; otherwise null. Never prose (D-081). */
   note: string | null;
-  /** Hebrew text of a curated note, shown in the Hebrew interface (D-078). */
-  noteHe?: string;
-  /** Identical on both entries of a pair (D-078). Omitted when the pair has no contrast note. */
-  contrast?: ContrastNote;
   /** Yefeh Einayim dibbur hamatchil, on the entry anchored in the Bavli line it quotes (D-026). */
   sourceAnchor: string | null;
   /** How the link was found (D-026, D-032). Omitted = 'sefaria'; set only for curated/mined sources. */
@@ -232,6 +217,8 @@ export interface TractateCoverage {
     mesoratHashas: CoverageSourceStat;
     toseftaKifshutah: CoverageSourceStat;
     yefehEinayim: CoverageSourceStat;
+    /** Parallels that only Guggenheimer points out (D-081); omitted when there are none. */
+    guggenheimer?: CoverageSourceStat;
   };
 }
 
@@ -267,7 +254,7 @@ export interface CoverageReport {
 }
 
 export type ConnectionCorpus = 'bavli' | 'yerushalmi' | 'tosefta' | 'midrash';
-export type ConnectionProvenanceKey = 'baseline' | 'mesoratHashas' | 'toseftaKifshutah' | 'yefehEinayim';
+export type ConnectionProvenanceKey = 'baseline' | 'mesoratHashas' | 'toseftaKifshutah' | 'yefehEinayim' | 'guggenheimer';
 export type ConnectionCategoryKey = 'sharedMishnah' | 'directTalmud' | 'tosefta' | 'midrash';
 
 export interface ConnectionBookNode {
@@ -293,7 +280,8 @@ export interface ConnectionBookEdge {
   /** Deduplicated unique parallel count (bidirectional pairs counted once). */
   total: number;
   byCategory: Record<ConnectionCategoryKey, number>;
-  byProvenance: Record<ConnectionProvenanceKey, number>;
+  /** `guggenheimer` is present only on an edge that has such a parallel (D-081). */
+  byProvenance: Record<Exclude<ConnectionProvenanceKey, 'guggenheimer'>, number> & { guggenheimer?: number };
   /** Exact sparse counts keyed by "<categoryKey>:<provenanceKey>", present only when an edge spans multiple categories and provenances. */
   byCell?: Partial<Record<`${ConnectionCategoryKey}:${ConnectionProvenanceKey}`, number>>;
   /** Deep link into the comparative reader opening a representative parallel on this edge. */

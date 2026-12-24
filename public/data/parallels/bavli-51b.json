@@ -1,13 +1,43 @@
 [
   {
-    "id": "p-b-51b.1_25--y-7.5.11",
+    "id": "p-b-51b.3--y-7.5.6",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "51b",
-      "startSegment": 1,
-      "endSegment": 25,
-      "canonicalRef": "Berakhot 51b:1-25"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Berakhot 51b:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "7:5",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Berakhot 7:5:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": "ונותן עיניו",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.5.6",
+    "reverseId": "p-y-7.5.6--b-51b.3",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-b-51b.9--y-7.5.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "51b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Berakhot 51b:9"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,45 +57,14 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.5.11",
-    "reverseId": "p-y-7.5.11--b-51b.1_25",
+    "reverseId": "p-y-7.5.11--b-51b.9",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim",
-        "note": "ונותן עיניו"
+        "note": "האוכל ומהלך"
       }
     ]
-  },
-  {
-    "id": "p-b-51b.1_25--y-8.1.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "51b",
-      "startSegment": 1,
-      "endSegment": 25,
-      "canonicalRef": "Berakhot 51b:1-25"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "8:1",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 8:1:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.1.2",
-    "reverseId": "p-y-8.1.2--b-51b.1_25",
-    "snippetId": null
   },
   {
     "id": "p-b-51b.11--y-8.1.1",
@@ -585,6 +584,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.5.22",
     "reverseId": null,
     "snippetId": "Tosefta Berakhot 5:22"
+  },
+  {
+    "id": "p-b-51b.21_22--y-8.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "51b",
+      "startSegment": 21,
+      "endSegment": 22,
+      "canonicalRef": "Berakhot 51b:21-22"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "8:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Berakhot 8:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.1.2",
+    "reverseId": "p-y-8.1.2--b-51b.21_22",
+    "snippetId": null
   },
   {
     "id": "p-b-51b.21_22--tosefta-pesachim-10.2",

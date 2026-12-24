@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-9a.1_29--y-1.1.37",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "9a",
-      "startSegment": 1,
-      "endSegment": 29,
-      "canonicalRef": "Berakhot 9a:1-29"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "1:1",
-      "startSegment": 37,
-      "endSegment": 37,
-      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:37"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.37",
-    "reverseId": "p-y-1.1.37--b-9a.1_29",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "ואלו אכילת פסחים"
-      }
-    ]
-  },
-  {
     "id": "p-b-9a.4--gittin-18b.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -68,6 +31,43 @@
     "reverseId": "p-gittin-18b.7--b-9a.4",
     "snippetId": "Gittin 18b:7",
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-9a.12_14--y-1.1.37",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "9a",
+      "startSegment": 12,
+      "endSegment": 14,
+      "canonicalRef": "Berakhot 9a:12-14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 37,
+      "endSegment": 37,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:37"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.37",
+    "reverseId": "p-y-1.1.37--b-9a.12_14",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ואלו אכילת פסחים"
+      }
+    ]
   },
   {
     "id": "p-b-9a.14--mekhilta-derabbi-shimon-ben-yochai-12.8",

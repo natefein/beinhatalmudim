@@ -67,42 +67,18 @@ export function useSelectedEntry(loc: ReaderLocation) {
   );
 }
 
-/**
- * Dibbur hamatchil and note of a curated parallel (D-027), and the contrast note of any parallel that has one (D-078):
- * quiet lines at the top of the scrolling body, so the sticky title bar and the Diff toggle keep their height.
- */
-function CuratedNote({ entry }: { entry: ParallelEntry }) {
-  const { t, lang, dir } = useI18n();
-  const curated = Boolean(curatedProvenance(entry));
-  const anchor = curated ? entry.sourceAnchor : null;
-  const note = curated ? (lang === 'he' ? entry.noteHe : entry.note) : null;
-  const { contrast } = entry;
-  if (!anchor && !note && !contrast) return null;
+/** The words of the Bavli that a curated source comments on (its dibbur hamatchil, D-027): a citation, never a note. */
+function DibburHamatchil({ entry }: { entry: ParallelEntry }) {
+  const { t, dir } = useI18n();
+  if (!curatedProvenance(entry) || !entry.sourceAnchor) return null;
   return (
-    <div data-curated-note dir={dir} className="mx-3 mb-4 space-y-1 border-s-2 border-rule ps-3 text-sm text-ink-soft">
-      {anchor && (
-        <p>
-          <span className="text-muted">{t.dibburHamatchil}</span>{' '}
-          <bdi dir="rtl" lang="he" className="font-hebrew text-base text-ink">
-            {anchor}
-          </bdi>
-        </p>
-      )}
-      {note && (
-        <p dir={dir} lang={lang}>
-          {note}
-        </p>
-      )}
-      {contrast && (
-        <div data-contrast={contrast.kind} className="pt-0.5">
-          <p className="text-[13px] font-semibold text-ink">
-            <span aria-hidden>≠</span> {t.contrastLabel[contrast.kind]}
-          </p>
-          <p dir={dir} lang={lang} className="leading-normal text-pretty">
-            {contrast[lang]}
-          </p>
-        </div>
-      )}
+    <div data-dibbur-hamatchil dir={dir} className="mx-3 mb-4 border-s-2 border-rule ps-3 text-sm text-ink-soft">
+      <p>
+        <span className="text-muted">{t.dibburHamatchil}</span>{' '}
+        <bdi dir="rtl" lang="he" className="font-hebrew text-base text-ink">
+          {entry.sourceAnchor}
+        </bdi>
+      </p>
     </div>
   );
 }
@@ -297,7 +273,7 @@ export function CompanionPane(props: CompanionPaneProps) {
           </button>
         )}
         {selected.data === null && !selected.loading && <p dir={dir} className="px-3 text-sm text-muted">{t.parallelUnavailable}</p>}
-        {entry && <CuratedNote entry={entry} />}
+        {entry && <DibburHamatchil entry={entry} />}
         {resolved.data && <PassageView resolved={resolved.data} mode={mode} onPivot={onPivot} marks={diffOn && diff && !diff.lowOverlap ? diff.companion : null} />}
         {!resolved.loading && !resolved.data && resolved.error && entry && (
           <PassageView resolved={{ entry, passage: null }} mode={mode} onPivot={onPivot} />

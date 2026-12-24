@@ -1,0 +1,207 @@
+// The commentary audit gate (D-061, D-081), the reviewed Berakhot pairs (D-081), and the rule behind both: the catalog holds
+// references, exact lines and sources, and no prose about what a parallel or a difference means.
+
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+
+import { describe, expect, it } from 'vitest';
+
+import { runCatalogAudit } from '../scripts/audit-catalog-quality';
+import { DROP_CODES, readReviewedPairs, reviewedPairKeys } from '../scripts/lib/reviewedPairs';
+import { type AuditGate, type FlaggedEntry, auditGateViolations, isGated, readAuditGate } from '../scripts/lib/yefehEinayimGate';
+import type { ParallelEntry } from '../src/core/types';
+import { builtFiles } from './helpers/inMemoryData';
+
+const ROOT = resolve(__dirname, '..');
+const RAW = join(ROOT, 'raw');
+const LEND = 'p-shabbat-149b.2--jerusalem-talmud-bava-metzia-5.5.8';
+const ALIGNED = 'p-b-52b.18_19--y-8.4.2';
+
+const byId = new Map<string, ParallelEntry>();
+for (const [path, raw] of builtFiles()) {
+  if (!path.startsWith('parallels/')) continue;
+  for (const e of JSON.parse(raw) as ParallelEntry[]) byId.set(e.id, e);
+}
+
+describe('References only: no editorial prose anywhere (D-081)', () => {
+  /** Every field a parallel may have. A new one must be a reference, a source or an id, never a text of ours. */
+  const FIELDS = new Set([
+    'id', 'sourceRef', 'targetRef', 'category', 'sources', 'linkTypes', 'note', 'sourceAnchor', 'provenance', 'provenanceRef', 'provenanceUrl',
+    'alsoAttestedBy', 'sefariaUrl', 'reverseId', 'snippetId',
+  ]);
+  const REF_FIELDS = new Set(['corpus', 'book', 'sectionId', 'startSegment', 'endSegment', 'canonicalRef', 'heRef']);
+  const MISHNAH_REF = /^Mishnah [A-Z][A-Za-z' ]+ \d+:\d+(-\d+)?(, \d+:\d+(-\d+)?)*$/;
+
+  it('gives a parallel only references, sources and ids', () => {
+    expect(byId.size).toBeGreaterThan(54_000);
+    const extra = new Set<string>();
+    for (const e of byId.values()) {
+      for (const k of Object.keys(e)) if (!FIELDS.has(k)) extra.add(k);
+      for (const r of [e.sourceRef, e.targetRef]) for (const k of Object.keys(r)) if (!REF_FIELDS.has(k)) extra.add(`ref.${k}`);
+      for (const a of e.alsoAttestedBy ?? []) for (const k of Object.keys(a)) if (!['source', 'ref', 'url', 'note'].includes(k)) extra.add(`attestation.${k}`);
+    }
+    expect([...extra]).toEqual([]);
+  });
+
+  it('keeps `note` to a bare Mishnah reference, and a dibbur hamatchil to the Hebrew words it quotes', () => {
+    const prose: string[] = [];
+    for (const e of byId.values()) {
+      if (e.note !== null && !(e.sources.includes('shared-mishnah') && e.note.split('; ').every((n) => MISHNAH_REF.test(n)))) prose.push(`${e.id}: ${e.note}`);
+      for (const quote of [e.sourceAnchor, ...(e.alsoAttestedBy ?? []).map((a) => a.note)]) {
+        if (quote && (/[A-Za-z]/.test(quote) || quote.split(/\s+/).length > 12)) prose.push(`${e.id}: ${quote}`);
+      }
+    }
+    expect(prose).toEqual([]);
+  });
+
+  it('has no note files, note code or note labels left', () => {
+    for (const dir of ['raw/yefeh-einayim', 'raw/guggenheimer', 'scripts/lib']) {
+      expect(readdirSync(join(ROOT, dir)).filter((f) => /contrast/i.test(f)), dir).toEqual([]);
+    }
+    const walk = (dir: string): string[] =>
+      readdirSync(dir, { withFileTypes: true }).flatMap((d) => (d.isDirectory() ? walk(join(dir, d.name)) : [join(dir, d.name)]));
+    for (const f of walk(join(ROOT, 'src'))) {
+      if (/\.(ts|tsx)$/.test(f)) expect(readFileSync(f, 'utf8'), f).not.toMatch(/contrastLabel|contrastCredit|data-contrast|ContrastNote|noteHe|≠/);
+    }
+  });
+
+  it('refuses a prose note in any reviewed batch', () => {
+    const batches = readdirSync(RAW).filter((f) => f.endsWith('.approved.json'));
+    expect(batches.length).toBeGreaterThan(10);
+    for (const f of batches) {
+      const batch = JSON.parse(readFileSync(join(RAW, f), 'utf8')) as { entries: { id: string; note: string | null }[] };
+      expect(batch.entries.filter((e) => e.note !== null || 'noteHe' in e).map((e) => e.id), f).toEqual([]);
+    }
+    expect(existsSync(join(RAW, 'berakhot-d081.approved.json'))).toBe(true);
+  });
+});
+
+describe('Reviewed Berakhot pairs (D-081)', () => {
+  const pairs = readReviewedPairs(RAW);
+  const find = (bavli: string, yerushalmi: string) =>
+    [...byId.values()].filter((e) => {
+      const [b, y] = e.sourceRef.corpus === 'bavli' ? [e.sourceRef, e.targetRef] : [e.targetRef, e.sourceRef];
+      return b.canonicalRef === bavli && y.canonicalRef === yerushalmi;
+    });
+
+  it('gives a code and a reason for every dropped pair, and none of them is built', () => {
+    expect(pairs.dropped).toHaveLength(26);
+    for (const d of pairs.dropped) {
+      expect(DROP_CODES).toContain(d.code);
+      expect(d.reason.length, d.bavli).toBeGreaterThan(40);
+      expect(find(d.bavli, d.yerushalmi), `${d.bavli} <> ${d.yerushalmi}`).toEqual([]);
+    }
+    // Guggenheimer's "5b" is Horayot 5b; his note on 3:2:3 says that the baraita of 19a has nothing in common with it.
+    expect(pairs.dropped.find((d) => d.bavli === 'Berakhot 5b:1-27')).toMatchObject({ yerushalmi: 'Jerusalem Talmud Berakhot 9:1:3', code: 'wrong-page' });
+    expect(pairs.dropped.find((d) => d.yerushalmi.endsWith(' 3:2:3'))).toMatchObject({ bavli: 'Berakhot 19a:1-23', code: 'not-a-parallel' });
+  });
+
+  it('moves every re-anchored pair to its exact lines, on both sides', () => {
+    expect(pairs.reanchored).toHaveLength(236);
+    for (const r of pairs.reanchored) {
+      expect(find(r.from, r.yerushalmi), `${r.from} <> ${r.yerushalmi}`).toEqual([]);
+      const built = find(r.to, r.yerushalmi);
+      expect(built, `${r.to} <> ${r.yerushalmi}`).toHaveLength(2);
+      expect(built.map((e) => e.reverseId).sort()).toEqual(built.map((e) => e.id).sort());
+    }
+  });
+
+  it('credits Guggenheimer only on the 8 pairs that no other source has', () => {
+    const credited = [...byId.values()].filter((e) => e.provenance === 'guggenheimer');
+    expect(credited).toHaveLength(16);
+    for (const a of pairs.added) for (const e of find(a.bavli, a.yerushalmi)) expect(e.provenance, e.id).toBe('guggenheimer');
+    for (const e of credited) expect(e.provenanceRef, e.id).toMatch(/^Guggenheimer on Jerusalem Talmud Berakhot \d+:\d+:\d+$/);
+    // He is not counted as a second witness on a pair that Sefaria already links.
+    expect([...byId.values()].some((e) => e.alsoAttestedBy?.some((x) => x.source === 'guggenheimer'))).toBe(false);
+  });
+});
+
+describe('Yefeh Einayim comments behind a narrowed link (D-081)', () => {
+  const batch = JSON.parse(readFileSync(join(RAW, 'berakhot-d081.approved.json'), 'utf8')) as {
+    entries: { id: string; sourceAnchor: string; sourceRef: { canonicalRef: string }; targetRef: { sefariaRef: string } }[];
+    rejectedFromAutoResolve: { id: string; reason: string }[];
+  };
+  const marked = (e: ParallelEntry) => e.provenance === 'yefeh-einayim' || Boolean(e.alsoAttestedBy?.some((a) => a.source === 'yefeh-einayim'));
+
+  it('keeps his mark on the exact lines of every comment, on both sides', () => {
+    expect(batch.entries).toHaveLength(32);
+    const all = [...byId.values()];
+    for (const b of batch.entries) {
+      const pair = all.filter(
+        (e) =>
+          (e.sourceRef.canonicalRef === b.sourceRef.canonicalRef && e.targetRef.canonicalRef === b.targetRef.sefariaRef) ||
+          (e.targetRef.canonicalRef === b.sourceRef.canonicalRef && e.sourceRef.canonicalRef === b.targetRef.sefariaRef),
+      );
+      expect(pair, b.id).toHaveLength(2);
+      expect(pair.every(marked), b.id).toBe(true);
+    }
+  });
+
+  it('says why each remaining comment has no line of its own', () => {
+    expect(batch.rejectedFromAutoResolve.map((r) => r.id)).toEqual(['ye-ber-15b-yt-01', 'ye-ber-33b-yt-02', 'ye-ber-46a-yt-06', 'ye-ber-63b-yt-01', 'ye-ber-9b-yt-07']);
+    for (const r of batch.rejectedFromAutoResolve) expect(r.reason.length, r.id).toBeGreaterThan(40);
+  });
+});
+
+describe('Commentary audit gate (D-061, D-081)', () => {
+  const gate = readAuditGate(RAW);
+
+  it('passes on the published catalog with 10 low / 4 misaligned pinned and 20 verified counterparts', () => {
+    const audit = runCatalogAudit({ report: false });
+    expect(audit.violations).toEqual([]);
+    expect(gate.pinned.lowOverlap).toHaveLength(10);
+    expect(gate.pinned.misaligned).toHaveLength(4);
+    expect(gate.verifiedCounterparts).toHaveLength(20);
+    expect(gate.verifiedCounterparts[0]!.id).toBe(LEND);
+    expect(gate.verifiedCounterparts.slice(1).every((v) => v.decision === 'D-081')).toBe(true);
+    // Everything flagged is pinned, except the two directions of each verified counterpart and the one verified alignment.
+    expect(audit.misaligned.sort()).toEqual([...gate.pinned.misaligned, ALIGNED].sort());
+    expect(gate.verifiedAlignments!.map((v) => v.id)).toEqual([ALIGNED]);
+    const verified = gate.verifiedCounterparts.flatMap((v) => [v.id, byId.get(v.id)!.reverseId!]);
+    expect(audit.lowOverlap.filter((id) => !gate.pinned.lowOverlap.includes(id)).sort()).toEqual(verified.sort());
+  }, 60_000);
+
+  it('covers Guggenheimer, Tosefta Kifshutah and every pair set by hand, not only Yefeh Einayim', () => {
+    const reviewed = reviewedPairKeys(readReviewedPairs(RAW));
+    const all = [...byId.values()];
+    for (const p of ['yefeh-einayim', 'tosefta-kifshutah', 'guggenheimer'] as const) {
+      const some = all.filter((e) => e.provenance === p);
+      expect(some.length, p).toBeGreaterThan(0);
+      expect(some.every((e) => isGated(e, new Set())), p).toBe(true);
+    }
+    const handSet = all.find((e) => e.id === 'p-b-7a.8--y-1.1.26')!;
+    expect(isGated(handSet, reviewed)).toBe(true);
+    expect(isGated(handSet, new Set())).toBe(false);
+  });
+
+  const entry = byId.get(LEND)!;
+  const exception = gate.verifiedCounterparts[0]!;
+  const only = (over: Partial<AuditGate>): AuditGate => ({ pinned: { lowOverlap: [], misaligned: [] }, verifiedCounterparts: [exception], ...over });
+  const flagged: FlaggedEntry = { entry, sourceText: exception.sourceQuote, targetText: exception.targetQuote };
+
+  it('rejects any other flagged pair, and any pin or exception that is no longer needed', () => {
+    expect(auditGateViolations(only({}), [flagged], [])).toEqual([]);
+    expect(auditGateViolations(only({ verifiedCounterparts: [] }), [flagged], [])).toHaveLength(1);
+    expect(auditGateViolations(only({}), [], [])).toHaveLength(1);
+    expect(auditGateViolations(only({ pinned: { lowOverlap: ['gone'], misaligned: [] } }), [flagged], [])).toHaveLength(1);
+  });
+
+  it('holds a verified counterpart to all of its conditions', () => {
+    // An exception for few shared words does not excuse a misalignment.
+    expect(auditGateViolations(only({}), [flagged], [flagged])).toHaveLength(1);
+    // It needs its decision, citation and question, and quotes that are in the two texts.
+    expect(auditGateViolations(only({ verifiedCounterparts: [{ ...exception, citation: '' }] }), [flagged], [])).toHaveLength(1);
+    expect(auditGateViolations(only({ verifiedCounterparts: [{ ...exception, decision: '' }] }), [flagged], [])).toHaveLength(1);
+    expect(auditGateViolations(only({}), [{ ...flagged, targetText: 'טקסט אחר' }], [])).toHaveLength(1);
+  });
+
+  it('excuses a better-matching neighbour only when that very line is named, with a reason', () => {
+    const alignment = gate.verifiedAlignments![0]!;
+    const shifted: FlaggedEntry = { entry: byId.get(ALIGNED)!, sourceText: '', targetText: '', betterRef: alignment.neighbour };
+    const with_ = (v: typeof alignment) => ({ ...only({ verifiedCounterparts: [] }), verifiedAlignments: [v] });
+    expect(auditGateViolations(with_(alignment), [], [shifted])).toEqual([]);
+    expect(auditGateViolations(with_(alignment), [], [{ ...shifted, betterRef: 'Jerusalem Talmud Berakhot 8:4:3' }])).toHaveLength(1);
+    expect(auditGateViolations(with_({ ...alignment, reason: '' }), [], [shifted])).toHaveLength(1);
+    expect(auditGateViolations(with_(alignment), [], [])).toHaveLength(1);
+  });
+});

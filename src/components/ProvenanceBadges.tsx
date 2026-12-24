@@ -1,16 +1,20 @@
 // Provenance credit & multi-source corroboration badges (D-027, D-032, D-041, D-046).
 // Every parallel shows where it came from (D-046): plain Sefaria-graph entries read "Source: Sefaria link index (…)"
 // or "Source: Shared Mishnah mapping"; single curated entries keep the classic quiet "via …" credit;
-// multi-source corroborated entries render compact inline badges for every attesting source (with clickable TK links).
+// multi-source corroborated entries render compact inline badges for every attesting source (with links to the comment itself for
+// Tosefta Kifshutah and Guggenheimer).
 
 import { entryAttestations, sefariaSourceLabel, useI18n } from '../app/i18n';
-import type { ParallelEntry } from '../core/types';
+import type { ParallelEntry, Provenance } from '../core/types';
 
 interface ProvenanceCreditsProps {
   entry: ParallelEntry;
   /** 'header' prefixes with a quiet middot in the companion title bar; 'card' renders standalone in list cards. */
   placement: 'header' | 'card';
 }
+
+/** Sources whose badge links to the exact comment on Sefaria. */
+const LINKED: ReadonlySet<Provenance> = new Set(['tosefta-kifshutah', 'guggenheimer']);
 
 const badgeCls =
   'inline-flex shrink-0 items-center gap-0.5 rounded border border-rule bg-chrome/60 px-1.5 py-0.5 text-[11px] font-normal not-italic leading-tight text-ink-soft';
@@ -35,7 +39,7 @@ export function ProvenanceCredits({ entry, placement }: ProvenanceCreditsProps) 
     const only = list[0]!;
     if (!only.viaLabel) return null;
     const italic = lang === 'he' ? '' : 'italic';
-    if (only.source === 'tosefta-kifshutah' && only.url) {
+    if (LINKED.has(only.source) && only.url) {
       return (
         <a
           href={only.url}
@@ -68,7 +72,7 @@ export function ProvenanceCredits({ entry, placement }: ProvenanceCreditsProps) 
         </span>
       )}
       {list.map((att) =>
-        att.source === 'tosefta-kifshutah' && att.url ? (
+        LINKED.has(att.source) && att.url ? (
           <a
             key={att.source}
             href={att.url}

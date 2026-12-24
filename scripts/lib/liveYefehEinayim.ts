@@ -36,7 +36,8 @@ export interface LiveYeEntry {
   targetCategory: 'direct-talmud' | 'midrash';
   targetRef: { sefariaRef: string; work: string; section: string; startSegment: number; endSegment: number; heRef?: string };
   rawCitation: string;
-  note: string | null;
+  /** Always null: the catalog holds references, never prose (D-081). */
+  note: null;
 }
 
 export interface LiveYeCorroboration {
@@ -122,7 +123,7 @@ export function buildLiveYefehEinayimEntries(opts: {
       }
       const srcSpan = parseTalmudRef(bundle.bavli, a.sourceRef.canonicalRef);
       if (!srcSpan) throw new LiveYefehEinayimError(`raw/${file}: entry ${a.id} source ${a.sourceRef.canonicalRef} is out of bounds`);
-      const note = a.note?.trim() || null;
+      if (a.note !== null) throw new LiveYefehEinayimError(`raw/${file}: entry ${a.id} has a prose note; the catalog holds references only (D-081)`);
       const bavliSide = { pieces: splitIntoPieces(bundle.bavli, srcSpan), cap: capToFirstSection(bundle.bavli, srcSpan) };
 
       if (a.targetCategory === 'direct-talmud') {
@@ -132,7 +133,7 @@ export function buildLiveYefehEinayimEntries(opts: {
         const tgtSpan = parseTalmudRef(corpus, a.targetRef.sefariaRef);
         if (!tgtSpan) throw new LiveYefehEinayimError(`raw/${file}: entry ${a.id} target ${a.targetRef.sefariaRef} is out of bounds`);
         const otherSide = { pieces: splitIntoPieces(corpus, tgtSpan), cap: capToFirstSection(corpus, tgtSpan) };
-        for (const e of pairEntries('direct-talmud', bavliSide, otherSide, { linkTypes: [], note, provenance: 'yefeh-einayim' })) {
+        for (const e of pairEntries('direct-talmud', bavliSide, otherSide, { linkTypes: [], note: null, provenance: 'yefeh-einayim' })) {
           // The dibbur hamatchil quotes the Bavli line, so only the direction anchored there carries it.
           if (e.sourceRef.book === bundle.bavli.book && e.sourceRef.corpus === 'bavli') e.sourceAnchor = a.sourceAnchor;
           const srcTractate = tractateIdForBookTitle(e.sourceRef.book)!;
@@ -165,7 +166,7 @@ export function buildLiveYefehEinayimEntries(opts: {
           category: 'midrash',
           sources: ['midrash'],
           linkTypes: [],
-          note,
+          note: null,
           sourceAnchor: a.sourceAnchor,
           sefariaUrl: sefariaUrl(target.canonicalRef),
           reverseId: null,

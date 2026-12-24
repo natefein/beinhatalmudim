@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-19b.1--y-3.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "19b",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Berakhot 19b:1"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "3:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 3:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.2.2",
-    "reverseId": "p-y-3.2.2--b-19a.23",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "שורה הרואה פנימה"
-      }
-    ]
-  },
-  {
     "id": "p-b-19b.1--y-3.2.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -59,12 +22,13 @@
       "direct-talmud"
     ],
     "linkTypes": [
+      "",
       "related passage"
     ],
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.2.5",
-    "reverseId": "p-y-3.2.5--b-19a.23",
+    "reverseId": "p-y-3.2.5--b-19b.1",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -106,51 +70,14 @@
     "snippetId": "Tosefta Berakhot 2:10"
   },
   {
-    "id": "p-b-19b.1_17--y-3.1.21",
+    "id": "p-b-19b.3_10--y-3.1.24",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "19b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 19b:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "3:1",
-      "startSegment": 21,
-      "endSegment": 21,
-      "canonicalRef": "Jerusalem Talmud Berakhot 3:1:21"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.21",
-    "reverseId": "p-y-3.1.21--b-19b.1_17",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "בבית הפרס דרבנן"
-      }
-    ]
-  },
-  {
-    "id": "p-b-19b.1_17--y-3.1.24",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "19b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 19b:1-17"
+      "startSegment": 3,
+      "endSegment": 10,
+      "canonicalRef": "Berakhot 19b:3-10"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -170,7 +97,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.24",
-    "reverseId": "p-y-3.1.24--b-19b.1_17",
+    "reverseId": "p-y-3.1.24--b-19b.3_10",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -180,41 +107,35 @@
     ]
   },
   {
-    "id": "p-b-19b.1_17--y-3.2.5",
+    "id": "p-b-19b.6_8--y-3.1.21",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "19b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 19b:1-17"
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Berakhot 19b:6-8"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "3:2",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Berakhot 3:2:5"
+      "sectionId": "3:1",
+      "startSegment": 21,
+      "endSegment": 21,
+      "canonicalRef": "Jerusalem Talmud Berakhot 3:1:21"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
     "linkTypes": [
-      ""
+      "related passage"
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.2.5",
-    "reverseId": "p-y-3.2.5--b-19b.1_17",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "שורה הרואה פנימה"
-      }
-    ]
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.1.21",
+    "reverseId": "p-y-3.1.21--b-19b.6_8",
+    "snippetId": null
   },
   {
     "id": "p-b-19b.12_13--bava-metzia-30a.14_15",

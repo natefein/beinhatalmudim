@@ -62,14 +62,14 @@
     "snippetId": null
   },
   {
-    "id": "p-b-46b.1_15--y-7.5.10",
+    "id": "p-b-46b.2_3--y-7.5.10",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "46b",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Berakhot 46b:1-15"
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Berakhot 46b:2-3"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -89,49 +89,12 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.5.10",
-    "reverseId": "p-y-7.5.10--b-46b.1_15",
+    "reverseId": "p-y-7.5.10--b-46b.2_3",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim",
         "note": "מה הם אומרים"
-      }
-    ]
-  },
-  {
-    "id": "p-b-46b.1_15--y-8.2.13",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "46b",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Berakhot 46b:1-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "8:2",
-      "startSegment": 13,
-      "endSegment": 13,
-      "canonicalRef": "Jerusalem Talmud Berakhot 8:2:13"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.2.13",
-    "reverseId": "p-y-8.2.13--b-46b.1_15",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "מים אחרונים"
       }
     ]
   },
@@ -166,6 +129,43 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.5.5",
     "reverseId": null,
     "snippetId": "Tosefta Berakhot 5:5"
+  },
+  {
+    "id": "p-b-46b.8_12--y-8.2.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "46b",
+      "startSegment": 8,
+      "endSegment": 12,
+      "canonicalRef": "Berakhot 46b:8-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "8:2",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Jerusalem Talmud Berakhot 8:2:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.8.2.13",
+    "reverseId": "p-y-8.2.13--b-46b.8_12",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מים אחרונים"
+      }
+    ]
   },
   {
     "id": "p-b-46b.12--tosefta-berakhot-5.5",

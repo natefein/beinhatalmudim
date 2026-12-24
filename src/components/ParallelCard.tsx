@@ -51,15 +51,6 @@ export function ParallelCard({ entry, mode, onSelect }: { entry: ParallelEntry; 
       {/* Every parallel names its source (D-046). */}
       <div dir={dir} className="-mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 px-3 pb-2.5 text-xs text-muted">
         <ProvenanceCredits entry={entry} placement="card" />
-        {/* The two passages differ (D-078); the note itself opens with the parallel. */}
-        {entry.contrast && (
-          <span
-            data-contrast={entry.contrast.kind}
-            className="inline-flex shrink-0 items-center gap-1 rounded border border-ink-soft/40 bg-white px-1.5 py-0.5 text-[11px] font-medium leading-tight text-ink"
-          >
-            <span aria-hidden>≠</span> {t.contrastLabel[entry.contrast.kind]}
-          </span>
-        )}
       </div>
     </div>
   );

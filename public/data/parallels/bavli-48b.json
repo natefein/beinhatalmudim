@@ -1,79 +1,5 @@
 [
   {
-    "id": "p-b-48b.1_13--y-7.1.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "48b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 48b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "7:1",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Berakhot 7:1:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.1.5",
-    "reverseId": "p-y-7.1.5--b-48b.1_13",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "אותו היום"
-      }
-    ]
-  },
-  {
-    "id": "p-b-48b.1_13--y-7.1.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "48b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 48b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "7:1",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Berakhot 7:1:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.1.6",
-    "reverseId": "p-y-7.1.6--b-48b.1_13",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "אותו היום"
-      }
-    ]
-  },
-  {
     "id": "p-b-48b.1_13--y-7.2.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -157,13 +83,20 @@
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [],
+    "linkTypes": [
+      "related passage"
+    ],
     "note": null,
     "sourceAnchor": "אותו היום",
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.1.5",
     "reverseId": "p-y-7.1.5--b-48b.2",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אותו היום"
+      }
+    ]
   },
   {
     "id": "p-b-48b.2--bamidbar-rabbah-23.7",
@@ -331,14 +264,14 @@
     ]
   },
   {
-    "id": "p-b-48b.7--y-7.1.6",
+    "id": "p-b-48b.7_10--y-7.1.6",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "48b",
       "startSegment": 7,
-      "endSegment": 7,
-      "canonicalRef": "Berakhot 48b:7"
+      "endSegment": 10,
+      "canonicalRef": "Berakhot 48b:7-10"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -352,44 +285,20 @@
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [],
-    "note": null,
-    "sourceAnchor": "ר' יצחק",
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.1.6",
-    "reverseId": "p-y-7.1.6--b-48b.7",
-    "snippetId": null,
-    "provenance": "yefeh-einayim"
-  },
-  {
-    "id": "p-b-48b.9_13--y-1.6.7",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "48b",
-      "startSegment": 9,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 48b:9-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "1:6",
-      "startSegment": 7,
-      "endSegment": 7,
-      "canonicalRef": "Jerusalem Talmud Berakhot 1:6:7"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
     "linkTypes": [
       "related passage"
     ],
     "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.6.7",
-    "reverseId": "p-y-1.6.7--b-48b.9_13",
-    "snippetId": null
+    "sourceAnchor": "ר' יצחק",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.1.6",
+    "reverseId": "p-y-7.1.6--b-48b.7_10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ר' יצחק"
+      }
+    ]
   },
   {
     "id": "p-b-48b.9_13--tosefta-berakhot-3.1",
@@ -485,6 +394,43 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.6.3",
     "reverseId": null,
     "snippetId": "Tosefta Berakhot 6:3"
+  },
+  {
+    "id": "p-b-48b.13--y-1.6.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "48b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Berakhot 48b:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:6",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:6:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": "ומלכות בית דוד",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.6.7",
+    "reverseId": "p-y-1.6.7--b-48b.13",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ומלכות בית דוד"
+      }
+    ]
   },
   {
     "id": "p-b-48b.13--tosefta-berakhot-2.1",

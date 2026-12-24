@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-b-12a.1--y-1.5.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "12a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Berakhot 12a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:5",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:5:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.5.6",
+    "reverseId": "p-y-1.5.6--b-12a.1",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:5:6",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.5.6"
+  },
+  {
     "id": "p-b-12a.1_28--y-1.5.15",
     "sourceRef": {
       "corpus": "bavli",
@@ -37,14 +69,14 @@
     ]
   },
   {
-    "id": "p-b-12a.1_28--y-1.5.4",
+    "id": "p-b-12a.4_8--y-1.5.4",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "12a",
-      "startSegment": 1,
-      "endSegment": 28,
-      "canonicalRef": "Berakhot 12a:1-28"
+      "startSegment": 4,
+      "endSegment": 8,
+      "canonicalRef": "Berakhot 12a:4-8"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -64,81 +96,46 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.5.4",
-    "reverseId": "p-y-1.5.4--b-12a.1_28",
+    "reverseId": "p-y-1.5.4--b-12a.4_8",
+    "snippetId": null
+  },
+  {
+    "id": "p-b-12a.9--y-1.5.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "12a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Berakhot 12a:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:5",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:5:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.5.7",
+    "reverseId": "p-y-1.5.7--b-12a.9",
     "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 1:5:7",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.5.7",
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim",
         "note": "א\"ר חלבו"
       }
     ]
-  },
-  {
-    "id": "p-b-12a.1_28--y-2.1.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "12a",
-      "startSegment": 1,
-      "endSegment": 28,
-      "canonicalRef": "Berakhot 12a:1-28"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "2:1",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 2:1:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.1.2",
-    "reverseId": "p-y-2.1.2--b-11b.1_23",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim"
-      }
-    ]
-  },
-  {
-    "id": "p-b-12a.1_28--y-2.4.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "12a",
-      "startSegment": 1,
-      "endSegment": 28,
-      "canonicalRef": "Berakhot 12a:1-28"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "2:4",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Berakhot 2:4:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.4.6",
-    "reverseId": "p-y-2.4.6--b-12a.1_28",
-    "snippetId": null
   },
   {
     "id": "p-b-12a.13--y-1.5.23",

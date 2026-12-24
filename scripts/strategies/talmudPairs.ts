@@ -19,7 +19,6 @@ export function pairEntries(
   opts: {
     linkTypes: string[];
     note: string | null;
-    noteHe?: string;
     provenance?: Provenance;
     provenanceRef?: string;
     provenanceUrl?: string;
@@ -33,7 +32,6 @@ export function pairEntries(
     sources: [category],
     linkTypes: [...opts.linkTypes].sort(),
     note: opts.note,
-    ...(opts.noteHe ? { noteHe: opts.noteHe } : {}),
     sourceAnchor: null,
     sefariaUrl: sefariaUrl(target.canonicalRef),
     reverseId: parallelId(reverseSource, reverseTarget),

@@ -1658,6 +1658,8 @@ Use this file to record finalized product choices, architectural trade-offs, and
 
 #### D-078: Contrast notes in the reader; the audit gate is enforced
 
+> **Superseded in part by D-081:** the contrast notes, their schema, the "≠" chip and the Hebrew topic notes are removed. The audit gate, the 149b:2 pair and the rule to read the whole entry stay.
+
 - **Date:** 2026-12-23
 - **Extends:** D-027, D-046, D-055, D-061, D-071, D-077.
 - **Decision:**
@@ -1683,6 +1685,8 @@ Use this file to record finalized product choices, architectural trade-offs, and
 - **Reason:** A reader who opens a parallel should see at once that the two sources differ, and how.
 
 #### D-079: The remaining Shabbat contrast notes, read against the print
+
+> **Superseded in part by D-081:** the contrast notes are removed. The new pairs, the corrected credit on 45b:2 and `VERIFIED_SINGLE_LINE_LINKS` stay.
 
 - **Date:** 2026-12-23
 - **Extends:** D-026, D-049, D-055, D-061, D-062, D-077, D-078.
@@ -1727,10 +1731,35 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - **Whole-amud pairs.** 271 of the 421 pairs between JT and Bavli Berakhot cover a whole amud. 18 of the 29 usable contrast rows fall on one. A new note needs its pair narrowed to the lines it speaks of.
   - **False pairs.** JT 9:1:3 → Berakhot 5b is a misread reference: he means Horayot 5b. JT 3:2:3 → Berakhot 19a is doubtful: he says that the two baraitot have nothing in common.
   - **Attribution.** Both works are CC-BY on Sefaria: "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015" and "Tosefta Kifshuta. Third Augmented Edition, JTS 2001". Notes are written in our own words from both passages.
-  - **Next.** One fetch for all missing pages, then D-081 (gate, attribution, Guggenheimer inside Berakhot), D-082 (his references to other tractates) and D-083 (*Tosefta Kifshutah* and Tosafot on Berakhot). *Mareh HaPanim* follows, from its text and not from links alone.
+  - **Next.** One fetch for all missing pages, then D-081 (gate, attribution, Guggenheimer inside Berakhot), D-082 (his references to other tractates) and D-083 (*Tosefta Kifshutah* on Berakhot). *Mareh HaPanim* follows, from its text and not from links alone.
 - **Totals:**
     - Shabbat Yefeh Einayim **646** over `2a–157b`.
     - Yefeh Einayim **938**; **54,416** parallels; 93 contrast notes; **8,456** data files.
     - `/updates` stays at 2/48.
 - **Tests:** the counts of the two batches that changed (`tests/liveYefehEinayim.test.ts`) and of Shabbat (`tests/ui.test.tsx`). **376/376** pass; typecheck and build are clean; `npm run audit:quality` reports 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** A small sample read by hand shows what each work yields before any code is written for it.
+
+#### D-081: References only; exact lines on Berakhot
+
+- **Date:** 2026-12-24
+- **Supersedes:** the prose contrast notes of D-078 and D-079, and the topic notes of the first Berakhot batch (D-026).
+- **Extends:** D-026, D-041, D-046, D-047, D-061, D-078, D-080.
+- **Decision:**
+  - **Reference site only.** The site gives verified parallel links, exact line anchors, scholarly provenance, and visual word and phrase diff highlighting. It does not explain, sort or interpret how two passages agree or disagree. That is left to the reader.
+  - **Removed.** The `contrast` and `noteHe` fields, the "≠" chip, the note above the passage, both note files and their script, 93 published notes, 192 drafts that followed Guggenheimer, and 12 topic notes on Berakhot. `note` stays only as a bare Mishnah reference. The build refuses a reviewed batch with a note.
+  - **Interface text.** About calls the site a reference index and says that it writes no commentary. When two passages share few words, the Diff line now says only that ("Few words in common, so differences are not highlighted"); it used to call the pair "mostly thematic". The homepage says that the words that differ are highlighted.
+  - **Exact lines.** Guggenheimer's notes on JT Berakhot hold 300 references to Bavli Berakhot. Both passages were read for each. `raw/guggenheimer/berakhot-pairs.json` moves **236** links to exact lines. Whole-amud links from Bavli Berakhot to JT Berakhot fall from 279 to 45.
+  - **Dropped links.** **26**, each with a code and a reason: 8 wrong pages (JT 9:1:3 → 5b means Horayot 5b), 12 that are not parallels (JT 3:2:3 → 19a, where he says that the two "have nothing in common"), and 6 duplicates.
+  - **New pairs.** **8** that no other source has, credited "via Guggenheimer" with a link to his passage. He is not listed as a second source on a pair that Sefaria already links (D-080).
+  - **Seven links that were still on a whole amud.** 8:7:2 → 53b:13-16 and 6:1:10 → 33a:35 now have exact lines. 2:4:6 → 14b, 3:5:18 → 25a, 6:1:19 → 37a and 9:2:1 → 58b are dropped. 9:1:3 → 54a is dropped in favour of the exact pair 9:1:2 ↔ 54a:11-13.
+  - **Yefeh Einayim behind a narrowed link.** A whole-amud link had carried the mark of any comment of his on that amud. Narrowing would have lost 41 comments. Each was read again: 12 are kept by widening the link to the neighbouring lines of the same passage (52b:18-19 ↔ JT 8:4:2), and 24 have their own lines. With 8 more comments that the last seven links had carried, `raw/berakhot-d081.approved.json` holds **32** pairs: 18 net-new, and 14 marks on a pair that Sefaria links. Where the printed halakhah number does not fit the words he quotes, the target is the halakhah that has them. The other 5 of the 41 are listed there with reasons.
+  - **Low overlap.** Of the 18 pairs that the gate flagged, 14 are true counterparts, 2 are no longer flagged once their lines were widened, and 2 only share a topic and are dropped (1:2:8 → 21a:7 and 7:5:4 → 50a:14).
+  - **Audit gate.** It now covers Yefeh Einayim, Guggenheimer, *Tosefta Kifshutah* and every pair in the reviewed list. A verified counterpart needs a commentary that links the two passages, the question both address, a quote from each, and approval by name. There are 20. A verified alignment excuses a neighbour that matches better only when that line is named. There is one: 52b:18 quotes the mishnah, JT 8:4:1, before giving its reason.
+  - **Attribution.** About lists the exact editions of both CC-BY works: Guggenheimer (De Gruyter, 1999-2015) and *Tosefta Kifshuta* (Third Augmented Edition, JTS 2001). The site uses their references and none of their commentary.
+  - **Next.** D-082, his 217 unpaired references to other tractates; D-083, the 245 *Tosefta Kifshutah* comments that name both Talmuds; then *Mareh HaPanim*. Tosafot are not mined. The Homepage Preview gets four passages with Diff highlighting and no captions about what differs.
+- **Totals:**
+    - Yefeh Einayim **968** (Shabbat **646** over `2a–157b`); Guggenheimer 16 entries (8 pairs).
+    - **54,395** parallels, 2,157 of them on Berakhot; **8,456** data files. `/updates` stays at 2/48.
+    - 0 external or data requests from `/`, in English and in Hebrew.
+- **Tests:** `tests/auditGate.test.ts` replaces `tests/contrastNotes.test.ts`: no prose in any built file, the reviewed pairs, the comments behind narrowed links, and the gate. **381/381** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** What a similarity or a difference means is for the reader to decide. A reference is useful when it is accurate, points to the exact lines and names its source.

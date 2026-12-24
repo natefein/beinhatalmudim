@@ -7,7 +7,7 @@
 // guard + ±4 local clause transposition), pointing back at the ORIGINAL vocalized characters.
 
 /**
- * Default verbal-overlap share below which a pair is treated as a thematic parallel.
+ * Default verbal-overlap share below which a pair is treated as sharing too few words to compare.
  * Verbal overlap counts only words shared inside runs of 2+ consecutive words (see `phraseWords`):
  * on the Berakhot data, word-order-shuffled pairs (pure chance) stay under ~15% on this measure,
  * while plain LCS overlap of shuffled pairs is 16–28% at the median (D-020).
@@ -468,7 +468,7 @@ export interface HebrewDiffResult {
    * running text. (When the shorter side has fewer than 3 words, common / min is used instead.)
    */
   overlap: number;
-  /** Overlap below the threshold: show the "mostly thematic" note instead of highlights. */
+  /** Overlap below the threshold: show the "few words in common" line instead of highlights. */
   lowOverlap: boolean;
 }
 

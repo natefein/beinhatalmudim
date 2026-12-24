@@ -262,7 +262,8 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
         tr.sources.baseline.count +
         tr.sources.mesoratHashas.count +
         tr.sources.toseftaKifshutah.count +
-        tr.sources.yefehEinayim.count;
+        tr.sources.yefehEinayim.count +
+        (tr.sources.guggenheimer?.count ?? 0);
       expect(catSum).toBe(tr.totalParallels);
       expect(srcSum).toBe(tr.totalParallels);
       expect(tr.sources.baseline.active).toBe(true);

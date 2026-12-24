@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-27b.1_22--y-4.1.32",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "27b",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Berakhot 27b:1-22"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "4:1",
-      "startSegment": 32,
-      "endSegment": 32,
-      "canonicalRef": "Jerusalem Talmud Berakhot 4:1:32"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.32",
-    "reverseId": "p-y-4.1.32--b-27b.1_22",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "התפלל ר' של שבת"
-      }
-    ]
-  },
-  {
     "id": "p-b-27b.1_22--y-4.1.33",
     "sourceRef": {
       "corpus": "bavli",
@@ -74,37 +37,6 @@
     ]
   },
   {
-    "id": "p-b-27b.7--y-4.1.31",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "27b",
-      "startSegment": 7,
-      "endSegment": 7,
-      "canonicalRef": "Berakhot 27b:7"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "4:1",
-      "startSegment": 31,
-      "endSegment": 31,
-      "canonicalRef": "Jerusalem Talmud Berakhot 4:1:31"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.31",
-    "reverseId": "p-y-4.1.31--b-27b.7",
-    "snippetId": null
-  },
-  {
     "id": "p-b-27b.11--bereshit-rabbah-10.8_9",
     "sourceRef": {
       "corpus": "bavli",
@@ -134,6 +66,43 @@
     "reverseId": null,
     "snippetId": "Bereshit Rabbah 10:8-9",
     "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-b-27b.11_12--y-4.1.31",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "27b",
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Berakhot 27b:11-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:1",
+      "startSegment": 31,
+      "endSegment": 31,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:1:31"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.31",
+    "reverseId": "p-y-4.1.31--b-27b.11_12",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בצד עמוד זה"
+      }
+    ]
   },
   {
     "id": "p-b-27b.13--tosefta-berakhot-lieberman-3.2",
@@ -169,6 +138,37 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Berakhot 3:2:1",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.3.2.1"
+  },
+  {
+    "id": "p-b-27b.14--y-4.1.32",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "27b",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Berakhot 27b:14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:1",
+      "startSegment": 32,
+      "endSegment": 32,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:1:32"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.32",
+    "reverseId": "p-y-4.1.32--b-27b.14",
+    "snippetId": null
   },
   {
     "id": "p-b-27b.16_17--bekhorot-36a.13_14",

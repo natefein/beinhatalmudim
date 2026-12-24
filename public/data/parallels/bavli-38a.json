@@ -1,73 +1,5 @@
 [
   {
-    "id": "p-b-38a.1_16--y-6.1.14",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "38a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Berakhot 38a:1-16"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "6:1",
-      "startSegment": 14,
-      "endSegment": 14,
-      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:14"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.14",
-    "reverseId": "p-y-6.1.14--b-38a.1_16",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "טרימא מהו"
-      }
-    ]
-  },
-  {
-    "id": "p-b-38a.1_16--y-6.8.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "38a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Berakhot 38a:1-16"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "6:8",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Berakhot 6:8:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.8.3",
-    "reverseId": "p-y-6.8.3--b-38a.1_16",
-    "snippetId": null
-  },
-  {
     "id": "p-b-38a.5--tosefta-berakhot-lieberman-4.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -103,22 +35,22 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.4.2.2"
   },
   {
-    "id": "p-b-38a.14--y-6.1.9",
+    "id": "p-b-38a.6_9--y-6.1.14",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "38a",
-      "startSegment": 14,
-      "endSegment": 14,
-      "canonicalRef": "Berakhot 38a:14"
+      "startSegment": 6,
+      "endSegment": 9,
+      "canonicalRef": "Berakhot 38a:6-9"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
       "sectionId": "6:1",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:9"
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -129,15 +61,46 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.9",
-    "reverseId": "p-y-6.1.9--b-38a.14",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.14",
+    "reverseId": "p-y-6.1.14--b-38a.6_9",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim",
-        "note": "מה הוא"
+        "note": "טרימא מהו"
       }
     ]
+  },
+  {
+    "id": "p-b-38a.9_13--y-6.8.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "38a",
+      "startSegment": 9,
+      "endSegment": 13,
+      "canonicalRef": "Berakhot 38a:9-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "6:8",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:8:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.8.3",
+    "reverseId": "p-y-6.8.3--b-38a.9_13",
+    "snippetId": null
   },
   {
     "id": "p-b-38a.14--bereshit-rabbah-15.7",
@@ -207,5 +170,42 @@
     "reverseId": null,
     "snippetId": "Midrash Tehillim 104:8",
     "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-b-38a.14_16--y-6.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "38a",
+      "startSegment": 14,
+      "endSegment": 16,
+      "canonicalRef": "Berakhot 38a:14-16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "6:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.9",
+    "reverseId": "p-y-6.1.9--b-38a.14_16",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מה הוא"
+      }
+    ]
   }
 ]

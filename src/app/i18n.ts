@@ -9,7 +9,7 @@
 import { createContext, useContext } from 'react';
 
 import { hebrewNumeral } from '../core/hebrewNumerals';
-import type { ConnectionCorpus, ContrastKind, ParallelCategory, ParallelEntry, Provenance, Talmud } from '../core/types';
+import type { ConnectionCorpus, ParallelCategory, ParallelEntry, Provenance, Talmud } from '../core/types';
 import { targetTalmud } from './categories';
 import { type TractateId, tractateIdForBookTitle } from './tractates';
 
@@ -76,6 +76,7 @@ export interface Messages {
   connectionsProvMesorat: string;
   connectionsProvTk: string;
   connectionsProvYe: string;
+  connectionsProvGuggenheimer: string;
   connectionsReset: string;
   connectionsCorpusName: Record<ConnectionCorpus, string>;
   connectionsRingAria: string;
@@ -168,8 +169,6 @@ export interface Messages {
   sefariaLinkType: Record<SefariaLinkType, string>;
   /** "s.v." before a Yefeh Einayim dibbur hamatchil. */
   dibburHamatchil: string;
-  /** Chip and heading of a contrast note (D-078). */
-  contrastLabel: Record<ContrastKind, string>;
   sameMishnahIn: Record<Talmud, string>;
   // reader
   primaryText: string;
@@ -226,6 +225,8 @@ export interface Messages {
   snapshotExported: (date: string) => string;
   /** Corpus labels in the About license list (D-047). */
   licenseTalmud: Record<Talmud, string>;
+  licenseCommentaries: string;
+  commentariesNotice: string;
   aboutLiveEditionsNote: string;
   aboutLink: string;
   // About dialog
@@ -248,7 +249,7 @@ const en: Messages = {
   homeConnectionsCta: 'Connections Map',
   homeHeadline: 'Read the Bavli and the Yerushalmi together.',
   homeLead:
-    'All 48 tractates, each line opened beside its parallels in the Mishnah, the other Talmud, the Tosefta and the Midrash, with the differences marked.',
+    'All 48 tractates, each line opened beside its parallels in the Mishnah, the other Talmud, the Tosefta and the Midrash, with the words that differ highlighted.',
   homeNavUpdates: 'What’s new',
   homeNavLabel: 'Site',
   homePreviewAria: 'A preview of the reader: Berakhot 30a beside its parallels',
@@ -282,6 +283,7 @@ const en: Messages = {
   connectionsProvMesorat: 'Mesoret HaShas',
   connectionsProvTk: 'Tosefta Kifshutah',
   connectionsProvYe: 'Yefeh Einayim',
+  connectionsProvGuggenheimer: 'Guggenheimer',
   connectionsReset: 'Reset filters',
   connectionsCorpusName: {
     bavli: 'Bavli',
@@ -419,12 +421,14 @@ const en: Messages = {
     'mesorat-hashas': 'via Mesoret HaShas',
     'yefeh-einayim': 'via Yefeh Einayim',
     'tosefta-kifshutah': 'via Tosefta Kifshutah',
+    guggenheimer: 'via Guggenheimer',
   },
   sourceName: {
     sefaria: 'Baseline',
     'mesorat-hashas': 'Mesoret HaShas',
     'yefeh-einayim': 'Yefeh Einayim',
     'tosefta-kifshutah': 'Tosefta Kifshutah',
+    guggenheimer: 'Guggenheimer',
   },
   sourcePrefix: (label) => `Source: ${label}`,
   sefariaLinkIndex: 'Sefaria link index',
@@ -441,7 +445,6 @@ const en: Messages = {
     'ein mishpat': 'Ein Mishpat',
   },
   dibburHamatchil: 's.v.',
-  contrastLabel: { ruling: 'Different ruling', names: 'Different names', reason: 'Different reason', details: 'Different details' },
   sameMishnahIn: { bavli: 'Same Mishnah in the Bavli', yerushalmi: 'Same Mishnah in the Yerushalmi' },
   primaryText: 'Primary text',
   sectionNavigation: (p) => `Section navigation (${p})`,
@@ -468,7 +471,7 @@ const en: Messages = {
   closeParallel: 'Close parallel',
   diff: 'Diff',
   diffTitle: 'Highlight words that differ between the two Hebrew/Aramaic passages',
-  lowOverlap: 'Low verbal overlap, mostly thematic parallel',
+  lowOverlap: 'Few words in common, so differences are not highlighted',
   fromSource: (label, source) => `${label} · from ${source}`,
   allParallels: (n, source) => `← All ${n} parallels for ${source}`,
   parallelUnavailable: 'This parallel is not available.',
@@ -496,6 +499,8 @@ const en: Messages = {
   companionEditions: (n) => `Tosefta & Midrash editions (${n})`,
   snapshotExported: (d) => `Snapshot exported ${d}.`,
   licenseTalmud: { bavli: 'Talmud Bavli', yerushalmi: 'Talmud Yerushalmi' },
+  licenseCommentaries: 'Commentaries (Guggenheimer, Tosefta Kifshutah)',
+  commentariesNotice: 'We use their references to parallel passages, and reproduce none of their commentary.',
   aboutLiveEditionsNote:
     'Live tractates request these same Talmud editions from the Sefaria API, and every parallel lists its own text editions and licenses in the parallel panel.',
   aboutLink: 'About Bein haTalmudim',
@@ -518,7 +523,7 @@ const he: Messages = {
   homeOpen: 'פתח',
   homeConnectionsCta: 'מפת הקשרים',
   homeHeadline: 'הבבלי והירושלמי, זה לצד זה',
-  homeLead: 'כל 48 המסכתות, וכל שורה נפתחת לצד מקבילותיה במשנה, בתלמוד השני, בתוספתא ובמדרש, עם סימון ההבדלים.',
+  homeLead: 'כל 48 המסכתות, וכל שורה נפתחת לצד מקבילותיה במשנה, בתלמוד השני, בתוספתא ובמדרש, עם הדגשת המילים השונות.',
   homeNavUpdates: 'מה חדש',
   homeNavLabel: 'ניווט באתר',
   homePreviewAria: 'תצוגה מקדימה של הקורא: ברכות ל׳ ע״א לצד מקבילותיו',
@@ -552,6 +557,7 @@ const he: Messages = {
   connectionsProvMesorat: 'מסורת הש״ס',
   connectionsProvTk: 'תוספתא כפשוטה',
   connectionsProvYe: 'יפה עיניים',
+  connectionsProvGuggenheimer: 'גוגנהיימר',
   connectionsReset: 'איפוס מסננים',
   connectionsCorpusName: {
     bavli: 'בבלי',
@@ -689,12 +695,14 @@ const he: Messages = {
     'mesorat-hashas': 'עפ״י מסורת הש״ס',
     'yefeh-einayim': 'עפ״י יפה עיניים',
     'tosefta-kifshutah': 'עפ״י תוספתא כפשוטה',
+    guggenheimer: 'עפ״י גוגנהיימר',
   },
   sourceName: {
     sefaria: 'בסיס',
     'mesorat-hashas': 'מסורת הש״ס',
     'yefeh-einayim': 'יפה עיניים',
     'tosefta-kifshutah': 'תוספתא כפשוטה',
+    guggenheimer: 'גוגנהיימר',
   },
   sourcePrefix: (label) => `מקור: ${label}`,
   sefariaLinkIndex: 'מפתח הקישורים של ספריא',
@@ -711,7 +719,6 @@ const he: Messages = {
     'ein mishpat': 'עין משפט',
   },
   dibburHamatchil: 'ד״ה',
-  contrastLabel: { ruling: 'דין שונה', names: 'שמות שונים', reason: 'טעם שונה', details: 'פרטים שונים' },
   sameMishnahIn: { bavli: 'אותה משנה בבבלי', yerushalmi: 'אותה משנה בירושלמי' },
   primaryText: 'הטקסט הראשי',
   sectionNavigation: (p) => `ניווט בין קטעים (${p === 'top' ? 'למעלה' : 'למטה'})`,
@@ -738,7 +745,7 @@ const he: Messages = {
   closeParallel: 'סגירת המקבילה',
   diff: 'השוואה',
   diffTitle: 'הדגשת המילים השונות בין שני הקטעים בעברית ובארמית',
-  lowOverlap: 'חפיפה מילולית נמוכה — מקבילה רעיונית בעיקר',
+  lowOverlap: 'מעט מילים משותפות, ולכן ההבדלים אינם מודגשים',
   fromSource: (label, source) => `${label} · מתוך ${source}`,
   // In right-to-left text "back" points right.
   allParallels: (n, source) => `→ כל ${n} המקבילות ל${source}`,
@@ -767,6 +774,8 @@ const he: Messages = {
   companionEditions: (n) => `מהדורות התוספתא והמדרש (${n})`,
   snapshotExported: (d) => `הנתונים נלקחו מספריא בתאריך ${d}.`,
   licenseTalmud: { bavli: 'תלמוד בבלי', yerushalmi: 'תלמוד ירושלמי' },
+  licenseCommentaries: 'פירושים (גוגנהיימר, תוספתא כפשוטה)',
+  commentariesNotice: 'אנו משתמשים בהפניותיהם למקבילות בלבד, ואיננו מביאים מדברי הפירוש.',
   aboutLiveEditionsNote:
     'המסכתות החיות טוענות את אותן מהדורות תלמוד ישירות מממשק ספריא, וכל מקבילה מפרטת את מהדורות הטקסט ואת רישיונותיהן בחלונית המקבילה.',
   aboutLink: 'אודות בין התלמודים',

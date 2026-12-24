@@ -1,5 +1,5 @@
 // YefehEinayimStrategy: parallels cited by the Yefeh Einayim, from human-approved batch files
-// raw/berakhot-*.approved.json (D-026). Every entry keeps its dibbur hamatchil (sourceAnchor) and note, and is
+// raw/berakhot-*.approved.json (D-026). Every entry keeps its dibbur hamatchil (sourceAnchor) and is
 // tagged provenance 'yefeh-einayim' inside the category of what it points to:
 //   - Yerushalmi Berakhot targets -> 'direct-talmud', a pivotable pair (the anchor stays on the Bavli side)
 //   - Midrash targets             -> 'midrash', a companion snippet (target + 1 line of context);
@@ -20,9 +20,8 @@ export interface ApprovedYefehEinayimEntry {
   targetCategory: 'midrash' | 'direct-talmud';
   targetRef: { sefariaRef: string; work: string; section: string; startSegment?: number; endSegment?: number };
   rawCitation: string;
-  note: string | null;
-  /** Hebrew text of the note; every note has one (D-078). */
-  noteHe?: string;
+  /** Always null: the catalog holds references, never prose (D-081). */
+  note: null;
 }
 
 export interface ApprovedBatch {
@@ -51,9 +50,7 @@ export class YefehEinayimStrategy implements BuildStrategy {
         }
         const srcSpan = parseTalmudRef(ctx.bavli, a.sourceRef.canonicalRef);
         if (!srcSpan) throw new RawDataError(`raw/${file}: entry ${a.id} source ${a.sourceRef.canonicalRef} is out of bounds`);
-        const note = a.note?.trim() || null;
-        const noteHe = a.noteHe?.trim() || undefined;
-        if (Boolean(note) !== Boolean(noteHe)) throw new RawDataError(`raw/${file}: entry ${a.id} needs its note in English and Hebrew`);
+        if (a.note !== null || 'noteHe' in a) throw new RawDataError(`raw/${file}: entry ${a.id} has a prose note; the catalog holds references only (D-081)`);
         ctx.notes.count('yefehEinayim.approvedIn');
 
         if (a.targetCategory === 'direct-talmud') {
@@ -61,7 +58,7 @@ export class YefehEinayimStrategy implements BuildStrategy {
           if (!tgtSpan) throw new RawDataError(`raw/${file}: entry ${a.id} target ${a.targetRef.sefariaRef} is not in Yerushalmi Berakhot`);
           const bavli = { pieces: splitIntoPieces(ctx.bavli, srcSpan), cap: capToFirstSection(ctx.bavli, srcSpan) };
           const yer = { pieces: splitIntoPieces(ctx.yerushalmi, tgtSpan), cap: capToFirstSection(ctx.yerushalmi, tgtSpan) };
-          for (const e of pairEntries('direct-talmud', bavli, yer, { linkTypes: [], note, noteHe, provenance: 'yefeh-einayim' })) {
+          for (const e of pairEntries('direct-talmud', bavli, yer, { linkTypes: [], note: null, provenance: 'yefeh-einayim' })) {
             // The dibbur hamatchil quotes the Bavli line, so only the Bavli-anchored direction carries it.
             if (e.sourceRef.corpus === 'bavli') e.sourceAnchor = a.sourceAnchor;
             out.entries.push(e);
@@ -85,8 +82,7 @@ export class YefehEinayimStrategy implements BuildStrategy {
             category: 'midrash',
             sources: ['midrash'],
             linkTypes: [],
-            note,
-            ...(noteHe ? { noteHe } : {}),
+            note: null,
             sourceAnchor: a.sourceAnchor,
             sefariaUrl: r.snippet.sefariaUrl,
             reverseId: null,

@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-b-21a.1_17--y-1.2.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "21a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 21a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "1:2",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Berakhot 1:2:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.2.8",
-    "reverseId": "p-y-1.2.8--b-21a.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-b-21a.1_17--y-1.2.9",
     "sourceRef": {
       "corpus": "bavli",
@@ -91,117 +60,6 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.3.2",
     "reverseId": "p-y-2.3.2--b-21a.1_17",
     "snippetId": null
-  },
-  {
-    "id": "p-b-21a.1_17--y-4.4.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "21a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 21a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "4:4",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Berakhot 4:4:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.4.5",
-    "reverseId": "p-y-4.4.5--b-21a.1_17",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "ספק התפלל"
-      }
-    ]
-  },
-  {
-    "id": "p-b-21a.1_17--y-4.6.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "21a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 21a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "4:6",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Berakhot 4:6:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.6.5",
-    "reverseId": "p-y-4.6.5--b-21a.1_17",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "אם יכול לחדש בה"
-      }
-    ]
-  },
-  {
-    "id": "p-b-21a.1_17--y-7.1.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "21a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 21a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "7:1",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Berakhot 7:1:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.1.6",
-    "reverseId": "p-y-7.1.6--b-21a.1_17",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "מנין לבהמ\"ז"
-      }
-    ]
   },
   {
     "id": "p-b-21a.3--mekhilta-derabbi-yishmael-tractate-pischa-16.26_27",
@@ -267,6 +125,43 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-b-21a.3_6--y-7.1.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "21a",
+      "startSegment": 3,
+      "endSegment": 6,
+      "canonicalRef": "Berakhot 21a:3-6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "7:1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Berakhot 7:1:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.1.6",
+    "reverseId": "p-y-7.1.6--b-21a.3_6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "מנין לבהמ\"ז"
+      }
+    ]
+  },
+  {
     "id": "p-b-21a.7--y-1.1.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -329,43 +224,6 @@
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim",
-        "note": "ור' יוחנן אמר ולואי"
-      }
-    ]
-  },
-  {
-    "id": "p-b-21a.13--y-4.4.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "21a",
-      "startSegment": 13,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 21a:13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "4:4",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Berakhot 4:4:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.4.4",
-    "reverseId": "p-y-4.4.4--b-21a.13",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
         "note": "ספק התפלל"
       }
     ]
@@ -402,6 +260,80 @@
     "provenance": "yefeh-einayim"
   },
   {
+    "id": "p-b-21a.13_14--y-4.4.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "21a",
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Berakhot 21a:13-14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:4",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:4:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.4.4",
+    "reverseId": "p-y-4.4.4--b-21a.13_14",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ספק התפלל"
+      }
+    ]
+  },
+  {
+    "id": "p-b-21a.14_15--y-4.4.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "21a",
+      "startSegment": 14,
+      "endSegment": 15,
+      "canonicalRef": "Berakhot 21a:14-15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:4",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:4:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.4.5",
+    "reverseId": "p-y-4.4.5--b-21a.14_15",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ונזכר שהתפלל"
+      }
+    ]
+  },
+  {
     "id": "p-b-21a.16--y-4.6.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -430,6 +362,43 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.6.4",
     "reverseId": "p-y-4.6.4--b-21a.16",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "אם יכול לחדש בה"
+      }
+    ]
+  },
+  {
+    "id": "p-b-21a.16--y-4.6.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "21a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Berakhot 21a:16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:6",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:6:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.6.5",
+    "reverseId": "p-y-4.6.5--b-21a.16",
     "snippetId": null,
     "alsoAttestedBy": [
       {

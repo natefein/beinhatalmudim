@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-7a.1_36--y-1.1.26",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "7a",
-      "startSegment": 1,
-      "endSegment": 36,
-      "canonicalRef": "Berakhot 7a:1-36"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "1:1",
-      "startSegment": 26,
-      "endSegment": 26,
-      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:26"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.26",
-    "reverseId": "p-y-1.1.26--b-7a.1_36",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "וכמה רגע כו'"
-      }
-    ]
-  },
-  {
     "id": "p-b-7a.7_9--avodah-zarah-4a.19",
     "sourceRef": {
       "corpus": "bavli",
@@ -68,6 +31,43 @@
     "reverseId": "p-avodah-zarah-4a.19--b-7a.7_9",
     "snippetId": "Avodah Zarah 4a:19",
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-7a.8--y-1.1.26",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "7a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Berakhot 7a:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 26,
+      "endSegment": 26,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:26"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.26",
+    "reverseId": "p-y-1.1.26--b-7a.8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "וכמה רגע כו'"
+      }
+    ]
   },
   {
     "id": "p-b-7a.8--eikhah-rabbah-2.22",

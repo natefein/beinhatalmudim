@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-35b.1_23--y-6.1.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "35b",
-      "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Berakhot 35b:1-23"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "6:1",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.6",
-    "reverseId": "p-y-6.1.6--b-35b.1_23",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "שמן זית"
-      }
-    ]
-  },
-  {
     "id": "p-b-35b.2_3--sanhedrin-102a.11_12",
     "sourceRef": {
       "corpus": "bavli",
@@ -293,6 +256,43 @@
     "reverseId": "p-bava-metzia-87b.22--b-35b.11_12",
     "snippetId": "Bava Metzia 87b:22",
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-35b.13--y-6.1.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "35b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Berakhot 35b:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "6:1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:1:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.1.6",
+    "reverseId": "p-y-6.1.6--b-35b.13",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "שמן זית"
+      }
+    ]
   },
   {
     "id": "p-b-35b.13_14--b-40a.15",

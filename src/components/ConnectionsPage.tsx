@@ -78,12 +78,12 @@ function filteredEdgeWeight(
   if (scope === 'cross' && edge.sameTractate) return 0;
   if (category === 'all' && provenance === 'all') return edge.total;
   if (category !== 'all' && provenance === 'all') return edge.byCategory[category];
-  if (category === 'all' && provenance !== 'all') return edge.byProvenance[provenance];
+  if (category === 'all' && provenance !== 'all') return edge.byProvenance[provenance] ?? 0;
   const cat = category as ConnectionCategoryKey;
   const prov = provenance as ConnectionProvenanceKey;
   if (edge.byCell) return edge.byCell[`${cat}:${prov}`] ?? 0;
   const cVal = edge.byCategory[cat];
-  const pVal = edge.byProvenance[prov];
+  const pVal = edge.byProvenance[prov] ?? 0;
   if (cVal === 0 || pVal === 0) return 0;
   return Math.min(cVal, pVal);
 }
@@ -333,6 +333,7 @@ export function ConnectionsPage({
     { id: 'mesoratHashas', label: t.connectionsProvMesorat },
     { id: 'toseftaKifshutah', label: t.connectionsProvTk },
     { id: 'yefehEinayim', label: t.connectionsProvYe },
+    { id: 'guggenheimer', label: t.connectionsProvGuggenheimer },
   ];
 
   const scopeOptions: { id: ScopeFilter; label: string }[] = [

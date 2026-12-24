@@ -416,7 +416,7 @@
     "snippetId": "Midrash Tanchuma, Beshalach 2"
   },
   {
-    "id": "p-y-2.3.7--b-44b.4",
+    "id": "p-y-2.3.7--b-44b.6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
@@ -429,9 +429,9 @@
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "44b",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Berakhot 44b:4"
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Berakhot 44b:6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -442,9 +442,14 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Berakhot.44b.4",
-    "reverseId": "p-b-44b.4--y-2.3.7",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.44b.6",
+    "reverseId": "p-b-44b.6--y-2.3.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim"
+      }
+    ]
   },
   {
     "id": "p-y-2.3.7--b-60b.6",
@@ -646,7 +651,7 @@
     "snippetId": null
   },
   {
-    "id": "p-y-2.3.12--b-23b.1_23",
+    "id": "p-y-2.3.12--b-23b.15",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
@@ -659,9 +664,39 @@
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "23b",
-      "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Berakhot 23b:1-23"
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Berakhot 23b:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.23b.15",
+    "reverseId": "p-b-23b.15--y-2.3.12",
+    "snippetId": null,
+    "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-y-2.3.12--b-23b.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "2:3",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Berakhot 2:3:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "23b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Berakhot 23b:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -672,17 +707,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Berakhot.23b.1-23",
-    "reverseId": "p-b-23b.1_23--y-2.3.12",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim"
-      }
-    ]
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.23b.2",
+    "reverseId": "p-b-23b.2--y-2.3.12",
+    "snippetId": null
   },
   {
-    "id": "p-y-2.3.13--b-23a.1_21",
+    "id": "p-y-2.3.13--b-23a.21",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
@@ -695,9 +725,9 @@
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "23a",
-      "startSegment": 1,
+      "startSegment": 21,
       "endSegment": 21,
-      "canonicalRef": "Berakhot 23a:1-21"
+      "canonicalRef": "Berakhot 23a:21"
     },
     "category": "direct-talmud",
     "sources": [
@@ -708,12 +738,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Berakhot.23a.1-21",
-    "reverseId": "p-b-23a.1_21--y-2.3.13",
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.23a.21",
+    "reverseId": "p-b-23a.21--y-2.3.13",
     "snippetId": null
   },
   {
-    "id": "p-y-2.3.14--b-23a.1_21",
+    "id": "p-y-2.3.14--b-23a.14_18",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
@@ -726,9 +756,9 @@
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "23a",
-      "startSegment": 1,
-      "endSegment": 21,
-      "canonicalRef": "Berakhot 23a:1-21"
+      "startSegment": 14,
+      "endSegment": 18,
+      "canonicalRef": "Berakhot 23a:14-18"
     },
     "category": "direct-talmud",
     "sources": [
@@ -739,12 +769,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Berakhot.23a.1-21",
-    "reverseId": "p-b-23a.1_21--y-2.3.14",
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.23a.14-18",
+    "reverseId": "p-b-23a.14_18--y-2.3.14",
     "snippetId": null
   },
   {
-    "id": "p-y-2.3.14--b-24a.1_23",
+    "id": "p-y-2.3.14--b-24a.18_21",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
@@ -757,9 +787,9 @@
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "24a",
-      "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Berakhot 24a:1-23"
+      "startSegment": 18,
+      "endSegment": 21,
+      "canonicalRef": "Berakhot 24a:18-21"
     },
     "category": "direct-talmud",
     "sources": [
@@ -770,8 +800,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Berakhot.24a.1-23",
-    "reverseId": "p-b-24a.1_23--y-2.3.14",
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.24a.18-21",
+    "reverseId": "p-b-24a.18_21--y-2.3.14",
     "snippetId": null
   },
   {
@@ -973,7 +1003,7 @@
     "snippetId": "Kohelet Rabbah 4:17:1"
   },
   {
-    "id": "p-y-2.3.18--b-23a.1_21",
+    "id": "p-y-2.3.18--b-23a.5_6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
@@ -986,9 +1016,9 @@
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "23a",
-      "startSegment": 1,
-      "endSegment": 21,
-      "canonicalRef": "Berakhot 23a:1-21"
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Berakhot 23a:5-6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -999,8 +1029,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Berakhot.23a.1-21",
-    "reverseId": "p-b-23a.1_21--y-2.3.18",
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.23a.5-6",
+    "reverseId": "p-b-23a.5_6--y-2.3.18",
     "snippetId": null
   },
   {

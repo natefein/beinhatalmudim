@@ -1,67 +1,5 @@
 [
   {
-    "id": "p-b-42a.1_10--y-6.5.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "42a",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Berakhot 42a:1-10"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "6:5",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Berakhot 6:5:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.5.3",
-    "reverseId": "p-y-6.5.3--b-42a.1_10",
-    "snippetId": null
-  },
-  {
-    "id": "p-b-42a.1_10--y-7.4.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "42a",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Berakhot 42a:1-10"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "7:4",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Berakhot 7:4:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.7.4.5",
-    "reverseId": "p-y-7.4.5--b-42a.1_10",
-    "snippetId": null
-  },
-  {
     "id": "p-b-42a.3--tosefta-berakhot-5.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -92,6 +30,68 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.5.13",
     "reverseId": null,
     "snippetId": "Tosefta Berakhot 5:13"
+  },
+  {
+    "id": "p-b-42a.3_4--y-6.5.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "42a",
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Berakhot 42a:3-4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "6:5",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:5:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.5.3",
+    "reverseId": "p-y-6.5.3--b-42a.3_4",
+    "snippetId": null
+  },
+  {
+    "id": "p-b-42a.7--y-1.1.30",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "42a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Berakhot 42a:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 30,
+      "endSegment": 30,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:30"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.30",
+    "reverseId": "p-y-1.1.30--b-42a.7",
+    "snippetId": null
   },
   {
     "id": "p-b-42a.7--devarim-rabbah-2.10",
@@ -193,37 +193,6 @@
     "sefariaUrl": "https://www.sefaria.org/Tanna_DeBei_Eliyahu_Rabbah.20.1",
     "reverseId": null,
     "snippetId": "Tanna DeBei Eliyahu Rabbah 20:1"
-  },
-  {
-    "id": "p-b-42a.7_8--y-1.1.30",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "42a",
-      "startSegment": 7,
-      "endSegment": 8,
-      "canonicalRef": "Berakhot 42a:7-8"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "1:1",
-      "startSegment": 30,
-      "endSegment": 30,
-      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:30"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.30",
-    "reverseId": "p-y-1.1.30--b-42a.7_8",
-    "snippetId": null
   },
   {
     "id": "p-b-42a.7_8--tosefta-berakhot-5.25",

@@ -137,7 +137,7 @@ describe('diffHebrewLines on Berakhot', () => {
   beforeAll(async () => {
     sifra = await linesFor('bavli', '2a', 13, 13, 'p-b-2a.13--sifra-emor-chapter-4-8');
     mishnah = await linesFor('bavli', '2a', 1, 5, 'p-b-2a.1_5--y-1.1.1');
-    thematic = await linesFor('bavli', '3b', 1, 32, 'p-b-3b.1_32--y-3.1.25');
+    thematic = await linesFor('bavli', '13b', 1, 29, 'p-b-13b.1_29--y-2.3.4');
     tosefta = await linesFor('bavli', '3b', 10, 11, 'p-b-3b.10_11--tosefta-berakhot-1.3');
   });
 
@@ -198,7 +198,7 @@ describe('diffHebrewLines on Berakhot', () => {
     }
   });
 
-  it('flags a thematic parallel (Berakhot 3b:1-32 vs Yerushalmi 3:1:25) as low overlap and highlights nothing', () => {
+  it('flags a thematic parallel (Berakhot 13b:1-29 vs Yerushalmi 2:3:4) as low overlap and highlights nothing', () => {
     const d = diffHebrewLines(thematic.a, thematic.b);
     // Plain LCS finds plenty of scattered common words (את, אמר, רבי...) — chance, not text reuse.
     expect(d.common / Math.min(d.wordsA, d.wordsB)).toBeGreaterThan(LOW_OVERLAP_THRESHOLD);

@@ -1,21 +1,21 @@
 [
   {
-    "id": "p-b-60b.1_13--y-4.2.4",
+    "id": "p-b-60b.1--y-9.4.3",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "60b",
       "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 60b:1-13"
+      "endSegment": 1,
+      "canonicalRef": "Berakhot 60b:1"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "4:2",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Berakhot 4:2:4"
+      "sectionId": "9:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:4:3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -26,9 +26,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.2.4",
-    "reverseId": "p-y-4.2.4--b-60b.1_13",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.4.3",
+    "reverseId": "p-y-9.4.3--b-60b.1",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "הנכנס לבהכ\"ס"
+      }
+    ]
   },
   {
     "id": "p-b-60b.1_13--y-9.3.4",
@@ -68,22 +74,22 @@
     ]
   },
   {
-    "id": "p-b-60b.1_13--y-9.4.3",
+    "id": "p-b-60b.4--y-4.2.4",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "60b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 60b:1-13"
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Berakhot 60b:4"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "9:4",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Berakhot 9:4:3"
+      "sectionId": "4:2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:2:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -93,140 +99,48 @@
       ""
     ],
     "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.4.3",
-    "reverseId": "p-y-9.4.3--b-60b.1_13",
+    "sourceAnchor": "כי מתער",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.2.4",
+    "reverseId": "p-y-4.2.4--b-60b.4",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim",
-        "note": "הנכנס לבהכ\"ס"
+        "note": "כי מתער"
       }
     ]
   },
   {
-    "id": "p-b-60b.1_13--y-9.5.1",
+    "id": "p-b-60b.5--y-9.1.32",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "60b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 60b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "9:5",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:1"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.1",
-    "reverseId": "p-y-9.5.1--b-60b.1_13",
-    "snippetId": null
-  },
-  {
-    "id": "p-b-60b.1_13--y-9.5.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "60b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 60b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "9:5",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.3",
-    "reverseId": "p-y-9.5.3--b-60b.1_13",
-    "snippetId": null
-  },
-  {
-    "id": "p-b-60b.1_13--y-9.5.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "60b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 60b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "9:5",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.4",
-    "reverseId": "p-y-9.5.4--b-60b.1_13",
-    "snippetId": null
-  },
-  {
-    "id": "p-b-60b.1_13--y-9.5.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "60b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Berakhot 60b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "9:5",
       "startSegment": 5,
       "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:5"
+      "canonicalRef": "Berakhot 60b:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:1",
+      "startSegment": 32,
+      "endSegment": 32,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:1:32"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.5",
-    "reverseId": "p-y-9.5.5--b-60b.1_13",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.1.32",
+    "reverseId": "p-y-9.1.32--b-60b.5",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Berakhot 9:1:32",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.1.32"
   },
   {
     "id": "p-b-60b.5--y-9.3.2",
@@ -254,10 +168,16 @@
       "related passage"
     ],
     "note": null,
-    "sourceAnchor": null,
+    "sourceAnchor": "כי לביש",
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.3.2",
     "reverseId": "p-y-9.3.2--b-60b.5",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "כי לביש"
+      }
+    ]
   },
   {
     "id": "p-b-60b.6--y-2.3.7",
@@ -329,6 +249,99 @@
     "snippetId": "Tosefta Berakhot 6:1"
   },
   {
+    "id": "p-b-60b.7--y-9.5.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "60b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Berakhot 60b:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:5",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.1",
+    "reverseId": "p-y-9.5.1--b-60b.7",
+    "snippetId": null
+  },
+  {
+    "id": "p-b-60b.8--y-9.5.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "60b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Berakhot 60b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:5",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.3",
+    "reverseId": "p-y-9.5.3--b-60b.8",
+    "snippetId": null
+  },
+  {
+    "id": "p-b-60b.9--y-9.5.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "60b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Berakhot 60b:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:5",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.4",
+    "reverseId": "p-y-9.5.4--b-60b.9",
+    "snippetId": null
+  },
+  {
     "id": "p-b-60b.9--midrash-tanchuma-yitro-16.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -358,6 +371,37 @@
     "reverseId": null,
     "snippetId": "Midrash Tanchuma, Yitro 16:5",
     "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-b-60b.10_11--y-9.5.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "60b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Berakhot 60b:10-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "9:5",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Berakhot 9:5:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.5",
+    "reverseId": "p-y-9.5.5--b-60b.10_11",
+    "snippetId": null
   },
   {
     "id": "p-b-60b.11--y-9.5.2",

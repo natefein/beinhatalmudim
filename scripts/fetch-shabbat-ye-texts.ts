@@ -1,7 +1,7 @@
 // Batch 1b / 2 / 3 / 4 / 5 / 6 fetch for Yefeh Einayim on Shabbat (D-048 – D-063). Run once from a machine that can reach Sefaria; the build
 // never reads what this writes except the two raw/mh-cache/ files noted below, so re-running it changes no output.
 //
-//   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only bavli|targets|snippets]
+//   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only bavli|targets|snippets|berakhot]
 //
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
@@ -14,6 +14,9 @@
 //                 Shabbat <-> Yerushalmi Berakhot pairs need for their curated reverse snippet (D-026 invariant: every
 //                 other-tractate snippet carries full English). Shabbat 9b/11a are already in raw/tk-cache/, which the
 //                 build's text lookup reads first, so adding them here changes no other parallel.
+//
+//   4. berakhot — the Bavli amudim that Guggenheimer cites in his notes on JT Berakhot (D-081, D-082)
+//                 -> raw/ye-sources/targets/
 //
 // Requests are at least 400 ms apart and retried with back-off on 429 / 5xx; other failures are cached as
 // <file>.error.json (retry with --refetch-errors). --offline only reports what is missing. Sefaria headers come from
@@ -48,7 +51,7 @@ interface SefariaBody {
   versions?: { language?: string; versionTitle?: string; text?: unknown }[];
 }
 interface Job {
-  group: 'bavli' | 'targets' | 'snippets';
+  group: 'bavli' | 'targets' | 'snippets' | 'berakhot';
   label: string;
   /** Absolute cache path without ".json". */
   base: string;
@@ -398,7 +401,7 @@ const MIDRASH_SECTIONS_BATCH12C = [
   'Bereshit Rabbah 36', // 147b חמרא דפורגייתא (printed פל"ג; chapter 33 does not have it)
   'Pirkei DeRabbi Eliezer 28', // 156a אמר לפניו רבש"ע (printed פכ"ז; chapter 27 does not have it)
 ];
-/** D-078: the Bavli's own discussion of Rav's saying in 149b:2, needed for its contrast note. */
+/** D-078: the Bavli's own discussion of Rav's saying in 149b:2, needed to check that pair. */
 const OTHER_BAVLI_D078 = ['Bava Metzia 75a'];
 /** D-079: three Midrash citations read correctly for the first time in the photographed print. */
 const MIDRASH_SECTIONS_D079 = [
@@ -512,6 +515,38 @@ const SIFRA_SECTIONS = [
   'Sifra, Emor, Chapter 13', // 22b מחוץ לפרוכת
 ];
 
+/** D-081 / D-082: amudim that Guggenheimer cites in his notes on JT Berakhot and the cache lacks (Horayot 5b is for 9:1:3). */
+const BERAKHOT_BAVLI = [
+  'Arakhin 32b', 'Avodah Zarah 13a', 'Avodah Zarah 14b', 'Avodah Zarah 16b', 'Avodah Zarah 2a', 'Avodah Zarah 36b', 'Bava Batra 110a',
+  'Bava Batra 16b', 'Bava Kamma 116b', 'Bava Kamma 73b', 'Bekhorot 31b', 'Bekhorot 45b', 'Chullin 105a', 'Chullin 106b',
+  'Chullin 107a', 'Chullin 107b', 'Chullin 26b', 'Chullin 33b', 'Chullin 35b', 'Chullin 56b', 'Chullin 7b',
+  'Chullin 9a', 'Eruvin 46b', 'Eruvin 47a', 'Eruvin 65a', 'Eruvin 96a', 'Gittin 56b', 'Horayot 5b',
+  'Ketubot 5b', 'Kiddushin 34a', 'Kiddushin 44a', 'Megillah 21b', 'Megillah 23a', 'Megillah 27b', 'Menachot 32b',
+  'Menachot 36a', 'Menachot 42b', 'Menachot 43b', 'Menachot 49a', 'Menachot 64b', 'Moed Katan 21a', 'Moed Katan 25b',
+  'Moed Katan 26b', 'Nazir 52b', 'Nedarim 50b', 'Nedarim 56a', 'Niddah 33b', 'Niddah 47a', 'Niddah 65a',
+  'Pesachim 100b', 'Pesachim 101a', 'Pesachim 104a', 'Pesachim 106b', 'Pesachim 22b', 'Pesachim 51b', 'Rosh Hashanah 26a',
+  'Rosh Hashanah 35a', 'Sanhedrin 20a', 'Sanhedrin 21b', 'Sanhedrin 42a', 'Sanhedrin 5b', 'Sanhedrin 6a', 'Sanhedrin 86a',
+  'Sanhedrin 90b', 'Sanhedrin 97a', 'Sanhedrin 97b', 'Shevuot 15b', 'Shevuot 26a', 'Sotah 22b', 'Sotah 38b',
+  'Sotah 39b', 'Sukkah 10b', 'Sukkah 38b', 'Sukkah 42b', 'Tamid 31b', 'Temurah 32b', 'Yevamot 61a',
+  'Yoma 62a', 'Yoma 69b', 'Yoma 77b',
+];
+/** D-081 / D-082: amudim he cites whose Hebrew is cached elsewhere; a Berakhot snippet also needs the English (D-026). */
+const BERAKHOT_BAVLI_ENGLISH = [
+  'Avodah Zarah 4a', 'Avodah Zarah 7b', 'Avodah Zarah 8a', 'Bava Batra 25a', 'Bava Kamma 81b', 'Bava Metzia 33a', 'Beitzah 16a',
+  'Beitzah 29a', 'Chagigah 12a', 'Chagigah 15a', 'Chagigah 20a', 'Chullin 106a', 'Chullin 89a', 'Eruvin 6b',
+  'Ketubot 6b', 'Ketubot 8b', 'Kiddushin 12b', 'Kiddushin 31b', 'Kiddushin 33b', 'Megillah 17b', 'Megillah 18a',
+  'Megillah 18b', 'Megillah 22b', 'Megillah 25a', 'Megillah 28a', 'Megillah 29b', 'Menachot 35b', 'Menachot 43a',
+  'Menachot 44a', 'Menachot 99b', 'Moed Katan 23b', 'Moed Katan 27a', 'Nedarim 87a', 'Niddah 17a', 'Niddah 31a',
+  'Niddah 8a', 'Pesachim 102a', 'Pesachim 103b', 'Pesachim 105b', 'Pesachim 106a', 'Pesachim 114a', 'Pesachim 115a',
+  'Pesachim 117b', 'Pesachim 118a', 'Pesachim 120b', 'Pesachim 53b', 'Pesachim 54a', 'Pesachim 7b', 'Pesachim 93b',
+  'Pesachim 94a', 'Rosh Hashanah 25b', 'Rosh Hashanah 27a', 'Rosh Hashanah 31a', 'Rosh Hashanah 34b', 'Sanhedrin 98b', 'Sotah 13a',
+  'Sotah 17a', 'Sotah 38a', 'Sotah 40a', 'Sukkah 19a', 'Sukkah 26a', 'Sukkah 35b', 'Sukkah 38a',
+  'Sukkah 41b', 'Sukkah 45b', 'Sukkah 46a', 'Taanit 10a', 'Taanit 13a', 'Taanit 13b', 'Taanit 14a',
+  'Taanit 14b', 'Taanit 16a', 'Taanit 25b', 'Taanit 2a', 'Taanit 3b', 'Taanit 6b', 'Yevamot 105b',
+  'Yevamot 96b', 'Yoma 19b', 'Yoma 37a', 'Yoma 37b', 'Yoma 83b', 'Yoma 87b', 'Yoma 88a',
+  'Zevachim 102b',
+];
+
 export function shabbatYeJobs(): Job[] {
   const jobs: Job[] = [];
 
@@ -552,6 +587,8 @@ export function shabbatYeJobs(): Job[] {
   for (const amud of ['9b', '11a']) {
     jobs.push(...davidson('snippets', `Shabbat ${amud}`, join(RAW, MH_CACHE_DIR, mhCacheStem('Shabbat', amud))));
   }
+  for (const ref of BERAKHOT_BAVLI) jobs.push(...davidson('berakhot', ref, join(OUT, 'targets', slug(ref))));
+  for (const ref of BERAKHOT_BAVLI_ENGLISH) jobs.push(davidson('berakhot', ref, join(OUT, 'targets', slug(ref)))[1]!);
   return ONLY ? jobs.filter((j) => j.group === ONLY) : jobs;
 }
 
@@ -613,7 +650,7 @@ async function main() {
     if (r.outcome === 'error' || r.outcome === 'error-cached') problems.push(`${job.label}: ${r.detail}`);
     if (r.outcome === 'missing-offline') problems.push(`${job.label}: not cached (--offline)`);
   }
-  console.log(`\nShabbat Yefeh Einayim texts (${jobs.length} requests${ONLY ? `, --only ${ONLY}` : ''})`);
+  console.log(`\nYefeh Einayim and commentary texts (${jobs.length} requests${ONLY ? `, --only ${ONLY}` : ''})`);
   console.log(
     `  already cached ${tally.cached} · downloaded ${tally.fetched} · errors ${tally.error + tally['error-cached']}` +
       (OFFLINE ? ` · missing ${tally['missing-offline']}` : '') +

@@ -163,6 +163,7 @@ function provenanceKey(prov?: Provenance): ConnectionProvenanceKey {
   if (prov === 'mesorat-hashas') return 'mesoratHashas';
   if (prov === 'tosefta-kifshutah') return 'toseftaKifshutah';
   if (prov === 'yefeh-einayim') return 'yefehEinayim';
+  if (prov === 'guggenheimer') return 'guggenheimer';
   return 'baseline';
 }
 
@@ -344,7 +345,7 @@ export function buildConnectionsGraph(files: Map<string, unknown>): ConnectionsG
     sameTractate: boolean;
     total: number;
     byCategory: Record<ConnectionCategoryKey, number>;
-    byProvenance: Record<ConnectionProvenanceKey, number>;
+    byProvenance: ConnectionBookEdge['byProvenance'];
     byCell: Partial<Record<`${ConnectionCategoryKey}:${ConnectionProvenanceKey}`, number>>;
     sampleReaderPath: string;
     sampleIsSegmented: boolean;
@@ -442,7 +443,7 @@ export function buildConnectionsGraph(files: Map<string, unknown>): ConnectionsG
     acc.byCategory[ck]++;
     for (const pk of provKeys) {
       const cellKey = `${ck}:${pk}` as const;
-      acc.byProvenance[pk]++;
+      acc.byProvenance[pk] = (acc.byProvenance[pk] ?? 0) + 1;
       acc.byCell[cellKey] = (acc.byCell[cellKey] ?? 0) + 1;
     }
   }

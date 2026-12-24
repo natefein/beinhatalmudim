@@ -81,7 +81,7 @@ describe('UI dictionary', () => {
 
   it('translates the filter pills and category names', () => {
     expect(MESSAGES.he.categoryShort).toEqual({ 'shared-mishnah': 'משנה', 'direct-talmud': 'תלמוד', tosefta: 'תוספתא', midrash: 'מדרש' });
-    expect(MESSAGES.he.lowOverlap).toBe('חפיפה מילולית נמוכה — מקבילה רעיונית בעיקר');
+    expect(MESSAGES.he.lowOverlap).toBe('מעט מילים משותפות, ולכן ההבדלים אינם מודגשים');
     expect(MESSAGES.he.diff).toBe('השוואה');
   });
 });

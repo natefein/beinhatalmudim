@@ -37,80 +37,6 @@
     ]
   },
   {
-    "id": "p-b-17a.1_17--y-4.2.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "17a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 17a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "4:2",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Berakhot 4:2:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.2.3",
-    "reverseId": "p-y-4.2.3--b-16b.1_25",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "רב המנונא"
-      }
-    ]
-  },
-  {
-    "id": "p-b-17a.1_17--y-4.2.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "17a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Berakhot 17a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "4:2",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Berakhot 4:2:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.2.6",
-    "reverseId": "p-y-4.2.6--b-17a.1_17",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "רב המנונא"
-      }
-    ]
-  },
-  {
     "id": "p-b-17a.2--y-4.2.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -133,7 +59,8 @@
       "direct-talmud"
     ],
     "linkTypes": [
-      ""
+      "",
+      "related passage"
     ],
     "note": null,
     "sourceAnchor": null,

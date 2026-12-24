@@ -1,50 +1,13 @@
 [
   {
-    "id": "p-b-24b.1_22--y-3.4.8",
+    "id": "p-b-24b.3_6--y-3.5.17",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "24b",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Berakhot 24b:1-22"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "3:4",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Berakhot 3:4:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.4.8",
-    "reverseId": "p-y-3.4.8--b-24b.1_22",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "ומבית הכסא"
-      }
-    ]
-  },
-  {
-    "id": "p-b-24b.1_22--y-3.5.17",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "24b",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Berakhot 24b:1-22"
+      "startSegment": 3,
+      "endSegment": 6,
+      "canonicalRef": "Berakhot 24b:3-6"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -64,7 +27,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.5.17",
-    "reverseId": "p-y-3.5.17--b-24b.1_22",
+    "reverseId": "p-y-3.5.17--b-24b.3_6",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -168,5 +131,42 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.2.1.13",
     "reverseId": "p-y-2.1.13--b-24b.16",
     "snippetId": null
+  },
+  {
+    "id": "p-b-24b.16--y-3.4.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "24b",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Berakhot 24b:16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "3:4",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Berakhot 3:4:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.3.4.8",
+    "reverseId": "p-y-3.4.8--b-24b.16",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ומבית הכסא"
+      }
+    ]
   }
 ]

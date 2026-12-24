@@ -30,7 +30,8 @@ import type {
 } from '../src/core/types';
 import { cleanHebrewText, cleanText, isBlank, plainText } from '../src/lib/sanitizeSefariaText';
 import { contentSequence, contentWords } from './lib/hebrewScoring';
-import { type FlaggedEntry, auditGateViolations, readAuditGate } from './lib/yefehEinayimGate';
+import { readReviewedPairs, reviewedPairKeys } from './lib/reviewedPairs';
+import { type FlaggedEntry, auditGateViolations, isGated, readAuditGate } from './lib/yefehEinayimGate';
 import { parseToseftaRef } from './strategies/toseftaStrategy';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -39,7 +40,7 @@ const PARALLELS_DIR = join(PUBLIC_DATA, 'parallels');
 const RAW_DIR = join(ROOT, 'raw');
 const AUDIT_DIR = join(RAW_DIR, 'audits');
 
-type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim';
+type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim' | 'guggenheimer';
 const ALL_CATEGORIES: readonly ParallelCategory[] = [
   'shared-mishnah',
   'direct-talmud',
@@ -51,6 +52,7 @@ const ALL_PROVENANCES: readonly AuditProvenance[] = [
   'mesorat-hashas',
   'tosefta-kifshutah',
   'yefeh-einayim',
+  'guggenheimer',
 ];
 
 function normProvenance(p: ParallelEntry['provenance']): AuditProvenance {
@@ -546,7 +548,11 @@ function isFormulaicBoilerplate(he: string): boolean {
 }
 
 /** Runs the whole audit and returns the violations of the Yefeh Einayim gate (D-061, D-078). */
-export function runCatalogAudit(opts: { report: boolean }): { lowOverlap: string[]; misaligned: string[]; violations: string[] } {
+export function runCatalogAudit(opts: { report: boolean }): {
+  lowOverlap: string[];
+  misaligned: string[];
+  violations: string[];
+} {
   const t0 = Date.now();
   const store = new OfflineTextStore();
 
@@ -609,7 +615,7 @@ export function runCatalogAudit(opts: { report: boolean }): { lowOverlap: string
       {
         total: 0,
         byCategory: { 'shared-mishnah': 0, 'direct-talmud': 0, tosefta: 0, midrash: 0 },
-        byProvenance: { baseline: 0, 'mesorat-hashas': 0, 'tosefta-kifshutah': 0, 'yefeh-einayim': 0 },
+        byProvenance: { baseline: 0, 'mesorat-hashas': 0, 'tosefta-kifshutah': 0, 'yefeh-einayim': 0, guggenheimer: 0 },
         bothCachedCount: 0,
         sourceCachedCount: 0,
         structuralIssues: 0,
@@ -1101,6 +1107,7 @@ export function runCatalogAudit(opts: { report: boolean }): { lowOverlap: string
   const strongMisalign2Narrow: MisalignItem[] = [];
   const gateLow: FlaggedEntry[] = [];
   const gateMisaligned: FlaggedEntry[] = [];
+  const reviewed = reviewedPairKeys(readReviewedPairs(RAW_DIR));
 
   const coverageByCategory: Record<ParallelCategory, { total: number; bothCached: number }> = {
     'shared-mishnah': { total: 0, bothCached: 0 },
@@ -1113,6 +1120,7 @@ export function runCatalogAudit(opts: { report: boolean }): { lowOverlap: string
     'mesorat-hashas': { total: 0, bothCached: 0 },
     'tosefta-kifshutah': { total: 0, bothCached: 0 },
     'yefeh-einayim': { total: 0, bothCached: 0 },
+    guggenheimer: { total: 0, bothCached: 0 },
   };
 
   // Pre-build lookup of existing (file, seg, targetRef) to check whether snapping collides with an existing parallel.
@@ -1178,7 +1186,7 @@ export function runCatalogAudit(opts: { report: boolean }): { lowOverlap: string
       ts.lowOverlapCount++;
       if (isShortOrBp) ts.lowOverlapBoilerplate++;
       else ts.lowOverlapSubstantive++;
-      if (provenance === 'yefeh-einayim') gateLow.push({ entry, sourceText: srcText, targetText: tgtText });
+      if (isGated(entry, reviewed)) gateLow.push({ entry, sourceText: srcText, targetText: tgtText });
       lowOverlapItems.push({
         tractate,
         category: entry.category,
@@ -1296,7 +1304,7 @@ export function runCatalogAudit(opts: { report: boolean }): { lowOverlap: string
           strongMisalign1Wide.push(best1);
         } else {
           strongMisalign1Narrow.push(best1);
-          if (provenance === 'yefeh-einayim') gateMisaligned.push({ entry, sourceText: srcText, targetText: tgtText });
+          if (isGated(entry, reviewed)) gateMisaligned.push({ entry, sourceText: srcText, targetText: tgtText, betterRef: best1.suggestedRef });
           ts.strongMisalign1Count++;
           if (best1.side === 'source') ts.strongMisalign1Source++;
           else ts.strongMisalign1Target++;
@@ -1981,7 +1989,7 @@ export function runCatalogAudit(opts: { report: boolean }): { lowOverlap: string
   console.log(`  Hygiene: provenance=${t.provenanceHygieneIssues}, meta=${t.metaFieldIssues}, staticHeDisallowed=${textHygiene.staticSectionHeDisallowedTagSegs + textHygiene.staticSnippetHeDisallowedTagSegs}, liveHeBoldAfterSanitize=${textHygiene.liveCachedHeBoldAfterSanitize}`);
   const exceptions = gate.verifiedCounterparts.length;
   console.log(
-    `  Yefeh Einayim gate: ${gate.pinned.lowOverlap.length} low / ${gate.pinned.misaligned.length} misaligned pinned, ${exceptions} verified counterpart${exceptions === 1 ? '' : 's'}, ${gateResult.violations.length} violations`,
+    `  Commentary gate: ${gate.pinned.lowOverlap.length} low / ${gate.pinned.misaligned.length} misaligned pinned, ${exceptions} verified counterpart${exceptions === 1 ? '' : 's'}, ${gateResult.violations.length} violations`,
   );
   for (const v of gateResult.violations) console.error(`    ✗ ${v}`);
   console.log(`  Wrote: ${jsonPath}`);

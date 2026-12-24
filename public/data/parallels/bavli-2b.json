@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-2b.1_19--y-1.1.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "2b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Berakhot 2b:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "1:1",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.2",
-    "reverseId": "p-y-1.1.2--b-2b.1_19",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "משעה שבנ\"א כו' וחכ\"א"
-      }
-    ]
-  },
-  {
     "id": "p-b-2b.4_5--tosefta-berakhot-1.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -67,6 +30,43 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.1.1",
     "reverseId": null,
     "snippetId": "Tosefta Berakhot 1:1"
+  },
+  {
+    "id": "p-b-2b.5_8--y-1.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "2b",
+      "startSegment": 5,
+      "endSegment": 8,
+      "canonicalRef": "Berakhot 2b:5-8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "1:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Berakhot 1:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1.2",
+    "reverseId": "p-y-1.1.2--b-2b.5_8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "משעה שבנ\"א כו' וחכ\"א"
+      }
+    ]
   },
   {
     "id": "p-b-2b.8--y-1.1.5",

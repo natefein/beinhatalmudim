@@ -201,6 +201,9 @@ describe('Sources and licenses in About (D-047)', () => {
     expect(lic.textContent).toContain('Talmud Yerushalmi:');
     expect(lic.textContent).toContain('Guggenheimer');
     expect(lic.textContent).toContain('(CC-BY)');
+    // D-081: the two CC-BY commentaries, by their exact edition titles
+    expect(lic.textContent).toContain('The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (CC-BY); Tosefta Kifshuta. Third Augmented Edition, JTS 2001 (CC-BY)');
+    expect(lic.textContent).toContain('reproduce none of their commentary');
     expect(lic.textContent).toContain('Live tractates request these same Talmud editions from the Sefaria API');
     expect(lic.textContent).toMatch(/Snapshot exported \d{4}-\d{2}-\d{2}\./);
     expect(lic.textContent).not.toMatch(/unknown/i);
@@ -543,8 +546,8 @@ describe('Reader', () => {
     await waitFor(() => expect(path()).toBe('/bavli/berakhot/2b'));
   });
 
-  it('puts a whole-section parallel in the right margin rail beside line 1, never above the text (34b, D-046)', async () => {
-    renderAt('/bavli/34b');
+  it('puts a whole-section parallel in the right margin rail beside line 1, never above the text (17b, D-046)', async () => {
+    renderAt('/bavli/17b');
     const badge = await waitFor(() => {
       const b = primary().querySelector<HTMLButtonElement>('button[data-whole="true"]');
       expect(b).toBeTruthy();
@@ -566,7 +569,7 @@ describe('Reader', () => {
     // Opening it names the whole amud in the companion
     fireEvent.click(badge);
     const companion = await screen.findByRole('complementary');
-    await waitFor(() => expect(companion.querySelector('[data-companion-header]')!.textContent).toContain('Berakhot 34b (whole amud)'));
+    await waitFor(() => expect(companion.querySelector('[data-companion-header]')!.textContent).toContain('Berakhot 17b (whole amud)'));
     // and the chapter ends with the hadran divider
     expect(screen.getByRole('separator', { name: 'End of chapter' })).toBeTruthy();
   });
@@ -678,11 +681,11 @@ describe('Highlight differences toggle', () => {
   });
 
   it('pins the low-overlap note in the companion title bar, not the scrolling body', async () => {
-    await openReady('/bavli/3b?span=1-32&parallel=p-b-3b.1_32--y-3.1.25&cat=direct-talmud');
+    await openReady('/bavli/13b?span=1-29&parallel=p-b-13b.1_29--y-2.3.4&cat=direct-talmud');
     expect(within(companion()).queryByRole('note')).toBeNull();
     fireEvent.click(diffButton()!);
     const note = await within(companion()).findByRole('note');
-    expect(note.textContent).toBe('Low verbal overlap, mostly thematic parallel');
+    expect(note.textContent).toBe('Few words in common, so differences are not highlighted');
     // inside the fixed header with the citation, outside the scrollable body
     const header = note.closest('[data-companion-header]')!;
     expect(header).toBeTruthy();
@@ -883,22 +886,46 @@ describe('Interface language (ע / E)', () => {
 
   it('translates the companion pane: citation, subtitle, Diff toggle, thematic note, close button', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
-    renderAt('/bavli/3b?span=1-32&parallel=p-b-3b.1_32--y-3.1.25&cat=direct-talmud');
+    renderAt('/bavli/13b?span=1-29&parallel=p-b-13b.1_29--y-2.3.4&cat=direct-talmud');
     const header = (await waitFor(() => document.querySelector<HTMLElement>('[data-companion-header]')))!;
-    await waitFor(() => expect(header.textContent).toContain('ירושלמי ברכות ג׳:א׳:כ״ה'));
+    await waitFor(() => expect(header.textContent).toContain('ירושלמי ברכות ב׳:ג׳:ד׳'));
     // Target-aware label (D-027): a Yerushalmi target reads "parallel in the Yerushalmi".
-    // 3b:1-32 covers the whole amud, so the citation names it (D-046)
-    expect(header.textContent).toContain('מקבילה בירושלמי · מתוך ברכות ג׳ ע״ב (כל העמוד)');
+    // 13b:1-29 covers the whole amud, so the citation names it (D-046)
+    expect(header.textContent).toContain('מקבילה בירושלמי · מתוך ברכות י״ג ע״ב (כל העמוד)');
     expect(within(header).getByRole('button', { name: 'סגירת המקבילה' })).toBeTruthy();
     const diff = await within(header).findByRole('button', { name: /השוואה/ });
     expect(diff.getAttribute('title')).toBe('הדגשת המילים השונות בין שני הקטעים בעברית ובארמית');
     fireEvent.click(diff);
     const note = await within(header).findByRole('note');
-    expect(note.textContent).toBe('חפיפה מילולית נמוכה — מקבילה רעיונית בעיקר');
+    expect(note.textContent).toBe('מעט מילים משותפות, ולכן ההבדלים אינם מודגשים');
     expect(note.getAttribute('dir')).toBe('rtl');
     expect(screen.getByRole('button', { name: 'פתח כטקסט ראשי' })).toBeTruthy();
     expect(screen.getByRole('link', { name: /צפייה בספריא/ })).toBeTruthy();
     expect(header.textContent).not.toMatch(/[A-Za-z]/);
+  });
+
+  it('credits Guggenheimer only on a pair that no other source has, by a link, and adds no note to any pair (D-081)', async () => {
+    // A pair that Sefaria links: his references set its lines, but he gets no second-witness credit.
+    renderAt('/bavli/7a?span=8&parallel=p-b-7a.8--y-1.1.26&cat=direct-talmud');
+    await waitFor(() => expect(document.querySelector('[data-companion-header]')?.textContent).toContain('Yerushalmi Berakhot 1:1:26'));
+    expect(document.querySelector('[data-contrast]')).toBeNull();
+    expect(document.body.textContent).not.toContain('≠');
+    expect(document.querySelector('[data-companion-header] [data-provenance="guggenheimer"]')).toBeNull();
+    cleanup();
+    // A pair that only he points out: the badge links to his note's passage on Sefaria.
+    renderAt('/bavli/61b?span=9&parallel=p-b-61b.9--y-9.5.9&cat=direct-talmud');
+    const badge = await waitFor(() => {
+      const b = document.querySelector<HTMLAnchorElement>('[data-companion-header] a[data-provenance="guggenheimer"]');
+      expect(b).toBeTruthy();
+      return b!;
+    });
+    expect(badge.textContent).toContain('Guggenheimer 9:5');
+    expect(badge.getAttribute('href')).toBe('https://www.sefaria.org/Jerusalem_Talmud_Berakhot.9.5.9');
+    cleanup();
+    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
+    renderAt('/bavli/61b?span=9&parallel=p-b-61b.9--y-9.5.9&cat=direct-talmud');
+    await waitFor(() => expect(document.querySelector('[data-companion-header]')?.textContent).toContain('גוגנהיימר ט׳:ה׳'));
+    expect(document.querySelector('[data-companion-header]')!.textContent).not.toMatch(/[A-Za-z]/);
   });
 
   it('uses Sefaria’s Hebrew citation for Midrash and translates the list view and Sefaria link', async () => {
@@ -949,6 +976,8 @@ describe('Interface language (ע / E)', () => {
     expect(ids).toContain('CC-BY-NC');
     expect(ids).toContain('Guggenheimer');
     expect(ids).toContain('(CC-BY)');
+    expect(ids).toContain('Tosefta Kifshuta. Third Augmented Edition, JTS 2001 (CC-BY)');
+    expect(lic.textContent).toContain('פירושים (גוגנהיימר, תוספתא כפשוטה)');
     // Outside those LTR identifiers, the Hebrew About contains zero Latin letters
     const body = d.querySelector('[data-about-body="he"]')!.cloneNode(true) as HTMLElement;
     body.querySelectorAll('bdi[lang="en"]').forEach((e) => e.remove());
@@ -1322,17 +1351,16 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     );
   });
 
-  it('credits Yefeh Einayim and shows its dibbur hamatchil and note below the title bar (English and Hebrew)', async () => {
+  it('credits Yefeh Einayim and shows only its dibbur hamatchil below the title bar (English and Hebrew)', async () => {
     const url = '/bavli/3b?span=29&parallel=p-b-3b.29--ruth-rabbah-6.1&cat=midrash';
     renderAt(url);
     let h = await header();
     await waitFor(() => expect(h.textContent).toContain('Ruth Rabbah 6:1'));
     expect(h.textContent).toContain('Midrash · from Berakhot 3b:29');
     expect(h.querySelector('[data-provenance="yefeh-einayim"]')!.textContent).toBe('· via Yefeh Einayim');
-    let note = await waitFor(() => companion().querySelector<HTMLElement>('[data-curated-note]')!);
+    let note = await waitFor(() => companion().querySelector<HTMLElement>('[data-dibbur-hamatchil]')!);
     expect(note.closest('[data-companion-header]')).toBeNull(); // in the scrolling body, not the sticky bar
-    expect(note.textContent).toContain('s.v. דא"ר אחא');
-    expect(note.textContent).toContain("David's harp at midnight");
+    expect(note.textContent).toBe('s.v. דא"ר אחא'); // the words he comments on, and no summary of ours (D-081)
     expect(note.querySelector('[lang="he"]')!.getAttribute('dir')).toBe('rtl');
     cleanup();
 
@@ -1341,12 +1369,9 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     h = await header();
     await waitFor(() => expect(h.textContent).toContain('רות רבה'));
     expect(h.querySelector('[data-provenance="yefeh-einayim"]')!.textContent).toBe('· עפ״י יפה עיניים');
-    note = await waitFor(() => companion().querySelector<HTMLElement>('[data-curated-note]')!);
-    expect(note.textContent).toContain('ד״ה דא"ר אחא');
+    note = await waitFor(() => companion().querySelector<HTMLElement>('[data-dibbur-hamatchil]')!);
+    expect(note.textContent).toBe('ד״ה דא"ר אחא');
     expect(note.getAttribute('dir')).toBe('rtl');
-    // The note is in Hebrew too (D-078).
-    expect(note.textContent).toContain('כינורו של דוד בחצות הלילה');
-    expect(note.textContent).not.toMatch(/[A-Za-z]/);
   });
 
   it('credits Mesoret HaShas in Hebrew, and names the Shared Mishnah mapping as the source of a Sefaria-graph pair (D-046)', async () => {
@@ -1363,7 +1388,7 @@ describe('Mesoret HaShas and Yefeh Einayim in the reader', () => {
     const plain = await header();
     await waitFor(() => expect(plain.textContent).toContain('Yerushalmi Berakhot 1:1:1'));
     expect(plain.querySelector('[data-provenance="sefaria"]')!.textContent).toBe('· Source: Shared Mishnah mapping');
-    expect(document.querySelector('[data-curated-note]')).toBeNull();
+    expect(document.querySelector('[data-dibbur-hamatchil]')).toBeNull();
   });
 });
 
@@ -2714,45 +2739,13 @@ describe('Yefeh Einayim on Shabbat (D-048)', () => {
     );
   };
 
-  it('shows the contrast chip on the card and the same note above the passage from both sides, in English and Hebrew (D-078)', async () => {
-    const list = '/bavli/shabbat/65b?span=10&cat=shared-mishnah';
-    const fromBavli = `${list}&parallel=p-shabbat-65b.10--jerusalem-talmud-shabbat-6.8.1`;
-    const fromYerushalmi = '/yerushalmi/shabbat/6:8?span=1&parallel=p-jerusalem-talmud-shabbat-6.8.1--shabbat-65b.10&cat=shared-mishnah';
-    const read = async (url: string) => {
-      renderShabbat(url);
-      const note = await waitFor(() => {
-        const el = document.querySelector<HTMLElement>('[data-curated-note] [data-contrast="names"]');
-        expect(el).toBeTruthy();
-        return el!;
-      });
-      expect(note.closest('[data-companion-header]')).toBeNull();
-      const text = note.textContent;
-      cleanup();
-      return text;
-    };
-
-    const en = await read(fromBavli);
-    expect(en).toContain('≠ Different names');
-    expect(en).toContain('In the Bavli’s mishnah R. Meir');
-    expect(await read(fromYerushalmi)).toBe(en);
-    renderShabbat(list);
-    await waitFor(() => expect(document.querySelector('[data-group] [data-contrast="names"]')?.textContent).toBe('≠ Different names'));
-    cleanup();
-
-    window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
-    const he = await read(fromBavli);
-    expect(he).toContain('≠ שמות שונים');
-    expect(he).not.toMatch(/[A-Za-z]/);
-    expect(await read(fromYerushalmi)).toBe(he);
-  });
-
   it('credits a new Shabbat parallel to Yefeh Einayim with its dibbur hamatchil, in English and Hebrew', async () => {
     const url = '/bavli/shabbat/2a?span=3&parallel=p-shabbat-2a.3--jerusalem-talmud-shabbat-1.1.17&cat=direct-talmud';
     renderShabbat(url);
     await waitFor(() => expect(header()?.querySelector('[data-provenance="yefeh-einayim"]')).toBeTruthy());
     expect(header()!.querySelector('[data-provenance="yefeh-einayim"]')!.textContent).toBe('· via Yefeh Einayim');
     expect(header()!.textContent).toContain('Yerushalmi Shabbat 1:1:17');
-    const note = await waitFor(() => document.querySelector<HTMLElement>('[data-curated-note]')!);
+    const note = await waitFor(() => document.querySelector<HTMLElement>('[data-dibbur-hamatchil]')!);
     expect(note.textContent).toContain('העני חייב ובעה"ב פטור');
     // The margin badge for 2a:3 exists in the right rail
     expect(document.querySelector('button[data-span="Shabbat 2a:3"][data-category="direct-talmud"]')).toBeTruthy();

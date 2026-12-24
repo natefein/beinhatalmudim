@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-b-40b.1_25--y-6.2.2",
+    "id": "p-b-40b.2--y-6.2.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "40b",
-      "startSegment": 1,
-      "endSegment": 25,
-      "canonicalRef": "Berakhot 40b:1-25"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Berakhot 40b:2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,49 +27,12 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.2.2",
-    "reverseId": "p-y-6.2.2--b-40b.1_25",
+    "reverseId": "p-y-6.2.2--b-40b.2",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim",
         "note": "ר\"ה אמר"
-      }
-    ]
-  },
-  {
-    "id": "p-b-40b.3--y-6.2.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "40b",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Berakhot 40b:3"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "6:2",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Berakhot 6:2:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.2.3",
-    "reverseId": "p-y-6.2.3--b-40b.3",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "ראה פת"
       }
     ]
   },
@@ -138,6 +101,43 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Berakhot 4:5:3",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Berakhot.4.5.3",
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ראה פת"
+      }
+    ]
+  },
+  {
+    "id": "p-b-40b.3_6--y-6.2.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "40b",
+      "startSegment": 3,
+      "endSegment": 6,
+      "canonicalRef": "Berakhot 40b:3-6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "6:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Berakhot 6:2:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.6.2.3",
+    "reverseId": "p-y-6.2.3--b-40b.3_6",
+    "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim",

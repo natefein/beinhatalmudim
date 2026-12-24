@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-b-34a.1_15--y-5.3.10",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "34a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Berakhot 34a:1-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "5:3",
-      "startSegment": 10,
-      "endSegment": 10,
-      "canonicalRef": "Jerusalem Talmud Berakhot 5:3:10"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.5.3.10",
-    "reverseId": "p-y-5.3.10--b-34a.1_15",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "צריך לסרב"
-      }
-    ]
-  },
-  {
     "id": "p-b-34a.2--devarim-rabbah-11.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -161,6 +124,43 @@
     "reverseId": null,
     "snippetId": "Devarim Rabbah 7:1",
     "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-b-34a.4_5--y-5.3.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "34a",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Berakhot 34a:4-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "5:3",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Berakhot 5:3:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.5.3.10",
+    "reverseId": "p-y-5.3.10--b-34a.4_5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "צריך לסרב"
+      }
+    ]
   },
   {
     "id": "p-b-34a.6_7--y-5.3.4",

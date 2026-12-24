@@ -50,7 +50,7 @@ import { SharedMishnahStrategy } from './strategies/sharedMishnahStrategy';
 import type { BuildContext, BuildNotes, BuildStrategy } from './strategies/strategy.interface';
 import { ToseftaStrategy } from './strategies/toseftaStrategy';
 import { YefehEinayimStrategy } from './strategies/yefehEinayimStrategy';
-import { attachContrastNotes } from './lib/contrastNotes';
+import { applyReviewedPairs } from './lib/reviewedPairs';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
 
 /** Pinned primary editions (D-010). */
@@ -268,7 +268,6 @@ function mergeEntries(entries: ParallelEntry[], notes: Notes): ParallelEntry[] {
       prev.reverseId = e.reverseId;
       notes.count('remediation.reverseIdExactSymmetryPreferred');
     }
-    if (e.noteHe) prev.noteHe ??= e.noteHe;
     prev.sourceAnchor ??= e.sourceAnchor;
     // Provenance (D-026, D-032, D-041): preserve primary precedence ('sefaria' baseline stays primary
     // when present) while capturing every other attesting source in `alsoAttestedBy`.
@@ -498,7 +497,9 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     lookup: remediationLookup,
     notes,
   });
-  const dedupedBerakhot = deduplicateAdjacentToseftaEditions(expanded.berakhotEntries, remediationLookup, notes);
+  // D-081: pairs whose Bavli lines were read and set by hand, dropped links with their reasons, and Guggenheimer's additions.
+  const reviewed = applyReviewedPairs(expanded.berakhotEntries, ctx, opts.rawDir, notes);
+  const dedupedBerakhot = deduplicateAdjacentToseftaEditions(reviewed, remediationLookup, notes);
   const dedupedLive = deduplicateAdjacentToseftaEditions(expanded.liveEntries, remediationLookup, notes);
 
   const validated = validate(
@@ -530,8 +531,6 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   // D-048: live-tractate Yefeh Einayim corroborations name the exact existing entry they credit.
   attachLiveYefehEinayimCorroborations([...entries, ...liveEntries], opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
-  // D-078: one bilingual contrast note per pair, on both of its directions.
-  attachContrastNotes([...entries, ...liveEntries], opts.rawDir, notes);
 
   // Only keep snippets that some entry still references.
   const usedSnippets = new Set(entries.map((e) => e.snippetId).filter((x): x is string => !!x));
@@ -544,7 +543,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     notes.count(`entries.${cat}`, list.length);
     notes.count(`uniqueTargets.${cat}`, new Set(list.map((e) => e.targetRef.canonicalRef)).size);
   }
-  for (const p of ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah'] as const) {
+  for (const p of ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'guggenheimer'] as const) {
     for (const cat of CATEGORY_ORDER) {
       const n = entries.filter((e) => e.provenance === p && e.category === cat).length;
       if (n) notes.count(`provenance.${p}.${cat}`, n);
@@ -676,6 +675,7 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
     let mesoratHashas = 0;
     let toseftaKifshutah = 0;
     let yefehEinayim = 0;
+    let guggenheimer = 0;
 
     for (const e of list) {
       if (e.category === 'shared-mishnah') sharedMishnah++;
@@ -687,6 +687,7 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
       else if (e.provenance === 'mesorat-hashas') mesoratHashas++;
       else if (e.provenance === 'tosefta-kifshutah') toseftaKifshutah++;
       else if (e.provenance === 'yefeh-einayim') yefehEinayim++;
+      else if (e.provenance === 'guggenheimer') guggenheimer++;
     }
 
     const tkMined = rawDir ? existsSync(join(rawDir, 'tk-cache', id, 'tk-shape.json')) : false;
@@ -704,11 +705,12 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
           count: yefehEinayim,
           ...(yeProgress.has(id) ? { progress: yeProgress.get(id)! } : {}),
         },
+        ...(guggenheimer > 0 ? { guggenheimer: { active: true, count: guggenheimer } } : {}),
       },
     };
   });
 
-  const sumSource = (key: keyof TractateCoverage['sources'], applicable?: number) => ({
+  const sumSource = (key: 'baseline' | 'mesoratHashas' | 'toseftaKifshutah', applicable?: number) => ({
     tractates: tractates.filter((t) => t.sources[key].active).length,
     entries: tractates.reduce((acc, t) => acc + t.sources[key].count, 0),
     ...(applicable !== undefined ? { applicable } : {}),

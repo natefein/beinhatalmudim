@@ -30,51 +30,14 @@
     "provenance": "yefeh-einayim"
   },
   {
-    "id": "p-b-28a.1_19--y-4.1.16",
+    "id": "p-b-28a.1_13--y-4.1.33",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Berakhot",
       "sectionId": "28a",
       "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Berakhot 28a:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Berakhot",
-      "sectionId": "4:1",
-      "startSegment": 16,
-      "endSegment": 16,
-      "canonicalRef": "Jerusalem Talmud Berakhot 4:1:16"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.16",
-    "reverseId": "p-y-4.1.16--b-28a.1_19",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "בר תמני סרי"
-      }
-    ]
-  },
-  {
-    "id": "p-b-28a.1_19--y-4.1.33",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Berakhot",
-      "sectionId": "28a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Berakhot 28a:1-19"
+      "endSegment": 13,
+      "canonicalRef": "Berakhot 28a:1-13"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -94,7 +57,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.33",
-    "reverseId": "p-y-4.1.33--b-28a.1_19",
+    "reverseId": "p-y-4.1.33--b-28a.1_13",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -294,5 +257,42 @@
     "reverseId": "p-b-27a.2--b-28a.14_15",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-b-28a.15_17--y-4.1.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "28a",
+      "startSegment": 15,
+      "endSegment": 17,
+      "canonicalRef": "Berakhot 28a:15-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Berakhot",
+      "sectionId": "4:1",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Berakhot 4:1:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.4.1.16",
+    "reverseId": "p-y-4.1.16--b-28a.15_17",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "היו לפניו שתי תפלות"
+      }
+    ]
   }
 ]

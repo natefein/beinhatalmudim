@@ -6,6 +6,7 @@ import { resolve } from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
 
 import { type BuildResult, buildData } from '../scripts/build-berakhot-data';
+import { readReviewedPairs } from '../scripts/lib/reviewedPairs';
 import { OTHER_BAVLI_EDITIONS } from '../scripts/strategies/mesoratHashasStrategy';
 import { APPROVED_FILE, type ApprovedBatch } from '../scripts/strategies/yefehEinayimStrategy';
 import { isCuratedTractate, tractateIdForBookTitle } from '../src/app/tractates';
@@ -164,15 +165,15 @@ describe('Mesoret HaShas, Option 1 (D-026)', () => {
 
 describe('Yefeh Einayim approved batches (D-026)', () => {
   it('reads every approved batch file', () => {
-    expect(batches.map((b) => b.sourcePages)).toEqual(['11a-20b', '21a-30b', '2a-5b', '31a-41a', '41b-53a', '53b-64a', '6a-10b']);
-    expect(batches.map((b) => b.entries.length)).toEqual([21, 13, 13, 17, 17, 20, 24]);
+    expect(batches.map((b) => b.sourcePages)).toEqual(['11a-20b', '21a-30b', '2a-5b', '31a-41a', '41b-53a', '53b-64a', '6a-10b', '2a-64a']);
+    expect(batches.map((b) => b.entries.length)).toEqual([21, 13, 13, 17, 17, 20, 24, 32]);
   });
 
-  it('builds all 125 approved parallels, keeping the dibbur hamatchil and note', () => {
-    expect(result.counts['yefehEinayim.approvedIn']).toBe(125);
+  it('builds all 157 approved parallels, keeping the dibbur hamatchil', () => {
+    expect(result.counts['yefehEinayim.approvedIn']).toBe(125 + 32);
     // 2a-5b + 6a-10b + 11a-20b + 21a-30b + 31a-41a + 41b-53a + 53b-64a
     expect(result.counts['yefehEinayim.midrashEntries']).toBe(12 + 22 + 18 + 7 + 11 + 5 + 20);
-    expect(result.counts['yefehEinayim.talmudPairs']).toBe(1 + 2 + 3 + 6 + 6 + 12 + 0);
+    expect(result.counts['yefehEinayim.talmudPairs']).toBe(1 + 2 + 3 + 6 + 6 + 12 + 0 + 32);
     expect(result.counts['yefehEinayim.dropped.missing-section']).toBeUndefined();
     const ye = fromSource('yefeh-einayim');
     // Three approved pairs are already in Sefaria's graph and merge as Sefaria entries, keeping the dibbur
@@ -181,17 +182,22 @@ describe('Yefeh Einayim approved batches (D-026)', () => {
     // Plus curated reverse entries from the live Shabbat batches, each pointing at the live Bavli as 'bavli-other'
     // (tests/liveYefehEinayim.test.ts): 4 from Batch 1b (Yerushalmi Berakhot 1:2:8, 1:2:9, 2:6:3, 4:1:16) and 5 from
     // Batch 3 (D-051: 1:1:6, 1:1:7, 1:1:11, 4:3:9, 9:5:16) 1 from Batch 2b (D-052: 4:1:26) 2 from Batch 4 (D-054: 2:3:3, 3:4:8) 1 from Batch 7 (D-061: 9:2:5) and 2 from Batch 9 (D-065: 4:1:20, 6:8:3), plus 3 from the D-071 wording pass (Yerushalmi Berakhot 2:8:8, 7:4:3 and Bavli Berakhot 8b:4) 3 from Batch 11 (D-073: 1:1:33, 2:3:3, 9:3:5) and 3 from Batch 12 (D-076: 2:6:3, 3:1:5, 5:2:13).
-    expect(ye).toHaveLength(94 + 56 + 4 + 11 + 3 + 3 + 3);
-    expect(result.counts['entries.mergedAcrossProvenance']).toBe(5);
+    // D-081: Sefaria's whole-amud links for JT 6:1:21, 7:1:5 and 7:1:6 now name the same lines as three more of these pairs
+    // (37a:15, 48b:2, 48b:7), so those merge as well: 25 of these 30 Yerushalmi pairs stay curated.
+    // The D-081 batch adds 32 pairs: 18 stay curated in both directions, and 14 mark a pair that Sefaria already links.
+    expect(ye).toHaveLength(94 + 50 + 4 + 11 + 3 + 3 + 3 + 36);
+    expect(result.counts['entries.mergedAcrossProvenance']).toBe(5 + 6 + 28);
+    const moved = new Map(readReviewedPairs(RAW).reanchored.map((r) => [`${r.from}|${r.yerushalmi}`, r.to]));
     for (const a of approvedEntries) {
+      const source = moved.get(`${a.sourceRef.canonicalRef}|${a.targetRef.sefariaRef}`) ?? a.sourceRef.canonicalRef;
       const e =
-        ye.find((x) => x.sourceRef.canonicalRef === a.sourceRef.canonicalRef && x.targetRef.canonicalRef === a.targetRef.sefariaRef) ??
-        result.entries.find((x) => !x.provenance && x.sourceRef.canonicalRef === a.sourceRef.canonicalRef && x.targetRef.canonicalRef === a.targetRef.sefariaRef);
+        ye.find((x) => x.sourceRef.canonicalRef === source && x.targetRef.canonicalRef === a.targetRef.sefariaRef) ??
+        result.entries.find((x) => !x.provenance && x.sourceRef.canonicalRef === source && x.targetRef.canonicalRef === a.targetRef.sefariaRef);
       expect(e, a.id).toBeDefined();
       // Filed under what it points to, not under a category of its own.
       expect(e!.category).toBe(a.targetCategory);
       expect(e!.sourceAnchor).toBe(a.sourceAnchor);
-      if (e!.provenance) expect(e!.note).toBe(a.note);
+      expect(e!.note).toBeNull(); // references only (D-081)
       if (a.targetCategory === 'midrash') {
         const s = snippets.get(e!.snippetId!);
         expect(s, a.id).toBeDefined();
@@ -226,19 +232,20 @@ describe('provenance and visibility (D-026, D-027)', () => {
   it('keeps the four categories; existing Sefaria entries carry no provenance field', () => {
     expect(new Set(result.entries.map((e) => e.category))).toEqual(new Set(['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash']));
     const provenances = new Set(result.entries.map((e) => e.provenance));
-    expect(provenances).toEqual(new Set([undefined, 'mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah']));
+    expect(provenances).toEqual(new Set([undefined, 'mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'guggenheimer']));
     expect(result.counts['provenance.mesorat-hashas.direct-talmud']).toBe(190);
-    expect(result.counts['provenance.yefeh-einayim.direct-talmud']).toBe(56 + 4 + 11 + 3 + 3 + 3); // + Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
+    expect(result.counts['provenance.yefeh-einayim.direct-talmud']).toBe(50 + 4 + 11 + 3 + 3 + 3 + 36); // 36: 18 pairs on the exact lines of his comments (D-081). + Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
     expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(94);
     expect(result.counts['provenance.tosefta-kifshutah.tosefta']).toBe(32);
     expect(result.counts['provenance.tosefta-kifshutah.direct-talmud']).toBe(2);
+    expect(result.counts['provenance.guggenheimer.direct-talmud']).toBe(16); // 8 pairs that no other source has (D-081)
   });
 
-  it('shows every Mesoret HaShas, Yefeh Einayim and Tosefta Kifshutah entry in the reader (D-027, D-032), with the switch-off still working', async () => {
+  it('shows every Mesoret HaShas, Yefeh Einayim, Tosefta Kifshutah and Guggenheimer entry in the reader (D-027, D-032), with the switch-off still working', async () => {
     expect(HIDDEN_PROVENANCE).toEqual([]);
     const repo = new StaticJsonRepository(inMemoryLoader());
     const service = new ParallelService(repo);
-    const off = new ParallelService(repo, { hiddenProvenance: ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah'] });
+    const off = new ParallelService(repo, { hiddenProvenance: ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'guggenheimer'] });
     let curated = 0;
     for (const t of ['bavli', 'yerushalmi'] as const) {
       for (const s of (await repo.getManifest()).sections[t]) {
@@ -250,7 +257,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
         expect(hidden.filter((e) => e.provenance)).toEqual([]);
       }
     }
-    expect(curated).toBe(190 + 174 + 34); // Yefeh Einayim: 150 Berakhot + 24 Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
+    expect(curated).toBe(190 + 204 + 34 + 16); // Guggenheimer: 16 (D-081). Yefeh Einayim: 180 Berakhot + 24 Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
     const yer = await service.getParallelsCovering('yerushalmi', '2:8', 6, 7);
     expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(true);
   });
