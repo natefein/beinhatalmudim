@@ -1895,3 +1895,40 @@ Use this file to record finalized product choices, architectural trade-offs, and
     - 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
 - **Tests:** `tests/marehHapanimReviewed.test.ts` checks that no comment waits, that each amud of a range that crosses the page points back, and that JT 1:2:6 has one Tosefta link, to 1:2, with its two sources. **418/418** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** The pilot asked which commentaries are worth reading on more tractates. Guggenheimer finds the most new parallels and fixes the lines. *Mareh HaPanim* adds the most confirmations, and he may confirm Sefaria's own links. A work on the text of the Yerushalmi adds little after them.
+
+#### D-087: Guggenheimer inside *Shabbat*
+
+- **Date:** 2026-12-25
+- **Extends:** D-048, D-061, D-080, D-081, D-083, D-086.
+- **Decision:**
+  - **The cache is complete.** All 24 chapters of JT Shabbat are cached with his notes. Sefaria has only the mishnah of chapters 21-24, and four notes there name the Bavli.
+  - **His references are split in two.** **430** distinct references (a Yerushalmi segment and a Bavli amud) stay inside *Shabbat* and are settled here. **237** lead to another tractate and wait for D-088. 12 references name no tractate and look like *Shabbat*, but the text shows that they do not mean it: 11 mean another tractate (25a in 1:4:4 is Chagigah 25a, 46a in 9:1:3 is Avodah Zarah 46a, 102a in 17:7:2 is Eruvin 102a) and one is a leaf of the Yerushalmi.
+  - **Whole-page links on exact lines.** 364 links between JT Shabbat and Bavli Shabbat covered a whole amud. **301** now name the lines that hold the passage, and a further link widens from 82b:1 to 82b:1-4. Two whole-page links remain, 2a:1-7 (JT 1:1:2) and 82b:1-4 (JT 9:1:2), where the passage fills the page.
+  - **60 links are dropped**, each with a reason: 29 name a wrong page, 20 are not parallels, and 11 repeat another link. Shabbat 144a and 157b had no other link and have no parallels now.
+  - **17 new pairs, credited to him:**
+
+    | JT Shabbat | Bavli Shabbat | | JT Shabbat | Bavli Shabbat |
+    |---|---|---|---|---|
+    | 1:1:2 | 3a:1-2 |  | 6:1:7 | 36a:1 |
+    | 1:1:11 | 5b:9-10 |  | 6:6:2 | 65a:13 |
+    | 1:9:4 | 19a:13 |  | 7:2:18 | 73b:5 |
+    | 2:1:11 | 133a:10 |  | 7:2:44 | 75a:7 |
+    | 2:3:2 | 27b:9 |  | 9:1:2 | 83b:4-5 |
+    | 2:3:5 | 28b:10-11 |  | 11:1:4 | 97a:12-13 |
+    | 2:3:6 | 28b:10 |  | 11:6:3 | 69a:3 |
+    | 3:3:3 | 123a:8-9 |  | 12:3:5 | 103b:12 |
+    | 4:1:9 | 49a:9 |  |  |  |
+
+  - **Second witness on 22 pairs that Sefaria does not have:** 17 from *Yefeh Einayim* and 5 from *Tosefta Kifshutah*. As in D-081, he is never a second source on a pair that Sefaria links.
+  - **25 references make no pair**, each with a code and a reason in `raw/guggenheimer/shabbat-pairs.json`.
+  - **No *Yefeh Einayim* citation is lost.** His count on Shabbat stays 646. His 407 marks on existing pairs name an entry id, so 129 of them follow their link to its new id, and the lines of each narrowed link hold the line that he cites. One extra mark is gone: his comment on 90a:1 was also shown on 89b, because Sefaria's link to JT 9:5:2 ran over both pages, and it now names 90a:1 alone.
+  - **Audit gate.** Nine new verified counterparts, 46 in all: 9b:6 ↔ JT 1:2:3 and 1:2:6, 107b:8 ↔ 2:5:4, 51b:10 ↔ 5:1:3, 54a:20-21 ↔ 5:3:4, 147a:1 ↔ 7:2:31, 106a:5 ↔ 7:2:39, 101b:2-6 ↔ 11:5:2 and 105a:10 ↔ 13:1:2. None of them is misaligned. One new verified alignment, 2 in all: 19a:8 ↔ JT 1:8:5, on setting out by boat before the Sabbath. The next segment, 1:8:6, on laying siege, opens with the same words and is linked to 19a:9. The exception holds for that neighbour only.
+  - **Code for any live tractate.** `scripts/lib/liveReviewedPairs.ts` reads one `raw/guggenheimer/<tractate>-pairs.json` for each tractate and applies it through the lists of D-081. It runs in `buildData()` after span expansion, not inside `build-live-tractate-parallels.ts`, because `from` must be the ref that the reader showed. The audit gate covers every pair that it sets.
+  - **Home preview.** Shabbat 39a:5 ↔ JT 3:3:6 replaces 39a:1-8 in the preview and in its deep link. The texts and the source line are unchanged. 149b:2 ↔ JT Bava Metzia 5:5:8 is not affected.
+  - **Next (D-088).** The 237 references to other tractates, among them 7 to Berakhot (17a, 22a, 31b, 32a, 55a, 61a, 63b), 26 to Eruvin, 20 to Avodah Zarah, 19 to Pesachim, 17 to Yevamot and 16 to Beitzah. Then *Mareh HaPanim* on Shabbat (328 comments) and *Tosefta Kifshutah* on Shabbat (530 comments that name both Talmuds).
+- **Totals:**
+    - Guggenheimer **380** entries, and a second source on 62; *Yefeh Einayim* **968** (646 on Shabbat); *Tosefta Kifshutah* **2,002**; *Mareh HaPanim* **85**.
+    - **54,741** parallels, 2,394 of them on Berakhot and 4,325 on Shabbat; **8,644** data files. `/updates` stays at 33/33 and 2/48.
+    - 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
+- **Tests:** `tests/liveReviewedPairs.test.ts` checks that the five lists are built exactly, that he is credited only where Sefaria has no link, and that each narrowed link holds the line that *Yefeh Einayim* cites. **424/424** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** More than half of the links inside Shabbat opened a whole page, so a reader could not see what was parallel. His notes say which passage is meant, and reading both texts gives the exact lines.

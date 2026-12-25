@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-shabbat-139b.1_19--jerusalem-talmud-shabbat-20.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "139b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Shabbat 139b:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "20:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Shabbat 20:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.20.2.2",
-    "reverseId": "p-jerusalem-talmud-shabbat-20.2.2--shabbat-139b.1_19",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "ובלבד שלא יעשה גומא"
-      }
-    ]
-  },
-  {
     "id": "p-shabbat-139b.2--beitzah-22a.17",
     "sourceRef": {
       "corpus": "bavli",
@@ -195,5 +158,42 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.17.1",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 17:1"
+  },
+  {
+    "id": "p-shabbat-139b.14--jerusalem-talmud-shabbat-20.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "139b",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Shabbat 139b:14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "20:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 20:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.20.2.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-20.2.2--shabbat-139b.14",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ובלבד שלא יעשה גומא"
+      }
+    ]
   }
 ]

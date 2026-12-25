@@ -64,6 +64,43 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-shabbat-121b.1_2--jerusalem-talmud-shabbat-16.8.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "121b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 121b:1-2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "16:8",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 16:8:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.16.8.3",
+    "reverseId": "p-jerusalem-talmud-shabbat-16.8.3--shabbat-121b.1_2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "והלא היא עצמה מוכנת לכלבים"
+      }
+    ]
+  },
+  {
     "id": "p-shabbat-121b.1_11--jerusalem-talmud-beitzah-5.1.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -93,80 +130,6 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.5.1.8",
     "reverseId": "p-jerusalem-talmud-beitzah-5.1.8--shabbat-121b.1_11",
     "snippetId": null
-  },
-  {
-    "id": "p-shabbat-121b.1_11--jerusalem-talmud-shabbat-16.8.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "121b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Shabbat 121b:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "16:8",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Shabbat 16:8:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.16.8.3",
-    "reverseId": "p-jerusalem-talmud-shabbat-16.8.3--shabbat-121b.1_11",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "והלא היא עצמה מוכנת לכלבים"
-      }
-    ]
-  },
-  {
-    "id": "p-shabbat-121b.1_11--jerusalem-talmud-shabbat-7.2.32",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "121b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Shabbat 121b:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "7:2",
-      "startSegment": 32,
-      "endSegment": 32,
-      "canonicalRef": "Jerusalem Talmud Shabbat 7:2:32"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.32",
-    "reverseId": "p-jerusalem-talmud-shabbat-7.2.32--shabbat-121b.1_11",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "רוק דורסו לפי תומו"
-      }
-    ]
   },
   {
     "id": "p-shabbat-121b.4--jerusalem-talmud-shabbat-14.1.3",
@@ -233,6 +196,50 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.14.1.3",
     "reverseId": "p-jerusalem-talmud-shabbat-14.1.3--shabbat-121b.8",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Shabbat 14:1:3",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.14.1.3"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-121b.9--jerusalem-talmud-shabbat-7.2.32",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "121b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 121b:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "7:2",
+      "startSegment": 32,
+      "endSegment": 32,
+      "canonicalRef": "Jerusalem Talmud Shabbat 7:2:32"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.32",
+    "reverseId": "p-jerusalem-talmud-shabbat-7.2.32--shabbat-121b.9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "רוק דורסו לפי תומו"
+      }
+    ]
   }
 ]

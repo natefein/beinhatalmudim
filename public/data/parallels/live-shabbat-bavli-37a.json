@@ -69,14 +69,14 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.2.11.3"
   },
   {
-    "id": "p-shabbat-37a.1_11--jerusalem-talmud-shabbat-3.1.3",
+    "id": "p-shabbat-37a.2--jerusalem-talmud-shabbat-3.1.3",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "37a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Shabbat 37a:1-11"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 37a:2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -96,76 +96,8 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.1.3",
-    "reverseId": "p-jerusalem-talmud-shabbat-3.1.3--shabbat-37a.1_11",
+    "reverseId": "p-jerusalem-talmud-shabbat-3.1.3--shabbat-37a.2",
     "snippetId": null
-  },
-  {
-    "id": "p-shabbat-37a.1_11--jerusalem-talmud-shabbat-3.1.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "37a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Shabbat 37a:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "3:1",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Shabbat 3:1:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.1.8",
-    "reverseId": "p-jerusalem-talmud-shabbat-3.1.8--shabbat-37a.1_11",
-    "snippetId": null
-  },
-  {
-    "id": "p-shabbat-37a.1_11--jerusalem-talmud-shabbat-3.1.9",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "37a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Shabbat 37a:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "3:1",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Jerusalem Talmud Shabbat 3:1:9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.1.9",
-    "reverseId": "p-jerusalem-talmud-shabbat-3.1.9--shabbat-37a.1_11",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "קטמה ונתלבנה"
-      }
-    ]
   },
   {
     "id": "p-shabbat-37a.3--jerusalem-talmud-shabbat-3.1.2",
@@ -199,7 +131,14 @@
     "snippetId": null,
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Shabbat 2:13:1",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.2.13.1"
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.2.13.1",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Shabbat 3:1:2",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.1.2"
+      }
+    ]
   },
   {
     "id": "p-shabbat-37a.3--tosefta-shabbat-lieberman-2.13",
@@ -364,6 +303,43 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-37a.8_11--jerusalem-talmud-shabbat-3.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "37a",
+      "startSegment": 8,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 37a:8-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "3:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Shabbat 3:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.1.9",
+    "reverseId": "p-jerusalem-talmud-shabbat-3.1.9--shabbat-37a.8_11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "קטמה ונתלבנה"
+      }
+    ]
+  },
+  {
     "id": "p-shabbat-37a.8_11--tosefta-shabbat-lieberman-2.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -394,6 +370,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).2.13",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat (Lieberman) 2:13"
+  },
+  {
+    "id": "p-shabbat-37a.10--jerusalem-talmud-shabbat-3.1.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "37a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 37a:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "3:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Shabbat 3:1:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.1.8",
+    "reverseId": "p-jerusalem-talmud-shabbat-3.1.8--shabbat-37a.10",
+    "snippetId": null
   },
   {
     "id": "p-shabbat-37a.10--tosefta-shabbat-lieberman-2.11",

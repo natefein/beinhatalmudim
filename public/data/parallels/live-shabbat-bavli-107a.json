@@ -35,37 +35,6 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.12.7.2"
   },
   {
-    "id": "p-shabbat-107a.1_7--jerusalem-talmud-shabbat-14.1.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "107a",
-      "startSegment": 1,
-      "endSegment": 7,
-      "canonicalRef": "Shabbat 107a:1-7"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "14:1",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Shabbat 14:1:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.14.1.2",
-    "reverseId": "p-jerusalem-talmud-shabbat-14.1.2--shabbat-107a.1_7",
-    "snippetId": null
-  },
-  {
     "id": "p-shabbat-107a.3--jerusalem-talmud-avodah-zarah-2.2.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -347,5 +316,36 @@
     "reverseId": null,
     "snippetId": "Sifra, Shemini, Chapter 7:1",
     "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-107a.6_7--jerusalem-talmud-shabbat-14.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "107a",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 107a:6-7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "14:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 14:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.14.1.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-14.1.2--shabbat-107a.6_7",
+    "snippetId": null
   }
 ]

@@ -90,7 +90,8 @@ describe('Guggenheimer on other tractates (D-083)', () => {
   });
 
   it('adds Guggenheimer as second witness to nine Yefeh Einayim pairs, on both sides, and to no pair that Sefaria links', () => {
-    const second = all.filter((e) => e.alsoAttestedBy?.some((a) => a.source === 'guggenheimer'));
+    const onBerakhot = (e: ParallelEntry) => [e.sourceRef.book, e.targetRef.book].includes('Jerusalem Talmud Berakhot');
+    const second = all.filter((e) => onBerakhot(e) && e.alsoAttestedBy?.some((a) => a.source === 'guggenheimer'));
     expect(second).toHaveLength(18);
     for (const e of second) expect(e.provenance, e.id).toBe('yefeh-einayim');
   });

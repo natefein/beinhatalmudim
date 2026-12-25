@@ -57,75 +57,14 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.11.1.3",
     "reverseId": "p-jerusalem-talmud-shabbat-11.1.3--shabbat-5a.1",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
-  },
-  {
-    "id": "p-shabbat-5a.1_18--jerusalem-talmud-shabbat-1.1.14",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "5a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Shabbat 5a:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "1:1",
-      "startSegment": 14,
-      "endSegment": 14,
-      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:14"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.14",
-    "reverseId": "p-jerusalem-talmud-shabbat-1.1.14--shabbat-5a.1_18",
-    "snippetId": null,
+    "provenance": "yefeh-einayim",
     "alsoAttestedBy": [
       {
-        "source": "yefeh-einayim",
-        "note": "בעי ר' יוחנן"
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Shabbat 11:1:3",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.11.1.3"
       }
     ]
-  },
-  {
-    "id": "p-shabbat-5a.1_18--jerusalem-talmud-shabbat-1.1.15",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "5a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Shabbat 5a:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "1:1",
-      "startSegment": 15,
-      "endSegment": 15,
-      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:15"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.15",
-    "reverseId": "p-jerusalem-talmud-shabbat-1.1.15--shabbat-5a.1_18",
-    "snippetId": null
   },
   {
     "id": "p-shabbat-5a.7--jerusalem-talmud-shabbat-1.1.18",
@@ -263,5 +202,73 @@
         "note": "אכפל תנא"
       }
     ]
+  },
+  {
+    "id": "p-shabbat-5a.15_16--jerusalem-talmud-shabbat-1.1.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "5a",
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Shabbat 5a:15-16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.14",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.1.14--shabbat-5a.15_16",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "בעי ר' יוחנן"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-5a.17--jerusalem-talmud-shabbat-1.1.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "5a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Shabbat 5a:17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.15",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.1.15--shabbat-5a.17",
+    "snippetId": null
   }
 ]

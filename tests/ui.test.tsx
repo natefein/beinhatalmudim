@@ -2404,7 +2404,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
       line: 'line 5',
       heading: 'Talmud · Yerushalmi Shabbat 3:3:6',
       source: 'Source: Sefaria link index · Tosefta Kifshutah 2:22 · Yefeh Einayim',
-      href: '/bavli/shabbat/39a?span=5&parallel=p-shabbat-39a.1_8--jerusalem-talmud-shabbat-3.3.6&cat=direct-talmud',
+      href: '/bavli/shabbat/39a?span=5&parallel=p-shabbat-39a.5--jerusalem-talmud-shabbat-3.3.6&cat=direct-talmud',
       bavli: /One may slightly roast an egg on a hot rooftop/,
       parallel: /one soft-boils eggs on a boiling hot whitewashed roof/,
       rail: ['Talmud2', 'Tosefta2'],

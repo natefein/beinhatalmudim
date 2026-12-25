@@ -96,37 +96,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-shabbat-27b.1_9--jerusalem-talmud-shabbat-14.4.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "27b",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Shabbat 27b:1-9"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "14:4",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Shabbat 14:4:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.14.4.5",
-    "reverseId": "p-jerusalem-talmud-shabbat-14.4.5--shabbat-27b.1_9",
-    "snippetId": null
-  },
-  {
     "id": "p-shabbat-27b.2--bamidbar-rabbah-17.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -324,5 +293,37 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Shabbat 2:4:5",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.2.4.5"
+  },
+  {
+    "id": "p-shabbat-27b.9--jerusalem-talmud-shabbat-2.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "27b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 27b:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "2:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 2:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.3.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-2.3.2--shabbat-27b.9",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Shabbat 2:3:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.3.2"
   }
 ]

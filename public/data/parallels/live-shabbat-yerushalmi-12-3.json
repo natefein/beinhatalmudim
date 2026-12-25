@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-shabbat-12.3.2--shabbat-103a.1_13",
+    "id": "p-jerusalem-talmud-shabbat-12.3.2--shabbat-103a.10",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shabbat",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "103a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Shabbat 103a:1-13"
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 103a:10"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,12 +58,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.103a.1-13",
-    "reverseId": "p-shabbat-103a.1_13--jerusalem-talmud-shabbat-12.3.2",
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.103a.10",
+    "reverseId": "p-shabbat-103a.10--jerusalem-talmud-shabbat-12.3.2",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-shabbat-12.3.2--shabbat-98a.1_5",
+    "id": "p-jerusalem-talmud-shabbat-12.3.2--shabbat-98a.4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shabbat",
@@ -76,9 +76,9 @@
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "98a",
-      "startSegment": 1,
-      "endSegment": 5,
-      "canonicalRef": "Shabbat 98a:1-5"
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 98a:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,9 +89,41 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.98a.1-5",
-    "reverseId": "p-shabbat-98a.1_5--jerusalem-talmud-shabbat-12.3.2",
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.98a.4",
+    "reverseId": "p-shabbat-98a.4--jerusalem-talmud-shabbat-12.3.2",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-12.3.5--shabbat-103b.12",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "12:3",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Shabbat 12:3:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "103b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Shabbat 103b:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.103b.12",
+    "reverseId": "p-shabbat-103b.12--jerusalem-talmud-shabbat-12.3.5",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Shabbat 12:3:5",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.12.3.5"
   },
   {
     "id": "p-jerusalem-talmud-shabbat-12.3.5--shabbat-103b.3",
@@ -121,7 +153,14 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.103b.3",
     "reverseId": "p-shabbat-103b.3--jerusalem-talmud-shabbat-12.3.5",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Shabbat 12:3:5",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.12.3.5"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-12.3.5--shabbat-103b.4",
@@ -152,37 +191,6 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.103b.4",
     "reverseId": "p-shabbat-103b.4--jerusalem-talmud-shabbat-12.3.5",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-shabbat-12.3.5--shabbat-104a.1_13",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "12:3",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Shabbat 12:3:5"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "104a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Shabbat 104a:1-13"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.104a.1-13",
-    "reverseId": "p-shabbat-104a.1_13--jerusalem-talmud-shabbat-12.3.5",
     "snippetId": null
   },
   {

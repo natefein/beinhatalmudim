@@ -55,6 +55,7 @@ import { applyReviewedPairs } from './lib/reviewedPairs';
 import { attachGuggenheimerAttestations, buildGuggenheimerCrossEntries } from './lib/guggenheimerCross';
 import { applyMhpReviewedPairs, attachMhpAttestations, buildMhpCrossEntries } from './lib/marehHapanimReviewed';
 import { applyTkReviewedPairs, attachTkAttestations, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
+import { applyLiveReviewedPairs, attachLiveGuggenheimerAttestations } from './lib/liveReviewedPairs';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
 
 /** Pinned primary editions (D-010). */
@@ -519,7 +520,9 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     corrected,
   );
   const dedupedBerakhot = deduplicateAdjacentToseftaEditions(reviewed, remediationLookup, notes);
-  const dedupedLive = deduplicateAdjacentToseftaEditions(expanded.liveEntries, remediationLookup, notes);
+  // D-087: the same lists for live tractates, one file for each tractate.
+  const reviewedLive = applyLiveReviewedPairs(expanded.liveEntries, liveBaseline.bundles, opts.rawDir, notes);
+  const dedupedLive = deduplicateAdjacentToseftaEditions(reviewedLive, remediationLookup, notes);
 
   const validated = validate(
     mergeEntries(dedupedBerakhot, notes),
@@ -550,6 +553,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   // D-048: live-tractate Yefeh Einayim corroborations name the exact existing entry they credit.
   attachLiveYefehEinayimCorroborations([...entries, ...liveEntries], opts.rawDir, notes);
   attachGuggenheimerAttestations([...entries, ...liveEntries], opts.rawDir, notes);
+  attachLiveGuggenheimerAttestations(liveEntries, opts.rawDir, notes);
   attachTkAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   attachMhpAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);

@@ -92,7 +92,7 @@ describe('Home preview data (D-045, D-082)', () => {
       ['Berakhot 30a', 'Direction of prayer', 'כיוון התפילה'],
     ]);
     expect(HOME_PREVIEWS.flatMap((p) => p.views.map((v) => previewReaderPath(p, p.lines[v.line]!.span, v.entry.id, v.entry.category)))).toEqual([
-      '/bavli/shabbat/39a?span=5&parallel=p-shabbat-39a.1_8--jerusalem-talmud-shabbat-3.3.6&cat=direct-talmud',
+      '/bavli/shabbat/39a?span=5&parallel=p-shabbat-39a.5--jerusalem-talmud-shabbat-3.3.6&cat=direct-talmud',
       '/bavli/berakhot/33b?span=21-22&parallel=p-b-33b.21_22--y-9.1.6&cat=direct-talmud',
       '/bavli/shabbat/149b?span=2&parallel=p-shabbat-149b.2--jerusalem-talmud-bava-metzia-5.5.8&cat=direct-talmud',
       '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--y-4.5.4_5&cat=direct-talmud',

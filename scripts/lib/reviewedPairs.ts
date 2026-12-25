@@ -60,6 +60,8 @@ export interface PairCredit<A extends { bavli: string; yerushalmi: string }> {
   file: string;
   provenance: Provenance;
   credit: (row: A) => { ref: string; url: string };
+  /** Prefix of the build counts ("reviewedPairs" unless set). */
+  count?: string;
 }
 
 export function applyReviewedPairs(entries: ParallelEntry[], ctx: BuildContext, rawDir: string, notes: BuildNotes): ParallelEntry[] {
@@ -70,15 +72,16 @@ export function applyReviewedPairs(entries: ParallelEntry[], ctx: BuildContext, 
   });
 }
 
-/** Applies three lists of hand-read pairs to the Berakhot entries (D-081; also used for Tosefta Kifshutah, D-084). */
+/** Applies three lists of hand-read pairs to the Berakhot entries (D-081; also used for Tosefta Kifshutah, D-084, and live tractates, D-087). */
 export function applyPairLists<A extends { bavli: string; yerushalmi: string }>(
   entries: ParallelEntry[],
-  ctx: BuildContext,
+  ctx: Pick<BuildContext, 'bavli' | 'yerushalmi'>,
   pairs: Pick<ReviewedPairs, 'reanchored' | 'dropped'> & { added: A[] },
   notes: BuildNotes,
   source: PairCredit<A>,
 ): ParallelEntry[] {
   const { file } = source;
+  const count = source.count ?? 'reviewedPairs';
   if (pairs.reanchored.length + pairs.dropped.length + pairs.added.length === 0) return entries;
   const talmud = (e: ParallelEntry) => (e.targetRef.corpus === 'bavli' || e.targetRef.corpus === 'yerushalmi') && e.sourceRef.corpus !== e.targetRef.corpus;
   const bavliOf = (e: ParallelEntry) => (e.sourceRef.corpus === 'bavli' ? e.sourceRef : e.targetRef);
@@ -109,14 +112,14 @@ export function applyPairLists<A extends { bavli: string; yerushalmi: string }>(
   const dropTails = (found: ParallelEntry[]) => {
     for (const e of tailsOf(found)) {
       gone.add(e);
-      notes.count('reviewedPairs.secondAmudEntriesRemoved');
+      notes.count(`${count}.secondAmudEntriesRemoved`);
     }
   };
   for (const d of pairs.dropped) {
     const found = take(d.bavli, d.yerushalmi);
     dropTails(found);
     for (const e of found) gone.add(e);
-    notes.count('reviewedPairs.dropped');
+    notes.count(`${count}.dropped`);
   }
   const renamed = new Map<string, string>();
   for (const r of pairs.reanchored) {
@@ -134,7 +137,7 @@ export function applyPairLists<A extends { bavli: string; yerushalmi: string }>(
       e.id = parallelId(e.sourceRef, e.targetRef);
       renamed.set(before, e.id);
     }
-    notes.count('reviewedPairs.reanchored');
+    notes.count(`${count}.reanchored`);
   }
   const kept = entries.filter((e) => !gone.has(e));
   for (const e of kept) if (e.reverseId) e.reverseId = renamed.get(e.reverseId) ?? e.reverseId;
@@ -154,7 +157,7 @@ export function applyPairLists<A extends { bavli: string; yerushalmi: string }>(
         provenanceUrl: source.credit(a).url,
       }),
     );
-    notes.count('reviewedPairs.added');
+    notes.count(`${count}.added`);
   }
   return kept;
 }

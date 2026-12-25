@@ -31,45 +31,14 @@
     "snippetId": null
   },
   {
-    "id": "p-shabbat-65a.1_17--jerusalem-talmud-shabbat-6.1.5",
+    "id": "p-shabbat-65a.8--jerusalem-talmud-shabbat-6.5.4",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "65a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Shabbat 65a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "6:1",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Shabbat 6:1:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.1.5",
-    "reverseId": "p-jerusalem-talmud-shabbat-6.1.5--shabbat-65a.1_17",
-    "snippetId": null
-  },
-  {
-    "id": "p-shabbat-65a.1_17--jerusalem-talmud-shabbat-6.5.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "65a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Shabbat 65a:1-17"
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 65a:8"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -89,7 +58,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.5.4",
-    "reverseId": "p-jerusalem-talmud-shabbat-6.5.4--shabbat-65a.1_17",
+    "reverseId": "p-jerusalem-talmud-shabbat-6.5.4--shabbat-65a.8",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -99,22 +68,22 @@
     ]
   },
   {
-    "id": "p-shabbat-65a.1_17--jerusalem-talmud-shabbat-6.6.3",
+    "id": "p-shabbat-65a.9_11--jerusalem-talmud-shabbat-6.1.5",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "65a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Shabbat 65a:1-17"
+      "startSegment": 9,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 65a:9-11"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "6:6",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Shabbat 6:6:3"
+      "sectionId": "6:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Shabbat 6:1:5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -125,15 +94,9 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.6.3",
-    "reverseId": "p-jerusalem-talmud-shabbat-6.6.3--shabbat-65a.1_17",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "ואפי' בקסמין"
-      }
-    ]
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.1.5",
+    "reverseId": "p-jerusalem-talmud-shabbat-6.1.5--shabbat-65a.9_11",
+    "snippetId": null
   },
   {
     "id": "p-shabbat-65a.12--jerusalem-talmud-shabbat-6.6.1",
@@ -204,5 +167,74 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.7.1",
     "reverseId": "p-jerusalem-talmud-shabbat-6.7.1--shabbat-65a.12",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-65a.12_15--jerusalem-talmud-shabbat-6.6.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "65a",
+      "startSegment": 12,
+      "endSegment": 15,
+      "canonicalRef": "Shabbat 65a:12-15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "6:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 6:6:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.6.3",
+    "reverseId": "p-jerusalem-talmud-shabbat-6.6.3--shabbat-65a.12_15",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ואפי' בקסמין"
+      }
+    ]
+  },
+  {
+    "id": "p-shabbat-65a.13--jerusalem-talmud-shabbat-6.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "65a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 65a:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "6:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 6:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.6.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-6.6.2--shabbat-65a.13",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Shabbat 6:6:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.6.2"
   }
 ]

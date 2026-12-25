@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-shabbat-6a.1_16--jerusalem-talmud-shabbat-1.1.11",
+    "id": "p-shabbat-6a.8--jerusalem-talmud-shabbat-1.1.11",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "6a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Shabbat 6a:1-16"
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 6a:8"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,49 +27,12 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.11",
-    "reverseId": "p-jerusalem-talmud-shabbat-1.1.11--shabbat-6a.1_16",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.1.11--shabbat-6a.8",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim",
         "note": "המוציא מחנות לפלטיא"
-      }
-    ]
-  },
-  {
-    "id": "p-shabbat-6a.1_16--jerusalem-talmud-shabbat-1.1.26",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "6a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Shabbat 6a:1-16"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "1:1",
-      "startSegment": 26,
-      "endSegment": 26,
-      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:26"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.26",
-    "reverseId": "p-jerusalem-talmud-shabbat-1.1.26--shabbat-6a.1_16",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "ואם היתה אסקופה"
       }
     ]
   },
@@ -308,7 +271,14 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.23",
     "reverseId": "p-jerusalem-talmud-shabbat-1.1.23--shabbat-6a.14",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Shabbat 1:1:23",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.23"
+      }
+    ]
   },
   {
     "id": "p-shabbat-6a.14--tosefta-shabbat-1.3",
@@ -341,6 +311,43 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.1.3",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 1:3"
+  },
+  {
+    "id": "p-shabbat-6a.15--jerusalem-talmud-shabbat-1.1.26",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "6a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Shabbat 6a:15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:1",
+      "startSegment": 26,
+      "endSegment": 26,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:1:26"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.26",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.1.26--shabbat-6a.15",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "ואם היתה אסקופה"
+      }
+    ]
   },
   {
     "id": "p-shabbat-6a.15--jerusalem-talmud-shabbat-1.1.27",

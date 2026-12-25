@@ -30,6 +30,43 @@
     "provenance": "yefeh-einayim"
   },
   {
+    "id": "p-shabbat-121a.1_2--jerusalem-talmud-shabbat-2.1.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "121a",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 121a:1-2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "2:1",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Jerusalem Talmud Shabbat 2:1:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.1.13",
+    "reverseId": "p-jerusalem-talmud-shabbat-2.1.13--shabbat-121a.1_2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "yefeh-einayim",
+        "note": "טבילתן ביום"
+      }
+    ]
+  },
+  {
     "id": "p-shabbat-121a.1_8--jerusalem-talmud-megillah-2.5.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -94,43 +131,6 @@
       {
         "source": "yefeh-einayim",
         "note": "א\"ר אמי בדליקה התירו"
-      }
-    ]
-  },
-  {
-    "id": "p-shabbat-121a.1_8--jerusalem-talmud-shabbat-2.1.13",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "121a",
-      "startSegment": 1,
-      "endSegment": 8,
-      "canonicalRef": "Shabbat 121a:1-8"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "2:1",
-      "startSegment": 13,
-      "endSegment": 13,
-      "canonicalRef": "Jerusalem Talmud Shabbat 2:1:13"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.1.13",
-    "reverseId": "p-jerusalem-talmud-shabbat-2.1.13--shabbat-121a.1_8",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "טבילתן ביום"
       }
     ]
   },

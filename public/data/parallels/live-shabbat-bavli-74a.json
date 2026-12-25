@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-shabbat-74a.1_7--jerusalem-talmud-shabbat-7.2.33",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "74a",
-      "startSegment": 1,
-      "endSegment": 7,
-      "canonicalRef": "Shabbat 74a:1-7"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "7:2",
-      "startSegment": 33,
-      "endSegment": 33,
-      "canonicalRef": "Jerusalem Talmud Shabbat 7:2:33"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.33",
-    "reverseId": "p-jerusalem-talmud-shabbat-7.2.33--shabbat-74a.1_7",
-    "snippetId": null
-  },
-  {
     "id": "p-shabbat-74a.2--jerusalem-talmud-beitzah-1.10.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -157,6 +126,37 @@
     "snippetId": "Tosefta Shabbat 17:6"
   },
   {
+    "id": "p-shabbat-74a.2_4--jerusalem-talmud-shabbat-7.2.33",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "74a",
+      "startSegment": 2,
+      "endSegment": 4,
+      "canonicalRef": "Shabbat 74a:2-4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "7:2",
+      "startSegment": 33,
+      "endSegment": 33,
+      "canonicalRef": "Jerusalem Talmud Shabbat 7:2:33"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.33",
+    "reverseId": "p-jerusalem-talmud-shabbat-7.2.33--shabbat-74a.2_4",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-74a.5_7--jerusalem-talmud-shabbat-7.2.35",
     "sourceRef": {
       "corpus": "bavli",
@@ -184,6 +184,13 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.35",
     "reverseId": "p-jerusalem-talmud-shabbat-7.2.35--shabbat-74a.5_7",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Shabbat 7:2:35",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.35"
+      }
+    ]
   }
 ]

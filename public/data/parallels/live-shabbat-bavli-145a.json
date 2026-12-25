@@ -68,76 +68,14 @@
     ]
   },
   {
-    "id": "p-shabbat-145a.1_15--jerusalem-talmud-shabbat-2.1.17",
+    "id": "p-shabbat-145a.8_10--jerusalem-talmud-shabbat-7.2.29",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "145a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Shabbat 145a:1-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "2:1",
-      "startSegment": 17,
-      "endSegment": 17,
-      "canonicalRef": "Jerusalem Talmud Shabbat 2:1:17"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.1.17",
-    "reverseId": "p-jerusalem-talmud-shabbat-2.1.17--shabbat-143a.1_15",
-    "snippetId": null
-  },
-  {
-    "id": "p-shabbat-145a.1_15--jerusalem-talmud-shabbat-7.2.20",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "145a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Shabbat 145a:1-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "7:2",
-      "startSegment": 20,
-      "endSegment": 20,
-      "canonicalRef": "Jerusalem Talmud Shabbat 7:2:20"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.20",
-    "reverseId": "p-jerusalem-talmud-shabbat-7.2.20--shabbat-145a.1_15",
-    "snippetId": null
-  },
-  {
-    "id": "p-shabbat-145a.1_15--jerusalem-talmud-shabbat-7.2.29",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "145a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Shabbat 145a:1-15"
+      "startSegment": 8,
+      "endSegment": 10,
+      "canonicalRef": "Shabbat 145a:8-10"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -157,7 +95,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.29",
-    "reverseId": "p-jerusalem-talmud-shabbat-7.2.29--shabbat-145a.1_15",
+    "reverseId": "p-jerusalem-talmud-shabbat-7.2.29--shabbat-145a.8_10",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -165,5 +103,36 @@
         "note": "כבשים שסחטן"
       }
     ]
+  },
+  {
+    "id": "p-shabbat-145a.10_13--jerusalem-talmud-shabbat-7.2.20",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "145a",
+      "startSegment": 10,
+      "endSegment": 13,
+      "canonicalRef": "Shabbat 145a:10-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "7:2",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Jerusalem Talmud Shabbat 7:2:20"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.2.20",
+    "reverseId": "p-jerusalem-talmud-shabbat-7.2.20--shabbat-145a.10_13",
+    "snippetId": null
   }
 ]

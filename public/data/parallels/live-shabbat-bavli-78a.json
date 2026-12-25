@@ -105,37 +105,6 @@
     "snippetId": "Tosefta Shabbat 9:6"
   },
   {
-    "id": "p-shabbat-78a.1_9--jerusalem-talmud-shabbat-8.2.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "78a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Shabbat 78a:1-9"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shabbat",
-      "sectionId": "8:2",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Shabbat 8:2:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.8.2.5",
-    "reverseId": "p-jerusalem-talmud-shabbat-8.2.5--shabbat-78a.1_9",
-    "snippetId": null
-  },
-  {
     "id": "p-shabbat-78a.2--jerusalem-talmud-shabbat-8.1.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -163,7 +132,14 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.8.1.14",
     "reverseId": "p-jerusalem-talmud-shabbat-8.1.14--shabbat-78a.2",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Shabbat 8:1:14",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.8.1.14"
+      }
+    ]
   },
   {
     "id": "p-shabbat-78a.5--jerusalem-talmud-shabbat-8.1.10",
@@ -301,7 +277,14 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.8.1.17",
     "reverseId": "p-jerusalem-talmud-shabbat-8.1.17--shabbat-78a.6",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Shabbat 8:1:17",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.8.1.17"
+      }
+    ]
   },
   {
     "id": "p-shabbat-78a.8--tosefta-shabbat-lieberman-8.15",
