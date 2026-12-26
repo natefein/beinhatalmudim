@@ -18,10 +18,17 @@ const LEND = 'p-shabbat-149b.2--jerusalem-talmud-bava-metzia-5.5.8';
 const ALIGNED = 'p-b-52b.18_19--y-8.4.2';
 /** D-087: 19a:8, the baraita on setting out by boat; the next segment, 1:8:6, opens with the same words. */
 const ALIGNED_SHABBAT = 'p-jerusalem-talmud-shabbat-1.8.5--shabbat-19a.8';
-/**
- * D-088: a sage's ruling and a second sage. Only the direction from Berakhot 63b:4 is scored: the audit reads JT 19:1 there from
- * the static snippet, and has no cached text of that halakha as a source. */
-const NOT_SCORED = 'p-jerusalem-talmud-shabbat-19.1.4--b-63b.4';
+/** D-089: the pairs whose neighbouring line repeats the mishnah or has its own link. Each is flagged in both directions. */
+const ALIGNED_D089 = [
+  ['p-shabbat-17a.6--jerusalem-talmud-shabbat-1.4.3', 'p-jerusalem-talmud-shabbat-1.4.3--shabbat-17a.6'],
+  ['p-shabbat-124b.11--jerusalem-talmud-shabbat-17.5.2', 'p-jerusalem-talmud-shabbat-17.5.2--shabbat-124b.11'],
+  ['p-shabbat-47b.4--jerusalem-talmud-shabbat-3.8.2', 'p-jerusalem-talmud-shabbat-3.8.2--shabbat-47b.4'],
+  ['p-shabbat-99a.7--jerusalem-talmud-shabbat-11.2.3', 'p-jerusalem-talmud-shabbat-11.2.3--shabbat-99a.7'],
+  ['p-shabbat-100b.2--jerusalem-talmud-shabbat-11.4.2', 'p-jerusalem-talmud-shabbat-11.4.2--shabbat-100b.2'],
+  ['p-shabbat-31b.10--jerusalem-talmud-shabbat-2.6.10', 'p-jerusalem-talmud-shabbat-2.6.10--shabbat-31b.10'],
+  ['p-shabbat-38b.6--jerusalem-talmud-shabbat-3.2.2', 'p-jerusalem-talmud-shabbat-3.2.2--shabbat-38b.6'],
+  ['p-shabbat-156b.8_10--jerusalem-talmud-beitzah-3.5.2'], // the other direction stays below the limit
+];
 
 const byId = new Map<string, ParallelEntry>();
 for (const [path, raw] of builtFiles()) {
@@ -153,23 +160,24 @@ describe('Yefeh Einayim comments behind a narrowed link (D-081)', () => {
 describe('Commentary audit gate (D-061, D-081)', () => {
   const gate = readAuditGate(RAW);
 
-  it('passes on the published catalog with 10 low / 4 misaligned pinned and 56 verified counterparts', () => {
+  it('passes on the published catalog with 10 low / 4 misaligned pinned and 70 verified counterparts', () => {
     const audit = runCatalogAudit({ report: false });
     expect(audit.violations).toEqual([]);
     expect(gate.pinned.lowOverlap).toHaveLength(10);
     expect(gate.pinned.misaligned).toHaveLength(4);
-    expect(gate.verifiedCounterparts).toHaveLength(56);
+    expect(gate.verifiedCounterparts).toHaveLength(70);
     expect(gate.verifiedCounterparts[0]!.id).toBe(LEND);
-    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085'), 'D-086', 'D-086', ...Array<string>(9).fill('D-087'), ...Array<string>(10).fill('D-088')]);
+    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085'), 'D-086', 'D-086', ...Array<string>(9).fill('D-087'), ...Array<string>(10).fill('D-088'), ...Array<string>(14).fill('D-089')]);
     // Everything flagged is pinned, except the two directions of each verified counterpart and the verified alignments.
-    expect(audit.misaligned.sort()).toEqual([...gate.pinned.misaligned, ALIGNED, ALIGNED_SHABBAT].sort());
-    expect(gate.verifiedAlignments!.map((v) => v.id)).toEqual([ALIGNED, ALIGNED_SHABBAT]);
+    expect(audit.misaligned.sort()).toEqual([...gate.pinned.misaligned, ALIGNED, ALIGNED_SHABBAT, ...ALIGNED_D089.flat()].sort());
+    expect(gate.verifiedAlignments!.map((v) => v.id).sort()).toEqual([ALIGNED, ALIGNED_SHABBAT, ...ALIGNED_D089.flat()].sort());
+    // Only two pairs carry both flags (D-089).
+    const counterparts = new Set(gate.verifiedCounterparts.map((v) => v.id));
+    expect(gate.verifiedAlignments!.map((v) => v.id).filter((id) => counterparts.has(id)).sort()).toEqual([ALIGNED_D089[0]![0], ALIGNED_D089[1]![0]].sort());
     // A pair of two Talmud passages is flagged in both directions; a Midrash target has no reverse entry.
     const verified = gate.verifiedCounterparts.flatMap((v) => [v.id, byId.get(v.id)!.reverseId]).filter((id) => id !== null);
     expect(gate.verifiedCounterparts.filter((v) => byId.get(v.id)!.reverseId === null).map((v) => v.id)).toEqual(['p-shabbat-35a.6--bamidbar-rabbah-19.26']);
-    // One pair is scored in one direction only (D-088).
-    expect(verified).toContain(NOT_SCORED);
-    expect(audit.lowOverlap.filter((id) => !gate.pinned.lowOverlap.includes(id)).sort()).toEqual(verified.filter((id) => id !== NOT_SCORED).sort());
+    expect(audit.lowOverlap.filter((id) => !gate.pinned.lowOverlap.includes(id)).sort()).toEqual(verified.sort());
   }, 60_000);
 
   it('covers Guggenheimer, Tosefta Kifshutah, Mareh HaPanim and every pair set by hand, not only Yefeh Einayim', () => {
@@ -204,6 +212,15 @@ describe('Commentary audit gate (D-061, D-081)', () => {
     expect(auditGateViolations(only({ verifiedCounterparts: [{ ...exception, citation: '' }] }), [flagged], [])).toHaveLength(1);
     expect(auditGateViolations(only({ verifiedCounterparts: [{ ...exception, decision: '' }] }), [flagged], [])).toHaveLength(1);
     expect(auditGateViolations(only({}), [{ ...flagged, targetText: 'טקסט אחר' }], [])).toHaveLength(1);
+  });
+
+  it('allows both exceptions on one pair only when the better neighbour is linked to the same Bavli line (D-089)', () => {
+    const alignment = { id: entry.id, decision: 'D-089', neighbour: 'Jerusalem Talmud Shabbat 1:4:2', reason: 'reason' };
+    const both = only({ verifiedAlignments: [alignment] });
+    const shifted: FlaggedEntry = { ...flagged, betterRef: alignment.neighbour };
+    expect(auditGateViolations(both, [flagged], [{ ...shifted, betterIsLinked: true }])).toEqual([]);
+    expect(auditGateViolations(both, [flagged], [{ ...shifted, betterIsLinked: false }])).toHaveLength(1);
+    expect(auditGateViolations(both, [flagged], [shifted])).toHaveLength(1);
   });
 
   it('excuses a better-matching neighbour only when that very line is named, with a reason', () => {

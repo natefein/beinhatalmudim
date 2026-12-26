@@ -1973,3 +1973,21 @@ Use this file to record finalized product choices, architectural trade-offs, and
     - 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
 - **Tests:** `tests/jtCrossPairs.test.ts` checks that the five lists are built exactly, that he is credited only on his own pairs, and that each link to Berakhot has its snippet, its labels and its reverse entry. **429/429** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** Three of every four links from JT Shabbat to another tractate opened a whole page. Exact lines show what is parallel, and the links to Berakhot were missing on both sides.
+
+#### D-089: The text that the audit could not see
+
+- **Date:** 2026-12-26
+- **Extends:** D-061, D-078, D-081, D-087, D-088.
+- **Decision:**
+  - **The gap.** `audit:quality` skips a pair when the text of one side is not in its cache. 71 halakhot of JT Shabbat and 81 amudim of Bavli Shabbat were missing, so 526 of the 3,444 pairs that the gate covers were never scored. Among them are at least 85 of the pairs set by hand in D-087 and 42 of D-088, although both decisions report an audit without violations.
+  - **The text.** `raw/jt-cache/yerushalmi-shabbat-halakhot.json` and `raw/jt-cache/bavli-shabbat-amudim.json` hold the missing Hebrew lines. Only the audit reads them. They do not go into `raw/mh-cache/` or `raw/tk-cache/`, because the build reads those for its ±1 corrections and the data would change.
+  - **Twenty older pairs are flagged, and none from D-088.** Each was read against both texts. All are true to their source and stay.
+  - **Two anchors change.** 140a:17-18 ↔ JT 20:3:3 is now **140a:17**: the Yerushalmi speaks of drinking asafoetida water, and line 18 turns to soaking it. 140a:15-16 ↔ JT 20:3:2 is now **140a:15-18**, which takes in Rav Huna's ruling on soaking.
+  - **The gate rule.** Until now a verified counterpart could be flagged for low overlap only (D-078). A pair may now hold both a counterpart and an alignment exception, but **only when the neighbour that matches better is itself linked to the same Bavli line**. The gate checks this against the built links. Two pairs need it: 17a:6 ↔ 1:4:3 (1:4:2 has its own link to 17a:6) and 124b:11 ↔ 17:5:2 (17:5:1 is the shared mishnah of 124b:9-11).
+  - **14 new verified counterparts, 70 in all:** 17a:6 ↔ 1:4:3, 65b:5 ↔ 6:7:2, 124b:11 ↔ 17:5:2, 140a:17 ↔ 20:3:3, 105b:7 ↔ 2:5:4, 15b:1 ↔ 1:4:16, 20a:7 ↔ 1:11:7, 20a:9 ↔ 1:11:5, 38b:4 ↔ 4:3:3, 54b:13 ↔ 5:4:4, 65a:13 ↔ 6:6:2, 87b:1 ↔ JT Beitzah 2:1:2, 96a:5 ↔ 11:1:4 and 98a:4 ↔ 12:3:2. For 140a:17 no commentary that we hold names the page; it rests on Sefaria's link and on the reading of both texts.
+  - **8 pairs with a verified alignment, in 15 rows (17 in all):** 17a:6, 47b:4 ↔ 3:8:2, 99a:7 ↔ 11:2:3, 100b:2 ↔ 11:4:2, 124b:11, 31b:10 ↔ 2:6:10, 38b:6 ↔ 3:2:2 and, in one direction, 156b:8-10 ↔ JT Beitzah 3:5:2. The neighbour is the mishnah, quotes it, or has its own link to the line.
+  - **What is still not scored:** 259 pairs, 209 of them links to Midrash and 50 links to other tractates, nearly all from *Yefeh Einayim* on Shabbat.
+  - **Next.** *Mareh HaPanim* on Shabbat (328 comments), then *Tosefta Kifshutah* on Shabbat (530 comments). *Pesachim* was checked for later: *Mareh HaPanim* has 145 comments there, on chapters 1-7 only, and *Tosefta Kifshutah* has 296 comments that name both Talmuds.
+- **Totals:** unchanged at **54,705** parallels and **8,644** data files; Guggenheimer 436, *Yefeh Einayim* 968, *Tosefta Kifshutah* 2,002, *Mareh HaPanim* 85. 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
+- **Tests:** `tests/auditGate.test.ts` checks the new rule, the list of alignments, and that only two pairs hold both exceptions. **430/430** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** A clean audit says nothing about pairs that it does not read.

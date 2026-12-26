@@ -8,7 +8,8 @@
 //   - verifiedCounterparts: pairs allowed in although they share few words. All three conditions must hold:
 //       1. a commentary links them, named in `citation`; both passages address the same question, named in
 //          `question`, and both are read locally and quoted;
-//       2. the only flag is low overlap, never misalignment;
+//       2. the only flag is low overlap. A pair that is misaligned as well needs a verified alignment too, and only when the
+//          neighbour that matches better is itself linked to the same Bavli line (D-089);
 //       3. the pair was approved by name in the decision given in `decision`.
 //   - verifiedAlignments:   pairs whose neighbouring line matches better only because the passage quotes it (a baraita that
 //                           opens with the mishnah, linked to the discussion below it). The neighbour is named, so the
@@ -54,6 +55,8 @@ export interface FlaggedEntry {
   targetText: string;
   /** On a misaligned entry: the neighbouring line that matches better. */
   betterRef?: string;
+  /** On a misaligned entry: that line is itself linked to the Bavli line (or to all of the lines) of this entry (D-089). */
+  betterIsLinked?: boolean;
 }
 
 export function readAuditGate(rawDir: string): AuditGate {
@@ -92,9 +95,13 @@ export function auditGateViolations(gate: AuditGate, low: FlaggedEntry[], misali
     if (!pinnedLow.has(entry.id) && !exceptionFor(entry)) out.push(`new low-overlap entry: ${entry.id}`);
   }
   const alignments = new Map((gate.verifiedAlignments ?? []).map((v) => [v.id, v]));
-  for (const { entry, betterRef } of misaligned) {
+  for (const { entry, betterRef, betterIsLinked } of misaligned) {
     const verified = alignments.get(entry.id);
-    if (verified && verified.neighbour === betterRef && /^D-\d{3}$/.test(verified.decision) && verified.reason.trim()) continue;
+    if (verified && verified.neighbour === betterRef && /^D-\d{3}$/.test(verified.decision) && verified.reason.trim()) {
+      // D-089: a pair with few shared words may be misaligned as well only when the better neighbour has its own link to the line.
+      if (exceptionFor(entry) && !betterIsLinked) out.push(`verified counterpart is misaligned, and the better neighbour is not linked to the same Bavli line: ${entry.id}`);
+      continue;
+    }
     if (!pinnedMisaligned.has(entry.id)) out.push(`new misaligned entry: ${entry.id}`);
   }
   for (const id of pinnedLow) if (!lowIds.has(id)) out.push(`pinned low-overlap entry is no longer flagged; remove it: ${id}`);

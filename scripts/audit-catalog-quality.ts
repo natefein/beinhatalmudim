@@ -25,6 +25,7 @@ import type {
   ExternalSnippet,
   ParallelCategory,
   ParallelEntry,
+  RefRange,
   Section,
   Talmud,
 } from '../src/core/types';
@@ -254,7 +255,7 @@ class OfflineTextStore {
   private readonly companionSegCache = new Map<string, string[] | null>();
   private readonly snippetCache = new Map<string, ExternalSnippet | null>();
   private readonly berakhotSectionCache = new Map<string, Section | null>();
-  private jtCrossPages: Record<string, string[]> | null = null;
+  private auditOnlyTexts: Record<string, string[]> | null = null;
 
   constructor() {
     // 1. Load live tractate shapes (gives 100% section lengths for live 7 tractates).
@@ -328,10 +329,16 @@ class OfflineTextStore {
           segs = extractV3HebrewSegments(readJson<RawV3Text>(mhFile));
         }
       }
-      // Fallback for the pages that only the pairs of D-088 need: Hebrew lines, without vowels.
-      if (!segs && talmud === 'bavli') {
-        this.jtCrossPages ??= readJson<{ pages: Record<string, string[]> }>(join(RAW_DIR, 'jt-cache', 'bavli-pages.json'))?.pages ?? {};
-        segs = this.jtCrossPages[`${TRACTATE_META[tractate].bavliBook} ${sectionId}`]?.map((s) => plainText(cleanHebrewText(s))) ?? null;
+      // Fallback for texts that only this audit needs, in Hebrew lines without vowels: other Bavli tractates (D-088) and the
+      // amudim of Bavli Shabbat and halakhot of JT Shabbat that raw/tk-cache/ and raw/mh-cache/ lack (D-089). The build
+      // never reads these files.
+      if (!segs) {
+        this.auditOnlyTexts ??= Object.assign(
+          {},
+          ...['bavli-pages.json', 'bavli-shabbat-amudim.json', 'yerushalmi-shabbat-halakhot.json'].map((f) => readJson<{ pages: Record<string, string[]> }>(join(RAW_DIR, 'jt-cache', f))?.pages ?? {}),
+        ) as Record<string, string[]>;
+        const book = talmud === 'bavli' ? TRACTATE_META[tractate].bavliBook : TRACTATE_META[tractate].yerushalmiBook;
+        segs = this.auditOnlyTexts[`${book} ${sectionId}`]?.map((s) => plainText(cleanHebrewText(s))) ?? null;
       }
     }
     this.talmudSegCache.set(key, segs);
@@ -1149,6 +1156,19 @@ export function runCatalogAudit(opts: { report: boolean }): {
     }
   }
 
+  // Yerushalmi segment -> every Bavli range that a built pair links it to (D-089).
+  const bavliByYerushalmi = new Map<string, RefRange[]>();
+  for (const { entry: { sourceRef: b, targetRef: y } } of allEntries) {
+    if (b.corpus !== 'bavli' || (y.corpus !== 'yerushalmi' && y.corpus !== 'yerushalmi-other')) continue;
+    bavliByYerushalmi.set(y.canonicalRef, [...(bavliByYerushalmi.get(y.canonicalRef) ?? []), b]);
+  }
+  const linksToSameBavli = (entry: ParallelEntry, neighbour: string): boolean => {
+    const b = entry.sourceRef.corpus === 'bavli' ? entry.sourceRef : entry.targetRef;
+    return (bavliByYerushalmi.get(neighbour) ?? []).some(
+      (x) => x.book === b.book && x.sectionId === b.sectionId && x.startSegment! <= b.startSegment! && x.endSegment! >= b.endSegment!,
+    );
+  };
+
   for (const item of allEntries) {
     const { file, tractate, talmud, sectionId, provenance, entry } = item;
     const ts = tractateSummary[tractate];
@@ -1322,7 +1342,9 @@ export function runCatalogAudit(opts: { report: boolean }): {
           strongMisalign1Wide.push(best1);
         } else {
           strongMisalign1Narrow.push(best1);
-          if (isGated(entry, reviewed)) gateMisaligned.push({ entry, sourceText: srcText, targetText: tgtText, betterRef: best1.suggestedRef });
+          if (isGated(entry, reviewed)) {
+            gateMisaligned.push({ entry, sourceText: srcText, targetText: tgtText, betterRef: best1.suggestedRef, betterIsLinked: linksToSameBavli(entry, best1.suggestedRef) });
+          }
           ts.strongMisalign1Count++;
           if (best1.side === 'source') ts.strongMisalign1Source++;
           else ts.strongMisalign1Target++;
