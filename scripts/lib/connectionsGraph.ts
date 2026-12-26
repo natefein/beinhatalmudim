@@ -371,7 +371,7 @@ export function buildConnectionsGraph(files: Map<string, unknown>): ConnectionsG
         omittedOutOfCatalogTalmud++;
         continue;
       }
-    } else if (t.corpus === 'yerushalmi') {
+    } else if (t.corpus === 'yerushalmi' || t.corpus === 'yerushalmi-other') {
       const tid = tractateIdForBookTitle(t.book);
       if (tid && hasTalmud(tid, 'yerushalmi')) {
         tgtNode = nodes.get(`yerushalmi:${tid}`) ?? null;

@@ -56,6 +56,10 @@ describe('Cross-catalog data quality & segment alignment (D-034)', () => {
         } else if (t.corpus === 'yerushalmi') {
           tgtTractate = tractateIdForYerushalmiBook(t.book);
           tgtTalmud = 'yerushalmi';
+        } else if (t.corpus === 'yerushalmi-other') {
+          tgtTractate = tractateIdForYerushalmiBook(t.book);
+          tgtTalmud = 'yerushalmi';
+          tgtSection = t.sectionId.split(' ').at(-1)!;
         } else if (t.corpus === 'bavli-other') {
           tgtTractate = tractateIdForBookTitle(t.book);
           tgtTalmud = 'bavli';

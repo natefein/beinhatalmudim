@@ -107,9 +107,11 @@ export class RawStore {
    * Tosefta/Midrash file names are lossy, so they are indexed by that ref. Midrash sections fetched for
    * Yefeh Einayim live in raw/ye-cache/texts/ (the Milestone 0 snapshot wins if both have one).
    * 'bavli-other' amudim ("Shabbat 30b") come from raw/mh-cache/, Hebrew and English merged (D-026).
+   * 'yerushalmi-other' halakhot ("Jerusalem Talmud Shabbat 1:2") come from raw/jt-cache/ (D-088).
    */
   textByRef(kind: CompanionCorpus, ref: string): RawTextResponse | null {
     if (kind === 'bavli-other') return this.otherBavliAmud(ref);
+    if (kind === 'yerushalmi-other') return this.otherYerushalmiHalakha(ref);
     if (!this.refIndex) this.refIndex = new Map();
     let index = this.refIndex.get(kind);
     if (!index) {
@@ -125,6 +127,12 @@ export class RawStore {
     }
     const path = index.get(ref);
     return path ? this.json<RawTextResponse>(path) : null;
+  }
+
+  private otherYerushalmiHalakha(ref: string): RawTextResponse | null {
+    const m = ref.match(/^(Jerusalem Talmud .+) (\d+):(\d+)$/);
+    const path = m && `jt-cache/${m[1]!.replace(/ /g, '_')}-${m[2]}.${m[3]}.json`;
+    return path && existsSync(join(this.rawDir, path)) ? this.json<RawTextResponse>(path) : null;
   }
 
   private otherBavliAmud(ref: string): RawTextResponse | null {

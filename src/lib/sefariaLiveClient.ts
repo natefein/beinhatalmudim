@@ -305,6 +305,7 @@ function inferSnippetCorpus(snippetId: string): CompanionCorpus {
   if (!/^Jerusalem Talmud\b/i.test(snippetId) && /^[^:]+\s+\d+[ab](?::|$|-)/.test(snippetId)) {
     return 'bavli-other';
   }
+  if (/^Jerusalem Talmud .+ \d+:\d+:\d+/.test(snippetId)) return 'yerushalmi-other';
   return 'midrash';
 }
 
@@ -540,7 +541,7 @@ export class SefariaLiveClient {
     if (cached) return cached;
 
     return this.dedupe(cacheKey, async () => {
-      const preferred = corpus === 'bavli-other' ? PREFERRED_EDITIONS.bavli : undefined;
+      const preferred = corpus === 'bavli-other' ? PREFERRED_EDITIONS.bavli : corpus === 'yerushalmi-other' ? PREFERRED_EDITIONS.yerushalmi : undefined;
       const fetched = await this.fetchVersions(sectionRef, preferred);
       if (!fetched || !fetched.heVer) return null;
 
@@ -652,7 +653,7 @@ export class SefariaLiveClient {
     const prevSeg = prev ? toSeg(prev) : null;
     const nextSeg = next ? toSeg(next) : null;
     const totalSegments = segments.length;
-    const truncated = corpus !== 'bavli-other' && totalSegments > SNIPPET_MAX_SEGMENTS;
+    const truncated = corpus !== 'bavli-other' && corpus !== 'yerushalmi-other' && totalSegments > SNIPPET_MAX_SEGMENTS;
     if (truncated) segments = segments.slice(0, SNIPPET_TRUNCATE_TO);
 
     return {

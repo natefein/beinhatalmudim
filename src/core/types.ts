@@ -2,8 +2,11 @@
 // Every file in public/data/ conforms to one of these shapes.
 
 export type Talmud = 'bavli' | 'yerushalmi';
-/** 'bavli-other': a passage in another Bavli tractate, shown as a companion snippet (Mesoret HaShas, D-026). */
-export type CompanionCorpus = 'tosefta' | 'midrash' | 'bavli-other';
+/**
+ * 'bavli-other': a passage in another Bavli tractate, shown as a companion snippet (Mesoret HaShas, D-026).
+ * 'yerushalmi-other': the same for another Yerushalmi tractate, from a page of Bavli Berakhot (D-088).
+ */
+export type CompanionCorpus = 'tosefta' | 'midrash' | 'bavli-other' | 'yerushalmi-other';
 export type Corpus = Talmud | CompanionCorpus;
 
 export type ParallelCategory =

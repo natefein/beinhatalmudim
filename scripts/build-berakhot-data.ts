@@ -55,6 +55,7 @@ import { applyReviewedPairs } from './lib/reviewedPairs';
 import { attachGuggenheimerAttestations, buildGuggenheimerCrossEntries } from './lib/guggenheimerCross';
 import { applyMhpReviewedPairs, attachMhpAttestations, buildMhpCrossEntries } from './lib/marehHapanimReviewed';
 import { applyTkReviewedPairs, attachTkAttestations, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
+import { applyJtCrossPairs, buildJtBerakhotPairs } from './lib/jtCrossPairs';
 import { applyLiveReviewedPairs, attachLiveGuggenheimerAttestations } from './lib/liveReviewedPairs';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
 
@@ -519,10 +520,15 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     (list, apply) => apply(list, ctx, opts.rawDir, notes),
     corrected,
   );
-  const dedupedBerakhot = deduplicateAdjacentToseftaEditions(reviewed, remediationLookup, notes);
+  // D-088: Sefaria's links from Yerushalmi Shabbat to Bavli Berakhot, with exact lines and a static snippet on the way back.
+  const jtBerakhot = buildJtBerakhotPairs({ rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes });
+  for (const s of jtBerakhot.snippets) snippetMap.set(s.snippetId, s);
+  const dedupedBerakhot = deduplicateAdjacentToseftaEditions([...reviewed, ...jtBerakhot.entries], remediationLookup, notes);
   // D-087: the same lists for live tractates, one file for each tractate.
   const reviewedLive = applyLiveReviewedPairs(expanded.liveEntries, liveBaseline.bundles, opts.rawDir, notes);
-  const dedupedLive = deduplicateAdjacentToseftaEditions(reviewedLive, remediationLookup, notes);
+  // D-088: the same for the links from Yerushalmi Shabbat to the other Bavli tractates.
+  const crossLive = [...applyJtCrossPairs(reviewedLive, liveBaseline.bundles, opts.rawDir, notes), ...jtBerakhot.liveEntries];
+  const dedupedLive = deduplicateAdjacentToseftaEditions(crossLive, remediationLookup, notes);
 
   const validated = validate(
     mergeEntries(dedupedBerakhot, notes),
@@ -626,9 +632,9 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     companionEditions[name] = { kind: e.kind, hebrewEditions: pick(e.hebrewEditions), englishEditions: pick(e.englishEditions) };
   }
   // Editions actually used by kept snippets (footer attribution; blocklisted works never appear).
-  // Other Bavli tractates use the William Davidson editions already credited for Berakhot (D-026).
+  // Other tractates use the editions already credited for Berakhot (D-026, D-088).
   const usedCompanionEditions: DataManifest['usedCompanionEditions'] = {};
-  for (const s of [...snippets].filter((x) => x.corpus !== 'bavli-other').sort((a, b) => a.collection.localeCompare(b.collection, 'en'))) {
+  for (const s of [...snippets].filter((x) => x.corpus !== 'bavli-other' && x.corpus !== 'yerushalmi-other').sort((a, b) => a.collection.localeCompare(b.collection, 'en'))) {
     const info = (usedCompanionEditions[s.collection] ??= { kind: s.corpus, hebrewEditions: [], englishEditions: [] });
     const add = (list: Edition[], e: Edition | null) => {
       if (e && !list.some((x) => x.versionTitle === e.versionTitle)) list.push({ ...e });

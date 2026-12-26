@@ -18,6 +18,10 @@ const LEND = 'p-shabbat-149b.2--jerusalem-talmud-bava-metzia-5.5.8';
 const ALIGNED = 'p-b-52b.18_19--y-8.4.2';
 /** D-087: 19a:8, the baraita on setting out by boat; the next segment, 1:8:6, opens with the same words. */
 const ALIGNED_SHABBAT = 'p-jerusalem-talmud-shabbat-1.8.5--shabbat-19a.8';
+/**
+ * D-088: a sage's ruling and a second sage. Only the direction from Berakhot 63b:4 is scored: the audit reads JT 19:1 there from
+ * the static snippet, and has no cached text of that halakha as a source. */
+const NOT_SCORED = 'p-jerusalem-talmud-shabbat-19.1.4--b-63b.4';
 
 const byId = new Map<string, ParallelEntry>();
 for (const [path, raw] of builtFiles()) {
@@ -149,21 +153,23 @@ describe('Yefeh Einayim comments behind a narrowed link (D-081)', () => {
 describe('Commentary audit gate (D-061, D-081)', () => {
   const gate = readAuditGate(RAW);
 
-  it('passes on the published catalog with 10 low / 4 misaligned pinned and 46 verified counterparts', () => {
+  it('passes on the published catalog with 10 low / 4 misaligned pinned and 56 verified counterparts', () => {
     const audit = runCatalogAudit({ report: false });
     expect(audit.violations).toEqual([]);
     expect(gate.pinned.lowOverlap).toHaveLength(10);
     expect(gate.pinned.misaligned).toHaveLength(4);
-    expect(gate.verifiedCounterparts).toHaveLength(46);
+    expect(gate.verifiedCounterparts).toHaveLength(56);
     expect(gate.verifiedCounterparts[0]!.id).toBe(LEND);
-    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085'), 'D-086', 'D-086', ...Array<string>(9).fill('D-087')]);
+    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085'), 'D-086', 'D-086', ...Array<string>(9).fill('D-087'), ...Array<string>(10).fill('D-088')]);
     // Everything flagged is pinned, except the two directions of each verified counterpart and the verified alignments.
     expect(audit.misaligned.sort()).toEqual([...gate.pinned.misaligned, ALIGNED, ALIGNED_SHABBAT].sort());
     expect(gate.verifiedAlignments!.map((v) => v.id)).toEqual([ALIGNED, ALIGNED_SHABBAT]);
     // A pair of two Talmud passages is flagged in both directions; a Midrash target has no reverse entry.
     const verified = gate.verifiedCounterparts.flatMap((v) => [v.id, byId.get(v.id)!.reverseId]).filter((id) => id !== null);
     expect(gate.verifiedCounterparts.filter((v) => byId.get(v.id)!.reverseId === null).map((v) => v.id)).toEqual(['p-shabbat-35a.6--bamidbar-rabbah-19.26']);
-    expect(audit.lowOverlap.filter((id) => !gate.pinned.lowOverlap.includes(id)).sort()).toEqual(verified.sort());
+    // One pair is scored in one direction only (D-088).
+    expect(verified).toContain(NOT_SCORED);
+    expect(audit.lowOverlap.filter((id) => !gate.pinned.lowOverlap.includes(id)).sort()).toEqual(verified.filter((id) => id !== NOT_SCORED).sort());
   }, 60_000);
 
   it('covers Guggenheimer, Tosefta Kifshutah, Mareh HaPanim and every pair set by hand, not only Yefeh Einayim', () => {

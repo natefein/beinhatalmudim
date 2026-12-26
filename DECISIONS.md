@@ -1932,3 +1932,44 @@ Use this file to record finalized product choices, architectural trade-offs, and
     - 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
 - **Tests:** `tests/liveReviewedPairs.test.ts` checks that the five lists are built exactly, that he is credited only where Sefaria has no link, and that each narrowed link holds the line that *Yefeh Einayim* cites. **424/424** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** More than half of the links inside Shabbat opened a whole page, so a reader could not see what was parallel. His notes say which passage is meant, and reading both texts gives the exact lines.
+
+#### D-088: *JT Shabbat* and the other Bavli tractates
+
+- **Date:** 2026-12-26
+- **Extends:** D-029, D-080, D-081, D-083, D-087.
+- **Decision:**
+  - **What was read.** Guggenheimer's 237 references from JT Shabbat to other tractates, and all of Sefaria's **207** whole-page links from JT Shabbat to other Bavli tractates, 72 of which no note of his cites. 13 of the 237 are leaves of the Yerushalmi, so **224** references are to a Bavli page.
+  - **Whole-page links.** **160** now name exact lines in both directions. **47** are dropped, each with a reason: 27 are not parallels, 18 name a wrong page and 2 repeat another link. No whole-page link is left from JT Shabbat to another tractate. The 71 links that already named lines are unchanged.
+  - **28 new pairs, credited to him:**
+
+    | JT Shabbat | Bavli | | JT Shabbat | Bavli |
+    |---|---|---|---|---|
+    | 1:1:7 | Eruvin 20b:8 |  | 2:5:6 | Sanhedrin 62a:9-13 |
+    | 1:1:11 | Eruvin 98a:11 |  | 2:5:6 | Yevamot 6b:5-6 |
+    | 1:1:11 | Ketubot 31b:2 |  | 4:2:3 | Beitzah 36a:14 |
+    | 1:2:7 | Pesachim 106b:1 |  | 6:1:10 | Sotah 49b:6 |
+    | 1:2:11 | Bava Metzia 33a:18 |  | 7:2:8 | Bava Kamma 85a:1-2 |
+    | 1:3:8 | Bava Metzia 60a:6 |  | 7:2:8 | Niddah 33a:12 |
+    | 1:3:9 | Moed Katan 7b:5 |  | 7:2:19 | Moed Katan 2b:3 |
+    | 1:11:2 | Eruvin 103a:19-21 |  | 7:2:22 | Moed Katan 2b:6 |
+    | 2:1:11 | Temurah 4b:13 |  | 8:1:9 | Menachot 104a:2-3 |
+    | 2:1:12 | Yevamot 72b:4 |  | 9:1:5 | Avodah Zarah 47b:10 |
+    | 2:1:13 | Yoma 88a:1 |  | 9:3:6 | Rosh Hashanah 31b:13-14 |
+    | 2:3:6 | Beitzah 32a:5 |  | 11:6:3 | Horayot 8a:14 |
+    | 2:3:6 | Beitzah 33a:6 |  | 13:3:4 | Sanhedrin 6b:4 |
+    | 2:5:6 | Sanhedrin 35b:7 |  | 14:4:4 | Yoma 81a:1 |
+
+    Two of them replace a Sefaria link with a wrong page: Pesachim 106b:1 (was 10a) and Yoma 88a:1 (was 87a). As in D-081, he gets no credit on a pair that Sefaria links.
+  - **6 links to Bavli Berakhot.** Sefaria's links from JT Shabbat to Bavli Berakhot were not built. The six that he also cites are built now, as Sefaria's links: 1:2:11 ↔ 17a:11, 1:4:15 ↔ 22a:6, 2:6:12 ↔ 31b:15, 8:1:6 ↔ 55a:6, 10:6:2 ↔ 61a:17 and 19:1:4 ↔ 63b:4.
+  - **New target type `yerushalmi-other`.** Berakhot is static, so a page of Bavli Berakhot shows the line of JT Shabbat from a snippet in `public/data/snippets/`, with one line of context on each side, and its card opens the live halakha. It mirrors `bavli-other` (D-026, D-029) and counts as Yerushalmi in badges, labels and filters. The texts are in `raw/jt-cache/`: six halakhot, Hebrew and English, without the footnotes.
+  - **Left out: Berakhot 32a:6 ↔ JT Shabbat 7:2:4.** Both texts read one letter as another, but 32a exchanges alef and ayin, and the Yerushalmi exchanges he and chet. They are different traditions. The row is in `rejected`.
+  - **28 references make no pair**, each with a code and a reason in `raw/guggenheimer/jt-shabbat-other-tractates.json`.
+  - **Audit gate.** Ten new verified counterparts, 56 in all: Bava Batra 19a:13 ↔ 4:1:5 and 59a:6 ↔ 3:7:13-14, Bava Kamma 92b:4 ↔ 14:3:8, Eruvin 55b:17 ↔ 7:2:57 and 103a:14 ↔ 10:5:4, Yoma 66b:4 ↔ 10:5:4, Keritot 20b:5 ↔ 2:5:4, Yevamot 6b:14 ↔ 7:2:39, Sotah 49b:6 ↔ 6:1:10 and Berakhot 63b:4 ↔ 19:1:4. None is misaligned.
+  - **What the audit can see.** It skips a pair when one text is not in its cache. The Hebrew of 81 Bavli pages is added for it in `raw/jt-cache/bavli-pages.json`; the build does not read that file. It also lacks 71 halakhot of JT Shabbat, on which 42 of these pairs sit. A trial with their text passes for all of them, and flags 7 older pairs inside Shabbat (17a:6, 47b:4, 65b:5, 99a:7, 100b:2, 124b:11, 140a:17-18). Those need a reading and a decision of their own, so the text is not added yet (TASKS.md).
+  - **Deferred.** 6 more Sefaria links from JT Shabbat to Bavli Berakhot, which he does not cite (1:2:10 → 13a, 1:2:11 → 10b, 1:2:11 → 21a:13, 1:3:7 → 29a:6, 6:9:6 → 62b, 6:9:6-8 → 62b:6), and 188 from 31 other Yerushalmi tractates. They wait for a later decision. Then *Mareh HaPanim* on Shabbat (328 comments) and *Tosefta Kifshutah* on Shabbat (530 comments).
+- **Totals:**
+    - Guggenheimer **436** entries, and a second source on 62; *Yefeh Einayim* **968** (646 on Shabbat); *Tosefta Kifshutah* **2,002**; *Mareh HaPanim* **85**.
+    - **54,705** parallels, 2,400 of them on Berakhot and 4,312 on Shabbat; **8,644** data files. `/updates` stays at 33/33 and 2/48.
+    - 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
+- **Tests:** `tests/jtCrossPairs.test.ts` checks that the five lists are built exactly, that he is credited only on his own pairs, and that each link to Berakhot has its snippet, its labels and its reverse entry. **429/429** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** Three of every four links from JT Shabbat to another tractate opened a whole page. Exact lines show what is parallel, and the links to Berakhot were missing on both sides.

@@ -81,11 +81,11 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
 
       // Also verify the reverse entry lives in the exact file the repository looks up
       const t = entry.targetRef;
-      if (t.corpus === 'bavli' || t.corpus === 'yerushalmi' || t.corpus === 'bavli-other') {
+      if (t.corpus === 'bavli' || t.corpus === 'yerushalmi' || t.corpus === 'bavli-other' || t.corpus === 'yerushalmi-other') {
         const targetTractate = tractateIdForBookTitle(t.book);
         if (targetTractate) {
-          const targetTalmud: Talmud = t.corpus === 'yerushalmi' ? 'yerushalmi' : 'bavli';
-          const bareSec = t.corpus === 'bavli-other' ? t.sectionId.split(' ').at(-1)! : t.sectionId;
+          const targetTalmud: Talmud = t.corpus === 'yerushalmi' || t.corpus === 'yerushalmi-other' ? 'yerushalmi' : 'bavli';
+          const bareSec = t.corpus === 'bavli-other' || t.corpus === 'yerushalmi-other' ? t.sectionId.split(' ').at(-1)! : t.sectionId;
           const expectedFile = isCuratedTractate(targetTractate)
             ? parallelsFile(targetTalmud, bareSec)
             : liveParallelsFile(targetTractate, targetTalmud, bareSec);

@@ -21,8 +21,8 @@ export const CATEGORY_META: Record<ParallelCategory, CategoryMeta> = {
 /** Categories with filter pills in the top bar. Curated sources (Mesoret HaShas, Yefeh Einayim) are provenance within these, not pills of their own (D-026). */
 export const FILTERABLE: ParallelCategory[] = ['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash'];
 
-/** Which Talmud a Talmud-category parallel points into: other Bavli tractates count as Bavli (D-027). */
-export const targetTalmud = (e: ParallelEntry): Talmud => (e.targetRef.corpus === 'yerushalmi' ? 'yerushalmi' : 'bavli');
+/** Which Talmud a Talmud-category parallel points into: other tractates count with their Talmud (D-027, D-088). */
+export const targetTalmud = (e: ParallelEntry): Talmud => (e.targetRef.corpus === 'yerushalmi' || e.targetRef.corpus === 'yerushalmi-other' ? 'yerushalmi' : 'bavli');
 
 /**
  * Badge letter: מ Mishnah, ב/י by the target's Talmud, ת Tosefta, מד Midrash.

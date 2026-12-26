@@ -110,7 +110,7 @@ function CompanionPassageView({
   const { t, dir } = useI18n();
   const s = passage.snippet;
   const tint = CATEGORY_META[entry.category].tint;
-  const canPivot = entry.targetRef.corpus === 'bavli-other' && Boolean(entry.reverseId);
+  const canPivot = (entry.targetRef.corpus === 'bavli-other' || entry.targetRef.corpus === 'yerushalmi-other') && Boolean(entry.reverseId);
   const asSegment = (x: (typeof s.segments)[number], i: number) => ({
     id: x.ref,
     index: i,

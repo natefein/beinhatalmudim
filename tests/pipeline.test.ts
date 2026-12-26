@@ -40,14 +40,16 @@ const allSections = (): Section[] => [...result.sections.bavli, ...result.sectio
 /**
  * Bavli <-> Yerushalmi entries inside Berakhot. Mesoret HaShas (Bavli <-> Bavli, D-026) has its own boundary tests in
  * phase2.test.ts; curated entries that point at another tractate's Bavli ('bavli-other' with a static snippet: Yefeh
- * Einayim on live Shabbat, D-048) are checked, with their live reverse entries, in liveYefehEinayim.test.ts.
+ * Einayim on live Shabbat, D-048) are checked, with their live reverse entries, in liveYefehEinayim.test.ts, and those that
+ * point at another Yerushalmi tractate ('yerushalmi-other', D-088) in jtCrossPairs.test.ts.
  */
 const talmudEntries = (): ParallelEntry[] =>
   result.entries.filter(
     (e) =>
       (e.category === 'direct-talmud' || e.category === 'shared-mishnah') &&
       e.provenance !== 'mesorat-hashas' &&
-      e.targetRef.corpus !== 'bavli-other',
+      e.targetRef.corpus !== 'bavli-other' &&
+      e.targetRef.corpus !== 'yerushalmi-other',
   );
 
 // ---------------------------------------------------------------- text cleaning (D-012)
@@ -454,7 +456,7 @@ describe('Tosefta and Midrash companions', () => {
 
   it('truncates long whole-section targets to 3 lines and flags them (D-016)', () => {
     // Other-tractate Bavli spans (D-026) are a few lines by construction and always shown whole.
-    const long = result.snippets.filter((s) => s.totalSegments > 5 && s.corpus !== 'bavli-other');
+    const long = result.snippets.filter((s) => s.totalSegments > 5 && s.corpus !== 'bavli-other' && s.corpus !== 'yerushalmi-other');
     expect(long.length).toBeGreaterThan(0);
     for (const s of long) {
       expect(s.truncated).toBe(true);
@@ -490,7 +492,7 @@ describe('manifest and reproducibility', () => {
     const manifest = result.files.get(MANIFEST_FILE) as DataManifest;
     const used = manifest.usedCompanionEditions;
     // Other Bavli tractates use the William Davidson editions the footer already credits for Berakhot (D-026).
-    const companions = result.snippets.filter((s) => s.corpus !== 'bavli-other');
+    const companions = result.snippets.filter((s) => s.corpus !== 'bavli-other' && s.corpus !== 'yerushalmi-other');
     expect(Object.keys(used).sort()).toEqual([...new Set(companions.map((s) => s.collection))].sort());
     for (const blocked of ['Otzar Midrashim', 'Ein Yaakov', 'Midrash Lekach Tov', 'Shabbat', 'Pesachim']) expect(used[blocked]).toBeUndefined();
     for (const s of companions) {

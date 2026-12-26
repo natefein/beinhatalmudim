@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 
-import { CATEGORY_META } from './app/categories';
+import { CATEGORY_META, targetTalmud } from './app/categories';
 import { useConnections, useCoverage, useManifest, useMarginSpans, useSection, useTractateSections } from './app/DataProvider';
 import { MESSAGES, type UiLang, UiLangContext, talmudRefLabel } from './app/i18n';
 import { useParallelDiff } from './app/parallelDiff';
@@ -207,13 +207,14 @@ function Reader({
   const pivot = useCallback(
     (entry: ParallelEntry) => {
       const t = entry.targetRef;
-      if (t.corpus !== 'bavli' && t.corpus !== 'yerushalmi' && !(t.corpus === 'bavli-other' && entry.reverseId)) return;
-      const targetTalmud: Talmud = t.corpus === 'bavli-other' ? 'bavli' : t.corpus;
+      const other = t.corpus === 'bavli-other' || t.corpus === 'yerushalmi-other';
+      if (t.corpus !== 'bavli' && t.corpus !== 'yerushalmi' && !(other && entry.reverseId)) return;
+      const target: Talmud = targetTalmud(entry);
       const targetTractate: TractateId = tractateIdForBookTitle(t.book) ?? loc.tractate;
-      const targetSectionId = t.corpus === 'bavli-other' ? (t.sectionId.split(' ').at(-1) ?? t.sectionId) : t.sectionId;
+      const targetSectionId = other ? (t.sectionId.split(' ').at(-1) ?? t.sectionId) : t.sectionId;
       const range: [number, number] = [t.startSegment ?? 1, t.endSegment ?? t.startSegment ?? 1];
       navigate({
-        talmud: targetTalmud,
+        talmud: target,
         tractate: targetTractate,
         sectionId: targetSectionId,
         highlight: range,

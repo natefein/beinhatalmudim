@@ -199,7 +199,7 @@ export class ParallelService {
     return { entry, passage: snippet ? { kind: 'companion', snippet } : null };
   }
 
-  /** The entry pointing back from a Talmud target (including pivotable live-catalog bavli-other targets, D-029). */
+  /** The entry pointing back from a Talmud target (including pivotable live-catalog snippets of another tractate, D-029, D-088). */
   async getReverse(entry: ParallelEntry): Promise<ParallelEntry | null> {
     const t = entry.targetRef;
     if (!entry.reverseId) return null;
@@ -207,11 +207,11 @@ export class ParallelService {
       const targetTractate = tractateIdForBookTitle(t.book) ?? 'berakhot';
       return this.getEntry(t.corpus, t.sectionId, entry.reverseId, targetTractate);
     }
-    if (t.corpus === 'bavli-other') {
+    if (t.corpus === 'bavli-other' || t.corpus === 'yerushalmi-other') {
       const targetTractate = tractateIdForBookTitle(t.book);
       const targetSectionId = t.sectionId.split(' ').at(-1);
       if (!targetTractate || !targetSectionId) return null;
-      return this.getEntry('bavli', targetSectionId, entry.reverseId, targetTractate);
+      return this.getEntry(t.corpus === 'bavli-other' ? 'bavli' : 'yerushalmi', targetSectionId, entry.reverseId, targetTractate);
     }
     return null;
   }

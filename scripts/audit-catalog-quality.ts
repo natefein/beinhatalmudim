@@ -30,6 +30,7 @@ import type {
 } from '../src/core/types';
 import { cleanHebrewText, cleanText, isBlank, plainText } from '../src/lib/sanitizeSefariaText';
 import { contentSequence, contentWords } from './lib/hebrewScoring';
+import { jtCrossPairKeys } from './lib/jtCrossPairs';
 import { liveReviewedPairKeys } from './lib/liveReviewedPairs';
 import { readMhpReviewed } from './lib/marehHapanimReviewed';
 import { readReviewedPairs, reviewedPairKeys } from './lib/reviewedPairs';
@@ -236,6 +237,10 @@ function resolveCatalogTarget(entry: ParallelEntry): {
       const m = t.sectionId.match(/ (\d+[ab])$/);
       return { tractate: tid, talmud: 'bavli', sectionId: m ? m[1]! : t.sectionId, viaBavliOther: true };
     }
+  } else if (t.corpus === 'yerushalmi-other') {
+    // "Jerusalem Talmud Shabbat 1:2" (D-088)
+    const tid = tractateIdForYerushalmiBook(t.book);
+    if (tid) return { tractate: tid, talmud: 'yerushalmi', sectionId: t.sectionId.split(' ').at(-1)!, viaBavliOther: false };
   }
   return null;
 }
@@ -249,6 +254,7 @@ class OfflineTextStore {
   private readonly companionSegCache = new Map<string, string[] | null>();
   private readonly snippetCache = new Map<string, ExternalSnippet | null>();
   private readonly berakhotSectionCache = new Map<string, Section | null>();
+  private jtCrossPages: Record<string, string[]> | null = null;
 
   constructor() {
     // 1. Load live tractate shapes (gives 100% section lengths for live 7 tractates).
@@ -321,6 +327,11 @@ class OfflineTextStore {
         if (existsSync(mhFile)) {
           segs = extractV3HebrewSegments(readJson<RawV3Text>(mhFile));
         }
+      }
+      // Fallback for the pages that only the pairs of D-088 need: Hebrew lines, without vowels.
+      if (!segs && talmud === 'bavli') {
+        this.jtCrossPages ??= readJson<{ pages: Record<string, string[]> }>(join(RAW_DIR, 'jt-cache', 'bavli-pages.json'))?.pages ?? {};
+        segs = this.jtCrossPages[`${TRACTATE_META[tractate].bavliBook} ${sectionId}`]?.map((s) => plainText(cleanHebrewText(s))) ?? null;
       }
     }
     this.talmudSegCache.set(key, segs);
@@ -1113,7 +1124,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
   const strongMisalign2Narrow: MisalignItem[] = [];
   const gateLow: FlaggedEntry[] = [];
   const gateMisaligned: FlaggedEntry[] = [];
-  const reviewed = new Set([...reviewedPairKeys(readReviewedPairs(RAW_DIR)), ...liveReviewedPairKeys(RAW_DIR), ...reviewedPairKeys({ added: [], reanchored: [...readTkReviewed(RAW_DIR).reanchored, ...readMhpReviewed(RAW_DIR).reanchored] })]);
+  const reviewed = new Set([...reviewedPairKeys(readReviewedPairs(RAW_DIR)), ...liveReviewedPairKeys(RAW_DIR), ...jtCrossPairKeys(RAW_DIR), ...reviewedPairKeys({ added: [], reanchored: [...readTkReviewed(RAW_DIR).reanchored, ...readMhpReviewed(RAW_DIR).reanchored] })]);
 
   const coverageByCategory: Record<ParallelCategory, { total: number; bothCached: number }> = {
     'shared-mishnah': { total: 0, bothCached: 0 },

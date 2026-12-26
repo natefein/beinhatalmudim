@@ -908,6 +908,11 @@ export function citationLabel(entry: ParallelEntry, lang: UiLang): string {
     const span = t.startSegment ? ([t.startSegment, t.endSegment ?? t.startSegment] as const) : null;
     return talmudRefLabel(t.corpus, t.sectionId, span, 'he', tractateIdForBookTitle(t.book) ?? 'berakhot');
   }
+  if (t.corpus === 'yerushalmi-other') {
+    // Its section is spelled "Jerusalem Talmud Shabbat 1:2" (D-088).
+    const span = t.startSegment ? ([t.startSegment, t.endSegment ?? t.startSegment] as const) : null;
+    return talmudRefLabel('yerushalmi', t.sectionId.split(' ').at(-1)!, span, lang, tractateIdForBookTitle(t.book) ?? 'berakhot');
+  }
   return lang === 'he' && t.heRef ? t.heRef : t.canonicalRef;
 }
 
