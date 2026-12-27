@@ -96,6 +96,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-eruvin-66b.7--jerusalem-talmud-eruvin-6.8.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "66b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Eruvin 66b:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "6:8",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Eruvin 6:8:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.6.8.6",
+    "reverseId": "p-jerusalem-talmud-eruvin-6.8.6--eruvin-66b.7",
+    "snippetId": null
+  },
+  {
     "id": "p-eruvin-66b.11_12--tosefta-eruvin-5.19",
     "sourceRef": {
       "corpus": "bavli",
@@ -158,36 +189,5 @@
     "reverseId": "p-eruvin-75a.6_7--eruvin-66b.12_13",
     "snippetId": null,
     "provenance": "mesorat-hashas"
-  },
-  {
-    "id": "p-eruvin-66b.14_15--jerusalem-talmud-eruvin-6.8.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Eruvin",
-      "sectionId": "66b",
-      "startSegment": 14,
-      "endSegment": 15,
-      "canonicalRef": "Eruvin 66b:14-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Eruvin",
-      "sectionId": "6:8",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Eruvin 6:8:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.6.8.6",
-    "reverseId": "p-jerusalem-talmud-eruvin-6.8.6--eruvin-66b.14_15",
-    "snippetId": null
   }
 ]

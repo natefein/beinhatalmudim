@@ -64,37 +64,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-eruvin-15b.1_22--jerusalem-talmud-eruvin-1.8.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Eruvin",
-      "sectionId": "15b",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Eruvin 15b:1-22"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Eruvin",
-      "sectionId": "1:8",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Eruvin 1:8:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.1.8.2",
-    "reverseId": "p-jerusalem-talmud-eruvin-1.8.2--eruvin-15b.1_22",
-    "snippetId": null
-  },
-  {
     "id": "p-eruvin-15b.1_22--jerusalem-talmud-kiddushin-1.1.18",
     "sourceRef": {
       "corpus": "bavli",
@@ -506,5 +475,36 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin.2.1",
     "reverseId": null,
     "snippetId": "Tosefta Eruvin 2:1"
+  },
+  {
+    "id": "p-eruvin-15b.22--jerusalem-talmud-eruvin-1.8.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "15b",
+      "startSegment": 22,
+      "endSegment": 22,
+      "canonicalRef": "Eruvin 15b:22"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "1:8",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Eruvin 1:8:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.1.8.2",
+    "reverseId": "p-jerusalem-talmud-eruvin-1.8.2--eruvin-15b.22",
+    "snippetId": null
   }
 ]

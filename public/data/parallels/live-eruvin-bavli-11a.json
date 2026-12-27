@@ -1,44 +1,13 @@
 [
   {
-    "id": "p-eruvin-11a.1_19--jerusalem-talmud-eruvin-1.1.21",
+    "id": "p-eruvin-11a.1_4--jerusalem-talmud-eruvin-1.1.8",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Eruvin",
       "sectionId": "11a",
       "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Eruvin 11a:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Eruvin",
-      "sectionId": "1:1",
-      "startSegment": 21,
-      "endSegment": 21,
-      "canonicalRef": "Jerusalem Talmud Eruvin 1:1:21"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.1.1.21",
-    "reverseId": "p-jerusalem-talmud-eruvin-1.1.21--eruvin-11a.1_19",
-    "snippetId": null
-  },
-  {
-    "id": "p-eruvin-11a.1_19--jerusalem-talmud-eruvin-1.1.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Eruvin",
-      "sectionId": "11a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Eruvin 11a:1-19"
+      "endSegment": 4,
+      "canonicalRef": "Eruvin 11a:1-4"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -58,38 +27,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.1.1.8",
-    "reverseId": "p-jerusalem-talmud-eruvin-1.1.8--eruvin-11a.1_19",
-    "snippetId": null
-  },
-  {
-    "id": "p-eruvin-11a.1_19--jerusalem-talmud-eruvin-1.9.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Eruvin",
-      "sectionId": "11a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Eruvin 11a:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Eruvin",
-      "sectionId": "1:9",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Eruvin 1:9:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.1.9.3",
-    "reverseId": "p-jerusalem-talmud-eruvin-1.9.3--eruvin-11a.1_19",
+    "reverseId": "p-jerusalem-talmud-eruvin-1.1.8--eruvin-11a.1_4",
     "snippetId": null
   },
   {
@@ -256,6 +194,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-eruvin-11a.5--jerusalem-talmud-eruvin-1.1.21",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "11a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Eruvin 11a:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "1:1",
+      "startSegment": 21,
+      "endSegment": 21,
+      "canonicalRef": "Jerusalem Talmud Eruvin 1:1:21"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.1.1.21",
+    "reverseId": "p-jerusalem-talmud-eruvin-1.1.21--eruvin-11a.5",
+    "snippetId": null
+  },
+  {
     "id": "p-eruvin-11a.9_10--eruvin-16b.4_5",
     "sourceRef": {
       "corpus": "bavli",
@@ -286,5 +255,36 @@
     "reverseId": "p-eruvin-16b.4_5--eruvin-11a.9_10",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-11a.13_19--jerusalem-talmud-eruvin-1.9.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "11a",
+      "startSegment": 13,
+      "endSegment": 19,
+      "canonicalRef": "Eruvin 11a:13-19"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "1:9",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Eruvin 1:9:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.1.9.3",
+    "reverseId": "p-jerusalem-talmud-eruvin-1.9.3--eruvin-11a.13_19",
+    "snippetId": null
   }
 ]

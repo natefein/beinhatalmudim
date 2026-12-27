@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-eruvin-98a.1_17--jerusalem-talmud-eruvin-10.3.2",
+    "id": "p-eruvin-98a.3_7--jerusalem-talmud-eruvin-10.3.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Eruvin",
       "sectionId": "98a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Eruvin 98a:1-17"
+      "startSegment": 3,
+      "endSegment": 7,
+      "canonicalRef": "Eruvin 98a:3-7"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,38 +27,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.10.3.2",
-    "reverseId": "p-jerusalem-talmud-eruvin-10.3.2--eruvin-98a.1_17",
-    "snippetId": null
-  },
-  {
-    "id": "p-eruvin-98a.1_17--jerusalem-talmud-eruvin-10.3.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Eruvin",
-      "sectionId": "98a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Eruvin 98a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Eruvin",
-      "sectionId": "10:3",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Eruvin 10:3:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.10.3.3",
-    "reverseId": "p-jerusalem-talmud-eruvin-10.3.3--eruvin-98a.1_17",
+    "reverseId": "p-jerusalem-talmud-eruvin-10.3.2--eruvin-98a.3_7",
     "snippetId": null
   },
   {
@@ -92,5 +61,36 @@
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Shabbat 1:1:11",
     "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.1.11"
+  },
+  {
+    "id": "p-eruvin-98a.13_14--jerusalem-talmud-eruvin-10.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "98a",
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Eruvin 98a:13-14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "10:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Eruvin 10:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.10.3.3",
+    "reverseId": "p-jerusalem-talmud-eruvin-10.3.3--eruvin-98a.13_14",
+    "snippetId": null
   }
 ]

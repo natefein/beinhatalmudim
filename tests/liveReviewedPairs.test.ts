@@ -1,4 +1,4 @@
-// Guggenheimer inside Shabbat (D-087) and inside Pesachim (D-093): the reviewed lists of a live tractate are applied
+// Guggenheimer inside Shabbat (D-087), Pesachim (D-093) and Eruvin (D-095): the reviewed lists of a live tractate are applied
 // exactly, no Yefeh Einayim citation is lost when a whole-amud link is narrowed, and only references are published.
 
 import { resolve } from 'node:path';
@@ -16,6 +16,7 @@ const FILES = readLiveReviewedPairs(RAW);
 const TRACTATES = [
   { id: 'shabbat', book: 'Shabbat', counts: { reanchored: 302, dropped: 60, added: 17, attested: 22, rejected: 25 } },
   { id: 'pesachim', book: 'Pesachim', counts: { reanchored: 97, dropped: 28, added: 10, attested: 13, rejected: 24 } },
+  { id: 'eruvin', book: 'Eruvin', counts: { reanchored: 213, dropped: 24, added: 16, attested: 0, rejected: 39 } },
 ].map((t) => ({ ...t, ...FILES.find((f) => f.pairs.tractate === t.id)! }));
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
@@ -44,10 +45,10 @@ const both = (bavli: string, yerushalmi: string) => {
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
 it('has one reviewed file for each tractate', () => {
-  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['pesachim-pairs.json', 'shabbat-pairs.json']);
+  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['eruvin-pairs.json', 'pesachim-pairs.json', 'shabbat-pairs.json']);
 });
 
-describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093)', ({ book, counts, pairs }) => {
+describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095)', ({ book, counts, pairs }) => {
   const inside = () => [...links.values()].flat().filter((e) => e.sourceRef.book === book || e.targetRef.book === book);
 
   it('has a code and a reason for every dropped link and every reference that made no pair', () => {
@@ -139,5 +140,57 @@ describe('Pesachim after his notes (D-093)', () => {
     expect(at('5:1:6')).not.toContain('Pesachim 59a:1');
     expect(at('5:1:6-7')).toEqual(['Pesachim 59a:1']);
     for (const e of both('Pesachim 93b:14', 'Jerusalem Talmud Pesachim 9:2:2')) expect([e.provenance ?? 'sefaria', marks(e)], e.id).toEqual(['sefaria', ['tosefta-kifshutah']]);
+  });
+});
+
+describe('Eruvin after his notes (D-095)', () => {
+  const at = (yerushalmi: string) => [...links].filter(([k]) => k.endsWith(`|Jerusalem Talmud Eruvin ${yerushalmi}`)).map(([k]) => k.split('|')[0]);
+  const { pairs } = TRACTATES[2]!;
+
+  it('leaves no link inside Eruvin on a whole page', () => {
+    const last = new Map<string, number>();
+    for (const r of [...pairs.reanchored.map((r) => r.from), ...pairs.dropped.map((d) => d.bavli)]) {
+      const [, amud, end] = r.match(/^Eruvin (\d+[ab]):1-(\d+)$/) ?? [];
+      if (amud) last.set(amud, Number(end));
+    }
+    const pages = [...links.keys()].filter((k) => {
+      const [, amud, end] = k.match(/^Eruvin (\d+[ab]):1-(\d+)\|/) ?? [];
+      return amud !== undefined && Number(end) >= 8 && Number(end) >= (last.get(amud) ?? 0);
+    });
+    expect(pages).toEqual([]);
+  });
+
+  it('corrects the Sefaria links that named the wrong lines', () => {
+    expect(at('2:1:3')).toEqual(expect.arrayContaining(['Eruvin 20b:22', 'Eruvin 104b:5']));
+    expect(at('4:7:2')).toEqual(expect.arrayContaining(['Eruvin 50b:9', 'Eruvin 51a:4']));
+    expect(at('4:7:2')).toHaveLength(2);
+    expect(at('5:1:10')).toEqual(['Eruvin 55a:10-12']);
+    expect(at('10:14:6')).toEqual([]);
+  });
+
+  it('adds the page that he means where the note prints another one', () => {
+    expect(pairs.added.filter((a) => a.citedAs).map((a) => `${a.yerushalmi.split(' ').at(-1)} ${a.bavli} <- ${a.citedAs}`)).toEqual([
+      '1:5:4 Eruvin 14b:5-9 <- Eruvin 14a',
+      '4:8:2 Eruvin 51b:6-7 <- Eruvin 52a',
+      '8:8:3 Eruvin 87b:17 <- Eruvin 97b',
+      '10:12:2 Eruvin 103a:3 <- Eruvin 102b',
+    ]);
+  });
+
+  it('moves 6:10:3 to the next amud, and leaves out the pages that are not of Eruvin', () => {
+    expect(at('6:10:3')).toEqual(expect.arrayContaining(['Eruvin 59b:9', 'Eruvin 75b:11']));
+    expect(at('6:10:3')).toHaveLength(2);
+    expect(pairs.dropped.filter((d) => d.code === 'wrong-page').map((d) => `${d.yerushalmi.split(' ').at(-1)} ${d.bavli.split(':')[0]}`)).toEqual(['3:4:5 Eruvin 53b', '3:5:4 Eruvin 37b', '7:10:2 Eruvin 28b', '8:8:3 Eruvin 97b']);
+  });
+
+  it('does not build the parallels that no source names', () => {
+    for (const [y, page] of [['1:3:3', '14a'], ['3:4:5', '55b'], ['3:9:2', '39b'], ['4:8:2', '51a'], ['9:1:3', '89a']] as const) {
+      expect(at(y).filter((b) => b!.startsWith(`Eruvin ${page}:`)), `${y} <> ${page}`).toEqual([]);
+    }
+  });
+
+  it('keeps every mark of Tosefta Kifshutah on the links that he narrowed', () => {
+    const tk = pairs.reanchored.filter((r) => both(r.to, r.yerushalmi).every((e) => marks(e).includes('tosefta-kifshutah')));
+    expect(tk.map((r) => r.yerushalmi.split(' ').at(-1))).toEqual(['1:2:2', '1:3:6', '2:1:5', '3:1:2', '5:7:5', '5:8:3', '6:4:4', '9:1:3', '9:1:5']);
   });
 });
