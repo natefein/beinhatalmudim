@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-yoma-73b.1_2--jerusalem-talmud-yoma-7.3.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "73b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Yoma 73b:1-2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "7:3",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Yoma 7:3:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.7.3.8",
+    "reverseId": "p-jerusalem-talmud-yoma-7.3.8--yoma-73b.1_2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yoma 7:3:8",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.7.3.8"
+  },
+  {
     "id": "p-yoma-73b.1_20--jerusalem-talmud-terumot-6.1.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -31,14 +63,14 @@
     "snippetId": null
   },
   {
-    "id": "p-yoma-73b.1_20--jerusalem-talmud-yoma-7.3.7",
+    "id": "p-yoma-73b.4_6--jerusalem-talmud-yoma-7.3.7",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "73b",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Yoma 73b:1-20"
+      "startSegment": 4,
+      "endSegment": 6,
+      "canonicalRef": "Yoma 73b:4-6"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -58,39 +90,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.7.3.7",
-    "reverseId": "p-jerusalem-talmud-yoma-7.3.7--yoma-73b.1_20",
+    "reverseId": "p-jerusalem-talmud-yoma-7.3.7--yoma-73b.4_6",
     "snippetId": null
   },
   {
-    "id": "p-yoma-73b.1_20--jerusalem-talmud-yoma-8.1.2",
+    "id": "p-yoma-73b.7_8--jerusalem-talmud-yoma-7.3.8",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "73b",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Yoma 73b:1-20"
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Yoma 73b:7-8"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
-      "sectionId": "8:1",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Yoma 8:1:2"
+      "sectionId": "7:3",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Yoma 7:3:8"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.1.2",
-    "reverseId": "p-jerusalem-talmud-yoma-8.1.2--yoma-73b.1_20",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.7.3.8",
+    "reverseId": "p-jerusalem-talmud-yoma-7.3.8--yoma-73b.7_8",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Yoma 7:3:8:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.7.3.8.1"
   },
   {
     "id": "p-yoma-73b.11--sanhedrin-16a.16_17",
@@ -249,6 +282,44 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.2.1",
     "reverseId": "p-jerusalem-talmud-yoma-8.2.1--yoma-73b.13_14",
     "snippetId": null
+  },
+  {
+    "id": "p-yoma-73b.15--jerusalem-talmud-yoma-8.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "73b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Yoma 73b:15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "8:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yoma 8:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.1.2",
+    "reverseId": "p-jerusalem-talmud-yoma-8.1.2--yoma-73b.15",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 8:1:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.8.1.2.1"
+      }
+    ]
   },
   {
     "id": "p-yoma-73b.18--nedarim-17b.5_6",

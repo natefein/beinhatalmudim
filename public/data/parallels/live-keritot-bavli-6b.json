@@ -1,34 +1,35 @@
 [
   {
-    "id": "p-keritot-6b.1_28--jerusalem-talmud-yoma-4.5.7",
+    "id": "p-keritot-6b.1_2--jerusalem-talmud-yoma-4.5.5",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Keritot",
       "sectionId": "6b",
       "startSegment": 1,
-      "endSegment": 28,
-      "canonicalRef": "Keritot 6b:1-28"
+      "endSegment": 2,
+      "canonicalRef": "Keritot 6b:1-2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
       "sectionId": "4:5",
-      "startSegment": 7,
-      "endSegment": 7,
-      "canonicalRef": "Jerusalem Talmud Yoma 4:5:7"
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Yoma 4:5:5"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.4.5.7",
-    "reverseId": "p-jerusalem-talmud-yoma-4.5.7--keritot-6b.1_28",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.4.5.5",
+    "reverseId": "p-jerusalem-talmud-yoma-4.5.5--keritot-6b.1_2",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Yoma 4:5:5:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.4.5.5.1"
   },
   {
     "id": "p-keritot-6b.3_4--keritot-5a.22_23",
@@ -61,6 +62,37 @@
     "reverseId": "p-keritot-5a.22_23--keritot-6b.3_4",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-keritot-6b.5--jerusalem-talmud-yoma-4.5.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "6b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Keritot 6b:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "4:5",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Yoma 4:5:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.4.5.7",
+    "reverseId": "p-jerusalem-talmud-yoma-4.5.7--keritot-6b.5",
+    "snippetId": null
   },
   {
     "id": "p-keritot-6b.5--sifra-acharei-mot-chapter-3-8",

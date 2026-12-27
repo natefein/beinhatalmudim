@@ -110,6 +110,11 @@ export interface Messages {
   updatesLiveCategories: string;
   updatesLiveIndices: string;
   updatesCategoryName: Record<ParallelCategory, string>;
+  updatesSectionCommentaries: string;
+  updatesSectionCommentariesNote: string;
+  updatesColGuggenheimer: string;
+  updatesColMareh: string;
+  updatesNextCommentaries: string;
   updatesNextYe: (active: number, total: number) => string;
   /** Seder table note for a tractate whose Yefeh Einayim ingestion is under way (D-048), e.g. "in progress · 2a–11b". */
   updatesYeInProgress: (pages: string) => string;
@@ -326,10 +331,15 @@ const en: Messages = {
   updatesLiveCategories: 'Parallel categories',
   updatesLiveIndices: 'Classical indices',
   updatesCategoryName: { 'shared-mishnah': 'Shared Mishnah', 'direct-talmud': 'Talmud', tosefta: 'Tosefta', midrash: 'Midrash' },
+  updatesSectionCommentaries: 'Commentaries read in full',
+  updatesSectionCommentariesNote: 'These tractates have been checked against all three commentaries. The numbers are the parallels credited to each.',
+  updatesColGuggenheimer: 'Guggenheimer',
+  updatesColMareh: 'Mareh HaPanim',
+  updatesNextCommentaries: 'Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Sukkah',
   updatesNextYe: (active, total) => `Expanding Yefeh Einayim beyond Berakhot and Shabbat (${active}/${total} → full Shas)`,
   updatesYeInProgress: (pages) => `in progress · ${amudRangeLabel(pages, 'en')}`,
   updatesNextMidrash: 'Deeper Midrash Halakhah and Aggadah parallel mining',
-  updatesNextIndices: 'Additional classical indices (Masoret HaTosefta, Mareh HaPanim, Gilyon HaShas)',
+  updatesNextIndices: 'Additional classical indices (Masoret HaTosefta, Gilyon HaShas)',
   updatesSectionCoverage: 'Coverage by Seder',
   updatesSectionCoverageNote: 'Open a Seder to see each tractate’s parallels by source. Tractate names open the reader.',
   updatesExpandAll: 'Expand all',
@@ -604,10 +614,15 @@ const he: Messages = {
   updatesLiveCategories: 'קטגוריות מקבילות',
   updatesLiveIndices: 'מפתחות קלאסיים',
   updatesCategoryName: { 'shared-mishnah': 'משנה משותפת', 'direct-talmud': 'תלמוד', tosefta: 'תוספתא', midrash: 'מדרש' },
+  updatesSectionCommentaries: 'פירושים שנקראו במלואם',
+  updatesSectionCommentariesNote: 'מסכתות אלה נבדקו מול שלושת הפירושים. המספרים הם המקבילות המיוחסות לכל פירוש.',
+  updatesColGuggenheimer: 'גוגנהיימר',
+  updatesColMareh: 'מראה הפנים',
+  updatesNextCommentaries: 'גוגנהיימר, מראה הפנים ותוספתא כפשוטה על מסכת סוכה',
   updatesNextYe: (active, total) => `הרחבת יפה עיניים מעבר למסכתות ברכות ושבת (${active}/${total} ← כל הש״ס)`,
   updatesYeInProgress: (pages) => `בתהליך · ${amudRangeLabel(pages, 'he')}`,
   updatesNextMidrash: 'כריית מקבילות מעמיקה יותר במדרשי ההלכה והאגדה',
-  updatesNextIndices: 'מפתחות קלאסיים נוספים (מסורת התוספתא, מראה הפנים, גיליון הש״ס)',
+  updatesNextIndices: 'מפתחות קלאסיים נוספים (מסורת התוספתא, גיליון הש״ס)',
   updatesSectionCoverage: 'כיסוי לפי סדר',
   updatesSectionCoverageNote: 'פתחו סדר כדי לראות את מקבילות כל מסכת לפי מקור. לחיצה על שם מסכת פותחת אותה בקורא.',
   updatesExpandAll: 'פתח הכול',

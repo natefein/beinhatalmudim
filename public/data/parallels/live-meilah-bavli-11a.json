@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-meilah-11a.1_17--jerusalem-talmud-yoma-5.6.10",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Meilah",
-      "sectionId": "11a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Meilah 11a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "5:6",
-      "startSegment": 10,
-      "endSegment": 10,
-      "canonicalRef": "Jerusalem Talmud Yoma 5:6:10"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.5.6.10",
-    "reverseId": "p-jerusalem-talmud-yoma-5.6.10--meilah-11a.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-meilah-11a.2--yevamot-38a.12_13",
     "sourceRef": {
       "corpus": "bavli",
@@ -253,6 +222,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma.3.3",
     "reverseId": null,
     "snippetId": "Tosefta Yoma 3:3"
+  },
+  {
+    "id": "p-meilah-11a.13_15--jerusalem-talmud-yoma-5.6.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "11a",
+      "startSegment": 13,
+      "endSegment": 15,
+      "canonicalRef": "Meilah 11a:13-15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:6",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:6:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.5.6.10",
+    "reverseId": "p-jerusalem-talmud-yoma-5.6.10--meilah-11a.13_15",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 3:2:14",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.2.14"
+      }
+    ]
   },
   {
     "id": "p-meilah-11a.14_15--chullin-117a.10_11",

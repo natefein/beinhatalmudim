@@ -7,7 +7,7 @@ import { type MouseEvent, type ReactNode, useState } from 'react';
 
 import { glyphFor } from '../app/categories';
 import { type UiLang, formatNumber, useI18n } from '../app/i18n';
-import { SHAS_CATALOG, TOTAL_SHAS_TRACTATES, type SederId } from '../app/shasCatalog';
+import { COMMENTARY_TRACTATES, SHAS_CATALOG, TOTAL_SHAS_TRACTATES, type SederId } from '../app/shasCatalog';
 import { TRACTATES, type TractateId, defaultSectionForTractate, hasTalmud, hasToseftaKifshutah, isTractateId } from '../app/tractates';
 import type { CoverageReport, ParallelCategory, Talmud } from '../core/types';
 import { CategoryBadge } from './CategoryBadge';
@@ -136,7 +136,9 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenConnections, on
     { key: 'yefeh-einayim', label: t.updatesColYe, value: bySource ? ratio(yeActive, liveTractateCount) : dash, entries: bySource?.yefehEinayim.entries },
   ];
 
-  const nextItems = [t.updatesNextYe(Math.max(yeActive, 1), liveTractateCount), t.updatesNextMidrash, t.updatesNextIndices];
+  const commentaryRows = SHAS_CATALOG.flatMap((s) => s.tractates).filter((tr) => tr.catalogId && COMMENTARY_TRACTATES.includes(tr.catalogId));
+
+  const nextItems = [t.updatesNextCommentaries, t.updatesNextYe(Math.max(yeActive, 1), liveTractateCount), t.updatesNextMidrash, t.updatesNextIndices];
 
   const cell = (stat: SourceStat | undefined) =>
     stat && stat.active ? <span className="tabular-nums text-ink">{fmt(stat.count)}</span> : <span className="text-muted">{dash}</span>;
@@ -267,6 +269,46 @@ export function UpdatesPage({ coverage, loading, onGoHome, onOpenConnections, on
             </ul>
           </section>
         </div>
+
+        {/* Tractates read in full against Guggenheimer, Mareh HaPanim and Tosefta Kifshutah (D-098) */}
+        <section aria-labelledby="updates-commentaries" className="mt-10">
+          <SectionHeading id="updates-commentaries" title={t.updatesSectionCommentaries} note={t.updatesSectionCommentariesNote} hebrew={he} />
+          <div className="overflow-hidden rounded-md border border-rule bg-white">
+            <table className="w-full border-collapse text-sm">
+              <thead>
+                <tr className="border-b border-rule bg-chrome text-xs text-muted">
+                  <th scope="col" className="py-2 pe-2 ps-3.5 text-start font-medium">
+                    {t.updatesColTractate}
+                  </th>
+                  <th scope="col" className="px-2 py-2 text-end font-medium">
+                    {t.updatesColGuggenheimer}
+                  </th>
+                  <th scope="col" className="px-2 py-2 text-end font-medium">
+                    {t.updatesColMareh}
+                  </th>
+                  <th scope="col" className="py-2 pe-3.5 ps-2 text-end font-medium">
+                    {t.updatesColTk}
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-rule/70">
+                {commentaryRows.map((tr) => {
+                  const sources = rowsById.get(tr.catalogId!)?.sources;
+                  return (
+                    <tr key={tr.key}>
+                      <th scope="row" className={`py-2 pe-2 ps-3.5 text-start font-medium text-ink ${he ? 'font-hebrew text-base' : ''}`}>
+                        {he ? tr.he : tr.en}
+                      </th>
+                      <td className="px-2 py-2 text-end">{cell(sources?.guggenheimer)}</td>
+                      <td className="px-2 py-2 text-end">{cell(sources?.marehHapanim)}</td>
+                      <td className="py-2 pe-3.5 ps-2 text-end">{cell(sources?.toseftaKifshutah)}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </section>
 
         {/* Coverage by Seder: one collapsible table for all 48 tractates */}
         <section aria-labelledby="updates-coverage" className="mt-10">

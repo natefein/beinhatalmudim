@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-yoma-4b.1_14--jerusalem-talmud-yoma-1.1.9",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yoma",
-      "sectionId": "4b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Yoma 4b:1-14"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "1:1",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Jerusalem Talmud Yoma 1:1:9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.1.9",
-    "reverseId": "p-jerusalem-talmud-yoma-1.1.9--yoma-4b.1_14",
-    "snippetId": null
-  },
-  {
     "id": "p-yoma-4b.2--b-30b.19_20",
     "sourceRef": {
       "corpus": "bavli",
@@ -188,5 +157,74 @@
     "sefariaUrl": "https://www.sefaria.org/Tanna_DeBei_Eliyahu_Zuta,_Additions_to_Seder_Eliyahu_Zuta,_Mavo.8",
     "reverseId": null,
     "snippetId": "Tanna DeBei Eliyahu Zuta, Additions to Seder Eliyahu Zuta, Mavo 8"
+  },
+  {
+    "id": "p-yoma-4b.12--jerusalem-talmud-yoma-1.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "4b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Yoma 4b:12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "1:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Yoma 1:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.1.9",
+    "reverseId": "p-jerusalem-talmud-yoma-1.1.9--yoma-4b.12",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 1:1:9:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.1.1.9.1"
+      }
+    ]
+  },
+  {
+    "id": "p-yoma-4b.13--jerusalem-talmud-yoma-1.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "4b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Yoma 4b:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "1:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Yoma 1:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.1.5",
+    "reverseId": "p-jerusalem-talmud-yoma-1.1.5--yoma-4b.13",
+    "snippetId": null
   }
 ]

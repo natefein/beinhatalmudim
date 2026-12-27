@@ -1,4 +1,4 @@
-// Yerushalmi Shabbat (D-088), Pesachim (D-094) and Eruvin (D-096) and the other Bavli tractates: the reviewed lists are applied exactly, the Sefaria links to
+// Yerushalmi Shabbat (D-088), Pesachim (D-094), Eruvin (D-096) and Yoma (D-098) and the other Bavli tractates: the reviewed lists are applied exactly, the Sefaria links to
 // Bavli Berakhot are built both ways through a 'yerushalmi-other' snippet, and only references are published (D-081).
 
 import { resolve } from 'node:path';
@@ -23,13 +23,15 @@ const TRACTATES = [
   { decision: 'D-088', book: 'Shabbat', bookHe: 'שבת', pairs: byTractate('shabbat'), counts: { reanchored: 160, dropped: 47, added: 28, berakhot: 6, rejected: 28 } },
   { decision: 'D-094', book: 'Pesachim', bookHe: 'פסחים', pairs: byTractate('pesachim'), counts: { reanchored: 120, dropped: 25, added: 21, berakhot: 5, rejected: 13 } },
   { decision: 'D-096', book: 'Eruvin', bookHe: 'עירובין', pairs: byTractate('eruvin'), counts: { reanchored: 46, dropped: 5, added: 8, berakhot: 4, rejected: 12 } },
+  { decision: 'D-098', book: 'Yoma', bookHe: 'יומא', pairs: byTractate('yoma'), counts: { reanchored: 104, dropped: 14, added: 9, berakhot: 0, rejected: 10 } },
 ];
 const pesachim = byTractate('pesachim');
 const eruvin = byTractate('eruvin');
+const yoma = byTractate('yoma');
 const inBerakhot = (a: { bavli: string }) => a.bavli.startsWith('Berakhot ');
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
-/** "Bavli ref|Yerushalmi ref" of every direct link between Yerushalmi Shabbat, Pesachim or Eruvin and another Bavli tractate. */
+/** "Bavli ref|Yerushalmi ref" of every direct link between Yerushalmi Shabbat, Pesachim, Eruvin or Yoma and another Bavli tractate. */
 let links: Map<string, ParallelEntry[]>;
 
 beforeAll(() => {
@@ -191,6 +193,42 @@ describe('Yerushalmi Eruvin and other Bavli tractates, in detail (D-096)', () =>
     expect(live('Shabbat 94b:11', 'Jerusalem Talmud Pesachim 6:1:19')).toBe(1);
     expect(live('Eruvin 88a:9', `${JE} 8:3:2`)).toBe(1);
     expect(live(`${JE} 8:3:2`, 'Eruvin 88a:9')).toBe(1);
+  });
+});
+
+describe('Yerushalmi Yoma and other Bavli tractates, in detail (D-098)', () => {
+  const JY = 'Jerusalem Talmud Yoma';
+  const at = (yerushalmi: string) => [...links.keys()].filter((k) => k.endsWith(`|${JY} ${yerushalmi}`)).map((k) => k.split('|')[0]!);
+  const page = (r: string) => r.split(':')[0]!;
+
+  it('moves a link to the page that has the matter', () => {
+    expect(yoma.reanchored.filter((r) => page(r.from) !== page(r.to)).map((r) => `${r.yerushalmi.split(' ').at(-1)} ${page(r.from)} -> ${r.to}`)).toEqual([
+      '1:1:13 Menachot 99a -> Menachot 99b:15',
+      '2:1:7 Menachot 26b -> Menachot 26a:14-17',
+      '2:1:10 Zevachim 20b -> Zevachim 19b:16',
+      '3:2:7 Tamid 27b -> Tamid 27a:11',
+      '5:4:14 Zevachim 95a -> Zevachim 75a:3',
+      '6:6:6 Zevachim 104a -> Zevachim 104b:13-15',
+      '7:2:2 Zevachim 69a -> Zevachim 91a:4',
+    ]);
+  });
+
+  it('links Hagigah 17a where the note prints Megillah 17a, and the vessels thrown before the dead on Sanhedrin 48a', () => {
+    expect(yoma.added.filter((a) => a.citedAs)).toEqual([
+      { bavli: 'Chagigah 17a:8', yerushalmi: `${JY} 2:4:2`, citedAs: 'Megillah 17a' },
+      { bavli: 'Sanhedrin 48a:22', yerushalmi: `${JY} 3:6:7`, citedAs: 'Sanhedrin 48a' },
+    ]);
+    expect(at('3:6:7').sort()).toEqual(['Sanhedrin 48a:22', 'Sanhedrin 48a:7']);
+  });
+
+  it('gives him no mark on a link that Sefaria or another commentary has, and leaves no whole page', () => {
+    const wholes = new Set([...yoma.reanchored.map((r) => r.from), ...yoma.dropped.map((d) => d.bavli)]);
+    expect(wholes.size).toBeGreaterThan(70);
+    for (const [key, found] of links) {
+      if (!key.includes(`|${JY} `)) continue;
+      expect(wholes.has(key.split('|')[0]!), key).toBe(false);
+      for (const e of found) expect(marks(e), e.id).not.toContain('guggenheimer');
+    }
   });
 });
 

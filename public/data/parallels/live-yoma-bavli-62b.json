@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-yoma-62b.1--jerusalem-talmud-yoma-6.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "62b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Yoma 62b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "6:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yoma 6:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.6.1.2",
+    "reverseId": "p-jerusalem-talmud-yoma-6.1.2--yoma-62b.1",
+    "snippetId": null
+  },
+  {
     "id": "p-yoma-62b.1--sifra-acharei-mot-section-2-1",
     "sourceRef": {
       "corpus": "bavli",
@@ -185,37 +216,6 @@
     "snippetId": null
   },
   {
-    "id": "p-yoma-62b.1_20--jerusalem-talmud-yoma-6.1.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yoma",
-      "sectionId": "62b",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Yoma 62b:1-20"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "6:1",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Yoma 6:1:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.6.1.2",
-    "reverseId": "p-jerusalem-talmud-yoma-6.1.2--yoma-62b.1_20",
-    "snippetId": null
-  },
-  {
     "id": "p-yoma-62b.8--sifra-metzora-section-1-10",
     "sourceRef": {
       "corpus": "bavli",
@@ -341,7 +341,14 @@
     "snippetId": null,
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Yoma 3:10:3",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.10.3"
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.10.3",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 4:1:9:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.4.1.9.1"
+      }
+    ]
   },
   {
     "id": "p-yoma-62b.16--tosefta-yoma-lieberman-3.10",

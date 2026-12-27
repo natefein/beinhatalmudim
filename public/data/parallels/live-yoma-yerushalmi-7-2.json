@@ -167,7 +167,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.19.1"
   },
   {
-    "id": "p-jerusalem-talmud-yoma-7.2.2--zevachim-69a.1_23",
+    "id": "p-jerusalem-talmud-yoma-7.2.2--zevachim-91a.4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -179,10 +179,10 @@
     "targetRef": {
       "corpus": "bavli",
       "book": "Zevachim",
-      "sectionId": "69a",
-      "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Zevachim 69a:1-23"
+      "sectionId": "91a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Zevachim 91a:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -193,8 +193,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Zevachim.69a.1-23",
-    "reverseId": "p-zevachim-69a.1_23--jerusalem-talmud-yoma-7.2.2",
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.91a.4",
+    "reverseId": "p-zevachim-91a.4--jerusalem-talmud-yoma-7.2.2",
     "snippetId": null
   },
   {
@@ -232,7 +232,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.19.2"
   },
   {
-    "id": "p-jerusalem-talmud-yoma-7.2.3--yoma-70b.1_12",
+    "id": "p-jerusalem-talmud-yoma-7.2.3--yoma-70b.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -246,8 +246,8 @@
       "book": "Yoma",
       "sectionId": "70b",
       "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Yoma 70b:1-12"
+      "endSegment": 1,
+      "canonicalRef": "Yoma 70b:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -258,9 +258,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.70b.1-12",
-    "reverseId": "p-yoma-70b.1_12--jerusalem-talmud-yoma-7.2.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yoma.70b.1",
+    "reverseId": "p-yoma-70b.1--jerusalem-talmud-yoma-7.2.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 3:19:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.19.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-yoma-7.2.3--tosefta-yoma-lieberman-3.19",
@@ -298,7 +305,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.19.2"
   },
   {
-    "id": "p-jerusalem-talmud-yoma-7.2.4--yoma-70b.1_12",
+    "id": "p-jerusalem-talmud-yoma-7.2.4--yoma-70b.12",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -311,9 +318,9 @@
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "70b",
-      "startSegment": 1,
+      "startSegment": 12,
       "endSegment": 12,
-      "canonicalRef": "Yoma 70b:1-12"
+      "canonicalRef": "Yoma 70b:12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -324,8 +331,40 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.70b.1-12",
-    "reverseId": "p-yoma-70b.1_12--jerusalem-talmud-yoma-7.2.4",
+    "sefariaUrl": "https://www.sefaria.org/Yoma.70b.12",
+    "reverseId": "p-yoma-70b.12--jerusalem-talmud-yoma-7.2.4",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-7.2.4--yoma-71a.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "7:2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Yoma 7:2:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "71a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Yoma 71a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.71a.1",
+    "reverseId": "p-yoma-71a.1--jerusalem-talmud-yoma-7.2.4",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yoma 7:2:4",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.7.2.4"
   }
 ]

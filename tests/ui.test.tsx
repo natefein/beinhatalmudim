@@ -20,7 +20,7 @@ import { SegmentRow, TRANSLATION_UNAVAILABLE } from '../src/components/SegmentRo
 import { SectionNotes } from '../src/components/SectionNotes';
 import { HybridTextRepository } from '../src/core/repositories/hybridTextRepository';
 import { StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
-import type { DataManifest, Segment } from '../src/core/types';
+import type { CoverageReport, DataManifest, Segment } from '../src/core/types';
 import { MemoryLiveCache, SefariaLiveClient } from '../src/lib/sefariaLiveClient';
 import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
 
@@ -368,12 +368,13 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(liveSec.textContent).toContain('33 / 33');
     expect(liveSec.textContent).toContain('2 / 48');
 
-    // Coming next: exactly three roadmap bullets, no search, no completed checkboxes
+    // Coming next: exactly four roadmap bullets, no search, no completed checkboxes
     const nextSec = screen.getByRole('region', { name: 'Coming next' });
-    expect(within(nextSec).getAllByRole('listitem')).toHaveLength(3);
+    expect(within(nextSec).getAllByRole('listitem')).toHaveLength(4);
+    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Sukkah');
     expect(nextSec.textContent).toContain('Expanding Yefeh Einayim beyond Berakhot and Shabbat (2/48 → full Shas)');
     expect(nextSec.textContent).toContain('Deeper Midrash Halakhah and Aggadah parallel mining');
-    expect(nextSec.textContent).toContain('Masoret HaTosefta, Mareh HaPanim, Gilyon HaShas');
+    expect(nextSec.textContent).toContain('Masoret HaTosefta, Gilyon HaShas');
     expect(main.textContent).not.toContain('search');
     expect(main.textContent).not.toContain('✓');
 
@@ -444,6 +445,34 @@ describe('UpdatesPage at /updates (D-033)', () => {
     fireEvent.click(within(covSec).getByRole('link', { name: /Berakhot/ }));
     await waitFor(() => expect(path()).toBe('/bavli/berakhot/2a'));
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
+  });
+
+  it('lists the tractates read against all three commentaries, with the counts of coverage.json, in English and in Hebrew (D-098)', async () => {
+    const coverage = (await inMemoryLoader()('coverage.json')) as CoverageReport;
+    const counts = (id: string) => {
+      const s = coverage.tractates.find((tr) => tr.id === id)!.sources;
+      return [s.guggenheimer, s.marehHapanim, s.toseftaKifshutah].map((x) => String(x!.count));
+    };
+    const rows = (region: string) =>
+      within(screen.getByRole('region', { name: region }))
+        .getAllByRole('row')
+        .map((r) => [...r.querySelectorAll('th, td')].map((c) => c.textContent));
+    renderAt('/updates');
+    await waitFor(() => expect(screen.getByRole('main').textContent).toContain('33 / 33'));
+    expect(rows('Commentaries read in full')).toEqual([
+      ['Tractate', 'Guggenheimer', 'Mareh HaPanim', 'Tosefta Kifshutah'],
+      ['Berakhot', ...counts('berakhot')],
+      ['Shabbat', ...counts('shabbat')],
+      ['Eruvin', ...counts('eruvin')],
+      ['Pesachim', ...counts('pesachim')],
+      ['Yoma', ...counts('yoma')],
+    ]);
+    fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
+    const he = rows('פירושים שנקראו במלואם');
+    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא']);
+    expect(he[0]!.slice(1)).toEqual(['גוגנהיימר', 'מראה הפנים', 'תוספתא כפשוטה']);
+    expect(he[5]!.slice(1)).toEqual(counts('yoma'));
+    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על מסכת סוכה');
   });
 
   it('switches /updates to pure Hebrew (RTL) with zero Latin letters in main content', async () => {

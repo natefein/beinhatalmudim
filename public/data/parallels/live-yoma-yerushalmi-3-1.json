@@ -101,7 +101,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.1.15.3"
   },
   {
-    "id": "p-jerusalem-talmud-yoma-3.1.2--yoma-28b.1_16",
+    "id": "p-jerusalem-talmud-yoma-3.1.2--yoma-28b.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -115,8 +115,8 @@
       "book": "Yoma",
       "sectionId": "28b",
       "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Yoma 28b:1-16"
+      "endSegment": 1,
+      "canonicalRef": "Yoma 28b:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -127,8 +127,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.28b.1-16",
-    "reverseId": "p-yoma-28b.1_16--jerusalem-talmud-yoma-3.1.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yoma.28b.1",
+    "reverseId": "p-yoma-28b.1--jerusalem-talmud-yoma-3.1.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 1:15:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.1.15.3"
+      }
+    ]
   }
 ]

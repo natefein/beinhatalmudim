@@ -62,37 +62,6 @@
     "snippetId": null
   },
   {
-    "id": "p-arakhin-16a.1_23--jerusalem-talmud-yoma-7.3.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Arakhin",
-      "sectionId": "16a",
-      "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Arakhin 16a:1-23"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "7:3",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Yoma 7:3:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.7.3.4",
-    "reverseId": "p-jerusalem-talmud-yoma-7.3.4--arakhin-16a.1_23",
-    "snippetId": null
-  },
-  {
     "id": "p-arakhin-16a.10--vayikra-rabbah-17.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -219,6 +188,44 @@
     "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.10.6",
     "reverseId": null,
     "snippetId": "Vayikra Rabbah 10:6"
+  },
+  {
+    "id": "p-arakhin-16a.13_16--jerusalem-talmud-yoma-7.3.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "16a",
+      "startSegment": 13,
+      "endSegment": 16,
+      "canonicalRef": "Arakhin 16a:13-16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "7:3",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Yoma 7:3:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.7.3.4",
+    "reverseId": "p-jerusalem-talmud-yoma-7.3.4--arakhin-16a.13_16",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 7:3:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.7.3.4.1"
+      }
+    ]
   },
   {
     "id": "p-arakhin-16a.19_23--zevachim-88b.11_14",

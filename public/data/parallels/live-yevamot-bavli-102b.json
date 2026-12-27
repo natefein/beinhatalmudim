@@ -124,37 +124,6 @@
     "snippetId": null
   },
   {
-    "id": "p-yevamot-102b.1_21--jerusalem-talmud-yoma-8.1.9",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "102b",
-      "startSegment": 1,
-      "endSegment": 21,
-      "canonicalRef": "Yevamot 102b:1-21"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "8:1",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Jerusalem Talmud Yoma 8:1:9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.1.9",
-    "reverseId": "p-jerusalem-talmud-yoma-8.1.9--yevamot-102b.1_21",
-    "snippetId": null
-  },
-  {
     "id": "p-yevamot-102b.3--tosefta-yevamot-12.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -411,6 +380,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma.4.1",
     "reverseId": null,
     "snippetId": "Tosefta Yoma 4:1"
+  },
+  {
+    "id": "p-yevamot-102b.19_20--jerusalem-talmud-yoma-8.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "102b",
+      "startSegment": 19,
+      "endSegment": 20,
+      "canonicalRef": "Yevamot 102b:19-20"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "8:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Yoma 8:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.1.9",
+    "reverseId": "p-jerusalem-talmud-yoma-8.1.9--yevamot-102b.19_20",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 4:1:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.4.1.2"
+      }
+    ]
   },
   {
     "id": "p-yevamot-102b.21--tosefta-yevamot-12.8",

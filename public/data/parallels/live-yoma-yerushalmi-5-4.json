@@ -199,7 +199,39 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.2.16.3"
   },
   {
-    "id": "p-jerusalem-talmud-yoma-5.4.3--yoma-55a.1_19",
+    "id": "p-jerusalem-talmud-yoma-5.4.2--yoma-54b.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:4:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "54b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Yoma 54b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.54b.7",
+    "reverseId": "p-yoma-54b.7--jerusalem-talmud-yoma-5.4.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yoma 2:16:3",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.2.16.3"
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-5.4.3--yoma-55a.15_16",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -212,9 +244,9 @@
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "55a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Yoma 55a:1-19"
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Yoma 55a:15-16"
     },
     "category": "direct-talmud",
     "sources": [
@@ -225,9 +257,21 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.55a.1-19",
-    "reverseId": "p-yoma-55a.1_19--jerusalem-talmud-yoma-5.4.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yoma.55a.15-16",
+    "reverseId": "p-yoma-55a.15_16--jerusalem-talmud-yoma-5.4.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 2:16:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.2.16.4"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 5:4:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.5.4.3.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-yoma-5.4.3--tosefta-yoma-lieberman-2.16",
@@ -259,10 +303,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma_(Lieberman).2.16",
     "reverseId": null,
-    "snippetId": "Tosefta Yoma (Lieberman) 2:16"
+    "snippetId": "Tosefta Yoma (Lieberman) 2:16",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 2:16:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.2.16.4"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-yoma-5.4.5--yoma-55a.1_19",
+    "id": "p-jerusalem-talmud-yoma-5.4.5--yoma-55a.6_11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -275,9 +326,9 @@
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "55a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Yoma 55a:1-19"
+      "startSegment": 6,
+      "endSegment": 11,
+      "canonicalRef": "Yoma 55a:6-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -288,12 +339,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.55a.1-19",
-    "reverseId": "p-yoma-55a.1_19--jerusalem-talmud-yoma-5.4.5",
+    "sefariaUrl": "https://www.sefaria.org/Yoma.55a.6-11",
+    "reverseId": "p-yoma-55a.6_11--jerusalem-talmud-yoma-5.4.5",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-yoma-5.4.6--yoma-59b.1_4",
+    "id": "p-jerusalem-talmud-yoma-5.4.6--yoma-58b.4_5",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -305,10 +356,10 @@
     "targetRef": {
       "corpus": "bavli",
       "book": "Yoma",
-      "sectionId": "59b",
-      "startSegment": 1,
-      "endSegment": 4,
-      "canonicalRef": "Yoma 59b:1-4"
+      "sectionId": "58b",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Yoma 58b:4-5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -319,8 +370,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.59b.1-4",
-    "reverseId": "p-yoma-59b.1_4--jerusalem-talmud-yoma-5.4.6",
+    "sefariaUrl": "https://www.sefaria.org/Yoma.58b.4-5",
+    "reverseId": "p-yoma-58b.4_5--jerusalem-talmud-yoma-5.4.6",
     "snippetId": null
   },
   {
@@ -353,41 +404,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma_(Lieberman).2.16",
     "reverseId": null,
-    "snippetId": "Tosefta Yoma (Lieberman) 2:16"
+    "snippetId": "Tosefta Yoma (Lieberman) 2:16",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 2:16:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.2.16.7"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-yoma-5.4.7--menachot-24a.1_17",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "5:4",
-      "startSegment": 7,
-      "endSegment": 7,
-      "canonicalRef": "Jerusalem Talmud Yoma 5:4:7"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Menachot",
-      "sectionId": "24a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Menachot 24a:1-17"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Menachot.24a.1-17",
-    "reverseId": "p-menachot-24a.1_17--jerusalem-talmud-yoma-5.4.7",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-yoma-5.4.7--yoma-37a.1_17",
+    "id": "p-jerusalem-talmud-yoma-5.4.7--yoma-57a.7_10",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -399,10 +426,10 @@
     "targetRef": {
       "corpus": "bavli",
       "book": "Yoma",
-      "sectionId": "37a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Yoma 37a:1-17"
+      "sectionId": "57a",
+      "startSegment": 7,
+      "endSegment": 10,
+      "canonicalRef": "Yoma 57a:7-10"
     },
     "category": "direct-talmud",
     "sources": [
@@ -413,12 +440,51 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.37a.1-17",
-    "reverseId": "p-yoma-37a.1_17--jerusalem-talmud-yoma-5.4.7",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yoma.57a.7-10",
+    "reverseId": "p-yoma-57a.7_10--jerusalem-talmud-yoma-5.4.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 2:16:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.2.16.7"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-yoma-5.4.9--yoma-57b.1_15",
+    "id": "p-jerusalem-talmud-yoma-5.4.8--yoma-58a.5_6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:4",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:4:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "58a",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Yoma 58a:5-6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.58a.5-6",
+    "reverseId": "p-yoma-58a.5_6--jerusalem-talmud-yoma-5.4.8",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yoma 5:4:8",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.5.4.8"
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-5.4.9--yoma-57b.15",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -431,9 +497,9 @@
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "57b",
-      "startSegment": 1,
+      "startSegment": 15,
       "endSegment": 15,
-      "canonicalRef": "Yoma 57b:1-15"
+      "canonicalRef": "Yoma 57b:15"
     },
     "category": "direct-talmud",
     "sources": [
@@ -444,9 +510,48 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.57b.1-15",
-    "reverseId": "p-yoma-57b.1_15--jerusalem-talmud-yoma-5.4.9",
+    "sefariaUrl": "https://www.sefaria.org/Yoma.57b.15",
+    "reverseId": "p-yoma-57b.15--jerusalem-talmud-yoma-5.4.9",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-5.4.9--yoma-58a.1_3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:4",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:4:9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "58a",
+      "startSegment": 1,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 58a:1-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.58a.1-3",
+    "reverseId": "p-yoma-58a.1_3--jerusalem-talmud-yoma-5.4.9",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yoma 5:4:9",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.5.4.9",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 5:4:9:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.5.4.9.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-yoma-5.4.9--sifra-acharei-mot-chapter-4-8",
@@ -479,7 +584,7 @@
     "snippetId": "Sifra, Acharei Mot, Chapter 4 8"
   },
   {
-    "id": "p-jerusalem-talmud-yoma-5.4.13--yoma-57b.1_15",
+    "id": "p-jerusalem-talmud-yoma-5.4.13--yoma-57b.9_10",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -492,9 +597,9 @@
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "57b",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Yoma 57b:1-15"
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Yoma 57b:9-10"
     },
     "category": "direct-talmud",
     "sources": [
@@ -505,12 +610,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.57b.1-15",
-    "reverseId": "p-yoma-57b.1_15--jerusalem-talmud-yoma-5.4.13",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yoma.57b.9-10",
+    "reverseId": "p-yoma-57b.9_10--jerusalem-talmud-yoma-5.4.13",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 5:4:10:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.5.4.10.2"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-yoma-5.4.13--zevachim-34b.1_19",
+    "id": "p-jerusalem-talmud-yoma-5.4.13--zevachim-34b.7_9",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -523,9 +635,9 @@
       "corpus": "bavli",
       "book": "Zevachim",
       "sectionId": "34b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Zevachim 34b:1-19"
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Zevachim 34b:7-9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -536,8 +648,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Zevachim.34b.1-19",
-    "reverseId": "p-zevachim-34b.1_19--jerusalem-talmud-yoma-5.4.13",
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.34b.7-9",
+    "reverseId": "p-zevachim-34b.7_9--jerusalem-talmud-yoma-5.4.13",
     "snippetId": null
   },
   {
@@ -573,7 +685,7 @@
     "snippetId": "Tosefta Zevachim 8:1-14"
   },
   {
-    "id": "p-jerusalem-talmud-yoma-5.4.14--zevachim-95a.1_7",
+    "id": "p-jerusalem-talmud-yoma-5.4.14--zevachim-75a.3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -585,10 +697,10 @@
     "targetRef": {
       "corpus": "bavli",
       "book": "Zevachim",
-      "sectionId": "95a",
-      "startSegment": 1,
-      "endSegment": 7,
-      "canonicalRef": "Zevachim 95a:1-7"
+      "sectionId": "75a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Zevachim 75a:3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -599,8 +711,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Zevachim.95a.1-7",
-    "reverseId": "p-zevachim-95a.1_7--jerusalem-talmud-yoma-5.4.14",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.75a.3",
+    "reverseId": "p-zevachim-75a.3--jerusalem-talmud-yoma-5.4.14",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 5:4:14:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.5.4.14.1"
+      }
+    ]
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-yoma-58a.1_11--jerusalem-talmud-yoma-5.4.9",
+    "id": "p-yoma-58a.1_3--jerusalem-talmud-yoma-5.4.9",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "58a",
       "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Yoma 58a:1-11"
+      "endSegment": 3,
+      "canonicalRef": "Yoma 58a:1-3"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -21,14 +21,22 @@
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.5.4.9",
-    "reverseId": "p-jerusalem-talmud-yoma-5.4.9--yoma-57b.1_15",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-yoma-5.4.9--yoma-58a.1_3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yoma 5:4:9",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.5.4.9",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 5:4:9:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.5.4.9.1"
+      }
+    ]
   },
   {
     "id": "p-yoma-58a.2--sifra-bechukotai-chapter-1-5",
@@ -59,5 +67,37 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Bechukotai,_Chapter_1.5",
     "reverseId": null,
     "snippetId": "Sifra, Bechukotai, Chapter 1 5"
+  },
+  {
+    "id": "p-yoma-58a.5_6--jerusalem-talmud-yoma-5.4.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "58a",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Yoma 58a:5-6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:4",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:4:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.5.4.8",
+    "reverseId": "p-jerusalem-talmud-yoma-5.4.8--yoma-58a.5_6",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yoma 5:4:8",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.5.4.8"
   }
 ]

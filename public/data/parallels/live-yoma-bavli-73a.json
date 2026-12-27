@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-yoma-73a.1--jerusalem-talmud-yoma-1.1.24",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "73a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Yoma 73a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "1:1",
+      "startSegment": 24,
+      "endSegment": 24,
+      "canonicalRef": "Jerusalem Talmud Yoma 1:1:24"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.1.24",
+    "reverseId": "p-jerusalem-talmud-yoma-1.1.24--yoma-73a.1",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yoma 1:1:24",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.1.24"
+  },
+  {
     "id": "p-yoma-73a.1--sifra-acharei-mot-chapter-6-3",
     "sourceRef": {
       "corpus": "bavli",
@@ -214,45 +246,14 @@
     "snippetId": null
   },
   {
-    "id": "p-yoma-73a.1_19--jerusalem-talmud-yoma-1.1.24",
+    "id": "p-yoma-73a.3_4--jerusalem-talmud-yoma-1.1.25",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "73a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Yoma 73a:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "1:1",
-      "startSegment": 24,
-      "endSegment": 24,
-      "canonicalRef": "Jerusalem Talmud Yoma 1:1:24"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.1.24",
-    "reverseId": "p-jerusalem-talmud-yoma-1.1.24--yoma-72b.1_21",
-    "snippetId": null
-  },
-  {
-    "id": "p-yoma-73a.1_19--jerusalem-talmud-yoma-1.1.25",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yoma",
-      "sectionId": "73a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Yoma 73a:1-19"
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Yoma 73a:3-4"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -272,38 +273,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.1.25",
-    "reverseId": "p-jerusalem-talmud-yoma-1.1.25--yoma-73a.1_19",
-    "snippetId": null
-  },
-  {
-    "id": "p-yoma-73a.1_19--jerusalem-talmud-yoma-7.3.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yoma",
-      "sectionId": "73a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Yoma 73a:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "7:3",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Yoma 7:3:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.7.3.8",
-    "reverseId": "p-jerusalem-talmud-yoma-7.3.8--yoma-73a.1_19",
+    "reverseId": "p-jerusalem-talmud-yoma-1.1.25--yoma-73a.3_4",
     "snippetId": null
   },
   {
@@ -561,5 +531,36 @@
     "reverseId": "p-yevamot-65b.11_12--yoma-73a.13",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-73a.19--jerusalem-talmud-yoma-7.3.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "73a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Yoma 73a:19"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "7:3",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Yoma 7:3:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.7.3.8",
+    "reverseId": "p-jerusalem-talmud-yoma-7.3.8--yoma-73a.19",
+    "snippetId": null
   }
 ]

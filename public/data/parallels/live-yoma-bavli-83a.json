@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-yoma-83a.1_17--jerusalem-talmud-yoma-8.4.2",
+    "id": "p-yoma-83a.1--jerusalem-talmud-yoma-8.4.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "83a",
       "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Yoma 83a:1-17"
+      "endSegment": 1,
+      "canonicalRef": "Yoma 83a:1"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -21,24 +21,25 @@
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.4.2",
-    "reverseId": "p-jerusalem-talmud-yoma-8.4.2--yoma-82b.1_3",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-yoma-8.4.2--yoma-83a.1",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yoma 8:4:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.4.2"
   },
   {
-    "id": "p-yoma-83a.1_17--jerusalem-talmud-yoma-8.4.3",
+    "id": "p-yoma-83a.2_3--jerusalem-talmud-yoma-8.4.3",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "83a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Yoma 83a:1-17"
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 83a:2-3"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -58,38 +59,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.4.3",
-    "reverseId": "p-jerusalem-talmud-yoma-8.4.3--yoma-83a.1_17",
-    "snippetId": null
-  },
-  {
-    "id": "p-yoma-83a.1_17--jerusalem-talmud-yoma-8.5.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yoma",
-      "sectionId": "83a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Yoma 83a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "8:5",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Yoma 8:5:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.5.2",
-    "reverseId": "p-jerusalem-talmud-yoma-8.5.2--yoma-83a.1_17",
+    "reverseId": "p-jerusalem-talmud-yoma-8.4.3--yoma-83a.2_3",
     "snippetId": null
   },
   {
@@ -288,6 +258,49 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Yoma 4:4:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.4.4.1"
+      }
+    ]
+  },
+  {
+    "id": "p-yoma-83a.15_16--jerusalem-talmud-yoma-8.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "83a",
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Yoma 83a:15-16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "8:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yoma 8:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.5.2",
+    "reverseId": "p-jerusalem-talmud-yoma-8.5.2--yoma-83a.15_16",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 4:4:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.4.4.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 8:5:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.8.5.2.1"
       }
     ]
   }

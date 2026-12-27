@@ -53,6 +53,8 @@ const AUDIT_ONLY_TEXTS = [
   'yerushalmi-pesachim-halakhot.json',
   'bavli-eruvin-amudim.json',
   'yerushalmi-eruvin-halakhot.json',
+  'bavli-yoma-amudim.json',
+  'yerushalmi-yoma-halakhot.json',
 ];
 
 type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim' | 'mareh-hapanim' | 'guggenheimer';

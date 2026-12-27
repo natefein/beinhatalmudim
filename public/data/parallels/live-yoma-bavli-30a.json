@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-yoma-30a.1_9--jerusalem-talmud-yoma-3.3.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yoma",
-      "sectionId": "30a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Yoma 30a:1-9"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "3:3",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Yoma 3:3:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.3.3.4",
-    "reverseId": "p-jerusalem-talmud-yoma-3.3.4--yoma-30a.1_9",
-    "snippetId": null
-  },
-  {
     "id": "p-yoma-30a.4--tosefta-berakhot-4.9",
     "sourceRef": {
       "corpus": "bavli",
@@ -158,7 +127,14 @@
     "snippetId": null,
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Yoma 1:16:2",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.1.16.2"
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.1.16.2",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yoma 3:3:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.3.3.3.1"
+      }
+    ]
   },
   {
     "id": "p-yoma-30a.7_8--tosefta-yoma-1.14",
@@ -196,6 +172,44 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Yoma 1:16:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.1.16.1"
+      }
+    ]
+  },
+  {
+    "id": "p-yoma-30a.8--jerusalem-talmud-yoma-3.3.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "30a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Yoma 30a:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "3:3",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Yoma 3:3:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.3.3.4",
+    "reverseId": "p-jerusalem-talmud-yoma-3.3.4--yoma-30a.8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 1:16:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.1.16.4"
       }
     ]
   }

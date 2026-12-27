@@ -4,6 +4,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 
+import { COMMENTARY_TRACTATES } from '../src/app/shasCatalog';
 import { TRACTATES, type TractateId, hasTalmud } from '../src/app/tractates';
 import { ParallelService } from '../src/core/parallelService';
 import { CONNECTIONS_FILE, COVERAGE_FILE } from '../src/core/paths';
@@ -239,11 +240,19 @@ describe('refRange helpers', () => {
     // + 2 snippets of Yerushalmi Pesachim for Bavli Berakhot (D-092), + 5 more (D-094).
     // - 1 section whose only link was dropped in D-095 (Eruvin 5b).
     // + 3 snippets of Yerushalmi Eruvin for Bavli Berakhot (D-096).
-    expect(builtFiles().size).toBe(8655);
+    // + 1 snippet of Yerushalmi Yoma for Bavli Berakhot, + 3 sections (Yoma 10b, 48b and 79a) and - 5 whose only link was a wrong
+    //   page (D-098).
+    expect(builtFiles().size).toBe(8654);
   });
 });
 
 describe('CoverageReport (public/data/coverage.json, D-033)', () => {
+  it('names on /updates each tractate whose four commentary lists are in raw/, and no other (D-098)', () => {
+    const raw = resolve(__dirname, '..', 'raw');
+    const lists = (id: string) => [`guggenheimer/${id}-pairs.json`, `guggenheimer/jt-${id}-other-tractates.json`, `mareh-hapanim/${id}-pairs.json`, `tosefta-kifshutah/${id}-pairs.json`];
+    expect([...COMMENTARY_TRACTATES].sort()).toEqual(TRACTATES.filter((id) => lists(id).every((f) => existsSync(resolve(raw, f)))).sort());
+  });
+
   it('exists on disk and in the in-memory build with exact totals matching all built parallel files', async () => {
     const diskPath = resolve(__dirname, '..', 'public', 'data', COVERAGE_FILE);
     expect(existsSync(diskPath)).toBe(true);
@@ -374,14 +383,14 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:bava-batra--tosefta:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
     expect(edgeById.get('tosefta:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
     // Lieberman wrote no volume on the tractates below. The only Tosefta Kifshutah credits there come from comments of his
-    // on Berakhot (D-084), Shabbat (D-091) and Pesachim (D-092) that were read by hand, so they are listed one by one.
+    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097) and Yoma (D-098) that were read by hand, so they are listed one by one.
     const TK_FROM_BERAKHOT: Record<string, number> = {
       'bavli:avodah-zarah--yerushalmi:avodah-zarah': 1,
       'bavli:avodah-zarah--yerushalmi:berakhot': 1,
       'bavli:chullin--yerushalmi:berakhot': 2,
       'bavli:menachot--yerushalmi:berakhot': 3,
       'bavli:niddah--yerushalmi:berakhot': 1,
-      'bavli:zevachim--yerushalmi:yoma': 1, // D-085
+      'bavli:zevachim--yerushalmi:yoma': 4, // D-085, D-098
       'bavli:sanhedrin--yerushalmi:shabbat': 1, // D-091
       'bavli:keritot--yerushalmi:shabbat': 4, // D-091
       'bavli:chullin--yerushalmi:shabbat': 1, // D-091
@@ -393,6 +402,8 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:chullin--yerushalmi:pesachim': 1, // D-092
       'bavli:temurah--yerushalmi:pesachim': 1, // D-092
       'bavli:menachot--yerushalmi:eruvin': 1, // D-097
+      'bavli:keritot--yerushalmi:yoma': 1, // D-098
+      'bavli:meilah--yerushalmi:yoma': 1, // D-098
     };
     // D-042: Seder Nezikin Batch 2 (post-Lieberman: baseline + Mesoret HaShas only, no TK of its own)
     for (const t of ['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot']) {

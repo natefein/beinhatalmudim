@@ -62,37 +62,6 @@
     "snippetId": null
   },
   {
-    "id": "p-yoma-61b.1_10--jerusalem-talmud-yoma-5.7.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yoma",
-      "sectionId": "61b",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Yoma 61b:1-10"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "5:7",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Yoma 5:7:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.5.7.5",
-    "reverseId": "p-jerusalem-talmud-yoma-5.7.5--yoma-61b.1_10",
-    "snippetId": null
-  },
-  {
     "id": "p-yoma-61b.4--tosefta-negaim-9.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -311,6 +280,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Negaim.9.2",
     "reverseId": null,
     "snippetId": "Tosefta Negaim 9:2"
+  },
+  {
+    "id": "p-yoma-61b.9--jerusalem-talmud-yoma-5.7.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "61b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Yoma 61b:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "5:7",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Yoma 5:7:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.5.7.5",
+    "reverseId": "p-jerusalem-talmud-yoma-5.7.5--yoma-61b.9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 3:6:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.6.2"
+      }
+    ]
   },
   {
     "id": "p-yoma-61b.9--tosefta-yoma-3.4",

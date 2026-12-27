@@ -1,4 +1,4 @@
-// Guggenheimer inside Shabbat (D-087), Pesachim (D-093) and Eruvin (D-095): the reviewed lists of a live tractate are applied
+// Guggenheimer inside Shabbat (D-087), Pesachim (D-093), Eruvin (D-095) and Yoma (D-098): the reviewed lists of a live tractate are applied
 // exactly, no Yefeh Einayim citation is lost when a whole-amud link is narrowed, and only references are published.
 
 import { resolve } from 'node:path';
@@ -17,6 +17,7 @@ const TRACTATES = [
   { id: 'shabbat', book: 'Shabbat', counts: { reanchored: 302, dropped: 60, added: 17, attested: 22, rejected: 25 } },
   { id: 'pesachim', book: 'Pesachim', counts: { reanchored: 97, dropped: 28, added: 10, attested: 13, rejected: 24 } },
   { id: 'eruvin', book: 'Eruvin', counts: { reanchored: 213, dropped: 24, added: 16, attested: 0, rejected: 39 } },
+  { id: 'yoma', book: 'Yoma', counts: { reanchored: 137, dropped: 14, added: 11, attested: 0, rejected: 5 } },
 ].map((t) => ({ ...t, ...FILES.find((f) => f.pairs.tractate === t.id)! }));
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
@@ -45,10 +46,10 @@ const both = (bavli: string, yerushalmi: string) => {
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
 it('has one reviewed file for each tractate', () => {
-  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['eruvin-pairs.json', 'pesachim-pairs.json', 'shabbat-pairs.json']);
+  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['eruvin-pairs.json', 'pesachim-pairs.json', 'shabbat-pairs.json', 'yoma-pairs.json']);
 });
 
-describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095)', ({ book, counts, pairs }) => {
+describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095, D-098)', ({ book, counts, pairs }) => {
   const inside = () => [...links.values()].flat().filter((e) => e.sourceRef.book === book || e.targetRef.book === book);
 
   it('has a code and a reason for every dropped link and every reference that made no pair', () => {
@@ -194,5 +195,45 @@ describe('Eruvin after his notes (D-095)', () => {
     const tk = pairs.reanchored.filter((r) => both(r.to, r.yerushalmi).every((e) => marks(e).includes('tosefta-kifshutah')));
     // The other links that he marks came with the reading of his comments on Eruvin (D-097).
     expect(tk.map((r) => r.yerushalmi.split(' ').at(-1))).toEqual(expect.arrayContaining(['1:2:2', '1:3:6', '2:1:5', '3:1:2', '5:7:5', '5:8:3', '6:4:4', '9:1:3', '9:1:5']));
+  });
+});
+
+describe('Yoma after his notes (D-098)', () => {
+  const at = (yerushalmi: string) => [...links].filter(([k]) => k.endsWith(`|Jerusalem Talmud Yoma ${yerushalmi}`)).map(([k]) => k.split('|')[0]!);
+  const { pairs } = TRACTATES[3]!;
+  const page = (r: string) => r.split(':')[0]!;
+
+  it('leaves no link inside Yoma on a whole page', () => {
+    const wholes = new Set([...pairs.reanchored.map((r) => r.from), ...pairs.dropped.map((d) => d.bavli)].filter((r) => / \d+[ab]:1-\d+$/.test(r)));
+    expect(wholes.size).toBeGreaterThan(70);
+    expect([...links.keys()].filter((k) => wholes.has(k.split('|')[0]!) && k.includes('|Jerusalem Talmud Yoma '))).toEqual([]);
+  });
+
+  it('moves a link to the page that has the matter', () => {
+    expect(pairs.reanchored.filter((r) => page(r.from) !== page(r.to)).map((r) => `${r.yerushalmi.split(' ').at(-1)} ${page(r.from)} -> ${r.to}`)).toEqual([
+      '1:1:4 Yoma 2a -> Yoma 8b:1',
+      '1:1:5 Yoma 4a -> Yoma 4b:13',
+      '2:2:4 Yoma 26a -> Yoma 14b:3-5',
+      '3:6:2 Yoma 71a -> Yoma 32a:9',
+      '3:6:8 Yoma 71a -> Yoma 32a:7-9',
+      '5:4:6 Yoma 59b -> Yoma 58b:4-5',
+      '5:4:7 Yoma 37a -> Yoma 57a:7-10',
+      '8:7:4 Yoma 86b -> Yoma 86a:6-8',
+    ]);
+    expect(pairs.added.filter((a) => a.citedAs).map((a) => `${a.yerushalmi.split(' ').at(-1)} ${a.bavli} <- ${a.citedAs}`)).toEqual(['7:2:4 Yoma 71a:1 <- Yoma 70b', '7:3:8 Yoma 73b:1-2 <- Yoma 73a']);
+  });
+
+  it('corrects the Sefaria links that named the wrong lines', () => {
+    expect(at('2:1:3')).toContain('Yoma 23b:4-6');
+    expect(at('4:1:6')).toEqual([]);
+    expect(at('4:6:6')).toEqual([]);
+    expect(at('6:3:5')).toEqual(['Yoma 39a:15-17']);
+    expect(at('6:4:1')).toEqual(['Yoma 66b:20']);
+  });
+
+  it('does not build the six parallels that no source names', () => {
+    for (const [y, p] of [['1:1:26', '5a'], ['1:5:8', '53a'], ['4:1:7', '40b'], ['5:1:7', '48a'], ['7:1:5', '69b'], ['8:3:2', '76a']] as const) {
+      expect(at(y).filter((b) => b.startsWith(`Yoma ${p}:`)), `${y} <> ${p}`).toEqual([]);
+    }
   });
 });

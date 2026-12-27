@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-jerusalem-talmud-yoma-6.1.1--yoma-46b.1_11",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "6:1",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Jerusalem Talmud Yoma 6:1:1"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Yoma",
-      "sectionId": "46b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Yoma 46b:1-11"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.46b.1-11",
-    "reverseId": "p-yoma-46b.1_11--jerusalem-talmud-yoma-6.1.1",
-    "snippetId": null
-  },
-  {
     "id": "p-jerusalem-talmud-yoma-6.1.1--yoma-65a.15",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -132,7 +101,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.9.2"
   },
   {
-    "id": "p-jerusalem-talmud-yoma-6.1.2--yoma-62b.1_20",
+    "id": "p-jerusalem-talmud-yoma-6.1.2--yoma-62b.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -146,8 +115,8 @@
       "book": "Yoma",
       "sectionId": "62b",
       "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Yoma 62b:1-20"
+      "endSegment": 1,
+      "canonicalRef": "Yoma 62b:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -158,8 +127,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.62b.1-20",
-    "reverseId": "p-yoma-62b.1_20--jerusalem-talmud-yoma-6.1.2",
+    "sefariaUrl": "https://www.sefaria.org/Yoma.62b.1",
+    "reverseId": "p-yoma-62b.1--jerusalem-talmud-yoma-6.1.2",
     "snippetId": null
   },
   {
@@ -319,5 +288,37 @@
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Devarim.190.3",
     "reverseId": null,
     "snippetId": "Sifrei Devarim 190:3"
+  },
+  {
+    "id": "p-jerusalem-talmud-yoma-6.1.11--yoma-64a.4_5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "6:1",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Yoma 6:1:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "64a",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Yoma 64a:4-5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.64a.4-5",
+    "reverseId": "p-yoma-64a.4_5--jerusalem-talmud-yoma-6.1.11",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Yoma 6:1:11:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yoma.6.1.11.1"
   }
 ]

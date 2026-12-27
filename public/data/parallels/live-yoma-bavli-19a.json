@@ -1,67 +1,5 @@
 [
   {
-    "id": "p-yoma-19a.1_13--jerusalem-talmud-yoma-1.5.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yoma",
-      "sectionId": "19a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Yoma 19a:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "1:5",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Yoma 1:5:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.5.2",
-    "reverseId": "p-jerusalem-talmud-yoma-1.5.2--yoma-19a.1_13",
-    "snippetId": null
-  },
-  {
-    "id": "p-yoma-19a.1_13--jerusalem-talmud-yoma-8.7.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yoma",
-      "sectionId": "19a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Yoma 19a:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yoma",
-      "sectionId": "8:7",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Yoma 8:7:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.8.7.4",
-    "reverseId": "p-jerusalem-talmud-yoma-8.7.4--yoma-14a.1_11",
-    "snippetId": null
-  },
-  {
     "id": "p-yoma-19a.4--tosefta-chagigah-2.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -124,6 +62,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sanhedrin.7.1",
     "reverseId": null,
     "snippetId": "Tosefta Sanhedrin 7:1"
+  },
+  {
+    "id": "p-yoma-19a.7--jerusalem-talmud-yoma-1.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "19a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Yoma 19a:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yoma",
+      "sectionId": "1:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yoma 1:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.1.5.2",
+    "reverseId": "p-jerusalem-talmud-yoma-1.5.2--yoma-19a.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 1:20:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.1.20.2"
+      }
+    ]
   },
   {
     "id": "p-yoma-19a.7--tosefta-yoma-1.16",

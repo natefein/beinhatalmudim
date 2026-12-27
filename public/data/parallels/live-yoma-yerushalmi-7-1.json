@@ -101,7 +101,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.18.2"
   },
   {
-    "id": "p-jerusalem-talmud-yoma-7.1.2--yoma-5b.1_9",
+    "id": "p-jerusalem-talmud-yoma-7.1.2--yoma-5b.6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -114,9 +114,9 @@
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "5b",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Yoma 5b:1-9"
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Yoma 5b:6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -127,12 +127,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.5b.1-9",
-    "reverseId": "p-yoma-5b.1_9--jerusalem-talmud-yoma-7.1.2",
+    "sefariaUrl": "https://www.sefaria.org/Yoma.5b.6",
+    "reverseId": "p-yoma-5b.6--jerusalem-talmud-yoma-7.1.2",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-yoma-7.1.4--yoma-69a.1_16",
+    "id": "p-jerusalem-talmud-yoma-7.1.4--yoma-69a.15",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -145,9 +145,9 @@
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "69a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Yoma 69a:1-16"
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Yoma 69a:15"
     },
     "category": "direct-talmud",
     "sources": [
@@ -158,8 +158,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.69a.1-16",
-    "reverseId": "p-yoma-69a.1_16--jerusalem-talmud-yoma-7.1.4",
+    "sefariaUrl": "https://www.sefaria.org/Yoma.69a.15",
+    "reverseId": "p-yoma-69a.15--jerusalem-talmud-yoma-7.1.4",
     "snippetId": null
   },
   {
@@ -195,7 +195,7 @@
     "snippetId": "Tosefta Megillah (Lieberman) 3:19"
   },
   {
-    "id": "p-jerusalem-talmud-yoma-7.1.6--yoma-70a.1_23",
+    "id": "p-jerusalem-talmud-yoma-7.1.6--yoma-70a.7_8",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yoma",
@@ -208,9 +208,9 @@
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "70a",
-      "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Yoma 70a:1-23"
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Yoma 70a:7-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -221,9 +221,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.70a.1-23",
-    "reverseId": "p-yoma-70a.1_23--jerusalem-talmud-yoma-7.1.6",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yoma.70a.7-8",
+    "reverseId": "p-yoma-70a.7_8--jerusalem-talmud-yoma-7.1.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 3:18:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.18.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-yoma-7.1.6--tosefta-yoma-lieberman-3.18",
@@ -255,6 +262,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma_(Lieberman).3.18",
     "reverseId": null,
-    "snippetId": "Tosefta Yoma (Lieberman) 3:18"
+    "snippetId": "Tosefta Yoma (Lieberman) 3:18",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yoma 3:18:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.18.2"
+      }
+    ]
   }
 ]
