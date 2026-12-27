@@ -10,16 +10,21 @@
 //   - deferred:            a page or a translation is not cached yet.
 // `comments` names his comments (chapter:halakhah:segment:comment); the first is the one that is linked. References only,
 // no prose (D-081).
+//
+// raw/mareh-hapanim/<tractate>-pairs.json is the same for a live tractate (D-090: Shabbat, 328 comments). Its pairs go to
+// the live files; one file holds the pairs to its own Bavli and to the other live tractates.
 
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-import type { TractateId } from '../../src/app/tractates';
+import { TRACTATE_META, type TractateId, isCuratedTractate } from '../../src/app/tractates';
 import type { ParallelEntry } from '../../src/core/types';
 import type { LiveTractateBundle } from '../build-live-tractate-parallels';
 import type { BuildContext, BuildNotes } from '../strategies/strategy.interface';
 import { type CommentaryLists, type CommentarySource, applyCommentaryPairs, attachCommentaryWitness, buildCommentaryCross, commentaryCredit } from './commentaryPairs';
 import type { CrossEntries } from './guggenheimerCross';
+import { applyPairListsByBook } from './jtCrossPairs';
+import { reviewedPairKeys } from './reviewedPairs';
 
 export const MHP_REVIEWED_FILE = join('mareh-hapanim', 'berakhot-pairs.json');
 
@@ -51,17 +56,19 @@ export class MhpReviewedError extends Error {}
 
 const EMPTY: MhpReviewed = { pairs: [], reanchored: [], corroborated: [], corroboratedTosefta: [], rejected: [], deferred: [] };
 
-export function readMhpReviewed(rawDir: string): MhpReviewed {
-  const path = join(rawDir, MHP_REVIEWED_FILE);
-  if (!existsSync(path)) return EMPTY;
-  const doc = JSON.parse(readFileSync(path, 'utf8')) as MhpReviewed & { status: string };
-  if (doc.status !== 'approved') throw new MhpReviewedError(`${MHP_REVIEWED_FILE}: status is "${doc.status}", expected "approved"`);
+function readFile<D extends MhpReviewed>(rawDir: string, file: string): D {
+  const doc = JSON.parse(readFileSync(join(rawDir, file), 'utf8')) as D & { status: string };
+  if (doc.status !== 'approved') throw new MhpReviewedError(`${file}: status is "${doc.status}", expected "approved"`);
   for (const r of doc.rejected) {
     if (!MHP_REJECT_CODES.includes(r.code) || (!MHP_PLAIN_CODES.has(r.code) && !r.reason?.trim())) {
-      throw new MhpReviewedError(`${MHP_REVIEWED_FILE}: comment ${r.comment} needs a code and a reason`);
+      throw new MhpReviewedError(`${file}: comment ${r.comment} needs a code and a reason`);
     }
   }
   return doc;
+}
+
+export function readMhpReviewed(rawDir: string): MhpReviewed {
+  return existsSync(join(rawDir, MHP_REVIEWED_FILE)) ? readFile(rawDir, MHP_REVIEWED_FILE) : EMPTY;
 }
 
 export const mhpCredit = (row: { comments: string[] }) => commentaryCredit(SOURCE, row);
@@ -79,4 +86,51 @@ export function buildMhpCrossEntries(opts: { rawDir: string; ctx: BuildContext; 
 /** Adds him as a witness of the pairs in `corroborated` and `corroboratedTosefta`, on every entry of each pair. */
 export function attachMhpAttestations(allEntries: ParallelEntry[], rawDir: string, notes: BuildNotes): void {
   attachCommentaryWitness(allEntries, readMhpReviewed(rawDir), SOURCE, notes);
+}
+
+export interface LiveMhpReviewed extends MhpReviewed {
+  tractate: TractateId;
+}
+
+const LIVE_FILE = /^(?!berakhot-)([a-z]+(?:-[a-z]+)*)-pairs\.json$/;
+
+/** The files of the live tractates, each with the source that its marks name. */
+export function readLiveMhpReviewed(rawDir: string): { source: CommentarySource; lists: LiveMhpReviewed }[] {
+  const dir = join(rawDir, 'mareh-hapanim');
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .filter((f) => LIVE_FILE.test(f))
+    .sort()
+    .map((name) => {
+      const file = join('mareh-hapanim', name);
+      const lists = readFile<LiveMhpReviewed>(rawDir, file);
+      if (lists.tractate !== name.match(LIVE_FILE)![1] || isCuratedTractate(lists.tractate)) {
+        throw new MhpReviewedError(`${file}: tractate "${lists.tractate}" does not match the file name or is curated`);
+      }
+      return { source: { ...SOURCE, file, title: `Mareh HaPanim on ${TRACTATE_META[lists.tractate].yerushalmiBook}`, counter: 'liveMarehHapanim' }, lists };
+    });
+}
+
+/** Refs of the live links whose lines he fixes, for the strict limits of the audit gate. His own pairs are gated by their source. */
+export function liveMhpPairKeys(rawDir: string): Set<string> {
+  return new Set(readLiveMhpReviewed(rawDir).flatMap(({ lists }) => [...reviewedPairKeys({ added: [], reanchored: lists.reanchored })]));
+}
+
+/** His pairs from a live Yerushalmi to its own Bavli and to the other live tractates. Runs after the pairs of Guggenheimer. */
+export function applyLiveMhpPairs(liveEntries: ParallelEntry[], bundles: Map<TractateId, LiveTractateBundle>, rawDir: string, notes: BuildNotes): ParallelEntry[] {
+  return readLiveMhpReviewed(rawDir).reduce(
+    (entries, { source, lists }) =>
+      applyPairListsByBook(entries, bundles, lists.tractate, { reanchored: lists.reanchored, dropped: [], added: lists.pairs }, notes, {
+        file: source.file,
+        provenance: source.provenance,
+        credit: (row) => commentaryCredit(source, row),
+        count: source.counter,
+      }),
+    liveEntries,
+  );
+}
+
+/** Adds him as a witness on both sides of the live pairs that he sets side by side; runs after the final merge. */
+export function attachLiveMhpAttestations(liveEntries: ParallelEntry[], rawDir: string, notes: BuildNotes): void {
+  for (const { source, lists } of readLiveMhpReviewed(rawDir)) attachCommentaryWitness(liveEntries, lists, source, notes);
 }

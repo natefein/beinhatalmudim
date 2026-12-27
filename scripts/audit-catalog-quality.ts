@@ -33,7 +33,7 @@ import { cleanHebrewText, cleanText, isBlank, plainText } from '../src/lib/sanit
 import { contentSequence, contentWords } from './lib/hebrewScoring';
 import { jtCrossPairKeys } from './lib/jtCrossPairs';
 import { liveReviewedPairKeys } from './lib/liveReviewedPairs';
-import { readMhpReviewed } from './lib/marehHapanimReviewed';
+import { liveMhpPairKeys, readMhpReviewed } from './lib/marehHapanimReviewed';
 import { readReviewedPairs, reviewedPairKeys } from './lib/reviewedPairs';
 import { readTkReviewed } from './lib/toseftaKifshutahReviewed';
 import { type FlaggedEntry, auditGateViolations, isGated, readAuditGate } from './lib/yefehEinayimGate';
@@ -1131,7 +1131,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
   const strongMisalign2Narrow: MisalignItem[] = [];
   const gateLow: FlaggedEntry[] = [];
   const gateMisaligned: FlaggedEntry[] = [];
-  const reviewed = new Set([...reviewedPairKeys(readReviewedPairs(RAW_DIR)), ...liveReviewedPairKeys(RAW_DIR), ...jtCrossPairKeys(RAW_DIR), ...reviewedPairKeys({ added: [], reanchored: [...readTkReviewed(RAW_DIR).reanchored, ...readMhpReviewed(RAW_DIR).reanchored] })]);
+  const reviewed = new Set([...reviewedPairKeys(readReviewedPairs(RAW_DIR)), ...liveReviewedPairKeys(RAW_DIR), ...jtCrossPairKeys(RAW_DIR), ...liveMhpPairKeys(RAW_DIR), ...reviewedPairKeys({ added: [], reanchored: [...readTkReviewed(RAW_DIR).reanchored, ...readMhpReviewed(RAW_DIR).reanchored] })]);
 
   const coverageByCategory: Record<ParallelCategory, { total: number; bothCached: number }> = {
     'shared-mishnah': { total: 0, bothCached: 0 },

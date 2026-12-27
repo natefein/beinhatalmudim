@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-shabbat-19a.2_3--jerusalem-talmud-shabbat-1.8.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "19a",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 19a:2-3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:8",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:8:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.8.2",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.8.2--shabbat-19a.2_3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shabbat 1:8:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.1.8.2.1"
+  },
+  {
     "id": "p-shabbat-19a.4--jerusalem-talmud-shabbat-1.8.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -106,6 +138,38 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat.14.10",
     "reverseId": null,
     "snippetId": "Tosefta Shabbat 14:10"
+  },
+  {
+    "id": "p-shabbat-19a.5--jerusalem-talmud-shabbat-1.8.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "19a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 19a:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "1:8",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shabbat 1:8:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.8.4",
+    "reverseId": "p-jerusalem-talmud-shabbat-1.8.4--shabbat-19a.5",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shabbat 1:8:4:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.1.8.4.1"
   },
   {
     "id": "p-shabbat-19a.5_6--jerusalem-talmud-shabbat-1.8.2",
@@ -448,6 +512,11 @@
       {
         "source": "yefeh-einayim",
         "note": "אין צרין"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 1:8:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.1.8.6.1"
       }
     ]
   },

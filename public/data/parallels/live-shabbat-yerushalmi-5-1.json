@@ -91,7 +91,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.52a.5",
     "reverseId": "p-shabbat-52a.5--jerusalem-talmud-shabbat-5.1.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 5:1:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.5.1.2.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-5.1.2--tosefta-shabbat-lieberman-4.1",
@@ -403,6 +410,38 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.46b.7",
     "reverseId": "p-shabbat-46b.7--jerusalem-talmud-shabbat-5.1.6",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-5.1.6--shabbat-52b.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "5:1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Shabbat 5:1:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "52b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 52b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.52b.2",
+    "reverseId": "p-shabbat-52b.2--jerusalem-talmud-shabbat-5.1.6",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shabbat 5:1:6:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.5.1.6.1"
   },
   {
     "id": "p-jerusalem-talmud-shabbat-5.1.6--tosefta-beitzah-lieberman-2.18",

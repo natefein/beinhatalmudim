@@ -194,7 +194,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.31b.8-11",
     "reverseId": "p-beitzah-31b.8_11--jerusalem-talmud-shabbat-15.2.3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 15:2:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.15.2.3.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-15.2.3--shabbat-112b.11",
@@ -289,5 +296,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Beitzah_(Lieberman).3.12",
     "reverseId": null,
     "snippetId": "Tosefta Beitzah (Lieberman) 3:12"
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-15.2.4--shabbat-113a.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "15:2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shabbat 15:2:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "113a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 113a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.113a.3",
+    "reverseId": "p-shabbat-113a.3--jerusalem-talmud-shabbat-15.2.4",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shabbat 15:2:4:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.15.2.4.1"
   }
 ]

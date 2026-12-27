@@ -226,7 +226,14 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.4.2",
     "reverseId": "p-jerusalem-talmud-shabbat-2.4.2--shabbat-29b.4",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 2:4:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.2.4.2.1"
+      }
+    ]
   },
   {
     "id": "p-shabbat-29b.4--sanhedrin-23b.2_3",
@@ -291,6 +298,38 @@
     "reverseId": "p-zevachim-10a.3_4--shabbat-29b.4",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-29b.5--jerusalem-talmud-shabbat-2.4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "29b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 29b:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "2:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shabbat 2:4:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.4.3",
+    "reverseId": "p-jerusalem-talmud-shabbat-2.4.3--shabbat-29b.5",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shabbat 2:4:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.2.4.2.1"
   },
   {
     "id": "p-shabbat-29b.6--jerusalem-talmud-shabbat-2.4.1",

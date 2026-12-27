@@ -249,7 +249,14 @@
     "snippetId": null,
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Shabbat 3:3:3",
-    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.3.3"
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.3.3.3",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 3:3:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.3.3.3.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-3.3.3--shabbat-22a.6",
@@ -531,6 +538,38 @@
     "provenance": "yefeh-einayim"
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-3.3.6--shabbat-39a.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "3:3",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Shabbat 3:3:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "39a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 39a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.39a.3",
+    "reverseId": "p-shabbat-39a.3--jerusalem-talmud-shabbat-3.3.6",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shabbat 3:3:6:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.3.3.6.1"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-3.3.6--shabbat-39a.5",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -568,6 +607,11 @@
       },
       {
         "source": "yefeh-einayim"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 3:3:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.3.3.6.1"
       }
     ]
   },
@@ -671,7 +715,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Eruvin.87b.19",
     "reverseId": "p-eruvin-87b.19--jerusalem-talmud-shabbat-3.3.7",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 3:3:7:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.3.3.7.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-3.3.7--shabbat-147b.3_5",
@@ -1031,7 +1082,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.40b.9-10",
     "reverseId": "p-shabbat-40b.9_10--jerusalem-talmud-shabbat-3.3.11",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 3:3:11:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.3.3.11.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-3.3.12--shabbat-40a.2",
@@ -1071,6 +1129,11 @@
       },
       {
         "source": "yefeh-einayim"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 3:3:12:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.3.3.12.1"
       }
     ]
   },
@@ -1104,6 +1167,11 @@
     "snippetId": null,
     "provenance": "yefeh-einayim",
     "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 3:3:14:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.3.3.14.1"
+      },
       {
         "source": "guggenheimer",
         "ref": "Guggenheimer on Jerusalem Talmud Shabbat 3:3:14-15",

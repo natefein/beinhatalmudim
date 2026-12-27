@@ -53,7 +53,7 @@ import { ToseftaStrategy } from './strategies/toseftaStrategy';
 import { YefehEinayimStrategy } from './strategies/yefehEinayimStrategy';
 import { applyReviewedPairs } from './lib/reviewedPairs';
 import { attachGuggenheimerAttestations, buildGuggenheimerCrossEntries } from './lib/guggenheimerCross';
-import { applyMhpReviewedPairs, attachMhpAttestations, buildMhpCrossEntries } from './lib/marehHapanimReviewed';
+import { applyLiveMhpPairs, applyMhpReviewedPairs, attachLiveMhpAttestations, attachMhpAttestations, buildMhpCrossEntries } from './lib/marehHapanimReviewed';
 import { applyTkReviewedPairs, attachTkAttestations, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
 import { applyJtCrossPairs, buildJtBerakhotPairs } from './lib/jtCrossPairs';
 import { applyLiveReviewedPairs, attachLiveGuggenheimerAttestations } from './lib/liveReviewedPairs';
@@ -528,7 +528,9 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   const reviewedLive = applyLiveReviewedPairs(expanded.liveEntries, liveBaseline.bundles, opts.rawDir, notes);
   // D-088: the same for the links from Yerushalmi Shabbat to the other Bavli tractates.
   const crossLive = [...applyJtCrossPairs(reviewedLive, liveBaseline.bundles, opts.rawDir, notes), ...jtBerakhot.liveEntries];
-  const dedupedLive = deduplicateAdjacentToseftaEditions(crossLive, remediationLookup, notes);
+  // D-090: Mareh HaPanim on Yerushalmi Shabbat.
+  const mhpLive = applyLiveMhpPairs(crossLive, liveBaseline.bundles, opts.rawDir, notes);
+  const dedupedLive = deduplicateAdjacentToseftaEditions(mhpLive, remediationLookup, notes);
 
   const validated = validate(
     mergeEntries(dedupedBerakhot, notes),
@@ -562,6 +564,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   attachLiveGuggenheimerAttestations(liveEntries, opts.rawDir, notes);
   attachTkAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   attachMhpAttestations([...entries, ...liveEntries], opts.rawDir, notes);
+  attachLiveMhpAttestations(liveEntries, opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
 
   // Only keep snippets that some entry still references.

@@ -2403,11 +2403,11 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
       ref: 'Shabbat 39a',
       line: 'line 5',
       heading: 'Talmud · Yerushalmi Shabbat 3:3:6',
-      source: 'Source: Sefaria link index · Tosefta Kifshutah 2:22 · Yefeh Einayim',
+      source: 'Source: Sefaria link index · Tosefta Kifshutah 2:22 · Yefeh Einayim · Mareh HaPanim 3:3',
       href: '/bavli/shabbat/39a?span=5&parallel=p-shabbat-39a.5--jerusalem-talmud-shabbat-3.3.6&cat=direct-talmud',
       bavli: /One may slightly roast an egg on a hot rooftop/,
       parallel: /one soft-boils eggs on a boiling hot whitewashed roof/,
-      rail: ['Talmud2', 'Tosefta2'],
+      rail: ['Talmud3', 'Tosefta2'],
       links: ['/bavli/shabbat/39a?span=5&parallel=p-shabbat-39a.5--tosefta-shabbat-lieberman-2.22&cat=tosefta'],
       low: false,
     },
@@ -2732,7 +2732,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
       'ברכות ל׳ ע״אכיוון התפילה',
     ]);
     const heads = [
-      ['תלמוד · ירושלמי שבת ג׳:ג׳:ו׳', 'מקור: מפתח הקישורים של ספריא · תוספתא כפשוטה ב׳:כ״ב · יפה עיניים'],
+      ['תלמוד · ירושלמי שבת ג׳:ג׳:ו׳', 'מקור: מפתח הקישורים של ספריא · תוספתא כפשוטה ב׳:כ״ב · יפה עיניים · מראה הפנים ג׳:ג׳'],
       ['תלמוד · ירושלמי ברכות ט׳:א׳:ו׳', 'מקור: מפתח הקישורים של ספריא (קישור מסורת הש״ס) · יפה עיניים · מראה הפנים ט׳:א׳'],
       ['תלמוד · ירושלמי בבא מציעא ה׳:ה׳:ח׳', 'מקור: יפה עיניים'],
       ['תלמוד · ירושלמי ברכות ד׳:ה׳:ד׳–ה׳', 'מקור: יפה עיניים · מראה הפנים ד׳:ה׳'],

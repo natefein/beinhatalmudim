@@ -19,7 +19,7 @@ import { CompanionResolver } from '../strategies/companionCommon';
 import type { BuildContext, BuildNotes } from '../strategies/strategy.interface';
 import { pairEntries } from '../strategies/talmudPairs';
 import { LIVE_REJECT_CODES } from './liveReviewedPairs';
-import { type ReviewedPairs, ReviewedPairError, applyPairLists, reviewedPairKeys } from './reviewedPairs';
+import { type PairCredit, type ReviewedPairs, ReviewedPairError, applyPairLists, reviewedPairKeys } from './reviewedPairs';
 
 export const JT_SHABBAT_CROSS_FILE = join('guggenheimer', 'jt-shabbat-other-tractates.json');
 
@@ -59,29 +59,43 @@ export function jtCrossPairKeys(rawDir: string): Set<string> {
 
 const bookOf = (bavliRef: string) => bavliRef.replace(/ \d+[ab](:.*)?$/, '');
 
-/** Runs after span expansion, so `from` is the ref a reader saw, and before the final merge. */
-export function applyJtCrossPairs(liveEntries: ParallelEntry[], bundles: Map<TractateId, LiveTractateBundle>, rawDir: string, notes: BuildNotes): ParallelEntry[] {
-  const pairs = readJtCrossPairs(rawDir);
-  if (!pairs) return liveEntries;
-  const yerushalmi = bundles.get(pairs.tractate)?.yerushalmi;
-  if (!yerushalmi) throw new ReviewedPairError(`${JT_SHABBAT_CROSS_FILE}: no live snapshot for ${pairs.tractate}`);
+/** Applies the lists to the pairs of one live Yerushalmi, one Bavli tractate at a time. */
+export function applyPairListsByBook<A extends { bavli: string; yerushalmi: string }>(
+  liveEntries: ParallelEntry[],
+  bundles: Map<TractateId, LiveTractateBundle>,
+  tractate: TractateId,
+  pairs: Pick<ReviewedPairs, 'reanchored' | 'dropped'> & { added: A[] },
+  notes: BuildNotes,
+  source: PairCredit<A>,
+): ParallelEntry[] {
+  const yerushalmi = bundles.get(tractate)?.yerushalmi;
+  if (!yerushalmi) throw new ReviewedPairError(`${source.file}: no live snapshot for ${tractate}`);
   const books = new Set([...pairs.reanchored.map((r) => r.from), ...pairs.dropped.map((d) => d.bavli), ...pairs.added.map((a) => a.bavli)].map(bookOf));
   return [...books].sort().reduce((entries, book) => {
-    const tractate = tractateIdForBookTitle(book);
-    const bavli = tractate && tractate !== pairs.tractate ? bundles.get(tractate)?.bavli : undefined;
-    if (!bavli) throw new ReviewedPairError(`${JT_SHABBAT_CROSS_FILE}: ${book} is not another live Bavli tractate`);
+    const id = tractateIdForBookTitle(book);
+    const bavli = id ? bundles.get(id)?.bavli : undefined;
+    if (!bavli) throw new ReviewedPairError(`${source.file}: ${book} is not a live Bavli tractate`);
     const rows = {
       reanchored: pairs.reanchored.filter((r) => bookOf(r.from) === book),
       dropped: pairs.dropped.filter((d) => bookOf(d.bavli) === book),
       added: pairs.added.filter((a) => bookOf(a.bavli) === book),
     };
-    return applyPairLists(entries, { bavli, yerushalmi }, rows, notes, {
-      file: JT_SHABBAT_CROSS_FILE,
-      provenance: 'guggenheimer',
-      credit: (a) => ({ ref: `Guggenheimer on ${a.yerushalmi}`, url: sefariaUrl(a.yerushalmi) }),
-      count: 'jtCrossPairs',
-    });
+    return applyPairLists(entries, { bavli, yerushalmi }, rows, notes, source);
   }, liveEntries);
+}
+
+/** Runs after span expansion, so `from` is the ref a reader saw, and before the final merge. */
+export function applyJtCrossPairs(liveEntries: ParallelEntry[], bundles: Map<TractateId, LiveTractateBundle>, rawDir: string, notes: BuildNotes): ParallelEntry[] {
+  const pairs = readJtCrossPairs(rawDir);
+  if (!pairs) return liveEntries;
+  const own = [...pairs.reanchored.map((r) => r.from), ...pairs.dropped.map((d) => d.bavli), ...pairs.added.map((a) => a.bavli)].find((ref) => tractateIdForBookTitle(bookOf(ref)) === pairs.tractate);
+  if (own) throw new ReviewedPairError(`${JT_SHABBAT_CROSS_FILE}: ${own} is not in another tractate`);
+  return applyPairListsByBook(liveEntries, bundles, pairs.tractate, pairs, notes, {
+    file: JT_SHABBAT_CROSS_FILE,
+    provenance: 'guggenheimer',
+    credit: (a) => ({ ref: `Guggenheimer on ${a.yerushalmi}`, url: sefariaUrl(a.yerushalmi) }),
+    count: 'jtCrossPairs',
+  });
 }
 
 /** Sefaria's links from Yerushalmi Shabbat to Bavli Berakhot, both ways. */

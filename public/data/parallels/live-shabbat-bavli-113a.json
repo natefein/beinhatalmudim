@@ -191,6 +191,38 @@
     "snippetId": null
   },
   {
+    "id": "p-shabbat-113a.3--jerusalem-talmud-shabbat-15.2.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "113a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 113a:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "15:2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shabbat 15:2:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.15.2.4",
+    "reverseId": "p-jerusalem-talmud-shabbat-15.2.4--shabbat-113a.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shabbat 15:2:4:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.15.2.4.1"
+  },
+  {
     "id": "p-shabbat-113a.4--tosefta-shabbat-lieberman-12.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -511,6 +543,11 @@
       {
         "source": "yefeh-einayim",
         "note": "כובד העליון"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 17:1:7:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.17.1.7.1"
       }
     ]
   },

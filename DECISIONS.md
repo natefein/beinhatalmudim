@@ -1991,3 +1991,24 @@ Use this file to record finalized product choices, architectural trade-offs, and
 - **Totals:** unchanged at **54,705** parallels and **8,644** data files; Guggenheimer 436, *Yefeh Einayim* 968, *Tosefta Kifshutah* 2,002, *Mareh HaPanim* 85. 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
 - **Tests:** `tests/auditGate.test.ts` checks the new rule, the list of alignments, and that only two pairs hold both exceptions. **430/430** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** A clean audit says nothing about pairs that it does not read.
+
+#### D-090: *Mareh HaPanim* on Shabbat
+
+- **Date:** 2026-12-27
+- **Extends:** D-052, D-061, D-081, D-082, D-085, D-087, D-088, D-089.
+- **Decision:**
+  - **Every comment is read.** R' Moshe Margolies wrote 328 comments on JT Shabbat. Each has a place in `raw/mareh-hapanim/shabbat-pairs.json`, in the lists of D-085. No word filter was used, and none waits for a page.
+  - **61 new pairs, credited to him:** 47 inside Shabbat and 14 to Avodah Zarah, Beitzah, Keritot, Menachot, Niddah, Pesachim, Sukkah and Yevamot. Each has exact lines and a reverse entry. No comment leads to Bavli Berakhot, so no snippet was needed.
+  - **141 existing pairs and 10 existing Tosefta links get his mark.** He is an independent witness, so he counts on Sefaria's links too (D-085). He quotes each of the ten halakhot, and the quotation was found in the cached text. No Tosefta target is new (D-052).
+  - **153 comments give no link:** 73 cite the Bavli for a ruling or a reading, 54 explain only the Yerushalmi, 24 are the closing line of a chapter, one compares a different question, and one names only a Tosefta that is not linked here.
+  - **One anchor changes.** Sefaria's 47a:2 ↔ JT 3:7:13 is now **47a:2-3**. The Yerushalmi has the question on the pan of coals and its answer, the grains of incense, in one segment. A second pair on 47a:3 would be flagged as misaligned as well. The new lines are in `raw/guggenheimer/shabbat-pairs.json`, where D-087 set the old ones, so each link has one row.
+  - **One pair is left out:** Eruvin 87b:20-21 ↔ JT 3:3:7. The line above it, 87b:19, is linked and has his mark, and the Yerushalmi has only two words on the straw.
+  - **Four new verified counterparts, 74 in all:** 39a:3 ↔ 3:3:6, 121b:10 ↔ 7:2:32, Beitzah 29b:5 ↔ 7:2:37 and 78a:4 ↔ 8:1:14.
+  - **Five looser pairs stay, and are listed in `TASKS.md`:** Yevamot 33b:6-8 ↔ 2:5:9, Beitzah 26b:16-17 ↔ 3:6:2, 51b:15 ↔ 5:4:7, 66a:9 ↔ 6:8:2 and 134a:10 ↔ 17:2:5. He sets the two rulings side by side, but the cases are not the same.
+  - **Nothing else changes.** *Yefeh Einayim* stays at 646 on Shabbat with all its marks. JT Shabbat had no whole-page link left to narrow after D-088.
+  - **Audit texts.** Keritot 16a and 16b and Avodah Zarah 28a are added to `raw/jt-cache/bavli-pages.json`, so every new pair is scored (D-089).
+  - **Home preview.** He confirms 39a:5 ↔ 3:3:6, so its source line ends with "Mareh HaPanim 3:3", as in the reader (D-082). The rail counts three Talmud parallels on 39a.
+  - **For D-091.** Four older Tosefta links seem to be one halakhah off: JT 1:1:2, 1:1:7 and 1:1:9 → 9:11 (9:10), and JT 7:2:44 → 9:18 (9:17). They are unchanged until both halakhot are read with *Tosefta Kifshutah*.
+- **Totals:** **54,827** parallels (54,705 + 122) in **8,644** data files; *Mareh HaPanim* 207 entries (122 from JT Shabbat), Guggenheimer 436, *Yefeh Einayim* 968, *Tosefta Kifshutah* 2,002. `alsoAttestedBy` on **3,717** entries. Connections: 182 books, 4,326 edges, 36,877 connections (15,900 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
+- **Tests:** new `tests/liveMarehHapanim.test.ts` settles all 328 comments, checks both directions of every pair and mark, and holds the *Yefeh Einayim* and Tosefta counts. **437/437** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** *Mareh HaPanim* sets the Yerushalmi beside the Bavli on purpose, so his comments give pairs that no index has, and an independent witness for many that one has.

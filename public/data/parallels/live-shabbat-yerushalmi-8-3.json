@@ -62,6 +62,38 @@
     "provenance": "yefeh-einayim"
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-8.3.2--shabbat-79a.8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "8:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 8:3:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "79a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Shabbat 79a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.79a.8",
+    "reverseId": "p-shabbat-79a.8--jerusalem-talmud-shabbat-8.3.2",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shabbat 8:3:1:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.8.3.1.1"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-8.3.3--shabbat-79b.2_3",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -156,6 +188,11 @@
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 8:3:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.8.3.5.1"
       }
     ]
   },
@@ -192,7 +229,14 @@
     "snippetId": "Tosefta Shabbat (Lieberman) 8:33",
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Shabbat 8:33:1",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.8.33.1"
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.8.33.1",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shabbat 8:3:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.8.3.5.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-8.3.7--shabbat-80a.8",
