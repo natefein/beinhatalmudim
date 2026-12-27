@@ -157,6 +157,11 @@
     "provenance": "yefeh-einayim",
     "alsoAttestedBy": [
       {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shabbat 9:12:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.9.12.7"
+      },
+      {
         "source": "guggenheimer",
         "ref": "Guggenheimer on Jerusalem Talmud Shabbat 10:6:2",
         "url": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.10.6.2"
@@ -192,7 +197,46 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.94b.11",
     "reverseId": "p-shabbat-94b.11--jerusalem-talmud-shabbat-10.6.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shabbat 9:12:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.9.12.6"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-shabbat-10.6.2--shabbat-94b.9",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "10:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shabbat 10:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "94b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 94b:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.94b.9",
+    "reverseId": "p-shabbat-94b.9--jerusalem-talmud-shabbat-10.6.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 9:11:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.9.11.1"
   },
   {
     "id": "p-jerusalem-talmud-shabbat-10.6.2--shabbat-95a.1",
@@ -225,6 +269,11 @@
     "reverseId": "p-shabbat-95a.1--jerusalem-talmud-shabbat-10.6.2",
     "snippetId": null,
     "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shabbat 9:12:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.9.12.6"
+      },
       {
         "source": "yefeh-einayim"
       }

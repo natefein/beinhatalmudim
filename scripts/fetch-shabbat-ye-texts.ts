@@ -2,7 +2,7 @@
 // never reads what this writes except the two raw/mh-cache/ files noted below, so re-running it changes no output.
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only <group>[,<group>…]]
-//   groups: bavli, targets, snippets, berakhot, mareh-hapanim, shabbat-commentary, shabbat-cross
+//   groups: bavli, targets, snippets, berakhot, mareh-hapanim, shabbat-commentary, shabbat-cross, pesachim
 //
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
@@ -28,6 +28,9 @@
 //   7. shabbat-cross — for D-088: the pages of other Bavli tractates that Guggenheimer cites on JT Shabbat, those that
 //                 Sefaria links to it as a whole page, and the page after each. Hebrew only: these tractates load live, so
 //                 no snippet needs the English -> raw/ye-sources/targets/
+//   8. pesachim — for the commentaries on Pesachim: the 6 chapters of JT Pesachim not yet cached, with Guggenheimer's
+//                 notes, Mareh HaPanim on chapters 1-7 (Sefaria has none on 8-10), and the 50 Bavli Pesachim amudim that no
+//                 cache holds, Hebrew only -> raw/ye-sources/targets/ and raw/ye-sources/mareh-hapanim/pesachim-<chapter>.json
 //
 // Requests are at least 400 ms apart and retried with back-off on 429 / 5xx; other failures are cached as
 // <file>.error.json (retry with --refetch-errors). --offline only reports what is missing. Sefaria headers come from
@@ -64,7 +67,7 @@ interface SefariaBody {
   versions?: { language?: string; versionTitle?: string; text?: unknown }[];
 }
 interface Job {
-  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross';
+  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim';
   label: string;
   /** Absolute cache path without ".json". */
   base: string;
@@ -650,6 +653,26 @@ const SHABBAT_CROSS_NEXT = [
   'Zevachim 108a',
 ];
 
+/** The chapters of Yerushalmi Pesachim that no earlier batch fetched, for Guggenheimer's notes. */
+const PESACHIM_CHAPTERS = [1, 2, 6, 8, 9, 10];
+/** The amudim of Bavli Pesachim that no cache holds (tk-cache, mh-cache, ye-sources). */
+const PESACHIM_AMUDIM = [
+  '3b', '4a', '4b', '5b', '9a', '9b', '11a', '11b', '12a', '14a', '16a', '17a', '17b', '18a', '18b', '19a', '19b',
+  '20a', '21b', '22a', '23a', '23b', '24b', '26a', '26b', '27a', '30b', '32b', '34b', '43b', '44a', '44b', '47a', '51a',
+  '52a', '59b', '60a', '60b', '63a', '71b', '74b', '77a', '77b', '78a', '80b', '97b', '110b', '112a', '116b', '121b',
+];
+
+const guggenheimerChapter = (group: Job['group'], tractate: string, ch: number): Job => {
+  const ref = `Jerusalem Talmud ${tractate} ${ch}`;
+  return {
+    group,
+    label: `${ref} (Guggenheimer Hebrew + English)`,
+    base: join(OUT, 'targets', slug(ref)),
+    url: `${API}/v3/texts/${enc(ref)}?version=${enc(`hebrew|${GUGGENHEIMER_HE}`)}&version=${enc(`english|${GUGGENHEIMER_EN}`)}`,
+    check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) && hasVersion(b, 'en', GUGGENHEIMER_EN) ? null : 'no Guggenheimer Hebrew and English in response'),
+  };
+};
+
 const marehHapanim = (group: Job['group'], tractate: string, ch: number): Job => {
   const ref = `Mareh HaPanim on Jerusalem Talmud ${tractate} ${ch}`;
   return {
@@ -704,18 +727,12 @@ export function shabbatYeJobs(): Job[] {
   for (const ref of [...BERAKHOT_BAVLI, ...BERAKHOT_BAVLI_D084, ...BERAKHOT_BAVLI_TK, ...BERAKHOT_BAVLI_MHP]) jobs.push(...davidson('berakhot', ref, join(OUT, 'targets', slug(ref))));
   for (const ref of [...BERAKHOT_BAVLI_ENGLISH, ...BERAKHOT_BAVLI_ENGLISH_D084, ...BERAKHOT_BAVLI_ENGLISH_TK, ...BERAKHOT_BAVLI_ENGLISH_MHP]) jobs.push(davidson('berakhot', ref, join(OUT, 'targets', slug(ref)))[1]!);
   for (let ch = 1; ch <= 9; ch++) jobs.push(marehHapanim('mareh-hapanim', 'Berakhot', ch));
-  for (const ch of SHABBAT_COMMENTARY_CHAPTERS) {
-    const ref = `Jerusalem Talmud Shabbat ${ch}`;
-    jobs.push({
-      group: 'shabbat-commentary',
-      label: `${ref} (Guggenheimer Hebrew + English)`,
-      base: join(OUT, 'targets', slug(ref)),
-      url: `${API}/v3/texts/${enc(ref)}?version=${enc(`hebrew|${GUGGENHEIMER_HE}`)}&version=${enc(`english|${GUGGENHEIMER_EN}`)}`,
-      check: (b) => (hasVersion(b, 'he', GUGGENHEIMER_HE) && hasVersion(b, 'en', GUGGENHEIMER_EN) ? null : 'no Guggenheimer Hebrew and English in response'),
-    });
-  }
+  for (const ch of SHABBAT_COMMENTARY_CHAPTERS) jobs.push(guggenheimerChapter('shabbat-commentary', 'Shabbat', ch));
   for (let ch = 1; ch <= 24; ch++) jobs.push(marehHapanim('shabbat-commentary', 'Shabbat', ch));
   for (const ref of [...SHABBAT_CROSS_CITED, ...SHABBAT_CROSS_LINKED, ...SHABBAT_CROSS_NEXT]) jobs.push(davidson('shabbat-cross', ref, join(OUT, 'targets', slug(ref)))[0]!);
+  for (const ch of PESACHIM_CHAPTERS) jobs.push(guggenheimerChapter('pesachim', 'Pesachim', ch));
+  for (let ch = 1; ch <= 7; ch++) jobs.push(marehHapanim('pesachim', 'Pesachim', ch));
+  for (const amud of PESACHIM_AMUDIM) jobs.push(davidson('pesachim', `Pesachim ${amud}`, join(OUT, 'targets', slug(`Pesachim ${amud}`)))[0]!);
   return ONLY ? jobs.filter((j) => ONLY.includes(j.group)) : jobs;
 }
 

@@ -937,7 +937,7 @@ export function applyGatedSnapRescue(params: SnapRescueParams): {
 }
 
 // =============================================================================
-// D-086: Reviewed ±1 Baseline Tosefta Corrections
+// D-086, D-091: Reviewed ±1 Baseline Tosefta Corrections
 // =============================================================================
 
 /**
@@ -945,48 +945,102 @@ export function applyGatedSnapRescue(params: SnapRescueParams): {
  * words with the passage. Each one was read against both halakhot. The link keeps its source, so this is a correction of a
  * baseline link and not a new Tosefta target (D-052).
  */
-export const REVIEWED_TOSEFTA_SNAPS: readonly { talmud: string; from: string; to: string }[] = [
+export interface ReviewedToseftaSnap {
+  talmud: string;
+  from: string;
+  to: string;
+  /**
+   * The words of the case in each text, for a passage that is too long or too short for the score. They must be in the text,
+   * and the words of the Tosefta must not be in the halakhah that the link leaves.
+   */
+  quote?: { talmud: string; tosefta: string };
+}
+
+export const REVIEWED_TOSEFTA_SNAPS: readonly ReviewedToseftaSnap[] = [
   {
     talmud: 'Jerusalem Talmud Berakhot 1:2:6',
     from: 'Tosefta Berakhot (Lieberman) 1:3',
     to: 'Tosefta Berakhot (Lieberman) 1:2',
   },
+  // D-091: the half dried fig is 9:10, not 9:11 (the shears).
+  {
+    talmud: 'Jerusalem Talmud Shabbat 1:1:2',
+    from: 'Tosefta Shabbat (Lieberman) 9:11',
+    to: 'Tosefta Shabbat (Lieberman) 9:10',
+    quote: { talmud: 'והוציא חצי גרוגרת חייב', tosefta: 'והוציא כחצי גרוגרת' },
+  },
+  {
+    talmud: 'Jerusalem Talmud Shabbat 1:1:7',
+    from: 'Tosefta Shabbat (Lieberman) 9:11',
+    to: 'Tosefta Shabbat (Lieberman) 9:10',
+    quote: { talmud: 'אם העבירו דרך עליה חייב ואם לאו פטור', tosefta: 'אם העבירן דרך עליו חייב ואם לאו פטור' },
+  },
+  {
+    talmud: 'Jerusalem Talmud Shabbat 1:1:9',
+    from: 'Tosefta Shabbat (Lieberman) 9:11',
+    to: 'Tosefta Shabbat (Lieberman) 9:10',
+    quote: { talmud: 'הוציא חצי גרוגרת והניחה וחזר והוציא חצי גרוגרת', tosefta: 'הוציא כחצי גרוגרת וחזר והוציא כחצי גרוגרת' },
+  },
+  // D-091: laundering and wringing are 9:17, not 9:18 (sorting and grinding).
+  {
+    talmud: 'Jerusalem Talmud Shabbat 7:2:44',
+    from: 'Tosefta Shabbat (Lieberman) 9:18',
+    to: 'Tosefta Shabbat (Lieberman) 9:17',
+    quote: { talmud: 'והסוחט והמכבס מלאכה אחת היא', tosefta: 'המכבס והסוחט מלאכה אחת' },
+  },
 ];
 
 export class ReviewedSnapError extends Error {}
 
-/** Applies REVIEWED_TOSEFTA_SNAPS. The build fails if a row matches no link, or if the new halakhah does not fit clearly better. */
+const letters = (s: string) => s.replace(/[^א-ת\s]/g, '').replace(/\s+/g, ' ').trim();
+const hasWords = (text: string, quote: string) => ` ${letters(text)} `.includes(` ${letters(quote)} `);
+
+/** Applies the rows of REVIEWED_TOSEFTA_SNAPS for the curated tractate (Berakhot) or for the live ones. The build fails if a row matches no link, or if the new halakhah does not fit clearly better. */
 export function applyReviewedToseftaSnaps(
   entries: ParallelEntry[],
-  opts: { ctx: BuildContext; snippetMap: Map<string, ExternalSnippet>; lookup: BuildOfflineTextLookup; notes: BuildNotes },
+  opts: { ctx: BuildContext; snippetMap: Map<string, ExternalSnippet>; lookup: BuildOfflineTextLookup; notes: BuildNotes; curated: boolean },
 ): ParallelEntry[] {
-  const { ctx, snippetMap, lookup, notes } = opts;
+  const { ctx, snippetMap, lookup, notes, curated } = opts;
   const resolver = new CompanionResolver(ctx, 'tosefta');
   const moved = new Map<ParallelEntry, ParallelEntry>();
-  for (const { talmud, from, to } of REVIEWED_TOSEFTA_SNAPS) {
+  for (const { talmud, from, to, quote } of REVIEWED_TOSEFTA_SNAPS.filter((r) => /^(Jerusalem Talmud )?Berakhot /.test(r.talmud) === curated)) {
     const name = `${talmud} -> ${from}`;
     const at = (target: string) => entries.filter((e) => e.sourceRef.canonicalRef === talmud && e.targetRef.canonicalRef === target);
     const [entry, ...more] = at(from);
     if (!entry || more.length > 0 || !isBaseline(entry)) throw new ReviewedSnapError(`${name} is not one baseline link`);
     if (at(to).length > 0) throw new ReviewedSnapError(`${talmud} -> ${to} is already linked`);
-    const resolved = resolver.resolve(to, entry.targetRef.book);
-    if (!resolved.ok) throw new ReviewedSnapError(`${to} has no cached text`);
-    const { target, snippet } = resolved;
+    let target: RefRange;
+    if (curated) {
+      const resolved = resolver.resolve(to, entry.targetRef.book);
+      if (!resolved.ok) throw new ReviewedSnapError(`${to} has no cached text`);
+      target = resolved.target;
+      if (!snippetMap.has(resolved.snippet.snippetId)) snippetMap.set(resolved.snippet.snippetId, resolved.snippet);
+    } else {
+      // A live link has no static snippet; the reader loads the halakhah when the link is opened.
+      const next = lookup.getCompanionNeighbors(entry.targetRef).find((n) => n.canonicalRef === to);
+      if (!next) throw new ReviewedSnapError(`${to} has no cached text`);
+      target = { ...entry.targetRef, startSegment: next.segIndex, endSegment: next.segIndex, canonicalRef: to, heRef: next.heRef };
+    }
     if (target.sectionId !== entry.targetRef.sectionId || Math.abs(target.startSegment! - entry.targetRef.startSegment!) !== 1) {
       throw new ReviewedSnapError(`${name}: ${to} is not the next halakhah`);
     }
-    if (!snippetMap.has(snippet.snippetId)) snippetMap.set(snippet.snippetId, snippet);
     const text = lookup.getSpanText(entry.sourceRef)!;
     const before = scorePair(text, lookup.getSpanText(entry.targetRef, entry.snippetId)!);
-    const after = scorePair(text, lookup.getSpanText(target, snippet.snippetId)!);
-    if (after.compositeScore < SNAP_MIN_ADJUSTED_SCORE || after.compositeScore - before.compositeScore < SNAP_MIN_JUMP || after.phraseWords < SNAP_MIN_PHRASE_WORDS) {
+    const after = scorePair(text, lookup.getSpanText(target, to)!);
+    const quoted =
+      !!quote &&
+      hasWords(text, quote.talmud) &&
+      hasWords(lookup.getSpanText(target, to)!, quote.tosefta) &&
+      !hasWords(lookup.getSpanText(entry.targetRef, entry.snippetId)!, quote.tosefta) &&
+      after.compositeScore > before.compositeScore;
+    if (!quoted && (after.compositeScore < SNAP_MIN_ADJUSTED_SCORE || after.compositeScore - before.compositeScore < SNAP_MIN_JUMP || after.phraseWords < SNAP_MIN_PHRASE_WORDS)) {
       throw new ReviewedSnapError(`${name}: ${to} does not fit clearly better (${before.compositeScore} -> ${after.compositeScore})`);
     }
     moved.set(entry, {
       ...entry,
       id: parallelId(entry.sourceRef, target),
       targetRef: target,
-      snippetId: snippet.snippetId,
+      snippetId: to,
       sefariaUrl: sefariaUrl(target.canonicalRef),
     });
     notes.count('remediation.reviewedToseftaSnaps');

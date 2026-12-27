@@ -54,7 +54,7 @@ import { YefehEinayimStrategy } from './strategies/yefehEinayimStrategy';
 import { applyReviewedPairs } from './lib/reviewedPairs';
 import { attachGuggenheimerAttestations, buildGuggenheimerCrossEntries } from './lib/guggenheimerCross';
 import { applyLiveMhpPairs, applyMhpReviewedPairs, attachLiveMhpAttestations, attachMhpAttestations, buildMhpCrossEntries } from './lib/marehHapanimReviewed';
-import { applyTkReviewedPairs, attachTkAttestations, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
+import { applyLiveTkPairs, applyTkReviewedPairs, attachLiveTkAttestations, attachTkAttestations, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
 import { applyJtCrossPairs, buildJtBerakhotPairs } from './lib/jtCrossPairs';
 import { applyLiveReviewedPairs, attachLiveGuggenheimerAttestations } from './lib/liveReviewedPairs';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
@@ -512,8 +512,10 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     lookup: remediationLookup,
     notes,
   });
-  // D-086: off-by-one Tosefta links that the gate leaves alone, read by hand.
-  const corrected = applyReviewedToseftaSnaps(expanded.berakhotEntries, { ctx, snippetMap, lookup: remediationLookup, notes });
+  // D-086, D-091: off-by-one Tosefta links that the gate leaves alone, read by hand.
+  const snapOpts = { ctx, snippetMap, lookup: remediationLookup, notes };
+  const corrected = applyReviewedToseftaSnaps(expanded.berakhotEntries, { ...snapOpts, curated: true });
+  const correctedLive = applyReviewedToseftaSnaps(expanded.liveEntries, { ...snapOpts, curated: false });
   // D-081: pairs whose Bavli lines were read and set by hand, dropped links with their reasons, and Guggenheimer's additions.
   // D-084: the same for the comments of Tosefta Kifshutah that name both Talmuds. D-085: and for Mareh HaPanim.
   const reviewed = [applyReviewedPairs, applyTkReviewedPairs, applyMhpReviewedPairs].reduce(
@@ -525,12 +527,14 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   for (const s of jtBerakhot.snippets) snippetMap.set(s.snippetId, s);
   const dedupedBerakhot = deduplicateAdjacentToseftaEditions([...reviewed, ...jtBerakhot.entries], remediationLookup, notes);
   // D-087: the same lists for live tractates, one file for each tractate.
-  const reviewedLive = applyLiveReviewedPairs(expanded.liveEntries, liveBaseline.bundles, opts.rawDir, notes);
+  const reviewedLive = applyLiveReviewedPairs(correctedLive, liveBaseline.bundles, opts.rawDir, notes);
   // D-088: the same for the links from Yerushalmi Shabbat to the other Bavli tractates.
   const crossLive = [...applyJtCrossPairs(reviewedLive, liveBaseline.bundles, opts.rawDir, notes), ...jtBerakhot.liveEntries];
   // D-090: Mareh HaPanim on Yerushalmi Shabbat.
   const mhpLive = applyLiveMhpPairs(crossLive, liveBaseline.bundles, opts.rawDir, notes);
-  const dedupedLive = deduplicateAdjacentToseftaEditions(mhpLive, remediationLookup, notes);
+  // D-091: Tosefta Kifshutah on Shabbat.
+  const tkLive = applyLiveTkPairs(mhpLive, liveBaseline.bundles, opts.rawDir, notes);
+  const dedupedLive = deduplicateAdjacentToseftaEditions(tkLive, remediationLookup, notes);
 
   const validated = validate(
     mergeEntries(dedupedBerakhot, notes),
@@ -565,6 +569,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   attachTkAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   attachMhpAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   attachLiveMhpAttestations(liveEntries, opts.rawDir, notes);
+  attachLiveTkAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
 
   // Only keep snippets that some entry still references.

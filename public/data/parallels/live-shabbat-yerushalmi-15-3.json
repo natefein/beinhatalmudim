@@ -252,7 +252,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.118a.6",
     "reverseId": "p-shabbat-118a.6--jerusalem-talmud-shabbat-15.3.5",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shabbat 12:17:9",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.12.17.9"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-15.3.5--shabbat-95a.6",
@@ -285,6 +292,11 @@
     "reverseId": "p-shabbat-95a.6--jerusalem-talmud-shabbat-15.3.5",
     "snippetId": null,
     "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shabbat 16:3:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.16.3.4"
+      },
       {
         "source": "yefeh-einayim"
       }
@@ -320,7 +332,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).12.17",
     "reverseId": null,
-    "snippetId": "Tosefta Shabbat (Lieberman) 12:17"
+    "snippetId": "Tosefta Shabbat (Lieberman) 12:17",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shabbat 12:17:9",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.12.17.9"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shabbat-15.3.6--shabbat-114b.1",
@@ -369,6 +388,38 @@
     ]
   },
   {
+    "id": "p-jerusalem-talmud-shabbat-15.3.6--shabbat-114b.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "15:3",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Shabbat 15:3:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "114b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 114b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.114b.3",
+    "reverseId": "p-shabbat-114b.3--jerusalem-talmud-shabbat-15.3.6",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 12:17:5",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.12.17.5"
+  },
+  {
     "id": "p-jerusalem-talmud-shabbat-15.3.6--tosefta-shabbat-lieberman-12.17",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -398,6 +449,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).12.17",
     "reverseId": null,
-    "snippetId": "Tosefta Shabbat (Lieberman) 12:17"
+    "snippetId": "Tosefta Shabbat (Lieberman) 12:17",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shabbat 12:17:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.12.17.5"
+      }
+    ]
   }
 ]

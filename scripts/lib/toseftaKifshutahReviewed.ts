@@ -10,16 +10,21 @@
 //   - deferred:            a page or a translation is not cached yet.
 // `comments` names his comments (chapter:halakhah:comment); the first is the one that is linked. References only, no
 // prose (D-081).
+//
+// raw/tosefta-kifshutah/<tractate>-pairs.json is the same for a live tractate (D-091: Shabbat, 530 comments). Its pairs go
+// to the live files; a pair with Bavli Berakhot lies partly in the curated files, so his marks run over both.
 
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-import type { TractateId } from '../../src/app/tractates';
+import { TRACTATE_META, type TractateId, isCuratedTractate } from '../../src/app/tractates';
 import type { ParallelEntry } from '../../src/core/types';
 import type { LiveTractateBundle } from '../build-live-tractate-parallels';
 import type { BuildContext, BuildNotes } from '../strategies/strategy.interface';
 import { type CommentaryLists, type CommentaryPair, type CommentarySource, applyCommentaryPairs, attachCommentaryWitness, buildCommentaryCross, commentaryCredit } from './commentaryPairs';
 import type { CrossEntries } from './guggenheimerCross';
+import { applyPairListsByBook } from './jtCrossPairs';
+import { reviewedPairKeys } from './reviewedPairs';
 
 export const TK_REVIEWED_FILE = join('tosefta-kifshutah', 'berakhot-pairs.json');
 
@@ -33,11 +38,12 @@ const SOURCE: CommentarySource = {
 /**
  * one-side:         he says that the passage is in one Talmud only, or a Talmud is named only in passing.
  * text-only:        a variant reading or an explanation of the Tosefta; the two Talmuds are not set side by side.
- * outside-berakhot: the Yerushalmi passage is in another tractate.
+ * outside-berakhot: the Yerushalmi passage is in another tractate (on Berakhot).
+ * outside-tractate: the same, on a live tractate.
  * not-a-parallel:   both passages are named, but they answer different questions or only quote the same Mishnah.
  * already-credited: the pair already names him.
  */
-export const TK_REJECT_CODES = ['one-side', 'text-only', 'outside-berakhot', 'not-a-parallel', 'already-credited'] as const;
+export const TK_REJECT_CODES = ['one-side', 'text-only', 'outside-berakhot', 'outside-tractate', 'not-a-parallel', 'already-credited'] as const;
 
 export type TkPair = CommentaryPair;
 export interface TkReviewed extends CommentaryLists {
@@ -49,15 +55,17 @@ export class TkReviewedError extends Error {}
 
 const EMPTY: TkReviewed = { pairs: [], reanchored: [], corroborated: [], corroboratedTosefta: [], rejected: [], deferred: [] };
 
-export function readTkReviewed(rawDir: string): TkReviewed {
-  const path = join(rawDir, TK_REVIEWED_FILE);
-  if (!existsSync(path)) return EMPTY;
-  const doc = JSON.parse(readFileSync(path, 'utf8')) as TkReviewed & { status: string };
-  if (doc.status !== 'approved') throw new TkReviewedError(`${TK_REVIEWED_FILE}: status is "${doc.status}", expected "approved"`);
+function readFile<D extends TkReviewed>(rawDir: string, file: string): D {
+  const doc = JSON.parse(readFileSync(join(rawDir, file), 'utf8')) as D & { status: string };
+  if (doc.status !== 'approved') throw new TkReviewedError(`${file}: status is "${doc.status}", expected "approved"`);
   for (const r of doc.rejected) {
-    if (!TK_REJECT_CODES.includes(r.code) || !r.reason?.trim()) throw new TkReviewedError(`${TK_REVIEWED_FILE}: comment ${r.comment} needs a code and a reason`);
+    if (!TK_REJECT_CODES.includes(r.code) || !r.reason?.trim()) throw new TkReviewedError(`${file}: comment ${r.comment} needs a code and a reason`);
   }
   return doc;
+}
+
+export function readTkReviewed(rawDir: string): TkReviewed {
+  return existsSync(join(rawDir, TK_REVIEWED_FILE)) ? readFile(rawDir, TK_REVIEWED_FILE) : EMPTY;
 }
 
 export const tkCredit = (row: { comments: string[] }) => commentaryCredit(SOURCE, row);
@@ -75,4 +83,51 @@ export function buildTkCrossEntries(opts: { rawDir: string; ctx: BuildContext; b
 /** Adds him as a witness of the pairs in `corroborated` and `corroboratedTosefta`, on every entry of each pair. */
 export function attachTkAttestations(allEntries: ParallelEntry[], rawDir: string, notes: BuildNotes): void {
   attachCommentaryWitness(allEntries, readTkReviewed(rawDir), SOURCE, notes);
+}
+
+export interface LiveTkReviewed extends TkReviewed {
+  tractate: TractateId;
+}
+
+const LIVE_FILE = /^(?!berakhot-)([a-z]+(?:-[a-z]+)*)-pairs\.json$/;
+
+/** The files of the live tractates, each with the source that its marks name. */
+export function readLiveTkReviewed(rawDir: string): { source: CommentarySource; lists: LiveTkReviewed }[] {
+  const dir = join(rawDir, 'tosefta-kifshutah');
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .filter((f) => LIVE_FILE.test(f))
+    .sort()
+    .map((name) => {
+      const file = join('tosefta-kifshutah', name);
+      const lists = readFile<LiveTkReviewed>(rawDir, file);
+      if (lists.tractate !== name.match(LIVE_FILE)![1] || isCuratedTractate(lists.tractate)) {
+        throw new TkReviewedError(`${file}: tractate "${lists.tractate}" does not match the file name or is curated`);
+      }
+      return { source: { ...SOURCE, file, title: `Tosefta Kifshutah on ${TRACTATE_META[lists.tractate].bavliBook}`, counter: 'liveToseftaKifshutah' }, lists };
+    });
+}
+
+/** Refs of the live links whose lines he fixes, for the strict limits of the audit gate. His own pairs are gated by their source. */
+export function liveTkPairKeys(rawDir: string): Set<string> {
+  return new Set(readLiveTkReviewed(rawDir).flatMap(({ lists }) => [...reviewedPairKeys({ added: [], reanchored: lists.reanchored })]));
+}
+
+/** His pairs from a live Yerushalmi to its own Bavli and to the other live tractates. Runs after the pairs of Mareh HaPanim. */
+export function applyLiveTkPairs(liveEntries: ParallelEntry[], bundles: Map<TractateId, LiveTractateBundle>, rawDir: string, notes: BuildNotes): ParallelEntry[] {
+  return readLiveTkReviewed(rawDir).reduce(
+    (entries, { source, lists }) =>
+      applyPairListsByBook(entries, bundles, lists.tractate, { reanchored: lists.reanchored, dropped: [], added: lists.pairs }, notes, {
+        file: source.file,
+        provenance: source.provenance,
+        credit: (row) => commentaryCredit(source, row),
+        count: source.counter,
+      }),
+    liveEntries,
+  );
+}
+
+/** Adds him as a witness on both sides of the live pairs that he sets side by side; runs after the final merge. */
+export function attachLiveTkAttestations(allEntries: ParallelEntry[], rawDir: string, notes: BuildNotes): void {
+  for (const { source, lists } of readLiveTkReviewed(rawDir)) attachCommentaryWitness(allEntries, lists, source, notes);
 }

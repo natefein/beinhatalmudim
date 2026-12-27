@@ -37,6 +37,38 @@
     ]
   },
   {
+    "id": "p-shabbat-103a.3--jerusalem-talmud-shabbat-12.1.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "103a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 103a:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shabbat",
+      "sectionId": "12:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Shabbat 12:1:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.12.1.8",
+    "reverseId": "p-jerusalem-talmud-shabbat-12.1.8--shabbat-103a.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shabbat 11:2:3",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.11.2.3"
+  },
+  {
     "id": "p-shabbat-103a.3--tosefta-shabbat-lieberman-11.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -171,6 +203,11 @@
     "snippetId": null,
     "alsoAttestedBy": [
       {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shabbat 9:14:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.9.14.3"
+      },
+      {
         "source": "yefeh-einayim",
         "note": "אם ליפות את הקרקע"
       },
@@ -211,7 +248,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shabbat_(Lieberman).9.14",
     "reverseId": null,
-    "snippetId": "Tosefta Shabbat (Lieberman) 9:14"
+    "snippetId": "Tosefta Shabbat (Lieberman) 9:14",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shabbat 9:14:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.9.14.3"
+      }
+    ]
   },
   {
     "id": "p-shabbat-103a.6--tosefta-shabbat-10.12",

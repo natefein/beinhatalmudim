@@ -45,6 +45,9 @@ const both = (bavli: string, yerushalmi: string) => {
 };
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
+/** Bavli Berakhot lines whose link another commentary confirms (D-091: Tosefta Kifshutah on Shabbat 2:10:2). */
+const CONFIRMED: Record<string, string[]> = { 'Berakhot 31b:15': ['tosefta-kifshutah'] };
+
 describe('Yerushalmi Shabbat and other Bavli tractates (D-088)', () => {
   it('settles each reference once, with a code and a reason for every one that is not linked', () => {
     expect(readLiveReviewedPairs(RAW).map((r) => r.file)).not.toContain(JT_SHABBAT_CROSS_FILE);
@@ -85,7 +88,7 @@ describe('Yerushalmi Shabbat and other Bavli tractates (D-088)', () => {
       const found = both(p.to, p.yerushalmi);
       const back = found.find((e) => e.sourceRef.corpus === 'bavli')!;
       const live = found.find((e) => e.sourceRef.corpus === 'yerushalmi')!;
-      for (const e of found) expect([e.provenance, marks(e)], e.id).toEqual([undefined, []]);
+      for (const e of found) expect([e.provenance, marks(e)], e.id).toEqual([undefined, CONFIRMED[p.to] ?? []]);
       expect(result.liveEntries).toContain(live);
       expect(live.targetRef.corpus).toBe('bavli');
       expect(back.targetRef.corpus).toBe('yerushalmi-other');

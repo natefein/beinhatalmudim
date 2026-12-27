@@ -24,17 +24,24 @@ import { HybridTextRepository } from '../src/core/repositories/hybridTextReposit
 import { StaticJsonRepository } from '../src/core/repositories/staticJsonRepository';
 import type { ParallelEntry } from '../src/core/types';
 import { MemoryLiveCache, SefariaLiveClient } from '../src/lib/sefariaLiveClient';
-import { readTkReviewed, tkCredit } from '../scripts/lib/toseftaKifshutahReviewed';
+import { commentaryCredit } from '../scripts/lib/commentaryPairs';
+import { readLiveTkReviewed, readTkReviewed, tkCredit } from '../scripts/lib/toseftaKifshutahReviewed';
 import { builtFiles, inMemoryLoader } from './helpers/inMemoryData';
 
-// The pairs that were read by hand (D-084) have their own tests in toseftaKifshutahReviewed.test.ts. The tests here cover
-// the automatic pass over the 33 tractates, so its entries keep the exact limits that they had.
-const reviewed = readTkReviewed(resolve(__dirname, '..', 'raw'));
+// The pairs that were read by hand (D-084, and D-091 for Shabbat) have their own tests in toseftaKifshutahReviewed.test.ts
+// and liveToseftaKifshutah.test.ts. The tests here cover the automatic pass over the 33 tractates, so its entries keep the
+// exact limits that they had.
+const RAW = resolve(__dirname, '..', 'raw');
+const reviewed = readTkReviewed(RAW);
+const liveReviewed = readLiveTkReviewed(RAW);
 /** The one passage that crosses the page (Pesachim 105a:11-105b:1) is built as the last line of one amud and the first of the next. */
 const linesOf = (bavli: string) => bavli.replace(/^(.+) (\d+[ab]:\d+)-(\d+[ab]:\d+)$/, '$1 $2|$1 $3').split('|');
-const reviewedPairs = new Set(reviewed.pairs.flatMap((p) => linesOf(p.bavli).flatMap((b) => [`${p.yerushalmi}|${b}`, `${b}|${p.yerushalmi}`])));
+const reviewedPairs = new Set([...reviewed.pairs, ...liveReviewed.flatMap((f) => f.lists.pairs)].flatMap((p) => linesOf(p.bavli).flatMap((b) => [`${p.yerushalmi}|${b}`, `${b}|${p.yerushalmi}`])));
 const isReviewed = (e: ParallelEntry) => reviewedPairs.has(`${e.sourceRef.canonicalRef}|${e.targetRef.canonicalRef}`);
-const reviewedRefs = new Set([...reviewed.pairs, ...reviewed.corroborated].map((p) => tkCredit(p).ref));
+const reviewedRefs = new Set([
+  ...[...reviewed.pairs, ...reviewed.corroborated].map((p) => tkCredit(p).ref),
+  ...liveReviewed.flatMap(({ source, lists }) => [...lists.pairs, ...lists.corroborated].map((p) => commentaryCredit(source, p).ref)),
+]);
 
 const ACTIVE_TK_TRACTATES = [
   { id: 'berakhot', book: 'Berakhot', curated: true, hasBavli: true, minTosefta: 28, minDirect: 2 },
@@ -118,8 +125,9 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
     }
   });
 
-  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry TK credit only from a reviewed comment on Berakhot (D-042, D-043, D-084, D-085)', () => {
+  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry TK credit only from a reviewed comment on Berakhot or Shabbat (D-042, D-043, D-084, D-085, D-091)', () => {
     const credited: string[] = [];
+    const fromShabbat: string[] = [];
     const postLieberman = [
       'sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot',
       'zevachim', 'menachot', 'chullin', 'bekhorot', 'arakhin', 'temurah', 'keritot', 'meilah', 'tamid', 'niddah',
@@ -134,9 +142,9 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
         for (const e of JSON.parse(files.get(p)!) as ParallelEntry[]) {
           const refs = [e.provenance === 'tosefta-kifshutah' ? e.provenanceRef : undefined, e.alsoAttestedBy?.find((x) => x.source === 'tosefta-kifshutah')?.ref].filter((r) => r != null);
           for (const ref of refs) {
-            expect(ref, e.id).toMatch(/^Tosefta Kifshutah on Berakhot \d+:\d+:\d+$/);
+            expect(ref, e.id).toMatch(/^Tosefta Kifshutah on (Berakhot|Shabbat) \d+:\d+:\d+$/);
             expect(reviewedRefs.has(ref!), e.id).toBe(true);
-            credited.push(e.id);
+            (ref!.includes('Shabbat') ? fromShabbat : credited).push(e.id);
           }
         }
       }
@@ -154,6 +162,11 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
       'p-niddah-8a.16_17--y-5.2.10',
       'p-zevachim-20b.1_17--jerusalem-talmud-yoma-3.2.6',
     ]);
+    // D-091: the pairs of these tractates that his comments on Shabbat confirm.
+    const book = (b: string) => b.replace(/ \d+[ab]:.*$/, '').toLowerCase().replace(/ /g, '-');
+    const expected = liveReviewed.flatMap(({ lists }) => [...lists.pairs, ...lists.corroborated]).filter((p) => (postLieberman as readonly string[]).includes(book(p.bavli)));
+    expect(fromShabbat).toHaveLength(expected.length);
+    expect(expected.length).toBeGreaterThan(5);
   });
 
   it('gives 100% of TK entries structured provenanceRef + provenanceUrl, pure Hebrew heRef on Tosefta, and zero commentary prose', () => {

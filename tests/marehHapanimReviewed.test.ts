@@ -108,7 +108,8 @@ describe('Mareh HaPanim on Yerushalmi Berakhot (D-085)', () => {
   });
 
   it('moves the off-by-one Sefaria link of 1:2:6 to the halakhah that the passage quotes (D-086)', () => {
-    expect(REVIEWED_TOSEFTA_SNAPS).toEqual([{ talmud: 'Jerusalem Talmud Berakhot 1:2:6', from: 'Tosefta Berakhot (Lieberman) 1:3', to: 'Tosefta Berakhot (Lieberman) 1:2' }]);
+    // The four rows on Shabbat are tested in liveToseftaKifshutah.test.ts (D-091).
+    expect(REVIEWED_TOSEFTA_SNAPS.filter((r) => r.talmud.includes('Berakhot'))).toEqual([{ talmud: 'Jerusalem Talmud Berakhot 1:2:6', from: 'Tosefta Berakhot (Lieberman) 1:3', to: 'Tosefta Berakhot (Lieberman) 1:2' }]);
     const links = result.entries.filter((e) => e.sourceRef.canonicalRef === 'Jerusalem Talmud Berakhot 1:2:6' && e.targetRef.corpus === 'tosefta');
     expect(links.map((e) => e.targetRef.canonicalRef)).toEqual(['Tosefta Berakhot (Lieberman) 1:2']);
     const link = links[0]!;

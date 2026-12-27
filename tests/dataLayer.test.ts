@@ -371,7 +371,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:bava-batra--tosefta:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
     expect(edgeById.get('tosefta:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
     // Lieberman wrote no volume on the tractates below. The only Tosefta Kifshutah credits there come from comments of his
-    // on Berakhot that were read by hand (D-084), so they are listed one by one.
+    // on Berakhot (D-084) and Shabbat (D-091) that were read by hand, so they are listed one by one.
     const TK_FROM_BERAKHOT: Record<string, number> = {
       'bavli:avodah-zarah--yerushalmi:avodah-zarah': 1,
       'bavli:avodah-zarah--yerushalmi:berakhot': 1,
@@ -379,6 +379,11 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:menachot--yerushalmi:berakhot': 3,
       'bavli:niddah--yerushalmi:berakhot': 1,
       'bavli:zevachim--yerushalmi:yoma': 1, // D-085
+      'bavli:sanhedrin--yerushalmi:shabbat': 1, // D-091
+      'bavli:keritot--yerushalmi:shabbat': 4, // D-091
+      'bavli:chullin--yerushalmi:shabbat': 1, // D-091
+      'bavli:zevachim--yerushalmi:shabbat': 1, // D-091
+      'bavli:bekhorot--yerushalmi:shabbat': 1, // D-091
     };
     // D-042: Seder Nezikin Batch 2 (post-Lieberman: baseline + Mesoret HaShas only, no TK of its own)
     for (const t of ['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot']) {

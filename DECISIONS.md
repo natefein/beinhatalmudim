@@ -2012,3 +2012,26 @@ Use this file to record finalized product choices, architectural trade-offs, and
 - **Totals:** **54,827** parallels (54,705 + 122) in **8,644** data files; *Mareh HaPanim* 207 entries (122 from JT Shabbat), Guggenheimer 436, *Yefeh Einayim* 968, *Tosefta Kifshutah* 2,002. `alsoAttestedBy` on **3,717** entries. Connections: 182 books, 4,326 edges, 36,877 connections (15,900 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
 - **Tests:** new `tests/liveMarehHapanim.test.ts` settles all 328 comments, checks both directions of every pair and mark, and holds the *Yefeh Einayim* and Tosefta counts. **437/437** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** *Mareh HaPanim* sets the Yerushalmi beside the Bavli on purpose, so his comments give pairs that no index has, and an independent witness for many that one has.
+
+#### D-091: *Tosefta Kifshutah* on Shabbat
+
+- **Date:** 2026-12-27
+- **Extends:** D-032, D-034, D-052, D-061, D-081, D-084, D-086, D-087, D-089, D-090.
+- **Decision:**
+  - **Every comment that names both Talmuds is read.** Lieberman has 530 such comments on Tosefta Shabbat. Each has a place in `raw/tosefta-kifshutah/shabbat-pairs.json`, in the lists of D-084, and none waits for a page.
+  - **37 new pairs, credited to him:** 35 inside Shabbat, Beitzah 19a:2-3 ↔ 2:7:4 and Gittin 54a:1-2 ↔ 3:1:12. Each has exact lines and a reverse entry.
+  - **192 existing pairs get his mark** (170 inside Shabbat, 22 to other tractates). One is with Bavli Berakhot, 31b:15 ↔ 2:6:12, whose static snippet was there from D-088; both sides are marked.
+  - **117 existing Tosefta links get his mark.** Each goes to the halakhah that he explains, from a passage that he sets beside it in that comment. No Tosefta target is new (D-052).
+  - **249 comments give no new link or mark:** 85 cite a Yerushalmi passage in another tractate, 82 discuss a reading or an explanation, 55 are on pairs that name him already, 26 say that a clause is in one Talmud only, and one is not a parallel.
+  - **Four Sefaria links to the Tosefta are corrected by name** (`REVIEWED_TOSEFTA_SNAPS`, D-086). JT Shabbat 1:1:2, 1:1:7 and 1:1:9 go to 9:10 (half a dried fig), not 9:11 (cutting hair). JT 7:2:44 goes to 9:17 (laundering and wringing), not 9:18 (sorting and grinding). They stay Sefaria's links. The ±1 gate of D-034 is unchanged, and Bavli 94b:9 keeps its link to 9:11, which is right there.
+  - **A pinned row may name the words it rests on.** The four segments miss the score that D-086 asks for, mostly because they are long. For such a row the build checks the quoted words: they must be in the segment and in the new halakhah, must not be in the old one, and the score must still rise. Rows without a quotation keep the limits of D-086. JT 1:1:2 is the weakest: it only mentions the case, and the baraita itself is in 1:1:3, which was already linked to 9:10.
+  - **Four new verified counterparts, 78 in all:** 52b:3 ↔ 5:1:6, 54a:11 ↔ 5:3:2, 57b:12 ↔ 6:1:5 and 59b:3 ↔ 6:1:6.
+  - **One new alignment exception, 19 rows in all:** 123b:8 ↔ 17:1:4, in both directions. 17:1:4 lists the three vessels that were first permitted. 17:1:3 tells how the rest were, matches better, and is linked to the same line.
+  - **6a:9 ↔ 1:1:23 stays as it is.** It covers only the heading of the baraita on the four domains. The lines that he compares, 6a:10-12, are a pair of their own, so the approved *Yefeh Einayim* entry on 6a:9 is untouched.
+  - **Six looser pairs stay, and are listed in `TASKS.md`:** 69a:7 ↔ 11:6:3, 114b:3 ↔ 15:3:6, 142a:13 ↔ 18:1:5, 53b:2-3 ↔ 5:4:2, 103a:3 ↔ 12:1:8 and Beitzah 19a:2-3 ↔ 2:7:4.
+  - **Nothing else changes.** *Yefeh Einayim* stays at 646 on Shabbat with all its marks. The Home preview is the same.
+  - **Audit texts.** Beitzah 19a and Gittin 54a are added to `raw/jt-cache/bavli-pages.json`, so every new pair is scored (D-089).
+  - **For Pesachim.** `scripts/fetch-shabbat-ye-texts.ts` has a `pesachim` group of 63 requests: 6 chapters of JT with Guggenheimer's notes, 7 chapters of *Mareh HaPanim* and 50 Bavli amudim.
+- **Totals:** **54,901** parallels (54,827 + 74) in **8,644** data files; *Tosefta Kifshutah* 2,076 entries, *Mareh HaPanim* 207, Guggenheimer 436, *Yefeh Einayim* 968; Tosefta links 11,764. `alsoAttestedBy` on **4,018** entries. Connections: 182 books, 4,326 edges, 36,914 connections (15,935 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
+- **Tests:** new `tests/liveToseftaKifshutah.test.ts` settles all 530 comments, checks both directions of every pair and mark and the four corrected links, and holds the *Yefeh Einayim* and Tosefta counts. **445/445** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** Lieberman sets the two Talmuds side by side for each halakhah of the Tosefta, so his comments confirm many pairs and add those that no index has.
