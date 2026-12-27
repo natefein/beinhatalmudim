@@ -64,6 +64,38 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-eruvin-10.10.3--eruvin-102a.4",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "10:10",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Eruvin 10:10:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "102a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Eruvin 102a:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.102a.4",
+    "reverseId": "p-eruvin-102a.4--jerusalem-talmud-eruvin-10.10.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 8:15:4",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.8.15.4"
+  },
+  {
     "id": "p-jerusalem-talmud-eruvin-10.10.3--eruvin-102a.8",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -92,6 +124,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Eruvin.102a.8",
     "reverseId": "p-eruvin-102a.8--jerusalem-talmud-eruvin-10.10.3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 8:14:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.8.14.3"
+      }
+    ]
   }
 ]

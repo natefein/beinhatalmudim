@@ -239,7 +239,7 @@ describe('refRange helpers', () => {
     // + 2 snippets of Yerushalmi Pesachim for Bavli Berakhot (D-092), + 5 more (D-094).
     // - 1 section whose only link was dropped in D-095 (Eruvin 5b).
     // + 3 snippets of Yerushalmi Eruvin for Bavli Berakhot (D-096).
-    expect(builtFiles().size).toBe(8653);
+    expect(builtFiles().size).toBe(8655);
   });
 });
 
@@ -392,6 +392,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:menachot--yerushalmi:pesachim': 2, // D-092, D-093
       'bavli:chullin--yerushalmi:pesachim': 1, // D-092
       'bavli:temurah--yerushalmi:pesachim': 1, // D-092
+      'bavli:menachot--yerushalmi:eruvin': 1, // D-097
     };
     // D-042: Seder Nezikin Batch 2 (post-Lieberman: baseline + Mesoret HaShas only, no TK of its own)
     for (const t of ['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot']) {

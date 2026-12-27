@@ -60,7 +60,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Eruvin.68a.6-7",
     "reverseId": "p-eruvin-68a.6_7--jerusalem-talmud-eruvin-7.6.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 6:5:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.6.5.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-eruvin-7.6.2--tosefta-eruvin-lieberman-6.5",
@@ -92,7 +99,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin_(Lieberman).6.5",
     "reverseId": null,
-    "snippetId": "Tosefta Eruvin (Lieberman) 6:5"
+    "snippetId": "Tosefta Eruvin (Lieberman) 6:5",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 6:5:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.6.5.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-eruvin-7.6.3--bava-batra-155b.11_12",
@@ -155,6 +169,38 @@
     "sefariaUrl": "https://www.sefaria.org/Bava_Kamma.106b.17",
     "reverseId": "p-bava-kamma-106b.17--jerusalem-talmud-eruvin-7.6.3",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-eruvin-7.6.3--gittin-65a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "7:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Eruvin 7:6:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "65a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Gittin 65a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Gittin.65a.6",
+    "reverseId": "p-gittin-65a.6--jerusalem-talmud-eruvin-7.6.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Eruvin 7:6:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.7.6.3.1"
   },
   {
     "id": "p-jerusalem-talmud-eruvin-7.6.3--sukkah-42b.3",

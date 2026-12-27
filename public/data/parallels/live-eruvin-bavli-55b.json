@@ -67,7 +67,19 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.5.1.18",
     "reverseId": "p-jerusalem-talmud-eruvin-5.1.18--eruvin-55b.8_10",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 4:8:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.4.8.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Eruvin 5:1:18:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.5.1.18.1"
+      }
+    ]
   },
   {
     "id": "p-eruvin-55b.9--tosefta-eruvin-4.6",
@@ -102,6 +114,38 @@
     "snippetId": "Tosefta Eruvin 4:6"
   },
   {
+    "id": "p-eruvin-55b.12_13--jerusalem-talmud-eruvin-5.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "55b",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Eruvin 55b:12-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "5:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Eruvin 5:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.5.1.5",
+    "reverseId": "p-jerusalem-talmud-eruvin-5.1.5--eruvin-55b.12_13",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Eruvin 5:1:5:2",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.5.1.5.2"
+  },
+  {
     "id": "p-eruvin-55b.14_17--jerusalem-talmud-eruvin-5.1.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -130,7 +174,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.5.1.13",
     "reverseId": "p-jerusalem-talmud-eruvin-5.1.13--eruvin-55b.14_17",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Eruvin 5:1:13:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.5.1.13.1"
+      }
+    ]
   },
   {
     "id": "p-eruvin-55b.17--jerusalem-talmud-shabbat-7.2.46",

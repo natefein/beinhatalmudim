@@ -150,8 +150,9 @@ describe('Yerushalmi Eruvin and other Bavli tractates, in detail (D-096)', () =>
   const at = (yerushalmi: string) => [...links.keys()].filter((k) => k.endsWith(`|${JE} ${yerushalmi}`)).map((k) => k.split('|')[0]!);
 
   it('narrows the two whole-page links that Yefeh Einayim confirms to the lines of his anchor', () => {
-    for (const [b, y] of [['Shabbat 99b:6-7', '7:2:2'], ['Shabbat 117b:10', '6:7:4']] as const) {
-      for (const e of both(b, `${JE} ${y}`)) expect([e.provenance, marks(e)], e.id).toEqual([undefined, ['yefeh-einayim']]);
+    // Mareh HaPanim 7:2:2:1 cites Shabbat 99b as well (D-097).
+    for (const [b, y, m] of [['Shabbat 99b:6-7', '7:2:2', ['mareh-hapanim', 'yefeh-einayim']], ['Shabbat 117b:10', '6:7:4', ['yefeh-einayim']]] as const) {
+      for (const e of both(b, `${JE} ${y}`)) expect([e.provenance, marks(e).sort()], e.id).toEqual([undefined, m]);
     }
   });
 

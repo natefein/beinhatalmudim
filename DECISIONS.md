@@ -2144,3 +2144,22 @@ Use this file to record finalized product choices, architectural trade-offs, and
 - **Totals:** **55,001** parallels (54,988 + 13) in **8,653** data files (three new snippets). Guggenheimer 546 entries, *Tosefta Kifshutah* 2,172, *Mareh HaPanim* 269, *Yefeh Einayim* 968; Tosefta links 11,764. `alsoAttestedBy` on **4,322** entries. Connections: 182 books, 4,327 edges, 36,975 connections (15,980 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
 - **Tests:** `tests/jtCrossPairs.test.ts` holds JT Eruvin to the rules of JT Shabbat and JT Pesachim, and checks the corrected lines, Beitzah 37b, Sukkah 24b, the *Yefeh Einayim* marks and the pairs that must stay as they were. **500/500** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** A link to a whole page does not show where the parallel is. With this pass, Guggenheimer on JT Eruvin is read in full.
+
+#### D-097: *Mareh HaPanim* and *Tosefta Kifshutah* on Eruvin
+
+- **Date:** 2026-12-27
+- **Extends:** D-052, D-081, D-090, D-091, D-092, D-095.
+- **Decision:**
+  - **Every comment is read.** All 212 comments of *Mareh HaPanim* on JT Eruvin, and the 286 comments of *Tosefta Kifshutah* on Eruvin that name both Talmuds, have a place in `raw/mareh-hapanim/eruvin-pairs.json` and `raw/tosefta-kifshutah/eruvin-pairs.json`.
+  - **51 new pairs:** 37 credited to *Mareh HaPanim* and 14 to *Tosefta Kifshutah*. Three lead out of the tractate: Gittin 60b:7-8 ↔ 6:7:5, Gittin 65a:6 ↔ 7:6:3 and Niddah 51b:3-5 ↔ 9:4:5. None leads to Bavli Berakhot, so no snippet was added.
+  - **Second source:** 185 marks on other pairs (96 and 89) and 32 on existing Tosefta links. *Tosefta Kifshutah* also confirms 6 of the new pairs of *Mareh HaPanim*. No link was narrowed, since D-095 and D-096 left no whole-page link, and Guggenheimer gets no mark.
+  - **JT 1:3:3 ↔ 14a:7-8 is built.** D-095 left it out because no source named it. *Mareh HaPanim* 1:3:3:1 cites the baraita of 14a on 1:3:3. The other four parallels (3:4:5, 3:9:2, 4:8:2, 9:1:3) still have no source and stay guarded.
+  - **Ten new verified counterparts, 125 in all:** 5b:1 ↔ 1:6:3, 8a:13 ↔ 1:1:20, 22b:1 ↔ 8:8:4, 55b:12-13 ↔ 5:1:5, 76b:5 ↔ 7:1:4, 78a:15-16 ↔ 7:1:6, 80b:9-12 ↔ 7:7:2, 95a:6-7 ↔ 9:4:4, 99a:14 ↔ 10:5:3 and 102b:6 ↔ 10:11:2.
+  - **Four pairs with alignment exceptions, 48 rows in all:** 38b:3 ↔ 3:8:3, 77b:6-7 ↔ 7:2:3, 85b:11 ↔ 8:4:2 and 87a:13 ↔ 8:7:2. Each is flagged from both sides, and each row names the neighbour that scores better.
+  - **Left out:** 18a:8 ↔ 2:4:4 (*Tosefta Kifshutah* 1:12:1). The line before it is already linked to the same segment and fits better.
+  - **Waiting:** *Mareh HaPanim* 7:1:1:1, from 7:1:2 to Bava Batra 20a, which is not in the local cache.
+  - **As they were:** Pesachim 65b:1 ↔ JT Pesachim 5:8:3 is not built. Shabbat 94b:11 ↔ JT Pesachim 6:1:19 and Eruvin 88a:9 ↔ 8:3:2 stand. A test holds each.
+  - **Texts.** `bavli-pages.json` has one more page, Gittin 60b (197).
+- **Totals:** **55,103** parallels (55,001 + 102) in **8,655** data files. Guggenheimer 546 entries, *Tosefta Kifshutah* 2,200, *Mareh HaPanim* 343, *Yefeh Einayim* 968; Tosefta links 11,764. `alsoAttestedBy` on **4,664** entries. Connections: 182 books, 4,328 edges, 37,026 connections (16,028 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
+- **Tests:** `tests/liveEruvinCommentaries.test.ts` checks both lists as built, the second witnesses, JT 1:3:3 and the guarded pairs. Five older test files follow the new marks and counts. **510/510** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** With this pass, Eruvin is read in full against Guggenheimer, *Mareh HaPanim* and *Tosefta Kifshutah*, as Shabbat and Pesachim are.

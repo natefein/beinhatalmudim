@@ -165,6 +165,38 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-eruvin-10.8.3--eruvin-100a.11",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "10:8",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Eruvin 10:8:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "100a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Eruvin 100a:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.100a.11",
+    "reverseId": "p-eruvin-100a.11--jerusalem-talmud-eruvin-10.8.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 2:13:7",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.2.13.7"
+  },
+  {
     "id": "p-jerusalem-talmud-eruvin-10.8.3--eruvin-100a.2_3",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -224,7 +256,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Eruvin.101a.2",
     "reverseId": "p-eruvin-101a.2--jerusalem-talmud-eruvin-10.8.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 8:10:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.8.10.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-eruvin-10.8.4--tosefta-eruvin-lieberman-8.12",
@@ -256,6 +295,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin_(Lieberman).8.12",
     "reverseId": null,
-    "snippetId": "Tosefta Eruvin (Lieberman) 8:12"
+    "snippetId": "Tosefta Eruvin (Lieberman) 8:12",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 8:12:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.8.12.1"
+      }
+    ]
   }
 ]

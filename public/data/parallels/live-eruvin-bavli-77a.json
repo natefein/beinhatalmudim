@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-eruvin-77a.1--jerusalem-talmud-eruvin-7.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "77a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Eruvin 77a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "7:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Eruvin 7:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.7.2.2",
+    "reverseId": "p-jerusalem-talmud-eruvin-7.2.2--eruvin-77a.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 6:24:6",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.6.24.6"
+  },
+  {
     "id": "p-eruvin-77a.1_18--jerusalem-talmud-kilayim-1.9.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -122,7 +154,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.7.1.5",
     "reverseId": "p-jerusalem-talmud-eruvin-7.1.5--eruvin-77a.14_15",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Eruvin 7:1:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.7.1.5.1"
+      }
+    ]
   },
   {
     "id": "p-eruvin-77a.16--jerusalem-talmud-pesachim-2.4.6",

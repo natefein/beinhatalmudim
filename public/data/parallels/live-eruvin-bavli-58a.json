@@ -92,7 +92,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.5.3.2",
     "reverseId": "p-jerusalem-talmud-eruvin-5.3.2--eruvin-58a.6",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 4:14:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.4.14.1"
+      }
+    ]
   },
   {
     "id": "p-eruvin-58a.6--tosefta-eruvin-4.13",
@@ -127,6 +134,38 @@
     "snippetId": "Tosefta Eruvin 4:13"
   },
   {
+    "id": "p-eruvin-58a.8--jerusalem-talmud-eruvin-5.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "58a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Eruvin 58a:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "5:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Eruvin 5:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.5.3.2",
+    "reverseId": "p-jerusalem-talmud-eruvin-5.3.2--eruvin-58a.8",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Eruvin 4:16:5",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.4.16.5"
+  },
+  {
     "id": "p-eruvin-58a.13--tosefta-eruvin-4.12",
     "sourceRef": {
       "corpus": "bavli",
@@ -157,5 +196,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin.4.12",
     "reverseId": null,
     "snippetId": "Tosefta Eruvin 4:12"
+  },
+  {
+    "id": "p-eruvin-58a.14--jerusalem-talmud-eruvin-5.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "58a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Eruvin 58a:14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "5:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Eruvin 5:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.5.3.3",
+    "reverseId": "p-jerusalem-talmud-eruvin-5.3.3--eruvin-58a.14",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Eruvin 5:3:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.5.3.3.1"
   }
 ]

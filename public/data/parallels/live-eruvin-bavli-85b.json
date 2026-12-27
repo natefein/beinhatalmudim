@@ -224,6 +224,38 @@
     "snippetId": null
   },
   {
+    "id": "p-eruvin-85b.11--jerusalem-talmud-eruvin-8.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "85b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Eruvin 85b:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "8:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Eruvin 8:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.8.4.2",
+    "reverseId": "p-jerusalem-talmud-eruvin-8.4.2--eruvin-85b.11",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Eruvin 8:4:1:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.8.4.1.1"
+  },
+  {
     "id": "p-eruvin-85b.11_13--jerusalem-talmud-eruvin-6.8.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -315,6 +347,52 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.6.8.9",
     "reverseId": "p-jerusalem-talmud-eruvin-6.8.9--eruvin-85b.15_16",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Eruvin 6:8:9:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.6.8.9.1"
+      }
+    ]
+  },
+  {
+    "id": "p-eruvin-85b.17--jerusalem-talmud-eruvin-6.8.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "85b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Eruvin 85b:17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "6:8",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Eruvin 6:8:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.6.8.10",
+    "reverseId": "p-jerusalem-talmud-eruvin-6.8.10--eruvin-85b.17",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Eruvin 6:8:10:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.6.8.10.1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 6:7:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.6.7.1"
+      }
+    ]
   }
 ]

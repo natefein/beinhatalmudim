@@ -94,6 +94,38 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-eruvin-6.2.3--eruvin-65b.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "6:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Eruvin 6:2:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "65b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Eruvin 65b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.65b.3",
+    "reverseId": "p-eruvin-65b.3--jerusalem-talmud-eruvin-6.2.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Eruvin 6:2:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.6.2.3.1"
+  },
+  {
     "id": "p-jerusalem-talmud-eruvin-6.2.4--eruvin-69a.7_8",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -122,7 +154,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Eruvin.69a.7-8",
     "reverseId": "p-eruvin-69a.7_8--jerusalem-talmud-eruvin-6.2.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 5:18:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.5.18.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-eruvin-6.2.4--tosefta-eruvin-lieberman-5.18",
@@ -154,7 +193,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Eruvin_(Lieberman).5.18",
     "reverseId": null,
-    "snippetId": "Tosefta Eruvin (Lieberman) 5:18"
+    "snippetId": "Tosefta Eruvin (Lieberman) 5:18",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 5:18:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.5.18.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-eruvin-6.2.4--tosefta-eruvin-lieberman-5.22",
@@ -248,7 +294,19 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Eruvin.69a.1-2",
     "reverseId": "p-eruvin-69a.1_2--jerusalem-talmud-eruvin-6.2.5",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Eruvin 5:16:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Eruvin.5.16.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Eruvin 6:2:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.6.2.5.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-eruvin-6.2.5--tosefta-eruvin-lieberman-5.22",
