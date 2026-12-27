@@ -519,35 +519,36 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.8.5.1"
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-9.1.5--sanhedrin-47a.1_20",
+    "id": "p-jerusalem-talmud-pesachim-9.1.6--b-10b.6_8",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
       "sectionId": "9:1",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Pesachim 9:1:5"
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Pesachim 9:1:6"
     },
     "targetRef": {
       "corpus": "bavli",
-      "book": "Sanhedrin",
-      "sectionId": "47a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Sanhedrin 47a:1-20"
+      "book": "Berakhot",
+      "sectionId": "10b",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Berakhot 10b:6-8"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.47a.1-20",
-    "reverseId": "p-sanhedrin-47a.1_20--jerusalem-talmud-pesachim-9.1.5",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.10b.6-8",
+    "reverseId": "p-b-10b.6_8--jerusalem-talmud-pesachim-9.1.6",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Pesachim 9:1:6",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.9.1.6"
   },
   {
     "id": "p-jerusalem-talmud-pesachim-9.1.6--pesachim-56a.2_3",
@@ -581,7 +582,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-9.1.6--sanhedrin-47a.1_20",
+    "id": "p-jerusalem-talmud-pesachim-9.1.6--sanhedrin-47a.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -595,8 +596,8 @@
       "book": "Sanhedrin",
       "sectionId": "47a",
       "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Sanhedrin 47a:1-20"
+      "endSegment": 1,
+      "canonicalRef": "Sanhedrin 47a:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -607,8 +608,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.47a.1-20",
-    "reverseId": "p-sanhedrin-47a.1_20--jerusalem-talmud-pesachim-9.1.6",
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.47a.1",
+    "reverseId": "p-sanhedrin-47a.1--jerusalem-talmud-pesachim-9.1.6",
     "snippetId": null
   }
 ]

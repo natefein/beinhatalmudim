@@ -34,7 +34,7 @@ const LISTS = [
     codes: MHP_REJECT_CODES as readonly string[],
     plain: MHP_PLAIN_CODES,
     keys: liveMhpPairKeys(RAW),
-    counts: { pairs: 32, reanchored: 31, corroborated: 56, corroboratedTosefta: 0, rejected: 63, deferred: 0 },
+    counts: { pairs: 31, reanchored: 31, corroborated: 57, corroboratedTosefta: 0, rejected: 63, deferred: 0 },
   },
   {
     ...tk,
@@ -115,11 +115,16 @@ describe.each(LISTS)('$title (D-092)', ({ source, lists, name, title, comments, 
 });
 
 describe('Pesachim after both commentaries (D-092)', () => {
-  it('links two halakhot of Yerushalmi Pesachim to Bavli Berakhot, with a static snippet of the exact line on the way back', () => {
+  it('links halakhot of Yerushalmi Pesachim to Bavli Berakhot (with those of D-094), with a static snippet of the exact line on the way back', () => {
     const curated = result.entries.filter((e) => e.targetRef.corpus === 'yerushalmi-other' && e.targetRef.book === JT);
-    expect(curated.map((e) => [e.sourceRef.canonicalRef, e.targetRef.canonicalRef, e.provenance, (e.alsoAttestedBy ?? []).map((a) => a.source)]).sort()).toEqual([
+    expect(curated.map((e) => [e.sourceRef.canonicalRef, e.targetRef.canonicalRef, e.provenance, (e.alsoAttestedBy ?? []).map((a) => a.source)]).sort((a, b) => (a[0]! < b[0]! ? -1 : 1))).toEqual([
+      ['Berakhot 10b:6-8', `${JT} 9:1:6`, 'guggenheimer', []],
+      ['Berakhot 19a:12', `${JT} 7:1:8`, undefined, []],
+      ['Berakhot 38b:7', `${JT} 3:1:11`, undefined, []],
+      ['Berakhot 38b:9-13', `${JT} 2:5:4`, undefined, []],
+      ['Berakhot 45a:5', `${JT} 3:8:4`, undefined, []],
       ['Berakhot 47b:5', `${JT} 1:1:15`, 'tosefta-kifshutah', []],
-      ['Berakhot 9a:23-24', `${JT} 5:1:7`, 'mareh-hapanim', ['tosefta-kifshutah']],
+      ['Berakhot 9a:23-24', `${JT} 5:1:7`, undefined, ['tosefta-kifshutah', 'mareh-hapanim']],
     ]);
     const snippets = new Map(result.snippets.map((s) => [s.snippetId, s]));
     for (const e of curated) {

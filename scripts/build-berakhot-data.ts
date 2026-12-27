@@ -522,16 +522,16 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     (list, apply) => apply(list, ctx, opts.rawDir, notes),
     corrected,
   );
-  // D-088: Sefaria's links from Yerushalmi Shabbat to Bavli Berakhot, with exact lines and a static snippet on the way back.
+  // D-088, D-094: Sefaria's links from Yerushalmi Shabbat and Pesachim to Bavli Berakhot, with exact lines and a static snippet on the way back.
   const jtBerakhot = buildJtBerakhotPairs({ rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes });
   // D-092: the pairs to Bavli Berakhot that the commentaries on another Yerushalmi tractate name.
   const berakhotOpts = { rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes };
-  const toBerakhot = [jtBerakhot, ...buildLiveMhpBerakhotPairs(berakhotOpts), ...buildLiveTkBerakhotPairs(berakhotOpts)];
+  const toBerakhot = [...jtBerakhot, ...buildLiveMhpBerakhotPairs(berakhotOpts), ...buildLiveTkBerakhotPairs(berakhotOpts)];
   for (const s of toBerakhot.flatMap((b) => b.snippets)) snippetMap.set(s.snippetId, s);
   const dedupedBerakhot = deduplicateAdjacentToseftaEditions([...reviewed, ...toBerakhot.flatMap((b) => b.entries)], remediationLookup, notes);
   // D-087: the same lists for live tractates, one file for each tractate.
   const reviewedLive = applyLiveReviewedPairs(correctedLive, liveBaseline.bundles, opts.rawDir, notes);
-  // D-088: the same for the links from Yerushalmi Shabbat to the other Bavli tractates.
+  // D-088, D-094: the same for the links from Yerushalmi Shabbat and Pesachim to the other Bavli tractates.
   const crossLive = [...applyJtCrossPairs(reviewedLive, liveBaseline.bundles, opts.rawDir, notes), ...toBerakhot.flatMap((b) => b.liveEntries)];
   // D-090, D-092: Mareh HaPanim on Yerushalmi Shabbat and Pesachim.
   const mhpLive = applyLiveMhpPairs(crossLive, liveBaseline.bundles, opts.rawDir, notes);
@@ -571,7 +571,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   attachLiveGuggenheimerAttestations(liveEntries, opts.rawDir, notes);
   attachTkAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   attachMhpAttestations([...entries, ...liveEntries], opts.rawDir, notes);
-  attachLiveMhpAttestations(liveEntries, opts.rawDir, notes);
+  attachLiveMhpAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   attachLiveTkAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
 

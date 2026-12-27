@@ -236,8 +236,8 @@ describe('refRange helpers', () => {
     // + 15 more curated Bavli snippets for the pairs of D-084.
     // - 2 sections whose only link was dropped in D-087 (Shabbat 144a and 157b).
     // + 6 snippets of Yerushalmi Shabbat for Bavli Berakhot, + 1 section (Pesachim 106b) and - 7 whose only link was dropped (D-088).
-    // + 2 snippets of Yerushalmi Pesachim for Bavli Berakhot (D-092).
-    expect(builtFiles().size).toBe(8646);
+    // + 2 snippets of Yerushalmi Pesachim for Bavli Berakhot (D-092), + 5 more (D-094).
+    expect(builtFiles().size).toBe(8651);
   });
 });
 

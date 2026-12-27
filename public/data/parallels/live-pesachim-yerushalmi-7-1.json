@@ -140,7 +140,7 @@
     ]
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-7.1.6--menachot-96a.1_22",
+    "id": "p-jerusalem-talmud-pesachim-7.1.6--menachot-96a.11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -153,9 +153,9 @@
       "corpus": "bavli",
       "book": "Menachot",
       "sectionId": "96a",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Menachot 96a:1-22"
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Menachot 96a:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -166,12 +166,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Menachot.96a.1-22",
-    "reverseId": "p-menachot-96a.1_22--jerusalem-talmud-pesachim-7.1.6",
+    "sefariaUrl": "https://www.sefaria.org/Menachot.96a.11",
+    "reverseId": "p-menachot-96a.11--jerusalem-talmud-pesachim-7.1.6",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-7.1.6--menachot-97a.1_13",
+    "id": "p-jerusalem-talmud-pesachim-7.1.6--menachot-98a.18_19",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -183,23 +183,24 @@
     "targetRef": {
       "corpus": "bavli",
       "book": "Menachot",
-      "sectionId": "97a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Menachot 97a:1-13"
+      "sectionId": "98a",
+      "startSegment": 18,
+      "endSegment": 19,
+      "canonicalRef": "Menachot 98a:18-19"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Menachot.97a.1-13",
-    "reverseId": "p-menachot-97a.1_13--jerusalem-talmud-pesachim-7.1.6",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Menachot.98a.18-19",
+    "reverseId": "p-menachot-98a.18_19--jerusalem-talmud-pesachim-7.1.6",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Pesachim 7:1:6",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.7.1.6"
   },
   {
     "id": "p-jerusalem-talmud-pesachim-7.1.6--tosefta-menachot-11.1_10",
@@ -295,6 +296,69 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Beitzah_(Lieberman).2.15",
     "reverseId": null,
     "snippetId": "Tosefta Beitzah (Lieberman) 2:15"
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-7.1.8--beitzah-23a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "7:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Pesachim 7:1:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "23a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Beitzah 23a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.23a.6",
+    "reverseId": "p-beitzah-23a.6--jerusalem-talmud-pesachim-7.1.8",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Pesachim 7:1:8",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.7.1.8"
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-7.1.8--b-19a.12",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "7:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Pesachim 7:1:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "19a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Berakhot 19a:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.19a.12",
+    "reverseId": "p-b-19a.12--jerusalem-talmud-pesachim-7.1.8",
+    "snippetId": null
   },
   {
     "id": "p-jerusalem-talmud-pesachim-7.1.8--pesachim-53a.14",

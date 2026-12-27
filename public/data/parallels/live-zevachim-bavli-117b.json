@@ -31,44 +31,6 @@
     "snippetId": null
   },
   {
-    "id": "p-zevachim-117b.2--jerusalem-talmud-pesachim-2.4.9",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Zevachim",
-      "sectionId": "117b",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Zevachim 117b:2"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "2:4",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Jerusalem Talmud Pesachim 2:4:9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.2.4.9",
-    "reverseId": "p-jerusalem-talmud-pesachim-2.4.9--zevachim-117b.2",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "mareh-hapanim",
-        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 2:4:9:2",
-        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.2.4.9.2"
-      }
-    ]
-  },
-  {
     "id": "p-zevachim-117b.2_3--zevachim-114a.12",
     "sourceRef": {
       "corpus": "bavli",
@@ -99,5 +61,43 @@
     "reverseId": "p-zevachim-114a.12--zevachim-117b.2_3",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-zevachim-117b.2_4--jerusalem-talmud-pesachim-2.4.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "117b",
+      "startSegment": 2,
+      "endSegment": 4,
+      "canonicalRef": "Zevachim 117b:2-4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "2:4",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Pesachim 2:4:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.2.4.9",
+    "reverseId": "p-jerusalem-talmud-pesachim-2.4.9--zevachim-117b.2_4",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 2:4:9:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.2.4.9.2"
+      }
+    ]
   }
 ]

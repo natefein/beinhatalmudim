@@ -1,4 +1,4 @@
-// Yerushalmi Shabbat and the other Bavli tractates (D-088): the reviewed lists are applied exactly, the Sefaria links to
+// Yerushalmi Shabbat (D-088) and Pesachim (D-094) and the other Bavli tractates: the reviewed lists are applied exactly, the Sefaria links to
 // Bavli Berakhot are built both ways through a 'yerushalmi-other' snippet, and only references are published (D-081).
 
 import { resolve } from 'node:path';
@@ -6,8 +6,9 @@ import { resolve } from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
 
 import { type BuildResult, PINNED_EDITIONS, buildData } from '../scripts/build-berakhot-data';
-import { JT_SHABBAT_CROSS_FILE, readJtCrossPairs } from '../scripts/lib/jtCrossPairs';
+import { readJtCrossPairs } from '../scripts/lib/jtCrossPairs';
 import { LIVE_REJECT_CODES, readLiveReviewedPairs } from '../scripts/lib/liveReviewedPairs';
+import { sefariaUrl } from '../scripts/refs';
 import { DROP_CODES } from '../scripts/lib/reviewedPairs';
 import { targetTalmud } from '../src/app/categories';
 import { citationLabel, parallelLabel } from '../src/app/i18n';
@@ -16,10 +17,17 @@ import type { ParallelEntry } from '../src/core/types';
 
 const RAW = resolve(__dirname, '..', 'raw');
 const JT = 'Jerusalem Talmud Shabbat';
-const pairs = readJtCrossPairs(RAW)!;
+const FILES = readJtCrossPairs(RAW);
+const byTractate = (id: string) => FILES.find(({ pairs }) => pairs.tractate === id)!.pairs;
+const TRACTATES = [
+  { decision: 'D-088', book: 'Shabbat', bookHe: 'שבת', pairs: byTractate('shabbat'), counts: { reanchored: 160, dropped: 47, added: 28, berakhot: 6, rejected: 28 } },
+  { decision: 'D-094', book: 'Pesachim', bookHe: 'פסחים', pairs: byTractate('pesachim'), counts: { reanchored: 120, dropped: 25, added: 21, berakhot: 5, rejected: 13 } },
+];
+const pesachim = byTractate('pesachim');
+const inBerakhot = (a: { bavli: string }) => a.bavli.startsWith('Berakhot ');
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
-/** "Bavli ref|Yerushalmi ref" of every direct link between Yerushalmi Shabbat and another Bavli tractate. */
+/** "Bavli ref|Yerushalmi ref" of every direct link between Yerushalmi Shabbat or Pesachim and another Bavli tractate. */
 let links: Map<string, ParallelEntry[]>;
 
 beforeAll(() => {
@@ -29,7 +37,7 @@ beforeAll(() => {
   links = new Map();
   for (const e of all) {
     const [b, y] = e.sourceRef.corpus === 'bavli' ? [e.sourceRef, e.targetRef] : [e.targetRef, e.sourceRef];
-    if (e.category !== 'direct-talmud' || y.book !== JT || b.book === 'Shabbat') continue;
+    if (e.category !== 'direct-talmud' || !TRACTATES.some((t) => y.book === `Jerusalem Talmud ${t.book}` && b.book !== t.book)) continue;
     const key = `${b.canonicalRef}|${y.canonicalRef}`;
     links.set(key, [...(links.get(key) ?? []), e]);
   }
@@ -45,19 +53,14 @@ const both = (bavli: string, yerushalmi: string) => {
 };
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
-/** Bavli Berakhot lines whose link another commentary confirms (D-091: Tosefta Kifshutah on Shabbat 2:10:2). */
-const CONFIRMED: Record<string, string[]> = { 'Berakhot 31b:15': ['tosefta-kifshutah'] };
+/** Bavli Berakhot lines whose link another commentary confirms (D-091, D-092). */
+const CONFIRMED: Record<string, string[]> = { 'Berakhot 31b:15': ['tosefta-kifshutah'], 'Berakhot 9a:23-24': ['mareh-hapanim', 'tosefta-kifshutah'] };
 
-describe('Yerushalmi Shabbat and other Bavli tractates (D-088)', () => {
+describe.each(TRACTATES)('Yerushalmi $book and other Bavli tractates ($decision)', ({ book, bookHe, pairs, counts }) => {
   it('settles each reference once, with a code and a reason for every one that is not linked', () => {
-    expect(readLiveReviewedPairs(RAW).map((r) => r.file)).not.toContain(JT_SHABBAT_CROSS_FILE);
-    expect(Object.fromEntries((['reanchored', 'dropped', 'added', 'berakhot', 'rejected'] as const).map((k) => [k, pairs[k].length]))).toEqual({
-      reanchored: 160,
-      dropped: 47,
-      added: 28,
-      berakhot: 6,
-      rejected: 28,
-    });
+    const { file } = FILES.find((f) => f.pairs === pairs)!;
+    expect(readLiveReviewedPairs(RAW).map((r) => r.file)).not.toContain(file);
+    expect(Object.fromEntries((['reanchored', 'dropped', 'added', 'berakhot', 'rejected'] as const).map((k) => [k, pairs[k].length]))).toEqual(counts);
     for (const d of pairs.dropped) expect(DROP_CODES).toContain(d.code);
     for (const r of pairs.rejected) expect(LIVE_REJECT_CODES).toContain(r.code);
     for (const r of [...pairs.dropped, ...pairs.rejected]) expect(r.reason.length, r.yerushalmi).toBeGreaterThan(20);
@@ -75,29 +78,32 @@ describe('Yerushalmi Shabbat and other Bavli tractates (D-088)', () => {
     for (const a of pairs.added) {
       for (const e of both(a.bavli, a.yerushalmi)) {
         expect([e.provenance, e.provenanceRef, e.sourceAnchor], e.id).toEqual(['guggenheimer', `Guggenheimer on ${a.yerushalmi}`, null]);
-        expect(e.provenanceUrl).toMatch(/^https:\/\/www\.sefaria\.org\/Jerusalem_Talmud_Shabbat\.\d+\.\d+\.\d+$/);
+        expect(e.provenanceUrl).toBe(sefariaUrl(a.yerushalmi));
       }
     }
   });
 
-  it('builds the links to Bavli Berakhot as Sefaria links, with a snippet of the exact Yerushalmi line on the way back', () => {
+  it('builds the links to Bavli Berakhot, Sefaria’s and his own, with a snippet of the exact Yerushalmi line on the way back', () => {
     const snippets = new Map(result.snippets.map((s) => [s.snippetId, s]));
-    const curated = result.entries.filter((e) => e.targetRef.corpus === 'yerushalmi-other' && e.targetRef.book === JT);
-    expect(curated).toHaveLength(pairs.berakhot.length);
-    for (const p of pairs.berakhot) {
+    const rows = [...pairs.berakhot.map((p) => ({ ...p, provenance: undefined as string | undefined })), ...pairs.added.filter(inBerakhot).map((a) => ({ yerushalmi: a.yerushalmi, to: a.bavli, provenance: 'guggenheimer' }))];
+    const curated = result.entries.filter((e) => e.targetRef.corpus === 'yerushalmi-other' && e.targetRef.book === `Jerusalem Talmud ${book}`);
+    // The commentaries on Pesachim give one more (47b:5, D-092).
+    const own = curated.filter((e) => e.provenance === undefined || e.provenance === 'guggenheimer');
+    expect(own).toHaveLength(rows.length);
+    for (const p of rows) {
       const found = both(p.to, p.yerushalmi);
       const back = found.find((e) => e.sourceRef.corpus === 'bavli')!;
       const live = found.find((e) => e.sourceRef.corpus === 'yerushalmi')!;
-      for (const e of found) expect([e.provenance, marks(e)], e.id).toEqual([undefined, CONFIRMED[p.to] ?? []]);
+      for (const e of found) expect([e.provenance, marks(e).sort()], e.id).toEqual([p.provenance, CONFIRMED[p.to] ?? []]);
       expect(result.liveEntries).toContain(live);
       expect(live.targetRef.corpus).toBe('bavli');
       expect(back.targetRef.corpus).toBe('yerushalmi-other');
       expect(targetTalmud(back)).toBe('yerushalmi');
       expect(citationLabel(back, 'en')).toBe(p.yerushalmi.replace('Jerusalem Talmud', 'Yerushalmi'));
-      expect(citationLabel(back, 'he')).toMatch(/^ירושלמי שבת [א-ת׳״:]+$/);
+      expect(citationLabel(back, 'he')).toMatch(new RegExp(`^ירושלמי ${bookHe} [א-ת׳״:]+$`));
       expect(parallelLabel(back, 'he')).not.toMatch(/[A-Za-z]/);
       const s = snippets.get(back.snippetId!)!;
-      expect([s.snippetId, s.corpus, s.collection, s.truncated]).toEqual([p.yerushalmi, 'yerushalmi-other', JT, false]);
+      expect([s.snippetId, s.corpus, s.collection, s.truncated]).toEqual([p.yerushalmi, 'yerushalmi-other', `Jerusalem Talmud ${book}`, false]);
       expect(s.editions).toEqual(PINNED_EDITIONS.yerushalmi);
       expect(s.segments.map((g) => g.ref)).toEqual([p.yerushalmi]);
       for (const seg of [s.prevContext, ...s.segments, s.nextContext]) {
@@ -109,6 +115,35 @@ describe('Yerushalmi Shabbat and other Bavli tractates (D-088)', () => {
     }
   });
 
+});
+
+describe('Yerushalmi Pesachim and other Bavli tractates, in detail (D-094)', () => {
+  const JP = 'Jerusalem Talmud Pesachim';
+
+  it('leaves none of the whole-page links to another tractate', () => {
+    const wholes = new Set([...pesachim.reanchored.map((r) => r.from), ...pesachim.dropped.map((d) => d.bavli)].filter((f) => /:1-\d+$/.test(f)));
+    expect(wholes.size).toBeGreaterThan(100);
+    expect([...links.keys()].filter((k) => k.includes(`|${JP} `) && wholes.has(k.split('|')[0]!))).toEqual([]);
+  });
+
+  it('settles a link that runs over two amudim on the lines of one, without his mark', () => {
+    for (const [b, y] of [['Avodah Zarah 15a:1', '4:3:2'], ['Chagigah 8a:1-2', '6:4:2']] as const) {
+      for (const e of both(b, `${JP} ${y}`)) expect([e.provenance, marks(e).includes('guggenheimer')]).toEqual([undefined, false]);
+    }
+    expect(marks(both('Chagigah 8a:1-2', `${JP} 6:4:2`)[0]!)).toEqual(['mareh-hapanim']);
+    expect([...links.keys()].filter((k) => /^Chagigah 7b.*Pesachim 6:4:2$/.test(k))).toEqual([]);
+  });
+
+  it('gives the pair with Berakhot 9a back to Sefaria, with both commentaries as witnesses', () => {
+    for (const e of both('Berakhot 9a:23-24', `${JP} 5:1:7`)) expect([e.provenance, marks(e).sort()]).toEqual([undefined, ['mareh-hapanim', 'tosefta-kifshutah']]);
+  });
+
+  it('does not build a pair that no source gives', () => {
+    expect(result.liveEntries.filter((e) => e.sourceRef.canonicalRef === 'Pesachim 65b:1' && e.targetRef.canonicalRef === `${JP} 5:8:3`)).toEqual([]);
+  });
+});
+
+describe('Yerushalmi Shabbat and Bavli Berakhot (D-088)', () => {
   it('opens the reverse entry of such a link from the live halakha', async () => {
     const asked: unknown[] = [];
     const repo = {

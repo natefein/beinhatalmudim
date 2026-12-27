@@ -238,8 +238,8 @@ describe('provenance and visibility (D-026, D-027)', () => {
     expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(94);
     expect(result.counts['provenance.tosefta-kifshutah.tosefta']).toBe(32);
     expect(result.counts['provenance.tosefta-kifshutah.direct-talmud']).toBe(2 + 12 + 10 + 1); // 6 pairs inside Berakhot, 10 from the Yerushalmi to other tractates (D-084, D-085) and 47b:5 to Yerushalmi Pesachim (D-092)
-    expect(result.counts['provenance.mareh-hapanim.direct-talmud']).toBe(30 + 27 + 1); // 15 pairs inside Berakhot, 27 from the Yerushalmi to other tractates (D-085, D-086) and 9a:23-24 to Yerushalmi Pesachim (D-092)
-    expect(result.counts['provenance.guggenheimer.direct-talmud']).toBe(16 + 158); // 8 pairs inside Berakhot (D-081), 158 from the Yerushalmi to other tractates (D-083, D-084)
+    expect(result.counts['provenance.mareh-hapanim.direct-talmud']).toBe(30 + 27); // 15 pairs inside Berakhot, 27 from the Yerushalmi to other tractates (D-085, D-086)
+    expect(result.counts['provenance.guggenheimer.direct-talmud']).toBe(16 + 158 + 1); // 8 pairs inside Berakhot (D-081), 158 from the Yerushalmi to other tractates (D-083, D-084) and 10b:6-8 to Yerushalmi Pesachim (D-094)
   });
 
   it('shows every Mesoret HaShas, Yefeh Einayim, Tosefta Kifshutah, Mareh HaPanim and Guggenheimer entry in the reader (D-027, D-032), with the switch-off still working', async () => {

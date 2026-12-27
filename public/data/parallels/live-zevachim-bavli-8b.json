@@ -1,43 +1,5 @@
 [
   {
-    "id": "p-zevachim-8b.1_17--jerusalem-talmud-pesachim-5.2.10",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Zevachim",
-      "sectionId": "8b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Zevachim 8b:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "5:2",
-      "startSegment": 10,
-      "endSegment": 10,
-      "canonicalRef": "Jerusalem Talmud Pesachim 5:2:10"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.5.2.10",
-    "reverseId": "p-jerusalem-talmud-pesachim-5.2.10--zevachim-8b.1_17",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "mareh-hapanim",
-        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 5:2:10:1",
-        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.5.2.10.1"
-      }
-    ]
-  },
-  {
     "id": "p-zevachim-8b.3--zevachim-114b.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -100,5 +62,43 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim.4.5",
     "reverseId": null,
     "snippetId": "Tosefta Pesachim 4:5"
+  },
+  {
+    "id": "p-zevachim-8b.5--jerusalem-talmud-pesachim-5.2.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "8b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Zevachim 8b:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "5:2",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Pesachim 5:2:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.5.2.10",
+    "reverseId": "p-jerusalem-talmud-pesachim-5.2.10--zevachim-8b.5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 5:2:10:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.5.2.10.1"
+      }
+    ]
   }
 ]
