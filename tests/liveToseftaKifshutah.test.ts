@@ -21,8 +21,7 @@ const YEFEH_EINAYIM = { own: 646, all: 1_271 };
 const RAW = resolve(__dirname, '..', 'raw');
 const JT = 'Jerusalem Talmud Shabbat';
 const T = 'Tosefta Shabbat (Lieberman)';
-const files = readLiveTkReviewed(RAW);
-const { source, lists } = files[0]!;
+const { source, lists } = readLiveTkReviewed(RAW).find((f) => f.lists.tractate === 'shabbat')!;
 let live: ParallelEntry[];
 let berakhot: ParallelEntry[];
 let all: ParallelEntry[];
@@ -43,7 +42,7 @@ const pairOf = (p: { bavli: string; yerushalmi: string }) => [
 
 describe('Tosefta Kifshutah on Shabbat (D-091)', () => {
   it('settles each of his 530 comments that name both Talmuds, with a code and a reason for each one that gives no link', () => {
-    expect(files.map((f) => [f.lists.tractate, f.source.title])).toEqual([['shabbat', 'Tosefta Kifshutah on Shabbat']]);
+    expect(source.title).toBe('Tosefta Kifshutah on Shabbat');
     expect({
       pairs: lists.pairs.length,
       reanchored: lists.reanchored.length,
@@ -140,6 +139,6 @@ describe('Tosefta Kifshutah on Shabbat (D-091)', () => {
   });
 
   it('gives the audit the links whose lines he fixes', () => {
-    expect([...liveTkPairKeys(RAW)]).toEqual(lists.reanchored.map((r) => `${r.to}|${r.yerushalmi}`));
+    expect([...liveTkPairKeys(RAW)].filter((k) => k.includes(`|${JT} `))).toEqual(lists.reanchored.map((r) => `${r.to}|${r.yerushalmi}`));
   });
 });

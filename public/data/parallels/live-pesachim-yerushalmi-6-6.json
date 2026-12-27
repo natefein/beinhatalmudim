@@ -67,7 +67,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.6.6.2"
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-6.6.2--pesachim-72b.1_27",
+    "id": "p-jerusalem-talmud-pesachim-6.6.2--pesachim-72b.6_8",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -80,9 +80,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "72b",
-      "startSegment": 1,
-      "endSegment": 27,
-      "canonicalRef": "Pesachim 72b:1-27"
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Pesachim 72b:6-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -93,9 +93,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.72b.1-27",
-    "reverseId": "p-pesachim-72b.1_27--jerusalem-talmud-pesachim-6.6.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.72b.6-8",
+    "reverseId": "p-pesachim-72b.6_8--jerusalem-talmud-pesachim-6.6.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 5:4:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.5.4.3"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-6.6.3--pesachim-97a.1_10",
@@ -157,7 +164,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Pesachim.73b.12",
     "reverseId": "p-pesachim-73b.12--jerusalem-talmud-pesachim-6.6.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 6:6:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.6.6.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-6.6.4--tosefta-pesachim-lieberman-6.6",
@@ -189,6 +203,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).6.6",
     "reverseId": null,
-    "snippetId": "Tosefta Pesachim (Lieberman) 6:6"
+    "snippetId": "Tosefta Pesachim (Lieberman) 6:6",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 6:6:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.6.6.2"
+      }
+    ]
   }
 ]

@@ -31,37 +31,6 @@
     "snippetId": null
   },
   {
-    "id": "p-pesachim-13a.1_17--jerusalem-talmud-pesachim-1.4.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "13a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Pesachim 13a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "1:4",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Pesachim 1:4:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.1.4.6",
-    "reverseId": "p-jerusalem-talmud-pesachim-1.4.6--pesachim-13a.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-pesachim-13a.1_17--jerusalem-talmud-pesachim-3.6.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -91,6 +60,38 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.3.6.3",
     "reverseId": "p-jerusalem-talmud-pesachim-3.6.3--pesachim-13a.1_17",
     "snippetId": null
+  },
+  {
+    "id": "p-pesachim-13a.5--jerusalem-talmud-pesachim-1.5.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "13a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 13a:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "1:5",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Pesachim 1:5:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.1.5.6",
+    "reverseId": "p-jerusalem-talmud-pesachim-1.5.6--pesachim-13a.5",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Pesachim 1:5:6:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.1.5.6.1"
   },
   {
     "id": "p-pesachim-13a.6--tosefta-pesachim-3.9",
@@ -128,6 +129,44 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Pesachim 3:9:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.9.1"
+      }
+    ]
+  },
+  {
+    "id": "p-pesachim-13a.11--jerusalem-talmud-pesachim-1.4.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "13a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Pesachim 13a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "1:4",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Pesachim 1:4:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.1.4.6",
+    "reverseId": "p-jerusalem-talmud-pesachim-1.4.6--pesachim-13a.11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 1:4:6:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.1.4.6.2"
       }
     ]
   },

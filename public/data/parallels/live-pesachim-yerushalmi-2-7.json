@@ -91,7 +91,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Pesachim.41a.16-17",
     "reverseId": "p-pesachim-41a.16_17--jerusalem-talmud-pesachim-2.7.3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 2:7:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.2.7.3.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-2.7.4--menachot-52a.1_22",
@@ -125,7 +132,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-2.7.4--pesachim-36a.1_19",
+    "id": "p-jerusalem-talmud-pesachim-2.7.4--pesachim-36a.13",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -138,9 +145,41 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "36a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Pesachim 36a:1-19"
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Pesachim 36a:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.36a.13",
+    "reverseId": "p-pesachim-36a.13--jerusalem-talmud-pesachim-2.7.4",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:5:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.5.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-2.7.4--pesachim-36a.8_9",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "2:7",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Pesachim 2:7:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "36a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Pesachim 36a:8-9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -151,8 +190,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.36a.1-19",
-    "reverseId": "p-pesachim-36a.1_19--jerusalem-talmud-pesachim-2.7.4",
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.36a.8-9",
+    "reverseId": "p-pesachim-36a.8_9--jerusalem-talmud-pesachim-2.7.4",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -202,6 +241,38 @@
     ]
   },
   {
+    "id": "p-jerusalem-talmud-pesachim-2.7.5--pesachim-40a.4",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "2:7",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Pesachim 2:7:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "40a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Pesachim 40a:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.40a.4",
+    "reverseId": "p-pesachim-40a.4--jerusalem-talmud-pesachim-2.7.5",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:4:3",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.4.3"
+  },
+  {
     "id": "p-jerusalem-talmud-pesachim-2.7.5--pesachim-40a.5",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -230,7 +301,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Pesachim.40a.5",
     "reverseId": "p-pesachim-40a.5--jerusalem-talmud-pesachim-2.7.5",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 3:4:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.4.5"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-2.7.5--pesachim-42a.6",

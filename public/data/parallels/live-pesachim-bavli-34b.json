@@ -1,5 +1,43 @@
 [
   {
+    "id": "p-pesachim-34b.1--jerusalem-talmud-pesachim-7.9.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "34b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Pesachim 34b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "7:9",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Pesachim 7:9:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.7.9.2",
+    "reverseId": "p-jerusalem-talmud-pesachim-7.9.2--pesachim-34b.1",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 6:6:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.6.6.3"
+      }
+    ]
+  },
+  {
     "id": "p-pesachim-34b.1--tosefta-pesachim-6.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,37 +68,6 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim.6.6",
     "reverseId": null,
     "snippetId": "Tosefta Pesachim 6:6"
-  },
-  {
-    "id": "p-pesachim-34b.1_13--jerusalem-talmud-pesachim-7.9.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "34b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Pesachim 34b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "7:9",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Pesachim 7:9:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.7.9.2",
-    "reverseId": "p-jerusalem-talmud-pesachim-7.9.2--pesachim-34b.1_13",
-    "snippetId": null
   },
   {
     "id": "p-pesachim-34b.1_13--jerusalem-talmud-shekalim-7.3.4",

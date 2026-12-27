@@ -19,8 +19,7 @@ const TOSEFTA_LINKS = 981;
 const YEFEH_EINAYIM = { own: 646, all: 1_271 };
 const RAW = resolve(__dirname, '..', 'raw');
 const JT = 'Jerusalem Talmud Shabbat';
-const files = readLiveMhpReviewed(RAW);
-const { source, lists } = files[0]!;
+const { source, lists } = readLiveMhpReviewed(RAW).find((f) => f.lists.tractate === 'shabbat')!;
 let live: ParallelEntry[];
 let berakhot: ParallelEntry[];
 let byId: Map<string, ParallelEntry>;
@@ -41,7 +40,7 @@ const pairOf = (p: { bavli: string; yerushalmi: string }) => [
 
 describe('Mareh HaPanim on Yerushalmi Shabbat (D-090)', () => {
   it('settles each of his 328 comments, with a code for each one that gives no link', () => {
-    expect(files.map((f) => [f.lists.tractate, f.source.title])).toEqual([['shabbat', `Mareh HaPanim on ${JT}`]]);
+    expect(source.title).toBe(`Mareh HaPanim on ${JT}`);
     expect({
       pairs: lists.pairs.length,
       reanchored: lists.reanchored.length,
@@ -120,6 +119,6 @@ describe('Mareh HaPanim on Yerushalmi Shabbat (D-090)', () => {
 
   it('leaves Berakhot as it was, and gives the audit the links whose lines he fixes', () => {
     expect(berakhot.filter((e) => (e.provenanceRef ?? '').includes(`HaPanim on ${JT}`) || mark(e)?.ref?.includes(JT))).toEqual([]);
-    expect([...liveMhpPairKeys(RAW)]).toEqual(lists.reanchored.map((r) => `${r.to}|${r.yerushalmi}`));
+    expect([...liveMhpPairKeys(RAW)].filter((k) => k.includes(`|${JT} `))).toEqual(lists.reanchored.map((r) => `${r.to}|${r.yerushalmi}`));
   });
 });

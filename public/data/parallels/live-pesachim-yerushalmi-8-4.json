@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-8.4.2--pesachim-89b.1_16",
+    "id": "p-jerusalem-talmud-pesachim-8.4.2--pesachim-89b.8_10",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "89b",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Pesachim 89b:1-16"
+      "startSegment": 8,
+      "endSegment": 10,
+      "canonicalRef": "Pesachim 89b:8-10"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,9 +58,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.89b.1-16",
-    "reverseId": "p-pesachim-89b.1_16--jerusalem-talmud-pesachim-8.4.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.89b.8-10",
+    "reverseId": "p-pesachim-89b.8_10--jerusalem-talmud-pesachim-8.4.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 7:10:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.7.10.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-8.4.2_3--pesachim-89b.7",
@@ -91,7 +98,46 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Pesachim.89b.7",
     "reverseId": "p-pesachim-89b.7--jerusalem-talmud-pesachim-8.4.2_3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 7:10:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.7.10.1"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-8.4.3--pesachim-78b.12_13",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "8:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Pesachim 8:4:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "78b",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Pesachim 78b:12-13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.78b.12-13",
+    "reverseId": "p-pesachim-78b.12_13--jerusalem-talmud-pesachim-8.4.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 7:6:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.7.6.2"
   },
   {
     "id": "p-jerusalem-talmud-pesachim-8.4.3--pesachim-78b.7",

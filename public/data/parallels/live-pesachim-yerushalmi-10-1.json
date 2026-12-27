@@ -136,7 +136,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-10.1.2--pesachim-99b.1_6",
+    "id": "p-jerusalem-talmud-pesachim-10.1.2--pesachim-99b.2_5",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -149,9 +149,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "99b",
-      "startSegment": 1,
-      "endSegment": 6,
-      "canonicalRef": "Pesachim 99b:1-6"
+      "startSegment": 2,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 99b:2-5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -162,8 +162,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.99b.1-6",
-    "reverseId": "p-pesachim-99b.1_6--jerusalem-talmud-pesachim-10.1.2",
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.99b.2-5",
+    "reverseId": "p-pesachim-99b.2_5--jerusalem-talmud-pesachim-10.1.2",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -331,7 +331,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-10.1.6--pesachim-109a.1_7",
+    "id": "p-jerusalem-talmud-pesachim-10.1.6--pesachim-109a.3_4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -344,9 +344,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "109a",
-      "startSegment": 1,
-      "endSegment": 7,
-      "canonicalRef": "Pesachim 109a:1-7"
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Pesachim 109a:3-4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -357,9 +357,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.109a.1-7",
-    "reverseId": "p-pesachim-109a.1_7--jerusalem-talmud-pesachim-10.1.6",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.109a.3-4",
+    "reverseId": "p-pesachim-109a.3_4--jerusalem-talmud-pesachim-10.1.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 10:4:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.10.4.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-10.1.6--tosefta-pesachim-lieberman-10.4",
@@ -525,7 +532,46 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Pesachim.108b.2",
     "reverseId": "p-pesachim-108b.2--jerusalem-talmud-pesachim-10.1.8",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 10:1:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.10.1.6"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-10.1.8--pesachim-108b.5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "10:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Pesachim 10:1:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "108b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 108b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.108b.5",
+    "reverseId": "p-pesachim-108b.5--jerusalem-talmud-pesachim-10.1.8",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 10:1:6",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.10.1.6"
   },
   {
     "id": "p-jerusalem-talmud-pesachim-10.1.8--tosefta-pesachim-lieberman-10.1",
@@ -557,7 +603,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).10.1",
     "reverseId": null,
-    "snippetId": "Tosefta Pesachim (Lieberman) 10:1"
+    "snippetId": "Tosefta Pesachim (Lieberman) 10:1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 10:1:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.10.1.6"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-10.1.10--tosefta-shabbat-lieberman-8.10",
@@ -592,7 +645,7 @@
     "snippetId": "Tosefta Shabbat (Lieberman) 8:10"
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-10.1.11--pesachim-108b.1_8",
+    "id": "p-jerusalem-talmud-pesachim-10.1.11--pesachim-108b.5_7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -605,9 +658,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "108b",
-      "startSegment": 1,
-      "endSegment": 8,
-      "canonicalRef": "Pesachim 108b:1-8"
+      "startSegment": 5,
+      "endSegment": 7,
+      "canonicalRef": "Pesachim 108b:5-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -618,9 +671,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.108b.1-8",
-    "reverseId": "p-pesachim-108b.1_8--jerusalem-talmud-pesachim-10.1.11",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.108b.5-7",
+    "reverseId": "p-pesachim-108b.5_7--jerusalem-talmud-pesachim-10.1.11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 10:1:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.10.1.7"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-10.1.11--tosefta-pesachim-lieberman-10.1",
@@ -652,7 +712,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).10.1",
     "reverseId": null,
-    "snippetId": "Tosefta Pesachim (Lieberman) 10:1"
+    "snippetId": "Tosefta Pesachim (Lieberman) 10:1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 10:1:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.10.1.7"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-10.1.11--tosefta-pesachim-lieberman-10.8",

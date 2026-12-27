@@ -1,5 +1,43 @@
 [
   {
+    "id": "p-pesachim-99a.1--jerusalem-talmud-pesachim-9.9.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "99a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Pesachim 99a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "9:9",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Pesachim 9:9:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.9.9.3",
+    "reverseId": "p-jerusalem-talmud-pesachim-9.9.3--pesachim-99a.1",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 9:2:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.9.2.2"
+      }
+    ]
+  },
+  {
     "id": "p-pesachim-99a.1--tosefta-pesachim-9.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -109,68 +147,6 @@
     "snippetId": null
   },
   {
-    "id": "p-pesachim-99a.1_5--jerusalem-talmud-pesachim-9.10.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "99a",
-      "startSegment": 1,
-      "endSegment": 5,
-      "canonicalRef": "Pesachim 99a:1-5"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "9:10",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Pesachim 9:10:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.9.10.2",
-    "reverseId": "p-jerusalem-talmud-pesachim-9.10.2--pesachim-99a.1_5",
-    "snippetId": null
-  },
-  {
-    "id": "p-pesachim-99a.1_5--jerusalem-talmud-pesachim-9.9.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "99a",
-      "startSegment": 1,
-      "endSegment": 5,
-      "canonicalRef": "Pesachim 99a:1-5"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "9:9",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Pesachim 9:9:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.9.9.3",
-    "reverseId": "p-jerusalem-talmud-pesachim-9.9.3--pesachim-99a.1_5",
-    "snippetId": null
-  },
-  {
     "id": "p-pesachim-99a.2--jerusalem-talmud-pesachim-8.4.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -274,5 +250,43 @@
     "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Shimon_Ben_Yochai.12.4",
     "reverseId": null,
     "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 12:4"
+  },
+  {
+    "id": "p-pesachim-99a.2_4--jerusalem-talmud-pesachim-9.10.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "99a",
+      "startSegment": 2,
+      "endSegment": 4,
+      "canonicalRef": "Pesachim 99a:2-4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "9:10",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Pesachim 9:10:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.9.10.2",
+    "reverseId": "p-jerusalem-talmud-pesachim-9.10.2--pesachim-99a.2_4",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 9:1:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.9.1.4"
+      }
+    ]
   }
 ]

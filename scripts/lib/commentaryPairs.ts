@@ -45,7 +45,7 @@ export function commentaryCredit(source: CommentarySource, row: { comments: stri
   return { ref, url: sefariaUrl(ref) };
 }
 
-const inBerakhot = (p: { bavli: string }) => p.bavli.startsWith('Berakhot ');
+export const inBerakhot = (p: { bavli: string }) => p.bavli.startsWith('Berakhot ');
 
 export function applyCommentaryPairs(entries: ParallelEntry[], ctx: BuildContext, lists: CommentaryLists, source: CommentarySource, notes: BuildNotes): ParallelEntry[] {
   return applyPairLists(entries, ctx, { reanchored: lists.reanchored, dropped: [], added: lists.pairs.filter(inBerakhot) }, notes, {

@@ -64,6 +64,38 @@
     "snippetId": "Tosefta Pesachim (Lieberman) 9:17"
   },
   {
+    "id": "p-jerusalem-talmud-pesachim-9.7.2--pesachim-98a.4_6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "9:7",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Pesachim 9:7:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "98a",
+      "startSegment": 4,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 98a:4-6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.98a.4-6",
+    "reverseId": "p-pesachim-98a.4_6--jerusalem-talmud-pesachim-9.7.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 9:16:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.9.16.1"
+  },
+  {
     "id": "p-jerusalem-talmud-pesachim-9.7.2--temurah-19a.2_3",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -92,7 +124,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Temurah.19a.2-3",
     "reverseId": "p-temurah-19a.2_3--jerusalem-talmud-pesachim-9.7.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 9:20:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.9.20.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-9.7.2--tosefta-pesachim-lieberman-9.19",
@@ -156,6 +195,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).9.20",
     "reverseId": null,
-    "snippetId": "Tosefta Pesachim (Lieberman) 9:20"
+    "snippetId": "Tosefta Pesachim (Lieberman) 9:20",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 9:20:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.9.20.1"
+      }
+    ]
   }
 ]

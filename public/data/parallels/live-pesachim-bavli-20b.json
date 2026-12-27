@@ -157,6 +157,38 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-pesachim-20b.6--jerusalem-talmud-pesachim-1.8.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "20b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 20b:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "1:8",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Pesachim 1:8:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.1.8.6",
+    "reverseId": "p-jerusalem-talmud-pesachim-1.8.6--pesachim-20b.6",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 3:10:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.3.10.1"
+  },
+  {
     "id": "p-pesachim-20b.6--jerusalem-talmud-pesachim-3.6.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -286,7 +318,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.1.8.6",
     "reverseId": "p-jerusalem-talmud-pesachim-1.8.6--pesachim-20b.7",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 1:5:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.1.5.3"
+      }
+    ]
   },
   {
     "id": "p-pesachim-20b.7--jerusalem-talmud-pesachim-1.8.7",
@@ -357,6 +396,38 @@
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.1.5.1"
       }
     ]
+  },
+  {
+    "id": "p-pesachim-20b.9_12--jerusalem-talmud-pesachim-1.8.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "20b",
+      "startSegment": 9,
+      "endSegment": 12,
+      "canonicalRef": "Pesachim 20b:9-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "1:8",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Pesachim 1:8:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.1.8.6",
+    "reverseId": "p-jerusalem-talmud-pesachim-1.8.6--pesachim-20b.9_12",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Pesachim 1:8:6:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.1.8.6.1"
   },
   {
     "id": "p-pesachim-20b.10--pesachim-15a.3_4",

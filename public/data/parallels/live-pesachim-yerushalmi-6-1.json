@@ -70,7 +70,7 @@
     ]
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-6.1.2--pesachim-66a.1_13",
+    "id": "p-jerusalem-talmud-pesachim-6.1.2--pesachim-66a.11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -83,9 +83,41 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "66a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Pesachim 66a:1-13"
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Pesachim 66a:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.66a.11",
+    "reverseId": "p-pesachim-66a.11--jerusalem-talmud-pesachim-6.1.2",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Pesachim 6:1:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.6.1.2.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-6.1.2--pesachim-66a.4_6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "6:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Pesachim 6:1:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "66a",
+      "startSegment": 4,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 66a:4-6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -96,14 +128,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.66a.1-13",
-    "reverseId": "p-pesachim-66a.1_13--jerusalem-talmud-pesachim-6.1.2",
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.66a.4-6",
+    "reverseId": "p-pesachim-66a.4_6--jerusalem-talmud-pesachim-6.1.2",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Pesachim 4:13:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.13.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 6:1:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.6.1.2.1"
       }
     ]
   },
@@ -378,6 +415,70 @@
     "snippetId": "Tosefta Taanit (Lieberman) 1:8"
   },
   {
+    "id": "p-jerusalem-talmud-pesachim-6.1.4--pesachim-66a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "6:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Pesachim 6:1:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "66a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Pesachim 66a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.66a.6",
+    "reverseId": "p-pesachim-66a.6--jerusalem-talmud-pesachim-6.1.4",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 4:14:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.14.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-6.1.5--pesachim-66a.7_8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "6:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Pesachim 6:1:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "66a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Pesachim 66a:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.66a.7-8",
+    "reverseId": "p-pesachim-66a.7_8--jerusalem-talmud-pesachim-6.1.5",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 4:14:5",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.14.5"
+  },
+  {
     "id": "p-jerusalem-talmud-pesachim-6.1.5--tosefta-pesachim-lieberman-4.14",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -407,7 +508,46 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).4.14",
     "reverseId": null,
-    "snippetId": "Tosefta Pesachim (Lieberman) 4:14"
+    "snippetId": "Tosefta Pesachim (Lieberman) 4:14",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 4:14:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.14.5"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-pesachim-6.1.6--pesachim-66b.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "6:1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Pesachim 6:1:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "66b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Pesachim 66b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.66b.1",
+    "reverseId": "p-pesachim-66b.1--jerusalem-talmud-pesachim-6.1.6",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 4:14:7",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.14.7"
   },
   {
     "id": "p-jerusalem-talmud-pesachim-6.1.6--shir-hashirim-rabbah-1.2",
@@ -634,7 +774,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Menachot.66a.4",
     "reverseId": "p-menachot-66a.4--jerusalem-talmud-pesachim-6.1.9_10",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 6:1:10:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.6.1.10.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-6.1.9_10--sifrei-devarim-134.5",
@@ -700,6 +847,38 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-pesachim-6.1.11--menachot-63b.14",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "6:1",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Pesachim 6:1:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "63b",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Menachot 63b:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.63b.14",
+    "reverseId": "p-menachot-63b.14--jerusalem-talmud-pesachim-6.1.11",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 4:10:6",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.10.6"
+  },
+  {
     "id": "p-jerusalem-talmud-pesachim-6.1.11--shabbat-116b.7",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -731,7 +910,17 @@
     "snippetId": null,
     "alsoAttestedBy": [
       {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 4:10:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.10.6"
+      },
+      {
         "source": "yefeh-einayim"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 6:1:11:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.6.1.11.1"
       }
     ]
   },
@@ -763,7 +952,14 @@
     "sefariaUrl": "https://www.sefaria.org/Shabbat.133b.3",
     "reverseId": "p-shabbat-133b.3--jerusalem-talmud-pesachim-6.1.11",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 4:10:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.10.6"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-6.1.11--tosefta-pesachim-lieberman-4.10",
@@ -795,7 +991,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).4.10",
     "reverseId": null,
-    "snippetId": "Tosefta Pesachim (Lieberman) 4:10"
+    "snippetId": "Tosefta Pesachim (Lieberman) 4:10",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 4:10:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.10.6"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-6.1.12--menachot-63b.1_16",
@@ -1049,7 +1252,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Pesachim.59b.6",
     "reverseId": "p-pesachim-59b.6--jerusalem-talmud-pesachim-6.1.14",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 6:1:14:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.6.1.14.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-6.1.17--eruvin-103a.6_7",
@@ -1146,6 +1356,11 @@
     "alsoAttestedBy": [
       {
         "source": "yefeh-einayim"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 6:1:18:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.6.1.18.1"
       }
     ]
   },

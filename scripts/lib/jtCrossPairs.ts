@@ -98,19 +98,35 @@ export function applyJtCrossPairs(liveEntries: ParallelEntry[], bundles: Map<Tra
   });
 }
 
-/** Sefaria's links from Yerushalmi Shabbat to Bavli Berakhot, both ways. */
-export function buildJtBerakhotPairs(opts: {
-  rawDir: string;
-  ctx: BuildContext;
-  bundles: Map<TractateId, LiveTractateBundle>;
-  notes: BuildNotes;
-}): { entries: ParallelEntry[]; liveEntries: ParallelEntry[]; snippets: ExternalSnippet[] } {
-  const { rawDir, ctx, bundles, notes } = opts;
-  const out = { entries: [] as ParallelEntry[], liveEntries: [] as ParallelEntry[], snippets: [] as ExternalSnippet[] };
-  const pairs = readJtCrossPairs(rawDir);
-  if (!pairs) return out;
-  const bundle = bundles.get(pairs.tractate);
-  if (!bundle) throw new ReviewedPairError(`${JT_SHABBAT_CROSS_FILE}: no live snapshot for ${pairs.tractate}`);
+export interface JtBerakhotEntries {
+  entries: ParallelEntry[];
+  liveEntries: ParallelEntry[];
+  snippets: ExternalSnippet[];
+}
+
+/** One pair between a live Yerushalmi and Bavli Berakhot, with exact lines on both sides. */
+export interface JtBerakhotRow {
+  bavli: string;
+  yerushalmi: string;
+  options: Parameters<typeof pairEntries>[3];
+}
+
+/**
+ * Builds the rows of one live Yerushalmi in both directions: the live halakha points at Bavli Berakhot, and Bavli Berakhot
+ * points back as 'yerushalmi-other' through a static snippet from raw/jt-cache/ (D-088; also for the commentaries, D-092).
+ */
+export function buildBerakhotRows(
+  opts: { ctx: BuildContext; bundles: Map<TractateId, LiveTractateBundle>; notes: BuildNotes },
+  tractate: TractateId,
+  rows: JtBerakhotRow[],
+  source: { file: string; count: string },
+): JtBerakhotEntries {
+  const { ctx, bundles, notes } = opts;
+  const { file } = source;
+  const out: JtBerakhotEntries = { entries: [], liveEntries: [], snippets: [] };
+  if (rows.length === 0) return out;
+  const bundle = bundles.get(tractate);
+  if (!bundle) throw new ReviewedPairError(`${file}: no live snapshot for ${tractate}`);
   const resolver = new CompanionResolver(ctx, 'yerushalmi-other', {
     editions: [YERUSHALMI_EDITIONS.he, YERUSHALMI_EDITIONS.en],
     heTitle: YERUSHALMI_EDITIONS.he.versionTitle,
@@ -118,29 +134,39 @@ export function buildJtBerakhotPairs(opts: {
     truncate: false, // the whole range, as when it is loaded live
   });
   const snippets = new Map<string, ExternalSnippet>();
-  for (const p of pairs.berakhot) {
-    const link = bundle.links.yerushalmi.find((l) => l.category === 'Talmud' && l.anchorRef === p.yerushalmi && l.ref === p.from);
-    if (!link) throw new ReviewedPairError(`${JT_SHABBAT_CROSS_FILE}: Sefaria has no link ${p.yerushalmi} -> ${p.from}`);
-    const anchor = (corpus: BuildContext['bavli'], ref: string) => {
-      const span = parseTalmudRef(corpus, ref);
-      const pieces = span ? splitIntoPieces(corpus, span) : [];
-      if (!span || pieces.length !== 1) throw new ReviewedPairError(`${JT_SHABBAT_CROSS_FILE}: ${ref} is not a range inside one section`);
-      return { pieces, cap: capToFirstSection(corpus, span) };
-    };
-    for (const e of pairEntries('direct-talmud', anchor(ctx.bavli, p.to), anchor(bundle.yerushalmi, p.yerushalmi), { linkTypes: [link.type], note: null })) {
+  const anchor = (corpus: BuildContext['bavli'], ref: string) => {
+    const span = parseTalmudRef(corpus, ref);
+    const pieces = span ? splitIntoPieces(corpus, span) : [];
+    if (!span || pieces.length !== 1) throw new ReviewedPairError(`${file}: ${ref} is not a range inside one section`);
+    return { pieces, cap: capToFirstSection(corpus, span) };
+  };
+  for (const p of rows) {
+    for (const e of pairEntries('direct-talmud', anchor(ctx.bavli, p.bavli), anchor(bundle.yerushalmi, p.yerushalmi), p.options)) {
       if (e.sourceRef.corpus === 'yerushalmi') {
         out.liveEntries.push(e);
         continue;
       }
-      const r = resolver.resolve(e.targetRef.canonicalRef, TRACTATE_META[pairs.tractate].yerushalmiBook);
+      const r = resolver.resolve(e.targetRef.canonicalRef, TRACTATE_META[tractate].yerushalmiBook);
       if (!r.ok || r.target.canonicalRef !== e.targetRef.canonicalRef) {
-        throw new ReviewedPairError(`${JT_SHABBAT_CROSS_FILE}: no local text for ${e.targetRef.canonicalRef}; add its halakha to raw/jt-cache/`);
+        throw new ReviewedPairError(`${file}: no local text for ${e.targetRef.canonicalRef}; add its halakha to raw/jt-cache/`);
       }
       out.entries.push({ ...e, targetRef: r.target, snippetId: r.snippet.snippetId, sefariaUrl: r.snippet.sefariaUrl });
       snippets.set(r.snippet.snippetId, r.snippet);
     }
-    notes.count('jtCrossPairs.berakhot');
+    notes.count(source.count);
   }
   out.snippets.push(...snippets.values());
   return out;
+}
+
+/** Sefaria's links from Yerushalmi Shabbat to Bavli Berakhot, both ways. */
+export function buildJtBerakhotPairs(opts: { rawDir: string; ctx: BuildContext; bundles: Map<TractateId, LiveTractateBundle>; notes: BuildNotes }): JtBerakhotEntries {
+  const pairs = readJtCrossPairs(opts.rawDir);
+  if (!pairs) return { entries: [], liveEntries: [], snippets: [] };
+  const rows = pairs.berakhot.map((p) => {
+    const link = opts.bundles.get(pairs.tractate)?.links.yerushalmi.find((l) => l.category === 'Talmud' && l.anchorRef === p.yerushalmi && l.ref === p.from);
+    if (!link) throw new ReviewedPairError(`${JT_SHABBAT_CROSS_FILE}: Sefaria has no link ${p.yerushalmi} -> ${p.from}`);
+    return { bavli: p.to, yerushalmi: p.yerushalmi, options: { linkTypes: [link.type], note: null } };
+  });
+  return buildBerakhotRows(opts, pairs.tractate, rows, { file: JT_SHABBAT_CROSS_FILE, count: 'jtCrossPairs.berakhot' });
 }

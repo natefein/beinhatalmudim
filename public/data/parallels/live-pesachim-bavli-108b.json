@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-pesachim-108b.1_8--jerusalem-talmud-pesachim-10.1.11",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "108b",
-      "startSegment": 1,
-      "endSegment": 8,
-      "canonicalRef": "Pesachim 108b:1-8"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "10:1",
-      "startSegment": 11,
-      "endSegment": 11,
-      "canonicalRef": "Jerusalem Talmud Pesachim 10:1:11"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.10.1.11",
-    "reverseId": "p-jerusalem-talmud-pesachim-10.1.11--pesachim-108b.1_8",
-    "snippetId": null
-  },
-  {
     "id": "p-pesachim-108b.2--jerusalem-talmud-pesachim-10.1.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -59,7 +28,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.10.1.8",
     "reverseId": "p-jerusalem-talmud-pesachim-10.1.8--pesachim-108b.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 10:1:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.10.1.6"
+      }
+    ]
   },
   {
     "id": "p-pesachim-108b.2_6--jerusalem-talmud-shabbat-8.1.2",
@@ -125,6 +101,38 @@
     "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.8.1.5.1"
   },
   {
+    "id": "p-pesachim-108b.5--jerusalem-talmud-pesachim-10.1.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "108b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 108b:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "10:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Pesachim 10:1:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.10.1.8",
+    "reverseId": "p-jerusalem-talmud-pesachim-10.1.8--pesachim-108b.5",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 10:1:6",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.10.1.6"
+  },
+  {
     "id": "p-pesachim-108b.5--tosefta-pesachim-10.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -160,6 +168,44 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Pesachim 10:1:6",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.10.1.6"
+      }
+    ]
+  },
+  {
+    "id": "p-pesachim-108b.5_7--jerusalem-talmud-pesachim-10.1.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "108b",
+      "startSegment": 5,
+      "endSegment": 7,
+      "canonicalRef": "Pesachim 108b:5-7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "10:1",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Pesachim 10:1:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.10.1.11",
+    "reverseId": "p-jerusalem-talmud-pesachim-10.1.11--pesachim-108b.5_7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 10:1:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.10.1.7"
       }
     ]
   },

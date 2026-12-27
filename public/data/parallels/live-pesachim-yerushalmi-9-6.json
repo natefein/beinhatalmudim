@@ -344,6 +344,38 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-pesachim-9.6.12--yoma-62a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "9:6",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Pesachim 9:6:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "62a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Yoma 62a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.62a.6",
+    "reverseId": "p-yoma-62a.6--jerusalem-talmud-pesachim-9.6.12",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 9:12:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.9.12.1"
+  },
+  {
     "id": "p-jerusalem-talmud-pesachim-9.6.12--tosefta-pesachim-lieberman-9.12",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -373,6 +405,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).9.12",
     "reverseId": null,
-    "snippetId": "Tosefta Pesachim (Lieberman) 9:12"
+    "snippetId": "Tosefta Pesachim (Lieberman) 9:12",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 9:12:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.9.12.1"
+      }
+    ]
   }
 ]

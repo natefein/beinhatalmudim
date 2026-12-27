@@ -82,7 +82,7 @@ describe('Yerushalmi Shabbat and other Bavli tractates (D-088)', () => {
 
   it('builds the links to Bavli Berakhot as Sefaria links, with a snippet of the exact Yerushalmi line on the way back', () => {
     const snippets = new Map(result.snippets.map((s) => [s.snippetId, s]));
-    const curated = result.entries.filter((e) => e.targetRef.corpus === 'yerushalmi-other');
+    const curated = result.entries.filter((e) => e.targetRef.corpus === 'yerushalmi-other' && e.targetRef.book === JT);
     expect(curated).toHaveLength(pairs.berakhot.length);
     for (const p of pairs.berakhot) {
       const found = both(p.to, p.yerushalmi);

@@ -2,7 +2,7 @@
 // never reads what this writes except the two raw/mh-cache/ files noted below, so re-running it changes no output.
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only <group>[,<group>…]]
-//   groups: bavli, targets, snippets, berakhot, mareh-hapanim, shabbat-commentary, shabbat-cross, pesachim
+//   groups: bavli, targets, snippets, berakhot, mareh-hapanim, shabbat-commentary, shabbat-cross, pesachim, pesachim-cross
 //
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
@@ -31,6 +31,9 @@
 //   8. pesachim — for the commentaries on Pesachim: the 6 chapters of JT Pesachim not yet cached, with Guggenheimer's
 //                 notes, Mareh HaPanim on chapters 1-7 (Sefaria has none on 8-10), and the 50 Bavli Pesachim amudim that no
 //                 cache holds, Hebrew only -> raw/ye-sources/targets/ and raw/ye-sources/mareh-hapanim/pesachim-<chapter>.json
+//   9. pesachim-cross — the pages of other Bavli tractates that Guggenheimer, Mareh HaPanim and Tosefta Kifshutah cite on
+//                 Pesachim, those that Sefaria links to JT Pesachim, and the page after a cited or linked one. Hebrew only:
+//                 these tractates load live -> raw/ye-sources/targets/
 //
 // Requests are at least 400 ms apart and retried with back-off on 429 / 5xx; other failures are cached as
 // <file>.error.json (retry with --refetch-errors). --offline only reports what is missing. Sefaria headers come from
@@ -67,7 +70,7 @@ interface SefariaBody {
   versions?: { language?: string; versionTitle?: string; text?: unknown }[];
 }
 interface Job {
-  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim';
+  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross';
   label: string;
   /** Absolute cache path without ".json". */
   base: string;
@@ -662,6 +665,52 @@ const PESACHIM_AMUDIM = [
   '52a', '59b', '60a', '60b', '63a', '71b', '74b', '77a', '77b', '78a', '80b', '97b', '110b', '112a', '116b', '121b',
 ];
 
+/** Pages that Guggenheimer cites on Yerushalmi Pesachim and that no earlier batch fetched. */
+const PESACHIM_CROSS_CITED = [
+  'Arakhin 21a', 'Avodah Zarah 5b', 'Avodah Zarah 15a', 'Avodah Zarah 16a', 'Bava Batra 121a', 'Beitzah 4b', 'Bekhorot 2b', 'Bekhorot 15a',
+  'Bekhorot 33a', 'Bekhorot 33b', 'Bekhorot 35b', 'Bekhorot 39b', 'Chullin 39a', 'Chullin 101a', 'Chullin 118a', 'Chullin 129a',
+  'Eruvin 40b', 'Kiddushin 56b', 'Makkot 17a', 'Meilah 7a', 'Meilah 17b', 'Meilah 18a', 'Menachot 4a', 'Menachot 15a', 'Menachot 19a',
+  'Menachot 52a', 'Menachot 63b', 'Menachot 71a', 'Menachot 73a', 'Nazir 63b', 'Nedarim 36a', 'Niddah 44b', 'Niddah 66b', 'Sanhedrin 12a',
+  'Sanhedrin 47a', 'Shevuot 3b', 'Shevuot 11b', 'Shevuot 21a', 'Tamid 27a', 'Temurah 16a', 'Temurah 17a', 'Temurah 20a', 'Temurah 20b',
+  'Temurah 22b', 'Temurah 31a', 'Yoma 2b', 'Yoma 7a', 'Zevachim 7b', 'Zevachim 8a', 'Zevachim 8b', 'Zevachim 9a', 'Zevachim 9b',
+  'Zevachim 10a', 'Zevachim 11a', 'Zevachim 22b', 'Zevachim 23a', 'Zevachim 23b', 'Zevachim 29b', 'Zevachim 31a', 'Zevachim 34b',
+  'Zevachim 36b', 'Zevachim 37a', 'Zevachim 60a', 'Zevachim 82a', 'Zevachim 100b', 'Zevachim 101b', 'Zevachim 104b',
+];
+/** Pages that Mareh HaPanim or Tosefta Kifshutah cites on Pesachim, without a reference of Guggenheimer. */
+const PESACHIM_CROSS_COMMENTARY = [
+  'Arakhin 11b', 'Arakhin 14a', 'Avodah Zarah 66a', 'Bava Batra 11a', 'Bava Batra 96a', 'Bava Batra 96b', 'Bava Kamma 17a',
+  'Bava Metzia 23a', 'Bava Metzia 57a', 'Bava Metzia 63a', 'Bekhorot 7b', 'Bekhorot 15b', 'Bekhorot 59a', 'Bekhorot 59b', 'Chullin 2b',
+  'Chullin 4b', 'Chullin 6a', 'Chullin 6b', 'Chullin 11a', 'Chullin 23a', 'Chullin 64a', 'Chullin 74b', 'Chullin 77a', 'Chullin 101b',
+  'Chullin 103a', 'Chullin 115b', 'Chullin 117b', 'Chullin 121a', 'Chullin 129b', 'Chullin 135a', 'Eruvin 2a', 'Eruvin 62b', 'Eruvin 64b',
+  'Horayot 4a', 'Horayot 10b', 'Keritot 28a', 'Ketubot 17a', 'Kiddushin 41b', 'Kiddushin 57a', 'Kiddushin 57b', 'Makkot 11a', 'Meilah 13a',
+  'Meilah 17a', 'Menachot 5a', 'Menachot 9a', 'Menachot 21b', 'Menachot 26a', 'Menachot 48b', 'Menachot 49b', 'Menachot 53a',
+  'Menachot 57a', 'Menachot 58b', 'Menachot 66a', 'Menachot 66b', 'Menachot 71b', 'Menachot 87a', 'Menachot 95a', 'Moed Katan 26a',
+  'Nazir 23a', 'Nazir 55b', 'Nazir 61b', 'Nedarim 60a', 'Nedarim 77b', 'Niddah 24b', 'Niddah 61a', 'Niddah 61b', 'Rosh Hashanah 4a',
+  'Rosh Hashanah 5a', 'Rosh Hashanah 6b', 'Rosh Hashanah 30b', 'Sukkah 54b', 'Tamid 28b', 'Temurah 9a', 'Temurah 9b', 'Temurah 17b',
+  'Temurah 19a', 'Temurah 23a', 'Temurah 26a', 'Temurah 27a', 'Yevamot 60b', 'Yevamot 114a', 'Yevamot 114b', 'Yoma 2a', 'Yoma 29a',
+  'Yoma 29b', 'Yoma 51a', 'Yoma 64a', 'Zevachim 2a', 'Zevachim 13a', 'Zevachim 13b', 'Zevachim 24a', 'Zevachim 25b', 'Zevachim 35a',
+  'Zevachim 37b', 'Zevachim 49a', 'Zevachim 49b', 'Zevachim 74b', 'Zevachim 79a', 'Zevachim 82b', 'Zevachim 86a', 'Zevachim 89a',
+  'Zevachim 97b', 'Zevachim 100a', 'Zevachim 103b', 'Zevachim 104a', 'Zevachim 109a', 'Zevachim 111a', 'Zevachim 117b', 'Zevachim 118b',
+  'Zevachim 119b',
+];
+/** Pages that only a Sefaria link from Yerushalmi Pesachim names. */
+const PESACHIM_CROSS_LINKED = [
+  'Arakhin 21b', 'Avodah Zarah 49a', 'Avodah Zarah 64b', 'Bava Batra 94b', 'Bava Kamma 102a', 'Bekhorot 2a', 'Bekhorot 3a', 'Bekhorot 58a',
+  'Chullin 17b', 'Chullin 123b', 'Horayot 3a', 'Keritot 22a', 'Menachot 45b', 'Menachot 70b', 'Menachot 96a', 'Menachot 109b',
+  'Shevuot 24a', 'Sukkah 36b', 'Yevamot 70b', 'Zevachim 101a',
+];
+/** The page after one that he cites or that is linked, for a passage that runs over the page. */
+const PESACHIM_CROSS_NEXT = [
+  'Arakhin 22a', 'Avodah Zarah 6a', 'Avodah Zarah 15b', 'Avodah Zarah 17a', 'Avodah Zarah 49b', 'Avodah Zarah 65a', 'Avodah Zarah 73b',
+  'Bava Kamma 102b', 'Beitzah 5a', 'Bekhorot 3b', 'Bekhorot 34a', 'Bekhorot 40a', 'Bekhorot 58b', 'Chagigah 8b', 'Chullin 18a',
+  'Chullin 39b', 'Chullin 118b', 'Chullin 124a', 'Eruvin 9b', 'Eruvin 79b', 'Horayot 3b', 'Horayot 6a', 'Keritot 22b', 'Kiddushin 41a',
+  'Kiddushin 79a', 'Makkot 17b', 'Megillah 14b', 'Meilah 7b', 'Meilah 18b', 'Menachot 4b', 'Menachot 15b', 'Menachot 19b', 'Menachot 26b',
+  'Menachot 46a', 'Menachot 52b', 'Menachot 54b', 'Menachot 96b', 'Menachot 97b', 'Menachot 110a', 'Nazir 64a', 'Nedarim 36b',
+  'Nedarim 43b', 'Niddah 45a', 'Sanhedrin 13a', 'Sanhedrin 47b', 'Sanhedrin 71a', 'Sanhedrin 109a', 'Shevuot 4a', 'Shevuot 12a',
+  'Shevuot 21b', 'Sotah 41a', 'Temurah 16b', 'Temurah 19b', 'Temurah 21a', 'Temurah 31b', 'Yevamot 7b', 'Yevamot 43a', 'Yoma 3a',
+  'Yoma 7b', 'Zevachim 30a', 'Zevachim 60b', 'Zevachim 102a', 'Zevachim 105a', 'Zevachim 118a',
+];
+
 const guggenheimerChapter = (group: Job['group'], tractate: string, ch: number): Job => {
   const ref = `Jerusalem Talmud ${tractate} ${ch}`;
   return {
@@ -733,6 +782,7 @@ export function shabbatYeJobs(): Job[] {
   for (const ch of PESACHIM_CHAPTERS) jobs.push(guggenheimerChapter('pesachim', 'Pesachim', ch));
   for (let ch = 1; ch <= 7; ch++) jobs.push(marehHapanim('pesachim', 'Pesachim', ch));
   for (const amud of PESACHIM_AMUDIM) jobs.push(davidson('pesachim', `Pesachim ${amud}`, join(OUT, 'targets', slug(`Pesachim ${amud}`)))[0]!);
+  for (const ref of [...PESACHIM_CROSS_CITED, ...PESACHIM_CROSS_COMMENTARY, ...PESACHIM_CROSS_LINKED, ...PESACHIM_CROSS_NEXT]) jobs.push(davidson('pesachim-cross', ref, join(OUT, 'targets', slug(ref)))[0]!);
   return ONLY ? jobs.filter((j) => ONLY.includes(j.group)) : jobs;
 }
 

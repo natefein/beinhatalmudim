@@ -134,6 +134,38 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.8.7.4"
   },
   {
+    "id": "p-jerusalem-talmud-pesachim-9.3.3--pesachim-93b.7_9",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "9:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Pesachim 9:3:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "93b",
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Pesachim 93b:7-9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.93b.7-9",
+    "reverseId": "p-pesachim-93b.7_9--jerusalem-talmud-pesachim-9.3.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Pesachim 8:7:4",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.8.7.4"
+  },
+  {
     "id": "p-jerusalem-talmud-pesachim-9.3.3--tosefta-pesachim-lieberman-8.7",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -163,7 +195,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).8.7",
     "reverseId": null,
-    "snippetId": "Tosefta Pesachim (Lieberman) 8:7"
+    "snippetId": "Tosefta Pesachim (Lieberman) 8:7",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 8:7:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.8.7.4"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-9.3.4--pesachim-95b.1_18",
@@ -259,7 +298,7 @@
     "snippetId": "Seder Olam Rabbah 23"
   },
   {
-    "id": "p-jerusalem-talmud-pesachim-9.3.5--pesachim-95b.1_18",
+    "id": "p-jerusalem-talmud-pesachim-9.3.5--pesachim-95b.4_7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Pesachim",
@@ -272,9 +311,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "95b",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Pesachim 95b:1-18"
+      "startSegment": 4,
+      "endSegment": 7,
+      "canonicalRef": "Pesachim 95b:4-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -285,9 +324,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.95b.1-18",
-    "reverseId": "p-pesachim-95b.1_18--jerusalem-talmud-pesachim-9.3.5",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.95b.4-7",
+    "reverseId": "p-pesachim-95b.4_7--jerusalem-talmud-pesachim-9.3.5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 8:7:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.8.7.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-9.3.5--tosefta-pesachim-lieberman-8.7",

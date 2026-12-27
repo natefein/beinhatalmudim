@@ -2035,3 +2035,26 @@ Use this file to record finalized product choices, architectural trade-offs, and
 - **Totals:** **54,901** parallels (54,827 + 74) in **8,644** data files; *Tosefta Kifshutah* 2,076 entries, *Mareh HaPanim* 207, Guggenheimer 436, *Yefeh Einayim* 968; Tosefta links 11,764. `alsoAttestedBy` on **4,018** entries. Connections: 182 books, 4,326 edges, 36,914 connections (15,935 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
 - **Tests:** new `tests/liveToseftaKifshutah.test.ts` settles all 530 comments, checks both directions of every pair and mark and the four corrected links, and holds the *Yefeh Einayim* and Tosefta counts. **445/445** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** Lieberman sets the two Talmuds side by side for each halakhah of the Tosefta, so his comments confirm many pairs and add those that no index has.
+
+#### D-092: *Mareh HaPanim* and *Tosefta Kifshutah* on Pesachim
+
+- **Date:** 2026-12-27
+- **Extends:** D-052, D-061, D-081, D-084, D-085, D-088, D-089, D-090, D-091.
+- **Decision:**
+  - **Every comment is read.** *Mareh HaPanim* has 145 comments on JT Pesachim (chapters 1-7; Sefaria has none on 8-10), and Lieberman has 296 comments on Tosefta Pesachim that name both Talmuds. Each has a place in `raw/mareh-hapanim/pesachim-pairs.json` or `raw/tosefta-kifshutah/pesachim-pairs.json`.
+  - **80 new pairs with exact lines:** 32 credited to *Mareh HaPanim* and 48 to *Tosefta Kifshutah*. 72 are inside Pesachim. The other 8 lead to Berakhot (2), Sanhedrin (2), Shabbat, Moed Katan, Menachot and Yoma.
+  - **80 whole-page links get exact lines,** 32 by *Mareh HaPanim* and 48 by *Tosefta Kifshutah*. They stay Sefaria's links. 112 whole-page links inside Pesachim remain (192 before) and wait for the Guggenheimer pass.
+  - **Marks.** 24 other pairs get the mark of *Mareh HaPanim*, 52 that of *Tosefta Kifshutah*, and 31 existing Tosefta links that of *Tosefta Kifshutah*. No Tosefta target is new (D-052).
+  - **190 comments give no new link or mark:** 63 of *Mareh HaPanim* and 127 of *Tosefta Kifshutah* (34 of these are on pairs that name him already).
+  - **A commentary on a live Yerushalmi tractate may reach Bavli Berakhot.** 47b:5 ↔ JT 1:1:15 and 9a:23-24 ↔ JT 5:1:7 are built like the Sefaria links of D-088: the Berakhot side opens a static snippet from `raw/jt-cache/`. `buildBerakhotRows()` in `scripts/lib/jtCrossPairs.ts` serves both.
+  - **Nine new verified counterparts, 87 in all:** Pesachim 6b:12 ↔ 2:2:5, 29a:2 ↔ 2:2:12, 33a:9-11 ↔ 1:4:7, 45b:12 ↔ 3:2:2, 48b:10 ↔ 3:4:2, 63b:13-15 ↔ 5:4:5, 64a:4 ↔ 5:4:4, 64b:12 ↔ 5:5:4 and 70a:1 ↔ 6:4:2.
+  - **Five pairs with an alignment exception, 28 rows in all:** 8a:1 ↔ 1:1:3 (the neighbour 1:1:4 is linked to the same line), and 73b:2-3 ↔ 7:9:2, 82b:12-13 ↔ 7:9:2, 96a:4-5 ↔ 9:5:2 and 98a:4-6 ↔ 9:7:2, whose neighbour is the mishnah that both passages discuss. 82b:12-13 needs the row in one direction only.
+  - **Left out:** 45b:17 ↔ 2:6:3. The Bavli asks when spoiled bread must still be removed, and the Yerushalmi speaks of a poultice that has gone bad.
+  - **Two comments wait, and nothing is guessed.** *Mareh HaPanim* 4:3:2:1 names only a chapter of Avodah Zarah, and *Tosefta Kifshutah* 2:21:1 needs Menachot 23b, which is not cached.
+  - **One older row follows its link.** The *Tosefta Kifshutah* list on Berakhot names Pesachim 99b ↔ JT 10:1:2. That link now covers 99b:2-5, so the row does too.
+  - **Six looser pairs stay, and are listed in `TASKS.md`** with two Sefaria links that look off by some lines and one link that is given twice.
+  - **Audit texts.** `raw/jt-cache/` has 64 more amudim and 22 halakhot of Pesachim, and `bavli-pages.json` has 15 more pages (101), so every new and narrowed pair is scored (D-089).
+  - **Fetch.** `scripts/fetch-shabbat-ye-texts.ts` has a `pesachim-cross` group: the pages of other tractates that the three commentaries cite on Pesachim or that Sefaria links to it.
+- **Totals:** **55,061** parallels (54,901 + 160) in **8,646** data files (two new snippets); *Tosefta Kifshutah* 2,172 entries, *Mareh HaPanim* 271, Guggenheimer 436, *Yefeh Einayim* 968; Tosefta links 11,764. `alsoAttestedBy` on **4,298** entries. Connections: 182 books, 4,327 edges, 36,994 connections (16,007 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
+- **Tests:** new `tests/livePesachimCommentaries.test.ts` settles both lists, checks both directions of every pair, narrowed link and mark, the two Berakhot snippets and what is left out, and holds the *Yefeh Einayim* and Tosefta counts. **457/457** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** Both commentaries set the two Talmuds side by side, so they give exact lines where the index has only a page, and add pairs that it does not have.

@@ -53,8 +53,8 @@ import { ToseftaStrategy } from './strategies/toseftaStrategy';
 import { YefehEinayimStrategy } from './strategies/yefehEinayimStrategy';
 import { applyReviewedPairs } from './lib/reviewedPairs';
 import { attachGuggenheimerAttestations, buildGuggenheimerCrossEntries } from './lib/guggenheimerCross';
-import { applyLiveMhpPairs, applyMhpReviewedPairs, attachLiveMhpAttestations, attachMhpAttestations, buildMhpCrossEntries } from './lib/marehHapanimReviewed';
-import { applyLiveTkPairs, applyTkReviewedPairs, attachLiveTkAttestations, attachTkAttestations, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
+import { applyLiveMhpPairs, applyMhpReviewedPairs, attachLiveMhpAttestations, attachMhpAttestations, buildLiveMhpBerakhotPairs, buildMhpCrossEntries } from './lib/marehHapanimReviewed';
+import { applyLiveTkPairs, applyTkReviewedPairs, attachLiveTkAttestations, attachTkAttestations, buildLiveTkBerakhotPairs, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
 import { applyJtCrossPairs, buildJtBerakhotPairs } from './lib/jtCrossPairs';
 import { applyLiveReviewedPairs, attachLiveGuggenheimerAttestations } from './lib/liveReviewedPairs';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
@@ -524,15 +524,18 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   );
   // D-088: Sefaria's links from Yerushalmi Shabbat to Bavli Berakhot, with exact lines and a static snippet on the way back.
   const jtBerakhot = buildJtBerakhotPairs({ rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes });
-  for (const s of jtBerakhot.snippets) snippetMap.set(s.snippetId, s);
-  const dedupedBerakhot = deduplicateAdjacentToseftaEditions([...reviewed, ...jtBerakhot.entries], remediationLookup, notes);
+  // D-092: the pairs to Bavli Berakhot that the commentaries on another Yerushalmi tractate name.
+  const berakhotOpts = { rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes };
+  const toBerakhot = [jtBerakhot, ...buildLiveMhpBerakhotPairs(berakhotOpts), ...buildLiveTkBerakhotPairs(berakhotOpts)];
+  for (const s of toBerakhot.flatMap((b) => b.snippets)) snippetMap.set(s.snippetId, s);
+  const dedupedBerakhot = deduplicateAdjacentToseftaEditions([...reviewed, ...toBerakhot.flatMap((b) => b.entries)], remediationLookup, notes);
   // D-087: the same lists for live tractates, one file for each tractate.
   const reviewedLive = applyLiveReviewedPairs(correctedLive, liveBaseline.bundles, opts.rawDir, notes);
   // D-088: the same for the links from Yerushalmi Shabbat to the other Bavli tractates.
-  const crossLive = [...applyJtCrossPairs(reviewedLive, liveBaseline.bundles, opts.rawDir, notes), ...jtBerakhot.liveEntries];
-  // D-090: Mareh HaPanim on Yerushalmi Shabbat.
+  const crossLive = [...applyJtCrossPairs(reviewedLive, liveBaseline.bundles, opts.rawDir, notes), ...toBerakhot.flatMap((b) => b.liveEntries)];
+  // D-090, D-092: Mareh HaPanim on Yerushalmi Shabbat and Pesachim.
   const mhpLive = applyLiveMhpPairs(crossLive, liveBaseline.bundles, opts.rawDir, notes);
-  // D-091: Tosefta Kifshutah on Shabbat.
+  // D-091, D-092: Tosefta Kifshutah on Shabbat and Pesachim.
   const tkLive = applyLiveTkPairs(mhpLive, liveBaseline.bundles, opts.rawDir, notes);
   const dedupedLive = deduplicateAdjacentToseftaEditions(tkLive, remediationLookup, notes);
 

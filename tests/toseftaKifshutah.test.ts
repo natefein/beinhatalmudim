@@ -125,9 +125,9 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
     }
   });
 
-  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry TK credit only from a reviewed comment on Berakhot or Shabbat (D-042, D-043, D-084, D-085, D-091)', () => {
+  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry TK credit only from a reviewed comment on Berakhot, Shabbat or Pesachim (D-042, D-043, D-084, D-085, D-091, D-092)', () => {
     const credited: string[] = [];
-    const fromShabbat: string[] = [];
+    const fromLive: string[] = [];
     const postLieberman = [
       'sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot',
       'zevachim', 'menachot', 'chullin', 'bekhorot', 'arakhin', 'temurah', 'keritot', 'meilah', 'tamid', 'niddah',
@@ -142,9 +142,9 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
         for (const e of JSON.parse(files.get(p)!) as ParallelEntry[]) {
           const refs = [e.provenance === 'tosefta-kifshutah' ? e.provenanceRef : undefined, e.alsoAttestedBy?.find((x) => x.source === 'tosefta-kifshutah')?.ref].filter((r) => r != null);
           for (const ref of refs) {
-            expect(ref, e.id).toMatch(/^Tosefta Kifshutah on (Berakhot|Shabbat) \d+:\d+:\d+$/);
+            expect(ref, e.id).toMatch(/^Tosefta Kifshutah on (Berakhot|Shabbat|Pesachim) \d+:\d+:\d+$/);
             expect(reviewedRefs.has(ref!), e.id).toBe(true);
-            (ref!.includes('Shabbat') ? fromShabbat : credited).push(e.id);
+            (ref!.includes('on Berakhot ') ? credited : fromLive).push(e.id);
           }
         }
       }
@@ -162,10 +162,10 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
       'p-niddah-8a.16_17--y-5.2.10',
       'p-zevachim-20b.1_17--jerusalem-talmud-yoma-3.2.6',
     ]);
-    // D-091: the pairs of these tractates that his comments on Shabbat confirm.
+    // D-091, D-092: the pairs of these tractates that his comments on Shabbat and on Pesachim confirm.
     const book = (b: string) => b.replace(/ \d+[ab]:.*$/, '').toLowerCase().replace(/ /g, '-');
     const expected = liveReviewed.flatMap(({ lists }) => [...lists.pairs, ...lists.corroborated]).filter((p) => (postLieberman as readonly string[]).includes(book(p.bavli)));
-    expect(fromShabbat).toHaveLength(expected.length);
+    expect(fromLive).toHaveLength(expected.length);
     expect(expected.length).toBeGreaterThan(5);
   });
 

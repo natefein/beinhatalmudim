@@ -44,6 +44,14 @@ const PUBLIC_DATA = join(ROOT, 'public', 'data');
 const PARALLELS_DIR = join(PUBLIC_DATA, 'parallels');
 const RAW_DIR = join(ROOT, 'raw');
 const AUDIT_DIR = join(RAW_DIR, 'audits');
+/** Hebrew lines in raw/jt-cache/ that the build never reads (D-088, D-089, D-092). */
+const AUDIT_ONLY_TEXTS = [
+  'bavli-pages.json',
+  'bavli-shabbat-amudim.json',
+  'yerushalmi-shabbat-halakhot.json',
+  'bavli-pesachim-amudim.json',
+  'yerushalmi-pesachim-halakhot.json',
+];
 
 type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim' | 'mareh-hapanim' | 'guggenheimer';
 const ALL_CATEGORIES: readonly ParallelCategory[] = [
@@ -330,12 +338,12 @@ class OfflineTextStore {
         }
       }
       // Fallback for texts that only this audit needs, in Hebrew lines without vowels: other Bavli tractates (D-088) and the
-      // amudim of Bavli Shabbat and halakhot of JT Shabbat that raw/tk-cache/ and raw/mh-cache/ lack (D-089). The build
+      // amudim and halakhot of Shabbat (D-089) and Pesachim (D-092) that raw/tk-cache/ and raw/mh-cache/ lack. The build
       // never reads these files.
       if (!segs) {
         this.auditOnlyTexts ??= Object.assign(
           {},
-          ...['bavli-pages.json', 'bavli-shabbat-amudim.json', 'yerushalmi-shabbat-halakhot.json'].map((f) => readJson<{ pages: Record<string, string[]> }>(join(RAW_DIR, 'jt-cache', f))?.pages ?? {}),
+          ...AUDIT_ONLY_TEXTS.map((f) => readJson<{ pages: Record<string, string[]> }>(join(RAW_DIR, 'jt-cache', f))?.pages ?? {}),
         ) as Record<string, string[]>;
         const book = talmud === 'bavli' ? TRACTATE_META[tractate].bavliBook : TRACTATE_META[tractate].yerushalmiBook;
         segs = this.auditOnlyTexts[`${book} ${sectionId}`]?.map((s) => plainText(cleanHebrewText(s))) ?? null;

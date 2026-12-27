@@ -11,8 +11,8 @@
 // `comments` names his comments (chapter:halakhah:segment:comment); the first is the one that is linked. References only,
 // no prose (D-081).
 //
-// raw/mareh-hapanim/<tractate>-pairs.json is the same for a live tractate (D-090: Shabbat, 328 comments). Its pairs go to
-// the live files; one file holds the pairs to its own Bavli and to the other live tractates.
+// raw/mareh-hapanim/<tractate>-pairs.json is the same for a live tractate (D-090: Shabbat, 328 comments; D-092:
+// Pesachim, 145). Its pairs go to the live files, and a pair with Bavli Berakhot goes to both sides; one file holds the pairs to its own Bavli and to the other live tractates.
 
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -21,9 +21,9 @@ import { TRACTATE_META, type TractateId, isCuratedTractate } from '../../src/app
 import type { ParallelEntry } from '../../src/core/types';
 import type { LiveTractateBundle } from '../build-live-tractate-parallels';
 import type { BuildContext, BuildNotes } from '../strategies/strategy.interface';
-import { type CommentaryLists, type CommentarySource, applyCommentaryPairs, attachCommentaryWitness, buildCommentaryCross, commentaryCredit } from './commentaryPairs';
+import { type CommentaryLists, type CommentarySource, applyCommentaryPairs, attachCommentaryWitness, buildCommentaryCross, commentaryCredit, inBerakhot } from './commentaryPairs';
 import type { CrossEntries } from './guggenheimerCross';
-import { applyPairListsByBook } from './jtCrossPairs';
+import { type JtBerakhotEntries, applyPairListsByBook, buildBerakhotRows } from './jtCrossPairs';
 import { reviewedPairKeys } from './reviewedPairs';
 
 export const MHP_REVIEWED_FILE = join('mareh-hapanim', 'berakhot-pairs.json');
@@ -120,7 +120,7 @@ export function liveMhpPairKeys(rawDir: string): Set<string> {
 export function applyLiveMhpPairs(liveEntries: ParallelEntry[], bundles: Map<TractateId, LiveTractateBundle>, rawDir: string, notes: BuildNotes): ParallelEntry[] {
   return readLiveMhpReviewed(rawDir).reduce(
     (entries, { source, lists }) =>
-      applyPairListsByBook(entries, bundles, lists.tractate, { reanchored: lists.reanchored, dropped: [], added: lists.pairs }, notes, {
+      applyPairListsByBook(entries, bundles, lists.tractate, { reanchored: lists.reanchored, dropped: [], added: lists.pairs.filter((p) => !inBerakhot(p)) }, notes, {
         file: source.file,
         provenance: source.provenance,
         credit: (row) => commentaryCredit(source, row),
@@ -128,6 +128,17 @@ export function applyLiveMhpPairs(liveEntries: ParallelEntry[], bundles: Map<Tra
       }),
     liveEntries,
   );
+}
+
+/** His pairs from a live Yerushalmi to Bavli Berakhot, with a static snippet on the way back (D-092). */
+export function buildLiveMhpBerakhotPairs(opts: { rawDir: string; ctx: BuildContext; bundles: Map<TractateId, LiveTractateBundle>; notes: BuildNotes }): JtBerakhotEntries[] {
+  return readLiveMhpReviewed(opts.rawDir).map(({ source, lists }) => {
+    const rows = lists.pairs.filter(inBerakhot).map((p) => {
+      const credit = commentaryCredit(source, p);
+      return { ...p, options: { linkTypes: [], note: null, provenance: source.provenance, provenanceRef: credit.ref, provenanceUrl: credit.url } };
+    });
+    return buildBerakhotRows(opts, lists.tractate, rows, { file: source.file, count: `${source.counter}.berakhot` });
+  });
 }
 
 /** Adds him as a witness on both sides of the live pairs that he sets side by side; runs after the final merge. */
