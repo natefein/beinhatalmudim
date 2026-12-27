@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-pesachim-93b.1_17--jerusalem-talmud-pesachim-9.1.1",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "93b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Pesachim 93b:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "9:1",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Jerusalem Talmud Pesachim 9:1:1"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.9.1.1",
-    "reverseId": "p-jerusalem-talmud-pesachim-9.1.1--pesachim-93b.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-pesachim-93b.1_17--jerusalem-talmud-yoma-3.2.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -59,37 +28,6 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yoma.3.2.3",
     "reverseId": "p-jerusalem-talmud-yoma-3.2.3--pesachim-93b.1_17",
-    "snippetId": null
-  },
-  {
-    "id": "p-pesachim-93b.3--jerusalem-talmud-pesachim-9.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "93b",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Pesachim 93b:3"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "9:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Pesachim 9:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.9.2.2",
-    "reverseId": "p-jerusalem-talmud-pesachim-9.2.2--pesachim-93b.3",
     "snippetId": null
   },
   {
@@ -306,14 +244,20 @@
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [],
+    "linkTypes": [
+      "related passage"
+    ],
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.9.2.2",
     "reverseId": "p-jerusalem-talmud-pesachim-9.2.2--pesachim-93b.14",
     "snippetId": null,
-    "provenance": "tosefta-kifshutah",
-    "provenanceRef": "Tosefta Kifshutah on Pesachim 8:2:1",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.8.2.1"
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 8:2:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.8.2.1"
+      }
+    ]
   }
 ]

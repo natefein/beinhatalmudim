@@ -141,37 +141,6 @@
     ]
   },
   {
-    "id": "p-pesachim-61a.8--jerusalem-talmud-pesachim-5.3.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "61a",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Pesachim 61a:8"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "5:3",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Pesachim 5:3:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.5.3.2",
-    "reverseId": "p-jerusalem-talmud-pesachim-5.3.2--pesachim-61a.8",
-    "snippetId": null
-  },
-  {
     "id": "p-pesachim-61a.8_9--pesachim-78b.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -234,5 +203,36 @@
     "reverseId": "p-zevachim-23a.2--pesachim-61a.8_9",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-61a.8_10--jerusalem-talmud-pesachim-5.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "61a",
+      "startSegment": 8,
+      "endSegment": 10,
+      "canonicalRef": "Pesachim 61a:8-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "5:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Pesachim 5:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.5.3.2",
+    "reverseId": "p-jerusalem-talmud-pesachim-5.3.2--pesachim-61a.8_10",
+    "snippetId": null
   }
 ]

@@ -62,14 +62,14 @@
     "snippetId": null
   },
   {
-    "id": "p-pesachim-23a.1_17--jerusalem-talmud-pesachim-2.1.5",
+    "id": "p-pesachim-23a.7_9--jerusalem-talmud-pesachim-2.1.5",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "23a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Pesachim 23a:1-17"
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Pesachim 23a:7-9"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -89,38 +89,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.2.1.5",
-    "reverseId": "p-jerusalem-talmud-pesachim-2.1.5--pesachim-23a.1_17",
-    "snippetId": null
-  },
-  {
-    "id": "p-pesachim-23a.1_17--jerusalem-talmud-pesachim-2.1.9",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "23a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Pesachim 23a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "2:1",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Jerusalem Talmud Pesachim 2:1:9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.2.1.9",
-    "reverseId": "p-jerusalem-talmud-pesachim-2.1.9--pesachim-23a.1_17",
+    "reverseId": "p-jerusalem-talmud-pesachim-2.1.5--pesachim-23a.7_9",
     "snippetId": null
   },
   {
@@ -249,5 +218,36 @@
     "reverseId": "p-beitzah-21a.15--pesachim-23a.15_16",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-23a.15_16--jerusalem-talmud-pesachim-2.1.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "23a",
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Pesachim 23a:15-16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "2:1",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Pesachim 2:1:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.2.1.9",
+    "reverseId": "p-jerusalem-talmud-pesachim-2.1.9--pesachim-23a.15_16",
+    "snippetId": null
   }
 ]

@@ -1,5 +1,5 @@
-// Guggenheimer inside Shabbat (D-087): the reviewed lists of a live tractate are applied exactly, no Yefeh Einayim citation
-// is lost when a whole-amud link is narrowed, and only references are published.
+// Guggenheimer inside Shabbat (D-087) and inside Pesachim (D-093): the reviewed lists of a live tractate are applied
+// exactly, no Yefeh Einayim citation is lost when a whole-amud link is narrowed, and only references are published.
 
 import { resolve } from 'node:path';
 
@@ -12,11 +12,14 @@ import { DROP_CODES } from '../scripts/lib/reviewedPairs';
 import type { ParallelEntry } from '../src/core/types';
 
 const RAW = resolve(__dirname, '..', 'raw');
-const JT = 'Jerusalem Talmud Shabbat';
-const { file, pairs } = readLiveReviewedPairs(RAW)[0]!;
+const FILES = readLiveReviewedPairs(RAW);
+const TRACTATES = [
+  { id: 'shabbat', book: 'Shabbat', counts: { reanchored: 302, dropped: 60, added: 17, attested: 22, rejected: 25 } },
+  { id: 'pesachim', book: 'Pesachim', counts: { reanchored: 97, dropped: 28, added: 10, attested: 13, rejected: 24 } },
+].map((t) => ({ ...t, ...FILES.find((f) => f.pairs.tractate === t.id)! }));
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
-/** "Bavli ref|Yerushalmi ref" of every direct link inside Shabbat, with its entries (one for each direction). */
+/** "Bavli ref|Yerushalmi ref" of every direct link inside one of these tractates, with its entries (one for each direction). */
 let links: Map<string, ParallelEntry[]>;
 
 beforeAll(() => {
@@ -25,7 +28,7 @@ beforeAll(() => {
   links = new Map();
   for (const e of result.liveEntries) {
     const [b, y] = e.sourceRef.corpus === 'bavli' ? [e.sourceRef, e.targetRef] : [e.targetRef, e.sourceRef];
-    if (e.category !== 'direct-talmud' || b.book !== 'Shabbat' || y.book !== JT) continue;
+    if (e.category !== 'direct-talmud' || y.book !== `Jerusalem Talmud ${b.book}`) continue;
     const key = `${b.canonicalRef}|${y.canonicalRef}`;
     links.set(key, [...(links.get(key) ?? []), e]);
   }
@@ -40,17 +43,15 @@ const both = (bavli: string, yerushalmi: string) => {
 };
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
-describe('Guggenheimer inside Shabbat (D-087)', () => {
-  it('has one reviewed file, with a code and a reason for every dropped link and every reference that made no pair', () => {
-    expect(readLiveReviewedPairs(RAW)).toHaveLength(1);
-    expect(file).toMatch(/shabbat-pairs\.json$/);
-    expect(Object.fromEntries((['reanchored', 'dropped', 'added', 'attested', 'rejected'] as const).map((k) => [k, pairs[k].length]))).toEqual({
-      reanchored: 302,
-      dropped: 60,
-      added: 17,
-      attested: 22,
-      rejected: 25,
-    });
+it('has one reviewed file for each tractate', () => {
+  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['pesachim-pairs.json', 'shabbat-pairs.json']);
+});
+
+describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093)', ({ book, counts, pairs }) => {
+  const inside = () => [...links.values()].flat().filter((e) => e.sourceRef.book === book || e.targetRef.book === book);
+
+  it('has a code and a reason for every dropped link and every reference that made no pair', () => {
+    expect(Object.fromEntries((['reanchored', 'dropped', 'added', 'attested', 'rejected'] as const).map((k) => [k, pairs[k].length]))).toEqual(counts);
     for (const d of pairs.dropped) expect(DROP_CODES).toContain(d.code);
     for (const r of pairs.rejected) expect(LIVE_REJECT_CODES).toContain(r.code);
     for (const r of [...pairs.dropped, ...pairs.rejected]) expect(r.reason.length, r.yerushalmi).toBeGreaterThan(20);
@@ -74,17 +75,21 @@ describe('Guggenheimer inside Shabbat (D-087)', () => {
     for (const a of pairs.added) {
       for (const e of both(a.bavli, a.yerushalmi)) {
         expect([e.provenance, e.provenanceRef, e.note, e.sourceAnchor], e.id).toEqual(['guggenheimer', `Guggenheimer on ${a.yerushalmi}`, null, null]);
-        expect(e.provenanceUrl).toMatch(/^https:\/\/www\.sefaria\.org\/Jerusalem_Talmud_Shabbat\.\d+\.\d+\.\d+$/);
+        expect(e.provenanceUrl).toMatch(new RegExp(`^https://www\\.sefaria\\.org/Jerusalem_Talmud_${book}\\.\\d+\\.\\d+\\.\\d+$`));
       }
     }
   });
 
   it('adds him as second witness only to pairs that Sefaria does not have', () => {
     for (const a of pairs.attested) for (const e of both(a.bavli, a.yerushalmi)) expect(marks(e), e.id).toContain('guggenheimer');
-    const credited = [...links.values()].flat().filter((e) => marks(e).includes('guggenheimer'));
+    const credited = inside().filter((e) => marks(e).includes('guggenheimer'));
     expect(credited).toHaveLength(2 * pairs.attested.length);
-    for (const e of credited) expect(['yefeh-einayim', 'tosefta-kifshutah']).toContain(e.provenance);
+    for (const e of credited) expect(['yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim']).toContain(e.provenance);
   });
+});
+
+describe('Yefeh Einayim behind the narrowed links of Shabbat (D-087)', () => {
+  const { pairs } = TRACTATES[0]!;
 
   it('keeps every Yefeh Einayim citation: each narrowed link still holds the line that he cites', () => {
     const narrowed = new Set(pairs.reanchored.map((r) => `${r.to}|${r.yerushalmi}`));
@@ -104,5 +109,35 @@ describe('Guggenheimer inside Shabbat (D-087)', () => {
     expect(checked).toBe(130);
     const coverage = JSON.parse(JSON.stringify(result.files.get('coverage.json'))) as { tractates: { id: string; sources: { yefehEinayim: { count: number } } }[] };
     expect(coverage.tractates.find((t) => t.id === 'shabbat')!.sources.yefehEinayim.count).toBe(646);
+  });
+});
+
+describe('Pesachim after his notes (D-093)', () => {
+  const at = (yerushalmi: string) => [...links].filter(([k]) => k.endsWith(`|Jerusalem Talmud Pesachim ${yerushalmi}`)).map(([k]) => k.split('|')[0]);
+
+  it('leaves no link inside Pesachim on a whole page', () => {
+    const last = new Map<string, number>();
+    for (const e of result.liveEntries) {
+      if (e.sourceRef.book === 'Pesachim') last.set(e.sourceRef.sectionId, Math.max(last.get(e.sourceRef.sectionId) ?? 0, e.sourceRef.endSegment ?? 0));
+    }
+    for (const r of TRACTATES[1]!.pairs.reanchored) {
+      const [, amud, end] = r.from.match(/^Pesachim (\d+[ab]):1-(\d+)$/) ?? [];
+      if (amud) last.set(amud, Math.max(last.get(amud) ?? 0, Number(end)));
+    }
+    const pages = [...links.keys()].filter((k) => {
+      const [, amud, end] = k.match(/^Pesachim (\d+[ab]):1-(\d+)\|/) ?? [];
+      return amud !== undefined && Number(end) >= last.get(amud)!;
+    });
+    expect(pages).toEqual([]);
+  });
+
+  it('corrects the Sefaria links that were off by some lines, and keeps one link to 59a', () => {
+    expect(at('9:2:2')).toContain('Pesachim 93b:14');
+    expect(at('9:2:2')).not.toContain('Pesachim 93b:3');
+    expect(at('7:8:2')).toEqual(expect.arrayContaining(['Pesachim 81b:22', 'Pesachim 82a:5-7']));
+    expect(at('7:8:2')).toHaveLength(2);
+    expect(at('5:1:6')).not.toContain('Pesachim 59a:1');
+    expect(at('5:1:6-7')).toEqual(['Pesachim 59a:1']);
+    for (const e of both('Pesachim 93b:14', 'Jerusalem Talmud Pesachim 9:2:2')) expect([e.provenance ?? 'sefaria', marks(e)], e.id).toEqual(['sefaria', ['tosefta-kifshutah']]);
   });
 });

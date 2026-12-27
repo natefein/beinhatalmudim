@@ -387,7 +387,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:bekhorot--yerushalmi:shabbat': 1, // D-091
       'bavli:sanhedrin--yerushalmi:pesachim': 3, // D-092
       'bavli:zevachim--yerushalmi:pesachim': 4, // D-092
-      'bavli:menachot--yerushalmi:pesachim': 1, // D-092
+      'bavli:menachot--yerushalmi:pesachim': 2, // D-092, D-093
       'bavli:chullin--yerushalmi:pesachim': 1, // D-092
       'bavli:temurah--yerushalmi:pesachim': 1, // D-092
     };

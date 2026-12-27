@@ -2058,3 +2058,24 @@ Use this file to record finalized product choices, architectural trade-offs, and
 - **Totals:** **55,061** parallels (54,901 + 160) in **8,646** data files (two new snippets); *Tosefta Kifshutah* 2,172 entries, *Mareh HaPanim* 271, Guggenheimer 436, *Yefeh Einayim* 968; Tosefta links 11,764. `alsoAttestedBy` on **4,298** entries. Connections: 182 books, 4,327 edges, 36,994 connections (16,007 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
 - **Tests:** new `tests/livePesachimCommentaries.test.ts` settles both lists, checks both directions of every pair, narrowed link and mark, the two Berakhot snippets and what is left out, and holds the *Yefeh Einayim* and Tosefta counts. **457/457** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** Both commentaries set the two Talmuds side by side, so they give exact lines where the index has only a page, and add pairs that it does not have.
+
+#### D-093: Guggenheimer inside Pesachim
+
+- **Date:** 2026-12-27
+- **Extends:** D-052, D-081, D-087, D-089, D-092.
+- **Decision:**
+  - **Every reference is read.** His notes on JT Pesachim name 246 pairs of a Yerushalmi segment and an amud of Bavli Pesachim. These, and all 112 whole-page Sefaria links that were left inside Pesachim, have a place in `raw/guggenheimer/pesachim-pairs.json`.
+  - **85 whole-page links get exact lines, and 27 are dropped.** They stay Sefaria's links. No link inside Pesachim opens a whole page any more (192 before D-092).
+  - **28 links dropped, each with a code and a reason:** 13 `wrong-page`, 8 `duplicate`, 7 `not-a-parallel`. The 28th is 59a:1 ↔ 5:1:6, which repeats 59a:1 ↔ 5:1:6-7. The marks of *Tosefta Kifshutah* and *Mareh HaPanim* are on the link that stays.
+  - **12 Sefaria links move to the lines that match:** 9a:11 ↔ 1:3:4, 29a:12 ↔ 1:4:7, 20b:16-18 ↔ 1:8:7, 27b:10-12 ↔ 2:1:15, 42b:4-6 ↔ 3:1:5, 61a:8-10 ↔ 5:3:2, 62b:8-11 ↔ 5:3:5, 118a:2-3 ↔ 5:7:2, 74a:6-7 ↔ 7:1:7, 84b:4 ↔ 7:2:7, 81b:22 ↔ 7:8:2 and 93b:14 ↔ 9:2:2. The last was a *Tosefta Kifshutah* pair in D-092, and is now Sefaria's link with his mark.
+  - **10 new pairs credited to him:** 15a:2 ↔ 1:6:2, 38b:2-4 ↔ 2:4:9, 58a:3-5 ↔ 5:1:2, 74a:2 ↔ 7:2:2, 75a:4-9 ↔ 7:2:3, 16b:7-9 ↔ 7:5:4, 16b:7-9 ↔ 7:7:9, 84b:5-7 ↔ 7:10:2, 86b:1-2 ↔ 7:13:3 and 88b:7 ↔ 8:2:2. Where his printed page is wrong, `citedAs` keeps it.
+  - **13 second-witness marks,** only on pairs that Sefaria does not have. He may now be second witness on a *Mareh HaPanim* pair too, as on those of *Yefeh Einayim* and *Tosefta Kifshutah*. On a pair that Sefaria links he gets no mark, also where its link runs over two amudim.
+  - **24 references make no pair:** 14 `duplicate`, 5 `background`, 4 `wrong-page`, 1 `not-a-parallel`.
+  - **The two comments that waited in D-092 are settled.** *Tosefta Kifshutah* 2:21:1 gives the pair Menachot 23b:20-22 ↔ JT 2:4:10. *Mareh HaPanim* 4:3:2:1 is a mark on Sefaria's Avodah Zarah 14b:11 ↔ JT 4:3:2-4.
+  - **Six new verified counterparts, 93 in all:** Pesachim 35b:1 ↔ 2:7:6, 48b:10 ↔ 3:4:3, 43a:8 ↔ 3:5:2, 74a:2-4 ↔ 7:1:2, 66b:10 ↔ 7:4:3 and 115a:1-2 ↔ 10:3:2.
+  - **One pair with an alignment exception, 30 rows in all:** 55a:6-7 ↔ 4:6:2, in both directions. The neighbour 4:6:1 is the mishnah that both passages discuss.
+  - **Found, not built:** 65b:1 ↔ 5:8:3 is a clear match that no source gives. It is listed in `TASKS.md`.
+  - **Fetch.** The `pesachim-cross` group also takes Menachot 23a, 23b and 24a. `raw/jt-cache/bavli-pages.json` has two more pages (103).
+- **Totals:** **55,019** parallels (55,061 − 42) in **8,646** data files. The dropped links take away more entries than the new pairs add, and six links that ran over to a second amud lose the margin entry there. Guggenheimer 456 entries, *Tosefta Kifshutah* 2,172, *Mareh HaPanim* 271, *Yefeh Einayim* 968; Tosefta links 11,764. `alsoAttestedBy` on **4,324** entries. Connections: 182 books, 4,327 edges, 36,976 connections (15,988 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
+- **Tests:** `tests/liveReviewedPairs.test.ts` now holds Shabbat and Pesachim to the same rules, checks that no link inside Pesachim is on a whole page, and pins the corrected Sefaria lines. `tests/livePesachimCommentaries.test.ts` checks that no comment waits. **465/465** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** A link to a whole page does not show where the parallel is. His notes, read against both texts, give the lines and show which links are wrong.

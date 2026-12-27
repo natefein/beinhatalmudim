@@ -34,7 +34,7 @@ const LISTS = [
     codes: MHP_REJECT_CODES as readonly string[],
     plain: MHP_PLAIN_CODES,
     keys: liveMhpPairKeys(RAW),
-    counts: { pairs: 32, reanchored: 32, corroborated: 56, corroboratedTosefta: 0, rejected: 63, deferred: 1 },
+    counts: { pairs: 32, reanchored: 31, corroborated: 56, corroboratedTosefta: 0, rejected: 63, deferred: 0 },
   },
   {
     ...tk,
@@ -45,7 +45,7 @@ const LISTS = [
     codes: TK_REJECT_CODES as readonly string[],
     plain: new Set<string>(),
     keys: liveTkPairKeys(RAW),
-    counts: { pairs: 48, reanchored: 48, corroborated: 90, corroboratedTosefta: 31, rejected: 127, deferred: 1 },
+    counts: { pairs: 48, reanchored: 48, corroborated: 91, corroboratedTosefta: 31, rejected: 127, deferred: 0 },
   },
 ] as const;
 
@@ -144,13 +144,13 @@ describe('Pesachim after both commentaries (D-092)', () => {
     expect(result.liveEntries.filter((e) => onPesachim(e) && e.category === 'tosefta')).toHaveLength(TOSEFTA_LINKS);
   });
 
-  it('leaves out the spoiled leaven of 45b:17 and the poultice of 2:6:3, and lists what waits for a page or a line', () => {
+  it('leaves out the spoiled leaven of 45b:17 and the poultice of 2:6:3, and leaves no comment waiting', () => {
     expect(pairOf({ bavli: 'Pesachim 45b:17', yerushalmi: `${JT} 2:6:3` })).toEqual([undefined, undefined]);
     expect(mhp.lists.rejected.find((r) => r.comment === '2:6:3:1')?.code).toBe('not-a-parallel');
-    expect([...mhp.lists.deferred, ...tk.lists.deferred].map((d) => [d.comment, d.cited])).toEqual([
-      ['4:3:2:1', 'Avodah Zarah, chapter 1'],
-      ['2:21:1', 'Menachot 23b'],
-    ]);
+    // The two that waited are settled in D-093.
+    expect([...mhp.lists.deferred, ...tk.lists.deferred]).toEqual([]);
+    for (const x of pairOf({ bavli: 'Avodah Zarah 14b:11', yerushalmi: `${JT} 4:3:2-4` })) expect([x?.provenance ?? 'sefaria', mark(x!, 'mareh-hapanim')?.ref]).toEqual(['sefaria', `Mareh HaPanim on ${JT} 4:3:2:1`]);
+    for (const x of pairOf({ bavli: 'Menachot 23b:20-22', yerushalmi: `${JT} 2:4:10` })) expect(x?.provenanceRef).toBe('Tosefta Kifshutah on Pesachim 2:21:1');
   });
 
   it('gives the audit the local text of every Pesachim page and halakha that it needs', () => {

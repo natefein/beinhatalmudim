@@ -693,6 +693,8 @@ const PESACHIM_CROSS_COMMENTARY = [
   'Zevachim 97b', 'Zevachim 100a', 'Zevachim 103b', 'Zevachim 104a', 'Zevachim 109a', 'Zevachim 111a', 'Zevachim 117b', 'Zevachim 118b',
   'Zevachim 119b',
 ];
+/** D-093: the page of Tosefta Kifshutah 2:21:1 on Yerushalmi Pesachim 2:4:10 (Menachot 23b), which waited in D-092, and the page on each side. */
+const PESACHIM_CROSS_D093 = ['Menachot 23a', 'Menachot 23b', 'Menachot 24a'];
 /** Pages that only a Sefaria link from Yerushalmi Pesachim names. */
 const PESACHIM_CROSS_LINKED = [
   'Arakhin 21b', 'Avodah Zarah 49a', 'Avodah Zarah 64b', 'Bava Batra 94b', 'Bava Kamma 102a', 'Bekhorot 2a', 'Bekhorot 3a', 'Bekhorot 58a',
@@ -782,7 +784,7 @@ export function shabbatYeJobs(): Job[] {
   for (const ch of PESACHIM_CHAPTERS) jobs.push(guggenheimerChapter('pesachim', 'Pesachim', ch));
   for (let ch = 1; ch <= 7; ch++) jobs.push(marehHapanim('pesachim', 'Pesachim', ch));
   for (const amud of PESACHIM_AMUDIM) jobs.push(davidson('pesachim', `Pesachim ${amud}`, join(OUT, 'targets', slug(`Pesachim ${amud}`)))[0]!);
-  for (const ref of [...PESACHIM_CROSS_CITED, ...PESACHIM_CROSS_COMMENTARY, ...PESACHIM_CROSS_LINKED, ...PESACHIM_CROSS_NEXT]) jobs.push(davidson('pesachim-cross', ref, join(OUT, 'targets', slug(ref)))[0]!);
+  for (const ref of [...PESACHIM_CROSS_CITED, ...PESACHIM_CROSS_COMMENTARY, ...PESACHIM_CROSS_D093, ...PESACHIM_CROSS_LINKED, ...PESACHIM_CROSS_NEXT]) jobs.push(davidson('pesachim-cross', ref, join(OUT, 'targets', slug(ref)))[0]!);
   return ONLY ? jobs.filter((j) => ONLY.includes(j.group)) : jobs;
 }
 

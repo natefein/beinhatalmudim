@@ -3,8 +3,9 @@
 // Input: raw/guggenheimer/<tractate>-pairs.json, one file for each tractate, about links between its Bavli and its
 // Yerushalmi. The file holds references only (D-081):
 //   - reanchored, dropped, added: as in berakhot-pairs.json (reviewedPairs.ts). A re-anchored link stays Sefaria's.
-//   - attested: a pair that Sefaria does not have, from Yefeh Einayim or Tosefta Kifshutah, that Guggenheimer also cites.
-//     He is added as its second witness. He is never a second witness of a link that Sefaria has, which may come from him.
+//   - attested: a pair that Sefaria does not have, from Yefeh Einayim, Tosefta Kifshutah or Mareh HaPanim (D-093), that
+//     Guggenheimer also cites.
+//     He is added as its second witness, never on a link that Sefaria has, which may come from him.
 //   - rejected: a page that he cites and that made no pair, with the reason. Not used by the build.
 
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -68,6 +69,9 @@ export function applyLiveReviewedPairs(liveEntries: ParallelEntry[], bundles: Ma
   }, liveEntries);
 }
 
+/** The commentaries whose own pairs he can confirm. A link that Sefaria has is never among them. */
+const ATTESTABLE: ReadonlySet<string> = new Set(['yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim']);
+
 /** Adds Guggenheimer as the second witness of the attested pairs, on both sides; runs after the final merge. */
 export function attachLiveGuggenheimerAttestations(liveEntries: ParallelEntry[], rawDir: string, notes: BuildNotes): void {
   for (const { file, pairs } of readLiveReviewedPairs(rawDir)) {
@@ -76,8 +80,8 @@ export function attachLiveGuggenheimerAttestations(liveEntries: ParallelEntry[],
         const [b, y] = e.sourceRef.corpus === 'yerushalmi' ? [e.targetRef, e.sourceRef] : [e.sourceRef, e.targetRef];
         return y.canonicalRef === p.yerushalmi && b.canonicalRef === p.bavli;
       });
-      if (found.length !== 2 || found.some((e) => e.provenance !== 'yefeh-einayim' && e.provenance !== 'tosefta-kifshutah')) {
-        throw new ReviewedPairError(`${file}: ${p.bavli} <> ${p.yerushalmi} is not a pair of Yefeh Einayim or Tosefta Kifshutah in both directions`);
+      if (found.length !== 2 || found.some((e) => !ATTESTABLE.has(e.provenance ?? 'sefaria'))) {
+        throw new ReviewedPairError(`${file}: ${p.bavli} <> ${p.yerushalmi} is not a pair of another commentary in both directions`);
       }
       for (const e of found) attachAttestation(e, { source: 'guggenheimer', ...credit(p.yerushalmi) });
       notes.count('liveReviewedPairs.attested');

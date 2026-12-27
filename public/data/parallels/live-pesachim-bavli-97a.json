@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-pesachim-97a.1_10--jerusalem-talmud-pesachim-6.6.3",
+    "id": "p-pesachim-97a.3--jerusalem-talmud-pesachim-6.6.3",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "97a",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Pesachim 97a:1-10"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Pesachim 97a:3"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,38 +27,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.6.6.3",
-    "reverseId": "p-jerusalem-talmud-pesachim-6.6.3--pesachim-97a.1_10",
-    "snippetId": null
-  },
-  {
-    "id": "p-pesachim-97a.1_10--jerusalem-talmud-pesachim-9.6.12",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "97a",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Pesachim 97a:1-10"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "9:6",
-      "startSegment": 12,
-      "endSegment": 12,
-      "canonicalRef": "Jerusalem Talmud Pesachim 9:6:12"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.9.6.12",
-    "reverseId": "p-jerusalem-talmud-pesachim-9.6.12--pesachim-97a.1_10",
+    "reverseId": "p-jerusalem-talmud-pesachim-6.6.3--pesachim-97a.3",
     "snippetId": null
   },
   {
@@ -312,5 +281,36 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Vayikra_Dibbura_DeChovah,_Chapter_11.1",
     "reverseId": null,
     "snippetId": "Sifra, Vayikra Dibbura DeChovah, Chapter 11 1"
+  },
+  {
+    "id": "p-pesachim-97a.7_8--jerusalem-talmud-pesachim-9.6.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "97a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Pesachim 97a:7-8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "9:6",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Pesachim 9:6:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.9.6.12",
+    "reverseId": "p-jerusalem-talmud-pesachim-9.6.12--pesachim-97a.7_8",
+    "snippetId": null
   }
 ]

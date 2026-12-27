@@ -32,6 +32,38 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-pesachim-5.1.2--pesachim-58a.3_5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Pesachim",
+      "sectionId": "5:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Pesachim 5:1:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "58a",
+      "startSegment": 3,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 58a:3-5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.58a.3-5",
+    "reverseId": "p-pesachim-58a.3_5--jerusalem-talmud-pesachim-5.1.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Pesachim 5:1:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.5.1.2"
+  },
+  {
     "id": "p-jerusalem-talmud-pesachim-5.1.2--zevachim-11b.1_32",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -215,48 +247,12 @@
     "snippetId": null,
     "provenance": "mareh-hapanim",
     "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Pesachim 5:1:6:1",
-    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.5.1.6.1"
-  },
-  {
-    "id": "p-jerusalem-talmud-pesachim-5.1.6--pesachim-59a.1",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Pesachim",
-      "sectionId": "5:1",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Pesachim 5:1:6"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "59a",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Pesachim 59a:1"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.59a.1",
-    "reverseId": "p-pesachim-59a.1--jerusalem-talmud-pesachim-5.1.6",
-    "snippetId": null,
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.5.1.6.1",
     "alsoAttestedBy": [
       {
-        "source": "tosefta-kifshutah",
-        "ref": "Tosefta Kifshutah on Pesachim 4:2:6",
-        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.2.6"
-      },
-      {
-        "source": "mareh-hapanim",
-        "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 5:1:7:1",
-        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Pesachim.5.1.7.1"
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Pesachim 5:1:6",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.5.1.6"
       }
     ]
   },
@@ -291,6 +287,11 @@
     "reverseId": "p-pesachim-59a.1--jerusalem-talmud-pesachim-5.1.6_7",
     "snippetId": null,
     "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Pesachim 4:2:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.2.6"
+      },
       {
         "source": "mareh-hapanim",
         "ref": "Mareh HaPanim on Jerusalem Talmud Pesachim 5:1:7:1",
@@ -431,7 +432,14 @@
     "snippetId": null,
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Pesachim 4:2:3",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.2.3"
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.2.3",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Pesachim 5:1:9",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.5.1.9"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-5.1.9--pesachim-58b.12",
@@ -537,7 +545,14 @@
     "snippetId": null,
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Pesachim 4:2:8",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.2.8"
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.4.2.8",
+    "alsoAttestedBy": [
+      {
+        "source": "guggenheimer",
+        "ref": "Guggenheimer on Jerusalem Talmud Pesachim 5:1:9",
+        "url": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.5.1.9"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-pesachim-5.1.9--pesachim-59a.6",
