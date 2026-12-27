@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-chullin-28b.1_19--jerusalem-talmud-eruvin-1.1.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Chullin",
-      "sectionId": "28b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Chullin 28b:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Eruvin",
-      "sectionId": "1:1",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Eruvin 1:1:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.1.1.4",
-    "reverseId": "p-jerusalem-talmud-eruvin-1.1.4--chullin-28b.1_19",
-    "snippetId": null
-  },
-  {
     "id": "p-chullin-28b.9_10--chullin-121b.17_18",
     "sourceRef": {
       "corpus": "bavli",
@@ -61,5 +30,36 @@
     "reverseId": "p-chullin-121b.17_18--chullin-28b.9_10",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-28b.12_13--jerusalem-talmud-eruvin-1.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "28b",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Chullin 28b:12-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Eruvin",
+      "sectionId": "1:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Eruvin 1:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.1.1.4",
+    "reverseId": "p-jerusalem-talmud-eruvin-1.1.4--chullin-28b.12_13",
+    "snippetId": null
   }
 ]

@@ -2123,3 +2123,24 @@ Use this file to record finalized product choices, architectural trade-offs, and
 - **Totals:** **54,988** parallels (55,014 − 26) in **8,650** data files (Eruvin 5b has no link any more). Guggenheimer 530 entries, *Tosefta Kifshutah* 2,172, *Mareh HaPanim* 269, *Yefeh Einayim* 968; Tosefta links 11,764. `alsoAttestedBy` on **4,322** entries. Connections: 182 books, 4,326 edges, 36,968 connections (15,980 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
 - **Tests:** `tests/liveReviewedPairs.test.ts` holds Eruvin to the rules of Shabbat and Pesachim, and checks the corrected lines, the pages printed otherwise, the marks of *Tosefta Kifshutah* and what is not built. `tests/commentaryCitations.test.ts` covers the citation finder. **489/489** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** A link to a whole page does not show where the parallel is. The method of D-087 and D-093 needs only one new file for a new tractate.
+
+#### D-096: Guggenheimer from Yerushalmi Eruvin to the other Bavli tractates
+
+- **Date:** 2026-12-27
+- **Extends:** D-052, D-081, D-087, D-088, D-094, D-095.
+- **Decision:**
+  - **Every reference is read.** His notes on JT Eruvin have 49 references to a page of another tractate. These, and all 46 whole-page Sefaria links from JT Eruvin to another tractate, have a place in `raw/guggenheimer/jt-eruvin-other-tractates.json`.
+  - **42 whole-page links get exact lines, and 4 are dropped:** 3 `not-a-parallel` (Avodah Zarah 39b from 3:1:6, Yoma 26b from 5:1:15, Bava Metzia 74b from 7:10:2) and 1 `wrong-page` (Shabbat 24b from 2:1:7). The links stay Sefaria's. No whole-page link is left from JT Eruvin to another tractate.
+  - **Beitzah 37b.** D-095 dropped Eruvin 37b from 3:5:4 as a wrong page. The passage is on Beitzah 37b:5-10, and Sefaria's whole-page link there now names those lines.
+  - **4 exact Sefaria links move to the lines that match:** Beitzah 17a:5 → 17b:10 (4:1:4), Bava Kamma 106b:7 → 106b:17 (7:6:3), Kiddushin 26a:11 → 26a:12 (7:10:2) and Gittin 79a:21 → 79a:1-3 (10:6:4-6). One is dropped as a `duplicate`: Shabbat 130b:3 from 6:8:7, since the matching lines, 130b:7-8, are linked.
+  - **8 new pairs credited to him:** Shabbat 6a:16 and 117a:6 ↔ 1:1:23, Pesachim 109b:3 ↔ 1:5:4, Sukkah 24b:13 ↔ 2:1:7 (he prints Shabbat 24b, kept in `citedAs`), Bava Kamma 54b:20-21 ↔ 3:1:4, Shabbat 8b:14 ↔ 7:2:2, Shabbat 100a:3 ↔ 7:3:2 and Avodah Zarah 12a:10 ↔ 8:9:4.
+  - **He is second witness on no pair.**
+  - **12 references make no pair:** 10 `background` (leaves of the Yerushalmi, Tosafot and other books), 1 `wrong-page`, 1 `duplicate`.
+  - **Bavli Berakhot.** Sefaria's links from 3:1:8 (35b:16 and 44a:3), 3:4:5 (54b:4) and 5:1:4 (64a:7-8, widened from 64a:7) are built both ways with a static snippet, as in D-088.
+  - **Five new verified counterparts, 115 in all:** Chullin 29a:4-5 ↔ 1:1:4, Chullin 141a:20 ↔ 1:6:4 (the sentence ends on 141b:1), Berakhot 54b:4 ↔ 3:4:5, Beitzah 4b:12 ↔ 3:9:3 and Shabbat 117b:10 ↔ 6:7:4. The alignment rows stay at 40.
+  - **Marks.** The two *Yefeh Einayim* marks on narrowed links follow the new ids (Shabbat 99b:6-7 and 117b:10).
+  - **As they were:** Pesachim 65b:1 ↔ JT Pesachim 5:8:3 and the five Eruvin parallels without a source are not built. Shabbat 94b:11 ↔ JT Pesachim 6:1:19 and Eruvin 88a:9 ↔ 8:3:2 stand. A test holds each.
+  - **Texts.** `raw/jt-cache/` has three halakhot of JT Eruvin in Hebrew and English (3:1, 3:4, 5:1), and `bavli-pages.json` has 25 more pages (196).
+- **Totals:** **55,001** parallels (54,988 + 13) in **8,653** data files (three new snippets). Guggenheimer 546 entries, *Tosefta Kifshutah* 2,172, *Mareh HaPanim* 269, *Yefeh Einayim* 968; Tosefta links 11,764. `alsoAttestedBy` on **4,322** entries. Connections: 182 books, 4,327 edges, 36,975 connections (15,980 within a masechet). 0 external and 0 data requests from `/`, across all four tabs, in English and in Hebrew.
+- **Tests:** `tests/jtCrossPairs.test.ts` holds JT Eruvin to the rules of JT Shabbat and JT Pesachim, and checks the corrected lines, Beitzah 37b, Sukkah 24b, the *Yefeh Einayim* marks and the pairs that must stay as they were. **500/500** pass; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** A link to a whole page does not show where the parallel is. With this pass, Guggenheimer on JT Eruvin is read in full.

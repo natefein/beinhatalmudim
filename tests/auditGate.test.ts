@@ -180,14 +180,14 @@ describe('Yefeh Einayim comments behind a narrowed link (D-081)', () => {
 describe('Commentary audit gate (D-061, D-081)', () => {
   const gate = readAuditGate(RAW);
 
-  it('passes on the published catalog with 10 low / 4 misaligned pinned and 110 verified counterparts', () => {
+  it('passes on the published catalog with 10 low / 4 misaligned pinned and 115 verified counterparts', () => {
     const audit = runCatalogAudit({ report: false });
     expect(audit.violations).toEqual([]);
     expect(gate.pinned.lowOverlap).toHaveLength(10);
     expect(gate.pinned.misaligned).toHaveLength(4);
-    expect(gate.verifiedCounterparts).toHaveLength(110);
+    expect(gate.verifiedCounterparts).toHaveLength(115);
     expect(gate.verifiedCounterparts[0]!.id).toBe(LEND);
-    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085'), 'D-086', 'D-086', ...Array<string>(9).fill('D-087'), ...Array<string>(10).fill('D-088'), ...Array<string>(14).fill('D-089'), ...Array<string>(4).fill('D-090'), ...Array<string>(4).fill('D-091'), ...Array<string>(9).fill('D-092'), ...Array<string>(6).fill('D-093'), ...Array<string>(8).fill('D-094'), ...Array<string>(9).fill('D-095')]);
+    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085'), 'D-086', 'D-086', ...Array<string>(9).fill('D-087'), ...Array<string>(10).fill('D-088'), ...Array<string>(14).fill('D-089'), ...Array<string>(4).fill('D-090'), ...Array<string>(4).fill('D-091'), ...Array<string>(9).fill('D-092'), ...Array<string>(6).fill('D-093'), ...Array<string>(8).fill('D-094'), ...Array<string>(9).fill('D-095'), ...Array<string>(5).fill('D-096')]);
     // Everything flagged is pinned, except the two directions of each verified counterpart and the verified alignments.
     expect(audit.misaligned.sort()).toEqual([...gate.pinned.misaligned, ALIGNED, ALIGNED_SHABBAT, ...ALIGNED_D089.flat(), ...ALIGNED_D091, ...ALIGNED_D092.flat(), ...ALIGNED_D093, ...ALIGNED_D095.flat()].sort());
     expect(gate.verifiedAlignments!.map((v) => v.id).sort()).toEqual([ALIGNED, ALIGNED_SHABBAT, ...ALIGNED_D089.flat(), ...ALIGNED_D091, ...ALIGNED_D092.flat(), ...ALIGNED_D093, ...ALIGNED_D095.flat()].sort());

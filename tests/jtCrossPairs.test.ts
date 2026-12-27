@@ -1,4 +1,4 @@
-// Yerushalmi Shabbat (D-088) and Pesachim (D-094) and the other Bavli tractates: the reviewed lists are applied exactly, the Sefaria links to
+// Yerushalmi Shabbat (D-088), Pesachim (D-094) and Eruvin (D-096) and the other Bavli tractates: the reviewed lists are applied exactly, the Sefaria links to
 // Bavli Berakhot are built both ways through a 'yerushalmi-other' snippet, and only references are published (D-081).
 
 import { resolve } from 'node:path';
@@ -22,12 +22,14 @@ const byTractate = (id: string) => FILES.find(({ pairs }) => pairs.tractate === 
 const TRACTATES = [
   { decision: 'D-088', book: 'Shabbat', bookHe: 'שבת', pairs: byTractate('shabbat'), counts: { reanchored: 160, dropped: 47, added: 28, berakhot: 6, rejected: 28 } },
   { decision: 'D-094', book: 'Pesachim', bookHe: 'פסחים', pairs: byTractate('pesachim'), counts: { reanchored: 120, dropped: 25, added: 21, berakhot: 5, rejected: 13 } },
+  { decision: 'D-096', book: 'Eruvin', bookHe: 'עירובין', pairs: byTractate('eruvin'), counts: { reanchored: 46, dropped: 5, added: 8, berakhot: 4, rejected: 12 } },
 ];
 const pesachim = byTractate('pesachim');
+const eruvin = byTractate('eruvin');
 const inBerakhot = (a: { bavli: string }) => a.bavli.startsWith('Berakhot ');
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
-/** "Bavli ref|Yerushalmi ref" of every direct link between Yerushalmi Shabbat or Pesachim and another Bavli tractate. */
+/** "Bavli ref|Yerushalmi ref" of every direct link between Yerushalmi Shabbat, Pesachim or Eruvin and another Bavli tractate. */
 let links: Map<string, ParallelEntry[]>;
 
 beforeAll(() => {
@@ -140,6 +142,54 @@ describe('Yerushalmi Pesachim and other Bavli tractates, in detail (D-094)', () 
 
   it('does not build a pair that no source gives', () => {
     expect(result.liveEntries.filter((e) => e.sourceRef.canonicalRef === 'Pesachim 65b:1' && e.targetRef.canonicalRef === `${JP} 5:8:3`)).toEqual([]);
+  });
+});
+
+describe('Yerushalmi Eruvin and other Bavli tractates, in detail (D-096)', () => {
+  const JE = 'Jerusalem Talmud Eruvin';
+  const at = (yerushalmi: string) => [...links.keys()].filter((k) => k.endsWith(`|${JE} ${yerushalmi}`)).map((k) => k.split('|')[0]!);
+
+  it('narrows the two whole-page links that Yefeh Einayim confirms to the lines of his anchor', () => {
+    for (const [b, y] of [['Shabbat 99b:6-7', '7:2:2'], ['Shabbat 117b:10', '6:7:4']] as const) {
+      for (const e of both(b, `${JE} ${y}`)) expect([e.provenance, marks(e)], e.id).toEqual([undefined, ['yefeh-einayim']]);
+    }
+  });
+
+  it('corrects the Sefaria links that named the wrong lines', () => {
+    expect(at('7:6:3')).toContain('Bava Kamma 106b:17');
+    expect(at('7:10:2')).toContain('Kiddushin 26a:12');
+    expect(at('10:6:4-6')).toContain('Gittin 79a:1-3');
+    expect(at('6:8:7')).toEqual(['Shabbat 130b:7-8']);
+    expect(at('4:1:4').filter((b) => b.startsWith('Beitzah'))).toEqual(['Beitzah 17b:10']);
+  });
+
+  it('links Sukkah 24b where the note prints Shabbat 24b', () => {
+    expect(eruvin.added.filter((a) => a.citedAs)).toEqual([{ bavli: 'Sukkah 24b:13', yerushalmi: `${JE} 2:1:7`, citedAs: 'Shabbat 24b' }]);
+    expect(at('2:1:7')).toEqual(['Sukkah 24b:13']);
+  });
+
+  it('settles the partners’ garment, cask and animal on Beitzah 37b, where the page of Eruvin was dropped in D-095', () => {
+    expect(at('3:5:4')).toEqual(['Beitzah 37b:5-10']);
+  });
+
+  it('gives him no mark on a link that Sefaria or another commentary has', () => {
+    for (const [key, found] of links) {
+      if (!key.includes(`|${JE} `)) continue;
+      for (const e of found) expect(marks(e), e.id).not.toContain('guggenheimer');
+    }
+  });
+
+  it('leaves none of the whole-page links that the list settles', () => {
+    const wholes = new Set([...eruvin.reanchored.map((r) => r.from), ...eruvin.dropped.map((d) => d.bavli)].filter((f) => /:1-\d+$/.test(f)));
+    expect(wholes.size).toBeGreaterThan(35);
+    expect([...links.keys()].filter((k) => k.includes(`|${JE} `) && wholes.has(k.split('|')[0]!))).toEqual([]);
+  });
+
+  it('leaves the open pairs as they were', () => {
+    const live = (from: string, to: string) => result.liveEntries.filter((e) => e.sourceRef.canonicalRef === from && e.targetRef.canonicalRef === to).length;
+    expect(live('Shabbat 94b:11', 'Jerusalem Talmud Pesachim 6:1:19')).toBe(1);
+    expect(live('Eruvin 88a:9', `${JE} 8:3:2`)).toBe(1);
+    expect(live(`${JE} 8:3:2`, 'Eruvin 88a:9')).toBe(1);
   });
 });
 
