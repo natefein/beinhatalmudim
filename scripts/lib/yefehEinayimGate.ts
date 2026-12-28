@@ -6,8 +6,9 @@
 // raw/yefeh-einayim/audit-gate.json holds three lists:
 //   - pinned:               entries that were already flagged when the gate was set. Nothing is added.
 //   - verifiedCounterparts: pairs allowed in although they share few words. All three conditions must hold:
-//       1. a commentary links them, named in `citation`; both passages address the same question, named in
-//          `question`, and both are read locally and quoted;
+//       1. a source links them, named in `citation`: a commentary, or Sefaria's index where no commentary names the pair, or
+//          the comparison of the texts for a pair that the user approved by name (D-099, D-101); both passages address the
+//          same question, named in `question`, and both are read locally and quoted;
 //       2. the only flag is low overlap. A pair that is misaligned as well needs a verified alignment too, and only when the
 //          neighbour that matches better is itself linked to the same Bavli line (D-089);
 //       3. the pair was approved by name in the decision given in `decision`.

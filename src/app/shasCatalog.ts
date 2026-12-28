@@ -114,7 +114,7 @@ export const SHAS_CATALOG: readonly SederCatalog[] = [
   },
 ];
 
-/** Tractates read in full against Guggenheimer, Mareh HaPanim and Tosefta Kifshutah: each has its four lists in raw/ (D-081 – D-100). */
-export const COMMENTARY_TRACTATES: readonly TractateId[] = ['berakhot', 'shabbat', 'eruvin', 'pesachim', 'yoma', 'sukkah', 'beitzah'];
+/** Tractates read in full against Guggenheimer, Mareh HaPanim and Tosefta Kifshutah: each has its four lists in raw/ (D-081 – D-101). */
+export const COMMENTARY_TRACTATES: readonly TractateId[] = ['berakhot', 'shabbat', 'eruvin', 'pesachim', 'yoma', 'sukkah', 'beitzah', 'rosh-hashanah'];
 
 export const TOTAL_SHAS_TRACTATES = SHAS_CATALOG.reduce((n, s) => n + s.tractates.length, 0);

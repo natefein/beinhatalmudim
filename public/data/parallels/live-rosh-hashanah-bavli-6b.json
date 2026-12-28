@@ -31,37 +31,6 @@
     "snippetId": null
   },
   {
-    "id": "p-rosh-hashanah-6b.3--jerusalem-talmud-rosh-hashanah-1.1.10",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Rosh Hashanah",
-      "sectionId": "6b",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Rosh Hashanah 6b:3"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Rosh Hashanah",
-      "sectionId": "1:1",
-      "startSegment": 10,
-      "endSegment": 10,
-      "canonicalRef": "Jerusalem Talmud Rosh Hashanah 1:1:10"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.1.1.10",
-    "reverseId": "p-jerusalem-talmud-rosh-hashanah-1.1.10--rosh-hashanah-6b.3",
-    "snippetId": null
-  },
-  {
     "id": "p-rosh-hashanah-6b.3--tosefta-arakhin-3.9",
     "sourceRef": {
       "corpus": "bavli",
@@ -124,6 +93,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Bekhorot.3.3",
     "reverseId": null,
     "snippetId": "Tosefta Bekhorot 3:3"
+  },
+  {
+    "id": "p-rosh-hashanah-6b.6_10--jerusalem-talmud-rosh-hashanah-1.1.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Rosh Hashanah",
+      "sectionId": "6b",
+      "startSegment": 6,
+      "endSegment": 10,
+      "canonicalRef": "Rosh Hashanah 6b:6-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Rosh Hashanah",
+      "sectionId": "1:1",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Rosh Hashanah 1:1:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.1.1.10",
+    "reverseId": "p-jerusalem-talmud-rosh-hashanah-1.1.10--rosh-hashanah-6b.6_10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Rosh Hashanah 1:1:10:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Rosh_Hashanah.1.1.10.1"
+      }
+    ]
   },
   {
     "id": "p-rosh-hashanah-6b.8_9--arakhin-31b.11",
@@ -315,5 +322,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Arakhin.1.4",
     "reverseId": null,
     "snippetId": "Tosefta Arakhin 1:4"
+  },
+  {
+    "id": "p-rosh-hashanah-6b.17_18--jerusalem-talmud-rosh-hashanah-1.1.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Rosh Hashanah",
+      "sectionId": "6b",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Rosh Hashanah 6b:17-18"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Rosh Hashanah",
+      "sectionId": "1:1",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Rosh Hashanah 1:1:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.1.1.10",
+    "reverseId": "p-jerusalem-talmud-rosh-hashanah-1.1.10--rosh-hashanah-6b.17_18",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Rosh Hashanah 1:1:10",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.1.1.10"
   }
 ]

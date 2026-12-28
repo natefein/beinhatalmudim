@@ -1,6 +1,6 @@
 [
   {
-    "id": "p-jerusalem-talmud-rosh-hashanah-2.2.1--rosh-hashanah-23b.1_14",
+    "id": "p-jerusalem-talmud-rosh-hashanah-2.2.1--rosh-hashanah-23b.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Rosh Hashanah",
@@ -13,9 +13,9 @@
       "corpus": "bavli",
       "book": "Rosh Hashanah",
       "sectionId": "23b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Rosh Hashanah 23b:1-14"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Rosh Hashanah 23b:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -26,8 +26,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.23b.1-14",
-    "reverseId": "p-rosh-hashanah-23b.1_14--jerusalem-talmud-rosh-hashanah-2.2.1",
+    "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.23b.2",
+    "reverseId": "p-rosh-hashanah-23b.2--jerusalem-talmud-rosh-hashanah-2.2.1",
     "snippetId": null
   },
   {
@@ -123,7 +123,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.23b.3",
     "reverseId": "p-rosh-hashanah-23b.3--jerusalem-talmud-rosh-hashanah-2.2.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Rosh Hashanah 1:17:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Rosh_Hashanah.1.17.3"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-rosh-hashanah-2.2.4--tosefta-rosh-hashanah-lieberman-1.17",
@@ -155,6 +162,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Rosh_Hashanah_(Lieberman).1.17",
     "reverseId": null,
-    "snippetId": "Tosefta Rosh Hashanah (Lieberman) 1:17"
+    "snippetId": "Tosefta Rosh Hashanah (Lieberman) 1:17",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Rosh Hashanah 1:17:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Rosh_Hashanah.1.17.3"
+      }
+    ]
   }
 ]

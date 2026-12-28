@@ -32,37 +32,6 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-rosh-hashanah-4.6.2--rosh-hashanah-32a.1_23",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Rosh Hashanah",
-      "sectionId": "4:6",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Rosh Hashanah 4:6:2"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Rosh Hashanah",
-      "sectionId": "32a",
-      "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Rosh Hashanah 32a:1-23"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.32a.1-23",
-    "reverseId": "p-rosh-hashanah-32a.1_23--jerusalem-talmud-rosh-hashanah-4.6.2",
-    "snippetId": null
-  },
-  {
     "id": "p-jerusalem-talmud-rosh-hashanah-4.6.2--tosefta-rosh-hashanah-lieberman-2.11",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -157,7 +126,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.32a.14",
     "reverseId": "p-rosh-hashanah-32a.14--jerusalem-talmud-rosh-hashanah-4.6.3",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Rosh Hashanah 2:11:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Rosh_Hashanah.2.11.6"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-rosh-hashanah-4.6.3_4--tosefta-rosh-hashanah-lieberman-2.11",
@@ -199,7 +175,7 @@
     ]
   },
   {
-    "id": "p-jerusalem-talmud-rosh-hashanah-4.6.4--rosh-hashanah-32a.1_23",
+    "id": "p-jerusalem-talmud-rosh-hashanah-4.6.4--rosh-hashanah-32a.11_12",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Rosh Hashanah",
@@ -212,9 +188,9 @@
       "corpus": "bavli",
       "book": "Rosh Hashanah",
       "sectionId": "32a",
-      "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Rosh Hashanah 32a:1-23"
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Rosh Hashanah 32a:11-12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -225,12 +201,24 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.32a.1-23",
-    "reverseId": "p-rosh-hashanah-32a.1_23--jerusalem-talmud-rosh-hashanah-4.6.4",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.32a.11-12",
+    "reverseId": "p-rosh-hashanah-32a.11_12--jerusalem-talmud-rosh-hashanah-4.6.4",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Rosh Hashanah 2:11:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Rosh_Hashanah.2.11.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Rosh Hashanah 4:6:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Rosh_Hashanah.4.6.4.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-rosh-hashanah-4.6.5--beitzah-17a.1_14",
+    "id": "p-jerusalem-talmud-rosh-hashanah-4.6.5--beitzah-17a.2_3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Rosh Hashanah",
@@ -243,9 +231,9 @@
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "17a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Beitzah 17a:1-14"
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Beitzah 17a:2-3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -256,8 +244,40 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.17a.1-14",
-    "reverseId": "p-beitzah-17a.1_14--jerusalem-talmud-rosh-hashanah-4.6.5",
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.17a.2-3",
+    "reverseId": "p-beitzah-17a.2_3--jerusalem-talmud-rosh-hashanah-4.6.5",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-rosh-hashanah-4.6.5--b-12b.2_5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Rosh Hashanah",
+      "sectionId": "4:6",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Rosh Hashanah 4:6:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "12b",
+      "startSegment": 2,
+      "endSegment": 5,
+      "canonicalRef": "Berakhot 12b:2-5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.12b.2-5",
+    "reverseId": "p-b-12b.2_5--jerusalem-talmud-rosh-hashanah-4.6.5",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Rosh Hashanah 4:6:5",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.4.6.5"
   }
 ]

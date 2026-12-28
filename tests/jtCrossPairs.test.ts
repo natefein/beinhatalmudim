@@ -1,4 +1,4 @@
-// Yerushalmi Shabbat (D-088), Pesachim (D-094), Eruvin (D-096), Yoma (D-098), Sukkah (D-099) and Beitzah (D-100) and the other Bavli tractates: the reviewed lists are applied exactly, the Sefaria links to
+// Yerushalmi Shabbat (D-088), Pesachim (D-094), Eruvin (D-096), Yoma (D-098), Sukkah (D-099), Beitzah (D-100) and Rosh Hashanah (D-101) and the other Bavli tractates: the reviewed lists are applied exactly, the Sefaria links to
 // Bavli Berakhot are built both ways through a 'yerushalmi-other' snippet, and only references are published (D-081).
 
 import { resolve } from 'node:path';
@@ -26,16 +26,18 @@ const TRACTATES = [
   { decision: 'D-098', book: 'Yoma', bookHe: 'יומא', pairs: byTractate('yoma'), counts: { reanchored: 104, dropped: 14, added: 9, berakhot: 0, rejected: 10 } },
   { decision: 'D-099', book: 'Sukkah', bookHe: 'סוכה', pairs: byTractate('sukkah'), counts: { reanchored: 41, dropped: 10, added: 10, berakhot: 0, rejected: 3 } },
   { decision: 'D-100', book: 'Beitzah', bookHe: 'ביצה', pairs: byTractate('beitzah'), counts: { reanchored: 71, dropped: 15, added: 13, berakhot: 0, rejected: 8 } },
+  { decision: 'D-101', book: 'Rosh Hashanah', bookHe: 'ראש השנה', pairs: byTractate('rosh-hashanah'), counts: { reanchored: 34, dropped: 8, added: 10, berakhot: 0, rejected: 6 } },
 ];
 const pesachim = byTractate('pesachim');
 const eruvin = byTractate('eruvin');
 const yoma = byTractate('yoma');
 const sukkah = byTractate('sukkah');
 const beitzah = byTractate('beitzah');
+const roshHashanah = byTractate('rosh-hashanah');
 const inBerakhot = (a: { bavli: string }) => a.bavli.startsWith('Berakhot ');
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
-/** "Bavli ref|Yerushalmi ref" of every direct link between Yerushalmi Shabbat, Pesachim, Eruvin, Yoma, Sukkah or Beitzah and another Bavli tractate. */
+/** "Bavli ref|Yerushalmi ref" of every direct link between Yerushalmi Shabbat, Pesachim, Eruvin, Yoma, Sukkah, Beitzah or Rosh Hashanah and another Bavli tractate. */
 let links: Map<string, ParallelEntry[]>;
 
 beforeAll(() => {
@@ -292,6 +294,32 @@ describe('Yerushalmi Beitzah and other Bavli tractates, in detail (D-100)', () =
     expect(wholes.size).toBeGreaterThan(60);
     for (const [key, found] of links) {
       if (!key.includes(`|${JB} `)) continue;
+      expect(wholes.has(key.split('|')[0]!), key).toBe(false);
+      for (const e of found) expect(marks(e), e.id).not.toContain('guggenheimer');
+    }
+  });
+});
+
+describe('Yerushalmi Rosh Hashanah and other Bavli tractates, in detail (D-101)', () => {
+  const JR = 'Jerusalem Talmud Rosh Hashanah';
+  const page = (r: string) => r.split(':')[0]!;
+
+  it('moves no link to another page, and corrects the one that named one clause of Ben Azzai', () => {
+    expect(roshHashanah.reanchored.filter((r) => page(r.from) !== page(r.to))).toEqual([]);
+    expect(links.has(`Bekhorot 58a:14-17|${JR} 1:1:15`)).toBe(true);
+    expect(links.has(`Bekhorot 58a:17|${JR} 1:1:15`)).toBe(false);
+  });
+
+  it('makes no new pair from a note that only lists the places of a general rule', () => {
+    const rule = roshHashanah.rejected.filter((r) => r.yerushalmi === `${JR} 1:1:2`);
+    expect(rule.map((r) => [r.cited, r.code])).toEqual([['Bava Kamma 15b', 'wrong-page'], ['Megillah 23b', 'background'], ['Megillah 75b', 'background'], ['Sanhedrin 44b', 'wrong-page'], ['Sanhedrin 66a', 'wrong-page'], ['Yoma 43a', 'background']]);
+  });
+
+  it('gives him no mark on a link that Sefaria or another commentary has, and leaves no whole page', () => {
+    const wholes = new Set([...roshHashanah.reanchored.map((r) => r.from), ...roshHashanah.dropped.map((d) => d.bavli)].filter((r) => / \d+[ab]:1-\d+$/.test(r)));
+    expect(wholes.size).toBeGreaterThan(30);
+    for (const [key, found] of links) {
+      if (!key.includes(`|${JR} `)) continue;
       expect(wholes.has(key.split('|')[0]!), key).toBe(false);
       for (const e of found) expect(marks(e), e.id).not.toContain('guggenheimer');
     }
