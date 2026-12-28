@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-4.1.2--beitzah-30a.1_14",
+    "id": "p-jerusalem-talmud-beitzah-4.1.2--beitzah-30a.4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "30a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Beitzah 30a:1-14"
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Beitzah 30a:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,12 +58,44 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.30a.1-14",
-    "reverseId": "p-beitzah-30a.1_14--jerusalem-talmud-beitzah-4.1.2",
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.30a.4",
+    "reverseId": "p-beitzah-30a.4--jerusalem-talmud-beitzah-4.1.2",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-4.1.3--beitzah-21b.1_17",
+    "id": "p-jerusalem-talmud-beitzah-4.1.3--beitzah-21a.15",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "4:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Beitzah 4:1:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "21a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Beitzah 21a:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.21a.15",
+    "reverseId": "p-beitzah-21a.15--jerusalem-talmud-beitzah-4.1.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Beitzah 4:1:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.1.3"
+  },
+  {
+    "id": "p-jerusalem-talmud-beitzah-4.1.3--beitzah-21b.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -77,8 +109,8 @@
       "book": "Beitzah",
       "sectionId": "21b",
       "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Beitzah 21b:1-17"
+      "endSegment": 1,
+      "canonicalRef": "Beitzah 21b:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,12 +121,51 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.21b.1-17",
-    "reverseId": "p-beitzah-21b.1_17--jerusalem-talmud-beitzah-4.1.3",
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.21b.1",
+    "reverseId": "p-beitzah-21b.1--jerusalem-talmud-beitzah-4.1.3",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-4.1.5--shabbat-45a.1_9",
+    "id": "p-jerusalem-talmud-beitzah-4.1.5--beitzah-40a.17",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "4:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Beitzah 4:1:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "40a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Beitzah 40a:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.40a.17",
+    "reverseId": "p-beitzah-40a.17--jerusalem-talmud-beitzah-4.1.5",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Beitzah 4:1:5:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.4.1.5.1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 4:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.4.1.1"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-beitzah-4.1.5--shabbat-45a.5_6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -107,9 +178,9 @@
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "45a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Shabbat 45a:1-9"
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 45a:5-6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -120,17 +191,22 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.45a.1-9",
-    "reverseId": "p-shabbat-45a.1_9--jerusalem-talmud-beitzah-4.1.5",
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.45a.5-6",
+    "reverseId": "p-shabbat-45a.5_6--jerusalem-talmud-beitzah-4.1.5",
     "snippetId": null,
     "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 4:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.4.1.1"
+      },
       {
         "source": "yefeh-einayim"
       }
     ]
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-4.1.5--shabbat-45b.1_11",
+    "id": "p-jerusalem-talmud-beitzah-4.1.5--shabbat-45b.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -144,8 +220,8 @@
       "book": "Shabbat",
       "sectionId": "45b",
       "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Shabbat 45b:1-11"
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 45b:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -156,8 +232,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.45b.1-11",
-    "reverseId": "p-shabbat-45b.1_11--jerusalem-talmud-beitzah-4.1.5",
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.45b.1",
+    "reverseId": "p-shabbat-45b.1--jerusalem-talmud-beitzah-4.1.5",
     "snippetId": null
   }
 ]

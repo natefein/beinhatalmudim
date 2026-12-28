@@ -101,7 +101,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.3.17.2"
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-4.5.3--beitzah-32b.1_15",
+    "id": "p-jerusalem-talmud-beitzah-4.5.3--beitzah-32b.11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -114,9 +114,9 @@
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "32b",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Beitzah 32b:1-15"
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Beitzah 32b:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -127,8 +127,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.32b.1-15",
-    "reverseId": "p-beitzah-32b.1_15--jerusalem-talmud-beitzah-4.5.3",
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.32b.11",
+    "reverseId": "p-beitzah-32b.11--jerusalem-talmud-beitzah-4.5.3",
     "snippetId": null
   },
   {
@@ -160,7 +160,19 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Beitzah.25b.9-10",
     "reverseId": "p-beitzah-25b.9_10--jerusalem-talmud-beitzah-4.5.5",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 3:17:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.3.17.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Beitzah 4:5:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.4.5.5.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-beitzah-4.5.5--tosefta-beitzah-lieberman-3.17",
@@ -192,6 +204,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Beitzah_(Lieberman).3.17",
     "reverseId": null,
-    "snippetId": "Tosefta Beitzah (Lieberman) 3:17"
+    "snippetId": "Tosefta Beitzah (Lieberman) 3:17",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 3:17:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.3.17.2"
+      }
+    ]
   }
 ]

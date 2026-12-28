@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-beitzah-20a.12--jerusalem-talmud-beitzah-2.4.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "20a",
-      "startSegment": 12,
-      "endSegment": 12,
-      "canonicalRef": "Beitzah 20a:12"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "2:4",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Beitzah 2:4:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.4.5",
-    "reverseId": "p-jerusalem-talmud-beitzah-2.4.5--beitzah-20a.12",
-    "snippetId": null
-  },
-  {
     "id": "p-beitzah-20a.12--jerusalem-talmud-chagigah-2.3.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -92,6 +61,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Chagigah.2.6",
     "reverseId": null,
     "snippetId": "Tosefta Chagigah 2:6"
+  },
+  {
+    "id": "p-beitzah-20a.12_13--jerusalem-talmud-beitzah-2.4.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "20a",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Beitzah 20a:12-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:4",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:4:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.4.5",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.4.5--beitzah-20a.12_13",
+    "snippetId": null
   },
   {
     "id": "p-beitzah-20a.13--tosefta-chagigah-2.6",

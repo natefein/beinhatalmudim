@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-5.4.3--beitzah-39a.1_16",
+    "id": "p-jerusalem-talmud-beitzah-5.4.3--beitzah-39a.2_3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "39a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Beitzah 39a:1-16"
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Beitzah 39a:2-3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,12 +58,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.39a.1-16",
-    "reverseId": "p-beitzah-39a.1_16--jerusalem-talmud-beitzah-5.4.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.39a.2-3",
+    "reverseId": "p-beitzah-39a.2_3--jerusalem-talmud-beitzah-5.4.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 4:6:11",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.4.6.11"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-5.4.3--eruvin-97b.1_21",
+    "id": "p-jerusalem-talmud-beitzah-5.4.3--eruvin-97b.9",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -76,9 +83,9 @@
       "corpus": "bavli",
       "book": "Eruvin",
       "sectionId": "97b",
-      "startSegment": 1,
-      "endSegment": 21,
-      "canonicalRef": "Eruvin 97b:1-21"
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Eruvin 97b:9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,9 +96,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Eruvin.97b.1-21",
-    "reverseId": "p-eruvin-97b.1_21--jerusalem-talmud-beitzah-5.4.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.97b.9",
+    "reverseId": "p-eruvin-97b.9--jerusalem-talmud-beitzah-5.4.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 4:6:11",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.4.6.11"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-beitzah-5.4.3--tosefta-beitzah-lieberman-4.6",
@@ -123,6 +137,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Beitzah_(Lieberman).4.6",
     "reverseId": null,
-    "snippetId": "Tosefta Beitzah (Lieberman) 4:6"
+    "snippetId": "Tosefta Beitzah (Lieberman) 4:6",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 4:6:11",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.4.6.11"
+      }
+    ]
   }
 ]

@@ -64,7 +64,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-5.6.2--eruvin-48a.1_25",
+    "id": "p-jerusalem-talmud-beitzah-5.6.2--eruvin-48a.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -78,8 +78,8 @@
       "book": "Eruvin",
       "sectionId": "48a",
       "startSegment": 1,
-      "endSegment": 25,
-      "canonicalRef": "Eruvin 48a:1-25"
+      "endSegment": 1,
+      "canonicalRef": "Eruvin 48a:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -90,12 +90,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Eruvin.48a.1-25",
-    "reverseId": "p-eruvin-48a.1_25--jerusalem-talmud-beitzah-5.6.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.48a.1",
+    "reverseId": "p-eruvin-48a.1--jerusalem-talmud-beitzah-5.6.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 4:8:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.4.8.2"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-5.6.2--ketubot-83b.1_15",
+    "id": "p-jerusalem-talmud-beitzah-5.6.2--ketubot-83b.15",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -108,9 +115,9 @@
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "83b",
-      "startSegment": 1,
+      "startSegment": 15,
       "endSegment": 15,
-      "canonicalRef": "Ketubot 83b:1-15"
+      "canonicalRef": "Ketubot 83b:15"
     },
     "category": "direct-talmud",
     "sources": [
@@ -121,8 +128,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Ketubot.83b.1-15",
-    "reverseId": "p-ketubot-83b.1_15--jerusalem-talmud-beitzah-5.6.2",
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.83b.15",
+    "reverseId": "p-ketubot-83b.15--jerusalem-talmud-beitzah-5.6.2",
     "snippetId": null
   }
 ]

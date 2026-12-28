@@ -35,14 +35,14 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.3.11.2"
   },
   {
-    "id": "p-beitzah-31b.1_11--jerusalem-talmud-beitzah-4.3.2",
+    "id": "p-beitzah-31b.1_2--jerusalem-talmud-beitzah-4.3.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "31b",
       "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Beitzah 31b:1-11"
+      "endSegment": 2,
+      "canonicalRef": "Beitzah 31b:1-2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -62,18 +62,25 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.3.2",
-    "reverseId": "p-jerusalem-talmud-beitzah-4.3.2--beitzah-31b.1_11",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-beitzah-4.3.2--beitzah-31b.1_2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 3:11:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.3.11.2"
+      }
+    ]
   },
   {
-    "id": "p-beitzah-31b.1_11--jerusalem-talmud-beitzah-4.3.6",
+    "id": "p-beitzah-31b.3_5--jerusalem-talmud-beitzah-4.3.6",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "31b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Beitzah 31b:1-11"
+      "startSegment": 3,
+      "endSegment": 5,
+      "canonicalRef": "Beitzah 31b:3-5"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -93,8 +100,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.3.6",
-    "reverseId": "p-jerusalem-talmud-beitzah-4.3.6--beitzah-31b.1_11",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-beitzah-4.3.6--beitzah-31b.3_5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Beitzah 4:3:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.4.3.6.1"
+      }
+    ]
   },
   {
     "id": "p-beitzah-31b.6--jerusalem-talmud-beitzah-4.3.1",
@@ -291,5 +305,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Beitzah.3.9",
     "reverseId": null,
     "snippetId": "Tosefta Beitzah 3:9"
+  },
+  {
+    "id": "p-beitzah-31b.9_11--jerusalem-talmud-beitzah-4.3.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "31b",
+      "startSegment": 9,
+      "endSegment": 11,
+      "canonicalRef": "Beitzah 31b:9-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "4:3",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Beitzah 4:3:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.3.12",
+    "reverseId": "p-jerusalem-talmud-beitzah-4.3.12--beitzah-31b.9_11",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Beitzah 4:3:12",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.3.12",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 3:12:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.3.12.1"
+      }
+    ]
   }
 ]

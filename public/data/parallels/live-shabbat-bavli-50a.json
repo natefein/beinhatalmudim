@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-shabbat-50a.1_19--jerusalem-talmud-beitzah-4.3.11",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "50a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Shabbat 50a:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "4:3",
-      "startSegment": 11,
-      "endSegment": 11,
-      "canonicalRef": "Jerusalem Talmud Beitzah 4:3:11"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.3.11",
-    "reverseId": "p-jerusalem-talmud-beitzah-4.3.11--shabbat-50a.1_19",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "בכל חפין"
-      }
-    ]
-  },
-  {
     "id": "p-shabbat-50a.2--eruvin-88b.23",
     "sourceRef": {
       "corpus": "bavli",
@@ -427,6 +390,53 @@
     "reverseId": "p-beitzah-8a.6_7--shabbat-50a.12",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-50a.15--jerusalem-talmud-beitzah-4.3.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "50a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Shabbat 50a:15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "4:3",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Jerusalem Talmud Beitzah 4:3:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.3.11",
+    "reverseId": "p-jerusalem-talmud-beitzah-4.3.11--shabbat-50a.15",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 4:10:9",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.4.10.9"
+      },
+      {
+        "source": "yefeh-einayim",
+        "note": "בכל חפין"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Beitzah 4:3:11:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.4.3.11.1"
+      }
+    ]
   },
   {
     "id": "p-shabbat-50a.17_18--beitzah-23a.14",

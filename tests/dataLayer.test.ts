@@ -243,7 +243,8 @@ describe('refRange helpers', () => {
     // + 1 snippet of Yerushalmi Yoma for Bavli Berakhot, + 3 sections (Yoma 10b, 48b and 79a) and - 5 whose only link was a wrong
     //   page (D-098).
     // + 5 snippets of Yerushalmi Sukkah for Bavli Berakhot, + 1 section (Sukkah 55a) and - 1 whose only link was a wrong page (D-099).
-    expect(builtFiles().size).toBe(8659);
+    // + 2 snippets of Yerushalmi Beitzah for Bavli Berakhot (D-100).
+    expect(builtFiles().size).toBe(8661);
   });
 });
 
@@ -385,7 +386,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:bava-batra--tosefta:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
     expect(edgeById.get('tosefta:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
     // Lieberman wrote no volume on the tractates below. The only Tosefta Kifshutah credits there come from comments of his
-    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098) and Sukkah (D-099) that were read by hand, so they are listed one by one.
+    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098), Sukkah (D-099) and Beitzah (D-100) that were read by hand, so they are listed one by one.
     const TK_FROM_BERAKHOT: Record<string, number> = {
       'bavli:avodah-zarah--yerushalmi:avodah-zarah': 1,
       'bavli:avodah-zarah--yerushalmi:berakhot': 1,
@@ -409,6 +410,9 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:sanhedrin--yerushalmi:sukkah': 1, // D-099
       'bavli:arakhin--yerushalmi:sukkah': 1, // D-099
       'bavli:zevachim--yerushalmi:sukkah': 1, // D-099
+      'bavli:chullin--yerushalmi:beitzah': 4, // D-100
+      'bavli:bekhorot--yerushalmi:beitzah': 1, // D-100
+      'bavli:menachot--yerushalmi:beitzah': 1, // D-100
     };
     // D-042: Seder Nezikin Batch 2 (post-Lieberman: baseline + Mesoret HaShas only, no TK of its own)
     for (const t of ['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot']) {

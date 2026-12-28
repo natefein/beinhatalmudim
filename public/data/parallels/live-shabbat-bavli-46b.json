@@ -59,7 +59,19 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.3.4.1-2",
     "reverseId": "p-jerusalem-talmud-beitzah-3.4.1_2--shabbat-46b.2",
     "snippetId": null,
-    "provenance": "yefeh-einayim"
+    "provenance": "yefeh-einayim",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 3:3:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.3.3.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Beitzah 3:4:1:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.3.4.1.1"
+      }
+    ]
   },
   {
     "id": "p-shabbat-46b.4--jerusalem-talmud-nedarim-10.8.4",
@@ -120,6 +132,45 @@
     "reverseId": "p-shabbat-157a.5--shabbat-46b.4",
     "snippetId": null,
     "provenance": "yefeh-einayim"
+  },
+  {
+    "id": "p-shabbat-46b.7--jerusalem-talmud-beitzah-2.10.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "46b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 46b:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:10",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:10:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.10.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.10.2--shabbat-46b.7",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Beitzah 2:10:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.10.2",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 2:18:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.2.18.1"
+      }
+    ]
   },
   {
     "id": "p-shabbat-46b.7--jerusalem-talmud-kilayim-1.9.3",

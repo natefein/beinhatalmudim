@@ -1,42 +1,5 @@
 [
   {
-    "id": "p-shabbat-45a.1_9--jerusalem-talmud-beitzah-4.1.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "45a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Shabbat 45a:1-9"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "4:1",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Beitzah 4:1:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.1.5",
-    "reverseId": "p-jerusalem-talmud-beitzah-4.1.5--shabbat-45a.1_9",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "yefeh-einayim",
-        "note": "בעא מיניה ר\"ש פצעילי"
-      }
-    ]
-  },
-  {
     "id": "p-shabbat-45a.1_9--jerusalem-talmud-maasrot-1.5.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -293,6 +256,48 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Beitzah.3.7",
     "reverseId": null,
     "snippetId": "Tosefta Beitzah 3:7"
+  },
+  {
+    "id": "p-shabbat-45a.5_6--jerusalem-talmud-beitzah-4.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "45a",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 45a:5-6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "4:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Beitzah 4:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.4.1.5",
+    "reverseId": "p-jerusalem-talmud-beitzah-4.1.5--shabbat-45a.5_6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 4:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.4.1.1"
+      },
+      {
+        "source": "yefeh-einayim",
+        "note": "בעא מיניה ר\"ש פצעילי"
+      }
+    ]
   },
   {
     "id": "p-shabbat-45a.6--tosefta-beitzah-4.1",

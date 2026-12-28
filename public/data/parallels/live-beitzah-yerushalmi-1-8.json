@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-1.8.2--beitzah-12b.1_19",
+    "id": "p-jerusalem-talmud-beitzah-1.8.2--beitzah-12b.7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "12b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Beitzah 12b:1-19"
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Beitzah 12b:7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,9 +58,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.12b.1-19",
-    "reverseId": "p-beitzah-12b.1_19--jerusalem-talmud-beitzah-1.8.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.12b.7",
+    "reverseId": "p-beitzah-12b.7--jerusalem-talmud-beitzah-1.8.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 1:12:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.1.12.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-beitzah-1.8.2--tosefta-beitzah-lieberman-1.12",
@@ -92,10 +99,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Beitzah_(Lieberman).1.12",
     "reverseId": null,
-    "snippetId": "Tosefta Beitzah (Lieberman) 1:12"
+    "snippetId": "Tosefta Beitzah (Lieberman) 1:12",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 1:12:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.1.12.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-1.8.3--beitzah-12b.1_19",
+    "id": "p-jerusalem-talmud-beitzah-1.8.3--beitzah-12b.18",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -108,9 +122,9 @@
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "12b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Beitzah 12b:1-19"
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Beitzah 12b:18"
     },
     "category": "direct-talmud",
     "sources": [
@@ -121,12 +135,44 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.12b.1-19",
-    "reverseId": "p-beitzah-12b.1_19--jerusalem-talmud-beitzah-1.8.3",
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.12b.18",
+    "reverseId": "p-beitzah-12b.18--jerusalem-talmud-beitzah-1.8.3",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-1.8.3--beitzah-9a.1_9",
+    "id": "p-jerusalem-talmud-beitzah-1.8.3--beitzah-37a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "1:8",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Beitzah 1:8:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "37a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Beitzah 37a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.37a.6",
+    "reverseId": "p-beitzah-37a.6--jerusalem-talmud-beitzah-1.8.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Beitzah 1:14:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.1.14.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-beitzah-1.8.3--beitzah-9a.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -140,8 +186,8 @@
       "book": "Beitzah",
       "sectionId": "9a",
       "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Beitzah 9a:1-9"
+      "endSegment": 1,
+      "canonicalRef": "Beitzah 9a:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -152,9 +198,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.9a.1-9",
-    "reverseId": "p-beitzah-9a.1_9--jerusalem-talmud-beitzah-1.8.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.9a.1",
+    "reverseId": "p-beitzah-9a.1--jerusalem-talmud-beitzah-1.8.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 1:14:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.1.14.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-beitzah-1.8.3--tosefta-beitzah-lieberman-1.12",
@@ -218,6 +271,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Beitzah_(Lieberman).1.14",
     "reverseId": null,
-    "snippetId": "Tosefta Beitzah (Lieberman) 1:14"
+    "snippetId": "Tosefta Beitzah (Lieberman) 1:14",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 1:14:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.1.14.1"
+      }
+    ]
   }
 ]

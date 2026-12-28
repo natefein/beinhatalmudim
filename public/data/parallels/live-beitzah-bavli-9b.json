@@ -64,37 +64,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-beitzah-9b.2--jerusalem-talmud-beitzah-1.4.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "9b",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Beitzah 9b:2"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "1:4",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Beitzah 1:4:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.4.2",
-    "reverseId": "p-jerusalem-talmud-beitzah-1.4.2--beitzah-9b.2",
-    "snippetId": null
-  },
-  {
     "id": "p-beitzah-9b.2--tosefta-beitzah-1.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -130,6 +99,49 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Beitzah 1:8:3",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.1.8.3"
+      }
+    ]
+  },
+  {
+    "id": "p-beitzah-9b.2_3--jerusalem-talmud-beitzah-1.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "9b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Beitzah 9b:2-3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "1:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 1:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.4.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-1.4.2--beitzah-9b.2_3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 1:8:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.1.8.3"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Beitzah 1:4:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.1.4.2.1"
       }
     ]
   },

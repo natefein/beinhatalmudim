@@ -32,37 +32,6 @@
     "snippetId": null
   },
   {
-    "id": "p-pesachim-46b.1_11--jerusalem-talmud-beitzah-2.1.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "46b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Pesachim 46b:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "2:1",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Beitzah 2:1:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.1.2",
-    "reverseId": "p-jerusalem-talmud-beitzah-2.1.2--pesachim-46b.1_11",
-    "snippetId": null
-  },
-  {
     "id": "p-pesachim-46b.2_3--bava-metzia-11b.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -189,5 +158,43 @@
     "reverseId": "p-beitzah-21a.8_9--pesachim-46b.3_5",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-46b.6_7--jerusalem-talmud-beitzah-2.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "46b",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Pesachim 46b:6-7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.1.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.1.2--pesachim-46b.6_7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Beitzah 2:1:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.2.1.2.1"
+      }
+    ]
   }
 ]

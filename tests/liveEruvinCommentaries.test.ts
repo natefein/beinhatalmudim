@@ -33,7 +33,7 @@ const LISTS = [
     comment: /^([1-9]|10):\d+:\d+:\d+$/,
     codes: MHP_REJECT_CODES as readonly string[],
     plain: MHP_PLAIN_CODES,
-    counts: { pairs: 37, reanchored: 0, corroborated: 96, corroboratedTosefta: 0, rejected: 88, deferred: 1 },
+    counts: { pairs: 38, reanchored: 0, corroborated: 96, corroboratedTosefta: 0, rejected: 88, deferred: 0 },
   },
   {
     ...tk,
@@ -116,9 +116,9 @@ describe('Eruvin after both commentaries (D-097)', () => {
     }
   });
 
-  it('builds 1:3:3 with 14a:7-8, since Mareh HaPanim names it, and leaves one comment waiting for a page', () => {
+  it('builds 1:3:3 with 14a:7-8, since Mareh HaPanim names it, and leaves no comment waiting for a page', () => {
     for (const x of pairOf({ bavli: 'Eruvin 14a:7-8', yerushalmi: `${JT} 1:3:3` })) expect([x?.provenance, x?.provenanceRef]).toEqual(['mareh-hapanim', `Mareh HaPanim on ${JT} 1:3:3:1`]);
-    expect([...mhp.lists.deferred, ...tk.lists.deferred].map((d) => [d.comment, d.yerushalmi, d.needs])).toEqual([['7:1:1:1', `${JT} 7:1:2`, ['Bava Batra 20a']]]);
+    expect([...mhp.lists.deferred, ...tk.lists.deferred].map((d) => [d.comment, d.yerushalmi, d.needs])).toEqual([]);
   });
 
   it('keeps the guarded pairs, and leaves out Bavli 18a:8, one line after a link that is already there', () => {

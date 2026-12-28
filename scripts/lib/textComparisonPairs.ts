@@ -3,7 +3,7 @@
 // to a commentary that does not give them.
 //
 // Input: raw/text-comparison/<tractate>-pairs.json, with references only (D-081): the lines of both sides and the decision
-// that approved the pair.
+// that approved the pair. The file is named for the Yerushalmi; the Bavli side may be another tractate (D-100).
 
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -12,7 +12,8 @@ import { type TractateId, isCuratedTractate } from '../../src/app/tractates';
 import type { ParallelEntry } from '../../src/core/types';
 import type { LiveTractateBundle } from '../build-live-tractate-parallels';
 import type { BuildNotes } from '../strategies/strategy.interface';
-import { ReviewedPairError, applyPairLists } from './reviewedPairs';
+import { applyPairListsByBook } from './jtCrossPairs';
+import { ReviewedPairError } from './reviewedPairs';
 
 export interface TextComparisonPairs {
   tractate: TractateId;
@@ -42,9 +43,7 @@ export function readTextComparisonPairs(rawDir: string): { file: string; pairs: 
 /** Runs after the lists of the commentaries, so a pair that one of them gives fails here and stays with its source. */
 export function applyTextComparisonPairs(liveEntries: ParallelEntry[], bundles: Map<TractateId, LiveTractateBundle>, rawDir: string, notes: BuildNotes): ParallelEntry[] {
   return readTextComparisonPairs(rawDir).reduce((entries, { file, pairs }) => {
-    const bundle = bundles.get(pairs.tractate);
-    if (!bundle) throw new ReviewedPairError(`${file}: no live snapshot for ${pairs.tractate}`);
-    return applyPairLists(entries, bundle, { reanchored: [], dropped: [], added: pairs.added }, notes, {
+    return applyPairListsByBook(entries, bundles, pairs.tractate, { reanchored: [], dropped: [], added: pairs.added }, notes, {
       file,
       provenance: 'text-comparison',
       credit: () => ({}),

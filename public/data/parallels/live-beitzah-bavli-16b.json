@@ -1,34 +1,47 @@
 [
   {
-    "id": "p-beitzah-16b.1_13--jerusalem-talmud-beitzah-2.1.4",
+    "id": "p-beitzah-16b.2_4--jerusalem-talmud-beitzah-2.1.7",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "16b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Beitzah 16b:1-13"
+      "startSegment": 2,
+      "endSegment": 4,
+      "canonicalRef": "Beitzah 16b:2-4"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
       "sectionId": "2:1",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Beitzah 2:1:4"
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:1:7"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      "related passage"
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.1.4",
-    "reverseId": "p-jerusalem-talmud-beitzah-2.1.4--beitzah-16b.1_13",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.1.7",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.1.7--beitzah-16b.2_4",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Beitzah 2:1:7",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.1.7",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 2:2:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.2.2.3"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Beitzah 2:1:7:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.2.1.7.1"
+      }
+    ]
   },
   {
     "id": "p-beitzah-16b.3_4--pesachim-85a.14_15",
@@ -134,6 +147,37 @@
     ]
   },
   {
+    "id": "p-beitzah-16b.5_7--jerusalem-talmud-beitzah-2.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "16b",
+      "startSegment": 5,
+      "endSegment": 7,
+      "canonicalRef": "Beitzah 16b:5-7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.1.4",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.1.4--beitzah-16b.5_7",
+    "snippetId": null
+  },
+  {
     "id": "p-beitzah-16b.8_9--jerusalem-talmud-beitzah-2.1.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -162,7 +206,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.1.7",
     "reverseId": "p-jerusalem-talmud-beitzah-2.1.7--beitzah-16b.8_9",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 2:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.2.1.1"
+      }
+    ]
   },
   {
     "id": "p-beitzah-16b.8_9--tosefta-beitzah-2.1",

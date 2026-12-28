@@ -32,68 +32,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-beitzah-6a.1_14--jerusalem-talmud-beitzah-1.1.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "6a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Beitzah 6a:1-14"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "1:1",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Beitzah 1:1:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.1.5",
-    "reverseId": "p-jerusalem-talmud-beitzah-1.1.5--beitzah-6a.1_14",
-    "snippetId": null
-  },
-  {
-    "id": "p-beitzah-6a.1_14--jerusalem-talmud-beitzah-1.1.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "6a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Beitzah 6a:1-14"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "1:1",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Beitzah 1:1:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.1.6",
-    "reverseId": "p-jerusalem-talmud-beitzah-1.1.6--beitzah-6a.1_14",
-    "snippetId": null
-  },
-  {
     "id": "p-beitzah-6a.1_14--jerusalem-talmud-sheviit-10.1.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -122,6 +60,75 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sheviit.10.1.10",
     "reverseId": "p-jerusalem-talmud-sheviit-10.1.10--beitzah-6a.1_14",
+    "snippetId": null
+  },
+  {
+    "id": "p-beitzah-6a.10_11--jerusalem-talmud-beitzah-1.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "6a",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Beitzah 6a:10-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "1:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Beitzah 1:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.1.5",
+    "reverseId": "p-jerusalem-talmud-beitzah-1.1.5--beitzah-6a.10_11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Beitzah 1:1:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.1.1.5.1"
+      }
+    ]
+  },
+  {
+    "id": "p-beitzah-6a.12--jerusalem-talmud-beitzah-1.1.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "6a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Beitzah 6a:12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "1:1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Beitzah 1:1:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.1.6",
+    "reverseId": "p-jerusalem-talmud-beitzah-1.1.6--beitzah-6a.12",
     "snippetId": null
   }
 ]

@@ -1,6 +1,7 @@
 // Reviewed Berakhot pairs (D-081): corrections to Bavli-Yerushalmi links after reading both passages against
 // Guggenheimer's notes. Input: raw/guggenheimer/berakhot-pairs.json, with three lists:
 //   - reanchored: the link is right but its Bavli side was a whole amud (or the wrong line); it now names the exact lines.
+//                 `toYerushalmi` (D-100) also moves its Yerushalmi side, where Sefaria's range starts in an earlier halakha.
 //   - dropped:    the link is wrong or repeats another one. Every row says why (see DROP_CODES).
 //   - added:      a parallel that Guggenheimer points out and no other source has. It is credited to him.
 // Runs after span expansion, so `from` is the ref a reader saw, and before the final merge, which joins two links that
@@ -25,7 +26,7 @@ export const DROP_CODES = ['wrong-page', 'not-a-parallel', 'duplicate'] as const
 export type DropCode = (typeof DROP_CODES)[number];
 
 export interface ReviewedPairs {
-  reanchored: { yerushalmi: string; from: string; to: string }[];
+  reanchored: { yerushalmi: string; from: string; to: string; toYerushalmi?: string }[];
   dropped: { bavli: string; yerushalmi: string; code: DropCode; reason: string }[];
   added: { bavli: string; yerushalmi: string }[];
 }
@@ -45,7 +46,7 @@ export function readReviewedPairs(rawDir: string): ReviewedPairs {
 
 /** Refs of every pair whose lines were read and set by hand; the audit gate holds these to its strict limits. */
 export function reviewedPairKeys(pairs: Pick<ReviewedPairs, 'reanchored' | 'added'>): Set<string> {
-  return new Set([...pairs.reanchored.map((r) => `${r.to}|${r.yerushalmi}`), ...pairs.added.map((a) => `${a.bavli}|${a.yerushalmi}`)]);
+  return new Set([...pairs.reanchored.map((r) => `${r.to}|${r.toYerushalmi ?? r.yerushalmi}`), ...pairs.added.map((a) => `${a.bavli}|${a.yerushalmi}`)]);
 }
 
 function oneSection(corpus: TalmudCorpus, ref: string, file: string): RefRange {
@@ -126,11 +127,17 @@ export function applyPairLists<A extends { bavli: string; yerushalmi: string }>(
     const found = take(r.from, r.yerushalmi);
     dropTails(found);
     const to = oneSection(ctx.bavli, r.to, file);
+    const toYerushalmi = r.toYerushalmi ? oneSection(ctx.yerushalmi, r.toYerushalmi, file) : null;
     for (const e of found) {
       const before = e.id;
       if (e.sourceRef.corpus === 'bavli') {
         e.sourceRef = to;
+        if (toYerushalmi) {
+          e.targetRef = toYerushalmi;
+          e.sefariaUrl = sefariaUrl(toYerushalmi.canonicalRef);
+        }
       } else {
+        if (toYerushalmi) e.sourceRef = toYerushalmi;
         e.targetRef = to;
         e.sefariaUrl = sefariaUrl(to.canonicalRef);
       }

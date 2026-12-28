@@ -39,7 +39,7 @@ const LISTS = [
     comment: /^[1-5]:\d+:\d+:\d+$/,
     codes: MHP_REJECT_CODES as readonly string[],
     plain: MHP_PLAIN_CODES,
-    counts: { pairs: 23, reanchored: 0, corroborated: 41, corroboratedTosefta: 0, rejected: 30, deferred: 0 },
+    counts: { pairs: 24, reanchored: 0, corroborated: 41, corroboratedTosefta: 0, rejected: 29, deferred: 0 },
   },
   {
     ...tk,

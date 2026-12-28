@@ -69,37 +69,6 @@
     "provenance": "yefeh-einayim"
   },
   {
-    "id": "p-shabbat-22a.1_8--jerusalem-talmud-beitzah-2.10.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "22a",
-      "startSegment": 1,
-      "endSegment": 8,
-      "canonicalRef": "Shabbat 22a:1-8"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "2:10",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Beitzah 2:10:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.10.2",
-    "reverseId": "p-jerusalem-talmud-beitzah-2.10.2--shabbat-22a.1_8",
-    "snippetId": null
-  },
-  {
     "id": "p-shabbat-22a.1_8--jerusalem-talmud-kilayim-1.9.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -263,6 +232,44 @@
     "reverseId": "p-menachot-41b.6_11--shabbat-22a.5_7",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shabbat-22a.6--jerusalem-talmud-beitzah-2.10.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "22a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 22a:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:10",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:10:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.10.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.10.2--shabbat-22a.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 2:18:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.2.18.1"
+      }
+    ]
   },
   {
     "id": "p-shabbat-22a.6--jerusalem-talmud-shabbat-3.3.3",

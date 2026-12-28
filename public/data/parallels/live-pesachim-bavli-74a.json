@@ -96,37 +96,6 @@
     "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 12:9"
   },
   {
-    "id": "p-pesachim-74a.1_10--jerusalem-talmud-beitzah-2.7.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "74a",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Pesachim 74a:1-10"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "2:7",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Beitzah 2:7:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.7.3",
-    "reverseId": "p-jerusalem-talmud-beitzah-2.7.3--pesachim-74a.1_10",
-    "snippetId": null
-  },
-  {
     "id": "p-pesachim-74a.2--jerusalem-talmud-pesachim-7.2.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -328,5 +297,43 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.7.1.7",
     "reverseId": "p-jerusalem-talmud-pesachim-7.1.7--pesachim-74a.6_7",
     "snippetId": null
+  },
+  {
+    "id": "p-pesachim-74a.7--jerusalem-talmud-beitzah-2.7.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "74a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Pesachim 74a:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:7",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:7:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.2.7.3",
+    "reverseId": "p-jerusalem-talmud-beitzah-2.7.3--pesachim-74a.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 2:15:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.2.15.1"
+      }
+    ]
   }
 ]

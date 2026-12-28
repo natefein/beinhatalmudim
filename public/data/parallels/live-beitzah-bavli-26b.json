@@ -34,37 +34,6 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.1.1.2"
   },
   {
-    "id": "p-beitzah-26b.1_20--jerusalem-talmud-beitzah-1.1.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "26b",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Beitzah 26b:1-20"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "1:1",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Beitzah 1:1:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.1.2",
-    "reverseId": "p-jerusalem-talmud-beitzah-1.1.2--beitzah-26b.1_20",
-    "snippetId": null
-  },
-  {
     "id": "p-beitzah-26b.5--jerusalem-talmud-beitzah-3.4.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -268,5 +237,43 @@
     "provenance": "mareh-hapanim",
     "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shabbat 3:6:2:1",
     "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.3.6.2.1"
+  },
+  {
+    "id": "p-beitzah-26b.17--jerusalem-talmud-beitzah-1.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "26b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Beitzah 26b:17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "1:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 1:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.1.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-1.1.2--beitzah-26b.17",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Beitzah 1:1:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.1.1.2.1"
+      }
+    ]
   }
 ]

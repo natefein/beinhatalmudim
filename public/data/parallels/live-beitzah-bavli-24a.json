@@ -95,99 +95,6 @@
     "snippetId": null
   },
   {
-    "id": "p-beitzah-24a.1_20--jerusalem-talmud-beitzah-1.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "24a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Beitzah 24a:1-20"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "1:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Beitzah 1:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.1.2.2",
-    "reverseId": "p-jerusalem-talmud-beitzah-1.2.2--beitzah-24a.1_20",
-    "snippetId": null
-  },
-  {
-    "id": "p-beitzah-24a.1_20--jerusalem-talmud-beitzah-3.1.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "24a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Beitzah 24a:1-20"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "3:1",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Beitzah 3:1:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.3.1.2",
-    "reverseId": "p-jerusalem-talmud-beitzah-3.1.2--beitzah-24a.1_20",
-    "snippetId": null
-  },
-  {
-    "id": "p-beitzah-24a.1_20--jerusalem-talmud-beitzah-3.2.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "24a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Beitzah 24a:1-20"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "3:2",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Beitzah 3:2:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.3.2.3",
-    "reverseId": "p-jerusalem-talmud-beitzah-3.2.3--beitzah-24a.1_20",
-    "snippetId": null
-  },
-  {
     "id": "p-beitzah-24a.2--tosefta-beitzah-3.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -289,6 +196,49 @@
     "reverseId": "p-shabbat-106a.7--beitzah-24a.4",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-beitzah-24a.4_8--jerusalem-talmud-beitzah-3.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "24a",
+      "startSegment": 4,
+      "endSegment": 8,
+      "canonicalRef": "Beitzah 24a:4-8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "3:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 3:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.3.1.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-3.1.2--beitzah-24a.4_8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Beitzah 3:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Beitzah.3.1.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Beitzah 3:1:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.3.1.2.1"
+      }
+    ]
   },
   {
     "id": "p-beitzah-24a.6_9--shabbat-106b.4_6",
@@ -417,6 +367,36 @@
     "reverseId": "p-shabbat-113a.1--beitzah-24a.10_11",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-beitzah-24a.12--jerusalem-talmud-beitzah-3.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "24a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Beitzah 24a:12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "3:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 3:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.3.1.2",
+    "reverseId": "p-jerusalem-talmud-beitzah-3.1.2--beitzah-24a.12",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
     "id": "p-beitzah-24a.15_16--tosefta-shabbat-lieberman-12.4",
@@ -609,6 +589,37 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.7.3",
     "reverseId": "p-jerusalem-talmud-shabbat-1.7.3--beitzah-24a.19",
+    "snippetId": null
+  },
+  {
+    "id": "p-beitzah-24a.19_20--jerusalem-talmud-beitzah-3.2.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "24a",
+      "startSegment": 19,
+      "endSegment": 20,
+      "canonicalRef": "Beitzah 24a:19-20"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "3:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Beitzah 3:2:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Beitzah.3.2.3",
+    "reverseId": "p-jerusalem-talmud-beitzah-3.2.3--beitzah-24a.19_20",
     "snippetId": null
   }
 ]

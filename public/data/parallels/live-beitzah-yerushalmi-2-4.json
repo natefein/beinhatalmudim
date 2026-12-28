@@ -32,7 +32,39 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-2.4.3--beitzah-20b.1_14",
+    "id": "p-jerusalem-talmud-beitzah-2.4.2--zevachim-33a.7_10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Beitzah",
+      "sectionId": "2:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Beitzah 2:4:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "33a",
+      "startSegment": 7,
+      "endSegment": 10,
+      "canonicalRef": "Zevachim 33a:7-10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.33a.7-10",
+    "reverseId": "p-zevachim-33a.7_10--jerusalem-talmud-beitzah-2.4.2",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Beitzah 2:4:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Beitzah.2.4.2.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-beitzah-2.4.3--beitzah-20b.4_8",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -45,9 +77,9 @@
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "20b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Beitzah 20b:1-14"
+      "startSegment": 4,
+      "endSegment": 8,
+      "canonicalRef": "Beitzah 20b:4-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,39 +90,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.20b.1-14",
-    "reverseId": "p-beitzah-20b.1_14--jerusalem-talmud-beitzah-2.4.3",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-beitzah-2.4.3--chagigah-20b.1_11",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "2:4",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Beitzah 2:4:3"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Chagigah",
-      "sectionId": "20b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Chagigah 20b:1-11"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Chagigah.20b.1-11",
-    "reverseId": "p-chagigah-20b.1_11--jerusalem-talmud-beitzah-2.4.3",
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.20b.4-8",
+    "reverseId": "p-beitzah-20b.4_8--jerusalem-talmud-beitzah-2.4.3",
     "snippetId": null
   },
   {
@@ -158,7 +159,7 @@
     "snippetId": "Tosefta Chagigah (Lieberman) 2:11"
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-2.4.5--beitzah-20a.12",
+    "id": "p-jerusalem-talmud-beitzah-2.4.5--beitzah-20a.12_13",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -172,8 +173,8 @@
       "book": "Beitzah",
       "sectionId": "20a",
       "startSegment": 12,
-      "endSegment": 12,
-      "canonicalRef": "Beitzah 20a:12"
+      "endSegment": 13,
+      "canonicalRef": "Beitzah 20a:12-13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -184,12 +185,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.20a.12",
-    "reverseId": "p-beitzah-20a.12--jerusalem-talmud-beitzah-2.4.5",
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.20a.12-13",
+    "reverseId": "p-beitzah-20a.12_13--jerusalem-talmud-beitzah-2.4.5",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-beitzah-2.4.5--beitzah-20b.2",
+    "id": "p-jerusalem-talmud-beitzah-2.4.5--beitzah-20b.1_2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Beitzah",
@@ -202,9 +203,9 @@
       "corpus": "bavli",
       "book": "Beitzah",
       "sectionId": "20b",
-      "startSegment": 2,
+      "startSegment": 1,
       "endSegment": 2,
-      "canonicalRef": "Beitzah 20b:2"
+      "canonicalRef": "Beitzah 20b:1-2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -215,39 +216,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.20b.2",
-    "reverseId": "p-beitzah-20b.2--jerusalem-talmud-beitzah-2.4.5",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-beitzah-2.4.5--chagigah-20a.1_18",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Beitzah",
-      "sectionId": "2:4",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Beitzah 2:4:5"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Chagigah",
-      "sectionId": "20a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Chagigah 20a:1-18"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Chagigah.20a.1-18",
-    "reverseId": "p-chagigah-20a.1_18--jerusalem-talmud-beitzah-2.4.5",
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.20b.1-2",
+    "reverseId": "p-beitzah-20b.1_2--jerusalem-talmud-beitzah-2.4.5",
     "snippetId": null
   },
   {
