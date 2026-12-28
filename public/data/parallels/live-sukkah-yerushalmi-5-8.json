@@ -95,7 +95,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-5.8.2--sukkah-56a.1_19",
+    "id": "p-jerusalem-talmud-sukkah-5.8.2--sukkah-56a.1_2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -109,8 +109,8 @@
       "book": "Sukkah",
       "sectionId": "56a",
       "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Sukkah 56a:1-19"
+      "endSegment": 2,
+      "canonicalRef": "Sukkah 56a:1-2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -121,8 +121,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.56a.1-19",
-    "reverseId": "p-sukkah-56a.1_19--jerusalem-talmud-sukkah-5.8.2",
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.56a.1-2",
+    "reverseId": "p-sukkah-56a.1_2--jerusalem-talmud-sukkah-5.8.2",
     "snippetId": null
   },
   {
@@ -156,7 +156,7 @@
     "snippetId": "Sifrei Devarim 169"
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-5.8.3--sukkah-56a.15_16",
+    "id": "p-jerusalem-talmud-sukkah-5.8.3--sukkah-56a.10_11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -169,9 +169,9 @@
       "corpus": "bavli",
       "book": "Sukkah",
       "sectionId": "56a",
-      "startSegment": 15,
-      "endSegment": 16,
-      "canonicalRef": "Sukkah 56a:15-16"
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Sukkah 56a:10-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -182,9 +182,41 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.56a.15-16",
-    "reverseId": "p-sukkah-56a.15_16--jerusalem-talmud-sukkah-5.8.3",
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.56a.10-11",
+    "reverseId": "p-sukkah-56a.10_11--jerusalem-talmud-sukkah-5.8.3",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-sukkah-5.8.5--sukkah-56b.4",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "5:8",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Sukkah 5:8:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "56b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Sukkah 56b:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.56b.4",
+    "reverseId": "p-sukkah-56b.4--jerusalem-talmud-sukkah-5.8.5",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Sukkah 4:25:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.4.25.2"
   },
   {
     "id": "p-jerusalem-talmud-sukkah-5.8.5--tosefta-sukkah-lieberman-4.25",
@@ -216,10 +248,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sukkah_(Lieberman).4.25",
     "reverseId": null,
-    "snippetId": "Tosefta Sukkah (Lieberman) 4:25"
+    "snippetId": "Tosefta Sukkah (Lieberman) 4:25",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 4:25:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.4.25.2"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-5.8.6--sukkah-56b.1_9",
+    "id": "p-jerusalem-talmud-sukkah-5.8.6--sukkah-56b.5_6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -232,9 +271,9 @@
       "corpus": "bavli",
       "book": "Sukkah",
       "sectionId": "56b",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Sukkah 56b:1-9"
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Sukkah 56b:5-6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -245,9 +284,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.56b.1-9",
-    "reverseId": "p-sukkah-56b.1_9--jerusalem-talmud-sukkah-5.8.6",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.56b.5-6",
+    "reverseId": "p-sukkah-56b.5_6--jerusalem-talmud-sukkah-5.8.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 4:28:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.4.28.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-sukkah-5.8.6--tosefta-sukkah-lieberman-4.28",
@@ -279,7 +325,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sukkah_(Lieberman).4.28",
     "reverseId": null,
-    "snippetId": "Tosefta Sukkah (Lieberman) 4:28"
+    "snippetId": "Tosefta Sukkah (Lieberman) 4:28",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 4:28:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.4.28.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-sukkah-5.8.6--midrash-tanchuma-buber-toldot-23",

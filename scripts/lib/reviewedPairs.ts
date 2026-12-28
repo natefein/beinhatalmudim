@@ -59,7 +59,7 @@ function oneSection(corpus: TalmudCorpus, ref: string, file: string): RefRange {
 export interface PairCredit<A extends { bavli: string; yerushalmi: string }> {
   file: string;
   provenance: Provenance;
-  credit: (row: A) => { ref: string; url: string };
+  credit: (row: A) => { ref?: string; url?: string };
   /** Prefix of the build counts ("reviewedPairs" unless set). */
   count?: string;
 }

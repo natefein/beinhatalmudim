@@ -55,9 +55,11 @@ const AUDIT_ONLY_TEXTS = [
   'yerushalmi-eruvin-halakhot.json',
   'bavli-yoma-amudim.json',
   'yerushalmi-yoma-halakhot.json',
+  'bavli-sukkah-amudim.json',
+  'yerushalmi-sukkah-halakhot.json',
 ];
 
-type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim' | 'mareh-hapanim' | 'guggenheimer';
+type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim' | 'mareh-hapanim' | 'guggenheimer' | 'text-comparison';
 const ALL_CATEGORIES: readonly ParallelCategory[] = [
   'shared-mishnah',
   'direct-talmud',
@@ -71,6 +73,7 @@ const ALL_PROVENANCES: readonly AuditProvenance[] = [
   'yefeh-einayim',
   'mareh-hapanim',
   'guggenheimer',
+  'text-comparison',
 ];
 
 function normProvenance(p: ParallelEntry['provenance']): AuditProvenance {
@@ -649,7 +652,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
       {
         total: 0,
         byCategory: { 'shared-mishnah': 0, 'direct-talmud': 0, tosefta: 0, midrash: 0 },
-        byProvenance: { baseline: 0, 'mesorat-hashas': 0, 'tosefta-kifshutah': 0, 'yefeh-einayim': 0, 'mareh-hapanim': 0, guggenheimer: 0 },
+        byProvenance: { baseline: 0, 'mesorat-hashas': 0, 'tosefta-kifshutah': 0, 'yefeh-einayim': 0, 'mareh-hapanim': 0, guggenheimer: 0, 'text-comparison': 0 },
         bothCachedCount: 0,
         sourceCachedCount: 0,
         structuralIssues: 0,
@@ -1158,6 +1161,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
     'yefeh-einayim': { total: 0, bothCached: 0 },
     'mareh-hapanim': { total: 0, bothCached: 0 },
     guggenheimer: { total: 0, bothCached: 0 },
+    'text-comparison': { total: 0, bothCached: 0 },
   };
 
   // Pre-build lookup of existing (file, seg, targetRef) to check whether snapping collides with an existing parallel.

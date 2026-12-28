@@ -65,7 +65,7 @@ export function readAuditGate(rawDir: string): AuditGate {
   return JSON.parse(readFileSync(path, 'utf8')) as AuditGate;
 }
 
-const GATED: ReadonlySet<Provenance> = new Set(['yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer']);
+const GATED: ReadonlySet<Provenance> = new Set(['yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer', 'text-comparison']);
 
 /** True for an entry that the gate covers. `reviewed` holds "bavli ref|yerushalmi ref" keys (reviewedPairKeys). */
 export function isGated(entry: ParallelEntry, reviewed: ReadonlySet<string>): boolean {

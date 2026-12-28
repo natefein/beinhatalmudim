@@ -335,6 +335,7 @@ export function ConnectionsPage({
     { id: 'yefehEinayim', label: t.connectionsProvYe },
     { id: 'marehHapanim', label: t.connectionsProvMarehHapanim },
     { id: 'guggenheimer', label: t.connectionsProvGuggenheimer },
+    { id: 'textComparison', label: t.connectionsProvTextComparison },
   ];
 
   const scopeOptions: { id: ScopeFilter; label: string }[] = [

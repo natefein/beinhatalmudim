@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-sukkah-53a.1--jerusalem-talmud-sukkah-5.3.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "53a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sukkah 53a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "5:3",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Sukkah 5:3:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.5.3.4",
+    "reverseId": "p-jerusalem-talmud-sukkah-5.3.4--sukkah-53a.1",
+    "snippetId": null
+  },
+  {
     "id": "p-sukkah-53a.1_13--jerusalem-talmud-ketubot-12.3.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -93,111 +124,36 @@
     "snippetId": null
   },
   {
-    "id": "p-sukkah-53a.1_13--jerusalem-talmud-sukkah-5.2.2",
+    "id": "p-sukkah-53a.2--jerusalem-talmud-sukkah-5.4.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Sukkah",
       "sectionId": "53a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Sukkah 53a:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sukkah",
-      "sectionId": "5:2",
       "startSegment": 2,
       "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Sukkah 5:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.5.2.2",
-    "reverseId": "p-jerusalem-talmud-sukkah-5.2.2--sukkah-53a.1_13",
-    "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "tosefta-kifshutah",
-        "ref": "Tosefta Kifshutah on Sukkah 4:5:1",
-        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.4.5.1"
-      }
-    ]
-  },
-  {
-    "id": "p-sukkah-53a.1_13--jerusalem-talmud-sukkah-5.3.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Sukkah",
-      "sectionId": "53a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Sukkah 53a:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sukkah",
-      "sectionId": "5:3",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Sukkah 5:3:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.5.3.4",
-    "reverseId": "p-jerusalem-talmud-sukkah-5.3.4--sukkah-53a.1_13",
-    "snippetId": null
-  },
-  {
-    "id": "p-sukkah-53a.1_13--jerusalem-talmud-sukkah-5.4.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Sukkah",
-      "sectionId": "53a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Sukkah 53a:1-13"
+      "canonicalRef": "Sukkah 53a:2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
       "sectionId": "5:4",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Sukkah 5:4:3"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Sukkah 5:4:2"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.5.4.3",
-    "reverseId": "p-jerusalem-talmud-sukkah-5.4.3--sukkah-53a.1_13",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.5.4.2",
+    "reverseId": "p-jerusalem-talmud-sukkah-5.4.2--sukkah-53a.2",
     "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "tosefta-kifshutah",
-        "ref": "Tosefta Kifshutah on Sukkah 4:4:1",
-        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.4.4.1"
-      }
-    ]
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Sukkah 4:2:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.4.2.2"
   },
   {
     "id": "p-sukkah-53a.2--tosefta-sukkah-4.2",
@@ -349,6 +305,44 @@
     ]
   },
   {
+    "id": "p-sukkah-53a.7_8--jerusalem-talmud-sukkah-5.4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "53a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Sukkah 53a:7-8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "5:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Sukkah 5:4:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.5.4.3",
+    "reverseId": "p-jerusalem-talmud-sukkah-5.4.3--sukkah-53a.7_8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 4:4:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.4.4.1"
+      }
+    ]
+  },
+  {
     "id": "p-sukkah-53a.8--b-31b.26_27",
     "sourceRef": {
       "corpus": "bavli",
@@ -476,6 +470,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sukkah.4.3",
     "reverseId": null,
     "snippetId": "Tosefta Sukkah 4:3",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 4:5:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.4.5.1"
+      }
+    ]
+  },
+  {
+    "id": "p-sukkah-53a.10_11--jerusalem-talmud-sukkah-5.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "53a",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Sukkah 53a:10-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "5:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Sukkah 5:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.5.2.2",
+    "reverseId": "p-jerusalem-talmud-sukkah-5.2.2--sukkah-53a.10_11",
+    "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "tosefta-kifshutah",

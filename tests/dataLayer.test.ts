@@ -242,7 +242,8 @@ describe('refRange helpers', () => {
     // + 3 snippets of Yerushalmi Eruvin for Bavli Berakhot (D-096).
     // + 1 snippet of Yerushalmi Yoma for Bavli Berakhot, + 3 sections (Yoma 10b, 48b and 79a) and - 5 whose only link was a wrong
     //   page (D-098).
-    expect(builtFiles().size).toBe(8654);
+    // + 5 snippets of Yerushalmi Sukkah for Bavli Berakhot, + 1 section (Sukkah 55a) and - 1 whose only link was a wrong page (D-099).
+    expect(builtFiles().size).toBe(8659);
   });
 });
 
@@ -279,7 +280,8 @@ describe('CoverageReport (public/data/coverage.json, D-033)', () => {
         tr.sources.toseftaKifshutah.count +
         tr.sources.yefehEinayim.count +
         (tr.sources.marehHapanim?.count ?? 0) +
-        (tr.sources.guggenheimer?.count ?? 0);
+        (tr.sources.guggenheimer?.count ?? 0) +
+        (tr.sources.textComparison?.count ?? 0);
       expect(catSum).toBe(tr.totalParallels);
       expect(srcSum).toBe(tr.totalParallels);
       expect(tr.sources.baseline.active).toBe(true);
@@ -383,7 +385,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:bava-batra--tosefta:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
     expect(edgeById.get('tosefta:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
     // Lieberman wrote no volume on the tractates below. The only Tosefta Kifshutah credits there come from comments of his
-    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097) and Yoma (D-098) that were read by hand, so they are listed one by one.
+    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098) and Sukkah (D-099) that were read by hand, so they are listed one by one.
     const TK_FROM_BERAKHOT: Record<string, number> = {
       'bavli:avodah-zarah--yerushalmi:avodah-zarah': 1,
       'bavli:avodah-zarah--yerushalmi:berakhot': 1,
@@ -404,6 +406,9 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:menachot--yerushalmi:eruvin': 1, // D-097
       'bavli:keritot--yerushalmi:yoma': 1, // D-098
       'bavli:meilah--yerushalmi:yoma': 1, // D-098
+      'bavli:sanhedrin--yerushalmi:sukkah': 1, // D-099
+      'bavli:arakhin--yerushalmi:sukkah': 1, // D-099
+      'bavli:zevachim--yerushalmi:sukkah': 1, // D-099
     };
     // D-042: Seder Nezikin Batch 2 (post-Lieberman: baseline + Mesoret HaShas only, no TK of its own)
     for (const t of ['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot']) {
@@ -449,7 +454,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     for (const e of fromRepo!.edges) {
       expect(e.total).toBeGreaterThan(0);
       const catSum = e.byCategory.sharedMishnah + e.byCategory.directTalmud + e.byCategory.tosefta + e.byCategory.midrash;
-      const provSum = e.byProvenance.baseline + e.byProvenance.mesoratHashas + e.byProvenance.toseftaKifshutah + e.byProvenance.yefehEinayim + (e.byProvenance.marehHapanim ?? 0) + (e.byProvenance.guggenheimer ?? 0);
+      const provSum = e.byProvenance.baseline + e.byProvenance.mesoratHashas + e.byProvenance.toseftaKifshutah + e.byProvenance.yefehEinayim + (e.byProvenance.marehHapanim ?? 0) + (e.byProvenance.guggenheimer ?? 0) + (e.byProvenance.textComparison ?? 0);
       expect(catSum, e.id).toBe(e.total);
       expect(provSum, e.id).toBeGreaterThanOrEqual(e.total);
       expect(e.byProvenance.baseline, e.id).toBeLessThanOrEqual(e.total);

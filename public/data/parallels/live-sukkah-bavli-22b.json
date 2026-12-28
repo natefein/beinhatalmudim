@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-sukkah-22b.1_10--jerusalem-talmud-sukkah-2.3.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Sukkah",
-      "sectionId": "22b",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Sukkah 22b:1-10"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sukkah",
-      "sectionId": "2:3",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Sukkah 2:3:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.2.3.2",
-    "reverseId": "p-jerusalem-talmud-sukkah-2.3.2--sukkah-22b.1_10",
-    "snippetId": null
-  },
-  {
     "id": "p-sukkah-22b.3--tosefta-eruvin-1.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -63,14 +32,14 @@
     "snippetId": "Tosefta Eruvin 1:4"
   },
   {
-    "id": "p-sukkah-22b.8--jerusalem-talmud-sukkah-1.1.18",
+    "id": "p-sukkah-22b.6_7--jerusalem-talmud-sukkah-1.1.18",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Sukkah",
       "sectionId": "22b",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Sukkah 22b:8"
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Sukkah 22b:6-7"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -90,8 +59,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.1.1.18",
-    "reverseId": "p-jerusalem-talmud-sukkah-1.1.18--sukkah-22b.8",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-sukkah-1.1.18--sukkah-22b.6_7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sukkah 1:1:18:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.1.1.18.1"
+      }
+    ]
   },
   {
     "id": "p-sukkah-22b.8--jerusalem-talmud-sukkah-2.3.3",
@@ -122,7 +98,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.2.3.3",
     "reverseId": "p-jerusalem-talmud-sukkah-2.3.3--sukkah-22b.8",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sukkah 2:3:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.2.3.3.1"
+      }
+    ]
   },
   {
     "id": "p-sukkah-22b.9_10--jerusalem-talmud-sukkah-2.4.1",

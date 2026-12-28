@@ -64,38 +64,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-3.11.2--shabbat-11a.1_11",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sukkah",
-      "sectionId": "3:11",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Sukkah 3:11:2"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "11a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Shabbat 11a:1-11"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.11a.1-11",
-    "reverseId": "p-shabbat-11a.1_11--jerusalem-talmud-sukkah-3.11.2",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-sukkah-3.11.2--sukkah-43a.1_13",
+    "id": "p-jerusalem-talmud-sukkah-3.11.2--sukkah-43a.9",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -108,9 +77,9 @@
       "corpus": "bavli",
       "book": "Sukkah",
       "sectionId": "43a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Sukkah 43a:1-13"
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Sukkah 43a:9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -121,12 +90,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.43a.1-13",
-    "reverseId": "p-sukkah-43a.1_13--jerusalem-talmud-sukkah-3.11.2",
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.43a.9",
+    "reverseId": "p-sukkah-43a.9--jerusalem-talmud-sukkah-3.11.2",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-3.11.4--sukkah-41b.1_14",
+    "id": "p-jerusalem-talmud-sukkah-3.11.4--sukkah-41b.12",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -139,9 +108,9 @@
       "corpus": "bavli",
       "book": "Sukkah",
       "sectionId": "41b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Sukkah 41b:1-14"
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Sukkah 41b:12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -152,9 +121,21 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.41b.1-14",
-    "reverseId": "p-sukkah-41b.1_14--jerusalem-talmud-sukkah-3.11.4",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.41b.12",
+    "reverseId": "p-sukkah-41b.12--jerusalem-talmud-sukkah-3.11.4",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 2:10:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.2.10.7"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sukkah 3:11:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.3.11.4.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-sukkah-3.11.4--tosefta-berakhot-lieberman-2.10",
@@ -250,6 +231,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sukkah_(Lieberman).2.10",
     "reverseId": null,
-    "snippetId": "Tosefta Sukkah (Lieberman) 2:10"
+    "snippetId": "Tosefta Sukkah (Lieberman) 2:10",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 2:10:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.2.10.7"
+      }
+    ]
   }
 ]

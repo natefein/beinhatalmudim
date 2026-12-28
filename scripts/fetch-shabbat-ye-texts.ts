@@ -3,7 +3,7 @@
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only <group>[,<group>…]]
 //   groups: bavli, targets, snippets, berakhot, mareh-hapanim, shabbat-commentary, shabbat-cross, pesachim, pesachim-cross,
-//           eruvin-yoma-sukkah
+//           eruvin-yoma-sukkah, beitzah-rosh-hashanah-taanit
 //
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
@@ -41,6 +41,8 @@
 //                 after each. Then the run reads those notes and Tosefta Kifshutah (raw/tk-cache/), and fetches the pages
 //                 that they cite and no cache holds (commentaryCitations.ts), with the page after each that Guggenheimer
 //                 cites. Bavli pages in Hebrew only -> raw/ye-sources/targets/ and raw/ye-sources/mareh-hapanim/
+//  11. beitzah-rosh-hashanah-taanit — the same for Beitzah, Rosh Hashanah and Taanit, in one run (D-099): 6 chapters of their
+//                 Yerushalmi, Mareh HaPanim on all 13, and 33 Bavli amudim; with six pages that earlier passes wait for
 //
 // Requests are at least 400 ms apart and retried with back-off on 429 / 5xx; other failures are cached as
 // <file>.error.json (retry with --refetch-errors). --offline only reports what is missing. Sefaria headers come from
@@ -78,7 +80,7 @@ interface SefariaBody {
   versions?: { language?: string; versionTitle?: string; text?: unknown }[];
 }
 interface Job {
-  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross' | 'eruvin-yoma-sukkah';
+  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross' | 'eruvin-yoma-sukkah' | 'beitzah-rosh-hashanah-taanit';
   label: string;
   /** Absolute cache path without ".json". */
   base: string;
@@ -89,6 +91,7 @@ interface Job {
 const hasText = (t: unknown): boolean => (Array.isArray(t) ? t.some(hasText) : typeof t === 'string' && t.trim() !== '');
 const hasVersion = (b: SefariaBody, lang: 'he' | 'en', title?: string) =>
   (b.versions ?? []).some((v) => v.language === lang && (!title || v.versionTitle === title) && hasText(v.text));
+const dirOf = (book: string) => book.toLowerCase().replace(/ /g, '-');
 const slug = (ref: string) => ref.replace(/[^A-Za-z0-9]+/g, '_').replace(/^_|_$/g, '');
 
 const davidson = (group: Job['group'], ref: string, base: string): Job[] => {
@@ -773,6 +776,58 @@ const EYS_NEXT = [
   'Zevachim 65b', 'Zevachim 69b', 'Zevachim 95b', 'Zevachim 105b', 'Zevachim 110a', 'Zevachim 111b',
 ];
 
+/** The next batch, for the commentaries on Beitzah, Rosh Hashanah and Taanit (D-099). */
+const BRT: typeof EYS = [
+  {
+    book: 'Beitzah',
+    chapters: 5,
+    missingChapters: [3, 4],
+    amudim: [
+      '3b', '4a', '5b', '10b', '20a', '28b', '34b', '38b', '39b', '40b',
+    ],
+  },
+  {
+    book: 'Rosh Hashanah',
+    chapters: 4,
+    missingChapters: [1, 3, 4],
+    amudim: [
+      '9b', '10a', '10b', '11b', '13b', '14a', '15a', '15b', '18b', '19a', '20b', '21a', '22a', '23a', '23b', '24b',
+    ],
+  },
+  {
+    book: 'Taanit',
+    chapters: 4,
+    missingChapters: [4],
+    amudim: [
+      '4a', '8b', '11b', '15a', '18a', '20b', '23b',
+    ],
+  },
+];
+/** Pages of other tractates that Sefaria links to the three, and the page after a linked one. */
+const BRT_LINKED = [
+  'Avodah Zarah 10a', 'Avodah Zarah 35a', 'Bekhorot 8a', 'Bekhorot 21a', 'Bekhorot 21b', 'Bekhorot 27b', 'Bekhorot 28a', 'Bekhorot 36b',
+  'Bekhorot 56a', 'Bekhorot 57b', 'Chagigah 20b', 'Chullin 14a', 'Chullin 116a', 'Chullin 116b', 'Chullin 132a', 'Gittin 57a', 'Ketubot 103b',
+  'Ketubot 112a', 'Makkot 9b', 'Megillah 5b', 'Menachot 9b', 'Menachot 67a', 'Nedarim 25b', 'Nedarim 38b', 'Nedarim 63a', 'Niddah 11b', 'Niddah 13b',
+  'Sanhedrin 10b', 'Sanhedrin 11a', 'Sanhedrin 15a', 'Sanhedrin 18a', 'Sanhedrin 22b', 'Sanhedrin 25b', 'Sanhedrin 27a', 'Sanhedrin 27b',
+  'Sanhedrin 44b', 'Sanhedrin 56b', 'Sanhedrin 93b', 'Sanhedrin 94b', 'Sanhedrin 96b', 'Sanhedrin 98a', 'Sanhedrin 105a', 'Sanhedrin 107a',
+  'Shevuot 7b', 'Temurah 12b', 'Zevachim 41b',
+];
+const BRT_NEXT = [
+  'Arakhin 12b', 'Avodah Zarah 18b', 'Bava Batra 9b', 'Bava Batra 61a', 'Bava Kamma 113b', 'Bava Metzia 29a', 'Bava Metzia 85b', 'Bekhorot 8b',
+  'Bekhorot 28b', 'Bekhorot 37a', 'Bekhorot 56b', 'Chullin 14b', 'Chullin 85a', 'Chullin 117a', 'Chullin 132b', 'Ketubot 21b', 'Ketubot 112b',
+  'Makkot 24a', 'Menachot 10a', 'Menachot 65a', 'Moed Katan 17a', 'Niddah 12a', 'Niddah 14a', 'Sanhedrin 15b', 'Sanhedrin 19b', 'Sanhedrin 23a',
+  'Sanhedrin 26a', 'Sanhedrin 28a', 'Sanhedrin 45a', 'Sanhedrin 57a', 'Sanhedrin 91a', 'Sanhedrin 94a', 'Sanhedrin 102b', 'Sanhedrin 103b',
+  'Sanhedrin 107b', 'Shevuot 8a', 'Shevuot 39b', 'Sotah 11b', 'Temurah 13a', 'Yevamot 46b', 'Yevamot 79a',
+];
+/** Pages that earlier passes wait for: JT Eruvin 7:1:2 (D-097), JT Yoma (D-098), and JT Sukkah 5:8:6 and 3:12:2 (D-099). */
+const BRT_WAITING = ['Bava Batra 20a', 'Zevachim 90b', 'Arakhin 28a', 'Arakhin 28b', 'Chullin 24a', 'Chullin 24b'];
+
+/** The two batches that fetch the notes on three tractates, and then the pages that the notes cite. */
+const COMMENTARY_BATCHES: { group: Job['group']; tractates: typeof EYS; pages: string[] }[] = [
+  { group: 'eruvin-yoma-sukkah', tractates: EYS, pages: [...EYS_LINKED, ...EYS_NEXT] },
+  { group: 'beitzah-rosh-hashanah-taanit', tractates: BRT, pages: [...BRT_LINKED, ...BRT_NEXT, ...BRT_WAITING] },
+];
+
 const guggenheimerChapter = (group: Job['group'], tractate: string, ch: number): Job => {
   const ref = `Jerusalem Talmud ${tractate} ${ch}`;
   return {
@@ -789,7 +844,7 @@ const marehHapanim = (group: Job['group'], tractate: string, ch: number): Job =>
   return {
     group,
     label: `${ref} (Hebrew)`,
-    base: join(OUT, 'mareh-hapanim', `${tractate.toLowerCase()}-${ch}`),
+    base: join(OUT, 'mareh-hapanim', `${dirOf(tractate)}-${ch}`),
     url: `${API}/v3/texts/${enc(ref)}?version=${enc(`hebrew|${MAREH_HAPANIM_HE}`)}`,
     check: (b) => (hasVersion(b, 'he', MAREH_HAPANIM_HE) ? null : 'no Mareh HaPanim Hebrew in response'),
   };
@@ -845,11 +900,13 @@ export function shabbatYeJobs(): Job[] {
   for (let ch = 1; ch <= 7; ch++) jobs.push(marehHapanim('pesachim', 'Pesachim', ch));
   for (const amud of PESACHIM_AMUDIM) jobs.push(davidson('pesachim', `Pesachim ${amud}`, join(OUT, 'targets', slug(`Pesachim ${amud}`)))[0]!);
   for (const ref of [...PESACHIM_CROSS_CITED, ...PESACHIM_CROSS_COMMENTARY, ...PESACHIM_CROSS_D093, ...PESACHIM_CROSS_LINKED, ...PESACHIM_CROSS_NEXT]) jobs.push(davidson('pesachim-cross', ref, join(OUT, 'targets', slug(ref)))[0]!);
-  for (const t of EYS) {
-    for (const ch of t.missingChapters) jobs.push(guggenheimerChapter('eruvin-yoma-sukkah', t.book, ch));
-    for (let ch = 1; ch <= t.chapters; ch++) jobs.push(marehHapanim('eruvin-yoma-sukkah', t.book, ch));
+  for (const { group, tractates, pages } of COMMENTARY_BATCHES) {
+    for (const t of tractates) {
+      for (const ch of t.missingChapters) jobs.push(guggenheimerChapter(group, t.book, ch));
+      for (let ch = 1; ch <= t.chapters; ch++) jobs.push(marehHapanim(group, t.book, ch));
+    }
+    for (const ref of [...tractates.flatMap((t) => t.amudim.map((a) => `${t.book} ${a}`)), ...pages]) jobs.push(davidson(group, ref, join(OUT, 'targets', slug(ref)))[0]!);
   }
-  for (const ref of [...EYS.flatMap((t) => t.amudim.map((a) => `${t.book} ${a}`)), ...EYS_LINKED, ...EYS_NEXT]) jobs.push(davidson('eruvin-yoma-sukkah', ref, join(OUT, 'targets', slug(ref)))[0]!);
   return ONLY ? jobs.filter((j) => ONLY.includes(j.group)) : jobs;
 }
 
@@ -867,11 +924,11 @@ function bavliCached({ book, amud }: BavliPage): boolean {
   return paths.some((p) => textOf(readBody(p), 'he').some(hasText));
 }
 
-/** The pages that the three commentaries cite on Eruvin, Yoma and Sukkah, read from the caches after the first part of the run. */
-export function eysCitedJobs(): Job[] {
+/** The pages that the three commentaries cite on the tractates of one batch, read from the caches after the first part of the run. */
+export function citedJobs({ group, tractates }: (typeof COMMENTARY_BATCHES)[number]): Job[] {
   const refs = new Map<string, BavliPage>();
   const add = (p: BavliPage) => refs.set(`${p.book} ${p.amud}`, p);
-  for (const t of EYS) {
+  for (const t of tractates) {
     for (let ch = 1; ch <= t.chapters; ch++) {
       for (const segment of textOf(readBody(join(OUT, 'targets', `${slug(`Jerusalem Talmud ${t.book} ${ch}`)}.json`)), 'en')) {
         for (const p of guggenheimerPages(segment, t.book)) {
@@ -880,9 +937,9 @@ export function eysCitedJobs(): Job[] {
           if (next) add({ book: p.book, amud: next });
         }
       }
-      for (const comment of textOf(readBody(join(OUT, 'mareh-hapanim', `${t.book.toLowerCase()}-${ch}.json`)), 'he')) hebrewPages(comment).forEach(add);
+      for (const comment of textOf(readBody(join(OUT, 'mareh-hapanim', `${dirOf(t.book)}-${ch}.json`)), 'he')) hebrewPages(comment).forEach(add);
     }
-    const tk = join(RAW, 'tk-cache', t.book.toLowerCase(), 'tk-chapters');
+    const tk = join(RAW, 'tk-cache', dirOf(t.book), 'tk-chapters');
     for (const f of readdirSync(tk)) {
       for (const comment of textOf(readBody(join(tk, f)), 'he')) if (comment.includes('בבלי') && comment.includes('ירושלמי')) hebrewPages(comment).forEach(add);
     }
@@ -890,7 +947,7 @@ export function eysCitedJobs(): Job[] {
   return [...refs]
     .filter(([, page]) => !bavliCached(page))
     .sort(([a], [b]) => a.localeCompare(b, 'en', { numeric: true }))
-    .map(([ref]) => davidson('eruvin-yoma-sukkah', ref, join(OUT, 'targets', slug(ref)))[0]!);
+    .map(([ref]) => davidson(group, ref, join(OUT, 'targets', slug(ref)))[0]!);
 }
 
 // ---------------------------------------------------------------- fetching
@@ -941,7 +998,7 @@ async function run(job: Job): Promise<{ outcome: Outcome; detail?: string }> {
 async function main() {
   const jobs = shabbatYeJobs();
   // The pages that the notes cite are known only once the notes are here, so they are added when the first part is done.
-  let follow = !ONLY || ONLY.includes('eruvin-yoma-sukkah');
+  let follow = true;
   const tally: Record<Outcome, number> = { cached: 0, fetched: 0, 'error-cached': 0, error: 0, 'missing-offline': 0 };
   const problems: string[] = [];
   let i = 0;
@@ -955,9 +1012,12 @@ async function main() {
     if (follow && i === jobs.length) {
       follow = false;
       const known = new Set(jobs.map((j) => j.base));
-      const cited = eysCitedJobs().filter((j) => !known.has(j.base));
-      console.log(`  pages cited in the notes on Eruvin, Yoma and Sukkah: ${cited.length} more`);
-      jobs.push(...cited);
+      for (const batch of COMMENTARY_BATCHES.filter((x) => !ONLY || ONLY.includes(x.group))) {
+        const cited = citedJobs(batch).filter((j) => !known.has(j.base));
+        for (const j of cited) known.add(j.base);
+        console.log(`  pages cited in the notes on ${batch.tractates.map((t) => t.book).join(', ')}: ${cited.length} more`);
+        jobs.push(...cited);
+      }
     }
   }
   console.log(`\nYefeh Einayim and commentary texts (${jobs.length} requests${ONLY ? `, --only ${ONLY}` : ''})`);

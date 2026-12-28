@@ -99,7 +99,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.1.10.4"
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-1.12.2--sukkah-19b.1_14",
+    "id": "p-jerusalem-talmud-sukkah-1.12.2--sukkah-19b.3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -112,9 +112,9 @@
       "corpus": "bavli",
       "book": "Sukkah",
       "sectionId": "19b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Sukkah 19b:1-14"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Sukkah 19b:3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -125,9 +125,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.19b.1-14",
-    "reverseId": "p-sukkah-19b.1_14--jerusalem-talmud-sukkah-1.12.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.19b.3",
+    "reverseId": "p-sukkah-19b.3--jerusalem-talmud-sukkah-1.12.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 1:10:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.1.10.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-sukkah-1.12.2--tosefta-sukkah-1.6",
@@ -162,7 +169,7 @@
     "snippetId": "Tosefta Sukkah 1:6"
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-1.12.3--sukkah-19a.1_16",
+    "id": "p-jerusalem-talmud-sukkah-1.12.3--sukkah-13b.3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -174,26 +181,89 @@
     "targetRef": {
       "corpus": "bavli",
       "book": "Sukkah",
-      "sectionId": "19a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Sukkah 19a:1-16"
+      "sectionId": "13b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Sukkah 13b:3"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.19a.1-16",
-    "reverseId": "p-sukkah-19a.1_16--jerusalem-talmud-sukkah-1.12.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.13b.3",
+    "reverseId": "p-sukkah-13b.3--jerusalem-talmud-sukkah-1.12.3",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-1.12.3--sukkah-20a.1_11",
+    "id": "p-jerusalem-talmud-sukkah-1.12.3--sukkah-15b.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "1:12",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Sukkah 1:12:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "15b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Sukkah 15b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.15b.3",
+    "reverseId": "p-sukkah-15b.3--jerusalem-talmud-sukkah-1.12.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Sukkah 1:12:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.1.12.3.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-sukkah-1.12.3--sukkah-19b.8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "1:12",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Sukkah 1:12:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "19b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Sukkah 19b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.19b.8",
+    "reverseId": "p-sukkah-19b.8--jerusalem-talmud-sukkah-1.12.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Sukkah 1:12:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.1.12.3"
+  },
+  {
+    "id": "p-jerusalem-talmud-sukkah-1.12.3--sukkah-20a.11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -206,9 +276,9 @@
       "corpus": "bavli",
       "book": "Sukkah",
       "sectionId": "20a",
-      "startSegment": 1,
+      "startSegment": 11,
       "endSegment": 11,
-      "canonicalRef": "Sukkah 20a:1-11"
+      "canonicalRef": "Sukkah 20a:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -219,8 +289,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.20a.1-11",
-    "reverseId": "p-sukkah-20a.1_11--jerusalem-talmud-sukkah-1.12.3",
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.20a.11",
+    "reverseId": "p-sukkah-20a.11--jerusalem-talmud-sukkah-1.12.3",
     "snippetId": null
   },
   {

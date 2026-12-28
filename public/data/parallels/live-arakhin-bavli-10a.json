@@ -31,37 +31,6 @@
     "snippetId": null
   },
   {
-    "id": "p-arakhin-10a.3--jerusalem-talmud-sukkah-4.5.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Arakhin",
-      "sectionId": "10a",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Arakhin 10a:3"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sukkah",
-      "sectionId": "4:5",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Sukkah 4:5:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.4.5.2",
-    "reverseId": "p-jerusalem-talmud-sukkah-4.5.2--arakhin-10a.3",
-    "snippetId": null
-  },
-  {
     "id": "p-arakhin-10a.3--tosefta-arakhin-1.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -253,6 +222,44 @@
     "reverseId": "p-sukkah-53b.10_11--arakhin-10a.5_7",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-arakhin-10a.13--jerusalem-talmud-sukkah-4.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "10a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Arakhin 10a:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "4:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Sukkah 4:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.4.5.2",
+    "reverseId": "p-jerusalem-talmud-sukkah-4.5.2--arakhin-10a.13",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 3:2:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.3.2.1"
+      }
+    ]
   },
   {
     "id": "p-arakhin-10a.13--tosefta-sukkah-3.2",

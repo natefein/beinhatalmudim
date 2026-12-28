@@ -371,7 +371,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     // Coming next: exactly four roadmap bullets, no search, no completed checkboxes
     const nextSec = screen.getByRole('region', { name: 'Coming next' });
     expect(within(nextSec).getAllByRole('listitem')).toHaveLength(4);
-    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Sukkah');
+    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Beitzah, Rosh Hashanah and Taanit');
     expect(nextSec.textContent).toContain('Expanding Yefeh Einayim beyond Berakhot and Shabbat (2/48 → full Shas)');
     expect(nextSec.textContent).toContain('Deeper Midrash Halakhah and Aggadah parallel mining');
     expect(nextSec.textContent).toContain('Masoret HaTosefta, Gilyon HaShas');
@@ -447,7 +447,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
   });
 
-  it('lists the tractates read against all three commentaries, with the counts of coverage.json, in English and in Hebrew (D-098)', async () => {
+  it('lists the tractates read against all three commentaries, with the counts of coverage.json, in English and in Hebrew (D-098, D-099)', async () => {
     const coverage = (await inMemoryLoader()('coverage.json')) as CoverageReport;
     const counts = (id: string) => {
       const s = coverage.tractates.find((tr) => tr.id === id)!.sources;
@@ -466,13 +466,14 @@ describe('UpdatesPage at /updates (D-033)', () => {
       ['Eruvin', ...counts('eruvin')],
       ['Pesachim', ...counts('pesachim')],
       ['Yoma', ...counts('yoma')],
+      ['Sukkah', ...counts('sukkah')],
     ]);
     fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
     const he = rows('פירושים שנקראו במלואם');
-    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא']);
+    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה']);
     expect(he[0]!.slice(1)).toEqual(['גוגנהיימר', 'מראה הפנים', 'תוספתא כפשוטה']);
-    expect(he[5]!.slice(1)).toEqual(counts('yoma'));
-    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על מסכת סוכה');
+    expect(he[6]!.slice(1)).toEqual(counts('sukkah'));
+    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על מסכתות ביצה, ראש השנה ותענית');
   });
 
   it('switches /updates to pure Hebrew (RTL) with zero Latin letters in main content', async () => {
@@ -2478,7 +2479,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
       href: '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--y-4.5.4_5&cat=direct-talmud',
       bavli: /in the Diaspora should focus his heart toward Eretz Yisrael/,
       parallel: /turn their faces towards the Temple Mount/,
-      rail: ['Shared Mishnah1', 'Talmud7', 'Tosefta5', 'Midrash2'],
+      rail: ['Shared Mishnah1', 'Talmud8', 'Tosefta5', 'Midrash2'],
       links: [],
       low: false,
     },
@@ -2486,7 +2487,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
 
   /** The four parallels of Berakhot 30a. */
   const VIEWS = [
-    { view: 'yerushalmi', rail: 'Talmud 7', pill: 'Yerushalmi 4:5', margin: 'Show the Talmud parallel', heading: 'Talmud · Yerushalmi Berakhot 4:5:4-5', source: 'Source: Yefeh Einayim · Mareh HaPanim 4:5', line: 'line 9', href: PASSAGES[3].href, readerCitation: 'Yerushalmi Berakhot 4:5:4-5', english: PASSAGES[3].parallel },
+    { view: 'yerushalmi', rail: 'Talmud 8', pill: 'Yerushalmi 4:5', margin: 'Show the Talmud parallel', heading: 'Talmud · Yerushalmi Berakhot 4:5:4-5', source: 'Source: Yefeh Einayim · Mareh HaPanim 4:5', line: 'line 9', href: PASSAGES[3].href, readerCitation: 'Yerushalmi Berakhot 4:5:4-5', english: PASSAGES[3].parallel },
     {
       view: 'tosefta',
       rail: 'Tosefta 5',

@@ -64,7 +64,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-4.5.2--arakhin-10a.3",
+    "id": "p-jerusalem-talmud-sukkah-4.5.2--arakhin-10a.13",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -77,9 +77,9 @@
       "corpus": "bavli",
       "book": "Arakhin",
       "sectionId": "10a",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Arakhin 10a:3"
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Arakhin 10a:13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -90,12 +90,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Arakhin.10a.3",
-    "reverseId": "p-arakhin-10a.3--jerusalem-talmud-sukkah-4.5.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.10a.13",
+    "reverseId": "p-arakhin-10a.13--jerusalem-talmud-sukkah-4.5.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 3:2:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.3.2.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-4.5.2--pesachim-70b.1_12",
+    "id": "p-jerusalem-talmud-sukkah-4.5.2--taanit-28b.6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -106,24 +113,32 @@
     },
     "targetRef": {
       "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "70b",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Pesachim 70b:1-12"
+      "book": "Taanit",
+      "sectionId": "28b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Taanit 28b:6"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      "related passage"
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.70b.1-12",
-    "reverseId": "p-pesachim-70b.1_12--jerusalem-talmud-sukkah-4.5.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Taanit.28b.6",
+    "reverseId": "p-taanit-28b.6--jerusalem-talmud-sukkah-4.5.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Sukkah 4:5:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.4.5.2",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 3:2:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.3.2.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-sukkah-4.5.2--tosefta-sukkah-lieberman-3.2",
@@ -165,7 +180,7 @@
     ]
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-4.5.3--pesachim-70a.1_18",
+    "id": "p-jerusalem-talmud-sukkah-4.5.3--pesachim-70a.4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -178,9 +193,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "70a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Pesachim 70a:1-18"
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Pesachim 70a:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -191,12 +206,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.70a.1-18",
-    "reverseId": "p-pesachim-70a.1_18--jerusalem-talmud-sukkah-4.5.3",
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.70a.4",
+    "reverseId": "p-pesachim-70a.4--jerusalem-talmud-sukkah-4.5.3",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-4.5.3--pesachim-70b.1_12",
+    "id": "p-jerusalem-talmud-sukkah-4.5.3--pesachim-70b.12",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -209,9 +224,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "70b",
-      "startSegment": 1,
+      "startSegment": 12,
       "endSegment": 12,
-      "canonicalRef": "Pesachim 70b:1-12"
+      "canonicalRef": "Pesachim 70b:12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -222,9 +237,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.70b.1-12",
-    "reverseId": "p-pesachim-70b.1_12--jerusalem-talmud-sukkah-4.5.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.70b.12",
+    "reverseId": "p-pesachim-70b.12--jerusalem-talmud-sukkah-4.5.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sukkah 4:5:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.4.5.3.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-sukkah-4.5.3--pesachim-71a.2",
@@ -258,7 +280,46 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-4.5.3--sukkah-56a.1_19",
+    "id": "p-jerusalem-talmud-sukkah-4.5.3--pesachim-71a.7_8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "4:5",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Sukkah 4:5:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "71a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Pesachim 71a:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.71a.7-8",
+    "reverseId": "p-pesachim-71a.7_8--jerusalem-talmud-sukkah-4.5.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Sukkah 4:5:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.4.5.3",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sukkah 4:5:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.4.5.3.1"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-sukkah-4.5.3--sukkah-48a.3_4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -270,23 +331,31 @@
     "targetRef": {
       "corpus": "bavli",
       "book": "Sukkah",
-      "sectionId": "56a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Sukkah 56a:1-19"
+      "sectionId": "48a",
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Sukkah 48a:3-4"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.56a.1-19",
-    "reverseId": "p-sukkah-56a.1_19--jerusalem-talmud-sukkah-4.5.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.48a.3-4",
+    "reverseId": "p-sukkah-48a.3_4--jerusalem-talmud-sukkah-4.5.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Sukkah 4:5:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.4.5.3",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sukkah 4:5:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.4.5.3.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-sukkah-4.5.3--tosefta-pesachim-lieberman-5.3",
@@ -353,7 +422,7 @@
     "snippetId": "Sifrei Devarim 142:1"
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-4.5.4--pesachim-101a.1_10",
+    "id": "p-jerusalem-talmud-sukkah-4.5.4--pesachim-101a.3_4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -366,9 +435,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "101a",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Pesachim 101a:1-10"
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Pesachim 101a:3-4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -379,8 +448,38 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.101a.1-10",
-    "reverseId": "p-pesachim-101a.1_10--jerusalem-talmud-sukkah-4.5.4",
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.101a.3-4",
+    "reverseId": "p-pesachim-101a.3_4--jerusalem-talmud-sukkah-4.5.4",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-sukkah-4.5.4--sukkah-48a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "4:5",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Sukkah 4:5:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "48a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Sukkah 48a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.48a.6",
+    "reverseId": "p-sukkah-48a.6--jerusalem-talmud-sukkah-4.5.4",
+    "snippetId": null,
+    "provenance": "text-comparison"
   }
 ]

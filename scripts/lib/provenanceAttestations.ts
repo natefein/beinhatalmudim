@@ -17,6 +17,7 @@ export const PROVENANCE_ORDER: readonly Provenance[] = [
   'yefeh-einayim',
   'mareh-hapanim',
   'guggenheimer',
+  'text-comparison',
 ];
 
 const provRank = (p: Provenance): number => {

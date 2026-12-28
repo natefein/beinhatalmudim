@@ -64,37 +64,6 @@
     "snippetId": "Tosefta Kelim Batra 6:5"
   },
   {
-    "id": "p-sukkah-14a.1_16--jerusalem-talmud-sukkah-1.7.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Sukkah",
-      "sectionId": "14a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Sukkah 14a:1-16"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sukkah",
-      "sectionId": "1:7",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Sukkah 1:7:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.1.7.2",
-    "reverseId": "p-jerusalem-talmud-sukkah-1.7.2--sukkah-14a.1_16",
-    "snippetId": null
-  },
-  {
     "id": "p-sukkah-14a.9--bamidbar-rabbah-10.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -192,5 +161,48 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Sukkah 1:7:1",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.1.7.1"
+  },
+  {
+    "id": "p-sukkah-14a.11--jerusalem-talmud-sukkah-1.7.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "14a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Sukkah 14a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "1:7",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Sukkah 1:7:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.1.7.2",
+    "reverseId": "p-jerusalem-talmud-sukkah-1.7.2--sukkah-14a.11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 1:7:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.1.7.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sukkah 1:7:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.1.7.2.1"
+      }
+    ]
   }
 ]

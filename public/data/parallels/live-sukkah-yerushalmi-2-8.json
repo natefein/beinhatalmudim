@@ -64,7 +64,7 @@
     "snippetId": "Tosefta Terumot (Lieberman) 6:4"
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-2.8.4--eruvin-13b.1_17",
+    "id": "p-jerusalem-talmud-sukkah-2.8.4--eruvin-13b.11_12",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -77,9 +77,9 @@
       "corpus": "bavli",
       "book": "Eruvin",
       "sectionId": "13b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Eruvin 13b:1-17"
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Eruvin 13b:11-12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -90,8 +90,47 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Eruvin.13b.1-17",
-    "reverseId": "p-eruvin-13b.1_17--jerusalem-talmud-sukkah-2.8.4",
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.13b.11-12",
+    "reverseId": "p-eruvin-13b.11_12--jerusalem-talmud-sukkah-2.8.4",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-sukkah-2.8.4--sukkah-3a.4_5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "2:8",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Sukkah 2:8:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "3a",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Sukkah 3a:4-5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.3a.4-5",
+    "reverseId": "p-sukkah-3a.4_5--jerusalem-talmud-sukkah-2.8.4",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Sukkah 2:8:4",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.2.8.4",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 2:2:8",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.2.2.8"
+      }
+    ]
   }
 ]

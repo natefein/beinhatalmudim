@@ -1,4 +1,4 @@
-// Guggenheimer inside Shabbat (D-087), Pesachim (D-093), Eruvin (D-095) and Yoma (D-098): the reviewed lists of a live tractate are applied
+// Guggenheimer inside Shabbat (D-087), Pesachim (D-093), Eruvin (D-095), Yoma (D-098) and Sukkah (D-099): the reviewed lists of a live tractate are applied
 // exactly, no Yefeh Einayim citation is lost when a whole-amud link is narrowed, and only references are published.
 
 import { resolve } from 'node:path';
@@ -9,6 +9,8 @@ import { type BuildResult, buildData } from '../scripts/build-berakhot-data';
 import { LIVE_REJECT_CODES, readLiveReviewedPairs } from '../scripts/lib/liveReviewedPairs';
 import { readLiveYefehEinayimBatches } from '../scripts/lib/liveYefehEinayim';
 import { DROP_CODES } from '../scripts/lib/reviewedPairs';
+import { readTextComparisonPairs } from '../scripts/lib/textComparisonPairs';
+import { entrySources } from '../src/app/i18n';
 import type { ParallelEntry } from '../src/core/types';
 
 const RAW = resolve(__dirname, '..', 'raw');
@@ -18,6 +20,7 @@ const TRACTATES = [
   { id: 'pesachim', book: 'Pesachim', counts: { reanchored: 97, dropped: 28, added: 10, attested: 13, rejected: 24 } },
   { id: 'eruvin', book: 'Eruvin', counts: { reanchored: 213, dropped: 24, added: 16, attested: 0, rejected: 39 } },
   { id: 'yoma', book: 'Yoma', counts: { reanchored: 137, dropped: 14, added: 11, attested: 0, rejected: 5 } },
+  { id: 'sukkah', book: 'Sukkah', counts: { reanchored: 90, dropped: 12, added: 12, attested: 0, rejected: 4 } },
 ].map((t) => ({ ...t, ...FILES.find((f) => f.pairs.tractate === t.id)! }));
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
@@ -46,10 +49,10 @@ const both = (bavli: string, yerushalmi: string) => {
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
 it('has one reviewed file for each tractate', () => {
-  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['eruvin-pairs.json', 'pesachim-pairs.json', 'shabbat-pairs.json', 'yoma-pairs.json']);
+  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['eruvin-pairs.json', 'pesachim-pairs.json', 'shabbat-pairs.json', 'sukkah-pairs.json', 'yoma-pairs.json']);
 });
 
-describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095, D-098)', ({ book, counts, pairs }) => {
+describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095, D-098, D-099)', ({ book, counts, pairs }) => {
   const inside = () => [...links.values()].flat().filter((e) => e.sourceRef.book === book || e.targetRef.book === book);
 
   it('has a code and a reason for every dropped link and every reference that made no pair', () => {
@@ -235,5 +238,70 @@ describe('Yoma after his notes (D-098)', () => {
     for (const [y, p] of [['1:1:26', '5a'], ['1:5:8', '53a'], ['4:1:7', '40b'], ['5:1:7', '48a'], ['7:1:5', '69b'], ['8:3:2', '76a']] as const) {
       expect(at(y).filter((b) => b.startsWith(`Yoma ${p}:`)), `${y} <> ${p}`).toEqual([]);
     }
+  });
+});
+
+describe('Sukkah after his notes (D-099)', () => {
+  const at = (yerushalmi: string) => [...links].filter(([k]) => k.endsWith(`|Jerusalem Talmud Sukkah ${yerushalmi}`)).map(([k]) => k.split('|')[0]!);
+  const { pairs } = TRACTATES[4]!;
+  const page = (r: string) => r.split(':')[0]!;
+
+  it('leaves no link inside Sukkah on a whole page', () => {
+    const wholes = new Set([...pairs.reanchored.map((r) => r.from), ...pairs.dropped.map((d) => d.bavli)].filter((r) => / \d+[ab]:1-\d+$/.test(r)));
+    expect(wholes.size).toBeGreaterThan(55);
+    expect([...links.keys()].filter((k) => wholes.has(k.split('|')[0]!) && k.includes('|Jerusalem Talmud Sukkah '))).toEqual([]);
+  });
+
+  it('moves a link to the page that has the matter', () => {
+    expect(pairs.reanchored.filter((r) => page(r.from) !== page(r.to)).map((r) => `${r.yerushalmi.split(' ').at(-1)} ${page(r.from)} -> ${r.to}`)).toEqual([
+      '1:9:3 Sukkah 17a -> Sukkah 16a:6-8',
+      '3:1:4 Sukkah 30a -> Sukkah 30b:3-4',
+      '3:3:2 Sukkah 34b -> Sukkah 34a:1',
+      '5:7:2-3 Sukkah 47b -> Sukkah 48a:1',
+    ]);
+    expect(pairs.added.filter((a) => a.citedAs && page(a.bavli) !== a.citedAs).map((a) => `${a.yerushalmi.split(' ').at(-1)} ${a.bavli} <- ${a.citedAs}`)).toEqual(['1:1:8 Sukkah 3a:8-9 <- Sukkah 3b', '2:5:3 Sukkah 25b:7 <- Sukkah 26a']);
+  });
+
+  it('corrects the Sefaria links that named the wrong lines', () => {
+    for (const [y, b] of [['1:1:18', '22b:6-7'], ['1:5:3', '12b:2-5'], ['1:9:3', '12a:9-13'], ['1:11:2', '19a:15-16'], ['3:5:2', '35a:1-5'], ['3:7:2', '36a:8-9'], ['4:6:5', '49a:2-4'], ['5:6:7', '54b:11-13'], ['5:8:3', '56a:10-11']] as const) {
+      expect(at(y), y).toContain(`Sukkah ${b}`);
+    }
+    expect(at('2:10:3')).not.toContain('Sukkah 29b:3');
+    expect(at('4:6:4')).toEqual(['Sukkah 49b:4']);
+  });
+
+  it('keeps the guarded link on the hall of Alexandria, and gives the rest of the page links of its own', () => {
+    expect(at('5:1:4').sort()).toEqual(['Sukkah 51b:6', 'Sukkah 51b:7', 'Sukkah 51b:8']);
+  });
+});
+
+describe('parallels that no source names (D-099)', () => {
+  const files = readTextComparisonPairs(RAW);
+  const PAIRS = [
+    ['1:12:3', '13b:3'],
+    ['4:5:4', '48a:6'],
+    ['5:1:5', '51b:8'],
+  ] as const;
+
+  it('holds only the pairs that were approved by name, with references and no prose', () => {
+    expect(files.map((f) => f.file)).toEqual(['text-comparison/sukkah-pairs.json']);
+    expect(files[0]!.pairs.added).toEqual(PAIRS.map(([y, b]) => ({ bavli: `Sukkah ${b}`, yerushalmi: `Jerusalem Talmud Sukkah ${y}`, decision: 'D-099' })));
+  });
+
+  it('builds each one both ways under a provenance of its own, and credits no source with it', () => {
+    for (const [y, b] of PAIRS) {
+      const found = links.get(`Sukkah ${b}|Jerusalem Talmud Sukkah ${y}`)!;
+      expect(found, y).toHaveLength(2);
+      expect(found[0]!.reverseId).toBe(found[1]!.id);
+      expect(found[1]!.reverseId).toBe(found[0]!.id);
+      for (const e of found) expect([e.provenance, e.provenanceRef, e.provenanceUrl, e.alsoAttestedBy, e.note, e.linkTypes], e.id).toEqual(['text-comparison', undefined, undefined, undefined, null, []]);
+    }
+    expect([...links.values()].flat().filter((e) => e.provenance === 'text-comparison')).toHaveLength(2 * PAIRS.length);
+  });
+
+  it('names it in both languages, with no link to a comment', () => {
+    const e = links.get('Sukkah 51b:8|Jerusalem Talmud Sukkah 5:1:5')![0]!;
+    expect(entrySources(e, 'en').map((s) => [s.shortLabel, s.viaLabel, s.url])).toEqual([['Text comparison', 'via text comparison', undefined]]);
+    expect(entrySources(e, 'he').map((s) => [s.shortLabel, s.viaLabel, s.url])).toEqual([['השוואת הטקסטים', 'עפ״י השוואת הטקסטים', undefined]]);
   });
 });

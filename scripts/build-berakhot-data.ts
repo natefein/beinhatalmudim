@@ -56,6 +56,7 @@ import { attachGuggenheimerAttestations, buildGuggenheimerCrossEntries } from '.
 import { applyLiveMhpPairs, applyMhpReviewedPairs, attachLiveMhpAttestations, attachMhpAttestations, buildLiveMhpBerakhotPairs, buildMhpCrossEntries } from './lib/marehHapanimReviewed';
 import { applyLiveTkPairs, applyTkReviewedPairs, attachLiveTkAttestations, attachTkAttestations, buildLiveTkBerakhotPairs, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
 import { applyJtCrossPairs, buildJtBerakhotPairs } from './lib/jtCrossPairs';
+import { applyTextComparisonPairs } from './lib/textComparisonPairs';
 import { applyLiveReviewedPairs, attachLiveGuggenheimerAttestations } from './lib/liveReviewedPairs';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
 
@@ -537,7 +538,9 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   const mhpLive = applyLiveMhpPairs(crossLive, liveBaseline.bundles, opts.rawDir, notes);
   // D-091, D-092: Tosefta Kifshutah on Shabbat and Pesachim.
   const tkLive = applyLiveTkPairs(mhpLive, liveBaseline.bundles, opts.rawDir, notes);
-  const dedupedLive = deduplicateAdjacentToseftaEditions(tkLive, remediationLookup, notes);
+  // D-099: parallels that no commentary names, found by reading the two Talmuds side by side.
+  const comparedLive = applyTextComparisonPairs(tkLive, liveBaseline.bundles, opts.rawDir, notes);
+  const dedupedLive = deduplicateAdjacentToseftaEditions(comparedLive, remediationLookup, notes);
 
   const validated = validate(
     mergeEntries(dedupedBerakhot, notes),
@@ -720,6 +723,7 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
     let yefehEinayim = 0;
     let marehHapanim = 0;
     let guggenheimer = 0;
+    let textComparison = 0;
 
     for (const e of list) {
       if (e.category === 'shared-mishnah') sharedMishnah++;
@@ -733,6 +737,7 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
       else if (e.provenance === 'yefeh-einayim') yefehEinayim++;
       else if (e.provenance === 'mareh-hapanim') marehHapanim++;
       else if (e.provenance === 'guggenheimer') guggenheimer++;
+      else if (e.provenance === 'text-comparison') textComparison++;
     }
 
     const tkMined = rawDir ? existsSync(join(rawDir, 'tk-cache', id, 'tk-shape.json')) : false;
@@ -752,6 +757,7 @@ export function buildCoverageReport(files: Map<string, unknown>, rawDir?: string
         },
         ...(marehHapanim > 0 ? { marehHapanim: { active: true, count: marehHapanim } } : {}),
         ...(guggenheimer > 0 ? { guggenheimer: { active: true, count: guggenheimer } } : {}),
+        ...(textComparison > 0 ? { textComparison: { active: true, count: textComparison } } : {}),
       },
     };
   });

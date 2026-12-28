@@ -81,6 +81,7 @@ export interface Messages {
   connectionsProvYe: string;
   connectionsProvMarehHapanim: string;
   connectionsProvGuggenheimer: string;
+  connectionsProvTextComparison: string;
   connectionsReset: string;
   connectionsCorpusName: Record<ConnectionCorpus, string>;
   connectionsRingAria: string;
@@ -295,6 +296,7 @@ const en: Messages = {
   connectionsProvYe: 'Yefeh Einayim',
   connectionsProvMarehHapanim: 'Mareh HaPanim',
   connectionsProvGuggenheimer: 'Guggenheimer',
+  connectionsProvTextComparison: 'Text comparison',
   connectionsReset: 'Reset filters',
   connectionsCorpusName: {
     bavli: 'Bavli',
@@ -335,7 +337,7 @@ const en: Messages = {
   updatesSectionCommentariesNote: 'These tractates have been checked against all three commentaries. The numbers are the parallels credited to each.',
   updatesColGuggenheimer: 'Guggenheimer',
   updatesColMareh: 'Mareh HaPanim',
-  updatesNextCommentaries: 'Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Sukkah',
+  updatesNextCommentaries: 'Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Beitzah, Rosh Hashanah and Taanit',
   updatesNextYe: (active, total) => `Expanding Yefeh Einayim beyond Berakhot and Shabbat (${active}/${total} → full Shas)`,
   updatesYeInProgress: (pages) => `in progress · ${amudRangeLabel(pages, 'en')}`,
   updatesNextMidrash: 'Deeper Midrash Halakhah and Aggadah parallel mining',
@@ -439,6 +441,7 @@ const en: Messages = {
     'tosefta-kifshutah': 'via Tosefta Kifshutah',
     'mareh-hapanim': 'via Mareh HaPanim',
     guggenheimer: 'via Guggenheimer',
+    'text-comparison': 'via text comparison',
   },
   sourceName: {
     sefaria: 'Baseline',
@@ -447,6 +450,7 @@ const en: Messages = {
     'tosefta-kifshutah': 'Tosefta Kifshutah',
     'mareh-hapanim': 'Mareh HaPanim',
     guggenheimer: 'Guggenheimer',
+    'text-comparison': 'Text comparison',
   },
   sourcePrefix: (label) => `Source: ${label}`,
   sefariaLinkIndex: 'Sefaria link index',
@@ -578,6 +582,7 @@ const he: Messages = {
   connectionsProvYe: 'יפה עיניים',
   connectionsProvMarehHapanim: 'מראה הפנים',
   connectionsProvGuggenheimer: 'גוגנהיימר',
+  connectionsProvTextComparison: 'השוואת הטקסטים',
   connectionsReset: 'איפוס מסננים',
   connectionsCorpusName: {
     bavli: 'בבלי',
@@ -618,7 +623,7 @@ const he: Messages = {
   updatesSectionCommentariesNote: 'מסכתות אלה נבדקו מול שלושת הפירושים. המספרים הם המקבילות המיוחסות לכל פירוש.',
   updatesColGuggenheimer: 'גוגנהיימר',
   updatesColMareh: 'מראה הפנים',
-  updatesNextCommentaries: 'גוגנהיימר, מראה הפנים ותוספתא כפשוטה על מסכת סוכה',
+  updatesNextCommentaries: 'גוגנהיימר, מראה הפנים ותוספתא כפשוטה על מסכתות ביצה, ראש השנה ותענית',
   updatesNextYe: (active, total) => `הרחבת יפה עיניים מעבר למסכתות ברכות ושבת (${active}/${total} ← כל הש״ס)`,
   updatesYeInProgress: (pages) => `בתהליך · ${amudRangeLabel(pages, 'he')}`,
   updatesNextMidrash: 'כריית מקבילות מעמיקה יותר במדרשי ההלכה והאגדה',
@@ -722,6 +727,7 @@ const he: Messages = {
     'tosefta-kifshutah': 'עפ״י תוספתא כפשוטה',
     'mareh-hapanim': 'עפ״י מראה הפנים',
     guggenheimer: 'עפ״י גוגנהיימר',
+    'text-comparison': 'עפ״י השוואת הטקסטים',
   },
   sourceName: {
     sefaria: 'בסיס',
@@ -730,6 +736,7 @@ const he: Messages = {
     'tosefta-kifshutah': 'תוספתא כפשוטה',
     'mareh-hapanim': 'מראה הפנים',
     guggenheimer: 'גוגנהיימר',
+    'text-comparison': 'השוואת הטקסטים',
   },
   sourcePrefix: (label) => `מקור: ${label}`,
   sefariaLinkIndex: 'מפתח הקישורים של ספריא',

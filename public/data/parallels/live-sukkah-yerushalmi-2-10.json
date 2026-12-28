@@ -63,7 +63,39 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-sukkah-2.10.3--sukkah-29a.1_15",
+    "id": "p-jerusalem-talmud-sukkah-2.10.3--sukkah-26a.8_9",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "2:10",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Sukkah 2:10:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "26a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Sukkah 26a:8-9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.26a.8-9",
+    "reverseId": "p-sukkah-26a.8_9--jerusalem-talmud-sukkah-2.10.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Sukkah 2:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.2.2.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-sukkah-2.10.3--sukkah-29a.3_5",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sukkah",
@@ -76,9 +108,9 @@
       "corpus": "bavli",
       "book": "Sukkah",
       "sectionId": "29a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Sukkah 29a:1-15"
+      "startSegment": 3,
+      "endSegment": 5,
+      "canonicalRef": "Sukkah 29a:3-5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,39 +121,20 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.29a.1-15",
-    "reverseId": "p-sukkah-29a.1_15--jerusalem-talmud-sukkah-2.10.3",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-sukkah-2.10.3--sukkah-29b.3",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sukkah",
-      "sectionId": "2:10",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Sukkah 2:10:3"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Sukkah",
-      "sectionId": "29b",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Sukkah 29b:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sukkah.29b.3",
-    "reverseId": "p-sukkah-29b.3--jerusalem-talmud-sukkah-2.10.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.29a.3-5",
+    "reverseId": "p-sukkah-29a.3_5--jerusalem-talmud-sukkah-2.10.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 2:4:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.2.4.4"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sukkah 2:10:3:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.2.10.3.2"
+      }
+    ]
   }
 ]

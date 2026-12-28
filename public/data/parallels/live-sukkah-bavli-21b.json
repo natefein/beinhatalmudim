@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-sukkah-21b.1_13--jerusalem-talmud-sukkah-2.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Sukkah",
-      "sectionId": "21b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Sukkah 21b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sukkah",
-      "sectionId": "2:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Sukkah 2:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.2.2.2",
-    "reverseId": "p-jerusalem-talmud-sukkah-2.2.2--sukkah-21b.1_13",
-    "snippetId": null
-  },
-  {
     "id": "p-sukkah-21b.3_6--sukkah-11a.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -61,6 +30,45 @@
     "reverseId": "p-sukkah-11a.6--sukkah-21b.3_6",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-sukkah-21b.6_7--jerusalem-talmud-sukkah-2.1.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "21b",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Sukkah 21b:6-7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "2:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Sukkah 2:1:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.2.1.2",
+    "reverseId": "p-jerusalem-talmud-sukkah-2.1.2--sukkah-21b.6_7",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Sukkah 2:1:1:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.2.1.1.1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 1:11:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.1.11.1"
+      }
+    ]
   },
   {
     "id": "p-sukkah-21b.10--jerusalem-talmud-sukkah-2.2.1",
@@ -157,5 +165,48 @@
     "reverseId": "p-moed-katan-4b.5_6--sukkah-21b.11",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-sukkah-21b.11_13--jerusalem-talmud-sukkah-2.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "21b",
+      "startSegment": 11,
+      "endSegment": 13,
+      "canonicalRef": "Sukkah 21b:11-13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sukkah",
+      "sectionId": "2:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Sukkah 2:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.2.2.2",
+    "reverseId": "p-jerusalem-talmud-sukkah-2.2.2--sukkah-21b.11_13",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sukkah 2:3:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sukkah.2.3.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sukkah 2:2:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sukkah.2.2.2.1"
+      }
+    ]
   }
 ]

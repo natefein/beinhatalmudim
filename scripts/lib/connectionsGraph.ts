@@ -165,6 +165,7 @@ function provenanceKey(prov?: Provenance): ConnectionProvenanceKey {
   if (prov === 'yefeh-einayim') return 'yefehEinayim';
   if (prov === 'mareh-hapanim') return 'marehHapanim';
   if (prov === 'guggenheimer') return 'guggenheimer';
+  if (prov === 'text-comparison') return 'textComparison';
   return 'baseline';
 }
 

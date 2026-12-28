@@ -208,7 +208,7 @@ export const HOME_PREVIEWS: readonly PreviewPassage[] = [
     ],
     rail: [
       { category: 'shared-mishnah', count: 1, glyph: 'מ', view: 'mishnah' },
-      { category: 'direct-talmud', count: 7, glyph: 'י', view: 'yerushalmi' },
+      { category: 'direct-talmud', count: 8, glyph: 'י', view: 'yerushalmi' },
       { category: 'tosefta', count: 5, glyph: 'ת', view: 'tosefta' },
       { category: 'midrash', count: 2, glyph: 'מד', view: 'midrash' },
     ],
