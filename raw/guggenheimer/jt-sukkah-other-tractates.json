@@ -286,22 +286,6 @@
       "citedAs": "Sukkah 11b"
     },
     {
-      "bavli": "Berakhot 28b:1-2",
-      "yerushalmi": "Jerusalem Talmud Sukkah 2:5:6"
-    },
-    {
-      "bavli": "Berakhot 30a:12",
-      "yerushalmi": "Jerusalem Talmud Sukkah 3:8:3"
-    },
-    {
-      "bavli": "Berakhot 20b:12",
-      "yerushalmi": "Jerusalem Talmud Sukkah 3:9:2"
-    },
-    {
-      "bavli": "Berakhot 47a:10",
-      "yerushalmi": "Jerusalem Talmud Sukkah 3:10:4"
-    },
-    {
       "bavli": "Taanit 28b:6",
       "yerushalmi": "Jerusalem Talmud Sukkah 4:5:2"
     },
@@ -309,13 +293,35 @@
       "bavli": "Pesachim 71a:7-8",
       "yerushalmi": "Jerusalem Talmud Sukkah 4:5:3",
       "citedAs": "Pesachim 71a"
-    },
-    {
-      "bavli": "Berakhot 62b:8-9",
-      "yerushalmi": "Jerusalem Talmud Sukkah 5:4:4"
     }
   ],
-  "berakhot": [],
+  "berakhot": [
+    {
+      "yerushalmi": "Jerusalem Talmud Sukkah 2:5:6",
+      "from": "Berakhot 28b",
+      "to": "Berakhot 28b:1-2"
+    },
+    {
+      "yerushalmi": "Jerusalem Talmud Sukkah 3:8:3",
+      "from": "Berakhot 30a",
+      "to": "Berakhot 30a:12"
+    },
+    {
+      "yerushalmi": "Jerusalem Talmud Sukkah 3:9:2",
+      "from": "Berakhot 20b",
+      "to": "Berakhot 20b:12"
+    },
+    {
+      "yerushalmi": "Jerusalem Talmud Sukkah 3:10:4",
+      "from": "Berakhot 47a",
+      "to": "Berakhot 47a:10"
+    },
+    {
+      "yerushalmi": "Jerusalem Talmud Sukkah 5:4:4",
+      "from": "Berakhot 62b",
+      "to": "Berakhot 62b:8-9"
+    }
+  ],
   "rejected": [
     {
       "yerushalmi": "Jerusalem Talmud Sukkah 2:1:2",

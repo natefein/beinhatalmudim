@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-taanit-2.6.3--megillah-22b.1_19",
+    "id": "p-jerusalem-talmud-taanit-2.6.3--megillah-22b.15",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Taanit",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Megillah",
       "sectionId": "22b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Megillah 22b:1-19"
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Megillah 22b:15"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,8 +58,40 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Megillah.22b.1-19",
-    "reverseId": "p-megillah-22b.1_19--jerusalem-talmud-taanit-2.6.3",
+    "sefariaUrl": "https://www.sefaria.org/Megillah.22b.15",
+    "reverseId": "p-megillah-22b.15--jerusalem-talmud-taanit-2.6.3",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-taanit-2.6.3--taanit-14b.11",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Taanit",
+      "sectionId": "2:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Taanit 2:6:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "14b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Taanit 14b:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Taanit.14b.11",
+    "reverseId": "p-taanit-14b.11--jerusalem-talmud-taanit-2.6.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Taanit 2:6:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Taanit.2.6.3.1"
   }
 ]

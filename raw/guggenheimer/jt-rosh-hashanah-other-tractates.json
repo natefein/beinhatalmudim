@@ -242,10 +242,6 @@
       "yerushalmi": "Jerusalem Talmud Rosh Hashanah 1:1:13"
     },
     {
-      "bavli": "Berakhot 29a:11",
-      "yerushalmi": "Jerusalem Talmud Rosh Hashanah 1:2:2"
-    },
-    {
       "bavli": "Berakhot 17a:17",
       "yerushalmi": "Jerusalem Talmud Rosh Hashanah 2:8:3"
     },
@@ -256,17 +252,25 @@
     {
       "bavli": "Taanit 12b:4",
       "yerushalmi": "Jerusalem Talmud Rosh Hashanah 3:4:3"
-    },
-    {
-      "bavli": "Berakhot 20b:12",
-      "yerushalmi": "Jerusalem Talmud Rosh Hashanah 3:10:2"
-    },
-    {
-      "bavli": "Berakhot 12b:2-5",
-      "yerushalmi": "Jerusalem Talmud Rosh Hashanah 4:6:5"
     }
   ],
-  "berakhot": [],
+  "berakhot": [
+    {
+      "yerushalmi": "Jerusalem Talmud Rosh Hashanah 1:2:2",
+      "from": "Berakhot 29a",
+      "to": "Berakhot 29a:11"
+    },
+    {
+      "yerushalmi": "Jerusalem Talmud Rosh Hashanah 3:10:2",
+      "from": "Berakhot 20b:12",
+      "to": "Berakhot 20b:12"
+    },
+    {
+      "yerushalmi": "Jerusalem Talmud Rosh Hashanah 4:6:5",
+      "from": "Berakhot 12b",
+      "to": "Berakhot 12b:2-5"
+    }
+  ],
   "rejected": [
     {
       "yerushalmi": "Jerusalem Talmud Rosh Hashanah 1:1:2",

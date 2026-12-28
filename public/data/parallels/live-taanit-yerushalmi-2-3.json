@@ -32,7 +32,38 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-taanit-2.3.2--pesachim-104a.1_12",
+    "id": "p-jerusalem-talmud-taanit-2.3.2--b-12a.13_15",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Taanit",
+      "sectionId": "2:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Taanit 2:3:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "12a",
+      "startSegment": 13,
+      "endSegment": 15,
+      "canonicalRef": "Berakhot 12a:13-15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.12a.13-15",
+    "reverseId": "p-b-12a.13_15--jerusalem-talmud-taanit-2.3.2",
+    "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-taanit-2.3.2--pesachim-104a.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Taanit",
@@ -46,8 +77,8 @@
       "book": "Pesachim",
       "sectionId": "104a",
       "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Pesachim 104a:1-12"
+      "endSegment": 1,
+      "canonicalRef": "Pesachim 104a:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,8 +89,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.104a.1-12",
-    "reverseId": "p-pesachim-104a.1_12--jerusalem-talmud-taanit-2.3.2",
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.104a.1",
+    "reverseId": "p-pesachim-104a.1--jerusalem-talmud-taanit-2.3.2",
     "snippetId": null
   }
 ]

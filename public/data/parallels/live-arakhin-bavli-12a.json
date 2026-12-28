@@ -1,5 +1,43 @@
 [
   {
+    "id": "p-arakhin-12a.1_5--jerusalem-talmud-taanit-4.5.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "12a",
+      "startSegment": 1,
+      "endSegment": 5,
+      "canonicalRef": "Arakhin 12a:1-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Taanit",
+      "sectionId": "4:5",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Taanit 4:5:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.4.5.10",
+    "reverseId": "p-jerusalem-talmud-taanit-4.5.10--arakhin-12a.1_5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Taanit 4:5:10:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Taanit.4.5.10.1"
+      }
+    ]
+  },
+  {
     "id": "p-arakhin-12a.1_16--jerusalem-talmud-sotah-8.3.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,37 +66,6 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.8.3.6",
     "reverseId": "p-jerusalem-talmud-sotah-8.3.6--arakhin-12a.1_16",
-    "snippetId": null
-  },
-  {
-    "id": "p-arakhin-12a.4--jerusalem-talmud-taanit-4.5.10",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Arakhin",
-      "sectionId": "12a",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Arakhin 12a:4"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Taanit",
-      "sectionId": "4:5",
-      "startSegment": 10,
-      "endSegment": 10,
-      "canonicalRef": "Jerusalem Talmud Taanit 4:5:10"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.4.5.10",
-    "reverseId": "p-jerusalem-talmud-taanit-4.5.10--arakhin-12a.4",
     "snippetId": null
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-taanit-22a.1_17--jerusalem-talmud-taanit-3.7.2",
+    "id": "p-taanit-22a.9_14--jerusalem-talmud-taanit-3.7.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Taanit",
       "sectionId": "22a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Taanit 22a:1-17"
+      "startSegment": 9,
+      "endSegment": 14,
+      "canonicalRef": "Taanit 22a:9-14"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,70 +27,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.3.7.2",
-    "reverseId": "p-jerusalem-talmud-taanit-3.7.2--taanit-22a.1_17",
-    "snippetId": null
-  },
-  {
-    "id": "p-taanit-22a.1_17--jerusalem-talmud-taanit-4.2.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Taanit",
-      "sectionId": "22a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Taanit 22a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Taanit",
-      "sectionId": "4:2",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Taanit 4:2:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.4.2.6",
-    "reverseId": "p-jerusalem-talmud-taanit-4.2.6--taanit-17a.1_15",
-    "snippetId": null
-  },
-  {
-    "id": "p-taanit-22a.12_17--jerusalem-talmud-taanit-3.6.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Taanit",
-      "sectionId": "22a",
-      "startSegment": 12,
-      "endSegment": 17,
-      "canonicalRef": "Taanit 22a:12-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Taanit",
-      "sectionId": "3:6",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Taanit 3:6:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.3.6.3",
-    "reverseId": "p-jerusalem-talmud-taanit-3.6.3--taanit-22a.12_17",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-taanit-3.7.2--taanit-22a.9_14",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Taanit 3:7:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Taanit.3.7.2.1"
+      }
+    ]
   },
   {
     "id": "p-taanit-22a.12_17--tosefta-ta-anit-2.10",
@@ -123,6 +68,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Ta'anit.2.10",
     "reverseId": null,
     "snippetId": "Tosefta Ta'anit 2:10",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Taanit 2:10:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Taanit.2.10.4"
+      }
+    ]
+  },
+  {
+    "id": "p-taanit-22a.17--jerusalem-talmud-taanit-3.6.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "22a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Taanit 22a:17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Taanit",
+      "sectionId": "3:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Taanit 3:6:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.3.6.3",
+    "reverseId": "p-jerusalem-talmud-taanit-3.6.3--taanit-22a.17",
+    "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "tosefta-kifshutah",

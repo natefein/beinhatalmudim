@@ -63,7 +63,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-taanit-3.6.3--taanit-22a.12_17",
+    "id": "p-jerusalem-talmud-taanit-3.6.3--taanit-22a.17",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Taanit",
@@ -76,9 +76,9 @@
       "corpus": "bavli",
       "book": "Taanit",
       "sectionId": "22a",
-      "startSegment": 12,
+      "startSegment": 17,
       "endSegment": 17,
-      "canonicalRef": "Taanit 22a:12-17"
+      "canonicalRef": "Taanit 22a:17"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,9 +89,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Taanit.22a.12-17",
-    "reverseId": "p-taanit-22a.12_17--jerusalem-talmud-taanit-3.6.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Taanit.22a.17",
+    "reverseId": "p-taanit-22a.17--jerusalem-talmud-taanit-3.6.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Taanit 2:10:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Taanit.2.10.4"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-taanit-3.6.3--tosefta-taanit-lieberman-2.10",
@@ -123,6 +130,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Taanit_(Lieberman).2.10",
     "reverseId": null,
-    "snippetId": "Tosefta Taanit (Lieberman) 2:10"
+    "snippetId": "Tosefta Taanit (Lieberman) 2:10",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Taanit 2:10:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Taanit.2.10.4"
+      }
+    ]
   }
 ]

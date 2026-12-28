@@ -19,7 +19,7 @@ const EXACT = / (\d+[ab]|\d+:\d+):\d+(-\d+)?$/;
 const TOSEFTA_LINKS = 175;
 /** Yefeh Einayim on Rosh Hashanah (both Talmuds): his own entries, and those with his mark as well. The same as before D-101. */
 const YEFEH_EINAYIM = { own: 2, all: 2 };
-/** The five links between Bavli Berakhot and Yerushalmi Rosh Hashanah, which Guggenheimer names. */
+/** The five links between Bavli Berakhot and Yerushalmi Rosh Hashanah: three of Sefaria (D-102), and the two on 2:8:3 that Guggenheimer names. */
 const BERAKHOT = [`Berakhot 12b:2-5 <> ${JT} 4:6:5`, `Berakhot 17a:17 <> ${JT} 2:8:3`, `Berakhot 17b:1 <> ${JT} 2:8:3`, `Berakhot 20b:12 <> ${JT} 3:10:2`, `Berakhot 29a:11 <> ${JT} 1:2:2`];
 
 const mhp = readLiveMhpReviewed(RAW).find((f) => f.lists.tractate === 'rosh-hashanah')!;

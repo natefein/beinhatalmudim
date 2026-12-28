@@ -62,14 +62,46 @@
     "snippetId": null
   },
   {
-    "id": "p-moed-katan-15b.1_18--jerusalem-talmud-taanit-1.6.5",
+    "id": "p-moed-katan-15b.3--jerusalem-talmud-taanit-1.6.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Moed Katan",
       "sectionId": "15b",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Moed Katan 15b:1-18"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Moed Katan 15b:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Taanit",
+      "sectionId": "1:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Taanit 1:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.1.6.2",
+    "reverseId": "p-jerusalem-talmud-taanit-1.6.2--moed-katan-15b.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Taanit 1:5:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Taanit.1.5.2"
+  },
+  {
+    "id": "p-moed-katan-15b.8--jerusalem-talmud-taanit-1.6.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Moed Katan",
+      "sectionId": "15b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Moed Katan 15b:8"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -89,18 +121,25 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.1.6.5",
-    "reverseId": "p-jerusalem-talmud-taanit-1.6.5--moed-katan-15b.1_18",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-taanit-1.6.5--moed-katan-15b.8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Taanit 1:6:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Taanit.1.6.4"
+      }
+    ]
   },
   {
-    "id": "p-moed-katan-15b.3--jerusalem-talmud-taanit-1.6.8",
+    "id": "p-moed-katan-15b.8--jerusalem-talmud-taanit-1.6.8",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Moed Katan",
       "sectionId": "15b",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Moed Katan 15b:3"
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Moed Katan 15b:8"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -120,8 +159,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.1.6.8",
-    "reverseId": "p-jerusalem-talmud-taanit-1.6.8--moed-katan-15b.3",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-taanit-1.6.8--moed-katan-15b.8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Taanit 1:6:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Taanit.1.6.4"
+      }
+    ]
   },
   {
     "id": "p-moed-katan-15b.8--jerusalem-talmud-yoma-8.1.5",

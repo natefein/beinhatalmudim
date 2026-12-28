@@ -1,4 +1,4 @@
-// Guggenheimer inside Shabbat (D-087), Pesachim (D-093), Eruvin (D-095), Yoma (D-098), Sukkah (D-099), Beitzah (D-100) and Rosh Hashanah (D-101): the reviewed lists of a live tractate are applied
+// Guggenheimer inside Shabbat (D-087), Pesachim (D-093), Eruvin (D-095), Yoma (D-098), Sukkah (D-099), Beitzah (D-100), Rosh Hashanah (D-101) and Taanit (D-102): the reviewed lists of a live tractate are applied
 // exactly, no Yefeh Einayim citation is lost when a whole-amud link is narrowed, and only references are published.
 
 import { resolve } from 'node:path';
@@ -23,6 +23,7 @@ const TRACTATES = [
   { id: 'sukkah', book: 'Sukkah', counts: { reanchored: 90, dropped: 12, added: 12, attested: 0, rejected: 4 } },
   { id: 'beitzah', book: 'Beitzah', counts: { reanchored: 86, dropped: 9, added: 6, attested: 0, rejected: 2 } },
   { id: 'rosh-hashanah', book: 'Rosh Hashanah', counts: { reanchored: 73, dropped: 7, added: 5, attested: 0, rejected: 6 } },
+  { id: 'taanit', book: 'Taanit', counts: { reanchored: 86, dropped: 17, added: 4, attested: 0, rejected: 8 } },
 ].map((t) => ({ ...t, ...FILES.find((f) => f.pairs.tractate === t.id)! }));
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
@@ -51,10 +52,10 @@ const both = (bavli: string, yerushalmi: string) => {
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
 it('has one reviewed file for each tractate', () => {
-  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['beitzah-pairs.json', 'eruvin-pairs.json', 'pesachim-pairs.json', 'rosh-hashanah-pairs.json', 'shabbat-pairs.json', 'sukkah-pairs.json', 'yoma-pairs.json']);
+  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['beitzah-pairs.json', 'eruvin-pairs.json', 'pesachim-pairs.json', 'rosh-hashanah-pairs.json', 'shabbat-pairs.json', 'sukkah-pairs.json', 'taanit-pairs.json', 'yoma-pairs.json']);
 });
 
-describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095, D-098 – D-101)', ({ book, counts, pairs }) => {
+describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095, D-098 – D-102)', ({ book, counts, pairs }) => {
   const inside = () => [...links.values()].flat().filter((e) => e.sourceRef.book === book || e.targetRef.book === book);
 
   it('has a code and a reason for every dropped link and every reference that made no pair', () => {
@@ -340,7 +341,38 @@ describe('Rosh Hashanah after his notes (D-101)', () => {
   });
 });
 
-describe('parallels that no source names (D-099 – D-101)', () => {
+describe('Taanit after his notes (D-102)', () => {
+  const at = (yerushalmi: string) => [...links].filter(([k]) => k.endsWith(`|Jerusalem Talmud Taanit ${yerushalmi}`)).map(([k]) => k.split('|')[0]!);
+  const { pairs } = TRACTATES[7]!;
+  const page = (r: string) => r.split(':')[0]!;
+
+  it('leaves no link inside Taanit on a whole page', () => {
+    const wholes = new Set([...pairs.reanchored.map((r) => r.from), ...pairs.dropped.map((d) => d.bavli)].filter((r) => / \d+[ab]:1-\d+$/.test(r)));
+    expect(wholes.size).toBeGreaterThan(35);
+    expect([...links.keys()].filter((k) => wholes.has(k.split('|')[0]!) && k.includes('|Jerusalem Talmud Taanit '))).toEqual([]);
+  });
+
+  it('moves a link to the page that has the matter', () => {
+    expect(pairs.reanchored.filter((r) => page(r.from) !== page(r.to)).map((r) => `${r.yerushalmi.split(' ').at(-1)} ${page(r.from)} -> ${r.to}`)).toEqual(['1:3:3 Taanit 6a -> Taanit 6b:8', '1:6:2 Taanit 13b -> Taanit 12b:13', '1:6:2 Taanit 14a -> Taanit 13a:8', '2:9:3 Taanit 16b -> Taanit 17a:4']);
+  });
+
+  it('corrects the links that named the wrong lines', () => {
+    for (const [y, b] of [['1:1:11', '4b:17-18'], ['1:1:11', '10a:12'], ['1:2:3', '4b:3-6'], ['1:3:5', '25b:6-8'], ['1:3:6', '6b:7'], ['1:4:8', '12a:10-11'], ['1:7:3', '14b:7-8'], ['2:1:13', '16a:11-13'], ['2:12:2', '12a:6-9'], ['3:1:3', '19b:8-9'], ['3:2:3', '9b:3-4'], ['3:5:2', '21a:15-16'], ['3:6:3', '22a:17'], ['3:9:5', '23a:5'], ['3:10:3', '23a:11-13'], ['3:11:4', '20b:7-10'], ['4:2:8', '27a:12'], ['4:3:3', '27b:6-7'], ['4:6:4', '29a:8-10'], ['4:7:2', '30b:8-13']] as const) {
+      expect(at(y), y).toContain(`Taanit ${b}`);
+    }
+  });
+
+  it('gives the story of the two segments in 3:10 its lines on 23a', () => {
+    expect(at('3:10:1-2')).toEqual(['Taanit 23a:9-10']);
+    expect(at('3:9:9')).not.toContain('Taanit 23a:9-10');
+  });
+
+  it('has his own pairs only where Sefaria has none', () => {
+    expect(pairs.added.map((a) => `${a.yerushalmi.split(' ').at(-1)} ${a.bavli}`)).toEqual(['1:4:2 Taanit 10b:2', '1:4:7 Taanit 23b:1-7', '2:12:2 Taanit 18a:9-11', '4:7:2 Taanit 31a:3']);
+  });
+});
+
+describe('parallels that no source names (D-099 – D-102)', () => {
   const files = readTextComparisonPairs(RAW);
   const PAIRS = [
     ['Sukkah 1:12:3', 'Sukkah 13b:3', 'D-099'],
@@ -357,10 +389,24 @@ describe('parallels that no source names (D-099 – D-101)', () => {
     ['Rosh Hashanah 2:8:4', 'Rosh Hashanah 25a:8', 'D-101'],
     ['Rosh Hashanah 4:7:3', 'Rosh Hashanah 32b:16-17', 'D-101'],
     ['Rosh Hashanah 4:10:3', 'Rosh Hashanah 27a:4', 'D-101'],
+    ['Taanit 1:1:12', 'Taanit 2b:10-11', 'D-102'],
+    ['Taanit 1:1:17', 'Sanhedrin 94a:8', 'D-102'],
+    ['Taanit 1:6:7', 'Yevamot 74a:15', 'D-102'],
+    ['Taanit 2:1:17', 'Taanit 16b:2', 'D-102'],
+    ['Taanit 2:14:3', 'Taanit 18b:12', 'D-102'],
+    ['Taanit 3:11:2', 'Taanit 25b:10-11', 'D-102'],
+    ['Taanit 3:11:4', 'Megillah 28a:21', 'D-102'],
+    ['Taanit 4:1:13', 'Megillah 29b:25-27', 'D-102'],
+    ['Taanit 4:1:16', 'Berakhot 28a:9-12', 'D-102'],
+    ['Taanit 4:5:9', 'Menachot 53b:9', 'D-102'],
+    ['Taanit 4:5:20', 'Gittin 57a:13', 'D-102'],
+    ['Taanit 4:5:22', 'Chullin 63b:8', 'D-102'],
+    ['Taanit 4:6:6', 'Taanit 30b:5-7', 'D-102'],
+    ['Taanit 4:7:2', 'Bava Batra 111a:1', 'D-102'],
   ] as const;
 
   it('holds only the pairs that were approved by name, with references and no prose', () => {
-    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/sukkah-pairs.json']);
+    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json']);
     for (const { pairs } of files) {
       const own = PAIRS.filter(([y]) => y.toLowerCase().replace(' ', '-').startsWith(pairs.tractate));
       expect(pairs.added).toHaveLength(own.length);
@@ -369,15 +415,17 @@ describe('parallels that no source names (D-099 – D-101)', () => {
   });
 
   it('builds each one both ways under a provenance of its own, and credits no source with it', () => {
+    const every = [...result.entries, ...result.liveEntries];
     for (const [y, b] of PAIRS) {
       const refs = [b, `Jerusalem Talmud ${y}`];
-      const found = result.liveEntries.filter((e) => refs.includes(e.sourceRef.canonicalRef) && refs.includes(e.targetRef.canonicalRef));
+      const found = every.filter((e) => refs.includes(e.sourceRef.canonicalRef) && refs.includes(e.targetRef.canonicalRef));
       expect(found, y).toHaveLength(2);
       expect(found[0]!.reverseId).toBe(found[1]!.id);
       expect(found[1]!.reverseId).toBe(found[0]!.id);
       for (const e of found) expect([e.provenance, e.provenanceRef, e.provenanceUrl, e.alsoAttestedBy, e.note, e.linkTypes], e.id).toEqual(['text-comparison', undefined, undefined, undefined, null, []]);
     }
-    expect(result.liveEntries.filter((e) => e.provenance === 'text-comparison')).toHaveLength(2 * PAIRS.length);
+    expect(every.filter((e) => e.provenance === 'text-comparison')).toHaveLength(2 * PAIRS.length);
+    expect(result.entries.filter((e) => e.provenance === 'text-comparison').map((e) => [e.id, e.snippetId])).toEqual([['p-b-28a.9_12--jerusalem-talmud-taanit-4.1.16', 'Jerusalem Talmud Taanit 4:1:16']]);
   });
 
   it('names it in both languages, with no link to a comment', () => {

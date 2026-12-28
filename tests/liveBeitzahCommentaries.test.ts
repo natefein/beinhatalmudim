@@ -19,7 +19,7 @@ const EXACT = / (\d+[ab]|\d+:\d+):\d+(-\d+)?$/;
 const TOSEFTA_LINKS = 273;
 /** Yefeh Einayim on Beitzah (both Talmuds): his own entries, and those with his mark as well. The same as before D-100. */
 const YEFEH_EINAYIM = { own: 8, all: 24 };
-/** The two links between Bavli Berakhot and Yerushalmi Beitzah, which Guggenheimer names. */
+/** The two links between Bavli Berakhot and Yerushalmi Beitzah: Sefaria’s to 60a:27 (D-102), and the one that Guggenheimer names. */
 const BERAKHOT = [`Berakhot 19a:12 <> ${JT} 2:7:3`, `Berakhot 60a:27 <> ${JT} 1:7:2`];
 
 const mhp = readLiveMhpReviewed(RAW).find((f) => f.lists.tractate === 'beitzah')!;

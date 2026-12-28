@@ -245,7 +245,8 @@ describe('refRange helpers', () => {
     // + 5 snippets of Yerushalmi Sukkah for Bavli Berakhot, + 1 section (Sukkah 55a) and - 1 whose only link was a wrong page (D-099).
     // + 2 snippets of Yerushalmi Beitzah for Bavli Berakhot (D-100).
     // + 4 snippets of Yerushalmi Rosh Hashanah for Bavli Berakhot (D-101).
-    expect(builtFiles().size).toBe(8665);
+    // + 27 snippets of Yerushalmi Taanit for Bavli Berakhot (D-102).
+    expect(builtFiles().size).toBe(8692);
   });
 });
 
@@ -387,7 +388,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:bava-batra--tosefta:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
     expect(edgeById.get('tosefta:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
     // Lieberman wrote no volume on the tractates below. The only Tosefta Kifshutah credits there come from comments of his
-    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098), Sukkah (D-099), Beitzah (D-100) and Rosh Hashanah (D-101) that were read by hand, so they are listed one by one.
+    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098), Sukkah (D-099), Beitzah (D-100), Rosh Hashanah (D-101) and Taanit (D-102) that were read by hand, so they are listed one by one.
     const TK_FROM_BERAKHOT: Record<string, number> = {
       'bavli:avodah-zarah--yerushalmi:avodah-zarah': 1,
       'bavli:avodah-zarah--yerushalmi:berakhot': 1,
@@ -416,6 +417,8 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:menachot--yerushalmi:beitzah': 1, // D-100
       'bavli:bekhorot--yerushalmi:rosh-hashanah': 1, // D-101
       'bavli:menachot--yerushalmi:rosh-hashanah': 1, // D-101
+      'bavli:arakhin--yerushalmi:taanit': 3, // D-102
+      'bavli:sanhedrin--yerushalmi:taanit': 1, // D-102
     };
     // D-042: Seder Nezikin Batch 2 (post-Lieberman: baseline + Mesoret HaShas only, no TK of its own)
     for (const t of ['sanhedrin', 'makkot', 'shevuot', 'avodah-zarah', 'horayot']) {

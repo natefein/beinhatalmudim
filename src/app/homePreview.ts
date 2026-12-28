@@ -121,7 +121,7 @@ export const HOME_PREVIEWS: readonly PreviewPassage[] = [
     ],
     rail: [
       { category: 'shared-mishnah', count: 1, glyph: 'מ', open: { span: [16, 16], parallelId: 'p-b-33b.16--y-5.3.1' } },
-      { category: 'direct-talmud', count: 7, glyph: 'י', view: 'yerushalmi' },
+      { category: 'direct-talmud', count: 8, glyph: 'י', view: 'yerushalmi' },
       { category: 'midrash', count: 1, glyph: 'מד', open: { span: [22, 22], parallelId: 'p-b-33b.22--midrash-tehillim-19.2' } },
     ],
   },

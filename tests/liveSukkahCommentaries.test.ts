@@ -19,7 +19,7 @@ const EXACT = / (\d+[ab]|\d+:\d+):\d+(-\d+)?$/;
 const TOSEFTA_LINKS = 206;
 /** Yefeh Einayim on Sukkah (both Talmuds): his own entries, and those with his mark as well. The same as before D-099. */
 const YEFEH_EINAYIM = { own: 1, all: 4 };
-/** The five links between Bavli Berakhot and Yerushalmi Sukkah, which Guggenheimer names. */
+/** The five links between Bavli Berakhot and Yerushalmi Sukkah, which are Sefaria’s (D-102). */
 const BERAKHOT = [
   `Berakhot 20b:12 <> ${JT} 3:9:2`,
   `Berakhot 28b:1-2 <> ${JT} 2:5:6`,

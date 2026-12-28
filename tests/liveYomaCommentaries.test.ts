@@ -19,7 +19,7 @@ const EXACT = / (\d+[ab]|\d+:\d+):\d+(-\d+)?$/;
 const TOSEFTA_LINKS = 390;
 /** Yefeh Einayim on Yoma (both Talmuds): his own entries, and those with his mark as well. The same as before D-098. */
 const YEFEH_EINAYIM = { own: 3, all: 3 };
-/** The one link between Bavli Berakhot and Yerushalmi Yoma, which Guggenheimer names. */
+/** The one link between Bavli Berakhot and Yerushalmi Yoma, which is Sefaria’s (D-102). */
 const BERAKHOT = ['Berakhot 32a:8 <> ' + JT + ' 8:7:9'];
 
 const mhp = readLiveMhpReviewed(RAW).find((f) => f.lists.tractate === 'yoma')!;

@@ -37,8 +37,8 @@ export interface JtCrossPairs extends Omit<ReviewedPairs, 'added'> {
   tractate: TractateId;
   /** `citedAs` is the page that the note prints, where the passage is on another one. */
   added: { bavli: string; yerushalmi: string; citedAs?: string }[];
-  /** `from` is the ref of Sefaria's link; `to` names the lines. */
-  berakhot: { yerushalmi: string; from: string; to: string }[];
+  /** `from` is the ref of Sefaria's link; `to` names the lines, and `toYerushalmi` the segment where its range is wider (D-102). */
+  berakhot: { yerushalmi: string; from: string; to: string; toYerushalmi?: string }[];
   rejected: { yerushalmi: string; cited: string; code: (typeof LIVE_REJECT_CODES)[number]; reason: string }[];
 }
 
@@ -177,7 +177,7 @@ export function buildJtBerakhotPairs(opts: { rawDir: string; ctx: BuildContext; 
     const rows: JtBerakhotRow[] = pairs.berakhot.map((p) => {
       const link = opts.bundles.get(pairs.tractate)?.links.yerushalmi.find((l) => l.category === 'Talmud' && l.anchorRef === p.yerushalmi && l.ref === p.from);
       if (!link) throw new ReviewedPairError(`${file}: Sefaria has no link ${p.yerushalmi} -> ${p.from}`);
-      return { bavli: p.to, yerushalmi: p.yerushalmi, options: { linkTypes: [link.type], note: null } };
+      return { bavli: p.to, yerushalmi: p.toYerushalmi ?? p.yerushalmi, options: { linkTypes: [link.type], note: null } };
     });
     for (const a of pairs.added.filter(inBerakhot)) {
       const { ref, url } = credit(a);

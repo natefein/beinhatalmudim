@@ -460,10 +460,6 @@
       "yerushalmi": "Jerusalem Talmud Beitzah 1:1:3"
     },
     {
-      "bavli": "Berakhot 60a:27",
-      "yerushalmi": "Jerusalem Talmud Beitzah 1:7:2"
-    },
-    {
       "bavli": "Shabbat 138a:3",
       "yerushalmi": "Jerusalem Talmud Beitzah 1:10:5",
       "citedAs": "Shabbat 138a"
@@ -511,7 +507,13 @@
       "yerushalmi": "Jerusalem Talmud Beitzah 5:2:11"
     }
   ],
-  "berakhot": [],
+  "berakhot": [
+    {
+      "yerushalmi": "Jerusalem Talmud Beitzah 1:7:2",
+      "from": "Berakhot 60a:27",
+      "to": "Berakhot 60a:27"
+    }
+  ],
   "rejected": [
     {
       "yerushalmi": "Jerusalem Talmud Beitzah 1:10:3",

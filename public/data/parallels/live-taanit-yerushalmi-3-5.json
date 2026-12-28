@@ -32,7 +32,39 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-taanit-3.5.2--taanit-20b.1_15",
+    "id": "p-jerusalem-talmud-taanit-3.5.2--taanit-19b.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Taanit",
+      "sectionId": "3:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Taanit 3:5:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "19b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Taanit 19b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Taanit.19b.7",
+    "reverseId": "p-taanit-19b.7--jerusalem-talmud-taanit-3.5.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Taanit 2:9:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Taanit.2.9.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-taanit-3.5.2--taanit-20b.4_5",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Taanit",
@@ -45,9 +77,9 @@
       "corpus": "bavli",
       "book": "Taanit",
       "sectionId": "20b",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Taanit 20b:1-15"
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Taanit 20b:4-5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,12 +90,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Taanit.20b.1-15",
-    "reverseId": "p-taanit-20b.1_15--jerusalem-talmud-taanit-3.5.2",
+    "sefariaUrl": "https://www.sefaria.org/Taanit.20b.4-5",
+    "reverseId": "p-taanit-20b.4_5--jerusalem-talmud-taanit-3.5.2",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-taanit-3.5.2--taanit-21a.11_16",
+    "id": "p-jerusalem-talmud-taanit-3.5.2--taanit-21a.15_16",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Taanit",
@@ -76,9 +108,9 @@
       "corpus": "bavli",
       "book": "Taanit",
       "sectionId": "21a",
-      "startSegment": 11,
+      "startSegment": 15,
       "endSegment": 16,
-      "canonicalRef": "Taanit 21a:11-16"
+      "canonicalRef": "Taanit 21a:15-16"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,14 +121,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Taanit.21a.11-16",
-    "reverseId": "p-taanit-21a.11_16--jerusalem-talmud-taanit-3.5.2",
+    "sefariaUrl": "https://www.sefaria.org/Taanit.21a.15-16",
+    "reverseId": "p-taanit-21a.15_16--jerusalem-talmud-taanit-3.5.2",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Taanit 2:9:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Taanit.2.9.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Taanit 3:5:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Taanit.3.5.2.1"
       }
     ]
   },

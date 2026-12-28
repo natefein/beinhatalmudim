@@ -124,14 +124,14 @@
     "snippetId": null
   },
   {
-    "id": "p-taanit-12a.1_12--jerusalem-talmud-taanit-4.4.2",
+    "id": "p-taanit-12a.3--jerusalem-talmud-taanit-4.4.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Taanit",
       "sectionId": "12a",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Taanit 12a:1-12"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Taanit 12a:3"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -151,8 +151,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.4.4.2",
-    "reverseId": "p-jerusalem-talmud-taanit-4.4.2--taanit-12a.1_12",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-taanit-4.4.2--taanit-12a.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Taanit 3:6:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Taanit.3.6.2"
+      }
+    ]
   },
   {
     "id": "p-taanit-12a.3--tosefta-ta-anit-3.6",
@@ -194,14 +201,14 @@
     ]
   },
   {
-    "id": "p-taanit-12a.6--jerusalem-talmud-taanit-2.12.2",
+    "id": "p-taanit-12a.6_9--jerusalem-talmud-taanit-2.12.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Taanit",
       "sectionId": "12a",
       "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Taanit 12a:6"
+      "endSegment": 9,
+      "canonicalRef": "Taanit 12a:6-9"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -221,8 +228,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.2.12.2",
-    "reverseId": "p-jerusalem-talmud-taanit-2.12.2--taanit-12a.6",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-taanit-2.12.2--taanit-12a.6_9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Taanit 2:12:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Taanit.2.12.2.1"
+      }
+    ]
   },
   {
     "id": "p-taanit-12a.9--tosefta-ta-anit-2.6",
@@ -257,37 +271,6 @@
     "snippetId": "Tosefta Ta'anit 2:6"
   },
   {
-    "id": "p-taanit-12a.10--jerusalem-talmud-taanit-1.4.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Taanit",
-      "sectionId": "12a",
-      "startSegment": 10,
-      "endSegment": 10,
-      "canonicalRef": "Taanit 12a:10"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Taanit",
-      "sectionId": "1:4",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Taanit 1:4:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.1.4.8",
-    "reverseId": "p-jerusalem-talmud-taanit-1.4.8--taanit-12a.10",
-    "snippetId": null
-  },
-  {
     "id": "p-taanit-12a.10--tosefta-ta-anit-1.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -318,6 +301,49 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Ta'anit.1.5",
     "reverseId": null,
     "snippetId": "Tosefta Ta'anit 1:5"
+  },
+  {
+    "id": "p-taanit-12a.10_11--jerusalem-talmud-taanit-1.4.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "12a",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Taanit 12a:10-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Taanit",
+      "sectionId": "1:4",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Taanit 1:4:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.1.4.8",
+    "reverseId": "p-jerusalem-talmud-taanit-1.4.8--taanit-12a.10_11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Taanit 1:6:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Taanit.1.6.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Taanit 1:4:8:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Taanit.1.4.8.1"
+      }
+    ]
   },
   {
     "id": "p-taanit-12a.11--niddah-63a.3_4",

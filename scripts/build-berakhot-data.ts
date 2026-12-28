@@ -56,7 +56,7 @@ import { attachGuggenheimerAttestations, buildGuggenheimerCrossEntries } from '.
 import { applyLiveMhpPairs, applyMhpReviewedPairs, attachLiveMhpAttestations, attachMhpAttestations, buildLiveMhpBerakhotPairs, buildMhpCrossEntries } from './lib/marehHapanimReviewed';
 import { applyLiveTkPairs, applyTkReviewedPairs, attachLiveTkAttestations, attachTkAttestations, buildLiveTkBerakhotPairs, buildTkCrossEntries } from './lib/toseftaKifshutahReviewed';
 import { applyJtCrossPairs, buildJtBerakhotPairs } from './lib/jtCrossPairs';
-import { applyTextComparisonPairs } from './lib/textComparisonPairs';
+import { applyTextComparisonPairs, buildTextComparisonBerakhotPairs } from './lib/textComparisonPairs';
 import { applyLiveReviewedPairs, attachLiveGuggenheimerAttestations } from './lib/liveReviewedPairs';
 import { attachLiveYefehEinayimCorroborations, buildLiveYefehEinayimEntries } from './lib/liveYefehEinayim';
 
@@ -527,7 +527,9 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   const jtBerakhot = buildJtBerakhotPairs({ rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes });
   // D-092: the pairs to Bavli Berakhot that the commentaries on another Yerushalmi tractate name.
   const berakhotOpts = { rawDir: opts.rawDir, ctx, bundles: liveBaseline.bundles, notes };
-  const toBerakhot = [...jtBerakhot, ...buildLiveMhpBerakhotPairs(berakhotOpts), ...buildLiveTkBerakhotPairs(berakhotOpts)];
+  const namedToBerakhot = [...jtBerakhot, ...buildLiveMhpBerakhotPairs(berakhotOpts), ...buildLiveTkBerakhotPairs(berakhotOpts)];
+  // D-102: and the ones that no source names.
+  const toBerakhot = [...namedToBerakhot, ...buildTextComparisonBerakhotPairs(berakhotOpts, namedToBerakhot)];
   for (const s of toBerakhot.flatMap((b) => b.snippets)) snippetMap.set(s.snippetId, s);
   const dedupedBerakhot = deduplicateAdjacentToseftaEditions([...reviewed, ...toBerakhot.flatMap((b) => b.entries)], remediationLookup, notes);
   // D-087: the same lists for live tractates, one file for each tractate.
@@ -589,7 +591,7 @@ export function buildData(opts: { rawDir: string }): BuildResult {
     notes.count(`entries.${cat}`, list.length);
     notes.count(`uniqueTargets.${cat}`, new Set(list.map((e) => e.targetRef.canonicalRef)).size);
   }
-  for (const p of ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer'] as const) {
+  for (const p of ['mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer', 'text-comparison'] as const) {
     for (const cat of CATEGORY_ORDER) {
       const n = entries.filter((e) => e.provenance === p && e.category === cat).length;
       if (n) notes.count(`provenance.${p}.${cat}`, n);
