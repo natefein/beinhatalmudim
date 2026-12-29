@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-pesachim-90a.1--zevachim-114a.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "90a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Pesachim 90a:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "114a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Zevachim 114a:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.114a.2",
+    "reverseId": "p-zevachim-114a.2--pesachim-90a.1",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-pesachim-90a.7_8--temurah-30b.8_10",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,6 +60,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Temurah.30b.8-10",
     "reverseId": "p-temurah-30b.8_10--pesachim-90a.7_8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-90a.8--temurah-30b.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "90a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Pesachim 90a:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "30b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Temurah 30b:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Temurah.30b.17",
+    "reverseId": "p-temurah-30b.17--pesachim-90a.8",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

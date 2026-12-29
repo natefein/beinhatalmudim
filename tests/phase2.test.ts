@@ -38,6 +38,9 @@ beforeAll(() => {
 const fromSource = (p: Provenance) => result.entries.filter((e) => e.provenance === p);
 
 describe('Mesoret HaShas, Option 1 (D-026)', () => {
+  /** Every Bavli-to-Bavli link of the strategy. Four of them are credited to Sefaria's link index, which has another type for them, or none (D-103). */
+  const bavliLinks = () => result.entries.filter((e) => e.category === 'direct-talmud' && (e.provenance === 'mesorat-hashas' || (!e.provenance && e.targetRef.corpus === 'bavli-other')));
+
   it('keeps only multi-line, low fan-out, non-broad clusters with known lines', () => {
     expect(result.counts['mesorat.clusters']).toBe(684);
     expect(result.counts['mesorat.option1Clusters']).toBe(185);
@@ -45,11 +48,13 @@ describe('Mesoret HaShas, Option 1 (D-026)', () => {
     expect(result.counts['mesorat.droppedWholeAmudClusters']).toBe(12);
     expect(result.counts['mesorat.withinPairs']).toBe(17);
     expect(result.counts['mesorat.crossEntries']).toBe(156);
-    expect(fromSource('mesorat-hashas')).toHaveLength(17 * 2 + 156);
+    expect(bavliLinks()).toHaveLength(17 * 2 + 156);
+    expect(bavliLinks().filter((e) => !e.provenance).map((e) => e.linkTypes.join()).sort()).toEqual(['', 'reference', 'reference', 'related']);
+    expect(fromSource('mesorat-hashas')).toHaveLength(17 * 2 + 156 - 4);
   });
 
-  it('files every entry under Direct Talmud, tagged as found by Mesoret HaShas', () => {
-    for (const e of fromSource('mesorat-hashas')) {
+  it('files every entry under Direct Talmud, tagged by the source that Sefaria gives', () => {
+    for (const e of bavliLinks()) {
       expect(e.category, e.id).toBe('direct-talmud');
       expect(e.sources).toEqual(['direct-talmud']);
       expect(e.sourceRef.corpus).toBe('bavli');
@@ -74,7 +79,7 @@ describe('Mesoret HaShas, Option 1 (D-026)', () => {
   });
 
   it('shows other tractates as whole William Davidson snippets with context and a Sefaria link, with bidirectional reverse entries for the 7 live catalog tractates (D-029)', () => {
-    const cross = fromSource('mesorat-hashas').filter((e) => e.targetRef.corpus === 'bavli-other');
+    const cross = bavliLinks().filter((e) => e.targetRef.corpus === 'bavli-other');
     expect(cross).toHaveLength(156);
     const liveById = new Map(result.liveEntries.map((e) => [e.id, e]));
     let liveBidirectional = 0;
@@ -96,7 +101,7 @@ describe('Mesoret HaShas, Option 1 (D-026)', () => {
         expect(rev!.targetRef.canonicalRef).toBe(e.sourceRef.canonicalRef);
         expect(rev!.reverseId).toBe(e.id);
         expect(rev!.snippetId).toBeNull();
-        expect(rev!.provenance).toBe('mesorat-hashas');
+        expect(rev!.provenance).toBe(e.provenance);
         const liveFile = result.files.get(liveParallelsFile(catalogTractate, 'bavli', rev!.sourceRef.sectionId)) as ParallelEntry[] | undefined;
         expect(liveFile?.some((x) => x.id === rev!.id), rev!.id).toBe(true);
       } else {
@@ -123,7 +128,7 @@ describe('Mesoret HaShas, Option 1 (D-026)', () => {
     expect(liveBidirectional).toBe(156);
     expect(oneWayOther).toBe(0);
     expect(
-      result.liveEntries.filter((e) => e.provenance === 'mesorat-hashas' && e.targetRef.book === 'Berakhot'),
+      result.liveEntries.filter((e) => e.category === 'direct-talmud' && (e.provenance === 'mesorat-hashas' || (!e.provenance && e.sourceRef.corpus === 'bavli')) && e.targetRef.corpus === 'bavli' && e.targetRef.book === 'Berakhot'),
     ).toHaveLength(156);
     expect(result.counts['mesorat.liveReverseEntries']).toBe(156);
     expect(result.counts['mesorat.liveReverseSections']).toBe(141);
@@ -233,7 +238,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
     expect(new Set(result.entries.map((e) => e.category))).toEqual(new Set(['shared-mishnah', 'direct-talmud', 'tosefta', 'midrash']));
     const provenances = new Set(result.entries.map((e) => e.provenance));
     expect(provenances).toEqual(new Set([undefined, 'mesorat-hashas', 'yefeh-einayim', 'tosefta-kifshutah', 'mareh-hapanim', 'guggenheimer', 'text-comparison']));
-    expect(result.counts['provenance.mesorat-hashas.direct-talmud']).toBe(190);
+    expect(result.counts['provenance.mesorat-hashas.direct-talmud']).toBe(190 - 4); // 4 are Sefaria's link index (D-103)
     expect(result.counts['provenance.yefeh-einayim.direct-talmud']).toBe(50 + 4 + 11 + 3 + 3 + 3 + 36); // 36: 18 pairs on the exact lines of his comments (D-081). + Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
     expect(result.counts['provenance.yefeh-einayim.midrash']).toBe(94);
     expect(result.counts['provenance.tosefta-kifshutah.tosefta']).toBe(32);
@@ -258,7 +263,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
         expect(hidden.filter((e) => e.provenance)).toEqual([]);
       }
     }
-    expect(curated).toBe(190 + 204 + 34 + 22 + 57 + 16 + 158 + 8 + 1); // 2 to Yerushalmi Pesachim (D-092, D-094), 1 to Yerushalmi Beitzah (D-100), 2 to Yerushalmi Rosh Hashanah (D-101) and 3 to Yerushalmi Taanit (D-102). The last 1 is a text comparison, 28a:9-12 (D-102). Tosefta Kifshutah: 34 + 22 (D-084, D-085). Mareh HaPanim: 57 (D-085, D-086). Guggenheimer: 16 (D-081) + 158 (D-083, D-084). Yefeh Einayim: 180 Berakhot + 24 Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
+    expect(curated).toBe(190 - 4 + 204 + 34 + 22 + 57 + 16 + 158 + 8 + 1); // 2 to Yerushalmi Pesachim (D-092, D-094), 1 to Yerushalmi Beitzah (D-100), 2 to Yerushalmi Rosh Hashanah (D-101) and 3 to Yerushalmi Taanit (D-102). The last 1 is a text comparison, 28a:9-12 (D-102). Tosefta Kifshutah: 34 + 22 (D-084, D-085). Mareh HaPanim: 57 (D-085, D-086). Guggenheimer: 16 (D-081) + 158 (D-083, D-084). Yefeh Einayim: 180 Berakhot + 24 Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
     const yer = await service.getParallelsCovering('yerushalmi', '2:8', 6, 7);
     expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(true);
   });

@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-bekhorot-33a.6--bekhorot-15a.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "33a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Bekhorot 33a:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "15a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Bekhorot 15a:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.15a.5",
+    "reverseId": "p-bekhorot-15a.5--bekhorot-33a.6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-bekhorot-33a.7--tosefta-bekhorot-3.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,6 +62,70 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Bekhorot.3.6",
     "reverseId": null,
     "snippetId": "Tosefta Bekhorot 3:6"
+  },
+  {
+    "id": "p-bekhorot-33a.10--pesachim-67a.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "33a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Bekhorot 33a:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "67a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Pesachim 67a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.67a.3",
+    "reverseId": "p-pesachim-67a.3--bekhorot-33a.10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-33a.10--pesachim-95b.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "33a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Bekhorot 33a:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "95b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Pesachim 95b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.95b.10",
+    "reverseId": "p-pesachim-95b.10--bekhorot-33a.10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-bekhorot-33a.10--sifra-tzav-chapter-14-1",
@@ -168,6 +264,37 @@
     "reverseId": "p-temurah-24a.16_18--bekhorot-33a.12_13",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-33a.12_13--zevachim-75b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "33a",
+      "startSegment": 12,
+      "endSegment": 13,
+      "canonicalRef": "Bekhorot 33a:12-13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "75b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Zevachim 75b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.75b.3",
+    "reverseId": "p-zevachim-75b.3--bekhorot-33a.12_13",
+    "snippetId": null
   },
   {
     "id": "p-bekhorot-33a.14_16--tosefta-temurah-2.6",

@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-bekhorot-16a.7--temurah-21a.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "16a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Bekhorot 16a:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "21a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Temurah 21a:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Temurah.21a.2",
+    "reverseId": "p-temurah-21a.2--bekhorot-16a.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-bekhorot-16a.7--tosefta-temurah-2.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -62,6 +94,37 @@
     "reverseId": "p-temurah-18a.2_3--bekhorot-16a.12_13",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-16a.15--bava-metzia-70b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "16a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Bekhorot 16a:15"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "70b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bava Metzia 70b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.70b.3",
+    "reverseId": "p-bava-metzia-70b.3--bekhorot-16a.15",
+    "snippetId": null
   },
   {
     "id": "p-bekhorot-16a.15--tosefta-bekhorot-2.4",

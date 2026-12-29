@@ -246,7 +246,8 @@ describe('refRange helpers', () => {
     // + 2 snippets of Yerushalmi Beitzah for Bavli Berakhot (D-100).
     // + 4 snippets of Yerushalmi Rosh Hashanah for Bavli Berakhot (D-101).
     // + 27 snippets of Yerushalmi Taanit for Bavli Berakhot (D-102).
-    expect(builtFiles().size).toBe(8692);
+    // + 45 pages whose first parallels are Mesorat HaShas links of one line (D-103).
+    expect(builtFiles().size).toBe(8737);
   });
 });
 
@@ -339,9 +340,9 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(fromRepo!.totals.connections).toBe(fromRepo!.totals.withinMasechet + fromRepo!.totals.crossBook);
     expect(fromRepo!.totals.withinMasechet).toBeGreaterThan(5000);
     expect(fromRepo!.totals.crossBook).toBeGreaterThan(4000);
-    // 34 Bavli self-loops: Makkot, Horayot and Me'ilah have no within-tractate Mesoret HaShas links (D-042, D-043)
-    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(34);
-    expect(edgeIdsWithoutSelfLoop(fromRepo!)).toEqual(['bavli:horayot', 'bavli:makkot', 'bavli:meilah']);
+    // 35 Bavli self-loops: Makkot and Horayot have no within-tractate Mesoret HaShas links (D-042, D-043); Me'ilah has them since D-103
+    expect(fromRepo!.edges.filter((e) => e.source === e.target)).toHaveLength(35);
+    expect(edgeIdsWithoutSelfLoop(fromRepo!)).toEqual(['bavli:horayot', 'bavli:makkot']);
     // With all 48 Shas tractates in the catalog, no Talmud reference falls outside it (D-043)
     expect(fromRepo!.totals.omittedOutOfCatalogTalmud).toBe(0);
 

@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-nedarim-44b.1--chullin-26a.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "44b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Nedarim 44b:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "26a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Chullin 26a:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.26a.9",
+    "reverseId": "p-chullin-26a.9--nedarim-44b.1",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-nedarim-44b.1_5--jerusalem-talmud-peah-1.5.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -60,5 +92,69 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Terumot.1.1.15",
     "reverseId": "p-jerusalem-talmud-terumot-1.1.15--nedarim-44b.1_5",
     "snippetId": null
+  },
+  {
+    "id": "p-nedarim-44b.3--chullin-134b.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "44b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Nedarim 44b:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "134b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chullin 134b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.134b.10",
+    "reverseId": "p-chullin-134b.10--nedarim-44b.3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-nedarim-44b.3--temurah-6a.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "44b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Nedarim 44b:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "6a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Temurah 6a:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Temurah.6a.13",
+    "reverseId": "p-temurah-6a.13--nedarim-44b.3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

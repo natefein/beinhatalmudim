@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-arakhin-14a.3--arakhin-14b.21_22",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "14a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Arakhin 14a:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "14b",
+      "startSegment": 21,
+      "endSegment": 22,
+      "canonicalRef": "Arakhin 14b:21-22"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.14b.21-22",
+    "reverseId": "p-arakhin-14b.21_22--arakhin-14a.3",
+    "snippetId": null
+  },
+  {
     "id": "p-arakhin-14a.5--tosefta-arakhin-2.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -60,6 +91,38 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Bechukotai,_Chapter_10.3",
     "reverseId": null,
     "snippetId": "Sifra, Bechukotai, Chapter 10 3"
+  },
+  {
+    "id": "p-arakhin-14a.7--bava-batra-72a.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "14a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Arakhin 14a:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "72a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Bava Batra 72a:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Batra.72a.2",
+    "reverseId": "p-bava-batra-72a.2--arakhin-14a.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-arakhin-14a.11--tosefta-bava-batra-4.8",
@@ -124,6 +187,70 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Bava_Batra.4.8",
     "reverseId": null,
     "snippetId": "Tosefta Bava Batra 4:8"
+  },
+  {
+    "id": "p-arakhin-14a.12--bava-batra-83a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "14a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Arakhin 14a:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "83a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Bava Batra 83a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Batra.83a.8",
+    "reverseId": "p-bava-batra-83a.8--arakhin-14a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-arakhin-14a.15--bava-batra-71a.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "14a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Arakhin 14a:15"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "71a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Bava Batra 71a:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Batra.71a.5",
+    "reverseId": "p-bava-batra-71a.5--arakhin-14a.15",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-arakhin-14a.15--tosefta-bava-batra-3.7",

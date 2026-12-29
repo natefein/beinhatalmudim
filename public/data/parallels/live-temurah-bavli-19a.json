@@ -1,5 +1,68 @@
 [
   {
+    "id": "p-temurah-19a.2--keritot-28a.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "19a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Temurah 19a:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "28a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Keritot 28a:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.28a.4",
+    "reverseId": "p-keritot-28a.4--temurah-19a.2",
+    "snippetId": null
+  },
+  {
+    "id": "p-temurah-19a.2--pesachim-96b.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "19a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Temurah 19a:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "96b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Pesachim 96b:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.96b.4",
+    "reverseId": "p-pesachim-96b.4--temurah-19a.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-temurah-19a.2--tosefta-keritot-4.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -450,5 +513,37 @@
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.9.20.1"
       }
     ]
+  },
+  {
+    "id": "p-temurah-19a.8--pesachim-97b.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "19a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Temurah 19a:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "97b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Pesachim 97b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.97b.8",
+    "reverseId": "p-pesachim-97b.8--temurah-19a.8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

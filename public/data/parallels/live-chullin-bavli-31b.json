@@ -63,6 +63,69 @@
     "snippetId": "Tosefta Makhshirin 2:2"
   },
   {
+    "id": "p-chullin-31b.7--chagigah-18b.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "31b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Chullin 31b:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "18b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Chagigah 18b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.18b.2",
+    "reverseId": "p-chagigah-18b.2--chullin-31b.7",
+    "snippetId": null
+  },
+  {
+    "id": "p-chullin-31b.10--chagigah-19a.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "31b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chullin 31b:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "19a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Chagigah 19a:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.19a.11",
+    "reverseId": "p-chagigah-19a.11--chullin-31b.10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-chullin-31b.13_14--jerusalem-talmud-shabbat-2.1.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -92,5 +155,37 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.2.1.14",
     "reverseId": "p-jerusalem-talmud-shabbat-2.1.14--chullin-31b.13_14",
     "snippetId": null
+  },
+  {
+    "id": "p-chullin-31b.21--niddah-13b.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "31b",
+      "startSegment": 21,
+      "endSegment": 21,
+      "canonicalRef": "Chullin 31b:21"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Niddah",
+      "sectionId": "13b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Niddah 13b:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Niddah.13b.12",
+    "reverseId": "p-niddah-13b.12--chullin-31b.21",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

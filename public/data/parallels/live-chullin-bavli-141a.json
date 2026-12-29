@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-chullin-141a.5--chullin-139a.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "141a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Chullin 141a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "139a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Chullin 139a:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.139a.4",
+    "reverseId": "p-chullin-139a.4--chullin-141a.5",
+    "snippetId": null
+  },
+  {
     "id": "p-chullin-141a.5--pesikta-rabbati-23.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -220,6 +251,70 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sukkah.53b.1",
     "reverseId": "p-sukkah-53b.1--chullin-141a.14_15",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-141a.16--makkot-16a.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "141a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Chullin 141a:16"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Makkot",
+      "sectionId": "16a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Makkot 16a:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Makkot.16a.10",
+    "reverseId": "p-makkot-16a.10--chullin-141a.16",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-141a.16--makkot-17a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "141a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Chullin 141a:16"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Makkot",
+      "sectionId": "17a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Makkot 17a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Makkot.17a.8",
+    "reverseId": "p-makkot-17a.8--chullin-141a.16",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

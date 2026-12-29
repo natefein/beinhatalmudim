@@ -63,6 +63,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-keritot-8a.8--keritot-9a.26",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "8a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Keritot 8a:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "9a",
+      "startSegment": 26,
+      "endSegment": 26,
+      "canonicalRef": "Keritot 9a:26"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.9a.26",
+    "reverseId": "p-keritot-9a.26--keritot-8a.8",
+    "snippetId": null
+  },
+  {
     "id": "p-keritot-8a.12--chagigah-9a.15_16",
     "sourceRef": {
       "corpus": "bavli",
@@ -91,6 +122,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Chagigah.9a.15-16",
     "reverseId": "p-chagigah-9a.15_16--keritot-8a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-keritot-8a.15--bava-batra-166a.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "8a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Keritot 8a:15"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "166a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Bava Batra 166a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Batra.166a.6",
+    "reverseId": "p-bava-batra-166a.6--keritot-8a.15",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

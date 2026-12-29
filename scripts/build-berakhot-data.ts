@@ -41,6 +41,7 @@ import {
   mergeEntryProvenance,
   symmetrizeCorroboratingAttestations,
 } from './lib/provenanceAttestations';
+import { creditUnmarkedLinksToSefaria } from './lib/mesoratCredit';
 import { type RawTextResponse, RawStore, pickVersion } from './rawStore';
 import { type TalmudCorpus, amudSortKey, parallelId, segmentRefs, yerushalmiHebrewTitle } from './refs';
 import { IGNORED_ENGLISH_VERSIONS, SNIPPET_MAX_SEGMENTS, SNIPPET_TRUNCATE_TO } from './strategies/companionCommon';
@@ -579,6 +580,14 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   attachLiveMhpAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   attachLiveTkAttestations([...entries, ...liveEntries], opts.rawDir, notes);
   symmetrizeCorroboratingAttestations([...entries, ...liveEntries], notes);
+  // Keep D-029 counter: distinct sections carrying a Berakhot Mesoret HaShas reverse entry.
+  const d029ReverseSections = new Set(
+    liveEntries
+      .filter((e) => e.provenance === 'mesorat-hashas' && e.targetRef.book === 'Berakhot')
+      .map((e) => `${e.sourceRef.book}|${e.sourceRef.sectionId}`),
+  );
+  // D-103: a link that Sefaria does not mark as Mesorat HaShas is credited to Sefaria's link index.
+  creditUnmarkedLinksToSefaria([...entries, ...liveEntries], notes);
 
   // Only keep snippets that some entry still references.
   const usedSnippets = new Set(entries.map((e) => e.snippetId).filter((x): x is string => !!x));
@@ -626,12 +635,6 @@ export function buildData(opts: { rawDir: string }): BuildResult {
   }
   notes.count('liveBaseline.totalEntries', liveEntries.length);
   notes.count('liveBaseline.totalSections', liveGroups.size);
-  // Keep D-029 counter: distinct sections carrying a Berakhot Mesoret HaShas reverse entry.
-  const d029ReverseSections = new Set(
-    liveEntries
-      .filter((e) => e.provenance === 'mesorat-hashas' && e.targetRef.book === 'Berakhot')
-      .map((e) => `${e.sourceRef.book}|${e.sourceRef.sectionId}`),
-  );
   notes.count('mesorat.liveReverseSections', d029ReverseSections.size);
   const snippetPaths = new Map<string, string>();
   for (const s of snippets) {

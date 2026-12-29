@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-shabbat-119a.2--chullin-111a.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "119a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 119a:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "111a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Chullin 111a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.111a.7",
+    "reverseId": "p-chullin-111a.7--shabbat-119a.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-shabbat-119a.2--bereshit-rabbah-11.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -90,8 +122,7 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Taanit.9a.1-2",
     "reverseId": "p-taanit-9a.1_2--shabbat-119a.6",
-    "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "snippetId": null
   },
   {
     "id": "p-shabbat-119a.6_8--pesikta-rabbati-23.1",

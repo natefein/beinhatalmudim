@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-temurah-12a.1--kiddushin-57b.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "12a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Temurah 12a:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "57b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Kiddushin 57b:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.57b.15",
+    "reverseId": "p-kiddushin-57b.15--temurah-12a.1",
+    "snippetId": null
+  },
+  {
     "id": "p-temurah-12a.1_14--jerusalem-talmud-terumot-5.2.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -91,6 +122,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Temurah.1.6",
     "reverseId": null,
     "snippetId": "Tosefta Temurah 1:6"
+  },
+  {
+    "id": "p-temurah-12a.8_9--temurah-10b.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "12a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Temurah 12a:8-9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "10b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Temurah 10b:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Temurah.10b.13",
+    "reverseId": "p-temurah-10b.13--temurah-12a.8_9",
+    "snippetId": null
   },
   {
     "id": "p-temurah-12a.9_10--shabbat-142a.14_15",
@@ -217,6 +279,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Pesachim.26b.12",
     "reverseId": "p-pesachim-26b.12--temurah-12a.12_13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-temurah-12a.13--avodah-zarah-68a.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "12a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Temurah 12a:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Avodah Zarah",
+      "sectionId": "68a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Avodah Zarah 68a:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.68a.12",
+    "reverseId": "p-avodah-zarah-68a.12--temurah-12a.13",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

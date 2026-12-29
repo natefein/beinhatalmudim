@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-zevachim-15b.3--zevachim-13a.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "15b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Zevachim 15b:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "13a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Zevachim 13a:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.13a.9",
+    "reverseId": "p-zevachim-13a.9--zevachim-15b.3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-zevachim-15b.3--sifra-tzav-section-8-5",
     "sourceRef": {
       "corpus": "bavli",
@@ -220,5 +252,67 @@
     "reverseId": "p-menachot-6a.19_20--zevachim-15b.9_10",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-zevachim-15b.9_10--menachot-6b.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "15b",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Zevachim 15b:9-10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "6b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Menachot 6b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.6b.2",
+    "reverseId": "p-menachot-6b.2--zevachim-15b.9_10",
+    "snippetId": null
+  },
+  {
+    "id": "p-zevachim-15b.10--menachot-10a.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "15b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Zevachim 15b:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "10a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Menachot 10a:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.10a.16",
+    "reverseId": "p-menachot-10a.16--zevachim-15b.10",
+    "snippetId": null
   }
 ]

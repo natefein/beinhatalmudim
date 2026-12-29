@@ -29,6 +29,7 @@ import { type TalmudAnchor, pairEntries } from './strategies/talmudPairs';
 import { parseToseftaRef } from './strategies/toseftaStrategy';
 import { buildToseftaKifshutahEntries } from './mine-tosefta-kifshutah';
 import { BuildOfflineTextLookup, guardMesoratIntroAnchor } from './lib/catalogRemediation';
+import { buildMesoratLinePairs } from './lib/mesoratLinePairs';
 
 const ANCHORED_COMPANION_REF_RE = /\s\d+(?:[ab])?(?::\d+)*(?:-[\d:]+[ab]?)?$/;
 
@@ -487,6 +488,8 @@ export function buildLiveBaselineParallels(
   entries.push(...buildDirectTalmud(bundles, notes));
   const lookup = new BuildOfflineTextLookup(rawDir);
   entries.push(...buildMesoratHashas(bundles, lookup, notes));
+  // D-103: single-line links, and links whose line was found, from the reviewed lists.
+  entries.push(...buildMesoratLinePairs(bundles, rawDir, notes));
 
   // D-032: Tosefta Kifshutah parallels for any live tractate with an offline raw/tk-cache/<tractate>/ snapshot.
   const baselineSnapshot = [...entries];

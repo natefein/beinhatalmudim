@@ -136,7 +136,7 @@ describe('Live catalog tractate baseline parallels (D-030)', () => {
 
   it('makes all 156 Berakhot <-> live catalog Mesoret HaShas pairs bidirectional (73 D-029 + 8 D-035 + 5 D-038b1 + 11 D-038b2 + 7 D-038b3 + 10 D-040 + 22 D-042 + 20 D-043)', () => {
     const berakhotCross = [...allEntriesById.values()]
-      .filter(({ file, entry }) => !file.startsWith('parallels/live-') && entry.provenance === 'mesorat-hashas' && entry.targetRef.corpus === 'bavli-other')
+      .filter(({ file, entry }) => !file.startsWith('parallels/live-') && entry.category === 'direct-talmud' && (!entry.provenance || entry.provenance === 'mesorat-hashas') && entry.targetRef.corpus === 'bavli-other')
       .map(({ entry }) => entry);
     const bidirectional = berakhotCross.filter((e) => e.reverseId !== null);
     expect(bidirectional).toHaveLength(156);

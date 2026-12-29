@@ -67,5 +67,68 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.8.3.6",
     "reverseId": "p-jerusalem-talmud-sotah-8.3.6--arakhin-12a.1_16",
     "snippetId": null
+  },
+  {
+    "id": "p-arakhin-12a.7--arakhin-13a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "12a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Arakhin 12a:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "13a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Arakhin 13a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.13a.8",
+    "reverseId": "p-arakhin-13a.8--arakhin-12a.7",
+    "snippetId": null
+  },
+  {
+    "id": "p-arakhin-12a.15--megillah-11b.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "12a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Arakhin 12a:15"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "11b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Megillah 11b:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Megillah.11b.9",
+    "reverseId": "p-megillah-11b.9--arakhin-12a.15",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

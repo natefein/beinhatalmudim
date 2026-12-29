@@ -59,8 +59,7 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Yevamot.61a.1-5",
     "reverseId": "p-yevamot-61a.1_5--sanhedrin-59a.4",
-    "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "snippetId": null
   },
   {
     "id": "p-sanhedrin-59a.4--bamidbar-rabbah-13.16",
@@ -157,5 +156,37 @@
     "sefariaUrl": "https://www.sefaria.org/Bereshit_Rabbah.34.8",
     "reverseId": null,
     "snippetId": "Bereshit Rabbah 34:8"
+  },
+  {
+    "id": "p-sanhedrin-59a.8--chullin-101b.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "59a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Sanhedrin 59a:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "101b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Chullin 101b:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.101b.13",
+    "reverseId": "p-chullin-101b.13--sanhedrin-59a.8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

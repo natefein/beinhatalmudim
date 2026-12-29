@@ -32,6 +32,38 @@
     "snippetId": "Tosefta Chullin 3:1"
   },
   {
+    "id": "p-chullin-50b.5--chullin-52b.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "50b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Chullin 50b:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "52b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Chullin 52b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.52b.7",
+    "reverseId": "p-chullin-52b.7--chullin-50b.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-chullin-50b.11--ketubot-76b.5_6",
     "sourceRef": {
       "corpus": "bavli",
@@ -60,6 +92,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Ketubot.76b.5-6",
     "reverseId": "p-ketubot-76b.5_6--chullin-50b.11",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-50b.11--shabbat-36a.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "50b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Chullin 50b:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "36a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 36a:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.36a.5",
+    "reverseId": "p-shabbat-36a.5--chullin-50b.11",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

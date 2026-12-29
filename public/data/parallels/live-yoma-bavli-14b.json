@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-yoma-14b.3--tamid-30b.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "14b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 14b:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "30b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Tamid 30b:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tamid.30b.15",
+    "reverseId": "p-tamid-30b.15--yoma-14b.3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-yoma-14b.3--tosefta-eruvin-4.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -137,6 +169,38 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma.1.11",
     "reverseId": null,
     "snippetId": "Tosefta Yoma 1:11"
+  },
+  {
+    "id": "p-yoma-14b.6--tamid-30a.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "14b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Yoma 14b:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "30a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Tamid 30a:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tamid.30a.5",
+    "reverseId": "p-tamid-30a.5--yoma-14b.6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-yoma-14b.6--tosefta-yoma-1.11",

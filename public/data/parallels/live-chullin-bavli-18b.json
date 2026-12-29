@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-chullin-18b.1--chullin-134b.23",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "18b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Chullin 18b:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "134b",
+      "startSegment": 23,
+      "endSegment": 23,
+      "canonicalRef": "Chullin 134b:23"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.134b.23",
+    "reverseId": "p-chullin-134b.23--chullin-18b.1",
+    "snippetId": null
+  },
+  {
     "id": "p-chullin-18b.1_12--jerusalem-talmud-chagigah-2.6.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -29,6 +60,70 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.2.6.2",
     "reverseId": "p-jerusalem-talmud-chagigah-2.6.2--chullin-18b.1_12",
     "snippetId": null
+  },
+  {
+    "id": "p-chullin-18b.5--bekhorot-36b.20",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "18b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Chullin 18b:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "36b",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Bekhorot 36b:20"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.36b.20",
+    "reverseId": "p-bekhorot-36b.20--chullin-18b.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-18b.6--chullin-110a.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "18b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Chullin 18b:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "110a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Chullin 110a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.110a.7",
+    "reverseId": "p-chullin-110a.7--chullin-18b.6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-chullin-18b.6_7--pesachim-51a.10",

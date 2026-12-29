@@ -1,5 +1,68 @@
 [
   {
+    "id": "p-arakhin-22b.1--ketubot-100b.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "22b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Arakhin 22b:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "100b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Ketubot 100b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.100b.5",
+    "reverseId": "p-ketubot-100b.5--arakhin-22b.1",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-arakhin-22b.8--ketubot-87a.15_16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "22b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Arakhin 22b:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "87a",
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Ketubot 87a:15-16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.87a.15-16",
+    "reverseId": "p-ketubot-87a.15_16--arakhin-22b.8",
+    "snippetId": null
+  },
+  {
     "id": "p-arakhin-22b.8_9--ketubot-88a.9_10",
     "sourceRef": {
       "corpus": "bavli",

@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-zevachim-94b.1--shabbat-142b.4_5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "94b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Zevachim 94b:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "142b",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 142b:4-5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.142b.4-5",
+    "reverseId": "p-shabbat-142b.4_5--zevachim-94b.1",
+    "snippetId": null
+  },
+  {
     "id": "p-zevachim-94b.6--jerusalem-talmud-shabbat-6.2.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -160,5 +191,37 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Tzav,_Chapter_6.8",
     "reverseId": null,
     "snippetId": "Sifra, Tzav, Chapter 6 8"
+  },
+  {
+    "id": "p-zevachim-94b.16--chullin-123b.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "94b",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Zevachim 94b:16"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "123b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Chullin 123b:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.123b.12",
+    "reverseId": "p-chullin-123b.12--zevachim-94b.16",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

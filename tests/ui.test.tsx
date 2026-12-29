@@ -1596,6 +1596,7 @@ describe('Live catalog baseline parallels in the reader (D-030)', () => {
   });
 
   it('shows an outbound Sefaria link in the companion pane when a live snippet truly fails to load (e.g. offline)', async () => {
+    let offline = true;
     const fetchFn = vi.fn(async (url: string) => {
       if (url.includes('Taanit%202a')) {
         return new Response(
@@ -1614,12 +1615,16 @@ describe('Live catalog baseline parallels in the reader (D-030)', () => {
           { status: 200, headers: { 'content-type': 'application/json' } },
         );
       }
-      return new Response('Offline', { status: 503 });
+      if (offline) return new Response('Offline', { status: 503 });
+      return new Response(
+        JSON.stringify({ ref: 'Sifrei Devarim 41', indexTitle: 'Sifrei Devarim', versions: [{ language: 'he', versionTitle: 'Hebrew', license: 'Public Domain', text: Array.from({ length: 25 }, () => 'והיה אם שמע') }] }),
+        { status: 200, headers: { 'content-type': 'application/json' } },
+      );
     });
 
     const repo = new HybridTextRepository(
       new StaticJsonRepository(inMemoryLoader()),
-      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() }),
+      new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache(), retryDelaysMs: [] }),
     );
     window.history.replaceState(null, '', '/bavli/taanit/2a?span=11&parallel=p-taanit-2a.11--sifrei-devarim-41.25&cat=midrash');
     render(
@@ -1632,6 +1637,13 @@ describe('Live catalog baseline parallels in the reader (D-030)', () => {
     await waitFor(() => expect(companion().textContent).toContain('This passage could not be loaded.'));
     const link = within(companion()).getByRole('link', { name: /View on Sefaria/ });
     expect(link.getAttribute('href')).toBe('https://www.sefaria.org/Sifrei_Devarim.41.25');
+
+    // "Try again" loads the passage without leaving the page (D-103).
+    offline = false;
+    fireEvent.click(within(companion()).getByRole('button', { name: 'Try again' }));
+    await waitFor(() => expect(companion().textContent).toContain('והיה אם שמע'));
+    expect(companion().textContent).not.toContain('could not be loaded');
+    expect(within(companion()).queryByRole('button', { name: 'Try again' })).toBeNull();
   });
 
   it('renders clickable Tosefta Kifshutah provenance links in both EN and pure HE (header and list view, D-032)', async () => {

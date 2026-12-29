@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-kiddushin-51a.1--menachot-54b.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "51a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Kiddushin 51a:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "54b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Menachot 54b:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.54b.6",
+    "reverseId": "p-menachot-54b.6--kiddushin-51a.1",
+    "snippetId": null
+  },
+  {
     "id": "p-kiddushin-51a.1--tosefta-demai-8.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -61,6 +92,69 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Demai.5.2.5",
     "reverseId": "p-jerusalem-talmud-demai-5.2.5--kiddushin-51a.1_13",
     "snippetId": null
+  },
+  {
+    "id": "p-kiddushin-51a.4--bekhorot-60a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "51a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Kiddushin 51a:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "60a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Bekhorot 60a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.60a.8",
+    "reverseId": "p-bekhorot-60a.8--kiddushin-51a.4",
+    "snippetId": null
+  },
+  {
+    "id": "p-kiddushin-51a.4--bekhorot-60b.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "51a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Kiddushin 51a:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "60b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Bekhorot 60b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.60b.1",
+    "reverseId": "p-bekhorot-60b.1--kiddushin-51a.4",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-kiddushin-51a.4--tosefta-bekhorot-7.7",
@@ -153,6 +247,38 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Bechukotai,_Chapter_13.2",
     "reverseId": null,
     "snippetId": "Sifra, Bechukotai, Chapter 13 2"
+  },
+  {
+    "id": "p-kiddushin-51a.5--menachot-78b.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "51a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Kiddushin 51a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "78b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Menachot 78b:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.78b.15",
+    "reverseId": "p-menachot-78b.15--kiddushin-51a.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-kiddushin-51a.5_6--eruvin-50a.13_14",

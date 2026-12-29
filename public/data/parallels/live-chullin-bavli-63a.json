@@ -1,5 +1,69 @@
 [
   {
+    "id": "p-chullin-63a.7--chullin-115b.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "63a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Chullin 63a:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "115b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Chullin 115b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.115b.2",
+    "reverseId": "p-chullin-115b.2--chullin-63a.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-63a.7--sanhedrin-86a.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "63a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Chullin 63a:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "86a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Sanhedrin 86a:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.86a.16",
+    "reverseId": "p-sanhedrin-86a.16--chullin-63a.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-chullin-63a.9--jerusalem-talmud-shabbat-2.1.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -59,5 +123,37 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Shemini,_Chapter_5.4",
     "reverseId": null,
     "snippetId": "Sifra, Shemini, Chapter 5 4"
+  },
+  {
+    "id": "p-chullin-63a.13--shevuot-6b.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "63a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Chullin 63a:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "6b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shevuot 6b:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.6b.4",
+    "reverseId": "p-shevuot-6b.4--chullin-63a.13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

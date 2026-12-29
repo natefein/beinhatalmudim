@@ -310,6 +310,38 @@
     "snippetId": "Sifrei Bamidbar 142:3"
   },
   {
+    "id": "p-yoma-62b.14--tamid-30b.14",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "62b",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Yoma 62b:14"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Tamid",
+      "sectionId": "30b",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Tamid 30b:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Tamid.30b.14",
+    "reverseId": "p-tamid-30b.14--yoma-62b.14",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-yoma-62b.16--jerusalem-talmud-yoma-4.1.9",
     "sourceRef": {
       "corpus": "bavli",
@@ -384,5 +416,37 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Yoma 3:10:3",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yoma.3.10.3"
+  },
+  {
+    "id": "p-yoma-62b.20--zevachim-55b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "62b",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Yoma 62b:20"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "55b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Zevachim 55b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.55b.3",
+    "reverseId": "p-zevachim-55b.3--yoma-62b.20",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

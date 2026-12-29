@@ -1,5 +1,68 @@
 [
   {
+    "id": "p-menachot-24a.1--chagigah-20b.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "24a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Menachot 24a:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "20b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chagigah 20b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.20b.10",
+    "reverseId": "p-chagigah-20b.10--menachot-24a.1",
+    "snippetId": null
+  },
+  {
+    "id": "p-menachot-24a.3--chagigah-24a.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "24a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Menachot 24a:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "24a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Chagigah 24a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.24a.1",
+    "reverseId": "p-chagigah-24a.1--menachot-24a.3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-menachot-24a.6--tosefta-menachot-4.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -90,5 +153,36 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Tzav,_Section_2.5",
     "reverseId": null,
     "snippetId": "Sifra, Tzav, Section 2 5"
+  },
+  {
+    "id": "p-menachot-24a.13--chagigah-20b.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "24a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Menachot 24a:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "20b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chagigah 20b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.20b.10",
+    "reverseId": "p-chagigah-20b.10--menachot-24a.13",
+    "snippetId": null
   }
 ]

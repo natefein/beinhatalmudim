@@ -1,5 +1,69 @@
 [
   {
+    "id": "p-meilah-21a.2--kiddushin-50a.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "21a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Meilah 21a:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "50a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Kiddushin 50a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.50a.6",
+    "reverseId": "p-kiddushin-50a.6--meilah-21a.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-meilah-21a.4--kiddushin-54b.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "21a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Meilah 21a:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "54b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Kiddushin 54b:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.54b.9",
+    "reverseId": "p-kiddushin-54b.9--meilah-21a.4",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-meilah-21a.5--tosefta-meilah-2.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,6 +94,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Meilah.2.3",
     "reverseId": null,
     "snippetId": "Tosefta Meilah 2:3"
+  },
+  {
+    "id": "p-meilah-21a.10--eruvin-31b.19",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "21a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Meilah 21a:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "31b",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Eruvin 31b:19"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.31b.19",
+    "reverseId": "p-eruvin-31b.19--meilah-21a.10",
+    "snippetId": null
   },
   {
     "id": "p-meilah-21a.10--tosefta-eruvin-2.8",

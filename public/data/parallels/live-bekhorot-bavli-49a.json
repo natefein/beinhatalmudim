@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-bekhorot-49a.1--bekhorot-47b.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "49a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Bekhorot 49a:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "47b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Bekhorot 47b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.47b.8",
+    "reverseId": "p-bekhorot-47b.8--bekhorot-49a.1",
+    "snippetId": null
+  },
+  {
     "id": "p-bekhorot-49a.1_13--jerusalem-talmud-moed-katan-3.1.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,6 +59,37 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.3.1.16",
     "reverseId": "p-jerusalem-talmud-moed-katan-3.1.16--bekhorot-49a.1_13",
+    "snippetId": null
+  },
+  {
+    "id": "p-bekhorot-49a.5--bekhorot-51b.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "49a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Bekhorot 49a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "51b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Bekhorot 51b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.51b.10",
+    "reverseId": "p-bekhorot-51b.10--bekhorot-49a.5",
     "snippetId": null
   },
   {
@@ -91,6 +153,70 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Kiddushin.34b.7",
     "reverseId": "p-kiddushin-34b.7--bekhorot-49a.7_8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-49a.11--bava-metzia-102b.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "49a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Bekhorot 49a:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "102b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Bava Metzia 102b:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.102b.12",
+    "reverseId": "p-bava-metzia-102b.12--bekhorot-49a.11",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-49a.11--kiddushin-29a.18",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "49a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Bekhorot 49a:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "29a",
+      "startSegment": 18,
+      "endSegment": 18,
+      "canonicalRef": "Kiddushin 29a:18"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.29a.18",
+    "reverseId": "p-kiddushin-29a.18--bekhorot-49a.11",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   }

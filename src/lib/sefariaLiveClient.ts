@@ -15,6 +15,14 @@ const DB_VERSION = 1;
 const STORE_NAME = 'cache';
 const CACHE_TTL_MS = 30 * 24 * 60 * 60 * 1000; // 30 days
 const SEFARIA_API = 'https://www.sefaria.org/api';
+/** A failed request is sent again after these waits, so one brief failure does not show "could not be loaded" (D-103). */
+const RETRY_DELAYS_MS: readonly number[] = [500, 1500];
+/** A request that has no answer by then counts as failed. */
+const REQUEST_TIMEOUT_MS = 15_000;
+/** The longest wait that a Retry-After header of Sefaria may ask for; the reader is waiting. */
+const MAX_RETRY_AFTER_MS = 5_000;
+const isTransientStatus = (status: number) => status === 408 || status === 429 || status >= 500;
+const pause = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
 
 const SNIPPET_MAX_SEGMENTS = 5;
 const SNIPPET_TRUNCATE_TO = 3;
@@ -189,6 +197,9 @@ export interface SefariaLiveClientOptions {
   fetchFn?: typeof fetch;
   cache?: LiveCache;
   now?: () => number;
+  /** The waits before each new try of a failed request; [] sends every request once. */
+  retryDelaysMs?: readonly number[];
+  timeoutMs?: number;
 }
 
 function hasAnyText(t: unknown): boolean {
@@ -355,12 +366,16 @@ export class SefariaLiveClient {
   private readonly fetchFn: typeof fetch;
   private readonly cache: LiveCache;
   private readonly now: () => number;
+  private readonly retryDelaysMs: readonly number[];
+  private readonly timeoutMs: number;
   private readonly inFlight = new Map<string, Promise<unknown>>();
 
   constructor(opts: SefariaLiveClientOptions = {}) {
     this.fetchFn = opts.fetchFn ?? ((...args) => globalThis.fetch(...args));
     this.cache = opts.cache ?? new IndexedDbLiveCache();
     this.now = opts.now ?? (() => Date.now());
+    this.retryDelaysMs = opts.retryDelaysMs ?? RETRY_DELAYS_MS;
+    this.timeoutMs = opts.timeoutMs ?? REQUEST_TIMEOUT_MS;
   }
 
   private async readCache<T>(key: string): Promise<T | null> {
@@ -379,9 +394,39 @@ export class SefariaLiveClient {
     });
   }
 
-  private async fetchJson<T>(url: string): Promise<T | null> {
-    // Plain fetch without custom headers avoids CORS preflight OPTIONS against www.sefaria.org.
-    const res = await this.fetchFn(url);
+  /** One request with a time limit. The fetch stays plain: no custom headers, so no CORS preflight against www.sefaria.org. */
+  private async request(url: string): Promise<Response> {
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const timeout = new Promise<never>((_, reject) => {
+      timer = setTimeout(() => reject(new Error(`Sefaria did not answer in time for ${url}`)), this.timeoutMs);
+    });
+    try {
+      return await Promise.race([this.fetchFn(url), timeout]);
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  /** Sends a request again when the network, a 429 or a 5xx answer fails it (D-103). The last failure is returned as it is. */
+  private async requestWithRetry(url: string, delays: readonly number[]): Promise<Response> {
+    for (let attempt = 0; ; attempt++) {
+      const wait = delays[attempt];
+      let res: Response;
+      try {
+        res = await this.request(url);
+      } catch (err) {
+        if (wait === undefined) throw err;
+        await pause(wait);
+        continue;
+      }
+      if (wait === undefined || !isTransientStatus(res.status)) return res;
+      const asked = Number(res.headers.get('retry-after')) * 1000;
+      await pause(Math.max(wait, asked > 0 ? Math.min(asked, MAX_RETRY_AFTER_MS) : 0));
+    }
+  }
+
+  private async fetchJson<T>(url: string, delays: readonly number[] = this.retryDelaysMs): Promise<T | null> {
+    const res = await this.requestWithRetry(url, delays);
     if (res.status === 404) return null;
     if (!res.ok) throw new Error(`Sefaria HTTP ${res.status} for ${url}`);
     const data = (await res.json()) as T & { error?: string };
@@ -443,7 +488,7 @@ export class SefariaLiveClient {
 
     if (followUpParams.length > 0) {
       try {
-        const extra = await this.fetchJson<SefariaV3Response>(`${baseUrl}?${followUpParams.join('&')}`);
+        const extra = await this.fetchJson<SefariaV3Response>(`${baseUrl}?${followUpParams.join('&')}`, []); // sent once: the Hebrew is here and should not wait
         if (extra?.versions?.length) {
           versions.push(...extra.versions);
           heVer = pickBestHebrew(versions, preferred?.he);

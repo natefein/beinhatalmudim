@@ -60,5 +60,68 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Pesachim.4.3.5",
     "reverseId": "p-jerusalem-talmud-pesachim-4.3.5--bekhorot-3a.3_5",
     "snippetId": null
+  },
+  {
+    "id": "p-bekhorot-3a.9--bekhorot-2b.22",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "3a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Bekhorot 3a:9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "2b",
+      "startSegment": 22,
+      "endSegment": 22,
+      "canonicalRef": "Bekhorot 2b:22"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.2b.22",
+    "reverseId": "p-bekhorot-2b.22--bekhorot-3a.9",
+    "snippetId": null
+  },
+  {
+    "id": "p-bekhorot-3a.19--yevamot-42b.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "3a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Bekhorot 3a:19"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "42b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Yevamot 42b:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.42b.4",
+    "reverseId": "p-yevamot-42b.4--bekhorot-3a.19",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-keritot-20b.1--shabbat-70a.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "20b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Keritot 20b:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "70a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 70a:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "reference"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.70a.5",
+    "reverseId": "p-shabbat-70a.5--keritot-20b.1",
+    "snippetId": null
+  },
+  {
     "id": "p-keritot-20b.1_2--jerusalem-talmud-shabbat-2.5.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -161,6 +192,38 @@
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shabbat.2.8.5"
       }
     ]
+  },
+  {
+    "id": "p-keritot-20b.5--shabbat-105b.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "20b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Keritot 20b:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "105b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 105b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.105b.7",
+    "reverseId": "p-shabbat-105b.7--keritot-20b.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-keritot-20b.7_8--tosefta-keritot-2.12",

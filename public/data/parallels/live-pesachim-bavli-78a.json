@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-pesachim-78a.2--menachot-15a.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "78a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Pesachim 78a:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "15a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Menachot 15a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.15a.1",
+    "reverseId": "p-menachot-15a.1--pesachim-78a.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-pesachim-78a.14_15--menachot-26a.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,8 +60,7 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Menachot.26a.2",
     "reverseId": "p-menachot-26a.2--pesachim-78a.14_15",
-    "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "snippetId": null
   },
   {
     "id": "p-pesachim-78a.15--zevachim-104a.4_5",

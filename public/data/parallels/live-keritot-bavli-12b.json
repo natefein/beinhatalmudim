@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-keritot-12b.8--keritot-17b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "12b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Keritot 12b:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "17b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Keritot 17b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.17b.3",
+    "reverseId": "p-keritot-17b.3--keritot-12b.8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-keritot-12b.12_13--shabbat-71a.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -92,6 +124,69 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.71a.7",
     "reverseId": "p-shabbat-71a.7--keritot-12b.16_17",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-keritot-12b.19--shabbat-105a.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "12b",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Keritot 12b:19"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "105a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 105a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.105a.6",
+    "reverseId": "p-shabbat-105a.6--keritot-12b.19",
+    "snippetId": null
+  },
+  {
+    "id": "p-keritot-12b.20--shabbat-105a.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "12b",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Keritot 12b:20"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "105a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Shabbat 105a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.105a.7",
+    "reverseId": "p-shabbat-105a.7--keritot-12b.20",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   }

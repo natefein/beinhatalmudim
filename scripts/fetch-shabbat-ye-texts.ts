@@ -3,7 +3,7 @@
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only <group>[,<group>…]]
 //   groups: bavli, targets, snippets, berakhot, mareh-hapanim, shabbat-commentary, shabbat-cross, pesachim, pesachim-cross,
-//           eruvin-yoma-sukkah, beitzah-rosh-hashanah-taanit
+//           eruvin-yoma-sukkah, beitzah-rosh-hashanah-taanit, kodashim-mesorat
 //
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
@@ -43,6 +43,9 @@
 //                 cites. Bavli pages in Hebrew only -> raw/ye-sources/targets/ and raw/ye-sources/mareh-hapanim/
 //  11. beitzah-rosh-hashanah-taanit — the same for Beitzah, Rosh Hashanah and Taanit, in one run (D-099): 6 chapters of their
 //                 Yerushalmi, Mareh HaPanim on all 13, and 33 Bavli amudim; with six pages that earlier passes wait for
+//  12. kodashim-mesorat — for the Mesorat HaShas pilot on Seder Kodashim (D-103): every Bavli page on either end of a Sefaria
+//                 link that touches one of its nine tractates and that no cache holds. The list is read from
+//                 raw/live-tractates/, so nothing is written here by hand. Hebrew only -> raw/ye-sources/targets/
 //
 // Requests are at least 400 ms apart and retried with back-off on 429 / 5xx; other failures are cached as
 // <file>.error.json (retry with --refetch-errors). --offline only reports what is missing. Sefaria headers come from
@@ -54,6 +57,7 @@ import { fileURLToPath } from 'node:url';
 
 import { getTractateSectionIds } from '../src/app/tractates';
 import { type BavliPage, amudimOf, guggenheimerPages, hebrewPages } from './lib/commentaryCitations';
+import { BAVLI, type MesoratRawLink, parseRef } from './lib/mesoratClusters';
 import { sefariaFetchHeaders } from './lib/sefariaHeaders';
 import { MH_CACHE_DIR, mhCacheStem } from './rawStore';
 import { OTHER_BAVLI_EDITIONS } from './strategies/mesoratHashasStrategy';
@@ -80,7 +84,7 @@ interface SefariaBody {
   versions?: { language?: string; versionTitle?: string; text?: unknown }[];
 }
 interface Job {
-  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross' | 'eruvin-yoma-sukkah' | 'beitzah-rosh-hashanah-taanit';
+  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross' | 'eruvin-yoma-sukkah' | 'beitzah-rosh-hashanah-taanit' | 'kodashim-mesorat';
   label: string;
   /** Absolute cache path without ".json". */
   base: string;
@@ -907,7 +911,28 @@ export function shabbatYeJobs(): Job[] {
     }
     for (const ref of [...tractates.flatMap((t) => t.amudim.map((a) => `${t.book} ${a}`)), ...pages]) jobs.push(davidson(group, ref, join(OUT, 'targets', slug(ref)))[0]!);
   }
+  for (const { book, amud } of mesoratPages(KODASHIM)) jobs.push(davidson('kodashim-mesorat', `${book} ${amud}`, join(OUT, 'targets', slug(`${book} ${amud}`)))[0]!);
   return ONLY ? jobs.filter((j) => ONLY.includes(j.group)) : jobs;
+}
+
+const KODASHIM = ['Zevachim', 'Menachot', 'Chullin', 'Bekhorot', 'Arakhin', 'Temurah', 'Keritot', 'Meilah', 'Tamid'];
+/** Both ends of every Sefaria link between two Bavli pages, from the snapshots of these tractates, that no cache holds (D-103). */
+function mesoratPages(books: string[]): BavliPage[] {
+  const refs = new Map<string, BavliPage>();
+  for (const book of books) {
+    const dir = join(RAW, 'live-tractates', dirOf(book), 'links', 'bavli');
+    for (const f of readdirSync(dir)) {
+      for (const l of JSON.parse(readFileSync(join(dir, f), 'utf8')) as MesoratRawLink[]) {
+        const ends = l.category === 'Talmud' ? [parseRef(l.anchorRef), parseRef(l.ref)] : [];
+        if (ends.length < 2 || ends.some((e) => !e || e.broad || !BAVLI.has(e.tractate))) continue;
+        for (const e of ends) refs.set(`${e!.tractate} ${e!.amud}`, { book: e!.tractate, amud: e!.amud });
+      }
+    }
+  }
+  return [...refs]
+    .filter(([, page]) => !bavliCached(page))
+    .sort(([a], [b]) => a.localeCompare(b, 'en', { numeric: true }))
+    .map(([, page]) => page);
 }
 
 const readBody = (path: string): SefariaBody | null => (existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as SefariaBody) : null);

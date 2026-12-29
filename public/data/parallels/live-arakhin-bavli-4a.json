@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-arakhin-4a.2--megillah-3a.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "4a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Arakhin 4a:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "3a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Megillah 3a:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Megillah.3a.16",
+    "reverseId": "p-megillah-3a.16--arakhin-4a.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-arakhin-4a.7_9--menachot-46b.16_18",
     "sourceRef": {
       "corpus": "bavli",
@@ -62,6 +94,37 @@
     "reverseId": "p-menachot-21b.13_16--arakhin-4a.7_10",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-arakhin-4a.16--arakhin-2a.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "4a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Arakhin 4a:16"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "2a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Arakhin 2a:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.2a.5",
+    "reverseId": "p-arakhin-2a.5--arakhin-4a.16",
+    "snippetId": null
   },
   {
     "id": "p-arakhin-4a.17--sifra-bechukotai-section-3-5",

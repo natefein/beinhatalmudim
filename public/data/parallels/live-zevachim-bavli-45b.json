@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-zevachim-45b.1--pesachim-80b.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "45b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Zevachim 45b:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "80b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Pesachim 80b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.80b.8",
+    "reverseId": "p-pesachim-80b.8--zevachim-45b.1",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-zevachim-45b.6--tosefta-zevachim-5.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,6 +62,38 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Zevachim.5.5",
     "reverseId": null,
     "snippetId": "Tosefta Zevachim 5:5"
+  },
+  {
+    "id": "p-zevachim-45b.8--meilah-10b.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "45b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Zevachim 45b:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "10b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Meilah 10b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Meilah.10b.2",
+    "reverseId": "p-meilah-10b.2--zevachim-45b.8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-zevachim-45b.8--sifra-emor-section-4-5",

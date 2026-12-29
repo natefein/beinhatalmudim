@@ -18,6 +18,7 @@ import { HomeScreen } from './components/HomeScreen';
 import { useResolved } from './components/ParallelCard';
 import { ReaderPane } from './components/ReaderPane';
 import { TopBar } from './components/TopBar';
+import { TryAgainButton } from './components/TryAgainButton';
 import { UpdatesPage } from './components/UpdatesPage';
 import type { MarginSpan } from './core/parallelService';
 import type { DataManifest, ParallelCategory, ParallelEntry, Talmud } from './core/types';
@@ -324,7 +325,12 @@ function Reader({
               </button>
             </div>
           )}
-          {section.error && <p className="px-6 py-16 text-center text-sm text-muted">{t.loadError}</p>}
+          {section.error && (
+            <div className="space-y-4 px-6 py-16 text-center">
+              <p role="status" className="text-sm text-muted">{t.loadError}</p>
+              <TryAgainButton onClick={section.retry} />
+            </div>
+          )}
           {section.loading && !section.data && <p className="px-6 py-16 text-center text-sm text-muted">{t.loading}</p>}
           {section.data && (
             <ReaderPane

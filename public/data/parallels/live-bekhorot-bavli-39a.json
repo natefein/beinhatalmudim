@@ -32,6 +32,37 @@
     "snippetId": "Tosefta Bekhorot 4:2"
   },
   {
+    "id": "p-bekhorot-39a.9_10--bekhorot-37a.20",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "39a",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Bekhorot 39a:9-10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "37a",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Bekhorot 37a:20"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.37a.20",
+    "reverseId": "p-bekhorot-37a.20--bekhorot-39a.9_10",
+    "snippetId": null
+  },
+  {
     "id": "p-bekhorot-39a.9_10--sifra-emor-section-7-12",
     "sourceRef": {
       "corpus": "bavli",
@@ -122,5 +153,37 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Vayikra_Dibbura_DeNedavah,_Section_14.7",
     "reverseId": null,
     "snippetId": "Sifra, Vayikra Dibbura DeNedavah, Section 14 7"
+  },
+  {
+    "id": "p-bekhorot-39a.19--chullin-48b.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "39a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Bekhorot 39a:19"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "48b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Chullin 48b:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.48b.4",
+    "reverseId": "p-chullin-48b.4--bekhorot-39a.19",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

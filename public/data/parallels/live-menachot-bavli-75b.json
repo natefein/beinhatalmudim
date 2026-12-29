@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-menachot-75b.2--menachot-60a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "75b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Menachot 75b:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "60a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Menachot 60a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.60a.8",
+    "reverseId": "p-menachot-60a.8--menachot-75b.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-menachot-75b.2--sifra-vayikra-dibbura-denedavah-chapter-12-4",
     "sourceRef": {
       "corpus": "bavli",
@@ -94,6 +126,38 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Berakhot.5.22",
     "reverseId": null,
     "snippetId": "Tosefta Berakhot 5:22"
+  },
+  {
+    "id": "p-menachot-75b.8--chullin-120a.19",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "75b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Menachot 75b:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "120a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Chullin 120a:19"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.120a.19",
+    "reverseId": "p-chullin-120a.19--menachot-75b.8",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-menachot-75b.8_9--pesachim-35a.14",

@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-zevachim-47a.5--chullin-38b.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "47a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Zevachim 47a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "38b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Chullin 38b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.38b.7",
+    "reverseId": "p-chullin-38b.7--zevachim-47a.5",
+    "snippetId": null
+  },
+  {
     "id": "p-zevachim-47a.5_6--shabbat-76a.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,6 +59,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Shabbat.76a.1",
     "reverseId": "p-shabbat-76a.1--zevachim-47a.5_6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-zevachim-47a.6--shabbat-91a.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "47a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Zevachim 47a:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "91a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Shabbat 91a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.91a.3",
+    "reverseId": "p-shabbat-91a.3--zevachim-47a.6",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

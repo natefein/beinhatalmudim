@@ -126,5 +126,68 @@
     "reverseId": "p-zevachim-5b.13_14--temurah-18a.5_6",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-temurah-18a.7--temurah-17b.8_9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "18a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Temurah 18a:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "17b",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Temurah 17b:8-9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Temurah.17b.8-9",
+    "reverseId": "p-temurah-17b.8_9--temurah-18a.7",
+    "snippetId": null
+  },
+  {
+    "id": "p-temurah-18a.12--rosh-hashanah-6a.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "18a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Temurah 18a:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Rosh Hashanah",
+      "sectionId": "6a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Rosh Hashanah 6a:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.6a.17",
+    "reverseId": "p-rosh-hashanah-6a.17--temurah-18a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

@@ -28,8 +28,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Chullin.112a.5-6",
     "reverseId": "p-chullin-112a.5_6--chullin-111b.5",
-    "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "snippetId": null
+  },
+  {
+    "id": "p-chullin-111b.5--chullin-113a.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "111b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Chullin 111b:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "113a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Chullin 113a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.113a.1",
+    "reverseId": "p-chullin-113a.1--chullin-111b.5",
+    "snippetId": null
   },
   {
     "id": "p-chullin-111b.5--chullin-97b.4_6",
@@ -60,8 +90,7 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Chullin.97b.4-6",
     "reverseId": "p-chullin-97b.4_6--chullin-111b.5",
-    "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "snippetId": null
   },
   {
     "id": "p-chullin-111b.5--jerusalem-talmud-terumot-10.6.2",
@@ -123,8 +152,7 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Pesachim.76a.11-14",
     "reverseId": "p-pesachim-76a.11_14--chullin-111b.5",
-    "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "snippetId": null
   },
   {
     "id": "p-chullin-111b.10--tosefta-terumot-8.12",
@@ -219,6 +247,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Zevachim.96b.13",
     "reverseId": "p-zevachim-96b.13--chullin-111b.10_11",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-111b.17--avodah-zarah-13b.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "111b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Chullin 111b:17"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Avodah Zarah",
+      "sectionId": "13b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Avodah Zarah 13b:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.13b.9",
+    "reverseId": "p-avodah-zarah-13b.9--chullin-111b.17",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   }

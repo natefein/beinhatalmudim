@@ -1,5 +1,69 @@
 [
   {
+    "id": "p-zevachim-108a.6--pesachim-83a.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "108a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Zevachim 108a:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "83a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Pesachim 83a:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.83a.9",
+    "reverseId": "p-pesachim-83a.9--zevachim-108a.6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-zevachim-108a.6--zevachim-106a.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "108a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Zevachim 108a:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "106a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Zevachim 106a:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.106a.10",
+    "reverseId": "p-zevachim-106a.10--zevachim-108a.6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-zevachim-108a.6--sifra-acharei-mot-chapter-10-7",
     "sourceRef": {
       "corpus": "bavli",
@@ -122,5 +186,36 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Acharei_Mot,_Chapter_10.11",
     "reverseId": null,
     "snippetId": "Sifra, Acharei Mot, Chapter 10 11"
+  },
+  {
+    "id": "p-zevachim-108a.20--zevachim-110a.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "108a",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Zevachim 108a:20"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "110a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Zevachim 110a:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.110a.15",
+    "reverseId": "p-zevachim-110a.15--zevachim-108a.20",
+    "snippetId": null
   }
 ]

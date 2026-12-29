@@ -63,6 +63,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-chullin-29a.19--chullin-30b.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "29a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Chullin 29a:19"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "30b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Chullin 30b:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.30b.11",
+    "reverseId": "p-chullin-30b.11--chullin-29a.19",
+    "snippetId": null
+  },
+  {
     "id": "p-chullin-29a.22_23--yoma-32b.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -91,6 +122,70 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Yoma.32b.13",
     "reverseId": "p-yoma-32b.13--chullin-29a.22_23",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-29a.23--yoma-15a.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "29a",
+      "startSegment": 23,
+      "endSegment": 23,
+      "canonicalRef": "Chullin 29a:23"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "15a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Yoma 15a:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.15a.5",
+    "reverseId": "p-yoma-15a.5--chullin-29a.23",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-29a.23--yoma-31b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "29a",
+      "startSegment": 23,
+      "endSegment": 23,
+      "canonicalRef": "Chullin 29a:23"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "31b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Yoma 31b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.31b.3",
+    "reverseId": "p-yoma-31b.3--chullin-29a.23",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   }

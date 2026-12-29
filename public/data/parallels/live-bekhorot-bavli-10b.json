@@ -158,6 +158,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-bekhorot-10b.25--kiddushin-56b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "10b",
+      "startSegment": 25,
+      "endSegment": 25,
+      "canonicalRef": "Bekhorot 10b:25"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "56b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Kiddushin 56b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.56b.3",
+    "reverseId": "p-kiddushin-56b.3--bekhorot-10b.25",
+    "snippetId": null
+  },
+  {
     "id": "p-bekhorot-10b.27--mekhilta-derabbi-shimon-ben-yochai-13.12",
     "sourceRef": {
       "corpus": "bavli",
@@ -188,5 +219,37 @@
     "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Shimon_Ben_Yochai.13.12",
     "reverseId": null,
     "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 13:12"
+  },
+  {
+    "id": "p-bekhorot-10b.32--arakhin-7b.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "10b",
+      "startSegment": 32,
+      "endSegment": 32,
+      "canonicalRef": "Bekhorot 10b:32"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "7b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Arakhin 7b:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.7b.17",
+    "reverseId": "p-arakhin-7b.17--bekhorot-10b.32",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

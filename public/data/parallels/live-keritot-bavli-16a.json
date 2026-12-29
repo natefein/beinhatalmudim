@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-keritot-16a.1--keritot-22b.25",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "16a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Keritot 16a:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "22b",
+      "startSegment": 25,
+      "endSegment": 25,
+      "canonicalRef": "Keritot 22b:25"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.22b.25",
+    "reverseId": "p-keritot-22b.25--keritot-16a.1",
+    "snippetId": null
+  },
+  {
     "id": "p-keritot-16a.8--sifra-vayikra-dibbura-dechovah-chapter-1-13",
     "sourceRef": {
       "corpus": "bavli",
@@ -345,6 +376,102 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Keritot.3a.26-27",
     "reverseId": "p-keritot-3a.26_27--keritot-16a.19",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-keritot-16a.19--sanhedrin-62a.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "16a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Keritot 16a:19"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "62a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Sanhedrin 62a:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.62a.15",
+    "reverseId": "p-sanhedrin-62a.15--keritot-16a.19",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-keritot-16a.19--shabbat-103b.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "16a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Keritot 16a:19"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "103b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shabbat 103b:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.103b.11",
+    "reverseId": "p-shabbat-103b.11--keritot-16a.19",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-keritot-16a.19--shabbat-70b.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "16a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Keritot 16a:19"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "70b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 70b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.70b.1",
+    "reverseId": "p-shabbat-70b.1--keritot-16a.19",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   }

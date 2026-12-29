@@ -32,6 +32,38 @@
     "snippetId": "Sifrei Devarim 75:15"
   },
   {
+    "id": "p-chullin-28a.5--chullin-85b.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "28a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Chullin 28a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "85b",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Chullin 85b:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.85b.16",
+    "reverseId": "p-chullin-85b.16--chullin-28a.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-chullin-28a.5--sifrei-devarim-75.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -126,5 +158,69 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Chullin.2.1",
     "reverseId": null,
     "snippetId": "Tosefta Chullin 2:1"
+  },
+  {
+    "id": "p-chullin-28a.13--chullin-21a.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "28a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Chullin 28a:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "21a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Chullin 21a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.21a.3",
+    "reverseId": "p-chullin-21a.3--chullin-28a.13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-28a.13--zevachim-65b.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "28a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Chullin 28a:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "65b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Zevachim 65b:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.65b.9",
+    "reverseId": "p-zevachim-65b.9--chullin-28a.13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

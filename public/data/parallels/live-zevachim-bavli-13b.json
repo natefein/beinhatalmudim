@@ -64,6 +64,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-zevachim-13b.15--menachot-12a.2_3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "13b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Zevachim 13b:15"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "12a",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Menachot 12a:2-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.12a.2-3",
+    "reverseId": "p-menachot-12a.2_3--zevachim-13b.15",
+    "snippetId": null
+  },
+  {
     "id": "p-zevachim-13b.15_18--menachot-13b.9_12",
     "sourceRef": {
       "corpus": "bavli",
@@ -94,5 +125,36 @@
     "reverseId": "p-menachot-13b.9_12--zevachim-13b.15_18",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-zevachim-13b.21--zevachim-13a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "13b",
+      "startSegment": 21,
+      "endSegment": 21,
+      "canonicalRef": "Zevachim 13b:21"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "13a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Zevachim 13a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.13a.8",
+    "reverseId": "p-zevachim-13a.8--zevachim-13b.21",
+    "snippetId": null
   }
 ]

@@ -1,5 +1,67 @@
 [
   {
+    "id": "p-keritot-8b.4--keritot-2b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "8b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Keritot 8b:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "2b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Keritot 2b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.2b.3",
+    "reverseId": "p-keritot-2b.3--keritot-8b.4",
+    "snippetId": null
+  },
+  {
+    "id": "p-keritot-8b.4--keritot-2b.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "8b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Keritot 8b:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "2b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Keritot 2b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.2b.5",
+    "reverseId": "p-keritot-2b.5--keritot-8b.4",
+    "snippetId": null
+  },
+  {
     "id": "p-keritot-8b.10_11--bava-kamma-109b.4_5",
     "sourceRef": {
       "corpus": "bavli",
@@ -92,6 +154,38 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Sotah.23b.6-7",
     "reverseId": "p-sotah-23b.6_7--keritot-8b.10_11",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-keritot-8b.11--arakhin-3a.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "8b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Keritot 8b:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "3a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Arakhin 3a:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.3a.11",
+    "reverseId": "p-arakhin-3a.11--keritot-8b.11",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

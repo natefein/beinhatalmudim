@@ -155,8 +155,7 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Eruvin.13b.10",
     "reverseId": "p-eruvin-13b.10--chagigah-3b.3_4",
-    "snippetId": null,
-    "provenance": "mesorat-hashas"
+    "snippetId": null
   },
   {
     "id": "p-chagigah-3b.5--tosefta-sotah-7.7",
@@ -221,6 +220,70 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yadayim.2.7",
     "reverseId": null,
     "snippetId": "Tosefta Yadayim 2:7"
+  },
+  {
+    "id": "p-chagigah-3b.9_10--chullin-7a.5_6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "3b",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Chagigah 3b:9-10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "7a",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Chullin 7a:5-6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.7a.5-6",
+    "reverseId": "p-chullin-7a.5_6--chagigah-3b.9_10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chagigah-3b.10--zevachim-60b.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "3b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chagigah 3b:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "60b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Zevachim 60b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.60b.7",
+    "reverseId": "p-zevachim-60b.7--chagigah-3b.10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-chagigah-3b.12--jerusalem-talmud-terumot-1.1.11",

@@ -218,6 +218,38 @@
     "snippetId": "Sifrei Devarim 100:3"
   },
   {
+    "id": "p-chullin-63b.10--pesachim-3b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "63b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chullin 63b:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "3b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Pesachim 3b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.3b.3",
+    "reverseId": "p-pesachim-3b.3--chullin-63b.10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-chullin-63b.11--tosefta-bekhorot-1.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -248,5 +280,69 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Bekhorot.1.5",
     "reverseId": null,
     "snippetId": "Tosefta Bekhorot 1:5"
+  },
+  {
+    "id": "p-chullin-63b.13--chullin-116b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "63b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Chullin 63b:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "116b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Chullin 116b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.116b.3",
+    "reverseId": "p-chullin-116b.3--chullin-63b.13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-63b.15--avodah-zarah-40a.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "63b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Chullin 63b:15"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Avodah Zarah",
+      "sectionId": "40a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Avodah Zarah 40a:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.40a.12",
+    "reverseId": "p-avodah-zarah-40a.12--chullin-63b.15",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

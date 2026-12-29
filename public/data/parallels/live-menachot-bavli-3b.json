@@ -30,5 +30,99 @@
     "reverseId": "p-zevachim-9b.16_17--menachot-3b.7",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-menachot-3b.10--menachot-2b.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "3b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Menachot 3b:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "2b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Menachot 2b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.2b.5",
+    "reverseId": "p-menachot-2b.5--menachot-3b.10",
+    "snippetId": null
+  },
+  {
+    "id": "p-menachot-3b.13--menachot-49a.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "3b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Menachot 3b:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "49a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Menachot 49a:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.49a.11",
+    "reverseId": "p-menachot-49a.11--menachot-3b.13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-menachot-3b.13--zevachim-9b.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "3b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Menachot 3b:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "9b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Zevachim 9b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.9b.7",
+    "reverseId": "p-zevachim-9b.7--menachot-3b.13",
+    "snippetId": null
   }
 ]

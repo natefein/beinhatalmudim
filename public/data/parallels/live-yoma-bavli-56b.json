@@ -62,6 +62,37 @@
     "snippetId": null
   },
   {
+    "id": "p-yoma-56b.2--chullin-14b.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "56b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Yoma 56b:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "14b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Chullin 14b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.14b.1",
+    "reverseId": "p-chullin-14b.1--yoma-56b.2",
+    "snippetId": null
+  },
+  {
     "id": "p-yoma-56b.2--tosefta-demai-8.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -218,6 +249,38 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Vayikra_Dibbura_DeChovah,_Section_3.12",
     "reverseId": null,
     "snippetId": "Sifra, Vayikra Dibbura DeChovah, Section 3 12"
+  },
+  {
+    "id": "p-yoma-56b.11--zevachim-20a.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "56b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Yoma 56b:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "20a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Zevachim 20a:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.20a.12",
+    "reverseId": "p-zevachim-20a.12--yoma-56b.11",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-yoma-56b.13_14--yoma-53b.13",

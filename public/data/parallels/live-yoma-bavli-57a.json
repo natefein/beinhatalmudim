@@ -32,6 +32,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-yoma-57a.7--meilah-17b.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "57a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Yoma 57a:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "17b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Meilah 17b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "quotation"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Meilah.17b.7",
+    "reverseId": "p-meilah-17b.7--yoma-57a.7",
+    "snippetId": null
+  },
+  {
     "id": "p-yoma-57a.7--tosefta-yoma-lieberman-2.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -167,5 +198,69 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yoma.2.14",
     "reverseId": null,
     "snippetId": "Tosefta Yoma 2:14"
+  },
+  {
+    "id": "p-yoma-57a.12--bekhorot-25b.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "57a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Yoma 57a:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "25b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Bekhorot 25b:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.25b.11",
+    "reverseId": "p-bekhorot-25b.11--yoma-57a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yoma-57a.12--menachot-52a.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "57a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Yoma 57a:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "52a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Menachot 52a:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.52a.12",
+    "reverseId": "p-menachot-52a.12--yoma-57a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

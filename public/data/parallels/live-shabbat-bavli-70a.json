@@ -299,6 +299,37 @@
     "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shabbat.2.5.8.1"
   },
   {
+    "id": "p-shabbat-70a.5--keritot-20b.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "70a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Shabbat 70a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "20b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Keritot 20b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "reference"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.20b.1",
+    "reverseId": "p-keritot-20b.1--shabbat-70a.5",
+    "snippetId": null
+  },
+  {
     "id": "p-shabbat-70a.6--jerusalem-talmud-shabbat-2.5.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -390,6 +421,38 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.7.1.4",
     "reverseId": "p-jerusalem-talmud-shabbat-7.1.4--shabbat-70a.6",
     "snippetId": null
+  },
+  {
+    "id": "p-shabbat-70a.6--keritot-3a.26",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "70a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Shabbat 70a:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "3a",
+      "startSegment": 26,
+      "endSegment": 26,
+      "canonicalRef": "Keritot 3a:26"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.3a.26",
+    "reverseId": "p-keritot-3a.26--shabbat-70a.6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-shabbat-70a.6--sifra-vayikra-dibbura-dechovah-chapter-1.6",

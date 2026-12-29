@@ -1,5 +1,69 @@
 [
   {
+    "id": "p-bekhorot-15a.2--bekhorot-31b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "15a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Bekhorot 15a:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "31b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bekhorot 31b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.31b.3",
+    "reverseId": "p-bekhorot-31b.3--bekhorot-15a.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-15a.2--temurah-33a.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "15a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Bekhorot 15a:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "33a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Temurah 33a:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Temurah.33a.4",
+    "reverseId": "p-temurah-33a.4--bekhorot-15a.2",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-bekhorot-15a.3_4--temurah-33b.13_14",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,6 +92,102 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Temurah.33b.13-14",
     "reverseId": "p-temurah-33b.13_14--bekhorot-15a.3_4",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-15a.5--bekhorot-33a.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "15a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Bekhorot 15a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "33a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Bekhorot 33a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.33a.6",
+    "reverseId": "p-bekhorot-33a.6--bekhorot-15a.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-15a.9--bekhorot-12a.24",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "15a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Bekhorot 15a:9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "12a",
+      "startSegment": 24,
+      "endSegment": 24,
+      "canonicalRef": "Bekhorot 12a:24"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.12a.24",
+    "reverseId": "p-bekhorot-12a.24--bekhorot-15a.9",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-15a.9--chullin-79b.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "15a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Bekhorot 15a:9"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "79b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Chullin 79b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.79b.2",
+    "reverseId": "p-chullin-79b.2--bekhorot-15a.9",
     "snippetId": null,
     "provenance": "mesorat-hashas"
   },

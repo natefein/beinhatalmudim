@@ -94,6 +94,38 @@
     "snippetId": "Tosefta Menachot 10:3"
   },
   {
+    "id": "p-menachot-92a.3--menachot-90b.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "92a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Menachot 92a:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "90b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Menachot 90b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.90b.5",
+    "reverseId": "p-menachot-90b.5--menachot-92a.3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-menachot-92a.5_6--menachot-88a.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -248,6 +280,101 @@
     "reverseId": "p-shevuot-13b.5_8--menachot-92a.9_12",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-menachot-92a.11--shevuot-2b.11",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "92a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Menachot 92a:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "2b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Shevuot 2b:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.2b.11",
+    "reverseId": "p-shevuot-2b.11--menachot-92a.11",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-menachot-92a.14--shevuot-13b.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "92a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Menachot 92a:14"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "13b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shevuot 13b:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.13b.4",
+    "reverseId": "p-shevuot-13b.4--menachot-92a.14",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-menachot-92a.14--shevuot-2b.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "92a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Menachot 92a:14"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "2b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Shevuot 2b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.2b.10",
+    "reverseId": "p-shevuot-2b.10--menachot-92a.14",
+    "snippetId": null
   },
   {
     "id": "p-menachot-92a.14_15--shevuot-7b.8_9",

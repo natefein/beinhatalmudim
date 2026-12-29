@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-menachot-28b.3--yoma-3b.1_2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "28b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Menachot 28b:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "3b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Yoma 3b:1-2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.3b.1-2",
+    "reverseId": "p-yoma-3b.1_2--menachot-28b.3",
+    "snippetId": null
+  },
+  {
     "id": "p-menachot-28b.4--tosefta-chullin-1.11",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,6 +61,102 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Chullin.1.11",
     "reverseId": null,
     "snippetId": "Tosefta Chullin 1:11"
+  },
+  {
+    "id": "p-menachot-28b.7--sotah-14b.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "28b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Menachot 28b:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "14b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Sotah 14b:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.14b.6",
+    "reverseId": "p-sotah-14b.6--menachot-28b.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-menachot-28b.7--sukkah-50b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "28b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Menachot 28b:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "50b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Sukkah 50b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.50b.3",
+    "reverseId": "p-sukkah-50b.3--menachot-28b.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-menachot-28b.7--sukkah-50b.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "28b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Menachot 28b:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "50b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Sukkah 50b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.50b.5",
+    "reverseId": "p-sukkah-50b.5--menachot-28b.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-menachot-28b.7_8--sanhedrin-45b.24_25",

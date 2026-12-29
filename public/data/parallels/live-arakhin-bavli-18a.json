@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-arakhin-18a.1--gittin-23a.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "18a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Arakhin 18a:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "23a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Gittin 23a:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Gittin.23a.15",
+    "reverseId": "p-gittin-23a.15--arakhin-18a.1",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-arakhin-18a.1--tosefta-sanhedrin-5.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -184,5 +216,37 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Bechukotai,_Section_3.11",
     "reverseId": null,
     "snippetId": "Sifra, Bechukotai, Section 3 11"
+  },
+  {
+    "id": "p-arakhin-18a.17_18--sukkah-41b.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Arakhin",
+      "sectionId": "18a",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Arakhin 18a:17-18"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "41b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sukkah 41b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.41b.1",
+    "reverseId": "p-sukkah-41b.1--arakhin-18a.17_18",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

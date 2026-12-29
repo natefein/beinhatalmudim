@@ -136,6 +136,101 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Pesachim.6.3.1"
   },
   {
+    "id": "p-pesachim-79a.5--meilah-15b.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "79a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 79a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "15b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Meilah 15b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Meilah.15b.8",
+    "reverseId": "p-meilah-15b.8--pesachim-79a.5",
+    "snippetId": null
+  },
+  {
+    "id": "p-pesachim-79a.5--menachot-9a.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "79a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 79a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "9a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Menachot 9a:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.9a.13",
+    "reverseId": "p-menachot-9a.13--pesachim-79a.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-pesachim-79a.5--zevachim-25b.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "79a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Pesachim 79a:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "25b",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Zevachim 25b:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Zevachim.25b.16",
+    "reverseId": "p-zevachim-25b.16--pesachim-79a.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-pesachim-79a.5_6--zevachim-109a.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -238,6 +333,38 @@
         "source": "sefaria"
       }
     ]
+  },
+  {
+    "id": "p-pesachim-79a.12--chullin-117a.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "79a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Pesachim 79a:12"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "117a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Chullin 117a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.117a.6",
+    "reverseId": "p-chullin-117a.6--pesachim-79a.12",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-pesachim-79a.12_13--menachot-26a.12_13",

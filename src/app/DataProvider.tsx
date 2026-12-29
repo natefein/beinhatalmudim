@@ -1,7 +1,7 @@
 // The UI's only door to data (CLAUDE.md §5): one HybridTextRepository + one ParallelService.
 // Components use the hooks below; they never fetch files or API endpoints themselves.
 
-import { type ReactNode, createContext, useContext, useEffect, useMemo, useState } from 'react';
+import { type ReactNode, createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 
 import { ParallelService } from '../core/parallelService';
 import { HybridTextRepository } from '../core/repositories/hybridTextRepository';
@@ -41,11 +41,15 @@ export interface AsyncState<T> {
   data: T | undefined;
   error: Error | undefined;
   loading: boolean;
+  /** Runs the loader again, for the "Try again" button (D-103). */
+  retry: () => void;
 }
 
 /** Runs an async loader whenever `key` changes; ignores stale results. */
 export function useAsync<T>(key: string | null, load: () => Promise<T>): AsyncState<T> {
-  const [state, setState] = useState<AsyncState<T> & { key: string | null }>({ data: undefined, error: undefined, loading: key !== null, key });
+  const [state, setState] = useState<Omit<AsyncState<T>, 'retry'> & { key: string | null }>({ data: undefined, error: undefined, loading: key !== null, key });
+  const [attempt, setAttempt] = useState(0);
+  const retry = useCallback(() => setAttempt((n) => n + 1), []);
   useEffect(() => {
     if (key === null) {
       setState({ data: undefined, error: undefined, loading: false, key });
@@ -61,8 +65,8 @@ export function useAsync<T>(key: string | null, load: () => Promise<T>): AsyncSt
       live = false;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps -- `key` captures every input of `load`
-  }, [key]);
-  return state.key === key ? state : { data: undefined, error: undefined, loading: key !== null };
+  }, [key, attempt]);
+  return useMemo(() => (state.key === key ? { ...state, retry } : { data: undefined, error: undefined, loading: key !== null, retry }), [state, key, retry]);
 }
 
 export function useManifest(enabled = true) {

@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-bekhorot-17b.3--menachot-97b.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "17b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bekhorot 17b:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "97b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Menachot 97b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.97b.5",
+    "reverseId": "p-menachot-97b.5--bekhorot-17b.3",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-bekhorot-17b.3--shir-hashirim-rabbah-4.4.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,5 +62,69 @@
     "sefariaUrl": "https://www.sefaria.org/Shir_HaShirim_Rabbah.4.4.7",
     "reverseId": null,
     "snippetId": "Shir HaShirim Rabbah 4:4:7"
+  },
+  {
+    "id": "p-bekhorot-17b.5--chullin-28b.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "17b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Bekhorot 17b:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "28b",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Chullin 28b:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.28b.16",
+    "reverseId": "p-chullin-28b.16--bekhorot-17b.5",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-17b.6--sotah-45b.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "17b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Bekhorot 17b:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "45b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Sotah 45b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.45b.10",
+    "reverseId": "p-sotah-45b.10--bekhorot-17b.6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

@@ -32,6 +32,38 @@
     "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 22:29"
   },
   {
+    "id": "p-bekhorot-56a.10--bekhorot-21b.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "56a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Bekhorot 56a:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "21b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Bekhorot 21b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.21b.1",
+    "reverseId": "p-bekhorot-21b.1--bekhorot-56a.10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-bekhorot-56a.10--jerusalem-talmud-rosh-hashanah-1.1.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -60,6 +92,69 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.1.1.16",
     "reverseId": "p-jerusalem-talmud-rosh-hashanah-1.1.16--bekhorot-56a.10",
+    "snippetId": null
+  },
+  {
+    "id": "p-bekhorot-56a.10--temurah-19b.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "56a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Bekhorot 56a:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "19b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Temurah 19b:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Temurah.19b.15",
+    "reverseId": "p-temurah-19b.15--bekhorot-56a.10",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-56a.11--bekhorot-57a.9_10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "56a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Bekhorot 56a:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "57a",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Bekhorot 57a:9-10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.57a.9-10",
+    "reverseId": "p-bekhorot-57a.9_10--bekhorot-56a.11",
     "snippetId": null
   }
 ]

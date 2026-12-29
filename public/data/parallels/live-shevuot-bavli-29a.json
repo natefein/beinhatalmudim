@@ -157,6 +157,37 @@
     "snippetId": null
   },
   {
+    "id": "p-shevuot-29a.4--temurah-3b.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "29a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shevuot 29a:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "3b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Temurah 3b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Temurah.3b.10",
+    "reverseId": "p-temurah-3b.10--shevuot-29a.4",
+    "snippetId": null
+  },
+  {
     "id": "p-shevuot-29a.8_9--nedarim-24b.6_7",
     "sourceRef": {
       "corpus": "bavli",
@@ -219,5 +250,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah.7.3",
     "reverseId": null,
     "snippetId": "Tosefta Sotah 7:3"
+  },
+  {
+    "id": "p-shevuot-29a.14--chullin-5a.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "29a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Shevuot 29a:14"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "5a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Chullin 5a:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.5a.8",
+    "reverseId": "p-chullin-5a.8--shevuot-29a.14",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

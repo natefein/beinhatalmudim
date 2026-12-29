@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-beitzah-27a.6--chullin-50a.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "27a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Beitzah 27a:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "50a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chullin 50a:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.50a.10",
+    "reverseId": "p-chullin-50a.10--beitzah-27a.6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-beitzah-27a.6--moed-katan-22a.9_10",
     "sourceRef": {
       "corpus": "bavli",
@@ -64,6 +96,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-beitzah-27a.10--bekhorot-28a.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "27a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Beitzah 27a:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "28a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Bekhorot 28a:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.28a.12",
+    "reverseId": "p-bekhorot-28a.12--beitzah-27a.10",
+    "snippetId": null
+  },
+  {
     "id": "p-beitzah-27a.10--tosefta-negaim-8.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -94,5 +157,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Negaim.8.8",
     "reverseId": null,
     "snippetId": "Tosefta Negaim 8:8"
+  },
+  {
+    "id": "p-beitzah-27a.13--bekhorot-28a.13",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "27a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Beitzah 27a:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "28a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Bekhorot 28a:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.28a.13",
+    "reverseId": "p-bekhorot-28a.13--beitzah-27a.13",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

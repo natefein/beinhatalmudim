@@ -221,6 +221,7 @@ export interface Messages {
   hebrewEdition: string;
   englishEdition: string;
   passageUnavailable: string;
+  tryAgain: string;
   // footer
   sourcesAndLicenses: string;
   courtesyOf: string;
@@ -477,7 +478,7 @@ const en: Messages = {
   notInTractate: (name) => `That section isn’t in ${name}.`,
   goToStart: 'Go to Berakhot 2a',
   goToSection: (label) => `Go to ${label}`,
-  loadError: 'Couldn’t load this section. Please try again.',
+  loadError: 'Couldn’t load this section.',
   loading: 'Loading…',
   mishnah: 'Mishnah',
   endOfChapter: 'End of chapter',
@@ -506,6 +507,7 @@ const en: Messages = {
   hebrewEdition: 'Hebrew',
   englishEdition: 'English',
   passageUnavailable: 'This passage could not be loaded.',
+  tryAgain: 'Try again',
   sourcesAndLicenses: 'Sources and licenses',
   courtesyOf: 'Texts and links courtesy of',
   sefaria: 'Sefaria',
@@ -763,7 +765,7 @@ const he: Messages = {
   notInTractate: (name) => `קטע זה אינו במסכת ${name}.`,
   goToStart: 'מעבר לברכות דף ב׳ ע״א',
   goToSection: (label) => `מעבר אל ${label}`,
-  loadError: 'לא הצלחנו לטעון את הקטע. נסו שוב.',
+  loadError: 'לא הצלחנו לטעון את הקטע.',
   loading: 'טוען…',
   mishnah: 'משנה',
   endOfChapter: 'סוף הפרק',
@@ -793,6 +795,7 @@ const he: Messages = {
   hebrewEdition: 'עברית',
   englishEdition: 'אנגלית',
   passageUnavailable: 'לא ניתן לטעון קטע זה.',
+  tryAgain: 'נסו שוב',
   sourcesAndLicenses: 'מקורות ורישיונות',
   courtesyOf: 'הטקסטים והקישורים באדיבות',
   sefaria: 'ספריא (Sefaria)',

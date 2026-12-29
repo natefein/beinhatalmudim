@@ -1,5 +1,68 @@
 [
   {
+    "id": "p-chullin-30b.2--chullin-30a.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "30b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Chullin 30b:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "30a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Chullin 30a:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.30a.12",
+    "reverseId": "p-chullin-30a.12--chullin-30b.2",
+    "snippetId": null
+  },
+  {
+    "id": "p-chullin-30b.6--chullin-32a.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "30b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Chullin 30b:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "32a",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Chullin 32a:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.32a.17",
+    "reverseId": "p-chullin-32a.17--chullin-30b.6",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-chullin-30b.6--tosefta-chullin-2.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,6 +93,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Chullin.2.2",
     "reverseId": null,
     "snippetId": "Tosefta Chullin 2:2"
+  },
+  {
+    "id": "p-chullin-30b.11--chullin-29a.19",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "30b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Chullin 30b:11"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "29a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Chullin 29a:19"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.29a.19",
+    "reverseId": "p-chullin-29a.19--chullin-30b.11",
+    "snippetId": null
   },
   {
     "id": "p-chullin-30b.12--tosefta-chullin-1.5",

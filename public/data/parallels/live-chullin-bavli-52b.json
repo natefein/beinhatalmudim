@@ -1,5 +1,69 @@
 [
   {
+    "id": "p-chullin-52b.1--chullin-42b.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "52b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Chullin 52b:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "42b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Chullin 42b:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.42b.3",
+    "reverseId": "p-chullin-42b.3--chullin-52b.1",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-52b.1--eruvin-7a.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "52b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Chullin 52b:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "7a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Eruvin 7a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.7a.7",
+    "reverseId": "p-eruvin-7a.7--chullin-52b.1",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-chullin-52b.4--yoma-80a.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -92,5 +156,37 @@
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Zuta;_Midrashah_shel_Lod,_Mishnayot_in_Sifrei_Zuta.82",
     "reverseId": null,
     "snippetId": "Sifrei Zuta; Midrashah shel Lod, Mishnayot in Sifrei Zuta 82"
+  },
+  {
+    "id": "p-chullin-52b.7--chullin-50b.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "52b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Chullin 52b:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "50b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Chullin 50b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.50b.5",
+    "reverseId": "p-chullin-50b.5--chullin-52b.7",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   }
 ]

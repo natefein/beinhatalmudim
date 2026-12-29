@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-bekhorot-21b.1--bekhorot-56a.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "21b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Bekhorot 21b:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "56a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Bekhorot 56a:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.56a.10",
+    "reverseId": "p-bekhorot-56a.10--bekhorot-21b.1",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
+  },
+  {
     "id": "p-bekhorot-21b.1--jerusalem-talmud-rosh-hashanah-1.1.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -29,6 +61,38 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.1.1.16",
     "reverseId": "p-jerusalem-talmud-rosh-hashanah-1.1.16--bekhorot-21b.1",
     "snippetId": null
+  },
+  {
+    "id": "p-bekhorot-21b.1--temurah-19b.15",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "21b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Bekhorot 21b:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Temurah",
+      "sectionId": "19b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Temurah 19b:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "mesorat hashas"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Temurah.19b.15",
+    "reverseId": "p-temurah-19b.15--bekhorot-21b.1",
+    "snippetId": null,
+    "provenance": "mesorat-hashas"
   },
   {
     "id": "p-bekhorot-21b.1_10--jerusalem-talmud-niddah-3.4.7",
@@ -218,6 +282,37 @@
     "reverseId": "p-shevuot-34b.16_17--bekhorot-21b.2_3",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bekhorot-21b.8--chullin-83a.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "21b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Bekhorot 21b:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "83a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Chullin 83a:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.83a.9",
+    "reverseId": "p-chullin-83a.9--bekhorot-21b.8",
+    "snippetId": null
   },
   {
     "id": "p-bekhorot-21b.9--niddah-27b.10_11",

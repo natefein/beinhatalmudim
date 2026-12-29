@@ -9,6 +9,7 @@ import type { Edition, ParallelEntry } from '../core/types';
 import { CategoryBadge } from './CategoryBadge';
 import { ProvenanceCredits } from './ProvenanceBadges';
 import { SegmentRow } from './SegmentRow';
+import { TryAgainButton } from './TryAgainButton';
 
 const toPlain = (html: string) =>
   html
@@ -174,23 +175,26 @@ function CompanionPassageView({
   );
 }
 
-export function PassageView({ resolved, mode, onPivot, marks }: { resolved: ResolvedParallel; mode: DisplayMode; onPivot: (e: ParallelEntry) => void; marks?: Marks }) {
+export function PassageView({ resolved, mode, onPivot, onRetry, marks }: { resolved: ResolvedParallel; mode: DisplayMode; onPivot: (e: ParallelEntry) => void; onRetry: () => void; marks?: Marks }) {
   const { passage, entry } = resolved;
   const { t, dir } = useI18n();
   if (!passage)
     return (
       <div dir={dir} className="space-y-4 px-3">
-        <p className="text-sm text-muted">{t.passageUnavailable}</p>
-        {entry.sefariaUrl && (
-          <a
-            href={entry.sefariaUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex min-h-10 items-center gap-2 rounded-md border border-rule px-4 text-sm font-medium text-ink transition-colors hover:bg-chrome"
-          >
-            {t.viewOnSefaria} <span aria-hidden>↗</span>
-          </a>
-        )}
+        <p role="status" className="text-sm text-muted">{t.passageUnavailable}</p>
+        <div className="flex flex-wrap gap-2">
+          <TryAgainButton onClick={onRetry} />
+          {entry.sefariaUrl && (
+            <a
+              href={entry.sefariaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-10 items-center gap-2 rounded-md border border-rule px-4 text-sm font-medium text-ink transition-colors hover:bg-chrome"
+            >
+              {t.viewOnSefaria} <span aria-hidden>↗</span>
+            </a>
+          )}
+        </div>
       </div>
     );
   return passage.kind === 'talmud' ? (

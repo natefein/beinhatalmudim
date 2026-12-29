@@ -274,9 +274,9 @@ export function CompanionPane(props: CompanionPaneProps) {
         )}
         {selected.data === null && !selected.loading && <p dir={dir} className="px-3 text-sm text-muted">{t.parallelUnavailable}</p>}
         {entry && <DibburHamatchil entry={entry} />}
-        {resolved.data && <PassageView resolved={resolved.data} mode={mode} onPivot={onPivot} marks={diffOn && diff && !diff.lowOverlap ? diff.companion : null} />}
+        {resolved.data && (resolved.data.passage || !resolved.loading) && <PassageView resolved={resolved.data} mode={mode} onPivot={onPivot} onRetry={resolved.retry} marks={diffOn && diff && !diff.lowOverlap ? diff.companion : null} />}
         {!resolved.loading && !resolved.data && resolved.error && entry && (
-          <PassageView resolved={{ entry, passage: null }} mode={mode} onPivot={onPivot} />
+          <PassageView resolved={{ entry, passage: null }} mode={mode} onPivot={onPivot} onRetry={resolved.retry} />
         )}
         {resolved.loading && <p dir={dir} className="px-3 text-sm text-muted">{t.loading}</p>}
       </Frame>

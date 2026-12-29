@@ -235,7 +235,7 @@ describe('SefariaLiveClient', () => {
         }),
       );
 
-    const client = new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache() });
+    const client = new SefariaLiveClient({ fetchFn: fetchFn as unknown as typeof fetch, cache: new MemoryLiveCache(), retryDelaysMs: [] });
 
     // Out-of-range section -> null immediately with 0 network calls
     expect(await client.getSection('bavli', 'shabbat', '199a')).toBeNull();
@@ -247,6 +247,48 @@ describe('SefariaLiveClient', () => {
     const recovered = await client.getSection('bavli', 'shabbat', '5a');
     expect(recovered!.sectionId).toBe('5a');
     expect(fetchFn).toHaveBeenCalledTimes(2);
+  });
+
+  describe('sends a failed request again (D-103)', () => {
+    const good = () => jsonResponse({ ref: 'Tosefta Bekhorot 3', indexTitle: 'Tosefta Bekhorot', versions: [{ language: 'he', versionTitle: 'Machon Mamre', license: 'Public Domain', text: ['א', 'ב', 'ג', 'ד', 'ה', 'כל פסולי מוקדשין נמכרין באטליז', 'ז'] }] });
+    const client = (fetchFn: unknown, opts = {}) => new SefariaLiveClient({ fetchFn: fetchFn as typeof fetch, cache: new MemoryLiveCache(), retryDelaysMs: [1, 1], ...opts });
+
+    it.each([
+      ['a network error', () => Promise.reject(new TypeError('Failed to fetch'))],
+      ['HTTP 429', () => Promise.resolve(new Response('', { status: 429 }))],
+      ['HTTP 503', () => Promise.resolve(new Response('', { status: 503 }))],
+    ])('loads Tosefta Bekhorot 3:6 after %s, twice', async (_name, fail) => {
+      const fetchFn = vi.fn<(url: string) => Promise<Response>>(async () => good()).mockImplementationOnce(fail).mockImplementationOnce(fail);
+      const snippet = await client(fetchFn).getSnippet('Tosefta Bekhorot 3:6');
+      expect(snippet!.segments.map((s) => s.he)).toEqual(['כל פסולי מוקדשין נמכרין באטליז']);
+      expect(fetchFn).toHaveBeenCalledTimes(3);
+      expect(new Set(fetchFn.mock.calls.map((c) => JSON.stringify(c))).size).toBe(1); // the same plain request, with no headers
+    });
+
+    it('gives up after three tries, and keeps nothing, so that "Try again" starts afresh', async () => {
+      const fetchFn = vi.fn(async () => new Response('', { status: 503 }));
+      const c = client(fetchFn);
+      await expect(c.getSnippet('Tosefta Bekhorot 3:6')).rejects.toThrow(/HTTP 503/);
+      expect(fetchFn).toHaveBeenCalledTimes(3);
+      fetchFn.mockImplementation(async () => good());
+      expect((await c.getSnippet('Tosefta Bekhorot 3:6'))!.segments).toHaveLength(1);
+      expect(fetchFn).toHaveBeenCalledTimes(4);
+    });
+
+    it('does not repeat a request that Sefaria answered: 404 and 400', async () => {
+      const missing = vi.fn(async () => new Response('', { status: 404 }));
+      expect(await client(missing).getSection('bavli', 'temurah', '8a')).toBeNull();
+      expect(missing).toHaveBeenCalledTimes(1);
+      const refused = vi.fn(async () => new Response('', { status: 400 }));
+      await expect(client(refused).getSection('bavli', 'temurah', '8a')).rejects.toThrow(/HTTP 400/);
+      expect(refused).toHaveBeenCalledTimes(1);
+    });
+
+    it('counts a request without an answer as failed', async () => {
+      const fetchFn = vi.fn<(url: string) => Promise<Response>>(async () => good()).mockImplementationOnce(() => new Promise(() => {}));
+      expect(await client(fetchFn, { timeoutMs: 20 }).getSnippet('Tosefta Bekhorot 3:6')).not.toBeNull();
+      expect(fetchFn).toHaveBeenCalledTimes(2);
+    });
   });
 
   it('falls back silently to in-memory storage when IndexedDB throws', async () => {
