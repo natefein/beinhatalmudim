@@ -3,7 +3,7 @@
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only <group>[,<group>…]]
 //   groups: bavli, targets, snippets, berakhot, mareh-hapanim, shabbat-commentary, shabbat-cross, pesachim, pesachim-cross,
-//           eruvin-yoma-sukkah, beitzah-rosh-hashanah-taanit, kodashim-mesorat
+//           eruvin-yoma-sukkah, beitzah-rosh-hashanah-taanit, kodashim-mesorat, megillah-moed-katan-chagigah-shekalim
 //
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
@@ -46,6 +46,10 @@
 //  12. kodashim-mesorat — for the Mesorat HaShas pilot on Seder Kodashim (D-103): every Bavli page on either end of a Sefaria
 //                 link that touches one of its nine tractates and that no cache holds. The list is read from
 //                 raw/live-tractates/, so nothing is written here by hand. Hebrew only -> raw/ye-sources/targets/
+//  13. megillah-moed-katan-chagigah-shekalim — the same as 10 and 11 for the last four tractates of Seder Moed, in one run
+//                 (D-104): 15 chapters of their Yerushalmi, Mareh HaPanim on all 18, and the Bavli amudim that no cache holds
+//                 (Shekalim has none); with Bava Batra 14a, which D-101 waits for. The amudim and the pages that Sefaria links
+//                 are read from raw/live-tractates/ and the caches, so nothing is written here by hand
 //
 // Requests are at least 400 ms apart and retried with back-off on 429 / 5xx; other failures are cached as
 // <file>.error.json (retry with --refetch-errors). --offline only reports what is missing. Sefaria headers come from
@@ -84,7 +88,7 @@ interface SefariaBody {
   versions?: { language?: string; versionTitle?: string; text?: unknown }[];
 }
 interface Job {
-  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross' | 'eruvin-yoma-sukkah' | 'beitzah-rosh-hashanah-taanit' | 'kodashim-mesorat';
+  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross' | 'eruvin-yoma-sukkah' | 'beitzah-rosh-hashanah-taanit' | 'kodashim-mesorat' | 'megillah-moed-katan-chagigah-shekalim';
   label: string;
   /** Absolute cache path without ".json". */
   base: string;
@@ -826,10 +830,26 @@ const BRT_NEXT = [
 /** Pages that earlier passes wait for: JT Eruvin 7:1:2 (D-097), JT Yoma (D-098), and JT Sukkah 5:8:6 and 3:12:2 (D-099). */
 const BRT_WAITING = ['Bava Batra 20a', 'Zevachim 90b', 'Arakhin 28a', 'Arakhin 28b', 'Chullin 24a', 'Chullin 24b'];
 
-/** The two batches that fetch the notes on three tractates, and then the pages that the notes cite. */
-const COMMENTARY_BATCHES: { group: Job['group']; tractates: typeof EYS; pages: string[] }[] = [
+/** The last batch of Seder Moed: Megillah, Moed Katan, Chagigah and Shekalim (D-104). `uncached`: every amud that no cache holds. */
+interface CommentaryTractate {
+  book: string;
+  chapters: number;
+  missingChapters: number[];
+  /** Null when the tractate has no Bavli. */
+  amudim: string[] | 'uncached' | null;
+}
+const MMCS: CommentaryTractate[] = [
+  { book: 'Megillah', chapters: 4, missingChapters: [3, 4], amudim: 'uncached' },
+  { book: 'Moed Katan', chapters: 3, missingChapters: [1, 2, 3], amudim: 'uncached' },
+  { book: 'Chagigah', chapters: 3, missingChapters: [1, 2], amudim: 'uncached' },
+  { book: 'Shekalim', chapters: 8, missingChapters: [1, 2, 3, 4, 5, 6, 7, 8], amudim: null },
+];
+
+/** The batches that fetch the notes on a few tractates, and then the pages that the notes cite. */
+const COMMENTARY_BATCHES: { group: Job['group']; tractates: CommentaryTractate[]; pages: string[]; linked?: boolean }[] = [
   { group: 'eruvin-yoma-sukkah', tractates: EYS, pages: [...EYS_LINKED, ...EYS_NEXT] },
   { group: 'beitzah-rosh-hashanah-taanit', tractates: BRT, pages: [...BRT_LINKED, ...BRT_NEXT, ...BRT_WAITING] },
+  { group: 'megillah-moed-katan-chagigah-shekalim', tractates: MMCS, pages: ['Bava Batra 14a'], linked: true },
 ];
 
 const guggenheimerChapter = (group: Job['group'], tractate: string, ch: number): Job => {
@@ -904,15 +924,41 @@ export function shabbatYeJobs(): Job[] {
   for (let ch = 1; ch <= 7; ch++) jobs.push(marehHapanim('pesachim', 'Pesachim', ch));
   for (const amud of PESACHIM_AMUDIM) jobs.push(davidson('pesachim', `Pesachim ${amud}`, join(OUT, 'targets', slug(`Pesachim ${amud}`)))[0]!);
   for (const ref of [...PESACHIM_CROSS_CITED, ...PESACHIM_CROSS_COMMENTARY, ...PESACHIM_CROSS_D093, ...PESACHIM_CROSS_LINKED, ...PESACHIM_CROSS_NEXT]) jobs.push(davidson('pesachim-cross', ref, join(OUT, 'targets', slug(ref)))[0]!);
-  for (const { group, tractates, pages } of COMMENTARY_BATCHES) {
+  for (const { group, tractates, pages, linked } of COMMENTARY_BATCHES) {
     for (const t of tractates) {
       for (const ch of t.missingChapters) jobs.push(guggenheimerChapter(group, t.book, ch));
       for (let ch = 1; ch <= t.chapters; ch++) jobs.push(marehHapanim(group, t.book, ch));
     }
-    for (const ref of [...tractates.flatMap((t) => t.amudim.map((a) => `${t.book} ${a}`)), ...pages]) jobs.push(davidson(group, ref, join(OUT, 'targets', slug(ref)))[0]!);
+    const amudim = tractates.flatMap((t) => {
+      const list = t.amudim === 'uncached' ? amudimOf(t.book).filter((amud) => !bavliCached({ book: t.book, amud })) : (t.amudim ?? []);
+      return list.map((a) => `${t.book} ${a}`);
+    });
+    const links = linked ? yerushalmiLinkedPages(tractates.map((t) => t.book)) : [];
+    for (const ref of new Set([...amudim, ...links, ...pages])) jobs.push(davidson(group, ref, join(OUT, 'targets', slug(ref)))[0]!);
   }
   for (const { book, amud } of mesoratPages(KODASHIM)) jobs.push(davidson('kodashim-mesorat', `${book} ${amud}`, join(OUT, 'targets', slug(`${book} ${amud}`)))[0]!);
   return ONLY ? jobs.filter((j) => ONLY.includes(j.group)) : jobs;
+}
+
+/** The Bavli pages that Sefaria links to the Yerushalmi of these tractates, and the page after each, that no cache holds (D-104). */
+function yerushalmiLinkedPages(books: string[]): string[] {
+  const refs = new Map<string, BavliPage>();
+  for (const book of books) {
+    const dir = join(RAW, 'live-tractates', dirOf(book), 'links', 'yerushalmi');
+    for (const f of readdirSync(dir)) {
+      for (const l of JSON.parse(readFileSync(join(dir, f), 'utf8')) as MesoratRawLink[]) {
+        const end = l.category === 'Talmud' ? parseRef(l.ref) : null;
+        if (!end || !BAVLI.has(end.tractate)) continue;
+        const list = amudimOf(end.tractate);
+        const at = list.indexOf(end.amud);
+        if (at >= 0) for (const amud of list.slice(at, at + 2)) refs.set(`${end.tractate} ${amud}`, { book: end.tractate, amud });
+      }
+    }
+  }
+  return [...refs]
+    .filter(([, page]) => !bavliCached(page))
+    .map(([ref]) => ref)
+    .sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
 }
 
 const KODASHIM = ['Zevachim', 'Menachot', 'Chullin', 'Bekhorot', 'Arakhin', 'Temurah', 'Keritot', 'Meilah', 'Tamid'];
@@ -956,7 +1002,7 @@ export function citedJobs({ group, tractates }: (typeof COMMENTARY_BATCHES)[numb
   for (const t of tractates) {
     for (let ch = 1; ch <= t.chapters; ch++) {
       for (const segment of textOf(readBody(join(OUT, 'targets', `${slug(`Jerusalem Talmud ${t.book} ${ch}`)}.json`)), 'en')) {
-        for (const p of guggenheimerPages(segment, t.book)) {
+        for (const p of guggenheimerPages(segment, t.amudim ? t.book : null)) {
           add(p);
           const next = amudimOf(p.book)[amudimOf(p.book).indexOf(p.amud) + 1];
           if (next) add({ book: p.book, amud: next });

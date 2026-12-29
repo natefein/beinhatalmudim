@@ -1,7 +1,7 @@
 # TASKS.md — Current State & Active Queue
 
 Living status file. Check here first for where things stand and what's next; `DECISIONS.md` holds the reasoning.
-Update this file whenever a task starts, finishes or changes. Last updated: 2026-12-29 (D-103 — *Mesorat HaShas* on Seder Kodashim, line by line, the source label for links that Sefaria does not mark, and a second try for texts from Sefaria).
+Update this file whenever a task starts, finishes or changes. Last updated: 2026-12-29 (D-104 — the printed *Mesorat HaShas* is on hold, and the fetch for *Megillah*, *Moed Katan*, *Chagigah* and *Shekalim* is ready).
 
 ## Current State
 
@@ -200,10 +200,12 @@ The cited text is local and checked, but the passage is not there or is not a cl
 
 - [ ] **Yefeh Einayim on Shabbat, open decision:** 7b:9 → JT Eruvin 10:6:6 (credited on 100a:7).
 - [ ] **Open decision: other Sefaria links to Bavli Berakhot.** 6 more from JT Shabbat (1:2:10 → 13a, 1:2:11 → 10b, 1:2:11 → 21a:13, 1:3:7 → 29a:6, 6:9:6 → 62b, 6:9:6-8 → 62b:6) and those from other Yerushalmi tractates (188 were counted in D-088, 8 of them from JT Pesachim, which D-094 settled, and 4 more from JT Eruvin are settled in D-096). None of the rest is built. The `yerushalmi-other` snippet of D-088 can carry them, after a reading for exact lines and with the text of each halakha in `raw/jt-cache/`.
-- [ ] **Open decision: *Mesorat HaShas* line by line on the rest of Shas (D-103).** Outside Berakhot and Kodashim, about 6,700 links of Sefaria on single lines or whole pages are still left out by Option 1. The same reading needs a fetch of their pages first. Read the lines with five tractates or more, and leave out only the formulas and the general rules.
+- [ ] **On hold: the printed *Mesorat HaShas* (D-104).** Structured data may come from Steinsaltz, so the scans are not read by hand. Sefaria’s `mesorat hashas` links are almost certainly automatic text matches, not the Vilna margin: in a sample of 16 pages the site shows about a quarter of the printed references, and about 60% are not in Sefaria at all. The findings, the 11 missing references of Temurah 8a with their lines, and the place of the scans are in D-104.
+- [ ] **On hold, with it: the credit "via Mesoret HaShas" (D-104).** 12,178 entries carry it, and they are Sefaria’s automatic matches. Recommended: change them to "Source: Sefaria link index", and keep "via Mesoret HaShas" for references from the print. It also touches the counts on `/updates` and `/connections`, the About text, and `scripts/lib/mesoratCredit.ts`.
+- [ ] **On hold, with it: *Mesorat HaShas* line by line on the rest of Shas (D-103, D-104).** Outside Berakhot and Kodashim, about 6,700 links of Sefaria on single lines or whole pages are still left out by Option 1. The same reading needs a fetch of their pages first. Read the lines with five tractates or more, and leave out only the formulas and the general rules.
 - [ ] **Open decision: 62 links between Kodashim and Bavli Berakhot (D-103).** Each needs a static snippet with English for the Berakhot side.
 - [ ] **Waiting for texts: 8 links of Kodashim (D-103),** `no-text` in `raw/mesorat-hashas/kodashim-pairs.json`.
-- [ ] **Then: *Megillah*, *Moed Katan*, *Chagigah* and *Shekalim*.** Their commentaries and the pages of other tractates are not in the local cache, so a fetch comes first. Add Bava Batra 14a to it (D-101). When a tractate is approved, add it to `COMMENTARY_TRACTATES` and change the first roadmap line of `/updates`.
+- [ ] **Next: *Megillah*, *Moed Katan*, *Chagigah* and *Shekalim*.** The fetch is ready and runs on the Mac: `npx tsx scripts/fetch-shabbat-ye-texts.ts --only megillah-moed-katan-chagigah-shekalim` (D-104). It includes Bava Batra 14a (D-101). When a tractate is approved, add it to `COMMENTARY_TRACTATES` and change the first roadmap line of `/updates`.
 - [ ] **Waiting for a page: JT Rosh Hashanah 1:1:2 → Bava Batra 14a (D-101).** Sefaria links the segment to 15a, which does not have the rule that two exclusions include, and that link is dropped. The rule may be on 14a, which is not in the local cache. Add the page to the next fetch, and read it then. Low priority: the pair would share a general rule only.
 - [ ] **Open decision: six parallels inside Yoma that no source names (D-098).** Found while reading, and not built. A test holds that:
   - JT 1:1:26 ↔ Yoma 5a:9-10 (why the verse says "who is anointed" and "who is ordained").

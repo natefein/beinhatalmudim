@@ -89,17 +89,21 @@ class Pages {
 
 const plain = (html: string, gap = '') => html.replace(/<[^>]+>/g, gap).replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').normalize('NFC');
 
-/** `segment` is one English segment with its footnotes. A page without a tractate is one of his own tractate. */
-export function guggenheimerPages(segment: string, own: string): BavliPage[] {
+/**
+ * `segment` is one English segment with its footnotes. A page without a tractate is one of his own tractate.
+ * `own` is null for a tractate that has no Bavli (Shekalim): there, such a page names nothing.
+ */
+export function guggenheimerPages(segment: string, own: string | null): BavliPage[] {
   const pages = new Pages();
   // Sefaria's own links in the notes, which give the title and the page in one form.
   for (const m of segment.matchAll(/data-ref="([A-Z][A-Za-z ]+) (\d{1,3}[ab])(?:[^"\d][^"]*)?"/g)) if (BOOKS.includes(m[1]!)) pages.add(m[1]!, m[2]!);
   for (const note of segment.split(/<sup class="footnote-marker">/).slice(1).map((n) => plain(n, ' '))) {
-    let book = own;
+    let book: string | null = own;
     for (const m of note.matchAll(TOKEN)) {
       const g = m.groups!;
       if (g.reset) book = own;
       else if (g.page) {
+        if (!book) continue;
         const [from, to] = g.page.split(/\s?[-–/]\s?/) as [string, string?];
         if (!to) pages.add(book, from);
         else pages.addRange(book, from, /^\d/.test(to) ? to : `${from.slice(0, -1)}${to}`);

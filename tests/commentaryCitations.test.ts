@@ -19,6 +19,8 @@ describe('pages that Guggenheimer cites', () => {
   it('leaves out a page that does not exist, and the words of the text before the first note', () => {
     expect(guggenheimerPages(note('Temurah 73a'), 'Pesachim')).toEqual([]);
     expect(guggenheimerPages('Yoma 25a without a note', 'Pesachim')).toEqual([]);
+    // Shekalim has no Bavli, so a page without a tractate names nothing there (D-104).
+    expect(refs(guggenheimerPages(note('Babli 5a, <i>Yoma</i> 25a. Babylonian Talmud 9b.'), null))).toEqual(['Yoma 25a']);
   });
 });
 
