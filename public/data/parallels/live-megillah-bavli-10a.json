@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-megillah-10a.1--jerusalem-talmud-megillah-1.8.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Megillah",
-      "sectionId": "10a",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Megillah 10a:1"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:8",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:8:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.8.2",
-    "reverseId": "p-jerusalem-talmud-megillah-1.8.2--megillah-9b.18_19",
-    "snippetId": null
-  },
-  {
     "id": "p-megillah-10a.1--jerusalem-talmud-megillah-1.12.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -60,37 +29,6 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.12.1",
     "reverseId": "p-jerusalem-talmud-megillah-1.12.1--megillah-9b.18_19",
-    "snippetId": null
-  },
-  {
-    "id": "p-megillah-10a.1_11--jerusalem-talmud-megillah-1.12.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Megillah",
-      "sectionId": "10a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Megillah 10a:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:12",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:12:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.12.8",
-    "reverseId": "p-jerusalem-talmud-megillah-1.12.8--megillah-10a.1_11",
     "snippetId": null
   },
   {
@@ -125,37 +63,6 @@
     "snippetId": null
   },
   {
-    "id": "p-megillah-10a.3--jerusalem-talmud-megillah-1.12.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Megillah",
-      "sectionId": "10a",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Megillah 10a:3"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:12",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:12:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.12.3",
-    "reverseId": "p-jerusalem-talmud-megillah-1.12.3--megillah-10a.3",
-    "snippetId": null
-  },
-  {
     "id": "p-megillah-10a.3--zevachim-119a.3_4",
     "sourceRef": {
       "corpus": "bavli",
@@ -186,6 +93,38 @@
     "reverseId": "p-zevachim-119a.3_4--megillah-10a.3",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-10a.3_5--jerusalem-talmud-megillah-1.12.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "10a",
+      "startSegment": 3,
+      "endSegment": 5,
+      "canonicalRef": "Megillah 10a:3-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:12",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:12:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.12.9",
+    "reverseId": "p-jerusalem-talmud-megillah-1.12.9--megillah-10a.3_5",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Megillah 1:12:9",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.12.9"
   },
   {
     "id": "p-megillah-10a.4_5--eruvin-14b.18",

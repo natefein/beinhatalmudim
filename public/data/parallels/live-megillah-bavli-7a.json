@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-megillah-7a.1--jerusalem-talmud-megillah-1.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "7a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Megillah 7a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.5.2",
+    "reverseId": "p-jerusalem-talmud-megillah-1.5.2--megillah-7a.1",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Megillah 1:5:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.5.2"
+  },
+  {
     "id": "p-megillah-7a.1_4--sukkah-4b.15_16",
     "sourceRef": {
       "corpus": "bavli",
@@ -32,6 +64,37 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-megillah-7a.3_5--jerusalem-talmud-megillah-1.5.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "7a",
+      "startSegment": 3,
+      "endSegment": 5,
+      "canonicalRef": "Megillah 7a:3-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:5",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:5:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.5.3",
+    "reverseId": "p-jerusalem-talmud-megillah-1.5.3--megillah-7a.3_5",
+    "snippetId": null
+  },
+  {
     "id": "p-megillah-7a.4--sukkah-4b.15_16",
     "sourceRef": {
       "corpus": "bavli",
@@ -62,37 +125,6 @@
     "reverseId": "p-sukkah-4b.15_16--megillah-7a.4",
     "snippetId": null,
     "provenance": "mesorat-hashas"
-  },
-  {
-    "id": "p-megillah-7a.5--jerusalem-talmud-megillah-1.5.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Megillah",
-      "sectionId": "7a",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Megillah 7a:5"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:5",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:5:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.5.3",
-    "reverseId": "p-jerusalem-talmud-megillah-1.5.3--megillah-7a.5",
-    "snippetId": null
   },
   {
     "id": "p-megillah-7a.5--mekhilta-derabbi-shimon-ben-yochai-17.14",
@@ -287,7 +319,7 @@
     "snippetId": "Yalkut Shimoni on Nach 1059:13"
   },
   {
-    "id": "p-megillah-7a.21--jerusalem-talmud-megillah-1.4.12_15",
+    "id": "p-megillah-7a.21--jerusalem-talmud-megillah-1.4.14",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Megillah",
@@ -300,9 +332,9 @@
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
       "sectionId": "1:4",
-      "startSegment": 12,
-      "endSegment": 15,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:4:12-15"
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:4:14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -313,8 +345,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.4.12-15",
-    "reverseId": "p-jerusalem-talmud-megillah-1.4.12_15--megillah-7a.21",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.4.14",
+    "reverseId": "p-jerusalem-talmud-megillah-1.4.14--megillah-7a.21",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Megillah 1:4:14:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Megillah.1.4.14.1"
+      }
+    ]
   }
 ]

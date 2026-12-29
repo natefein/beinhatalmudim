@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-megillah-4.12.2--megillah-25b.1_20",
+    "id": "p-jerusalem-talmud-megillah-4.12.2--megillah-25b.9",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Megillah",
       "sectionId": "25b",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Megillah 25b:1-20"
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Megillah 25b:9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,9 +58,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Megillah.25b.1-20",
-    "reverseId": "p-megillah-25b.1_20--jerusalem-talmud-megillah-4.12.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Megillah.25b.9",
+    "reverseId": "p-megillah-25b.9--jerusalem-talmud-megillah-4.12.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Megillah 3:34:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.3.34.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-megillah-4.12.2--tosefta-megillah-3.19",
@@ -95,7 +102,7 @@
     "snippetId": "Tosefta Megillah 3:19"
   },
   {
-    "id": "p-jerusalem-talmud-megillah-4.12.3--menachot-32b.9",
+    "id": "p-jerusalem-talmud-megillah-4.12.3--menachot-32b.9_10",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -109,8 +116,8 @@
       "book": "Menachot",
       "sectionId": "32b",
       "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Menachot 32b:9"
+      "endSegment": 10,
+      "canonicalRef": "Menachot 32b:9-10"
     },
     "category": "direct-talmud",
     "sources": [
@@ -121,9 +128,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Menachot.32b.9",
-    "reverseId": "p-menachot-32b.9--jerusalem-talmud-megillah-4.12.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Menachot.32b.9-10",
+    "reverseId": "p-menachot-32b.9_10--jerusalem-talmud-megillah-4.12.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Megillah 3:30:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.3.30.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-megillah-4.12.3--menachot-33a.5",
@@ -157,7 +171,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-megillah-4.12.3--menachot-33b.1_15",
+    "id": "p-jerusalem-talmud-megillah-4.12.3--menachot-33b.1_4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -171,8 +185,8 @@
       "book": "Menachot",
       "sectionId": "33b",
       "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Menachot 33b:1-15"
+      "endSegment": 4,
+      "canonicalRef": "Menachot 33b:1-4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -183,9 +197,48 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Menachot.33b.1-15",
-    "reverseId": "p-menachot-33b.1_15--jerusalem-talmud-megillah-4.12.3",
+    "sefariaUrl": "https://www.sefaria.org/Menachot.33b.1-4",
+    "reverseId": "p-menachot-33b.1_4--jerusalem-talmud-megillah-4.12.3",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-megillah-4.12.3--menachot-33b.13",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "4:12",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Megillah 4:12:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "33b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Menachot 33b:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.33b.13",
+    "reverseId": "p-menachot-33b.13--jerusalem-talmud-megillah-4.12.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Megillah 4:12:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.4.12.3",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Megillah 4:12:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Megillah.4.12.3.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-megillah-4.12.3--menachot-34a.9",
@@ -282,7 +335,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-megillah-4.12.4--menachot-44a.1_20",
+    "id": "p-jerusalem-talmud-megillah-4.12.4--menachot-44a.13",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -295,9 +348,9 @@
       "corpus": "bavli",
       "book": "Menachot",
       "sectionId": "44a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Menachot 44a:1-20"
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Menachot 44a:13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -308,8 +361,102 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Menachot.44a.1-20",
-    "reverseId": "p-menachot-44a.1_20--jerusalem-talmud-megillah-4.12.4",
+    "sefariaUrl": "https://www.sefaria.org/Menachot.44a.13",
+    "reverseId": "p-menachot-44a.13--jerusalem-talmud-megillah-4.12.4",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-megillah-4.12.4--pesachim-4a.9_10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "4:12",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Megillah 4:12:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "4a",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Pesachim 4a:9-10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.4a.9-10",
+    "reverseId": "p-pesachim-4a.9_10--jerusalem-talmud-megillah-4.12.4",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Megillah 4:12:4",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.4.12.4"
+  },
+  {
+    "id": "p-jerusalem-talmud-megillah-4.12.5--menachot-34a.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "4:12",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Megillah 4:12:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "34a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Menachot 34a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.34a.3",
+    "reverseId": "p-menachot-34a.3--jerusalem-talmud-megillah-4.12.5",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-jerusalem-talmud-megillah-4.12.6--menachot-32a.9",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "4:12",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Megillah 4:12:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "32a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Menachot 32a:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Menachot.32a.9",
+    "reverseId": "p-menachot-32a.9--jerusalem-talmud-megillah-4.12.6",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Megillah 4:12:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Megillah.4.12.3.1"
   }
 ]

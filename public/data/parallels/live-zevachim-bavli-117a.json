@@ -64,37 +64,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-zevachim-117a.8--jerusalem-talmud-megillah-1.11.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Zevachim",
-      "sectionId": "117a",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Zevachim 117a:8"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:11",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:11:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.11.6",
-    "reverseId": "p-jerusalem-talmud-megillah-1.11.6--zevachim-117a.8",
-    "snippetId": null
-  },
-  {
     "id": "p-zevachim-117a.8--megillah-9b.15",
     "sourceRef": {
       "corpus": "bavli",
@@ -157,5 +126,48 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Zevachim.13.5",
     "reverseId": null,
     "snippetId": "Tosefta Zevachim 13:5"
+  },
+  {
+    "id": "p-zevachim-117a.8_9--jerusalem-talmud-megillah-1.11.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "117a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Zevachim 117a:8-9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:11",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:11:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.11.6",
+    "reverseId": "p-jerusalem-talmud-megillah-1.11.6--zevachim-117a.8_9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Megillah 1:17:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.1.17.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Megillah 1:11:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Megillah.1.11.6.1"
+      }
+    ]
   }
 ]

@@ -61,6 +61,44 @@
     "provenance": "text-comparison"
   },
   {
+    "id": "p-beitzah-28b.5--jerusalem-talmud-megillah-1.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Beitzah",
+      "sectionId": "28b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Beitzah 28b:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.6.2",
+    "reverseId": "p-jerusalem-talmud-megillah-1.6.2--beitzah-28b.5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Megillah 1:7:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.1.7.2"
+      }
+    ]
+  },
+  {
     "id": "p-beitzah-28b.6_7--jerusalem-talmud-sheviit-7.1.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -282,37 +320,6 @@
     "reverseId": "p-niddah-52a.21_23--beitzah-28b.12_14",
     "snippetId": null,
     "provenance": "mesorat-hashas"
-  },
-  {
-    "id": "p-beitzah-28b.15--jerusalem-talmud-megillah-1.6.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "28b",
-      "startSegment": 15,
-      "endSegment": 15,
-      "canonicalRef": "Beitzah 28b:15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:6",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:6:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.6.2",
-    "reverseId": "p-jerusalem-talmud-megillah-1.6.2--beitzah-28b.15",
-    "snippetId": null
   },
   {
     "id": "p-beitzah-28b.15--jerusalem-talmud-beitzah-3.7.1",

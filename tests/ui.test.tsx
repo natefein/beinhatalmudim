@@ -371,7 +371,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     // Coming next: exactly four roadmap bullets, no search, no completed checkboxes
     const nextSec = screen.getByRole('region', { name: 'Coming next' });
     expect(within(nextSec).getAllByRole('listitem')).toHaveLength(4);
-    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Megillah, Moed Katan, Chagigah and Shekalim');
+    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Moed Katan, Chagigah and Shekalim');
     expect(nextSec.textContent).toContain('Expanding Yefeh Einayim beyond Berakhot and Shabbat (2/48 → full Shas)');
     expect(nextSec.textContent).toContain('Deeper Midrash Halakhah and Aggadah parallel mining');
     expect(nextSec.textContent).toContain('Masoret HaTosefta, Gilyon HaShas');
@@ -447,7 +447,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
   });
 
-  it('lists the tractates read against all three commentaries, with the counts of coverage.json, in English and in Hebrew (D-098 – D-102)', async () => {
+  it('lists the tractates read against all three commentaries, with the counts of coverage.json, in English and in Hebrew (D-098 – D-102, D-105)', async () => {
     const coverage = (await inMemoryLoader()('coverage.json')) as CoverageReport;
     const counts = (id: string) => {
       const s = coverage.tractates.find((tr) => tr.id === id)!.sources;
@@ -470,13 +470,14 @@ describe('UpdatesPage at /updates (D-033)', () => {
       ['Beitzah', ...counts('beitzah')],
       ['Rosh Hashanah', ...counts('rosh-hashanah')],
       ["Ta'anit", ...counts('taanit')],
+      ['Megillah', ...counts('megillah')],
     ]);
     fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
     const he = rows('פירושים שנקראו במלואם');
-    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית']);
+    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית', 'מגילה']);
     expect(he[0]!.slice(1)).toEqual(['גוגנהיימר', 'מראה הפנים', 'תוספתא כפשוטה']);
-    expect(he[9]!.slice(1)).toEqual(counts('taanit'));
-    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על המסכתות מגילה, מועד קטן, חגיגה ושקלים');
+    expect(he[10]!.slice(1)).toEqual(counts('megillah'));
+    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על המסכתות מועד קטן, חגיגה ושקלים');
   });
 
   it('switches /updates to pure Hebrew (RTL) with zero Latin letters in main content', async () => {
@@ -2465,7 +2466,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
       href: '/bavli/berakhot/33b?span=21-22&parallel=p-b-33b.21_22--y-9.1.6&cat=direct-talmud',
       bavli: /Have you concluded all of the praises of your Master/,
       parallel: /you are not permitted to add to the formula the Sages coined/,
-      rail: ['Shared Mishnah1', 'Talmud8', 'Midrash1'],
+      rail: ['Shared Mishnah1', 'Talmud9', 'Midrash1'],
       links: [
         '/bavli/berakhot/33b?span=16&parallel=p-b-33b.16--y-5.3.1&cat=shared-mishnah',
         '/bavli/berakhot/33b?span=22&parallel=p-b-33b.22--midrash-tehillim-19.2&cat=midrash',

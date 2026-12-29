@@ -70,37 +70,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-nedarim-63a.1_9--jerusalem-talmud-megillah-1.5.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Nedarim",
-      "sectionId": "63a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nedarim 63a:1-9"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:5",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:5:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.5.8",
-    "reverseId": "p-jerusalem-talmud-megillah-1.5.8--nedarim-63a.1_9",
-    "snippetId": null
-  },
-  {
     "id": "p-nedarim-63a.1_9--jerusalem-talmud-nedarim-8.1.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -414,5 +383,43 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.8.7.1",
     "reverseId": "p-jerusalem-talmud-nedarim-8.7.1--nedarim-63a.6",
     "snippetId": null
+  },
+  {
+    "id": "p-nedarim-63a.8--jerusalem-talmud-megillah-1.5.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "63a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Nedarim 63a:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:5",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:5:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.5.8",
+    "reverseId": "p-jerusalem-talmud-megillah-1.5.8--nedarim-63a.8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Megillah 1:6:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.1.6.5"
+      }
+    ]
   }
 ]

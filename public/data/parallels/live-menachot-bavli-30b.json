@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-menachot-30b.1--jerusalem-talmud-megillah-1.9.9",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Menachot",
-      "sectionId": "30b",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Menachot 30b:1"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:9",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:9:9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.9.9",
-    "reverseId": "p-jerusalem-talmud-megillah-1.9.9--menachot-30b.1",
-    "snippetId": null
-  },
-  {
     "id": "p-menachot-30b.1_17--jerusalem-talmud-demai-4.1.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -60,6 +29,44 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Demai.4.1.1",
     "reverseId": "p-jerusalem-talmud-demai-4.1.1--menachot-30b.1_17",
     "snippetId": null
+  },
+  {
+    "id": "p-menachot-30b.2_4--jerusalem-talmud-megillah-1.9.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "30b",
+      "startSegment": 2,
+      "endSegment": 4,
+      "canonicalRef": "Menachot 30b:2-4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:9",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:9:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.9.9",
+    "reverseId": "p-jerusalem-talmud-megillah-1.9.9--menachot-30b.2_4",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Megillah 1:9:9:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Megillah.1.9.9.1"
+      }
+    ]
   },
   {
     "id": "p-menachot-30b.4_5--gittin-28a.2_3",

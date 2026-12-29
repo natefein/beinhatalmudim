@@ -31,37 +31,6 @@
     "snippetId": null
   },
   {
-    "id": "p-megillah-27b.1_24--jerusalem-talmud-megillah-3.1.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Megillah",
-      "sectionId": "27b",
-      "startSegment": 1,
-      "endSegment": 24,
-      "canonicalRef": "Megillah 27b:1-24"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "3:1",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Megillah 3:1:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.3.1.3",
-    "reverseId": "p-jerusalem-talmud-megillah-3.1.3--megillah-27b.1_24",
-    "snippetId": null
-  },
-  {
     "id": "p-megillah-27b.2--jerusalem-talmud-megillah-3.1.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -262,6 +231,44 @@
         "source": "mareh-hapanim",
         "ref": "Mareh HaPanim on Jerusalem Talmud Berakhot 3:5:17:2",
         "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Berakhot.3.5.17.2"
+      }
+    ]
+  },
+  {
+    "id": "p-megillah-27b.14_17--jerusalem-talmud-megillah-3.1.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "27b",
+      "startSegment": 14,
+      "endSegment": 17,
+      "canonicalRef": "Megillah 27b:14-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "3:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Megillah 3:1:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.3.1.3",
+    "reverseId": "p-jerusalem-talmud-megillah-3.1.3--megillah-27b.14_17",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Megillah 3:1:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Megillah.3.1.2.1"
       }
     ]
   },

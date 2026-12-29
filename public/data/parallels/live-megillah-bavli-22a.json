@@ -1,67 +1,5 @@
 [
   {
-    "id": "p-megillah-22a.1_25--jerusalem-talmud-megillah-4.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Megillah",
-      "sectionId": "22a",
-      "startSegment": 1,
-      "endSegment": 25,
-      "canonicalRef": "Megillah 22a:1-25"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "4:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Megillah 4:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.4.2.2",
-    "reverseId": "p-jerusalem-talmud-megillah-4.2.2--megillah-22a.1_25",
-    "snippetId": null
-  },
-  {
-    "id": "p-megillah-22a.1_25--jerusalem-talmud-megillah-4.5.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Megillah",
-      "sectionId": "22a",
-      "startSegment": 1,
-      "endSegment": 25,
-      "canonicalRef": "Megillah 22a:1-25"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "4:5",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Megillah 4:5:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.4.5.3",
-    "reverseId": "p-jerusalem-talmud-megillah-4.5.3--megillah-22a.1_25",
-    "snippetId": null
-  },
-  {
     "id": "p-megillah-22a.2_5--jerusalem-talmud-taanit-4.3.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -100,6 +38,37 @@
     ]
   },
   {
+    "id": "p-megillah-22a.2_7--jerusalem-talmud-megillah-4.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "22a",
+      "startSegment": 2,
+      "endSegment": 7,
+      "canonicalRef": "Megillah 22a:2-7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "4:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Megillah 4:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.4.2.2",
+    "reverseId": "p-jerusalem-talmud-megillah-4.2.2--megillah-22a.2_7",
+    "snippetId": null
+  },
+  {
     "id": "p-megillah-22a.2_11--taanit-27b.10_15",
     "sourceRef": {
       "corpus": "bavli",
@@ -131,6 +100,44 @@
     "reverseId": "p-taanit-27b.10_15--megillah-22a.2_11",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-megillah-22a.9--jerusalem-talmud-megillah-4.5.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "22a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Megillah 22a:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "4:5",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Megillah 4:5:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.4.5.3",
+    "reverseId": "p-jerusalem-talmud-megillah-4.5.3--megillah-22a.9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Megillah 3:17:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.3.17.2"
+      }
+    ]
   },
   {
     "id": "p-megillah-22a.9--tosefta-megillah-3.9",

@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-taanit-31a.1_10--jerusalem-talmud-megillah-2.4.4_5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Taanit",
-      "sectionId": "31a",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Taanit 31a:1-10"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "2:4",
-      "startSegment": 4,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Megillah 2:4:4-5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.2.4.4-5",
-    "reverseId": "p-jerusalem-talmud-megillah-2.4.4_5--taanit-31a.1_10",
-    "snippetId": null
-  },
-  {
     "id": "p-taanit-31a.1_10--jerusalem-talmud-moed-katan-3.5.20",
     "sourceRef": {
       "corpus": "bavli",
@@ -316,5 +285,43 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Taanit.4.7.3",
     "reverseId": "p-jerusalem-talmud-taanit-4.7.3--taanit-31a.6",
     "snippetId": null
+  },
+  {
+    "id": "p-taanit-31a.9--jerusalem-talmud-megillah-2.4.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "31a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Taanit 31a:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "2:4",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Megillah 2:4:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.2.4.5",
+    "reverseId": "p-jerusalem-talmud-megillah-2.4.5--taanit-31a.9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Megillah 2:4:5:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Megillah.2.4.5.2"
+      }
+    ]
   }
 ]

@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.2--megillah-6b.1_29",
+    "id": "p-jerusalem-talmud-megillah-1.5.2--megillah-6b.15",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -45,9 +45,41 @@
       "corpus": "bavli",
       "book": "Megillah",
       "sectionId": "6b",
-      "startSegment": 1,
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Megillah 6b:15"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Megillah.6b.15",
+    "reverseId": "p-megillah-6b.15--jerusalem-talmud-megillah-1.5.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Megillah 1:6:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.1.6.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-megillah-1.5.2--megillah-6b.28_29",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:5:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "6b",
+      "startSegment": 28,
       "endSegment": 29,
-      "canonicalRef": "Megillah 6b:1-29"
+      "canonicalRef": "Megillah 6b:28-29"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,12 +90,44 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Megillah.6b.1-29",
-    "reverseId": "p-megillah-6b.1_29--jerusalem-talmud-megillah-1.5.2",
+    "sefariaUrl": "https://www.sefaria.org/Megillah.6b.28-29",
+    "reverseId": "p-megillah-6b.28_29--jerusalem-talmud-megillah-1.5.2",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.3--megillah-2b.1_24",
+    "id": "p-jerusalem-talmud-megillah-1.5.2--megillah-7a.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:5:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Megillah",
+      "sectionId": "7a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Megillah 7a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Megillah.7a.1",
+    "reverseId": "p-megillah-7a.1--jerusalem-talmud-megillah-1.5.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Megillah 1:5:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.5.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-megillah-1.5.3--megillah-2b.24",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -76,9 +140,9 @@
       "corpus": "bavli",
       "book": "Megillah",
       "sectionId": "2b",
-      "startSegment": 1,
+      "startSegment": 24,
       "endSegment": 24,
-      "canonicalRef": "Megillah 2b:1-24"
+      "canonicalRef": "Megillah 2b:24"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,12 +153,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Megillah.2b.1-24",
-    "reverseId": "p-megillah-2b.1_24--jerusalem-talmud-megillah-1.5.3",
+    "sefariaUrl": "https://www.sefaria.org/Megillah.2b.24",
+    "reverseId": "p-megillah-2b.24--jerusalem-talmud-megillah-1.5.3",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.3--megillah-7a.5",
+    "id": "p-jerusalem-talmud-megillah-1.5.3--megillah-7a.3_5",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -107,9 +171,9 @@
       "corpus": "bavli",
       "book": "Megillah",
       "sectionId": "7a",
-      "startSegment": 5,
+      "startSegment": 3,
       "endSegment": 5,
-      "canonicalRef": "Megillah 7a:5"
+      "canonicalRef": "Megillah 7a:3-5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -120,12 +184,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Megillah.7a.5",
-    "reverseId": "p-megillah-7a.5--jerusalem-talmud-megillah-1.5.3",
+    "sefariaUrl": "https://www.sefaria.org/Megillah.7a.3-5",
+    "reverseId": "p-megillah-7a.3_5--jerusalem-talmud-megillah-1.5.3",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.3--shabbat-104a.1_13",
+    "id": "p-jerusalem-talmud-megillah-1.5.3--shabbat-104a.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -138,9 +202,9 @@
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "104a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Shabbat 104a:1-13"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Shabbat 104a:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -151,8 +215,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.104a.1-13",
-    "reverseId": "p-shabbat-104a.1_13--jerusalem-talmud-megillah-1.5.3",
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.104a.2",
+    "reverseId": "p-shabbat-104a.2--jerusalem-talmud-megillah-1.5.3",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -413,69 +477,7 @@
     "snippetId": "Ruth Rabbah 4:7"
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.4--niddah-61b.1_14",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:5",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:5:4"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Niddah",
-      "sectionId": "61b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Niddah 61b:1-14"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Niddah.61b.1-14",
-    "reverseId": "p-niddah-61b.1_14--jerusalem-talmud-megillah-1.5.4",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-megillah-1.5.4--pesachim-6a.1_17",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:5",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:5:4"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "6a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Pesachim 6a:1-17"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.6a.1-17",
-    "reverseId": "p-pesachim-6a.1_17--jerusalem-talmud-megillah-1.5.4",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-megillah-1.5.4--pesachim-6b.1_17",
+    "id": "p-jerusalem-talmud-megillah-1.5.4--pesachim-6b.7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -488,9 +490,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "6b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Pesachim 6b:1-17"
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Pesachim 6b:7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -501,12 +503,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.6b.1-17",
-    "reverseId": "p-pesachim-6b.1_17--jerusalem-talmud-megillah-1.5.4",
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.6b.7",
+    "reverseId": "p-pesachim-6b.7--jerusalem-talmud-megillah-1.5.4",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.5--megillah-13b.1_22",
+    "id": "p-jerusalem-talmud-megillah-1.5.5--megillah-13b.20",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -519,9 +521,9 @@
       "corpus": "bavli",
       "book": "Megillah",
       "sectionId": "13b",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Megillah 13b:1-22"
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Megillah 13b:20"
     },
     "category": "direct-talmud",
     "sources": [
@@ -532,43 +534,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Megillah.13b.1-22",
-    "reverseId": "p-megillah-13b.1_22--jerusalem-talmud-megillah-1.5.5",
+    "sefariaUrl": "https://www.sefaria.org/Megillah.13b.20",
+    "reverseId": "p-megillah-13b.20--jerusalem-talmud-megillah-1.5.5",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.6--megillah-6a.1_19",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "1:5",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Megillah 1:5:6"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Megillah",
-      "sectionId": "6a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Megillah 6a:1-19"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Megillah.6a.1-19",
-    "reverseId": "p-megillah-6a.1_19--jerusalem-talmud-megillah-1.5.6",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-megillah-1.5.6--megillah-6b.1_29",
+    "id": "p-jerusalem-talmud-megillah-1.5.6--megillah-6b.24_27",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -581,9 +552,9 @@
       "corpus": "bavli",
       "book": "Megillah",
       "sectionId": "6b",
-      "startSegment": 1,
-      "endSegment": 29,
-      "canonicalRef": "Megillah 6b:1-29"
+      "startSegment": 24,
+      "endSegment": 27,
+      "canonicalRef": "Megillah 6b:24-27"
     },
     "category": "direct-talmud",
     "sources": [
@@ -594,12 +565,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Megillah.6b.1-29",
-    "reverseId": "p-megillah-6b.1_29--jerusalem-talmud-megillah-1.5.6",
+    "sefariaUrl": "https://www.sefaria.org/Megillah.6b.24-27",
+    "reverseId": "p-megillah-6b.24_27--jerusalem-talmud-megillah-1.5.6",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.7--megillah-11b.1_14",
+    "id": "p-jerusalem-talmud-megillah-1.5.7--arakhin-31b.8",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -610,27 +581,28 @@
     },
     "targetRef": {
       "corpus": "bavli",
-      "book": "Megillah",
-      "sectionId": "11b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Megillah 11b:1-14"
+      "book": "Arakhin",
+      "sectionId": "31b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Arakhin 31b:8"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Megillah.11b.1-14",
-    "reverseId": "p-megillah-11b.1_14--jerusalem-talmud-megillah-1.5.7",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Arakhin.31b.8",
+    "reverseId": "p-arakhin-31b.8--jerusalem-talmud-megillah-1.5.7",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Megillah 1:5:7:2",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Megillah.1.5.7.2"
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.7--rosh-hashanah-19b.1_16",
+    "id": "p-jerusalem-talmud-megillah-1.5.7--rosh-hashanah-19b.13_15",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -643,9 +615,9 @@
       "corpus": "bavli",
       "book": "Rosh Hashanah",
       "sectionId": "19b",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Rosh Hashanah 19b:1-16"
+      "startSegment": 13,
+      "endSegment": 15,
+      "canonicalRef": "Rosh Hashanah 19b:13-15"
     },
     "category": "direct-talmud",
     "sources": [
@@ -656,12 +628,51 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.19b.1-16",
-    "reverseId": "p-rosh-hashanah-19b.1_16--jerusalem-talmud-megillah-1.5.7",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.19b.13-15",
+    "reverseId": "p-rosh-hashanah-19b.13_15--jerusalem-talmud-megillah-1.5.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Megillah 1:5:7:3",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Megillah.1.5.7.3"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.8--megillah-6b.1_29",
+    "id": "p-jerusalem-talmud-megillah-1.5.7--sanhedrin-11b.4",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "1:5",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Megillah 1:5:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "11b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Sanhedrin 11b:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.11b.4",
+    "reverseId": "p-sanhedrin-11b.4--jerusalem-talmud-megillah-1.5.7",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Megillah 1:5:7",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.1.5.7"
+  },
+  {
+    "id": "p-jerusalem-talmud-megillah-1.5.8--megillah-6b.17",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -674,9 +685,9 @@
       "corpus": "bavli",
       "book": "Megillah",
       "sectionId": "6b",
-      "startSegment": 1,
-      "endSegment": 29,
-      "canonicalRef": "Megillah 6b:1-29"
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Megillah 6b:17"
     },
     "category": "direct-talmud",
     "sources": [
@@ -687,12 +698,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Megillah.6b.1-29",
-    "reverseId": "p-megillah-6b.1_29--jerusalem-talmud-megillah-1.5.8",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Megillah.6b.17",
+    "reverseId": "p-megillah-6b.17--jerusalem-talmud-megillah-1.5.8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Megillah 1:6:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.1.6.4"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-megillah-1.5.8--nedarim-63a.1_9",
+    "id": "p-jerusalem-talmud-megillah-1.5.8--nedarim-63a.8",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Megillah",
@@ -705,9 +723,9 @@
       "corpus": "bavli",
       "book": "Nedarim",
       "sectionId": "63a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nedarim 63a:1-9"
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Nedarim 63a:8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -718,9 +736,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nedarim.63a.1-9",
-    "reverseId": "p-nedarim-63a.1_9--jerusalem-talmud-megillah-1.5.8",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.63a.8",
+    "reverseId": "p-nedarim-63a.8--jerusalem-talmud-megillah-1.5.8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Megillah 1:6:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Megillah.1.6.5"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-megillah-1.5.8--tosefta-megillah-1.7",

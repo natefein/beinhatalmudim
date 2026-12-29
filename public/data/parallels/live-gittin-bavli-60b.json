@@ -93,37 +93,6 @@
     "snippetId": null
   },
   {
-    "id": "p-gittin-60b.1_17--jerusalem-talmud-megillah-4.1.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Gittin",
-      "sectionId": "60b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Gittin 60b:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Megillah",
-      "sectionId": "4:1",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Megillah 4:1:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.4.1.5",
-    "reverseId": "p-jerusalem-talmud-megillah-4.1.5--gittin-60b.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-gittin-60b.1_17--jerusalem-talmud-peah-2.4.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -435,6 +404,44 @@
     "reverseId": "p-temurah-14b.3_4--gittin-60b.5",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-gittin-60b.6--jerusalem-talmud-megillah-4.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "60b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Gittin 60b:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Megillah",
+      "sectionId": "4:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Megillah 4:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Megillah.4.1.5",
+    "reverseId": "p-jerusalem-talmud-megillah-4.1.5--gittin-60b.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Megillah 4:1:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Megillah.4.1.5.1"
+      }
+    ]
   },
   {
     "id": "p-gittin-60b.7--tosefta-eruvin-5.10",
