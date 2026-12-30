@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-chullin-33b.1_5--jerusalem-talmud-chagigah-2.5.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "33b",
+      "startSegment": 1,
+      "endSegment": 5,
+      "canonicalRef": "Chullin 33b:1-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "2:5",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Chagigah 2:5:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.2.5.3",
+    "reverseId": "p-jerusalem-talmud-chagigah-2.5.3--chullin-33b.1_5",
+    "snippetId": null
+  },
+  {
     "id": "p-chullin-33b.1_18--jerusalem-talmud-bikkurim-2.1.15",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,68 +59,6 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bikkurim.2.1.15",
     "reverseId": "p-jerusalem-talmud-bikkurim-2.1.15--chullin-33b.1_18",
-    "snippetId": null
-  },
-  {
-    "id": "p-chullin-33b.1_18--jerusalem-talmud-chagigah-2.5.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Chullin",
-      "sectionId": "33b",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Chullin 33b:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Chagigah",
-      "sectionId": "2:5",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Chagigah 2:5:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.2.5.3",
-    "reverseId": "p-jerusalem-talmud-chagigah-2.5.3--chullin-33b.1_18",
-    "snippetId": null
-  },
-  {
-    "id": "p-chullin-33b.1_18--jerusalem-talmud-chagigah-3.2.7",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Chullin",
-      "sectionId": "33b",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Chullin 33b:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Chagigah",
-      "sectionId": "3:2",
-      "startSegment": 7,
-      "endSegment": 7,
-      "canonicalRef": "Jerusalem Talmud Chagigah 3:2:7"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.3.2.7",
-    "reverseId": "p-jerusalem-talmud-chagigah-3.2.7--chullin-33b.1_18",
     "snippetId": null
   },
   {
@@ -164,14 +133,14 @@
     ]
   },
   {
-    "id": "p-chullin-33b.7--jerusalem-talmud-chagigah-2.5.2",
+    "id": "p-chullin-33b.5_7--jerusalem-talmud-chagigah-2.5.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Chullin",
       "sectionId": "33b",
-      "startSegment": 7,
+      "startSegment": 5,
       "endSegment": 7,
-      "canonicalRef": "Chullin 33b:7"
+      "canonicalRef": "Chullin 33b:5-7"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -191,8 +160,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.2.5.2",
-    "reverseId": "p-jerusalem-talmud-chagigah-2.5.2--chullin-33b.7",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-chagigah-2.5.2--chullin-33b.5_7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Chagigah 2:5:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Chagigah.2.5.2.1"
+      }
+    ]
   },
   {
     "id": "p-chullin-33b.12--sotah-27b.6_7",
@@ -288,6 +264,44 @@
     "reverseId": "p-shabbat-14a.1--chullin-33b.14_16",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-33b.14_17--jerusalem-talmud-chagigah-3.2.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "33b",
+      "startSegment": 14,
+      "endSegment": 17,
+      "canonicalRef": "Chullin 33b:14-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "3:2",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Chagigah 3:2:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.3.2.7",
+    "reverseId": "p-jerusalem-talmud-chagigah-3.2.7--chullin-33b.14_17",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Chagigah 3:2:7:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Chagigah.3.2.7.1"
+      }
+    ]
   },
   {
     "id": "p-chullin-33b.14_17--sotah-30a.6_9",

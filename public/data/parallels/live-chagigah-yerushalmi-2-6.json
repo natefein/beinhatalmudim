@@ -32,6 +32,70 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-chagigah-2.6.2--chagigah-18b.12",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "2:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Chagigah 2:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "18b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Chagigah 18b:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.18b.12",
+    "reverseId": "p-chagigah-18b.12--jerusalem-talmud-chagigah-2.6.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Chagigah 3:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Chagigah.3.2.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-chagigah-2.6.2--chagigah-19a.10_11",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "2:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Chagigah 2:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "19a",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Chagigah 19a:10-11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.19a.10-11",
+    "reverseId": "p-chagigah-19a.10_11--jerusalem-talmud-chagigah-2.6.2",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Chagigah 2:6:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Chagigah.2.6.2.1"
+  },
+  {
     "id": "p-jerusalem-talmud-chagigah-2.6.2--chagigah-19a.13",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -60,38 +124,19 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Chagigah.19a.13",
     "reverseId": "p-chagigah-19a.13--jerusalem-talmud-chagigah-2.6.2",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-chagigah-2.6.2--chullin-18b.1_12",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Chagigah",
-      "sectionId": "2:6",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Chagigah 2:6:2"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Chullin",
-      "sectionId": "18b",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Chullin 18b:1-12"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Chullin.18b.1-12",
-    "reverseId": "p-chullin-18b.1_12--jerusalem-talmud-chagigah-2.6.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Chagigah 3:1:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Chagigah.3.1.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Chagigah 2:6:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Chagigah.2.6.2.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-chagigah-2.6.2--tosefta-chagigah-lieberman-3.1",
@@ -123,7 +168,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Chagigah_(Lieberman).3.1",
     "reverseId": null,
-    "snippetId": "Tosefta Chagigah (Lieberman) 3:1"
+    "snippetId": "Tosefta Chagigah (Lieberman) 3:1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Chagigah 3:1:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Chagigah.3.1.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-chagigah-2.6.2--tosefta-chagigah-lieberman-3.2",
@@ -155,41 +207,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Chagigah_(Lieberman).3.2",
     "reverseId": null,
-    "snippetId": "Tosefta Chagigah (Lieberman) 3:2"
+    "snippetId": "Tosefta Chagigah (Lieberman) 3:2",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Chagigah 3:2:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Chagigah.3.2.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-chagigah-2.6.3--chagigah-18b.1_12",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Chagigah",
-      "sectionId": "2:6",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Chagigah 2:6:3"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Chagigah",
-      "sectionId": "18b",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Chagigah 18b:1-12"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Chagigah.18b.1-12",
-    "reverseId": "p-chagigah-18b.1_12--jerusalem-talmud-chagigah-2.6.3",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-chagigah-2.6.3--chagigah-19a.1_22",
+    "id": "p-jerusalem-talmud-chagigah-2.6.3--chagigah-19a.16_18",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Chagigah",
@@ -202,9 +230,9 @@
       "corpus": "bavli",
       "book": "Chagigah",
       "sectionId": "19a",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Chagigah 19a:1-22"
+      "startSegment": 16,
+      "endSegment": 18,
+      "canonicalRef": "Chagigah 19a:16-18"
     },
     "category": "direct-talmud",
     "sources": [
@@ -215,8 +243,20 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Chagigah.19a.1-22",
-    "reverseId": "p-chagigah-19a.1_22--jerusalem-talmud-chagigah-2.6.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.19a.16-18",
+    "reverseId": "p-chagigah-19a.16_18--jerusalem-talmud-chagigah-2.6.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Chagigah 3:1:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Chagigah.3.1.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Chagigah 2:6:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Chagigah.2.6.2.1"
+      }
+    ]
   }
 ]

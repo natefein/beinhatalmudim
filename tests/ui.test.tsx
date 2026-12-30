@@ -371,7 +371,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     // Coming next: exactly four roadmap bullets, no search, no completed checkboxes
     const nextSec = screen.getByRole('region', { name: 'Coming next' });
     expect(within(nextSec).getAllByRole('listitem')).toHaveLength(4);
-    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Chagigah and Shekalim');
+    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Shekalim');
     expect(nextSec.textContent).toContain('Expanding Yefeh Einayim beyond Berakhot and Shabbat (2/48 → full Shas)');
     expect(nextSec.textContent).toContain('Deeper Midrash Halakhah and Aggadah parallel mining');
     expect(nextSec.textContent).toContain('Masoret HaTosefta, Gilyon HaShas');
@@ -447,7 +447,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
   });
 
-  it('lists the tractates read against all three commentaries, with the counts of coverage.json, in English and in Hebrew (D-098 – D-102, D-105, D-106)', async () => {
+  it('lists the tractates read against all three commentaries, with the counts of coverage.json, in English and in Hebrew (D-098 – D-102, D-105 – D-107)', async () => {
     const coverage = (await inMemoryLoader()('coverage.json')) as CoverageReport;
     const counts = (id: string) => {
       const s = coverage.tractates.find((tr) => tr.id === id)!.sources;
@@ -472,13 +472,14 @@ describe('UpdatesPage at /updates (D-033)', () => {
       ["Ta'anit", ...counts('taanit')],
       ['Megillah', ...counts('megillah')],
       ['Moed Katan', ...counts('moed-katan')],
+      ['Chagigah', ...counts('chagigah')],
     ]);
     fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
     const he = rows('פירושים שנקראו במלואם');
-    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית', 'מגילה', 'מועד קטן']);
+    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית', 'מגילה', 'מועד קטן', 'חגיגה']);
     expect(he[0]!.slice(1)).toEqual(['גוגנהיימר', 'מראה הפנים', 'תוספתא כפשוטה']);
-    expect(he[11]!.slice(1)).toEqual(counts('moed-katan'));
-    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על המסכתות חגיגה ושקלים');
+    expect(he[12]!.slice(1)).toEqual(counts('chagigah'));
+    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על מסכת שקלים');
   });
 
   it('switches /updates to pure Hebrew (RTL) with zero Latin letters in main content', async () => {

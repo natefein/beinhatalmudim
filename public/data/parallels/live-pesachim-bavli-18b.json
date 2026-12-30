@@ -32,37 +32,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-pesachim-18b.1_17--jerusalem-talmud-chagigah-3.2.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "18b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Pesachim 18b:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Chagigah",
-      "sectionId": "3:2",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Chagigah 3:2:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.3.2.8",
-    "reverseId": "p-jerusalem-talmud-chagigah-3.2.8--pesachim-18b.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-pesachim-18b.14_15--tosefta-chagigah-3.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -187,5 +156,43 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Tzav,_Section_9.2",
     "reverseId": null,
     "snippetId": "Sifra, Tzav, Section 9 2"
+  },
+  {
+    "id": "p-pesachim-18b.14_17--jerusalem-talmud-chagigah-3.2.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "18b",
+      "startSegment": 14,
+      "endSegment": 17,
+      "canonicalRef": "Pesachim 18b:14-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "3:2",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Chagigah 3:2:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.3.2.8",
+    "reverseId": "p-jerusalem-talmud-chagigah-3.2.8--pesachim-18b.14_17",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Chagigah 3:18:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Chagigah.3.18.1"
+      }
+    ]
   }
 ]

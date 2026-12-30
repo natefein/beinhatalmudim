@@ -62,6 +62,38 @@
     "snippetId": null
   },
   {
+    "id": "p-yoma-80a.6--jerusalem-talmud-chagigah-1.2.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "80a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Yoma 80a:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "1:2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Chagigah 1:2:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.1.2.4",
+    "reverseId": "p-jerusalem-talmud-chagigah-1.2.4--yoma-80a.6",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Chagigah 1:2:4:2",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Chagigah.1.2.4.2"
+  },
+  {
     "id": "p-yoma-80a.6_7--jerusalem-talmud-peah-1.1.9",
     "sourceRef": {
       "corpus": "bavli",
@@ -312,7 +344,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.1.2.4",
     "reverseId": "p-jerusalem-talmud-chagigah-1.2.4--yoma-80a.11",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Chagigah 1:2:4:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Chagigah.1.2.4.2"
+      }
+    ]
   },
   {
     "id": "p-yoma-80a.11--jerusalem-talmud-peah-1.1.8",

@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-pesachim-71a.1_16--jerusalem-talmud-chagigah-1.4.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "71a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Pesachim 71a:1-16"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Chagigah",
-      "sectionId": "1:4",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Chagigah 1:4:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.1.4.2",
-    "reverseId": "p-jerusalem-talmud-chagigah-1.4.2--pesachim-71a.1_16",
-    "snippetId": null
-  },
-  {
     "id": "p-pesachim-71a.2--jerusalem-talmud-sukkah-4.5.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -60,6 +29,44 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sukkah.4.5.3",
     "reverseId": "p-jerusalem-talmud-sukkah-4.5.3--pesachim-71a.2",
     "snippetId": null
+  },
+  {
+    "id": "p-pesachim-71a.2_10--jerusalem-talmud-chagigah-1.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Pesachim",
+      "sectionId": "71a",
+      "startSegment": 2,
+      "endSegment": 10,
+      "canonicalRef": "Pesachim 71a:2-10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "1:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Chagigah 1:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Chagigah.1.4.2",
+    "reverseId": "p-jerusalem-talmud-chagigah-1.4.2--pesachim-71a.2_10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Chagigah 1:5:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Chagigah.1.5.4"
+      }
+    ]
   },
   {
     "id": "p-pesachim-71a.5--tosefta-pesachim-lieberman-5.3",

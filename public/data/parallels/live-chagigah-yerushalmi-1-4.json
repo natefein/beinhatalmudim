@@ -32,7 +32,37 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-chagigah-1.4.2--pesachim-70b.1_12",
+    "id": "p-jerusalem-talmud-chagigah-1.4.2--chagigah-8b.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "1:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Chagigah 1:4:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "8b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Chagigah 8b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.8b.1",
+    "reverseId": "p-chagigah-8b.1--jerusalem-talmud-chagigah-1.4.2",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-jerusalem-talmud-chagigah-1.4.2--pesachim-70b.12",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Chagigah",
@@ -45,9 +75,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "70b",
-      "startSegment": 1,
+      "startSegment": 12,
       "endSegment": 12,
-      "canonicalRef": "Pesachim 70b:1-12"
+      "canonicalRef": "Pesachim 70b:12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,12 +88,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.70b.1-12",
-    "reverseId": "p-pesachim-70b.1_12--jerusalem-talmud-chagigah-1.4.2",
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.70b.12",
+    "reverseId": "p-pesachim-70b.12--jerusalem-talmud-chagigah-1.4.2",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-chagigah-1.4.2--pesachim-71a.1_16",
+    "id": "p-jerusalem-talmud-chagigah-1.4.2--pesachim-71a.2_10",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Chagigah",
@@ -76,9 +106,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "71a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Pesachim 71a:1-16"
+      "startSegment": 2,
+      "endSegment": 10,
+      "canonicalRef": "Pesachim 71a:2-10"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,9 +119,46 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.71a.1-16",
-    "reverseId": "p-pesachim-71a.1_16--jerusalem-talmud-chagigah-1.4.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.71a.2-10",
+    "reverseId": "p-pesachim-71a.2_10--jerusalem-talmud-chagigah-1.4.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Chagigah 1:5:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Chagigah.1.5.4"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-chagigah-1.4.2--sukkah-48a.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "1:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Chagigah 1:4:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sukkah",
+      "sectionId": "48a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Sukkah 48a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sukkah.48a.3",
+    "reverseId": "p-sukkah-48a.3--jerusalem-talmud-chagigah-1.4.2",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
     "id": "p-jerusalem-talmud-chagigah-1.4.2--tosefta-chagigah-lieberman-2.10",
@@ -159,5 +226,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Pesachim_(Lieberman).5.3",
     "reverseId": null,
     "snippetId": "Tosefta Pesachim (Lieberman) 5:3"
+  },
+  {
+    "id": "p-jerusalem-talmud-chagigah-1.4.2_3--chagigah-8a.9_10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "1:4",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Chagigah 1:4:2-3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "8a",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Chagigah 8a:9-10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.8a.9-10",
+    "reverseId": "p-chagigah-8a.9_10--jerusalem-talmud-chagigah-1.4.2_3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Chagigah 1:5:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Chagigah.1.5.1"
   }
 ]

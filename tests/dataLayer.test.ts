@@ -391,7 +391,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:bava-batra--tosefta:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
     expect(edgeById.get('tosefta:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
     // Lieberman wrote no volume on the tractates below. The only Tosefta Kifshutah credits there come from comments of his
-    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098), Sukkah (D-099), Beitzah (D-100), Rosh Hashanah (D-101), Taanit (D-102), Megillah (D-105) and Moed Katan (D-106) that were read by hand, so they are listed one by one.
+    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098), Sukkah (D-099), Beitzah (D-100), Rosh Hashanah (D-101), Taanit (D-102), Megillah (D-105), Moed Katan (D-106) and Chagigah (D-107) that were read by hand, so they are listed one by one.
     const TK_FROM_BERAKHOT: Record<string, number> = {
       'bavli:avodah-zarah--yerushalmi:avodah-zarah': 1,
       'bavli:avodah-zarah--yerushalmi:berakhot': 1,
@@ -420,6 +420,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:menachot--yerushalmi:beitzah': 1, // D-100
       'bavli:bekhorot--yerushalmi:rosh-hashanah': 1, // D-101
       'bavli:menachot--yerushalmi:rosh-hashanah': 1, // D-101
+      'bavli:sanhedrin--yerushalmi:chagigah': 1, // D-107
       'bavli:avodah-zarah--yerushalmi:moed-katan': 1, // D-106
       'bavli:arakhin--yerushalmi:megillah': 3, // D-105
       'bavli:bava-metzia--yerushalmi:megillah': 1, // D-105

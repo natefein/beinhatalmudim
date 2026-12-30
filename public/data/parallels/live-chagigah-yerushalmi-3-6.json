@@ -32,6 +32,49 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-chagigah-3.6.2--chagigah-26a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Chagigah",
+      "sectionId": "3:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Chagigah 3:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "26a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Chagigah 26a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.26a.6",
+    "reverseId": "p-chagigah-26a.6--jerusalem-talmud-chagigah-3.6.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Chagigah 3:34:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Chagigah.3.34.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Chagigah 3:6:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Chagigah.3.6.2.1"
+      }
+    ]
+  },
+  {
     "id": "p-jerusalem-talmud-chagigah-3.6.2--tosefta-tahorot-8.4",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -96,7 +139,7 @@
     "snippetId": "Tosefta Tahorot 8:5"
   },
   {
-    "id": "p-jerusalem-talmud-chagigah-3.6.3--chagigah-26a.1_18",
+    "id": "p-jerusalem-talmud-chagigah-3.6.3--chagigah-26a.10",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Chagigah",
@@ -109,9 +152,9 @@
       "corpus": "bavli",
       "book": "Chagigah",
       "sectionId": "26a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Chagigah 26a:1-18"
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chagigah 26a:10"
     },
     "category": "direct-talmud",
     "sources": [
@@ -122,8 +165,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Chagigah.26a.1-18",
-    "reverseId": "p-chagigah-26a.1_18--jerusalem-talmud-chagigah-3.6.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.26a.10",
+    "reverseId": "p-chagigah-26a.10--jerusalem-talmud-chagigah-3.6.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Chagigah 3:6:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Chagigah.3.6.3.1"
+      }
+    ]
   }
 ]

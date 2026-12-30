@@ -121,10 +121,10 @@ describe('Eruvin after both commentaries (D-097)', () => {
     expect([...mhp.lists.deferred, ...tk.lists.deferred].map((d) => [d.comment, d.yerushalmi, d.needs])).toEqual([]);
   });
 
-  it('keeps the guarded pairs, and leaves out Bavli 18a:8, one line after a link that is already there', () => {
+  it('keeps the guarded pairs, credits the four parallels of D-107 to no commentary, and leaves out Bavli 18a:8, one line after a link that is already there', () => {
     for (const x of pairOf({ bavli: 'Eruvin 88a:9', yerushalmi: `${JT} 8:3:2` })) expect(x?.provenance ?? 'sefaria').toBe('sefaria');
     for (const [b, y] of [['55b:15', '3:4:5'], ['39b:5-6', '3:9:2'], ['51a:17-18', '4:8:2'], ['89a:14-16', '9:1:3']]) {
-      expect(pairOf({ bavli: `Eruvin ${b}`, yerushalmi: `${JT} ${y}` }), y).toEqual([undefined, undefined]);
+      for (const x of pairOf({ bavli: `Eruvin ${b}`, yerushalmi: `${JT} ${y}` })) expect([x?.provenance, x?.alsoAttestedBy], y).toEqual(['text-comparison', undefined]);
     }
     expect(pairOf({ bavli: 'Eruvin 18a:8', yerushalmi: `${JT} 2:4:4` })).toEqual([undefined, undefined]);
     for (const x of pairOf({ bavli: 'Eruvin 18a:7', yerushalmi: `${JT} 2:4:4` })) expect(x).toBeDefined();
