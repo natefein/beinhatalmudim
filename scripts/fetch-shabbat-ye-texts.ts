@@ -3,7 +3,7 @@
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only <group>[,<group>…]]
 //   groups: bavli, targets, snippets, berakhot, mareh-hapanim, shabbat-commentary, shabbat-cross, pesachim, pesachim-cross,
-//           eruvin-yoma-sukkah, beitzah-rosh-hashanah-taanit, kodashim-mesorat, megillah-moed-katan-chagigah-shekalim
+//           eruvin-yoma-sukkah, beitzah-rosh-hashanah-taanit, kodashim-mesorat, megillah-moed-katan-chagigah-shekalim, seder-nashim
 //
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
@@ -50,6 +50,10 @@
 //                 (D-104): 15 chapters of their Yerushalmi, Mareh HaPanim on all 18, and the Bavli amudim that no cache holds
 //                 (Shekalim has none); with Bava Batra 14a, which D-101 waits for. The amudim and the pages that Sefaria links
 //                 are read from raw/live-tractates/ and the caches, so nothing is written here by hand
+//  14. seder-nashim — the same as 13 for the seven tractates of Seder Nashim, in one run, Yevamot first (D-110): the chapters of
+//                 their Yerushalmi that no cache holds, Mareh HaPanim on all 71, the Bavli amudim that no cache holds, the pages
+//                 that Sefaria links to the Yerushalmi with the page after each, eight pages that D-103 waits for, and the pages
+//                 that the notes cite
 //
 // Requests are at least 400 ms apart and retried with back-off on 429 / 5xx; other failures are cached as
 // <file>.error.json (retry with --refetch-errors). --offline only reports what is missing. Sefaria headers come from
@@ -88,7 +92,7 @@ interface SefariaBody {
   versions?: { language?: string; versionTitle?: string; text?: unknown }[];
 }
 interface Job {
-  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross' | 'eruvin-yoma-sukkah' | 'beitzah-rosh-hashanah-taanit' | 'kodashim-mesorat' | 'megillah-moed-katan-chagigah-shekalim';
+  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross' | 'eruvin-yoma-sukkah' | 'beitzah-rosh-hashanah-taanit' | 'kodashim-mesorat' | 'megillah-moed-katan-chagigah-shekalim' | 'seder-nashim';
   label: string;
   /** Absolute cache path without ".json". */
   base: string;
@@ -845,11 +849,25 @@ const MMCS: CommentaryTractate[] = [
   { book: 'Shekalim', chapters: 8, missingChapters: [1, 2, 3, 4, 5, 6, 7, 8], amudim: null },
 ];
 
+/** The pages that eight links of Kodashim wait for (`no-text` in raw/mesorat-hashas/kodashim-pairs.json, D-103). */
+const KODASHIM_WAITING = ['Bekhorot 11b', 'Bekhorot 55b', 'Bekhorot 56b', 'Bekhorot 58b', 'Chullin 71a', 'Chullin 127a', 'Zevachim 97a', 'Zevachim 100b'];
+/** Seder Nashim (D-110). A chapter that is not missing was cached for Yefeh Einayim, with Guggenheimer's notes. */
+const NASHIM: CommentaryTractate[] = [
+  { book: 'Yevamot', chapters: 16, missingChapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], amudim: 'uncached' },
+  { book: 'Ketubot', chapters: 13, missingChapters: [1, 2, 4, 5, 6, 7, 9, 10, 11, 12], amudim: 'uncached' },
+  { book: 'Nedarim', chapters: 11, missingChapters: [1, 2, 5, 7, 9, 11], amudim: 'uncached' },
+  { book: 'Nazir', chapters: 9, missingChapters: [1, 2, 3, 4, 5, 6, 7, 8], amudim: 'uncached' },
+  { book: 'Sotah', chapters: 9, missingChapters: [1, 2, 3, 4, 6, 7, 9], amudim: 'uncached' },
+  { book: 'Gittin', chapters: 9, missingChapters: [1, 2, 3, 4, 5, 6, 7], amudim: 'uncached' },
+  { book: 'Kiddushin', chapters: 4, missingChapters: [2, 3, 4], amudim: 'uncached' },
+];
+
 /** The batches that fetch the notes on a few tractates, and then the pages that the notes cite. */
 const COMMENTARY_BATCHES: { group: Job['group']; tractates: CommentaryTractate[]; pages: string[]; linked?: boolean }[] = [
   { group: 'eruvin-yoma-sukkah', tractates: EYS, pages: [...EYS_LINKED, ...EYS_NEXT] },
   { group: 'beitzah-rosh-hashanah-taanit', tractates: BRT, pages: [...BRT_LINKED, ...BRT_NEXT, ...BRT_WAITING] },
   { group: 'megillah-moed-katan-chagigah-shekalim', tractates: MMCS, pages: ['Bava Batra 14a'], linked: true },
+  { group: 'seder-nashim', tractates: NASHIM, pages: KODASHIM_WAITING, linked: true },
 ];
 
 const guggenheimerChapter = (group: Job['group'], tractate: string, ch: number): Job => {

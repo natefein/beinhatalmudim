@@ -15,6 +15,7 @@
 //   - verifiedAlignments:   pairs whose neighbouring line matches better only because the passage quotes it (a baraita that
 //                           opens with the mishnah, linked to the discussion below it). The neighbour is named, so the
 //                           exception ends if any other line starts to match better.
+// Every gated entry must be measured: one whose text the audit does not have fails too (D-110).
 // Any other flagged entry fails, and so does a pin or an exception that is no longer needed. `question` records why the
 // pair was let in; it stays in raw/ and is never published.
 
@@ -83,8 +84,9 @@ const letters = (s: string) =>
     .replace(/[^\u05D0-\u05EA]+/g, ' ')
     .trim();
 
-export function auditGateViolations(gate: AuditGate, low: FlaggedEntry[], misaligned: FlaggedEntry[]): string[] {
-  const out: string[] = [];
+/** `unmeasured`: ids of gated entries that the audit skipped, because the text of one side is not in its cache (D-110). */
+export function auditGateViolations(gate: AuditGate, low: FlaggedEntry[], misaligned: FlaggedEntry[], unmeasured: string[] = []): string[] {
+  const out: string[] = unmeasured.map((id) => `reviewed pair is not measured, because one side has no text in the audit's cache: ${id}`);
   const lowIds = new Set(low.map((f) => f.entry.id));
   const misalignedIds = new Set(misaligned.map((f) => f.entry.id));
   const pinnedLow = new Set(gate.pinned.lowOverlap);

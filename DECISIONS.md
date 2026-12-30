@@ -2429,3 +2429,19 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - **The ring on `/connections`** no longer cuts off the label "YERUSHALMI (39)".
 - **Tests:** `tests/sitePages.test.tsx` holds the header and footer equal on the four pages in both languages, the direct load of `/about`, its counts against the rows of `/updates`, every edition and license, and the Hebrew. The x and y of each nav link were measured in a browser and are the same on the four pages, at 1440, 768, 390 and 360 px, in English and Hebrew.
 - **Reason:** The links moved from page to page, and About had grown too long for a modal. A page can be linked to, reloaded and counted.
+
+#### D-110: Seder Nashim, Starting with *Yevamot*
+
+- **Date:** 2026-12-30 (first part: the fetch and the audit gate; *Yevamot* itself follows)
+- **Extends:** D-061, D-078, D-081, D-089, D-099, D-104, D-106, D-108.
+- **Corrects:** D-106, which said that 36 older pairs need a fetch before the audit can measure them.
+- **Decision:**
+  - **Seder Nashim is next, *Yevamot* first** (user). `/updates` names it under "Coming next".
+  - **One fetch for the seven tractates.** `scripts/fetch-shabbat-ye-texts.ts --only seder-nashim`, built like the batch of D-104: 56 chapters of the Yerushalmi with Guggenheimer’s notes, *Mareh HaPanim* on all 71 chapters, and 419 Bavli pages (240 of Seder Nashim, 179 of other tractates) that no cache holds. These 546 requests are known. After them the run reads the new notes and fetches the pages that they cite. 15 of the 71 chapters are cached from the *Yefeh Einayim* work. Sefaria has *Mareh HaPanim* on every chapter of the seven tractates.
+  - **The gate measures every reviewed pair.** The audit skipped 245 of them, because the text of one side was not in its cache: the 36 pairs of D-106 between two passages of Talmud, and 209 of *Yefeh Einayim* to a Midrash, which D-106 did not mention. All of these texts were on the Mac already, from the fetches for *Yefeh Einayim*, so nothing had to be fetched. They are now in `raw/jt-cache/`: 4 pages in `bavli-pages.json` (484), 27 halakhot in `yerushalmi-other-halakhot.json`, and 145 sections in `midrash-sections.json`, which holds only the lines near a parallel. Sixteen more sections were in `raw/ye-cache/` and `raw/texts/midrash/` inside a whole chapter, and the audit now finds a section there.
+  - **A reviewed pair without a text fails the gate** (`auditGateViolations`, `unmeasured`), so this cannot happen in silence again.
+  - **Result:** 231 of the 245 pairs pass. The other 14 were read again in both texts, and each is named by its commentary and answers the same question. **Twelve new verified counterparts, 239 in all:** Ketubot 7a:1 ↔ JT Berakhot 2:6:3, and Shabbat 54b:20 ↔ JT Ketubot 13:1:2, 108a:7 ↔ Tanchuma, Lech Lecha 18:3, 114a:1 ↔ Tanchuma, Bereshit 2:2 and Shir HaShirim Rabbah 5:16:4, 115a:5 ↔ Soferim 5:14, 116a:1 ↔ Sifrei Bamidbar 84:1, 138b:9 ↔ Lekach Tov, Exodus 12:26:1, 13a:10 ↔ Sifra, Acharei Mot 13:15, 65b:4 ↔ Sifra, Shemini 9:3, 87a:9 ↔ Mekhilta, Bachodesh 3:7 and 98b:1 ↔ Bamidbar Rabbah 6:4. **Two alignment rows:** 31b:9-10 ↔ Tanchuma, Noach 1:2 and 87b:1 ↔ Seder Olam Rabbah 5:1.
+  - **JT Shekalim 3:2:6 ↔ Nedarim 49b:9-10** (user), in place of 49b:10, so that the matron, the wine and the closing verse are on the lines. The two alignment rows of 49b:10 are gone, so there are 107 rows, as before.
+- **Totals:** unchanged: **59,884** parallels in **8,755** data files; Tosefta links 11,764.
+- **Tests:** `tests/auditGate.test.ts` holds the new rows, and that a pair without a text fails. **756/756** pass, in small groups; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason:** A gate that skips a pair says nothing about it, and looks the same as a gate that passed it.

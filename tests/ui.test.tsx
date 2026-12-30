@@ -332,7 +332,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     // Coming next: exactly four roadmap bullets, no search, no completed checkboxes
     const nextSec = screen.getByRole('region', { name: 'Coming next' });
     expect(within(nextSec).getAllByRole('listitem')).toHaveLength(4);
-    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on the tractates after Seder Moed');
+    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Seder Nashim');
     expect(nextSec.textContent).toContain('Expanding Yefeh Einayim beyond Berakhot and Shabbat (2/48 → full Shas)');
     expect(nextSec.textContent).toContain('Deeper Midrash Halakhah and Aggadah parallel mining');
     expect(nextSec.textContent).toContain('Masoret HaTosefta, Gilyon HaShas');
@@ -441,7 +441,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'שקלים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית', 'מגילה', 'מועד קטן', 'חגיגה']);
     expect(he[0]!.slice(1)).toEqual(['גוגנהיימר', 'מראה הפנים', 'תוספתא כפשוטה']);
     expect(he[5]!.slice(1)).toEqual(counts('shekalim'));
-    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על המסכתות שאחרי סדר מועד');
+    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על סדר נשים');
   });
 
   it('switches /updates to pure Hebrew (RTL) with zero Latin letters in main content', async () => {

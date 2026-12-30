@@ -44,6 +44,8 @@ const PUBLIC_DATA = join(ROOT, 'public', 'data');
 const PARALLELS_DIR = join(PUBLIC_DATA, 'parallels');
 const RAW_DIR = join(ROOT, 'raw');
 const AUDIT_DIR = join(RAW_DIR, 'audits');
+/** Midrash sections in raw/jt-cache/, for the audit only. */
+export const AUDIT_ONLY_MIDRASH = 'midrash-sections.json';
 /** Hebrew lines in raw/jt-cache/ that the build never reads (D-088, D-089, D-092). A test holds that every such file is here (D-106). */
 export const AUDIT_ONLY_TEXTS = [
   'bavli-pages.json',
@@ -70,6 +72,7 @@ export const AUDIT_ONLY_TEXTS = [
   'bavli-chagigah-amudim.json',
   'yerushalmi-chagigah-halakhot.json',
   'yerushalmi-shekalim-halakhot.json',
+  'yerushalmi-other-halakhot.json',
 ];
 
 type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim' | 'mareh-hapanim' | 'guggenheimer' | 'text-comparison';
@@ -284,6 +287,7 @@ class OfflineTextStore {
   private readonly snippetCache = new Map<string, ExternalSnippet | null>();
   private readonly berakhotSectionCache = new Map<string, Section | null>();
   private auditOnlyTexts: Record<string, string[]> | null = null;
+  private midrashTexts: Record<string, string[]> | null = null;
 
   constructor() {
     // 1. Load live tractate shapes (gives 100% section lengths for live 7 tractates).
@@ -387,9 +391,30 @@ class OfflineTextStore {
   getCompanionSectionSegments(sectionRef: string): string[] | null {
     if (this.companionSegCache.has(sectionRef)) return this.companionSegCache.get(sectionRef)!;
     const full = this.companionRefToFile.get(sectionRef);
-    const segs = full ? extractV3HebrewSegments(readJson<RawV3Text>(full)) : null;
+    const segs = full ? extractV3HebrewSegments(readJson<RawV3Text>(full)) : this.sectionOfWholeChapter(sectionRef) ?? this.auditOnlyMidrash(sectionRef);
     this.companionSegCache.set(sectionRef, segs);
     return segs;
+  }
+
+  /** A section inside a longer text that is cached whole: "Kohelet Rabbah 4:9" in the file of "Kohelet Rabbah 4". */
+  private sectionOfWholeChapter(sectionRef: string): string[] | null {
+    const path: number[] = [];
+    let ref = sectionRef;
+    for (let m = ref.match(/^(.+)[ :](\d+)$/); m && !this.companionRefToFile.has(ref); m = ref.match(/^(.+)[ :](\d+)$/)) {
+      path.unshift(Number(m[2]));
+      ref = m[1]!;
+    }
+    const full = this.companionRefToFile.get(ref);
+    if (!full) return null;
+    let node: unknown = readJson<RawV3Text>(full)?.versions?.find((v) => v.language === 'he')?.text;
+    for (const n of path) node = Array.isArray(node) ? node[n - 1] : undefined;
+    return Array.isArray(node) && node.every((x) => typeof x === 'string') ? node.map((x) => plainText(cleanHebrewText(x as string))) : null;
+  }
+
+  /** Midrash sections that only this audit needs, for the reviewed pairs of Yefeh Einayim (D-110). */
+  private auditOnlyMidrash(sectionRef: string): string[] | null {
+    this.midrashTexts ??= readJson<{ pages: Record<string, string[]> }>(join(RAW_DIR, 'jt-cache', AUDIT_ONLY_MIDRASH))?.pages ?? {};
+    return this.midrashTexts[sectionRef] ?? null;
   }
 
   getStaticSnippet(snippetId: string): ExternalSnippet | null {
@@ -1159,6 +1184,8 @@ export function runCatalogAudit(opts: { report: boolean }): {
   const strongMisalign2Narrow: MisalignItem[] = [];
   const gateLow: FlaggedEntry[] = [];
   const gateMisaligned: FlaggedEntry[] = [];
+  /** Reviewed pairs that stay outside every check, because one side has no text here (D-110: none may). */
+  const gateUnmeasured = new Map<string, ParallelEntry>();
   const reviewed = new Set([...reviewedPairKeys(readReviewedPairs(RAW_DIR)), ...liveReviewedPairKeys(RAW_DIR), ...jtCrossPairKeys(RAW_DIR), ...liveMhpPairKeys(RAW_DIR), ...liveTkPairKeys(RAW_DIR), ...reviewedPairKeys({ added: [], reanchored: [...readTkReviewed(RAW_DIR).reanchored, ...readMhpReviewed(RAW_DIR).reanchored] })]);
 
   const coverageByCategory: Record<ParallelCategory, { total: number; bothCached: number }> = {
@@ -1204,6 +1231,8 @@ export function runCatalogAudit(opts: { report: boolean }): {
     coverageByCategory[entry.category].total++;
     coverageByProvenance[provenance].total++;
 
+    const gated = isGated(entry, reviewed);
+    if (gated) gateUnmeasured.set(entry.id, entry);
     const srcSegs = store.getTalmudSegments(tractate, talmud, sectionId);
     if (!srcSegs || entry.sourceRef.startSegment == null) continue;
     const s = entry.sourceRef.startSegment;
@@ -1220,6 +1249,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
     if (!tgtText) continue;
 
     ts.bothCachedCount++;
+    gateUnmeasured.delete(entry.id);
     coverageByCategory[entry.category].bothCached++;
     coverageByProvenance[provenance].bothCached++;
 
@@ -1253,7 +1283,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
       ts.lowOverlapCount++;
       if (isShortOrBp) ts.lowOverlapBoilerplate++;
       else ts.lowOverlapSubstantive++;
-      if (isGated(entry, reviewed)) gateLow.push({ entry, sourceText: srcText, targetText: tgtText });
+      if (gated) gateLow.push({ entry, sourceText: srcText, targetText: tgtText });
       lowOverlapItems.push({
         tractate,
         category: entry.category,
@@ -1371,7 +1401,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
           strongMisalign1Wide.push(best1);
         } else {
           strongMisalign1Narrow.push(best1);
-          if (isGated(entry, reviewed)) {
+          if (gated) {
             gateMisaligned.push({ entry, sourceText: srcText, targetText: tgtText, betterRef: best1.suggestedRef, betterIsLinked: linksToSameBavli(entry, best1.suggestedRef) });
           }
           ts.strongMisalign1Count++;
@@ -1659,7 +1689,7 @@ export function runCatalogAudit(opts: { report: boolean }): {
   const gateResult = {
     lowOverlap: gateLow.map((f) => f.entry.id),
     misaligned: gateMisaligned.map((f) => f.entry.id),
-    violations: auditGateViolations(gate, gateLow, gateMisaligned),
+    violations: auditGateViolations(gate, gateLow, gateMisaligned, [...gateUnmeasured.keys()]),
   };
   if (!opts.report) return gateResult;
 

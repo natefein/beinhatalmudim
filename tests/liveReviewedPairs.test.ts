@@ -551,7 +551,7 @@ describe('parallels that no source names (D-099 – D-102, D-105 – D-108)', ()
     ['Shekalim 3:1:4', 'Bekhorot 58a:19', 'D-108'],
     ['Shekalim 3:2:3', 'Pesachim 108b:2-6', 'D-108'],
     ['Shekalim 3:2:5', 'Pesachim 108b:5-7', 'D-108'],
-    ['Shekalim 3:2:6', 'Nedarim 49b:10', 'D-108'],
+    ['Shekalim 3:2:6', 'Nedarim 49b:9-10', 'D-110'],
     ['Shekalim 3:2:6', 'Berakhot 55a:6', 'D-108'],
     ['Shekalim 3:2:9', 'Menachot 103b:19-22', 'D-108'],
     ['Shekalim 3:2:9', 'Menachot 104a:1-3', 'D-108'],
