@@ -10,6 +10,7 @@ import { type DisplayMode, useDisplayMode, useHiddenCategories, useUiLang } from
 import { type ScrollAnchor, captureAnchor, restoreAnchor } from './app/scrollAnchor';
 import { type TractateId, defaultSectionForTractate, firstSectionId, getTractateSectionSummaries, isCuratedTractate, tractateIdForBookTitle } from './app/tractates';
 import { DESKTOP_QUERY, useMediaQuery } from './app/useMediaQuery';
+import { SiteAnalytics } from './app/SiteAnalytics';
 import { type ReaderLocation, openedCompanionHere, useReaderLocation } from './app/urlState';
 import { AboutDialog } from './components/AboutDialog';
 import { CompanionPane, useSelectedEntry } from './components/CompanionPane';
@@ -103,6 +104,7 @@ export function App() {
         onOpenUpdates={() => navigateUpdates()}
         onOpenConnections={() => navigateConnections()}
       />
+      <SiteAnalytics route={route} />
     </UiLangContext.Provider>
   );
 }
