@@ -106,6 +106,23 @@ describe('About page', () => {
     expect(screen.queryByRole('dialog')).toBeNull();
   });
 
+  it.each(['en', 'he'] as const)('shows every letter of each category in its legend, with both Talmuds side by side (%s)', (lang) => {
+    open('/about', lang);
+    const cells = [...document.querySelectorAll('[data-legend]')];
+    expect(cells.map((c) => [c.getAttribute('data-legend'), [...c.querySelectorAll('svg text')].map((x) => x.textContent)])).toEqual([
+      ['shared-mishnah', ['מ']],
+      ['direct-talmud', ['ב', 'י']],
+      ['tosefta', ['ת']],
+      ['midrash', ['מד']],
+    ]);
+    const talmud = [...cells[1]!.querySelectorAll('svg')];
+    expect(new Set(talmud.map((s) => s.querySelector('rect')!.outerHTML)).size).toBe(1);
+    expect(new Set(talmud.map((s) => s.getAttribute('width'))).size).toBe(1);
+    // Each letter is centred by its own ink: the short yod sits on a lower baseline than the bet, and two letters are set smaller.
+    const y = (i: number, n = 0) => Number(cells[i]!.querySelectorAll('svg text')[n]!.getAttribute('y'));
+    expect([y(0), y(1), y(1, 1), y(2), y(3)]).toEqual([20.9, 20.9, 23.1, 20.9, 19.6]);
+  });
+
   it('counts the tractates of each index from the data of /updates', async () => {
     open('/updates');
     await waitFor(() => expect(screen.getByRole('main').textContent).toContain('33 / 33'));

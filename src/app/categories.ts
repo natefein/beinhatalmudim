@@ -42,4 +42,12 @@ export function glyphFor(category: ParallelCategory, entries: ParallelEntry[] = 
   }
 }
 
+/** Every letter a category can show in the reader, for a legend: a Talmud parallel is ב or י, by the Talmud it points into. */
+export const LEGEND_GLYPHS: Record<ParallelCategory, readonly string[]> = {
+  'shared-mishnah': ['מ'],
+  'direct-talmud': ['ב', 'י'],
+  tosefta: ['ת'],
+  midrash: ['מד'],
+};
+
 // Category names and tooltip hints in both interface languages live in i18n.ts (D-022).

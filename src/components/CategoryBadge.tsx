@@ -19,6 +19,12 @@ function Shape({ shape, stroke }: { shape: BadgeShape; stroke: string }) {
   }
 }
 
+/**
+ * Baseline of each letter in the 32-unit box, measured on SBL Hebrew so that the middle of its ink is the middle of the
+ * shape (16). The letters differ in height, and `dominant-baseline: central` centres the font's line box, not the letter.
+ */
+const BASELINE: Record<string, number> = { מ: 20.9, ב: 20.9, י: 23.1, ת: 20.9, מד: 19.6, בי: 19.6 };
+
 export function CategoryBadge({ category, glyph, size = 28 }: { category: ParallelCategory; glyph: string; size?: number }) {
   const meta = CATEGORY_META[category];
   return (
@@ -26,9 +32,8 @@ export function CategoryBadge({ category, glyph, size = 28 }: { category: Parall
       <Shape shape={meta.shape} stroke={meta.color} />
       <text
         x="16"
-        y="17"
+        y={BASELINE[glyph] ?? 20.9}
         textAnchor="middle"
-        dominantBaseline="central"
         fill={meta.color}
         // SVG presentation attributes can't read CSS variables; a style can.
         style={{ fontFamily: 'var(--font-hebrew)', fontWeight: 700, fontSize: glyph.length > 1 ? 13 : 18 }}

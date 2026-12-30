@@ -2427,6 +2427,8 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - **Navigation.** `navigatePage()` opens a page at its top, and a link to the open page adds no history entry. `SiteAnalytics` counts `/about` as a page of its own. `vercel.json` already sends every path to the app.
   - **Text.** All strings of the page are in `MESSAGES` (`src/app/i18n.ts`), in English and in Hebrew without Latin letters. The user set the wording "הוא לא נבנה על ידי ספריא".
   - **The ring on `/connections`** no longer cuts off the label "YERUSHALMI (39)".
+  - **The category badges (added the same day, user).** Each letter has its own baseline in `CategoryBadge.tsx`, measured on SBL Hebrew, so that the middle of its ink is the middle of the shape. `dominant-baseline: central` centred the line box of the font, and only י stood in the middle: מ, ב and ת were about 2 units of 32 too low, and מד nearly as much. This holds wherever the badge is used.
+  - **Both letters of Talmud on `/about`.** The cell shows ב and י side by side (`LEGEND_GLYPHS` in `categories.ts`). Every cell keeps the width of two badges and centres its own in it, so the texts line up in both languages and at every width.
 - **Tests:** `tests/sitePages.test.tsx` holds the header and footer equal on the four pages in both languages, the direct load of `/about`, its counts against the rows of `/updates`, every edition and license, and the Hebrew. The x and y of each nav link were measured in a browser and are the same on the four pages, at 1440, 768, 390 and 360 px, in English and Hebrew.
 - **Reason:** The links moved from page to page, and About had grown too long for a modal. A page can be linked to, reloaded and counted.
 

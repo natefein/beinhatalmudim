@@ -4,7 +4,7 @@
 
 import { Fragment, type ReactNode, useId } from 'react';
 
-import { FILTERABLE, glyphFor } from '../app/categories';
+import { FILTERABLE, LEGEND_GLYPHS } from '../app/categories';
 import { editionWithLicense, joinedEditionTitle, joinedLicense } from '../app/editions';
 import { CONTACT_EMAIL, useI18n } from '../app/i18n';
 import { COMMENTARY_ROWS, indexProgress } from '../app/indexProgress';
@@ -128,7 +128,12 @@ export function AboutPage({
           <div className="mt-2 grid gap-px overflow-hidden rounded-md border border-rule bg-rule sm:grid-cols-2">
             {FILTERABLE.map((category) => (
               <div key={category} className="flex gap-3 bg-white px-4 py-3.5">
-                <CategoryBadge category={category} glyph={glyphFor(category)} size={26} />
+                {/* As wide as two badges in every cell, so the texts line up beside one letter or two. */}
+                <div className="flex w-14 shrink-0 justify-center gap-1" data-legend={category}>
+                  {LEGEND_GLYPHS[category].map((glyph) => (
+                    <CategoryBadge key={glyph} category={category} glyph={glyph} size={26} />
+                  ))}
+                </div>
                 <div className="text-sm">
                   <h3 className="font-semibold text-ink">{t.updatesCategoryName[category]}</h3>
                   <p className="mt-0.5 text-ink-soft">{a.categoryNote[category]}</p>
