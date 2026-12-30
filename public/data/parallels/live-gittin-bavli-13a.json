@@ -124,5 +124,44 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.1.5.1",
     "reverseId": "p-jerusalem-talmud-gittin-1.5.1--gittin-13a.5",
     "snippetId": null
+  },
+  {
+    "id": "p-gittin-13a.7--jerusalem-talmud-ketubot-11.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "13a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Gittin 13a:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "11:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Ketubot 11:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.11.1.5",
+    "reverseId": "p-jerusalem-talmud-ketubot-11.1.5--gittin-13a.7",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 11:1:5",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.11.1.5",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 11:1:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.11.1.5.1"
+      }
+    ]
   }
 ]

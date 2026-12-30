@@ -31,68 +31,6 @@
     "snippetId": null
   },
   {
-    "id": "p-bava-batra-136a.1_15--jerusalem-talmud-ketubot-4.12.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Batra",
-      "sectionId": "136a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Bava Batra 136a:1-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "4:12",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Ketubot 4:12:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.4.12.2",
-    "reverseId": "p-jerusalem-talmud-ketubot-4.12.2--bava-batra-136a.1_15",
-    "snippetId": null
-  },
-  {
-    "id": "p-bava-batra-136a.1_15--jerusalem-talmud-ketubot-9.1.12",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Batra",
-      "sectionId": "136a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Bava Batra 136a:1-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "9:1",
-      "startSegment": 12,
-      "endSegment": 12,
-      "canonicalRef": "Jerusalem Talmud Ketubot 9:1:12"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.9.1.12",
-    "reverseId": "p-jerusalem-talmud-ketubot-9.1.12--bava-batra-136a.1_15",
-    "snippetId": null
-  },
-  {
     "id": "p-bava-batra-136a.3--tosefta-ketubot-8.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -348,6 +286,37 @@
     "reverseId": "p-bava-kamma-88b.5_6--bava-batra-136a.15",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bava-batra-136a.15--jerusalem-talmud-ketubot-9.1.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "136a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Bava Batra 136a:15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "9:1",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Ketubot 9:1:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.9.1.12",
+    "reverseId": "p-jerusalem-talmud-ketubot-9.1.12--bava-batra-136a.15",
+    "snippetId": null
   },
   {
     "id": "p-bava-batra-136a.15--yevamot-36b.3_5",

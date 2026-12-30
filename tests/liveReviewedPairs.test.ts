@@ -1,4 +1,4 @@
-// Guggenheimer inside Shabbat (D-087), Pesachim (D-093), Eruvin (D-095), Yoma (D-098), Sukkah (D-099), Beitzah (D-100), Rosh Hashanah (D-101), Taanit (D-102), Megillah (D-105), Moed Katan (D-106), Chagigah (D-107) and Yevamot (D-110): the reviewed lists of a live tractate are applied
+// Guggenheimer inside Shabbat (D-087), Pesachim (D-093), Eruvin (D-095), Yoma (D-098), Sukkah (D-099), Beitzah (D-100), Rosh Hashanah (D-101), Taanit (D-102), Megillah (D-105), Moed Katan (D-106), Chagigah (D-107), Yevamot (D-110) and Ketubot (D-111): the reviewed lists of a live tractate are applied
 // exactly, no Yefeh Einayim citation is lost when a whole-amud link is narrowed, and only references are published.
 
 import { resolve } from 'node:path';
@@ -28,6 +28,7 @@ const TRACTATES = [
   { id: 'moed-katan', book: 'Moed Katan', counts: { reanchored: 98, dropped: 16, added: 4, attested: 0, rejected: 8 } },
   { id: 'chagigah', book: 'Chagigah', counts: { reanchored: 59, dropped: 7, added: 1, attested: 0, rejected: 2 } },
   { id: 'yevamot', book: 'Yevamot', counts: { reanchored: 263, dropped: 33, added: 38, attested: 0, rejected: 23 } },
+  { id: 'ketubot', book: 'Ketubot', counts: { reanchored: 198, dropped: 36, added: 47, attested: 0, rejected: 37 } },
 ].map((t) => ({ ...t, ...FILES.find((f) => f.pairs.tractate === t.id)! }));
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
@@ -56,7 +57,7 @@ const both = (bavli: string, yerushalmi: string) => {
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
 it('has one reviewed file for each tractate', () => {
-  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['beitzah-pairs.json', 'chagigah-pairs.json', 'eruvin-pairs.json', 'megillah-pairs.json', 'moed-katan-pairs.json', 'pesachim-pairs.json', 'rosh-hashanah-pairs.json', 'shabbat-pairs.json', 'sukkah-pairs.json', 'taanit-pairs.json', 'yevamot-pairs.json', 'yoma-pairs.json']);
+  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['beitzah-pairs.json', 'chagigah-pairs.json', 'eruvin-pairs.json', 'ketubot-pairs.json', 'megillah-pairs.json', 'moed-katan-pairs.json', 'pesachim-pairs.json', 'rosh-hashanah-pairs.json', 'shabbat-pairs.json', 'sukkah-pairs.json', 'taanit-pairs.json', 'yevamot-pairs.json', 'yoma-pairs.json']);
 });
 
 describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095, D-098 – D-102, D-105 – D-107)', ({ book, counts, pairs }) => {
@@ -477,6 +478,31 @@ describe('Yevamot after his notes (D-110)', () => {
   });
 });
 
+describe('Ketubot after his notes (D-111)', () => {
+  const at = (yerushalmi: string) => [...links].filter(([k]) => k.endsWith(`|Jerusalem Talmud Ketubot ${yerushalmi}`)).map(([k]) => k.split('|')[0]!);
+  const { pairs } = TRACTATES[12]!;
+  const page = (r: string) => r.split(':')[0]!;
+
+  it('leaves no link inside Ketubot on a whole page, and moves a link to another page only where the matter is there', () => {
+    const wholes = new Set([...pairs.reanchored.map((r) => r.from), ...pairs.dropped.map((d) => d.bavli)].filter((r) => / \d+[ab]:1-\d+$/.test(r)));
+    expect(wholes.size).toBeGreaterThan(100);
+    expect([...links.keys()].filter((k) => wholes.has(k.split('|')[0]!) && k.includes('|Jerusalem Talmud Ketubot '))).toEqual([]);
+    expect(pairs.reanchored.filter((r) => page(r.from) !== page(r.to)).map((r) => `${r.yerushalmi.split(' ').at(-1)} ${page(r.from)} -> ${r.to}`)).toEqual(['13:5:3 Ketubot 108b -> Ketubot 109a:2-3']);
+    expect(pairs.reanchored.filter((r) => r.toYerushalmi).map((r) => `${r.yerushalmi.split(' ').at(-1)} -> ${r.toYerushalmi!.split(' ').at(-1)} ${r.to}`).sort()).toEqual(['8:10:2 -> 8:10:1-2 Ketubot 81b:9', '9:1:1 -> 9:1:7 Ketubot 84a:2-6']);
+  });
+
+  it('corrects the links that named the wrong lines, and drops those that are on another matter', () => {
+    for (const [y, b] of [['3:5:4', '54a:3-5'], ['5:11:3', '65a:6'], ['7:8:2', '77a:3-5'], ['8:1:4', '78b:1'], ['12:3:3', '103a:25-26']] as const) {
+      expect(at(y), y).toContain(`Ketubot ${b}`);
+    }
+    expect([...at('4:14:1'), ...at('4:14:2')]).not.toContain('Ketubot 14b:12');
+  });
+
+  it('has his own pairs only where Sefaria has none', () => {
+    expect(pairs.added.map((a) => `${a.yerushalmi.split(' ').at(-1)} ${a.bavli}`)).toEqual(['1:1:4 Ketubot 9a:1-2', '1:1:9 Ketubot 9a:1', '1:4:2 Ketubot 13a:6', '1:5:3 Ketubot 12b:2-3', '1:6:2 Ketubot 9a:1', '1:8:3 Ketubot 13b:11', '1:8:3 Ketubot 15a:6', '1:9:3 Ketubot 14a:10', '2:3:3 Ketubot 20a:6', '2:4:3 Ketubot 21a:1', '2:4:6 Ketubot 26b:4', '2:5:4 Ketubot 22b:1', '2:7:3 Ketubot 26a:3', '2:9:2 Ketubot 26b:8', '2:9:6 Ketubot 27b:18', '2:10:7 Ketubot 28b:13', '3:1:2 Ketubot 29b:2', '3:1:2 Ketubot 29b:5', '3:1:6 Ketubot 32b:2-3', '3:5:2 Ketubot 39b:1', '3:9:2 Ketubot 29a:5', '3:9:2 Ketubot 40b:9-10', '4:1:6 Ketubot 43a:15-16', '4:4:3 Ketubot 46b:1', '4:4:7 Ketubot 46a:24', '4:4:9 Ketubot 33a:4-6', '4:6:5 Ketubot 48a:12', '4:8:4 Ketubot 49b:8', '4:12:2 Ketubot 96b:2', '5:4:2 Ketubot 107b:2-3', '5:5:3 Ketubot 59a:6', '5:6:5 Ketubot 61a:3', '5:7:2 Ketubot 61b:11-12', '5:7:3 Ketubot 61b:17', '5:7:5 Ketubot 48a:1', '5:10:2 Ketubot 65b:3-4', '7:9:3 Ketubot 77b:3', '8:5:2 Ketubot 84a:7', '8:8:2 Ketubot 80a:1', '9:1:2 Ketubot 95a:3', '9:1:7 Ketubot 56a:16', '9:1:7 Ketubot 83b:15', '9:9:2 Ketubot 89a:5-7', '10:2:4 Ketubot 91b:1', '11:1:4 Ketubot 58b:4', '11:2:5 Ketubot 96a:12', '13:3:4 Ketubot 43a:7-8']);
+  });
+});
+
 describe('parallels that no source names (D-099 – D-102, D-105 – D-108, D-110)', () => {
   const files = readTextComparisonPairs(RAW);
   const PAIRS = [
@@ -636,10 +662,19 @@ describe('parallels that no source names (D-099 – D-102, D-105 – D-108, D-11
     ['Yevamot 10:7:6', 'Kiddushin 16b:2', 'D-110'],
     ['Yevamot 15:3:3', 'Yevamot 117a:2-3', 'D-110'],
     ['Yevamot 16:3:2', 'Yevamot 120a:10-11', 'D-110'],
+    ['Ketubot 1:2:2', 'Kiddushin 11b:6-7', 'D-111'],
+    ['Ketubot 3:1:16', 'Ketubot 30a:5', 'D-111'],
+    ['Ketubot 3:1:16', 'Megillah 7b:17-18', 'D-111'],
+    ['Ketubot 5:1:4', 'Ketubot 102a:2', 'D-111'],
+    ['Ketubot 5:1:5', 'Ketubot 102b:3-4', 'D-111'],
+    ['Ketubot 9:5:3', 'Gittin 29a:17', 'D-111'],
+    ['Ketubot 12:3:3', 'Ketubot 103b:2', 'D-111'],
+    ['Ketubot 12:3:6', 'Ketubot 103b:4', 'D-111'],
+    ['Ketubot 12:5:2', 'Ketubot 104a:17', 'D-111'],
   ] as const;
 
   it('holds only the pairs that were approved by name, with references and no prose', () => {
-    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/chagigah-pairs.json', 'text-comparison/eruvin-pairs.json', 'text-comparison/megillah-pairs.json', 'text-comparison/moed-katan-pairs.json', 'text-comparison/pesachim-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/shekalim-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json', 'text-comparison/yevamot-pairs.json', 'text-comparison/yoma-pairs.json']);
+    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/chagigah-pairs.json', 'text-comparison/eruvin-pairs.json', 'text-comparison/ketubot-pairs.json', 'text-comparison/megillah-pairs.json', 'text-comparison/moed-katan-pairs.json', 'text-comparison/pesachim-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/shekalim-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json', 'text-comparison/yevamot-pairs.json', 'text-comparison/yoma-pairs.json']);
     for (const { pairs } of files) {
       const own = PAIRS.filter(([y]) => y.toLowerCase().replace(' ', '-').startsWith(pairs.tractate));
       expect(pairs.added).toHaveLength(own.length);

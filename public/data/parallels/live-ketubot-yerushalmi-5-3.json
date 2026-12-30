@@ -67,7 +67,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.5.1.2"
   },
   {
-    "id": "p-jerusalem-talmud-ketubot-5.3.2--ketubot-57b.1_16",
+    "id": "p-jerusalem-talmud-ketubot-5.3.2--ketubot-57b.7_10",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Ketubot",
@@ -80,9 +80,9 @@
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "57b",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Ketubot 57b:1-16"
+      "startSegment": 7,
+      "endSegment": 10,
+      "canonicalRef": "Ketubot 57b:7-10"
     },
     "category": "direct-talmud",
     "sources": [
@@ -93,9 +93,21 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Ketubot.57b.1-16",
-    "reverseId": "p-ketubot-57b.1_16--jerusalem-talmud-ketubot-5.3.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.57b.7-10",
+    "reverseId": "p-ketubot-57b.7_10--jerusalem-talmud-ketubot-5.3.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Ketubot 5:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.5.1.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 5:3:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.5.3.2.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-ketubot-5.3.2--tosefta-ketubot-lieberman-5.1",
@@ -127,7 +139,46 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Ketubot_(Lieberman).5.1",
     "reverseId": null,
-    "snippetId": "Tosefta Ketubot (Lieberman) 5:1"
+    "snippetId": "Tosefta Ketubot (Lieberman) 5:1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Ketubot 5:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.5.1.1"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-ketubot-5.3.3--ketubot-2a.6_7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "5:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Ketubot 5:3:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "2a",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Ketubot 2a:6-7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.2a.6-7",
+    "reverseId": "p-ketubot-2a.6_7--jerusalem-talmud-ketubot-5.3.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Ketubot 5:3:3:2",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.5.3.3.2"
   },
   {
     "id": "p-jerusalem-talmud-ketubot-5.3.4--ketubot-58a.5",
@@ -192,7 +243,19 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Ketubot.58a.6",
     "reverseId": "p-ketubot-58a.6--jerusalem-talmud-ketubot-5.3.4",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Ketubot 5:1:9",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.5.1.9"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 5:3:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.5.3.4.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-ketubot-5.3.4--tosefta-ketubot-lieberman-5.1",

@@ -32,37 +32,6 @@
     "snippetId": null
   },
   {
-    "id": "p-yevamot-111b.1_22--jerusalem-talmud-ketubot-1.4.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "111b",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Yevamot 111b:1-22"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "1:4",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Ketubot 1:4:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.1.4.5",
-    "reverseId": "p-jerusalem-talmud-ketubot-1.4.5--yevamot-111b.1_22",
-    "snippetId": null
-  },
-  {
     "id": "p-yevamot-111b.2--tosefta-yevamot-lieberman-13.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -258,6 +227,37 @@
     "snippetId": null
   },
   {
+    "id": "p-yevamot-111b.11--jerusalem-talmud-ketubot-1.4.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "111b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Yevamot 111b:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "1:4",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Ketubot 1:4:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.1.4.5",
+    "reverseId": "p-jerusalem-talmud-ketubot-1.4.5--yevamot-111b.11",
+    "snippetId": null
+  },
+  {
     "id": "p-yevamot-111b.11--tosefta-yevamot-13.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -386,5 +386,44 @@
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Yevamot 13:14:2",
     "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.13.14.2"
+  },
+  {
+    "id": "p-yevamot-111b.20_21--jerusalem-talmud-ketubot-1.4.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "111b",
+      "startSegment": 20,
+      "endSegment": 21,
+      "canonicalRef": "Yevamot 111b:20-21"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "1:4",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Ketubot 1:4:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.1.4.5",
+    "reverseId": "p-jerusalem-talmud-ketubot-1.4.5--yevamot-111b.20_21",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Ketubot 1:4:5:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.1.4.5.1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Ketubot 1:4:9",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.1.4.9"
+      }
+    ]
   }
 ]

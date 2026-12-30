@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-ketubot-28b.1_14--jerusalem-talmud-ketubot-2.10.3",
+    "id": "p-ketubot-28b.1_2--jerusalem-talmud-ketubot-2.10.3",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "28b",
       "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Ketubot 28b:1-14"
+      "endSegment": 2,
+      "canonicalRef": "Ketubot 28b:1-2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,38 +27,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.10.3",
-    "reverseId": "p-jerusalem-talmud-ketubot-2.10.3--ketubot-28b.1_14",
-    "snippetId": null
-  },
-  {
-    "id": "p-ketubot-28b.1_14--jerusalem-talmud-ketubot-2.7.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "28b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Ketubot 28b:1-14"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "2:7",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Ketubot 2:7:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.7.4",
-    "reverseId": "p-jerusalem-talmud-ketubot-2.7.4--ketubot-28b.1_14",
+    "reverseId": "p-jerusalem-talmud-ketubot-2.10.3--ketubot-28b.1_2",
     "snippetId": null
   },
   {
@@ -219,6 +188,37 @@
     "reverseId": "p-chullin-7a.8--ketubot-28b.4",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-ketubot-28b.4--jerusalem-talmud-ketubot-2.7.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "28b",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Ketubot 28b:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "2:7",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Ketubot 2:7:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.7.4",
+    "reverseId": "p-jerusalem-talmud-ketubot-2.7.4--ketubot-28b.4",
+    "snippetId": null
   },
   {
     "id": "p-ketubot-28b.4_5--gittin-7a.3_4",
@@ -424,6 +424,45 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Ketubot 3:3:10",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.3.3.10"
+      }
+    ]
+  },
+  {
+    "id": "p-ketubot-28b.13--jerusalem-talmud-ketubot-2.10.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "28b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Ketubot 28b:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "2:10",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Ketubot 2:10:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.10.7",
+    "reverseId": "p-jerusalem-talmud-ketubot-2.10.7--ketubot-28b.13",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 2:10:7",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.10.7",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Ketubot 3:3:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.3.3.2"
       }
     ]
   }

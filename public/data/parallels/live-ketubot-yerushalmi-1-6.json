@@ -32,7 +32,39 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-ketubot-1.6.3--ketubot-12b.1_12",
+    "id": "p-jerusalem-talmud-ketubot-1.6.2--ketubot-9a.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "1:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Ketubot 1:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "9a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Ketubot 9a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.9a.1",
+    "reverseId": "p-ketubot-9a.1--jerusalem-talmud-ketubot-1.6.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 1:6:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.1.6.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-ketubot-1.6.3--ketubot-12b.7_8",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Ketubot",
@@ -45,9 +77,9 @@
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "12b",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Ketubot 12b:1-12"
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Ketubot 12b:7-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,9 +90,41 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Ketubot.12b.1-12",
-    "reverseId": "p-ketubot-12b.1_12--jerusalem-talmud-ketubot-1.6.3",
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.12b.7-8",
+    "reverseId": "p-ketubot-12b.7_8--jerusalem-talmud-ketubot-1.6.3",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-ketubot-1.6.3--ketubot-75b.6_7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "1:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Ketubot 1:6:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "75b",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Ketubot 75b:6-7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.75b.6-7",
+    "reverseId": "p-ketubot-75b.6_7--jerusalem-talmud-ketubot-1.6.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Ketubot 1:6:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.1.6.3.1"
   },
   {
     "id": "p-jerusalem-talmud-ketubot-1.6.3--tosefta-ketubot-lieberman-7.10",

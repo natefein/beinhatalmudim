@@ -1,98 +1,5 @@
 [
   {
-    "id": "p-ketubot-67a.1_13--jerusalem-talmud-ketubot-10.3.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "67a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Ketubot 67a:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "10:3",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Ketubot 10:3:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.10.3.2",
-    "reverseId": "p-jerusalem-talmud-ketubot-10.3.2--ketubot-67a.1_13",
-    "snippetId": null
-  },
-  {
-    "id": "p-ketubot-67a.1_13--jerusalem-talmud-ketubot-6.3.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "67a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Ketubot 67a:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "6:3",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Ketubot 6:3:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.6.3.3",
-    "reverseId": "p-jerusalem-talmud-ketubot-6.3.3--ketubot-67a.1_13",
-    "snippetId": null
-  },
-  {
-    "id": "p-ketubot-67a.1_13--jerusalem-talmud-ketubot-6.4.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "67a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Ketubot 67a:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "6:4",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Ketubot 6:4:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.6.4.3",
-    "reverseId": "p-jerusalem-talmud-ketubot-6.4.3--ketubot-67a.1_13",
-    "snippetId": null
-  },
-  {
     "id": "p-ketubot-67a.1_13--jerusalem-talmud-kiddushin-1.6.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -201,6 +108,49 @@
     ]
   },
   {
+    "id": "p-ketubot-67a.3_5--jerusalem-talmud-ketubot-6.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "67a",
+      "startSegment": 3,
+      "endSegment": 5,
+      "canonicalRef": "Ketubot 67a:3-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "6:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Ketubot 6:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.6.3.3",
+    "reverseId": "p-jerusalem-talmud-ketubot-6.3.3--ketubot-67a.3_5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Ketubot 6:5:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.6.5.3"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 6:3:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.6.3.3.1"
+      }
+    ]
+  },
+  {
     "id": "p-ketubot-67a.4--tosefta-ketubot-6.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -231,6 +181,75 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Ketubot.6.2",
     "reverseId": null,
     "snippetId": "Tosefta Ketubot 6:2"
+  },
+  {
+    "id": "p-ketubot-67a.9--jerusalem-talmud-ketubot-10.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "67a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Ketubot 67a:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "10:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Ketubot 10:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.10.3.2",
+    "reverseId": "p-jerusalem-talmud-ketubot-10.3.2--ketubot-67a.9",
+    "snippetId": null
+  },
+  {
+    "id": "p-ketubot-67a.9--jerusalem-talmud-ketubot-6.4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "67a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Ketubot 67a:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "6:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Ketubot 6:4:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.6.4.3",
+    "reverseId": "p-jerusalem-talmud-ketubot-6.4.3--ketubot-67a.9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Ketubot 6:6:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.6.6.2"
+      }
+    ]
   },
   {
     "id": "p-ketubot-67a.11--jerusalem-talmud-ketubot-6.5.1",

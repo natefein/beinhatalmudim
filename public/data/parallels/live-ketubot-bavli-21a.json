@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-ketubot-21a.1_15--jerusalem-talmud-ketubot-2.4.3",
+    "id": "p-ketubot-21a.1--jerusalem-talmud-ketubot-2.4.3",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "21a",
       "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Ketubot 21a:1-15"
+      "endSegment": 1,
+      "canonicalRef": "Ketubot 21a:1"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -21,45 +21,15 @@
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.4.3",
-    "reverseId": "p-jerusalem-talmud-ketubot-2.4.3--ketubot-20b.1_8",
-    "snippetId": null
-  },
-  {
-    "id": "p-ketubot-21a.1_15--jerusalem-talmud-ketubot-2.4.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "21a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Ketubot 21a:1-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "2:4",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Ketubot 2:4:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.4.5",
-    "reverseId": "p-jerusalem-talmud-ketubot-2.4.5--ketubot-21a.1_15",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-ketubot-2.4.3--ketubot-21a.1",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 2:4:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.4.3"
   },
   {
     "id": "p-ketubot-21a.1_15--jerusalem-talmud-sanhedrin-3.12.4",
@@ -122,6 +92,44 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Terumot.3.1.5",
     "reverseId": "p-jerusalem-talmud-terumot-3.1.5--ketubot-21a.1_15",
     "snippetId": null
+  },
+  {
+    "id": "p-ketubot-21a.6--jerusalem-talmud-ketubot-2.4.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "21a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Ketubot 21a:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "2:4",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Ketubot 2:4:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.4.5",
+    "reverseId": "p-jerusalem-talmud-ketubot-2.4.5--ketubot-21a.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 2:4:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.2.4.5.1"
+      }
+    ]
   },
   {
     "id": "p-ketubot-21a.6_7--jerusalem-talmud-rosh-hashanah-2.1.3",

@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-ketubot-56a.1_18--jerusalem-talmud-ketubot-5.1.2",
+    "id": "p-ketubot-56a.7--jerusalem-talmud-ketubot-5.1.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "56a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Ketubot 56a:1-18"
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Ketubot 56a:7"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,7 +27,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.5.1.2",
-    "reverseId": "p-jerusalem-talmud-ketubot-5.1.2--ketubot-56a.1_18",
+    "reverseId": "p-jerusalem-talmud-ketubot-5.1.2--ketubot-56a.7",
     "snippetId": null
   },
   {
@@ -59,7 +59,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.5.1.6",
     "reverseId": "p-jerusalem-talmud-ketubot-5.1.6--ketubot-56a.7",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 5:1:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.5.1.6.1"
+      }
+    ]
   },
   {
     "id": "p-ketubot-56a.15_16--bava-batra-126b.6_7",
@@ -157,6 +164,38 @@
     "reverseId": "p-kiddushin-19b.13--ketubot-56a.15_16",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-ketubot-56a.16--jerusalem-talmud-ketubot-9.1.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "56a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Ketubot 56a:16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "9:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Ketubot 9:1:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.9.1.7",
+    "reverseId": "p-jerusalem-talmud-ketubot-9.1.7--ketubot-56a.16",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 9:1:7",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.9.1.7"
   },
   {
     "id": "p-ketubot-56a.16--tosefta-kiddushin-3.9",

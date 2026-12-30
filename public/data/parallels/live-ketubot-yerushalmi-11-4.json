@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-ketubot-11.4.2--ketubot-98a.1_15",
+    "id": "p-jerusalem-talmud-ketubot-11.4.2--bava-metzia-56b.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Ketubot",
@@ -43,23 +43,63 @@
     },
     "targetRef": {
       "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "98a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Ketubot 98a:1-15"
+      "book": "Bava Metzia",
+      "sectionId": "56b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Bava Metzia 56b:2"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Ketubot.98a.1-15",
-    "reverseId": "p-ketubot-98a.1_15--jerusalem-talmud-ketubot-11.4.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.56b.2",
+    "reverseId": "p-bava-metzia-56b.2--jerusalem-talmud-ketubot-11.4.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 11:4:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.11.4.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-ketubot-11.4.2--bava-metzia-57a.4_5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "11:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Ketubot 11:4:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "57a",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Bava Metzia 57a:4-5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.57a.4-5",
+    "reverseId": "p-bava-metzia-57a.4_5--jerusalem-talmud-ketubot-11.4.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 11:4:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.11.4.2",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 11:4:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.11.4.2.1"
+      }
+    ]
   }
 ]

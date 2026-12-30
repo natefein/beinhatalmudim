@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-ketubot-47b.1_11--jerusalem-talmud-ketubot-5.7.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "47b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Ketubot 47b:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "5:7",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Ketubot 5:7:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.5.7.5",
-    "reverseId": "p-jerusalem-talmud-ketubot-5.7.5--ketubot-47b.1_11",
-    "snippetId": null
-  },
-  {
     "id": "p-ketubot-47b.10--tosefta-rosh-hashanah-2.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -61,6 +30,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Rosh_Hashanah.2.2",
     "reverseId": null,
     "snippetId": "Tosefta Rosh Hashanah 2:2"
+  },
+  {
+    "id": "p-ketubot-47b.10_11--jerusalem-talmud-ketubot-5.7.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "47b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Ketubot 47b:10-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "5:7",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Ketubot 5:7:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.5.7.5",
+    "reverseId": "p-jerusalem-talmud-ketubot-5.7.5--ketubot-47b.10_11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 5:7:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.5.7.5.1"
+      }
+    ]
   },
   {
     "id": "p-ketubot-47b.11--bamidbar-rabbah-9.7",

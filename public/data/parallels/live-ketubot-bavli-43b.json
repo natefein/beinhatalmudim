@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-ketubot-43b.1_13--jerusalem-talmud-ketubot-4.2.3",
+    "id": "p-ketubot-43b.1_2--jerusalem-talmud-ketubot-4.2.3",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "43b",
       "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Ketubot 43b:1-13"
+      "endSegment": 2,
+      "canonicalRef": "Ketubot 43b:1-2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,38 +27,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.4.2.3",
-    "reverseId": "p-jerusalem-talmud-ketubot-4.2.3--ketubot-43b.1_13",
-    "snippetId": null
-  },
-  {
-    "id": "p-ketubot-43b.1_13--jerusalem-talmud-ketubot-9.10.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "43b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Ketubot 43b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "9:10",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Ketubot 9:10:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.9.10.2",
-    "reverseId": "p-jerusalem-talmud-ketubot-9.10.2--ketubot-43b.1_13",
+    "reverseId": "p-jerusalem-talmud-ketubot-4.2.3--ketubot-43b.1_2",
     "snippetId": null
   },
   {
@@ -123,6 +92,37 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.4.3.1",
     "reverseId": "p-jerusalem-talmud-ketubot-4.3.1--ketubot-43b.3",
+    "snippetId": null
+  },
+  {
+    "id": "p-ketubot-43b.10--jerusalem-talmud-ketubot-9.10.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "43b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Ketubot 43b:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "9:10",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Ketubot 9:10:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.9.10.2",
+    "reverseId": "p-jerusalem-talmud-ketubot-9.10.2--ketubot-43b.10",
     "snippetId": null
   }
 ]

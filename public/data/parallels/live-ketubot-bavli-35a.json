@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-ketubot-35a.1_6--jerusalem-talmud-ketubot-3.3.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "35a",
-      "startSegment": 1,
-      "endSegment": 6,
-      "canonicalRef": "Ketubot 35a:1-6"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "3:3",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Ketubot 3:3:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.3.3.3",
-    "reverseId": "p-jerusalem-talmud-ketubot-3.3.3--ketubot-35a.1_6",
-    "snippetId": null
-  },
-  {
     "id": "p-ketubot-35a.1_6--jerusalem-talmud-terumot-7.1.13",
     "sourceRef": {
       "corpus": "bavli",
@@ -187,6 +156,44 @@
     "sefariaUrl": "https://www.sefaria.org/Mekhilta_DeRabbi_Shimon_Ben_Yochai.21.15",
     "reverseId": null,
     "snippetId": "Mekhilta DeRabbi Shimon Ben Yochai 21:15"
+  },
+  {
+    "id": "p-ketubot-35a.3_5--jerusalem-talmud-ketubot-3.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "35a",
+      "startSegment": 3,
+      "endSegment": 5,
+      "canonicalRef": "Ketubot 35a:3-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "3:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Ketubot 3:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.3.3.3",
+    "reverseId": "p-jerusalem-talmud-ketubot-3.3.3--ketubot-35a.3_5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 3:3:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.3.3.3.1"
+      }
+    ]
   },
   {
     "id": "p-ketubot-35a.5--jerusalem-talmud-shabbat-2.5.5",

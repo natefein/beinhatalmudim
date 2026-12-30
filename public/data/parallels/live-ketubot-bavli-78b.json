@@ -1,5 +1,43 @@
 [
   {
+    "id": "p-ketubot-78b.1--jerusalem-talmud-ketubot-8.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "78b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Ketubot 78b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "8:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Ketubot 8:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.8.1.4",
+    "reverseId": "p-jerusalem-talmud-ketubot-8.1.4--ketubot-78b.1",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Ketubot 8:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.8.1.1"
+      }
+    ]
+  },
+  {
     "id": "p-ketubot-78b.1--tosefta-ketubot-8.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,37 +68,6 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Ketubot.8.1",
     "reverseId": null,
     "snippetId": "Tosefta Ketubot 8:1"
-  },
-  {
-    "id": "p-ketubot-78b.1_12--jerusalem-talmud-ketubot-8.3.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "78b",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Ketubot 78b:1-12"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "8:3",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Ketubot 8:3:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.8.3.2",
-    "reverseId": "p-jerusalem-talmud-ketubot-8.3.2--ketubot-78b.1_12",
-    "snippetId": null
   },
   {
     "id": "p-ketubot-78b.2--jerusalem-talmud-ketubot-8.2.2",
@@ -94,7 +101,14 @@
     "snippetId": null,
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Ketubot 8:1:2",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.8.1.2"
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.8.1.2",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 8:2:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.8.2.2.1"
+      }
+    ]
   },
   {
     "id": "p-ketubot-78b.3--tosefta-ketubot-lieberman-8.1",
@@ -165,37 +179,6 @@
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Zuta;_Midrashah_shel_Lod,_Mishnayot_in_Sifrei_Zuta.82",
     "reverseId": null,
     "snippetId": "Sifrei Zuta; Midrashah shel Lod, Mishnayot in Sifrei Zuta 82"
-  },
-  {
-    "id": "p-ketubot-78b.7--jerusalem-talmud-ketubot-8.1.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "78b",
-      "startSegment": 7,
-      "endSegment": 7,
-      "canonicalRef": "Ketubot 78b:7"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "8:1",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Ketubot 8:1:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.8.1.4",
-    "reverseId": "p-jerusalem-talmud-ketubot-8.1.4--ketubot-78b.7",
-    "snippetId": null
   },
   {
     "id": "p-ketubot-78b.7--jerusalem-talmud-ketubot-8.2.2",
@@ -271,6 +254,49 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Ketubot 8:1:4",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.8.1.4"
+      }
+    ]
+  },
+  {
+    "id": "p-ketubot-78b.10_11--jerusalem-talmud-ketubot-8.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "78b",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Ketubot 78b:10-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "8:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Ketubot 8:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.8.3.2",
+    "reverseId": "p-jerusalem-talmud-ketubot-8.3.2--ketubot-78b.10_11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Ketubot 8:1:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.8.1.5"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 8:3:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.8.3.2.1"
       }
     ]
   }

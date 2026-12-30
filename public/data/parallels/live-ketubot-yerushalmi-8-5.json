@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-ketubot-8.5.2--bekhorot-52b.1_18",
+    "id": "p-jerusalem-talmud-ketubot-8.5.2--bekhorot-52b.15",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Ketubot",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Bekhorot",
       "sectionId": "52b",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Bekhorot 52b:1-18"
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Bekhorot 52b:15"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,8 +58,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Bekhorot.52b.1-18",
-    "reverseId": "p-bekhorot-52b.1_18--jerusalem-talmud-ketubot-8.5.2",
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.52b.15",
+    "reverseId": "p-bekhorot-52b.15--jerusalem-talmud-ketubot-8.5.2",
     "snippetId": null
   },
   {
@@ -91,7 +91,46 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Gittin.47b.9",
     "reverseId": "p-gittin-47b.9--jerusalem-talmud-ketubot-8.5.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 8:5:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.8.5.2.1"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-ketubot-8.5.2--ketubot-84a.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "8:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Ketubot 8:5:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "84a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Ketubot 84a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.84a.7",
+    "reverseId": "p-ketubot-84a.7--jerusalem-talmud-ketubot-8.5.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 8:5:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.8.5.2"
   },
   {
     "id": "p-jerusalem-talmud-ketubot-8.5.2--sifrei-bamidbar-91",

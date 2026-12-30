@@ -1,13 +1,45 @@
 [
   {
-    "id": "p-ketubot-80a.1_13--jerusalem-talmud-ketubot-8.8.2",
+    "id": "p-ketubot-80a.1--jerusalem-talmud-ketubot-8.8.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "80a",
       "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Ketubot 80a:1-13"
+      "endSegment": 1,
+      "canonicalRef": "Ketubot 80a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "8:8",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Ketubot 8:8:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.8.8.2",
+    "reverseId": "p-jerusalem-talmud-ketubot-8.8.2--ketubot-80a.1",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 8:8:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.8.8.2"
+  },
+  {
+    "id": "p-ketubot-80a.7_8--jerusalem-talmud-ketubot-8.8.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "80a",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Ketubot 80a:7-8"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,7 +59,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.8.8.2",
-    "reverseId": "p-jerusalem-talmud-ketubot-8.8.2--ketubot-80a.1_13",
+    "reverseId": "p-jerusalem-talmud-ketubot-8.8.2--ketubot-80a.7_8",
     "snippetId": null
   }
 ]

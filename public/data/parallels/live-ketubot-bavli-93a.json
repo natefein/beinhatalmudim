@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-ketubot-93a.1_17--jerusalem-talmud-ketubot-10.4.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "93a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Ketubot 93a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "10:4",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Ketubot 10:4:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.10.4.3",
-    "reverseId": "p-jerusalem-talmud-ketubot-10.4.3--ketubot-93a.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-ketubot-93a.3_5--jerusalem-talmud-ketubot-10.4.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -61,6 +30,44 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.10.4.1",
     "reverseId": "p-jerusalem-talmud-ketubot-10.4.1--ketubot-93a.3_5",
     "snippetId": null
+  },
+  {
+    "id": "p-ketubot-93a.7--jerusalem-talmud-ketubot-10.4.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "93a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Ketubot 93a:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "10:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Ketubot 10:4:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.10.4.3",
+    "reverseId": "p-jerusalem-talmud-ketubot-10.4.3--ketubot-93a.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 10:4:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.10.4.3.1"
+      }
+    ]
   },
   {
     "id": "p-ketubot-93a.17--tosefta-ketubot-lieberman-10.4",

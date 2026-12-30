@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-bava-kamma-71b.1_19--jerusalem-talmud-ketubot-4.1.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Kamma",
-      "sectionId": "71b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Bava Kamma 71b:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "4:1",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Ketubot 4:1:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.4.1.6",
-    "reverseId": "p-jerusalem-talmud-ketubot-4.1.6--bava-kamma-71b.1_19",
-    "snippetId": null
-  },
-  {
     "id": "p-bava-kamma-71b.8--tosefta-bava-kamma-lieberman-5.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -64,5 +33,43 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Bava Kamma 5:4:8",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Kamma.5.4.8"
+  },
+  {
+    "id": "p-bava-kamma-71b.15_17--jerusalem-talmud-ketubot-4.1.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "71b",
+      "startSegment": 15,
+      "endSegment": 17,
+      "canonicalRef": "Bava Kamma 71b:15-17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "4:1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Ketubot 4:1:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.4.1.6",
+    "reverseId": "p-jerusalem-talmud-ketubot-4.1.6--bava-kamma-71b.15_17",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 4:1:6:3",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.4.1.6.3"
+      }
+    ]
   }
 ]

@@ -31,37 +31,6 @@
     "snippetId": null
   },
   {
-    "id": "p-bava-batra-144a.1_9--jerusalem-talmud-ketubot-5.1.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Batra",
-      "sectionId": "144a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Bava Batra 144a:1-9"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "5:1",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Ketubot 5:1:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.5.1.4",
-    "reverseId": "p-jerusalem-talmud-ketubot-5.1.4--bava-batra-144a.1_9",
-    "snippetId": null
-  },
-  {
     "id": "p-bava-batra-144a.2--jerusalem-talmud-bava-batra-9.3.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -94,5 +63,75 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Bava Batra 10:4:2",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Batra.10.4.2"
+  },
+  {
+    "id": "p-bava-batra-144a.6--jerusalem-talmud-ketubot-12.2.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "144a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Bava Batra 144a:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "12:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Ketubot 12:2:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.12.2.3",
+    "reverseId": "p-jerusalem-talmud-ketubot-12.2.3--bava-batra-144a.6",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 12:2:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.12.2.3"
+  },
+  {
+    "id": "p-bava-batra-144a.6_8--jerusalem-talmud-ketubot-5.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "144a",
+      "startSegment": 6,
+      "endSegment": 8,
+      "canonicalRef": "Bava Batra 144a:6-8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "5:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Ketubot 5:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.5.1.4",
+    "reverseId": "p-jerusalem-talmud-ketubot-5.1.4--bava-batra-144a.6_8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 5:1:4:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.5.1.4.2"
+      }
+    ]
   }
 ]

@@ -125,37 +125,6 @@
     "snippetId": null
   },
   {
-    "id": "p-ketubot-18b.1_7--jerusalem-talmud-ketubot-2.3.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "18b",
-      "startSegment": 1,
-      "endSegment": 7,
-      "canonicalRef": "Ketubot 18b:1-7"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "2:3",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Ketubot 2:3:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.3.2",
-    "reverseId": "p-jerusalem-talmud-ketubot-2.3.2--ketubot-18b.1_7",
-    "snippetId": null
-  },
-  {
     "id": "p-ketubot-18b.3--jerusalem-talmud-ketubot-2.3.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -186,6 +155,44 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.3.1",
     "reverseId": "p-jerusalem-talmud-ketubot-2.3.1--ketubot-18b.3",
     "snippetId": null
+  },
+  {
+    "id": "p-ketubot-18b.3_5--jerusalem-talmud-ketubot-2.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "18b",
+      "startSegment": 3,
+      "endSegment": 5,
+      "canonicalRef": "Ketubot 18b:3-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "2:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Ketubot 2:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.3.2",
+    "reverseId": "p-jerusalem-talmud-ketubot-2.3.2--ketubot-18b.3_5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Ketubot 2:1:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Ketubot.2.1.4"
+      }
+    ]
   },
   {
     "id": "p-ketubot-18b.5--jerusalem-talmud-sheviit-10.3.3",

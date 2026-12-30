@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-ketubot-19b.1_11--jerusalem-talmud-ketubot-2.3.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "19b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Ketubot 19b:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Ketubot",
-      "sectionId": "2:3",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Ketubot 2:3:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.3.3",
-    "reverseId": "p-jerusalem-talmud-ketubot-2.3.3--ketubot-19b.1_11",
-    "snippetId": null
-  },
-  {
     "id": "p-ketubot-19b.2--jerusalem-talmud-ketubot-2.3.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -59,7 +28,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.3.5",
     "reverseId": "p-jerusalem-talmud-ketubot-2.3.5--ketubot-19b.2",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 2:3:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.2.3.5.1"
+      }
+    ]
   },
   {
     "id": "p-ketubot-19b.5--bava-batra-48b.9",
@@ -124,5 +100,36 @@
     "reverseId": "p-ketubot-22b.5_6--ketubot-19b.7_8",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-ketubot-19b.9--jerusalem-talmud-ketubot-2.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "19b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Ketubot 19b:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Ketubot",
+      "sectionId": "2:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Ketubot 2:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.3.3",
+    "reverseId": "p-jerusalem-talmud-ketubot-2.3.3--ketubot-19b.9",
+    "snippetId": null
   }
 ]
