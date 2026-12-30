@@ -44,8 +44,8 @@ const PUBLIC_DATA = join(ROOT, 'public', 'data');
 const PARALLELS_DIR = join(PUBLIC_DATA, 'parallels');
 const RAW_DIR = join(ROOT, 'raw');
 const AUDIT_DIR = join(RAW_DIR, 'audits');
-/** Hebrew lines in raw/jt-cache/ that the build never reads (D-088, D-089, D-092). */
-const AUDIT_ONLY_TEXTS = [
+/** Hebrew lines in raw/jt-cache/ that the build never reads (D-088, D-089, D-092). A test holds that every such file is here (D-106). */
+export const AUDIT_ONLY_TEXTS = [
   'bavli-pages.json',
   'bavli-shabbat-amudim.json',
   'yerushalmi-shabbat-halakhot.json',
@@ -63,6 +63,10 @@ const AUDIT_ONLY_TEXTS = [
   'yerushalmi-rosh-hashanah-halakhot.json',
   'bavli-taanit-amudim.json',
   'yerushalmi-taanit-halakhot.json',
+  'bavli-megillah-amudim.json',
+  'yerushalmi-megillah-halakhot.json',
+  'bavli-moed-katan-amudim.json',
+  'yerushalmi-moed-katan-halakhot.json',
 ];
 
 type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim' | 'mareh-hapanim' | 'guggenheimer' | 'text-comparison';

@@ -133,7 +133,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Moed_Katan.1.8.2"
   },
   {
-    "id": "p-jerusalem-talmud-moed-katan-1.5.2--moed-katan-7a.1_15",
+    "id": "p-jerusalem-talmud-moed-katan-1.5.2--moed-katan-7a.13_14",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Moed Katan",
@@ -146,9 +146,9 @@
       "corpus": "bavli",
       "book": "Moed Katan",
       "sectionId": "7a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Moed Katan 7a:1-15"
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Moed Katan 7a:13-14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -159,9 +159,48 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.7a.1-15",
-    "reverseId": "p-moed-katan-7a.1_15--jerusalem-talmud-moed-katan-1.5.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.7a.13-14",
+    "reverseId": "p-moed-katan-7a.13_14--jerusalem-talmud-moed-katan-1.5.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Moed Katan 1:8:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Moed_Katan.1.8.2"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-moed-katan-1.5.2--moed-katan-7b.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Moed Katan",
+      "sectionId": "1:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Moed Katan 1:5:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Moed Katan",
+      "sectionId": "7b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Moed Katan 7b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.7b.2",
+    "reverseId": "p-moed-katan-7b.2--jerusalem-talmud-moed-katan-1.5.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Moed Katan 1:8:2",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Moed_Katan.1.8.2"
   },
   {
     "id": "p-jerusalem-talmud-moed-katan-1.5.2--tosefta-moed-katan-lieberman-1.8",
@@ -193,10 +232,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Moed_Katan_(Lieberman).1.8",
     "reverseId": null,
-    "snippetId": "Tosefta Moed Katan (Lieberman) 1:8"
+    "snippetId": "Tosefta Moed Katan (Lieberman) 1:8",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Moed Katan 1:8:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Moed_Katan.1.8.2"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-moed-katan-1.5.3--moed-katan-8a.1_20",
+    "id": "p-jerusalem-talmud-moed-katan-1.5.3--moed-katan-8a.15_16",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Moed Katan",
@@ -209,9 +255,9 @@
       "corpus": "bavli",
       "book": "Moed Katan",
       "sectionId": "8a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Moed Katan 8a:1-20"
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Moed Katan 8a:15-16"
     },
     "category": "direct-talmud",
     "sources": [
@@ -222,8 +268,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.8a.1-20",
-    "reverseId": "p-moed-katan-8a.1_20--jerusalem-talmud-moed-katan-1.5.3",
+    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.8a.15-16",
+    "reverseId": "p-moed-katan-8a.15_16--jerusalem-talmud-moed-katan-1.5.3",
     "snippetId": null
   },
   {
@@ -259,7 +305,7 @@
     "snippetId": "Tosefta Sanhedrin 9:1-3"
   },
   {
-    "id": "p-jerusalem-talmud-moed-katan-1.5.4--pesachim-68a.1_19",
+    "id": "p-jerusalem-talmud-moed-katan-1.5.4--moed-katan-25a.17_18",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Moed Katan",
@@ -270,27 +316,26 @@
     },
     "targetRef": {
       "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "68a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Pesachim 68a:1-19"
+      "book": "Moed Katan",
+      "sectionId": "25a",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Moed Katan 25a:17-18"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.68a.1-19",
-    "reverseId": "p-pesachim-68a.1_19--jerusalem-talmud-moed-katan-1.5.4",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.25a.17-18",
+    "reverseId": "p-moed-katan-25a.17_18--jerusalem-talmud-moed-katan-1.5.4",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
-    "id": "p-jerusalem-talmud-moed-katan-1.5.5--moed-katan-8a.1_20",
+    "id": "p-jerusalem-talmud-moed-katan-1.5.5--moed-katan-8a.17_19",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Moed Katan",
@@ -303,9 +348,9 @@
       "corpus": "bavli",
       "book": "Moed Katan",
       "sectionId": "8a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Moed Katan 8a:1-20"
+      "startSegment": 17,
+      "endSegment": 19,
+      "canonicalRef": "Moed Katan 8a:17-19"
     },
     "category": "direct-talmud",
     "sources": [
@@ -316,12 +361,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.8a.1-20",
-    "reverseId": "p-moed-katan-8a.1_20--jerusalem-talmud-moed-katan-1.5.5",
+    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.8a.17-19",
+    "reverseId": "p-moed-katan-8a.17_19--jerusalem-talmud-moed-katan-1.5.5",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-moed-katan-1.5.5--moed-katan-8b.1_12",
+    "id": "p-jerusalem-talmud-moed-katan-1.5.5--moed-katan-8b.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Moed Katan",
@@ -335,8 +380,8 @@
       "book": "Moed Katan",
       "sectionId": "8b",
       "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Moed Katan 8b:1-12"
+      "endSegment": 1,
+      "canonicalRef": "Moed Katan 8b:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -347,8 +392,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.8b.1-12",
-    "reverseId": "p-moed-katan-8b.1_12--jerusalem-talmud-moed-katan-1.5.5",
+    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.8b.1",
+    "reverseId": "p-moed-katan-8b.1--jerusalem-talmud-moed-katan-1.5.5",
     "snippetId": null
   }
 ]

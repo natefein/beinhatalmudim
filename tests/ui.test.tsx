@@ -371,7 +371,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     // Coming next: exactly four roadmap bullets, no search, no completed checkboxes
     const nextSec = screen.getByRole('region', { name: 'Coming next' });
     expect(within(nextSec).getAllByRole('listitem')).toHaveLength(4);
-    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Moed Katan, Chagigah and Shekalim');
+    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Chagigah and Shekalim');
     expect(nextSec.textContent).toContain('Expanding Yefeh Einayim beyond Berakhot and Shabbat (2/48 → full Shas)');
     expect(nextSec.textContent).toContain('Deeper Midrash Halakhah and Aggadah parallel mining');
     expect(nextSec.textContent).toContain('Masoret HaTosefta, Gilyon HaShas');
@@ -447,7 +447,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
   });
 
-  it('lists the tractates read against all three commentaries, with the counts of coverage.json, in English and in Hebrew (D-098 – D-102, D-105)', async () => {
+  it('lists the tractates read against all three commentaries, with the counts of coverage.json, in English and in Hebrew (D-098 – D-102, D-105, D-106)', async () => {
     const coverage = (await inMemoryLoader()('coverage.json')) as CoverageReport;
     const counts = (id: string) => {
       const s = coverage.tractates.find((tr) => tr.id === id)!.sources;
@@ -471,13 +471,14 @@ describe('UpdatesPage at /updates (D-033)', () => {
       ['Rosh Hashanah', ...counts('rosh-hashanah')],
       ["Ta'anit", ...counts('taanit')],
       ['Megillah', ...counts('megillah')],
+      ['Moed Katan', ...counts('moed-katan')],
     ]);
     fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
     const he = rows('פירושים שנקראו במלואם');
-    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית', 'מגילה']);
+    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית', 'מגילה', 'מועד קטן']);
     expect(he[0]!.slice(1)).toEqual(['גוגנהיימר', 'מראה הפנים', 'תוספתא כפשוטה']);
-    expect(he[10]!.slice(1)).toEqual(counts('megillah'));
-    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על המסכתות מועד קטן, חגיגה ושקלים');
+    expect(he[11]!.slice(1)).toEqual(counts('moed-katan'));
+    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על המסכתות חגיגה ושקלים');
   });
 
   it('switches /updates to pure Hebrew (RTL) with zero Latin letters in main content', async () => {
@@ -2826,11 +2827,11 @@ describe('Whole-section parallels in the margin rail, and a source on every para
         { status: 200, headers: { 'content-type': 'application/json' } },
       );
     const fetchFn = vi.fn(async (url: string) => {
-      if (url.includes('Bava%20Metzia%2059b')) {
-        return page('Bava Metzia 59b', Array.from({ length: 16 }, (_, i) => `שורה ${i + 1}`), Array.from({ length: 16 }, (_, i) => `Line ${i + 1}`));
+      if (url.includes('Kiddushin%2063b')) {
+        return page('Kiddushin 63b', Array.from({ length: 15 }, (_, i) => `שורה ${i + 1}`), Array.from({ length: 15 }, (_, i) => `Line ${i + 1}`));
       }
-      if (url.includes('Jerusalem%20Talmud%20Moed%20Katan%203%3A1')) {
-        return page('Jerusalem Talmud Moed Katan 3:1', ['א', 'ב', 'ג', 'ד', 'רבי אליעזר'], ['a', 'b', 'c', 'd', 'Rebbi Eliezer'], 'Guggenheimer');
+      if (url.includes('Jerusalem%20Talmud%20Yevamot%202%3A11')) {
+        return page('Jerusalem Talmud Yevamot 2:11', ['א', 'רבי אליעזר', 'ג'], ['a', 'Rebbi Eliezer', 'c'], 'Guggenheimer');
       }
       return new Response('Not found', { status: 404 });
     });
@@ -2849,11 +2850,11 @@ describe('Whole-section parallels in the margin rail, and a source on every para
   };
 
   it.each([
-    ['en', 'Bava Metzia 59b', /Yerushalmi for the whole amud$/, 'Bava Metzia 59b (whole amud)', '· Source: Sefaria link index (related passage)'],
-    ['he', 'בבא מציעא דף נ״ט ע״ב', /לכל העמוד$/, 'בבא מציעא נ״ט ע״ב (כל העמוד)', '· מקור: מפתח הקישורים של ספריא (קטע קשור)'],
-  ] as const)('Bava Metzia 59b (%s): the whole-amud Yerushalmi Moed Katan 3:1:5 parallel sits in the right rail, never on top', async (lang, title, aria, cite, source) => {
+    ['en', 'Kiddushin 63b', /Yerushalmi for the whole amud$/, 'Kiddushin 63b (whole amud)', '· Source: Sefaria link index (related passage)'],
+    ['he', 'קידושין דף ס״ג ע״ב', /לכל העמוד$/, 'קידושין ס״ג ע״ב (כל העמוד)', '· מקור: מפתח הקישורים של ספריא (קטע קשור)'],
+  ] as const)('Kiddushin 63b (%s): the whole-amud Yerushalmi Yevamot 2:11:2 parallel sits in the right rail, never on top', async (lang, title, aria, cite, source) => {
     if (lang === 'he') window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
-    renderLive('/bavli/bava-metzia/59b');
+    renderLive('/bavli/kiddushin/63b');
     await screen.findByRole('heading', { name: title });
     const badge = await waitFor(() => {
       const b = primary().querySelector<HTMLButtonElement>('button[data-whole="true"][data-category="direct-talmud"]');
@@ -2862,17 +2863,17 @@ describe('Whole-section parallels in the margin rail, and a source on every para
     });
     expect(badge.closest('[data-testid="margin-rail"]')).toBeTruthy();
     expect(badge.getAttribute('aria-label')).toMatch(aria);
-    expect(badge.dataset.span).toBe('Bava Metzia 59b:1-16');
-    expect(primary().querySelector('[data-bracket="Bava Metzia 59b:1-16"]')).toBeNull();
+    expect(badge.dataset.span).toBe('Kiddushin 63b:1-15');
+    expect(primary().querySelector('[data-bracket="Kiddushin 63b:1-15"]')).toBeNull();
     // Nothing above the text: the header holds the title only, no parallel buttons or pills
     const sectionHeader = primary().querySelector('header')!;
     expect(sectionHeader.querySelectorAll('button[data-category], [data-whole]')).toHaveLength(0);
     expect(sectionHeader.textContent).not.toMatch(/Whole-section|מקבילה לכל הקטע/);
-    // The ordinary line-16 Shared Mishnah badge is still in the rail
-    expect(primary().querySelector('button[data-category="shared-mishnah"][data-span="Bava Metzia 59b:16"]')).toBeTruthy();
+    // The ordinary line-4 Shared Mishnah badge is still in the rail
+    expect(primary().querySelector('button[data-category="shared-mishnah"][data-span="Kiddushin 63b:4"]')).toBeTruthy();
 
     fireEvent.click(badge);
-    await waitFor(() => expect(path()).toBe('/bavli/bava-metzia/59b?span=1-16&parallel=p-bava-metzia-59b.1_16--jerusalem-talmud-moed-katan-3.1.5&cat=direct-talmud'));
+    await waitFor(() => expect(path()).toBe('/bavli/kiddushin/63b?span=1-15&parallel=p-kiddushin-63b.1_15--jerusalem-talmud-yevamot-2.11.2&cat=direct-talmud'));
     await waitFor(() => expect(header()!.textContent).toContain(cite));
     expect(await sourceText()).toBe(source);
   });

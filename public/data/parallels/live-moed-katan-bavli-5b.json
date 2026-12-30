@@ -64,37 +64,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-moed-katan-5b.2--jerusalem-talmud-moed-katan-1.2.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Moed Katan",
-      "sectionId": "5b",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Moed Katan 5b:2"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Moed Katan",
-      "sectionId": "1:2",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Moed Katan 1:2:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.1.2.8",
-    "reverseId": "p-jerusalem-talmud-moed-katan-1.2.8--moed-katan-5b.2",
-    "snippetId": null
-  },
-  {
     "id": "p-moed-katan-5b.2--tosefta-shekalim-1.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -125,6 +94,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shekalim.1.1",
     "reverseId": null,
     "snippetId": "Tosefta Shekalim 1:1"
+  },
+  {
+    "id": "p-moed-katan-5b.2_5--jerusalem-talmud-moed-katan-1.2.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Moed Katan",
+      "sectionId": "5b",
+      "startSegment": 2,
+      "endSegment": 5,
+      "canonicalRef": "Moed Katan 5b:2-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Moed Katan",
+      "sectionId": "1:2",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Moed Katan 1:2:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.1.2.8",
+    "reverseId": "p-jerusalem-talmud-moed-katan-1.2.8--moed-katan-5b.2_5",
+    "snippetId": null
   },
   {
     "id": "p-moed-katan-5b.7_8--nazir-54b.2",

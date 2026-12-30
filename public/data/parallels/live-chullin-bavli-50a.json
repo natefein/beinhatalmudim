@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-chullin-50a.1_18--jerusalem-talmud-moed-katan-3.1.16",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Chullin",
-      "sectionId": "50a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Chullin 50a:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Moed Katan",
-      "sectionId": "3:1",
-      "startSegment": 16,
-      "endSegment": 16,
-      "canonicalRef": "Jerusalem Talmud Moed Katan 3:1:16"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.3.1.16",
-    "reverseId": "p-jerusalem-talmud-moed-katan-3.1.16--chullin-50a.1_18",
-    "snippetId": null
-  },
-  {
     "id": "p-chullin-50a.6_7--moed-katan-22a.7_9",
     "sourceRef": {
       "corpus": "bavli",
@@ -189,5 +158,36 @@
     "reverseId": "p-moed-katan-22a.11_12--chullin-50a.11_12",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-chullin-50a.12--jerusalem-talmud-moed-katan-3.1.16",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "50a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Chullin 50a:12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Moed Katan",
+      "sectionId": "3:1",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Jerusalem Talmud Moed Katan 3:1:16"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Moed_Katan.3.1.16",
+    "reverseId": "p-jerusalem-talmud-moed-katan-3.1.16--chullin-50a.12",
+    "snippetId": null
   }
 ]
