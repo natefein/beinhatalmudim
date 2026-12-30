@@ -31,6 +31,7 @@ describe('Vercel Web Analytics', () => {
     expect(analyticsPage(at('/'))).toEqual({ route: '/', path: '/' });
     expect(analyticsPage(at('/updates/'))).toEqual({ route: '/updates', path: '/updates' });
     expect(analyticsPage(at('/connections'))).toEqual({ route: '/connections', path: '/connections' });
+    expect(analyticsPage(at('/about/'))).toEqual({ route: '/about', path: '/about' });
     expect(analyticsPage(at('/bavli/moed-katan/9a?span=24&cat=direct-talmud'))).toEqual({ route: '/bavli/[tractate]/[daf]', path: '/bavli/moed-katan/9a' });
     expect(analyticsPage(at('/yerushalmi/chagigah/1:7'))).toEqual({ route: '/yerushalmi/[tractate]/[halakha]', path: '/yerushalmi/chagigah/1:7' });
     expect(analyticsPage(at('/bavli/2a')).path).toBe('/bavli/berakhot/2a');
@@ -38,10 +39,10 @@ describe('Vercel Web Analytics', () => {
 
   it('sends a page view when the page changes, and none when a parallel opens or closes', () => {
     const { rerender } = render(<SiteAnalytics enabled route={at('/')} />);
-    for (const url of ['/bavli/berakhot/2a', '/bavli/berakhot/2a?span=1-5&parallel=x&cat=tosefta', '/bavli/berakhot/2a', '/bavli/berakhot/2b', '/yerushalmi/berakhot/1:1']) {
+    for (const url of ['/bavli/berakhot/2a', '/bavli/berakhot/2a?span=1-5&parallel=x&cat=tosefta', '/bavli/berakhot/2a', '/bavli/berakhot/2b', '/yerushalmi/berakhot/1:1', '/about']) {
       rerender(<SiteAnalytics enabled route={at(url)} />);
     }
-    expect(pageviews().map((p) => (p as { path: string }).path)).toEqual(['/', '/bavli/berakhot/2a', '/bavli/berakhot/2b', '/yerushalmi/berakhot/1:1']);
+    expect(pageviews().map((p) => (p as { path: string }).path)).toEqual(['/', '/bavli/berakhot/2a', '/bavli/berakhot/2b', '/yerushalmi/berakhot/1:1', '/about']);
   });
 
   it('loads one script, from the site itself, with automatic tracking off', () => {

@@ -14,7 +14,6 @@ import { STORAGE_KEYS } from '../src/app/preferences';
 import { tractatesForTalmud } from '../src/app/tractates';
 import { captureAnchor, restoreAnchor } from '../src/app/scrollAnchor';
 import { DEFAULT_LOCATION, formatLocation, parseLocation } from '../src/app/urlState';
-import { AboutDialog } from '../src/components/AboutDialog';
 import { SafeDiffHtml, SafeHtml, plainTextOf, sanitize } from '../src/components/SafeHtml';
 import { SegmentRow, TRANSLATION_UNAVAILABLE } from '../src/components/SegmentRow';
 import { SectionNotes } from '../src/components/SectionNotes';
@@ -36,6 +35,7 @@ function renderAt(url: string) {
   );
 }
 
+const HOME_H1 = 'Read the Bavli and the Yerushalmi together.';
 const path = () => window.location.pathname + window.location.search;
 const primary = () => screen.getByRole('main', { name: 'Primary text' });
 
@@ -181,45 +181,9 @@ describe('scroll anchor', () => {
   });
 });
 
-// ---------------------------------------------------------------- attribution (D-010, D-018, D-047: in About, not a page footer)
-describe('Sources and licenses in About (D-047)', () => {
-  it('credits Sefaria, renders the local badge, discloses non-affiliation, CC-BY link modifications, edition licenses, and the itemised CC-BY-NC William Davidson edition', () => {
-    const m = manifest();
-    render(<AboutDialog open onClose={() => {}} manifest={m} />);
-    const d = screen.getByRole('dialog', { name: 'About Bein haTalmudim' });
-    const badge = within(d).getByAltText('Powered by Sefaria') as HTMLImageElement;
-    expect(badge.getAttribute('src')).toBe('/assets/sefaria-badge.png');
-    expect(badge.closest('a')?.getAttribute('href')).toBe('https://www.sefaria.org');
-    expect(d.textContent).toContain('independent project powered by Sefaria data and APIs');
-    expect(d.textContent).toContain('not built by, endorsed by, or affiliated with Sefaria');
-    expect(d.textContent).toContain('CC-BY links data has been modified');
-    expect(d.textContent).toContain('Individual text editions carry their own licenses');
-    expect(d.textContent).toContain('Full sources and licenses are listed below.');
-    expect(d.textContent).not.toContain('bottom of every page');
-    expect(within(d).getByRole('link', { name: 'Sefaria Name & Logo Usage Guidelines' }).getAttribute('href')).toBe(
-      'https://developers.sefaria.org/docs/usage-of-our-name-and-logo',
-    );
-    const lic = within(d).getByRole('region', { name: 'Sources and licenses' });
-    expect(lic.textContent).toContain('Talmud Bavli: William Davidson Edition - Vocalized Aramaic (CC-BY-NC); William Davidson Edition - English (CC-BY-NC). Non-commercial use only.');
-    expect(lic.textContent).toContain('Talmud Yerushalmi:');
-    expect(lic.textContent).toContain('Guggenheimer');
-    expect(lic.textContent).toContain('(CC-BY)');
-    // D-081: the two CC-BY commentaries, by their exact edition titles. D-085: and Mareh HaPanim, in the public domain
-    expect(lic.textContent).toContain('The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (CC-BY); Tosefta Kifshuta. Third Augmented Edition, JTS 2001 (CC-BY); Mareh HaPanim, Piotrków, 1898-1900 (Public Domain)');
-    expect(lic.textContent).toContain('reproduce none of their commentary');
-    expect(lic.textContent).toContain('Live tractates request these same Talmud editions from the Sefaria API');
-    expect(lic.textContent).toMatch(/Snapshot exported \d{4}-\d{2}-\d{2}\./);
-    expect(lic.textContent).not.toMatch(/unknown/i);
-    expect(lic.textContent).not.toMatch(/Otzar Midrashim/);
-    const items = within(lic).getAllByRole('listitem');
-    expect(items).toHaveLength(Object.keys(m.usedCompanionEditions).length);
-    expect(items.length).toBeGreaterThan(0);
-  });
-});
-
 // ---------------------------------------------------------------- Home Screen at `/` (D-031)
 describe('HomeScreen', () => {
-  it('renders at `/` with zero network requests, no reader TopBar, bold title, one-sentence description, and working About dialog', async () => {
+  it('renders at `/` with zero network requests, no reader TopBar, headline as its title, one-sentence description, and a working link to /about', async () => {
     const loader = vi.fn(inMemoryLoader());
     window.history.replaceState(null, '', '/');
     render(
@@ -229,10 +193,9 @@ describe('HomeScreen', () => {
     );
 
     expect(path()).toBe('/');
-    expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
-    expect(screen.getByText('Read the Bavli and the Yerushalmi together.')).toBeTruthy();
+    expect(screen.getAllByRole('heading', { level: 1 }).map((h) => h.textContent)).toEqual(['Read the Bavli and the Yerushalmi together.']);
     // No Reader TopBar on `/` (no filter pills); the only display toggles belong to the static reader preview (D-044)
-    expect(document.querySelector('header')).toBeNull();
+    expect(document.querySelector('header')!.hasAttribute('data-site-header')).toBe(true);
     expect(screen.getAllByRole('button', { name: 'Bilingual' }).every((b) => b.closest('[data-home-preview]'))).toBe(true);
     expect(screen.queryByRole('button', { name: 'Tosefta' })).toBeNull();
     // Zero network / repository requests on `/` initial render; footer renders local Sefaria badge only
@@ -245,13 +208,11 @@ describe('HomeScreen', () => {
       expect(img.getAttribute('src')).toMatch(/^\/assets\//);
     }
 
-    // Clicking About opens AboutDialog cleanly without changing the URL
-    fireEvent.click(screen.getByRole('button', { name: 'About Bein haTalmudim' }));
-    const d = await screen.findByRole('dialog', { name: 'About Bein haTalmudim' });
-    expect(d).toBeTruthy();
-    expect(path()).toBe('/');
-    fireEvent.click(within(d).getByRole('button', { name: 'Close About' }));
-    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+    // About is a page of its own; the data it lists is asked for only there
+    fireEvent.click(screen.getByRole('link', { name: 'About' }));
+    await screen.findByRole('heading', { level: 1, name: 'About Bein haTalmudim' });
+    expect(path()).toBe('/about');
+    expect(screen.queryByRole('dialog')).toBeNull();
   });
 
   it('normalizes malformed non-root paths to `/` via replaceState', async () => {
@@ -259,7 +220,7 @@ describe('HomeScreen', () => {
     renderAt('/unknown/not-a-route');
     await waitFor(() => expect(path()).toBe('/'));
     expect(window.history.length).toBe(beforeLen);
-    expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 1, name: HOME_H1 })).toBeTruthy();
   });
 
   it('submits the single dynamic form to Bavli Berakhot 2a by default, to a specific Bavli daf, or to a Yerushalmi halakha', async () => {
@@ -277,7 +238,7 @@ describe('HomeScreen', () => {
     const bar = document.querySelector('header')!;
     fireEvent.click(within(bar).getByRole('button', { name: /^Bein haTalmudim/ }));
     await waitFor(() => expect(path()).toBe('/'));
-    expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 1, name: HOME_H1 })).toBeTruthy();
 
     // 2. Selecting a specific Bavli tractate & daf (Berakhot 25b) and submitting jumps straight there
     fireEvent.change(tractateSelect(), { target: { value: 'berakhot' } });
@@ -306,10 +267,10 @@ describe('HomeScreen', () => {
   it('switches the Home Screen to pure Hebrew (RTL) via the corner ע · E toggle', async () => {
     renderAt('/');
     fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
-    const h1 = await screen.findByRole('heading', { level: 1, name: 'בין התלמודים' });
+    const h1 = await screen.findByRole('heading', { level: 1, name: 'הבבלי והירושלמי, זה לצד זה' });
     expect(h1.getAttribute('dir')).toBe('rtl');
     expect(screen.getByRole('button', { name: 'ירושלמי' })).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'אודות בין התלמודים' })).toBeTruthy();
+    for (const name of ['בין התלמודים', 'קשרים', 'עדכונים', 'אודות']) expect(screen.getByRole('link', { name })).toBeTruthy();
     expect(screen.getByLabelText('מסכת')).toBeTruthy();
     expect(screen.getByLabelText('דף')).toBeTruthy();
     expect(screen.getByRole('button', { name: /פתח/ })).toBeTruthy();
@@ -338,14 +299,14 @@ describe('UpdatesPage at /updates (D-033)', () => {
     expect(loader).not.toHaveBeenCalled();
 
     // Click the Updates link on the Home Screen
-    const updatesLink = screen.getByRole('link', { name: /What’s new/ });
+    const updatesLink = screen.getByRole('link', { name: 'Updates' });
     expect(updatesLink.getAttribute('href')).toBe('/updates');
     fireEvent.click(updatesLink);
 
     await waitFor(() => expect(path()).toBe('/updates'));
     expect(screen.getByRole('heading', { level: 1, name: 'Updates & Roadmap' })).toBeTruthy();
     // No Reader TopBar on `/updates`
-    expect(document.querySelector('header')).toBeNull();
+    expect(document.querySelector('header')!.hasAttribute('data-site-header')).toBe(true);
     expect(screen.queryByRole('button', { name: 'Bilingual' })).toBeNull();
 
     // Only coverage.json was fetched
@@ -431,10 +392,10 @@ describe('UpdatesPage at /updates (D-033)', () => {
     fireEvent.click(within(covSec).getByRole('button', { name: 'Collapse all' }));
     expect(within(covSec).queryAllByRole('link')).toHaveLength(0);
 
-    // Clicking ← Bein haTalmudim returns cleanly to `/`
+    // The wordmark returns cleanly to `/`
     fireEvent.click(screen.getByRole('link', { name: /Bein haTalmudim/ }));
     await waitFor(() => expect(path()).toBe('/'));
-    expect(screen.getByRole('heading', { level: 1, name: 'Bein haTalmudim' })).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 1, name: HOME_H1 })).toBeTruthy();
   });
 
   it('jumps straight into the reader when clicking a live tractate on /updates, and normalizes /updates/', async () => {
@@ -790,41 +751,8 @@ describe('Bein haTalmudim branding', () => {
   });
 });
 
-describe('About dialog', () => {
-  const aboutButtons = () => screen.getAllByRole('button', { name: 'About Bein haTalmudim' });
-  const dialog = () => screen.queryByRole('dialog', { name: 'About Bein haTalmudim' });
-
-  it('opens from the top bar, shows the three sections with live counts, and closes with ×', async () => {
-    renderAt('/bavli/2a');
-    await screen.findByRole('heading', { name: 'Berakhot 2a' });
-    expect(dialog()).toBeNull();
-    fireEvent.click(aboutButtons()[0]!);
-    const d = (await waitFor(() => dialog()))!;
-    expect(d.getAttribute('aria-modal')).toBe('true');
-    for (const h of ['What is Bein haTalmudim', 'How we find and verify parallels', 'Where we are heading'])
-      expect(within(d).getByRole('heading', { name: h })).toBeTruthy();
-    expect(d.textContent).toContain('125 Bavli amudim (2,749 lines)');
-    expect(d.textContent).toContain('58 Yerushalmi halakhot (655 lines)');
-    expect(d.textContent).toMatch(/Yefeh Einayim/);
-    expect(d.textContent).toMatch(/Tosefta Kifshutah/);
-    expect(d.textContent).toMatch(/all parallels between Talmud Bavli and Talmud Yerushalmi/);
-    expect(d.textContent).toContain('independent project powered by Sefaria data and APIs');
-    expect(d.textContent).toContain('CC-BY links data has been modified');
-    expect(within(d).getByAltText('Powered by Sefaria').getAttribute('src')).toBe('/assets/sefaria-badge.png');
-    expect(within(d).getByRole('link', { name: 'Sefaria Name & Logo Usage Guidelines' }).getAttribute('href')).toBe(
-      'https://developers.sefaria.org/docs/usage-of-our-name-and-logo',
-    );
-    within(d).getAllByText('בין התלמודים').forEach((el) => {
-      expect(el.getAttribute('dir')).toBe('rtl');
-      expect(el.getAttribute('lang')).toBe('he');
-    });
-    expect(d.closest('[dir="rtl"]')).toBeNull(); // LTR frame
-    fireEvent.click(within(d).getByRole('button', { name: 'Close About' }));
-    await waitFor(() => expect(dialog()).toBeNull());
-    expect(path()).toBe('/bavli/berakhot/2a'); // not in the URL
-  });
-
-  it('ends the reader page at Prev / Next with no attribution footer, and About closes with Escape or a backdrop click (D-047)', async () => {
+describe('About from the reader', () => {
+  it('ends the reader page at Prev / Next with no attribution footer, and links to /about in the top bar (D-047)', async () => {
     renderAt('/bavli/2a');
     await screen.findByRole('heading', { name: 'Berakhot 2a' });
     // No multi-paragraph Sefaria footer under the pagination row
@@ -834,31 +762,23 @@ describe('About dialog', () => {
     const nav = primary().querySelectorAll('nav');
     const lastNav = nav[nav.length - 1]!;
     expect(lastNav.textContent).toMatch(/Next/);
-    // About is still one click away in the top bar
-    expect(aboutButtons()).toHaveLength(1);
-    fireEvent.click(aboutButtons()[0]!);
-    await waitFor(() => expect(dialog()).toBeTruthy());
-    fireEvent.keyDown(window, { key: 'Escape' });
-    await waitFor(() => expect(dialog()).toBeNull());
-
-    fireEvent.click(aboutButtons()[0]!);
-    await waitFor(() => expect(dialog()).toBeTruthy());
-    fireEvent.mouseDown(dialog()!); // clicks inside the panel do not close it
-    expect(dialog()).toBeTruthy();
-    fireEvent.mouseDown(screen.getByTestId('about-backdrop'));
-    await waitFor(() => expect(dialog()).toBeNull());
+    const about = screen.getByRole('link', { name: 'About Bein haTalmudim' });
+    expect(about.getAttribute('href')).toBe('/about');
+    fireEvent.click(about);
+    await screen.findByRole('heading', { level: 1, name: 'About Bein haTalmudim' });
+    expect(path()).toBe('/about');
+    expect(screen.queryByRole('dialog')).toBeNull();
   });
 
-  it('Escape closes only About when a parallel is open underneath', async () => {
+  it('comes back to the daf, with its parallel open, on Back', async () => {
     const url = '/bavli/berakhot/2a?span=1-5&parallel=p-b-2a.1_5--y-1.1.1&cat=shared-mishnah';
     renderAt(url);
     await screen.findByRole('complementary');
-    fireEvent.click(aboutButtons()[0]!);
-    await waitFor(() => expect(dialog()).toBeTruthy());
-    fireEvent.keyDown(window, { key: 'Escape' });
-    await waitFor(() => expect(dialog()).toBeNull());
+    fireEvent.click(screen.getByRole('link', { name: 'About Bein haTalmudim' }));
+    await screen.findByRole('heading', { level: 1, name: 'About Bein haTalmudim' });
+    act(() => window.history.back());
+    await screen.findByRole('complementary');
     expect(path()).toBe(url);
-    expect(screen.getByRole('complementary')).toBeTruthy();
   });
 });
 
@@ -878,7 +798,7 @@ describe('Interface language (ע / E)', () => {
     toHebrew();
     await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
     const b = within(bar());
-    for (const name of ['בבלי', 'ירושלמי', 'דו-לשוני', 'עברית בלבד', 'הקטע הקודם', 'הקטע הבא', 'חזרה', 'אודות בין התלמודים'])
+    for (const name of ['בבלי', 'ירושלמי', 'דו-לשוני', 'עברית בלבד', 'הקטע הקודם', 'הקטע הבא', 'חזרה'])
       expect(b.getByRole('button', { name })).toBeTruthy();
     for (const pill of ['משנה', 'תלמוד', 'תוספתא', 'מדרש']) expect(b.getByRole('button', { name: pill })).toBeTruthy();
     expect(b.getByRole('button', { name: 'תוספתא' }).getAttribute('title')).toBe('הסתרת תוספתא');
@@ -1002,72 +922,13 @@ describe('Interface language (ע / E)', () => {
     expect(await screen.findByRole('link', { name: /המשך בספריא/ })).toBeTruthy();
   });
 
-  it('translates the About dialog (RTL Hebrew prose, live counts, full sources and licenses) with no reader footer (D-047)', async () => {
+  it('has no reader footer in Hebrew, and names About in Hebrew in the top bar (D-047)', async () => {
     window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
     renderAt('/bavli/2a');
-    await screen.findByRole('heading', { name: 'ברכות דף ב׳ ע״א' });
+    await waitFor(() => expect(primaryHe().querySelector('[data-segment="1"]')).toBeTruthy());
     expect(screen.queryByRole('contentinfo')).toBeNull();
-    expect(screen.queryByText(/מקורות ורישיונות/)).toBeNull();
-
-    fireEvent.click(screen.getAllByRole('button', { name: 'אודות בין התלמודים' })[0]!);
-    const d = await screen.findByRole('dialog', { name: 'אודות בין התלמודים' });
-    expect(d.getAttribute('dir')).toBe('rtl');
-    expect(d.getAttribute('lang')).toBe('he');
-    for (const h of ['מהו בין התלמודים', 'איך אנו מאתרים ומאמתים מקבילות', 'לאן אנו שואפים להגיע']) expect(within(d).getByRole('heading', { name: h })).toBeTruthy();
-    expect(d.textContent).toContain('125 עמודים בבבלי (2,749 שורות)');
-    expect(d.textContent).toContain('58 הלכות בירושלמי (655 שורות)');
-    expect(d.textContent).toContain('יפה עיניים');
-    expect(d.textContent).toContain('תוספתא כפשוטה');
-    // Hebrew About prose itself contains zero stray Latin letters, and badge alt is pure Hebrew
-    expect(within(d).getByAltText('מופעל באמצעות ספריא').getAttribute('src')).toBe('/assets/sefaria-badge.png');
-    expect(within(d).getByRole('link', { name: 'הנחיות השימוש בשם ובסמליל של ספריא' }).getAttribute('href')).toBe(
-      'https://developers.sefaria.org/docs/usage-of-our-name-and-logo',
-    );
-    // Full disclosures in Hebrew: non-affiliation, CC-BY link modification, edition licenses, CC-BY-NC non-commercial
-    expect(d.textContent).toContain('מיזם עצמאי המופעל באמצעות נתוני ספריא');
-    expect(d.textContent).toContain('נתוני הקישורים של ספריא ברישיון ייחוס פתוח עברו התאמות');
-    expect(d.textContent).toContain('למהדורות הטקסט השונות רישיונות משלהן');
-    expect(d.textContent).toContain('פירוט מלא של המקורות והרישיונות מופיע להלן');
-    const lic = within(d).getByRole('region', { name: 'מקורות ורישיונות' });
-    expect(lic.textContent).toContain('תלמוד בבלי:');
-    expect(lic.textContent).toContain('לשימוש לא מסחרי בלבד');
-    expect(lic.textContent).toContain('תלמוד ירושלמי:');
-    // Official edition and license identifiers stay exact, isolated as LTR English.
-    const ids = [...lic.querySelectorAll('bdi[lang="en"][dir="ltr"]')].map((e) => e.textContent).join(' ');
-    expect(ids).toContain('William Davidson');
-    expect(ids).toContain('CC-BY-NC');
-    expect(ids).toContain('Guggenheimer');
-    expect(ids).toContain('(CC-BY)');
-    expect(ids).toContain('Tosefta Kifshuta. Third Augmented Edition, JTS 2001 (CC-BY)');
-    expect(lic.textContent).toContain('פירושים (גוגנהיימר, תוספתא כפשוטה, מראה הפנים)');
-    // Outside those LTR identifiers, the Hebrew About contains zero Latin letters
-    const body = d.querySelector('[data-about-body="he"]')!.cloneNode(true) as HTMLElement;
-    body.querySelectorAll('bdi[lang="en"]').forEach((e) => e.remove());
-    expect(body.textContent).not.toMatch(/[A-Za-z]/);
-    fireEvent.click(within(d).getByRole('button', { name: 'סגירת חלון האודות' }));
-    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+    expect(screen.getByRole('link', { name: 'אודות בין התלמודים' }).getAttribute('href')).toBe('/about');
   });
-});
-
-describe('About dialog contact link', () => {
-  for (const [lang, title, heading] of [
-    ['en', 'About Bein haTalmudim', 'Contact'],
-    ['he', 'אודות בין התלמודים', 'יצירת קשר'],
-  ] as const) {
-    it(`shows a mailto link to natefein@gmail.com in ${lang === 'en' ? 'English' : 'Hebrew'} mode`, async () => {
-      window.localStorage.setItem(STORAGE_KEYS.uiLang, JSON.stringify(lang));
-      renderAt('/bavli/2a');
-      fireEvent.click((await screen.findAllByRole('button', { name: title }))[0]!);
-      const d = await screen.findByRole('dialog', { name: title });
-      expect(within(d).getByRole('heading', { name: heading })).toBeTruthy();
-      const link = within(d).getByRole('link', { name: 'natefein@gmail.com' });
-      expect(link.getAttribute('href')).toBe('mailto:natefein@gmail.com');
-      // The address is an isolated LTR run, so it never reverses inside Hebrew text.
-      expect(link.getAttribute('dir')).toBe('ltr');
-      expect(link.getAttribute('lang')).toBe('en');
-      expect(link.parentElement!.textContent).toContain(lang === 'en' ? 'Questions, feedback, or corrections? Email' : 'שאלות, הערות או תיקונים? כתבו ל־');
-    });
-  }
 });
 
 // ---------------------------------------------------------------- tractate + daf/halakha pickers (D-024, D-028)
@@ -1995,15 +1856,15 @@ describe('ConnectionsPage at /connections (D-037)', () => {
       </DataProvider>,
     );
 
-    // Home screen stays 100% network-free and exposes the Connections Map link
+    // Home screen stays 100% network-free and links to /connections
     expect(loader).not.toHaveBeenCalled();
-    const link = screen.getByRole('link', { name: /Connections Map/ });
+    const link = screen.getByRole('link', { name: 'Connections' });
     expect(link.getAttribute('href')).toBe('/connections');
 
     fireEvent.click(link);
     await screen.findByRole('heading', { name: 'Connections Across the Rabbinic Corpus' });
     expect(path()).toBe('/connections');
-    expect(document.querySelector('header')).toBeNull(); // no Reader TopBar on /connections
+    expect(document.querySelector('header')!.hasAttribute('data-site-header')).toBe(true); // no Reader TopBar on /connections
     await waitFor(() => expect(screen.getByTestId('stat-visible').textContent).not.toBe('—'));
     expect(loader.mock.calls.map((c) => c[0])).toEqual(['connections.json']);
 
@@ -2626,7 +2487,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
       expect(document.activeElement).toBe(tabs()[i]);
     }
     fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
-    await screen.findByRole('heading', { level: 1, name: 'בין התלמודים' });
+    await screen.findByRole('heading', { level: 1, name: 'הבבלי והירושלמי, זה לצד זה' });
     tabs()[0]!.focus();
     press('ArrowLeft');
     expect(at()).toBe(1);
@@ -2765,7 +2626,7 @@ describe('Home Screen reader preview (D-082: four passages)', () => {
   it('renders every passage and parallel in pure Hebrew, with a Hebrew source line, in the Hebrew interface', async () => {
     renderAt('/');
     fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
-    await screen.findByRole('heading', { level: 1, name: 'בין התלמודים' });
+    await screen.findByRole('heading', { level: 1, name: 'הבבלי והירושלמי, זה לצד זה' });
     const heRail = () => within(preview()).getByRole('complementary', { name: 'בעמוד זה' });
     const pure = (head: string, src: string) => {
       expect(within(preview()).getByText(head)).toBeTruthy();

@@ -3,8 +3,7 @@
 // (Bilingual / Hebrew-only). The outer frame stays LTR in both languages; Hebrew chrome is marked
 // lang="he" (inherited from the reader root) and multi-word Hebrew blocks get dir="rtl".
 //
-// Long-form About prose lives in AboutDialog.tsx (one block per language) because it carries inline
-// emphasis; its headings and every short string are here.
+// Prose marks the name of a book with *asterisks*; AboutPage.tsx turns them into emphasis.
 
 import { createContext, useContext } from 'react';
 
@@ -40,11 +39,12 @@ export interface Messages {
   chooseTalmud: string;
   homeSectionLabel: Record<Talmud, string>;
   homeOpen: string;
-  homeConnectionsCta: string;
   homeHeadline: string;
   homeLead: string;
-  homeNavUpdates: string;
-  homeNavLabel: string;
+  /** The header shared by Home, /connections, /updates and /about. */
+  siteNavLabel: string;
+  navConnections: string;
+  navUpdates: string;
   homePreviewAria: (ref: string) => string;
   /** Name of the tab list that switches the four passages (D-082). */
   homePreviewPassages: string;
@@ -55,10 +55,6 @@ export interface Messages {
   homePreviewOnAmud: string;
   homePreviewSource: string;
   homeStartTitle: string;
-  updatesLink: string;
-  connectionsLink: string;
-  aboutUpdatesLink: string;
-  aboutConnectionsLink: string;
   // connections explorer (D-037)
   connectionsTitle: string;
   connectionsSubtitle: string;
@@ -230,22 +226,52 @@ export interface Messages {
   independentProject: string;
   linksModifiedNotice: string;
   sefariaUsagePolicy: string;
-  editionLicensesNote: string;
   nonCommercial: string;
   companionEditions: (n: number) => string;
   snapshotExported: (date: string) => string;
-  /** Corpus labels in the About license list (D-047). */
+  /** Corpus labels in the license table of /about (D-047). */
   licenseTalmud: Record<Talmud, string>;
-  licenseCommentaries: string;
-  commentariesNotice: string;
-  aboutLiveEditionsNote: string;
-  aboutLink: string;
-  // About dialog
-  closeAbout: string;
-  aboutSubtitle: string;
-  aboutBuilt: string;
-  aboutWhy: string;
-  aboutLeft: string;
+  // About page (/about)
+  aboutPage: {
+    subtitle: string;
+    whatTitle: string;
+    features: readonly { title: string; text: string }[];
+    categoryNote: Record<ParallelCategory, string>;
+    referencesTitle: string;
+    references: string;
+    coverageTitle: string;
+    coverageOpen: (live: number, total: number) => string;
+    /** The text before, between and after the links to /updates and /connections. */
+    coverageSee: readonly [string, string, string];
+    howTitle: string;
+    startTitle: string;
+    start: string;
+    indicesTitle: string;
+    indices: string;
+    colIndex: string;
+    colAuthor: string;
+    colRead: string;
+    yellin: string;
+    lieberman: string;
+    margolies: string;
+    guggenheimer: string;
+    guggenheimerNotes: string;
+    readBavli: (read: number, of: number) => string;
+    readPublished: (read: number, of: number) => string;
+    readTractates: (n: number) => string;
+    readNames: (names: readonly string[]) => string;
+    alignTitle: string;
+    align: string;
+    aheadTitle: string;
+    ahead: string;
+    roadmapLink: string;
+    mapLink: string;
+    colText: string;
+    colEdition: string;
+    colLicense: string;
+    publicDomain: string;
+    commentariesNote: string;
+  };
   contactTitle: string;
   /** Text before the email address (the address itself is CONTACT_EMAIL, always LTR). */
   contactLead: string;
@@ -257,12 +283,12 @@ const en: Messages = {
   chooseTalmud: 'Choose Talmud',
   homeSectionLabel: { bavli: 'Daf', yerushalmi: 'Chapter & Halakhah' },
   homeOpen: 'Open',
-  homeConnectionsCta: 'Connections Map',
   homeHeadline: 'Read the Bavli and the Yerushalmi together.',
   homeLead:
     'All 48 tractates, each line opened beside its parallels in the Mishnah, the other Talmud, the Tosefta and the Midrash, with the words that differ highlighted.',
-  homeNavUpdates: 'What’s new',
-  homeNavLabel: 'Site',
+  siteNavLabel: 'Site',
+  navConnections: 'Connections',
+  navUpdates: 'Updates',
   homePreviewAria: (ref) => `A preview of the reader: ${ref} beside its parallels`,
   homePreviewPassages: 'Passages',
   homePreviewLines: (a, b) => (a === b ? `line ${a}` : `lines ${a}-${b}`),
@@ -271,10 +297,6 @@ const en: Messages = {
   homePreviewOnAmud: 'On this amud',
   homePreviewSource: 'Source',
   homeStartTitle: 'Start with a famous passage',
-  updatesLink: 'Updates',
-  connectionsLink: 'Connections',
-  aboutUpdatesLink: 'View full progress checklist & roadmap',
-  aboutConnectionsLink: 'Explore the book-level Connections Map',
   connectionsTitle: 'Connections Across the Rabbinic Corpus',
   connectionsSubtitle:
     'Macro book-level map of deduplicated parallel connections across Talmud Bavli, Talmud Yerushalmi, Tosefta, and Midrash—including within-tractate links and self-parallels.',
@@ -513,26 +535,66 @@ const en: Messages = {
   sefaria: 'Sefaria',
   sefariaBadgeAlt: 'Powered by Sefaria',
   independentProject:
-    'Bein haTalmudim is an independent project powered by Sefaria data and APIs; it is not built by, endorsed by, or affiliated with Sefaria.',
+    'Bein haTalmudim is an independent project powered by Sefaria data and APIs. It is not built by, endorsed by, or affiliated with Sefaria.',
   linksModifiedNotice:
     'Sefaria’s CC-BY links data has been modified in this catalog (deduplication, normalization, Mesoret HaShas, Tosefta Kifshutah, and build-time span expansion).',
   sefariaUsagePolicy: 'Sefaria Name & Logo Usage Guidelines',
-  editionLicensesNote:
-    'Individual text editions carry their own licenses (such as CC-BY on Lieberman Tosefta editions, public domain, or unverified/restricted editions).',
-  nonCommercial: 'Non-commercial use only.',
+  nonCommercial: 'Non-commercial use only',
   companionEditions: (n) => `Tosefta & Midrash editions (${n})`,
   snapshotExported: (d) => `Snapshot exported ${d}.`,
   licenseTalmud: { bavli: 'Talmud Bavli', yerushalmi: 'Talmud Yerushalmi' },
-  licenseCommentaries: 'Commentaries (Guggenheimer, Tosefta Kifshutah, Mareh HaPanim)',
-  commentariesNotice: 'We use their references to parallel passages, and reproduce none of their commentary.',
-  aboutLiveEditionsNote:
-    'Live tractates request these same Talmud editions from the Sefaria API, and every parallel lists its own text editions and licenses in the parallel panel.',
-  aboutLink: 'About Bein haTalmudim',
-  closeAbout: 'Close About',
-  aboutSubtitle: 'Bavli & Yerushalmi parallels across Talmud, Tosefta, and Midrash',
-  aboutBuilt: 'What is Bein haTalmudim',
-  aboutWhy: 'How we find and verify parallels',
-  aboutLeft: 'Where we are heading',
+  aboutPage: {
+    subtitle: 'A reference index of parallel passages across the Bavli, the Yerushalmi, the Mishnah, the Tosefta and the Midrashim, read side by side.',
+    whatTitle: 'What it does',
+    features: [
+      { title: 'Side by side', text: 'Each line sits beside its parallels, marked in a margin rail in the style of *Mesoret HaShas*.' },
+      { title: 'Hebrew or bilingual', text: 'Read the Hebrew on its own, or with the English under it.' },
+      { title: 'Diff', text: 'Highlights the Hebrew words that differ between two passages.' },
+    ],
+    categoryNote: {
+      'shared-mishnah': 'The same mishnah in both Talmuds',
+      'direct-talmud': 'Passages in the Bavli and the Yerushalmi',
+      tosefta: 'Passages in the Tosefta',
+      midrash: 'Midrash Halakhah and Midrash Aggadah',
+    },
+    referencesTitle: 'References only',
+    references: 'Every parallel gives its exact lines and names its source. We write no commentary: what a similarity or a difference means is left to you.',
+    coverageTitle: 'Coverage',
+    coverageOpen: (live, total) => (live >= total ? `All ${total} tractates of Shas are open.` : `${live} of the ${total} tractates of Shas are open.`),
+    coverageSee: ['See ', ' for progress by Seder and source, and ', ' for how the books link to each other.'],
+    howTitle: 'How we find parallels',
+    startTitle: 'Start from Sefaria’s open links',
+    start:
+      'We take Sefaria’s links for shared Mishnah, Bavli to Yerushalmi, Tosefta and Midrash. We leave out later commentaries and halakhic codes, and merge overlapping Tosefta editions such as Lieberman and Vilna.',
+    indicesTitle: 'Add the classical indices',
+    indices: 'Traditional cross-references record parallels that automated links miss.',
+    colIndex: 'Index',
+    colAuthor: 'Author',
+    colRead: 'Read so far',
+    yellin: 'R’ Aryeh Leib Yellin',
+    lieberman: 'R’ Saul Lieberman',
+    margolies: 'R’ Moshe Margolies, author of *Pnei Moshe*',
+    guggenheimer: 'Heinrich Guggenheimer',
+    guggenheimerNotes: 'Notes on the Yerushalmi',
+    readBavli: (read, of) => (read >= of ? `All ${of} Bavli tractates` : `${read} of ${of} Bavli tractates`),
+    readPublished: (read, of) => (read >= of ? `All ${of} published tractates` : `${read} of ${of} published tractates`),
+    readTractates: (n) => (n === 1 ? '1 tractate' : `${n} tractates`),
+    readNames: (names) => (names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : (names[0] ?? '—')),
+    alignTitle: 'Align and review',
+    align:
+      'Each parallel is anchored to its exact passage, not a whole chapter. Hebrew overlap is scored without regard to *nikud* or *ktiv malei / chaser* spelling. References mined from scholarly works are reviewed by hand.',
+    aheadTitle: 'Where we are heading',
+    ahead:
+      'The goal is every parallel between the Bavli and the Yerushalmi, and from both to the Tosefta and the Midrashim, tractate by tractate. We also plan to let you open any two Sefaria texts side by side.',
+    roadmapLink: 'See the full roadmap',
+    mapLink: 'Explore the connections map',
+    colText: 'Text',
+    colEdition: 'Edition',
+    colLicense: 'License',
+    publicDomain: 'Public domain',
+    commentariesNote:
+      'From the commentaries we use only their references to parallel passages, and reproduce none of their commentary. Live tractates request these same Talmud editions from the Sefaria API. Individual editions carry their own licenses (such as CC-BY, public domain, or unverified/restricted), and every parallel lists its own in the parallel panel.',
+  },
   contactTitle: 'Contact',
   contactLead: 'Questions, feedback, or corrections? Email',
 };
@@ -545,11 +607,11 @@ const he: Messages = {
   chooseTalmud: 'בחירת תלמוד',
   homeSectionLabel: { bavli: 'דף', yerushalmi: 'פרק והלכה' },
   homeOpen: 'פתח',
-  homeConnectionsCta: 'מפת הקשרים',
   homeHeadline: 'הבבלי והירושלמי, זה לצד זה',
   homeLead: 'כל 48 המסכתות, וכל שורה נפתחת לצד מקבילותיה במשנה, בתלמוד השני, בתוספתא ובמדרש, עם הדגשת המילים השונות.',
-  homeNavUpdates: 'מה חדש',
-  homeNavLabel: 'ניווט באתר',
+  siteNavLabel: 'ניווט באתר',
+  navConnections: 'קשרים',
+  navUpdates: 'עדכונים',
   homePreviewAria: (ref) => `תצוגה מקדימה של הקורא: ${ref} לצד מקבילותיו`,
   homePreviewPassages: 'קטעים',
   homePreviewLines: (a, b) => (a === b ? `שורה ${a}` : `שורות ${a}–${b}`),
@@ -558,10 +620,6 @@ const he: Messages = {
   homePreviewOnAmud: 'בעמוד זה',
   homePreviewSource: 'מקור',
   homeStartTitle: 'התחילו בסוגיה מפורסמת',
-  updatesLink: 'עדכונים',
-  connectionsLink: 'מפת הקשרים',
-  aboutUpdatesLink: 'לרשימת ההתקדמות ומפת הדרכים המלאה',
-  aboutConnectionsLink: 'למפת הקשרים בין ספרי חז״ל',
   connectionsTitle: 'מפת הקשרים בין ספרי חז״ל',
   connectionsSubtitle:
     'מבט־על ברמת הספר של הקשרים הממופים (ללא ספירה כפולה) בין תלמוד בבלי, תלמוד ירושלמי, תוספתא ומדרש — כולל קשרים בתוך המסכת ומקבילות פנימיות.',
@@ -801,31 +859,71 @@ const he: Messages = {
   sefaria: 'ספריא (Sefaria)',
   sefariaBadgeAlt: 'מופעל באמצעות ספריא',
   independentProject:
-    'בין התלמודים הוא מיזם עצמאי המופעל באמצעות נתוני ספריא וממשקיה; הוא אינו נבנה על ידי ספריא, אינו מאושר על ידה ואינו משויך אליה.',
+    'בין התלמודים הוא מיזם עצמאי המופעל באמצעות נתוני ספריא וממשקיה. הוא אינו נבנה על ידי ספריא, אינו מאושר על ידה ואינו משויך אליה.',
   linksModifiedNotice:
     'נתוני הקישורים של ספריא ברישיון ייחוס פתוח עברו התאמות בקטלוג זה (ניפוי כפילויות, נרמול, שילוב מסורת הש״ס ותוספתא כפשוטה, והרחבת טווחים בזמן הבנייה).',
   sefariaUsagePolicy: 'הנחיות השימוש בשם ובסמליל של ספריא',
-  editionLicensesNote:
-    'למהדורות הטקסט השונות רישיונות משלהן (כגון רישיון ייחוס פתוח במהדורת ליברמן לתוספתא, נחלת הכלל, או מהדורות בעלות תנאי שימוש מוגבלים או טרם מאומתים).',
-  nonCommercial: 'לשימוש לא מסחרי בלבד.',
+  nonCommercial: 'לשימוש לא מסחרי בלבד',
   companionEditions: (n) => `מהדורות התוספתא והמדרש (${n})`,
   snapshotExported: (d) => `הנתונים נלקחו מספריא בתאריך ${d}.`,
   licenseTalmud: { bavli: 'תלמוד בבלי', yerushalmi: 'תלמוד ירושלמי' },
-  licenseCommentaries: 'פירושים (גוגנהיימר, תוספתא כפשוטה, מראה הפנים)',
-  commentariesNotice: 'אנו משתמשים בהפניותיהם למקבילות בלבד, ואיננו מביאים מדברי הפירוש.',
-  aboutLiveEditionsNote:
-    'המסכתות החיות טוענות את אותן מהדורות תלמוד ישירות מממשק ספריא, וכל מקבילה מפרטת את מהדורות הטקסט ואת רישיונותיהן בחלונית המקבילה.',
-  aboutLink: 'אודות בין התלמודים',
-  closeAbout: 'סגירת חלון האודות',
-  aboutSubtitle: 'מקבילות בין הבבלי והירושלמי, התוספתא והמדרשים',
-  aboutBuilt: 'מהו בין התלמודים',
-  aboutWhy: 'איך אנו מאתרים ומאמתים מקבילות',
-  aboutLeft: 'לאן אנו שואפים להגיע',
+  aboutPage: {
+    subtitle: 'מפתח לקטעים מקבילים בבבלי, בירושלמי, במשנה, בתוספתא ובמדרשים, לקריאה זה לצד זה.',
+    whatTitle: 'מה יש באתר',
+    features: [
+      { title: 'זה לצד זה', text: 'כל שורה מוצגת לצד המקבילות שלה, המסומנות בפס שוליים בסגנון מסורת הש״ס.' },
+      { title: 'עברית בלבד או דו־לשוני', text: 'אפשר לקרוא את המקור לבדו, או עם התרגום לאנגלית מתחתיו.' },
+      { title: 'השוואה', text: 'הדגשת המילים העבריות השונות בין שני קטעים.' },
+    ],
+    categoryNote: {
+      'shared-mishnah': 'אותה משנה בשני התלמודים',
+      'direct-talmud': 'קטעים בבבלי ובירושלמי',
+      tosefta: 'קטעים בתוספתא',
+      midrash: 'מדרשי הלכה ומדרשי אגדה',
+    },
+    referencesTitle: 'הפניות בלבד',
+    references: 'כל מקבילה מציינת את שורותיה המדויקות ואת מקורה. איננו כותבים פירוש: משמעות הדמיון או ההבדל נתונה בידי הלומד.',
+    coverageTitle: 'היקף הכיסוי',
+    coverageOpen: (live, total) => (live >= total ? `כל ${total} מסכתות הש״ס פתוחות לקריאה.` : `${live} מתוך ${total} מסכתות הש״ס פתוחות לקריאה.`),
+    coverageSee: ['ההתקדמות לפי סדר ומקור מופיעה בעמוד ', ', והקשרים בין הספרים מוצגים בעמוד ', '.'],
+    howTitle: 'איך אנו מאתרים מקבילות',
+    startTitle: 'מתחילים מן הקישורים הפתוחים של ספריא',
+    start:
+      'אנו נעזרים בקישורים של ספריא למשנה המשותפת, בין הבבלי לירושלמי, לתוספתא ולמדרש. איננו כוללים פרשנים מאוחרים וספרי הלכה, ואנו מאחדים מהדורות חופפות של התוספתא, כגון ליברמן ווילנה.',
+    indicesTitle: 'מוסיפים את המפתחות הקלאסיים',
+    indices: 'ספרי ההפניות המסורתיים רושמים מקבילות שאינן מופיעות בקישורים האוטומטיים.',
+    colIndex: 'מפתח',
+    colAuthor: 'מחבר',
+    colRead: 'נקרא עד כה',
+    yellin: 'רבי אריה לייב ילין',
+    lieberman: 'רבי שאול ליברמן',
+    margolies: 'רבי משה מרגלית, בעל ״פני משה״',
+    guggenheimer: 'היינריך גוגנהיימר',
+    guggenheimerNotes: 'הערות על הירושלמי',
+    readBavli: (read, of) => (read >= of ? `כל ${of} מסכתות הבבלי` : `${read} מתוך ${of} מסכתות הבבלי`),
+    readPublished: (read, of) => (read >= of ? `כל ${of} המסכתות שיצאו לאור` : `${read} מתוך ${of} המסכתות שיצאו לאור`),
+    readTractates: (n) => (n === 1 ? 'מסכת אחת' : `${n} מסכתות`),
+    readNames: (names) => (names.length > 1 ? `${names.slice(0, -1).join(', ')} ו${names.at(-1)}` : (names[0] ?? '—')),
+    alignTitle: 'מיישרים ובודקים',
+    align:
+      'כל מקבילה מכוונת לקטע המדויק ולא לפרק שלם. החפיפה בין הנוסחים נמדדת בלי להתחשב בניקוד ובכתיב מלא או חסר. הפניות שנאספו מספרי פרשנות ומחקר נבדקות ידנית.',
+    aheadTitle: 'לאן אנו שואפים להגיע',
+    ahead:
+      'היעד הוא כל המקבילות בין הבבלי לירושלמי, ומשניהם לתוספתא ולמדרשים, מסכת אחר מסכת. בכוונתנו גם לאפשר פתיחה של כל שני טקסטים מספריא זה לצד זה.',
+    roadmapLink: 'למפת הדרכים המלאה',
+    mapLink: 'למפת הקשרים',
+    colText: 'טקסט',
+    colEdition: 'מהדורה',
+    colLicense: 'רישיון',
+    publicDomain: 'נחלת הכלל',
+    commentariesNote:
+      'מן הפירושים אנו נוטלים רק את ההפניות לקטעים מקבילים, ואיננו מביאים מדברי הפירוש עצמו. המסכתות החיות טוענות את אותן מהדורות תלמוד מממשק ספריא. למהדורות השונות רישיונות משלהן (כגון רישיון ייחוס פתוח, נחלת הכלל, או מהדורות מוגבלות או שרישיונן טרם אומת), וכל מקבילה מפרטת את רישיונותיה בחלונית המקבילה.',
+  },
   contactTitle: 'יצירת קשר',
   contactLead: 'שאלות, הערות או תיקונים? כתבו ל־',
 };
 
-/** Contact address shown in the About dialog (D-021). */
+/** Contact address shown on /about (D-021). */
 export const CONTACT_EMAIL = 'natefein@gmail.com';
 
 export const MESSAGES: Record<UiLang, Messages> = { en, he };

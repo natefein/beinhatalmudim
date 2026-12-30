@@ -17,5 +17,6 @@ if (typeof window !== 'undefined') {
   };
   Element.prototype.scrollIntoView ??= function () {};
   Element.prototype.scrollTo ??= function () {};
+  window.scrollTo = () => {}; // jsdom has it only as a "not implemented" warning
 }
 export {};

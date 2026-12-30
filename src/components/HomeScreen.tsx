@@ -1,9 +1,9 @@
 // Dedicated Home Screen at `/` (D-031, redesigned in D-044):
-// a dark ink band (brand, quiet nav, headline and a one-row passage picker) over a working preview of the
+// a dark ink band (the shared SiteHeader, then the headline and a one-row passage picker) over a working preview of the
 // reader (HomePreviewCard: four passages, each beside its parallel, D-082), famous-passage shortcuts,
-// and the Sefaria attribution footer. No Reader TopBar chrome and zero network requests on `/`.
+// and the shared SiteFooter. No Reader TopBar chrome and zero network requests on `/`.
 
-import { type MouseEvent, useState } from 'react';
+import { useState } from 'react';
 
 import { HOME_FAMOUS_PASSAGES } from '../app/homePreview';
 import { type UiLang, sectionPickerLabel, talmudRefLabel, useI18n } from '../app/i18n';
@@ -18,18 +18,15 @@ import {
 } from '../app/tractates';
 import type { Talmud } from '../core/types';
 import { HomePreviewCard } from './HomePreviewCard';
+import { SiteFooter } from './SiteFooter';
+import { type OpenPage, SiteHeader, inApp } from './SiteHeader';
 
 interface HomeScreenProps {
   onOpenSection: (talmud: Talmud, tractate: TractateId, sectionId: string) => void;
   onOpenReaderPath: (path: string) => void;
-  onOpenAbout: () => void;
-  onOpenUpdates: () => void;
-  onOpenConnections: () => void;
+  onOpenPage: OpenPage;
   onSetUiLang: (lang: UiLang) => void;
 }
-
-const navLink =
-  'text-sm text-[#d9d6cf] underline-offset-4 decoration-[#4a4a4a] transition-colors hover:text-white hover:underline';
 
 const selectBase =
   'h-12 w-full appearance-none rounded-lg border-0 bg-white pe-9 ps-3.5 text-base text-ink transition-shadow focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70';
@@ -53,15 +50,7 @@ function SelectChevron() {
   );
 }
 
-/** Plain left-click navigates in-app; modified clicks keep the browser's default (new tab, etc.). */
-const inApp = (go: () => void) => (e: MouseEvent<HTMLAnchorElement>) => {
-  if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
-    e.preventDefault();
-    go();
-  }
-};
-
-export function HomeScreen({ onOpenSection, onOpenReaderPath, onOpenAbout, onOpenUpdates, onOpenConnections, onSetUiLang }: HomeScreenProps) {
+export function HomeScreen({ onOpenSection, onOpenReaderPath, onOpenPage, onSetUiLang }: HomeScreenProps) {
   const [talmud, setTalmud] = useState<Talmud>('bavli');
   const [tractate, setTractate] = useState<TractateId>(ACTIVE_TRACTATE);
   const [sectionId, setSectionId] = useState<string>(() => firstSectionId('bavli', ACTIVE_TRACTATE));
@@ -96,75 +85,21 @@ export function HomeScreen({ onOpenSection, onOpenReaderPath, onOpenAbout, onOpe
 
   return (
     <div className="flex min-h-full flex-col bg-chrome text-ink" dir="ltr" lang={lang}>
-      {/* Dark ink band, part 1: brand + quiet nav (page chrome, outside <main>) */}
-      <div className="bg-ink text-white">
-        <div dir={dir} className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-10">
-          <div dir={dir} className="flex items-baseline gap-2.5">
-            {lang === 'he' ? (
-              <h1 dir="rtl" lang="he" className="m-0 font-hebrew text-[22px] leading-none text-white">
-                {t.brand}
-              </h1>
-            ) : (
-              <>
-                <h1 className="m-0 text-[17px] font-bold tracking-tight text-white">{t.brand}</h1>
-                <span dir="rtl" lang="he" className="font-hebrew text-[19px] leading-none text-[#c9c6bf]">
-                  בין התלמודים
-                </span>
-              </>
-            )}
-          </div>
-          <nav aria-label={t.homeNavLabel} dir={dir} className="flex flex-wrap items-center gap-x-6 gap-y-2">
-            <a href="/connections" onClick={inApp(onOpenConnections)} className={navLink}>
-              {t.homeConnectionsCta}
-            </a>
-            <a href="/updates" onClick={inApp(onOpenUpdates)} className={navLink}>
-              {t.homeNavUpdates}
-            </a>
-            <button type="button" onClick={onOpenAbout} aria-label={t.aboutTitle} className={`${navLink} bg-transparent`}>
-              {t.about}
-            </button>
-            {/* ע · E interface language switch (no Reader TopBar on `/`) */}
-            <div role="group" aria-label={t.uiLanguage} title={t.uiLanguage} dir="ltr" className="flex overflow-hidden rounded-md border border-[#4a4a4a]">
-              <button
-                type="button"
-                aria-pressed={lang === 'he'}
-                aria-label="ממשק בעברית"
-                title="ממשק בעברית"
-                lang="he"
-                onClick={() => onSetUiLang('he')}
-                className="min-h-9 min-w-11 font-hebrew text-lg text-[#d9d6cf] transition-colors hover:text-white aria-pressed:bg-white aria-pressed:text-ink"
-              >
-                ע
-              </button>
-              <button
-                type="button"
-                aria-pressed={lang === 'en'}
-                aria-label="English interface"
-                title="English interface"
-                lang="en"
-                onClick={() => onSetUiLang('en')}
-                className="min-h-9 min-w-11 border-s border-[#4a4a4a] text-sm font-semibold text-[#d9d6cf] transition-colors hover:text-white aria-pressed:bg-white aria-pressed:text-ink"
-              >
-                E
-              </button>
-            </div>
-          </nav>
-        </div>
-      </div>
+      <SiteHeader current="home" onOpenPage={onOpenPage} onSetUiLang={onSetUiLang} />
 
       <main className="flex flex-1 flex-col">
-        {/* Dark ink band, part 2: headline and the one-row passage picker */}
+        {/* The dark ink band goes on from the header: headline and the one-row passage picker */}
         <div className="bg-ink text-white">
           <section dir={dir} className="mx-auto flex max-w-[1200px] flex-col items-center gap-4 px-5 pt-10 pb-[220px] text-center sm:px-10 sm:pt-14">
             {lang === 'he' ? (
-              <p dir="rtl" lang="he" className="m-0 max-w-[880px] font-hebrew text-[40px] leading-tight text-white sm:text-[52px]">
+              <h1 dir="rtl" lang="he" className="m-0 max-w-[880px] font-hebrew text-[40px] leading-tight text-white sm:text-[52px]">
                 {t.homeHeadline}
-              </p>
+              </h1>
             ) : (
               <>
-                <p className="m-0 max-w-[880px] text-[40px] font-bold leading-[1.05] tracking-[-0.03em] text-white sm:text-[60px]">
+                <h1 className="m-0 max-w-[880px] text-[40px] font-bold leading-[1.05] tracking-[-0.03em] text-white sm:text-[60px]">
                   {t.homeHeadline}
-                </p>
+                </h1>
                 <p dir="rtl" lang="he" className="m-0 font-hebrew text-[26px] leading-snug text-[#d9d6cf] sm:text-[32px]">
                   הבבלי והירושלמי, זה לצד זה
                 </p>
@@ -270,25 +205,7 @@ export function HomeScreen({ onOpenSection, onOpenReaderPath, onOpenAbout, onOpe
         </div>
       </main>
 
-      <footer dir={dir} className="shrink-0 border-t border-rule bg-white px-4 py-5 text-center text-xs text-muted">
-        <div className="inline-flex flex-wrap items-center justify-center gap-x-2.5 gap-y-2">
-          <span>
-            {t.courtesyOf}{' '}
-            <a href="https://www.sefaria.org" target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-4 hover:text-ink">
-              {t.sefaria}
-            </a>
-            .
-          </span>
-          <a
-            href="https://www.sefaria.org"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex shrink-0 items-center rounded border border-zinc-200 bg-white p-0.5 transition-opacity hover:opacity-90"
-          >
-            <img src="/assets/sefaria-badge.png" alt={t.sefariaBadgeAlt} width={462} height={240} className="h-9 w-auto rounded-[3px]" />
-          </a>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

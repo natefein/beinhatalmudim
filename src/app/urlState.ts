@@ -1,6 +1,6 @@
 // URL is the single source of truth for navigation (D-009, D-028, D-031, D-033):
 //   Home:      /
-//   Updates:   /updates
+//   Updates:   /updates, and likewise /connections and /about
 //   Canonical: /bavli/<tractate>/<sectionId>   e.g. /bavli/berakhot/2a, /yerushalmi/shabbat/1:1
 //   Legacy:    /bavli/2a, /yerushalmi/1:1      (resolved to berakhot and normalized via replaceState)
 //   Query:     ?span=1-5&parallel=<id>&cat=tosefta&highlight=3-4&compare=<sefariaRef>
@@ -57,16 +57,25 @@ export const isUpdatesPath = (pathname: string): boolean => /^\/updates\/?$/.tes
 
 export const isConnectionsPath = (pathname: string): boolean => /^\/connections\/?$/.test(pathname);
 
+export const isAboutPath = (pathname: string): boolean => /^\/about\/?$/.test(pathname);
+
+/** The pages around the reader. They share one header, one footer and one frame. */
+export type SitePage = 'home' | 'connections' | 'updates' | 'about';
+
+export const SITE_PATH: Record<SitePage, string> = { home: '/', connections: '/connections', updates: '/updates', about: '/about' };
+
 export type AppRoute =
   | { view: 'home' }
   | { view: 'updates' }
   | { view: 'connections' }
+  | { view: 'about' }
   | { view: 'reader'; loc: ReaderLocation };
 
 export function parseRoute(pathname: string, search: string): AppRoute | null {
   if (isHomePath(pathname)) return { view: 'home' };
   if (isUpdatesPath(pathname)) return { view: 'updates' };
   if (isConnectionsPath(pathname)) return { view: 'connections' };
+  if (isAboutPath(pathname)) return { view: 'about' };
   const loc = parseLocation(pathname, search);
   return loc ? { view: 'reader', loc } : null;
 }
@@ -167,6 +176,10 @@ export function useReaderLocation() {
         if (path !== '/connections') window.history.replaceState(window.history.state, '', '/connections');
         return;
       }
+      if (isAboutPath(path)) {
+        if (path !== '/about') window.history.replaceState(window.history.state, '', '/about');
+        return;
+      }
       const parsed = parseLocation(path, window.location.search);
       if (parsed) {
         const canonicalPath = `/${parsed.talmud}/${parsed.tractate}/${parsed.sectionId}`;
@@ -194,22 +207,12 @@ export function useReaderLocation() {
     setRoute({ view: 'reader', loc: next });
   }, []);
 
-  const navigateHome = useCallback((opts: { replace?: boolean } = {}) => {
-    if (opts.replace) window.history.replaceState(null, '', '/');
-    else window.history.pushState(null, '', '/');
-    setRoute({ view: 'home' });
-  }, []);
-
-  const navigateUpdates = useCallback((opts: { replace?: boolean } = {}) => {
-    if (opts.replace) window.history.replaceState(null, '', '/updates');
-    else window.history.pushState(null, '', '/updates');
-    setRoute({ view: 'updates' });
-  }, []);
-
-  const navigateConnections = useCallback((opts: { replace?: boolean } = {}) => {
-    if (opts.replace) window.history.replaceState(null, '', '/connections');
-    else window.history.pushState(null, '', '/connections');
-    setRoute({ view: 'connections' });
+  /** Opens Home, /connections, /updates or /about at its top. A link to the page already open adds no history entry. */
+  const navigatePage = useCallback((page: SitePage) => {
+    const path = SITE_PATH[page];
+    if (window.location.pathname !== path) window.history.pushState(null, '', path);
+    window.scrollTo(0, 0);
+    setRoute({ view: page });
   }, []);
 
   const navigateReaderPath = useCallback((readerUrl: string) => {
@@ -226,10 +229,9 @@ export function useReaderLocation() {
     isHome: route.view === 'home',
     isUpdates: route.view === 'updates',
     isConnections: route.view === 'connections',
+    isAbout: route.view === 'about',
     navigate,
-    navigateHome,
-    navigateUpdates,
-    navigateConnections,
+    navigatePage,
     navigateReaderPath,
   };
 }

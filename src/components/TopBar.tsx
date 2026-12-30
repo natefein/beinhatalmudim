@@ -11,6 +11,7 @@ import { TRACTATES, type TractateId, hasTalmud, isAvailableTractate } from '../a
 import type { DisplayMode } from '../app/preferences';
 import type { DataManifest, ParallelCategory, Section, SectionSummary, Talmud } from '../core/types';
 import { CategoryBadge } from './CategoryBadge';
+import { type OpenPage, SiteLink } from './SiteHeader';
 
 const FILTER_GLYPH: Record<string, string> = { 'shared-mishnah': 'מ', 'direct-talmud': 'בי', tosefta: 'ת', midrash: 'מד' };
 
@@ -23,13 +24,12 @@ interface TopBarProps {
   sectionId: string;
   mode: DisplayMode;
   hidden: ParallelCategory[];
-  onGoHome: () => void;
   onSwitchTalmud: (t: Talmud) => void;
   onSwitchTractate: (tractate: TractateId) => void;
   onNavigateSection: (sectionId: string) => void;
   onToggleCategory: (c: ParallelCategory) => void;
   onSetMode: (m: DisplayMode) => void;
-  onOpenAbout: () => void;
+  onOpenPage: OpenPage;
   onSetUiLang: (l: UiLang) => void;
 }
 
@@ -67,7 +67,7 @@ export function TopBar(props: TopBarProps) {
         </button>
         <button
           type="button"
-          onClick={props.onGoHome}
+          onClick={() => props.onOpenPage('home')}
           title={t.goHome}
           className="flex min-h-9 flex-col justify-center gap-0.5 rounded-md px-1 py-0.5 text-left leading-snug transition-colors hover:bg-chrome"
         >
@@ -220,10 +220,10 @@ export function TopBar(props: TopBarProps) {
           </button>
         </div>
 
-        <button
-          type="button"
-          onClick={props.onOpenAbout}
-          aria-label={t.aboutTitle}
+        <SiteLink
+          page="about"
+          onOpenPage={props.onOpenPage}
+          label={t.aboutTitle}
           title={t.aboutTitle}
           className="grid min-h-9 min-w-9 place-items-center rounded-md px-1.5 text-sm text-ink-soft transition-colors hover:bg-chrome hover:text-ink"
         >
@@ -231,7 +231,7 @@ export function TopBar(props: TopBarProps) {
           <span aria-hidden className="grid h-5 w-5 place-items-center rounded-full border border-current text-[11px] font-semibold min-[1180px]:hidden">
             i
           </span>
-        </button>
+        </SiteLink>
       </div>
     </header>
   );

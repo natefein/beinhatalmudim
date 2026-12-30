@@ -66,6 +66,11 @@
   #root {
     height: 100%;
   }
+  /* Home, /connections, /updates and /about scroll the page itself. Keeping the scrollbar's space whether or not a page
+     needs one holds their centred header in place. The reader scrolls inside its panes and is left alone. */
+  html:has([data-site-header]) {
+    scrollbar-gutter: stable;
+  }
   body {
     background: var(--color-page);
     color: var(--color-ink);
