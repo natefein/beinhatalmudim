@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-nedarim-19b.1_11--jerusalem-talmud-nedarim-2.4.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Nedarim",
-      "sectionId": "19b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Nedarim 19b:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nedarim",
-      "sectionId": "2:4",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Nedarim 2:4:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.2.4.4",
-    "reverseId": "p-jerusalem-talmud-nedarim-2.4.4--nedarim-19b.1_11",
-    "snippetId": null
-  },
-  {
     "id": "p-nedarim-19b.7--eruvin-82a.6_7",
     "sourceRef": {
       "corpus": "bavli",
@@ -127,6 +96,44 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-nedarim-19b.9_11--jerusalem-talmud-nedarim-2.4.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "19b",
+      "startSegment": 9,
+      "endSegment": 11,
+      "canonicalRef": "Nedarim 19b:9-11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "2:4",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Nedarim 2:4:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.2.4.4",
+    "reverseId": "p-jerusalem-talmud-nedarim-2.4.4--nedarim-19b.9_11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nedarim 1:6:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.1.6.4"
+      }
+    ]
+  },
+  {
     "id": "p-nedarim-19b.11--tosefta-nedarim-1.11",
     "sourceRef": {
       "corpus": "bavli",
@@ -156,6 +163,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Nedarim.1.11",
     "reverseId": null,
-    "snippetId": "Tosefta Nedarim 1:11"
+    "snippetId": "Tosefta Nedarim 1:11",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nedarim 1:6:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.1.6.3"
+      }
+    ]
   }
 ]

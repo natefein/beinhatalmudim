@@ -29,6 +29,7 @@ const TRACTATES = [
   { id: 'chagigah', book: 'Chagigah', counts: { reanchored: 59, dropped: 7, added: 1, attested: 0, rejected: 2 } },
   { id: 'yevamot', book: 'Yevamot', counts: { reanchored: 263, dropped: 33, added: 38, attested: 0, rejected: 23 } },
   { id: 'ketubot', book: 'Ketubot', counts: { reanchored: 198, dropped: 36, added: 47, attested: 0, rejected: 37 } },
+  { id: 'nedarim', book: 'Nedarim', counts: { reanchored: 101, dropped: 34, added: 23, attested: 0, rejected: 21 } },
 ].map((t) => ({ ...t, ...FILES.find((f) => f.pairs.tractate === t.id)! }));
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
@@ -57,7 +58,7 @@ const both = (bavli: string, yerushalmi: string) => {
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
 it('has one reviewed file for each tractate', () => {
-  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['beitzah-pairs.json', 'chagigah-pairs.json', 'eruvin-pairs.json', 'ketubot-pairs.json', 'megillah-pairs.json', 'moed-katan-pairs.json', 'pesachim-pairs.json', 'rosh-hashanah-pairs.json', 'shabbat-pairs.json', 'sukkah-pairs.json', 'taanit-pairs.json', 'yevamot-pairs.json', 'yoma-pairs.json']);
+  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['beitzah-pairs.json', 'chagigah-pairs.json', 'eruvin-pairs.json', 'ketubot-pairs.json', 'megillah-pairs.json', 'moed-katan-pairs.json', 'nedarim-pairs.json', 'pesachim-pairs.json', 'rosh-hashanah-pairs.json', 'shabbat-pairs.json', 'sukkah-pairs.json', 'taanit-pairs.json', 'yevamot-pairs.json', 'yoma-pairs.json']);
 });
 
 describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095, D-098 – D-102, D-105 – D-107)', ({ book, counts, pairs }) => {
@@ -503,6 +504,26 @@ describe('Ketubot after his notes (D-111)', () => {
   });
 });
 
+describe('Nedarim after his notes (D-112)', () => {
+  const at = (yerushalmi: string) => [...links].filter(([k]) => k.endsWith(`|Jerusalem Talmud Nedarim ${yerushalmi}`)).map(([k]) => k.split('|')[0]!);
+  const { pairs } = TRACTATES[13]!;
+  const page = (r: string) => r.split(':')[0]!;
+
+  it('leaves no link inside Nedarim on a whole page, and moves a link to another page only where the matter is there', () => {
+    const wholes = new Set([...pairs.reanchored.map((r) => r.from), ...pairs.dropped.map((d) => d.bavli)].filter((r) => / \d+[ab]:1-\d+$/.test(r)));
+    expect(wholes.size).toBeGreaterThan(80);
+    expect([...links.keys()].filter((k) => wholes.has(k.split('|')[0]!) && k.includes('|Jerusalem Talmud Nedarim '))).toEqual([]);
+    expect(pairs.reanchored.filter((r) => page(r.from) !== page(r.to)).map((r) => `${r.yerushalmi.split(' ').at(-1)} ${page(r.from)} -> ${r.to}`)).toEqual(['3:1:3 Nedarim 21a -> Nedarim 21b:3-4', '3:5:3 Nedarim 28b -> Nedarim 29a:3', '8:4:2 Nedarim 61a -> Nedarim 61b:7']);
+    expect(pairs.added.filter((a) => a.citedAs).map((a) => `${a.yerushalmi.split(' ').at(-1)} ${a.bavli} <- ${a.citedAs}`)).toEqual(['8:4:4 Nedarim 62b:7 <- Nedarim 63a']);
+  });
+
+  it('widens the exact link on 10:6:2 to its full baraita, and keeps his own pairs only where Sefaria has none', () => {
+    expect(at('10:6:2')).toContain('Nedarim 74b:5-8');
+    expect(at('10:6:2')).not.toContain('Nedarim 74b:7');
+    expect(pairs.added.map((a) => `${a.yerushalmi.split(' ').at(-1)} ${a.bavli}`)).toEqual(['1:1:2 Nedarim 3a:10', '1:1:2 Nedarim 3b:4', '1:2:3 Nedarim 10a:12', '1:4:4 Nedarim 13b:2', '1:4:4 Nedarim 11a:2', '2:2:4 Nedarim 17a:1', '2:4:3 Nedarim 12b:2', '3:5:3 Nedarim 30a:1-3', '3:9:5 Nedarim 32a:1-2', '5:4:3 Nedarim 65a:1', '5:4:2 Nedarim 90b:2', '6:4:3 Nedarim 58a:1', '6:8:3 Nedarim 53b:1-2', '7:5:2 Nedarim 56b:2', '7:5:2 Nedarim 56b:5', '8:4:4 Nedarim 62b:7', '8:6:3 Nedarim 63b:1', '8:7:3 Nedarim 24a:4', '9:6:2 Nedarim 27a:1-2', '10:1:4 Nedarim 71a:4-5', '10:8:4 Nedarim 77a:1-4', '11:1:8 Nedarim 81b:8', '11:3:2 Nedarim 84b:5-6']);
+  });
+});
+
 describe('parallels that no source names (D-099 – D-102, D-105 – D-108, D-110)', () => {
   const files = readTextComparisonPairs(RAW);
   const PAIRS = [
@@ -671,10 +692,19 @@ describe('parallels that no source names (D-099 – D-102, D-105 – D-108, D-11
     ['Ketubot 12:3:3', 'Ketubot 103b:2', 'D-111'],
     ['Ketubot 12:3:6', 'Ketubot 103b:4', 'D-111'],
     ['Ketubot 12:5:2', 'Ketubot 104a:17', 'D-111'],
+    ['Nedarim 3:1:5', 'Nedarim 23b:1-3', 'D-112'],
+    ['Nedarim 3:7:2', 'Nedarim 30b:11-12', 'D-112'],
+    ['Nedarim 4:2:4', 'Nedarim 41b:4', 'D-112'],
+    ['Nedarim 4:10:3', 'Nedarim 43b:6', 'D-112'],
+    ['Nedarim 7:5:3', 'Nedarim 56b:3-4', 'D-112'],
+    ['Nedarim 7:11:2', 'Nedarim 15b:3-5', 'D-112'],
+    ['Nedarim 10:2:2', 'Nedarim 72b:3', 'D-112'],
+    ['Nedarim 10:2:3', 'Nedarim 72a:4', 'D-112'],
+    ['Nedarim 11:1:6', 'Nedarim 80b:7-8', 'D-112'],
   ] as const;
 
   it('holds only the pairs that were approved by name, with references and no prose', () => {
-    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/chagigah-pairs.json', 'text-comparison/eruvin-pairs.json', 'text-comparison/ketubot-pairs.json', 'text-comparison/megillah-pairs.json', 'text-comparison/moed-katan-pairs.json', 'text-comparison/pesachim-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/shekalim-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json', 'text-comparison/yevamot-pairs.json', 'text-comparison/yoma-pairs.json']);
+    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/chagigah-pairs.json', 'text-comparison/eruvin-pairs.json', 'text-comparison/ketubot-pairs.json', 'text-comparison/megillah-pairs.json', 'text-comparison/moed-katan-pairs.json', 'text-comparison/nedarim-pairs.json', 'text-comparison/pesachim-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/shekalim-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json', 'text-comparison/yevamot-pairs.json', 'text-comparison/yoma-pairs.json']);
     for (const { pairs } of files) {
       const own = PAIRS.filter(([y]) => y.toLowerCase().replace(' ', '-').startsWith(pairs.tractate));
       expect(pairs.added).toHaveLength(own.length);

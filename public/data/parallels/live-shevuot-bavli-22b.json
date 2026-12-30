@@ -1,5 +1,44 @@
 [
   {
+    "id": "p-shevuot-22b.1_2--jerusalem-talmud-nedarim-4.2.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "22b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Shevuot 22b:1-2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "4:2",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Nedarim 4:2:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.4.2.6",
+    "reverseId": "p-jerusalem-talmud-nedarim-4.2.6--shevuot-22b.1_2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Nedarim 4:2:6",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.4.2.6",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nedarim 2:9:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.2.9.3"
+      }
+    ]
+  },
+  {
     "id": "p-shevuot-22b.1_17--jerusalem-talmud-maaser-sheni-2.1.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,37 +67,6 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Maaser_Sheni.2.1.2",
     "reverseId": "p-jerusalem-talmud-maaser-sheni-2.1.2--shevuot-22b.1_17",
-    "snippetId": null
-  },
-  {
-    "id": "p-shevuot-22b.1_17--jerusalem-talmud-nedarim-4.2.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shevuot",
-      "sectionId": "22b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Shevuot 22b:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nedarim",
-      "sectionId": "4:2",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Nedarim 4:2:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.4.2.6",
-    "reverseId": "p-jerusalem-talmud-nedarim-4.2.6--shevuot-22a.1_15",
     "snippetId": null
   },
   {

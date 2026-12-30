@@ -34,6 +34,7 @@ const TRACTATES = [
   { decision: 'D-108', book: 'Shekalim', bookHe: 'שקלים', pairs: byTractate('shekalim'), counts: { reanchored: 135, dropped: 20, added: 13, berakhot: 1, rejected: 1 } },
   { decision: 'D-110', book: 'Yevamot', bookHe: 'יבמות', pairs: byTractate('yevamot'), counts: { reanchored: 147, dropped: 24, added: 48, berakhot: 0, rejected: 8 } },
   { decision: 'D-111', book: 'Ketubot', bookHe: 'כתובות', pairs: byTractate('ketubot'), counts: { reanchored: 81, dropped: 30, added: 45, berakhot: 0, rejected: 27 } },
+  { decision: 'D-112', book: 'Nedarim', bookHe: 'נדרים', pairs: byTractate('nedarim'), counts: { reanchored: 56, dropped: 18, added: 9, berakhot: 7, rejected: 29 } },
 ];
 const pesachim = byTractate('pesachim');
 const eruvin = byTractate('eruvin');
@@ -48,6 +49,7 @@ const chagigah = byTractate('chagigah');
 const shekalim = byTractate('shekalim');
 const yevamot = byTractate('yevamot');
 const ketubot = byTractate('ketubot');
+const nedarim = byTractate('nedarim');
 const inBerakhot = (a: { bavli: string }) => a.bavli.startsWith('Berakhot ');
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
@@ -77,8 +79,8 @@ const both = (bavli: string, yerushalmi: string) => {
 };
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
-/** Bavli Berakhot lines whose link another commentary confirms (D-091, D-092, D-102, D-105). */
-const CONFIRMED: Record<string, string[]> = { 'Berakhot 31b:15': ['tosefta-kifshutah'], 'Berakhot 9a:23-24': ['mareh-hapanim', 'tosefta-kifshutah'], 'Berakhot 29a:22-24|Jerusalem Talmud Taanit 1:1:7': ['mareh-hapanim'], 'Berakhot 21a:3-6|Jerusalem Talmud Megillah 4:1:11': ['mareh-hapanim'], 'Berakhot 47a:10-11|Jerusalem Talmud Megillah 1:9:20': ['tosefta-kifshutah'] };
+/** Bavli Berakhot lines whose link another commentary confirms (D-091, D-092, D-102, D-105, D-112). */
+const CONFIRMED: Record<string, string[]> = { 'Berakhot 31b:15': ['tosefta-kifshutah'], 'Berakhot 9a:23-24': ['mareh-hapanim', 'tosefta-kifshutah'], 'Berakhot 29a:22-24|Jerusalem Talmud Taanit 1:1:7': ['mareh-hapanim'], 'Berakhot 21a:3-6|Jerusalem Talmud Megillah 4:1:11': ['mareh-hapanim'], 'Berakhot 47a:10-11|Jerusalem Talmud Megillah 1:9:20': ['tosefta-kifshutah'], 'Berakhot 14a:7-10|Jerusalem Talmud Nedarim 8:1:6': ['mareh-hapanim'] };
 
 describe.each(TRACTATES)('Yerushalmi $book and other Bavli tractates ($decision)', ({ book, bookHe, pairs, counts }) => {
   it('settles each reference once, with a code and a reason for every one that is not linked', () => {
@@ -522,6 +524,31 @@ describe('Yerushalmi Ketubot and other Bavli tractates, in detail (D-111)', () =
     expect(wholes.size).toBeGreaterThan(60);
     for (const [key, found] of links) {
       if (!key.includes(`|${JTK} `)) continue;
+      expect(wholes.has(key.split('|')[0]!), key).toBe(false);
+      for (const e of found) expect(marks(e), e.id).not.toContain('guggenheimer');
+    }
+  });
+});
+
+describe('Yerushalmi Nedarim and other Bavli tractates, in detail (D-112)', () => {
+  const JTN = 'Jerusalem Talmud Nedarim';
+  const page = (r: string) => r.split(':')[0]!;
+
+  it('moves a link to the page or the segment that has the matter', () => {
+    expect(nedarim.reanchored.filter((r) => page(r.from) !== page(r.to)).map((r) => `${r.yerushalmi.split(' ').at(-1)} ${page(r.from)} -> ${r.to}`)).toEqual(['6:8:5 Sanhedrin 11b -> Sanhedrin 12a:2-4']);
+    expect(nedarim.berakhot.filter((r) => r.toYerushalmi).map((r) => `${r.yerushalmi.split(' ').at(-1)} -> ${r.toYerushalmi!.split(' ').at(-1)} ${r.to}`)).toEqual(['6:2:1 -> 6:2:2 Berakhot 37a:4']);
+  });
+
+  it('keeps the seven Sefaria links to Bavli Berakhot under its name, and adds his own pairs only where Sefaria has none', () => {
+    expect(nedarim.berakhot).toHaveLength(7);
+    expect(nedarim.added.map((a) => `${a.yerushalmi.split(' ').at(-1)} ${a.bavli}`)).toEqual(['3:2:6 Shevuot 29a:7', '4:2:6 Shevuot 22b:1-2', '5:4:3 Bava Batra 8a:14', '5:4:3 Sanhedrin 112a:9', '5:4:4 Yoma 86b:14', '6:8:6 Sanhedrin 12b:1-2', '8:1:6 Taanit 12a:1', '11:4:2 Ketubot 59a:4-7', '11:8:2 Kiddushin 23b:6-8']);
+  });
+
+  it('gives him no mark on a link that Sefaria or another commentary has, and leaves no whole page', () => {
+    const wholes = new Set([...nedarim.reanchored.map((r) => r.from), ...nedarim.dropped.map((d) => d.bavli)].filter((r) => / \d+[ab]:1-\d+$/.test(r)));
+    expect(wholes.size).toBeGreaterThan(60);
+    for (const [key, found] of links) {
+      if (!key.includes(`|${JTN} `)) continue;
       expect(wholes.has(key.split('|')[0]!), key).toBe(false);
       for (const e of found) expect(marks(e), e.id).not.toContain('guggenheimer');
     }

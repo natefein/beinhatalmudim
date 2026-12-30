@@ -98,7 +98,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.3.3.4"
   },
   {
-    "id": "p-jerusalem-talmud-nedarim-7.3.2--nedarim-55b.1_9",
+    "id": "p-jerusalem-talmud-nedarim-7.3.2--nedarim-55b.7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nedarim",
@@ -111,9 +111,9 @@
       "corpus": "bavli",
       "book": "Nedarim",
       "sectionId": "55b",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nedarim 55b:1-9"
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Nedarim 55b:7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -124,9 +124,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nedarim.55b.1-9",
-    "reverseId": "p-nedarim-55b.1_9--jerusalem-talmud-nedarim-7.3.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.55b.7",
+    "reverseId": "p-nedarim-55b.7--jerusalem-talmud-nedarim-7.3.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nedarim 4:3:8",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.4.3.8"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-nedarim-7.3.2--tosefta-nedarim-lieberman-3.4",
@@ -168,7 +175,7 @@
     ]
   },
   {
-    "id": "p-jerusalem-talmud-nedarim-7.3.3--nedarim-55b.1_9",
+    "id": "p-jerusalem-talmud-nedarim-7.3.3--nedarim-55b.9",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nedarim",
@@ -181,9 +188,9 @@
       "corpus": "bavli",
       "book": "Nedarim",
       "sectionId": "55b",
-      "startSegment": 1,
+      "startSegment": 9,
       "endSegment": 9,
-      "canonicalRef": "Nedarim 55b:1-9"
+      "canonicalRef": "Nedarim 55b:9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -194,9 +201,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nedarim.55b.1-9",
-    "reverseId": "p-nedarim-55b.1_9--jerusalem-talmud-nedarim-7.3.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.55b.9",
+    "reverseId": "p-nedarim-55b.9--jerusalem-talmud-nedarim-7.3.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nedarim 4:4:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.4.4.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-nedarim-7.3.3--tosefta-nedarim-lieberman-4.4",
@@ -228,6 +242,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Nedarim_(Lieberman).4.4",
     "reverseId": null,
-    "snippetId": "Tosefta Nedarim (Lieberman) 4:4"
+    "snippetId": "Tosefta Nedarim (Lieberman) 4:4",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nedarim 4:4:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.4.4.1"
+      }
+    ]
   }
 ]

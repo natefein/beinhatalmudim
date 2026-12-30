@@ -437,12 +437,13 @@ describe('UpdatesPage at /updates (D-033)', () => {
       ['Chagigah', ...counts('chagigah')],
       ['Yevamot', ...counts('yevamot')],
       ['Ketubot', ...counts('ketubot')],
+      ['Nedarim', ...counts('nedarim')],
     ]);
     fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
     const he = rows('פירושים שנקראו במלואם');
-    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'שקלים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית', 'מגילה', 'מועד קטן', 'חגיגה', 'יבמות', 'כתובות']);
+    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'שקלים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית', 'מגילה', 'מועד קטן', 'חגיגה', 'יבמות', 'כתובות', 'נדרים']);
     expect(he[0]!.slice(1)).toEqual(['גוגנהיימר', 'מראה הפנים', 'תוספתא כפשוטה']);
-    expect(he[15]!.slice(1)).toEqual(counts('ketubot'));
+    expect(he[16]!.slice(1)).toEqual(counts('nedarim'));
     expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על שאר סדר נשים');
   });
 

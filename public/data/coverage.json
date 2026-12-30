@@ -4,17 +4,17 @@
     {
       "id": "berakhot",
       "mode": "curated",
-      "totalParallels": 2483,
+      "totalParallels": 2490,
       "categories": {
         "sharedMishnah": 121,
-        "directTalmud": 1373,
+        "directTalmud": 1380,
         "tosefta": 367,
         "midrash": 622
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 1786
+          "count": 1793
         },
         "mesoratHashas": {
           "active": true,
@@ -384,17 +384,17 @@
     {
       "id": "eruvin",
       "mode": "live",
-      "totalParallels": 2236,
+      "totalParallels": 2234,
       "categories": {
         "sharedMishnah": 250,
-        "directTalmud": 1389,
+        "directTalmud": 1387,
         "tosefta": 496,
         "midrash": 101
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 1463
+          "count": 1461
         },
         "mesoratHashas": {
           "active": true,
@@ -507,10 +507,10 @@
     {
       "id": "yoma",
       "mode": "live",
-      "totalParallels": 2052,
+      "totalParallels": 2053,
       "categories": {
         "sharedMishnah": 137,
-        "directTalmud": 1150,
+        "directTalmud": 1151,
         "tosefta": 390,
         "midrash": 375
       },
@@ -537,7 +537,7 @@
         },
         "guggenheimer": {
           "active": true,
-          "count": 48
+          "count": 49
         },
         "textComparison": {
           "active": true,
@@ -589,10 +589,10 @@
     {
       "id": "beitzah",
       "mode": "live",
-      "totalParallels": 1125,
+      "totalParallels": 1126,
       "categories": {
         "sharedMishnah": 136,
-        "directTalmud": 682,
+        "directTalmud": 683,
         "tosefta": 273,
         "midrash": 34
       },
@@ -607,7 +607,7 @@
         },
         "toseftaKifshutah": {
           "active": true,
-          "count": 109
+          "count": 110
         },
         "yefehEinayim": {
           "active": true,
@@ -630,17 +630,17 @@
     {
       "id": "rosh-hashanah",
       "mode": "live",
-      "totalParallels": 1019,
+      "totalParallels": 1018,
       "categories": {
         "sharedMishnah": 98,
-        "directTalmud": 550,
+        "directTalmud": 549,
         "tosefta": 175,
         "midrash": 196
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 783
+          "count": 782
         },
         "mesoratHashas": {
           "active": true,
@@ -681,7 +681,7 @@
       "sources": {
         "baseline": {
           "active": true,
-          "count": 909
+          "count": 908
         },
         "mesoratHashas": {
           "active": true,
@@ -701,7 +701,7 @@
         },
         "guggenheimer": {
           "active": true,
-          "count": 34
+          "count": 35
         },
         "textComparison": {
           "active": true,
@@ -712,17 +712,17 @@
     {
       "id": "megillah",
       "mode": "live",
-      "totalParallels": 1210,
+      "totalParallels": 1209,
       "categories": {
         "sharedMishnah": 95,
-        "directTalmud": 709,
+        "directTalmud": 708,
         "tosefta": 187,
         "midrash": 219
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 920
+          "count": 919
         },
         "mesoratHashas": {
           "active": true,
@@ -835,17 +835,17 @@
     {
       "id": "yevamot",
       "mode": "live",
-      "totalParallels": 3117,
+      "totalParallels": 3115,
       "categories": {
         "sharedMishnah": 387,
-        "directTalmud": 1815,
+        "directTalmud": 1813,
         "tosefta": 617,
         "midrash": 298
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 2105
+          "count": 2102
         },
         "mesoratHashas": {
           "active": true,
@@ -853,7 +853,7 @@
         },
         "toseftaKifshutah": {
           "active": true,
-          "count": 231
+          "count": 232
         },
         "yefehEinayim": {
           "active": true,
@@ -876,10 +876,10 @@
     {
       "id": "ketubot",
       "mode": "live",
-      "totalParallels": 2341,
+      "totalParallels": 2342,
       "categories": {
         "sharedMishnah": 293,
-        "directTalmud": 1440,
+        "directTalmud": 1441,
         "tosefta": 495,
         "midrash": 113
       },
@@ -906,7 +906,7 @@
         },
         "guggenheimer": {
           "active": true,
-          "count": 151
+          "count": 152
         },
         "textComparison": {
           "active": true,
@@ -917,17 +917,17 @@
     {
       "id": "nedarim",
       "mode": "live",
-      "totalParallels": 1347,
+      "totalParallels": 1356,
       "categories": {
         "sharedMishnah": 296,
-        "directTalmud": 669,
+        "directTalmud": 678,
         "tosefta": 287,
         "midrash": 95
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 1113
+          "count": 1006
         },
         "mesoratHashas": {
           "active": true,
@@ -935,29 +935,33 @@
         },
         "toseftaKifshutah": {
           "active": true,
-          "count": 74
+          "count": 108
         },
         "yefehEinayim": {
           "active": true,
           "count": 6
         },
+        "marehHapanim": {
+          "active": true,
+          "count": 9
+        },
         "guggenheimer": {
           "active": true,
-          "count": 5
+          "count": 60
         },
         "textComparison": {
           "active": true,
-          "count": 2
+          "count": 20
         }
       }
     },
     {
       "id": "nazir",
       "mode": "live",
-      "totalParallels": 1111,
+      "totalParallels": 1113,
       "categories": {
         "sharedMishnah": 156,
-        "directTalmud": 494,
+        "directTalmud": 496,
         "tosefta": 303,
         "midrash": 158
       },
@@ -972,11 +976,15 @@
         },
         "toseftaKifshutah": {
           "active": true,
-          "count": 99
+          "count": 100
         },
         "yefehEinayim": {
           "active": false,
           "count": 0
+        },
+        "marehHapanim": {
+          "active": true,
+          "count": 1
         },
         "guggenheimer": {
           "active": true,
@@ -1065,10 +1073,10 @@
     {
       "id": "kiddushin",
       "mode": "live",
-      "totalParallels": 1925,
+      "totalParallels": 1928,
       "categories": {
         "sharedMishnah": 117,
-        "directTalmud": 1180,
+        "directTalmud": 1183,
         "tosefta": 341,
         "midrash": 287
       },
@@ -1083,7 +1091,7 @@
         },
         "toseftaKifshutah": {
           "active": true,
-          "count": 51
+          "count": 52
         },
         "yefehEinayim": {
           "active": true,
@@ -1091,11 +1099,11 @@
         },
         "marehHapanim": {
           "active": true,
-          "count": 5
+          "count": 6
         },
         "guggenheimer": {
           "active": true,
-          "count": 14
+          "count": 15
         },
         "textComparison": {
           "active": true,
@@ -1106,17 +1114,17 @@
     {
       "id": "bava-kamma",
       "mode": "live",
-      "totalParallels": 1942,
+      "totalParallels": 1941,
       "categories": {
         "sharedMishnah": 255,
-        "directTalmud": 1042,
+        "directTalmud": 1041,
         "tosefta": 505,
         "midrash": 140
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 1334
+          "count": 1332
         },
         "mesoratHashas": {
           "active": true,
@@ -1124,7 +1132,7 @@
         },
         "toseftaKifshutah": {
           "active": true,
-          "count": 140
+          "count": 141
         },
         "yefehEinayim": {
           "active": true,
@@ -1147,17 +1155,17 @@
     {
       "id": "bava-metzia",
       "mode": "live",
-      "totalParallels": 1714,
+      "totalParallels": 1713,
       "categories": {
         "sharedMishnah": 253,
-        "directTalmud": 897,
+        "directTalmud": 896,
         "tosefta": 456,
         "midrash": 108
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 1216
+          "count": 1215
         },
         "mesoratHashas": {
           "active": true,
@@ -1188,10 +1196,10 @@
     {
       "id": "bava-batra",
       "mode": "live",
-      "totalParallels": 1809,
+      "totalParallels": 1810,
       "categories": {
         "sharedMishnah": 271,
-        "directTalmud": 984,
+        "directTalmud": 985,
         "tosefta": 420,
         "midrash": 134
       },
@@ -1218,7 +1226,7 @@
         },
         "guggenheimer": {
           "active": true,
-          "count": 11
+          "count": 12
         },
         "textComparison": {
           "active": true,
@@ -1229,17 +1237,17 @@
     {
       "id": "sanhedrin",
       "mode": "live",
-      "totalParallels": 2845,
+      "totalParallels": 2839,
       "categories": {
         "sharedMishnah": 285,
-        "directTalmud": 1517,
+        "directTalmud": 1511,
         "tosefta": 325,
         "midrash": 718
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 2366
+          "count": 2358
         },
         "mesoratHashas": {
           "active": true,
@@ -1259,7 +1267,7 @@
         },
         "guggenheimer": {
           "active": true,
-          "count": 26
+          "count": 28
         },
         "textComparison": {
           "active": true,
@@ -1311,17 +1319,17 @@
     {
       "id": "shevuot",
       "mode": "live",
-      "totalParallels": 1089,
+      "totalParallels": 1087,
       "categories": {
         "sharedMishnah": 136,
-        "directTalmud": 633,
+        "directTalmud": 631,
         "tosefta": 134,
         "midrash": 186
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 802
+          "count": 797
         },
         "mesoratHashas": {
           "active": true,
@@ -1337,28 +1345,28 @@
         },
         "marehHapanim": {
           "active": true,
-          "count": 3
+          "count": 4
         },
         "guggenheimer": {
           "active": true,
-          "count": 3
+          "count": 5
         }
       }
     },
     {
       "id": "avodah-zarah",
       "mode": "live",
-      "totalParallels": 1449,
+      "totalParallels": 1445,
       "categories": {
         "sharedMishnah": 183,
-        "directTalmud": 916,
+        "directTalmud": 912,
         "tosefta": 219,
         "midrash": 131
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 1211
+          "count": 1207
         },
         "mesoratHashas": {
           "active": true,
@@ -1508,17 +1516,17 @@
     {
       "id": "chullin",
       "mode": "live",
-      "totalParallels": 1862,
+      "totalParallels": 1861,
       "categories": {
         "sharedMishnah": 0,
-        "directTalmud": 1310,
+        "directTalmud": 1309,
         "tosefta": 319,
         "midrash": 233
       },
       "sources": {
         "baseline": {
           "active": true,
-          "count": 970
+          "count": 969
         },
         "mesoratHashas": {
           "active": true,
@@ -1549,10 +1557,10 @@
     {
       "id": "bekhorot",
       "mode": "live",
-      "totalParallels": 971,
+      "totalParallels": 972,
       "categories": {
         "sharedMishnah": 0,
-        "directTalmud": 675,
+        "directTalmud": 676,
         "tosefta": 172,
         "midrash": 124
       },
@@ -1575,7 +1583,7 @@
         },
         "marehHapanim": {
           "active": true,
-          "count": 1
+          "count": 2
         },
         "guggenheimer": {
           "active": true,
@@ -1705,10 +1713,10 @@
     {
       "id": "meilah",
       "mode": "live",
-      "totalParallels": 264,
+      "totalParallels": 265,
       "categories": {
         "sharedMishnah": 0,
-        "directTalmud": 167,
+        "directTalmud": 168,
         "tosefta": 60,
         "midrash": 37
       },
@@ -1722,8 +1730,8 @@
           "count": 131
         },
         "toseftaKifshutah": {
-          "active": false,
-          "count": 0
+          "active": true,
+          "count": 1
         },
         "yefehEinayim": {
           "active": false,
@@ -1775,10 +1783,10 @@
     {
       "id": "niddah",
       "mode": "live",
-      "totalParallels": 943,
+      "totalParallels": 944,
       "categories": {
         "sharedMishnah": 62,
-        "directTalmud": 564,
+        "directTalmud": 565,
         "tosefta": 194,
         "midrash": 123
       },
@@ -1801,7 +1809,7 @@
         },
         "marehHapanim": {
           "active": true,
-          "count": 5
+          "count": 6
         },
         "guggenheimer": {
           "active": true,
@@ -1816,17 +1824,17 @@
   ],
   "totals": {
     "tractatesLive": 48,
-    "totalParallels": 60233,
+    "totalParallels": 60240,
     "byCategory": {
       "sharedMishnah": 5009,
-      "directTalmud": 35287,
+      "directTalmud": 35294,
       "tosefta": 11764,
       "midrash": 8173
     },
     "bySource": {
       "baseline": {
         "tractates": 48,
-        "entries": 42306
+        "entries": 42177
       },
       "mesoratHashas": {
         "tractates": 37,
@@ -1835,7 +1843,7 @@
       },
       "toseftaKifshutah": {
         "tractates": 33,
-        "entries": 2564,
+        "entries": 2604,
         "applicable": 33
       },
       "yefehEinayim": {

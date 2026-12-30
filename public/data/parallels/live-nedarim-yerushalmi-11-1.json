@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-nedarim-11.1.2--nedarim-79b.1_7",
+    "id": "p-jerusalem-talmud-nedarim-11.1.2--nedarim-79b.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nedarim",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Nedarim",
       "sectionId": "79b",
-      "startSegment": 1,
-      "endSegment": 7,
-      "canonicalRef": "Nedarim 79b:1-7"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Nedarim 79b:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,8 +58,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nedarim.79b.1-7",
-    "reverseId": "p-nedarim-79b.1_7--jerusalem-talmud-nedarim-11.1.2",
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.79b.2",
+    "reverseId": "p-nedarim-79b.2--jerusalem-talmud-nedarim-11.1.2",
     "snippetId": null
   },
   {
@@ -93,6 +93,68 @@
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.155.1",
     "reverseId": null,
     "snippetId": "Sifrei Bamidbar 155:1"
+  },
+  {
+    "id": "p-jerusalem-talmud-nedarim-11.1.4--nedarim-81b.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "11:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Nedarim 11:1:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "81b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Nedarim 81b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.81b.2",
+    "reverseId": "p-nedarim-81b.2--jerusalem-talmud-nedarim-11.1.4",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Nedarim 7:1:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.7.1.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-nedarim-11.1.6--nedarim-80b.7_8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "11:1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Nedarim 11:1:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "80b",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Nedarim 80b:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.80b.7-8",
+    "reverseId": "p-nedarim-80b.7_8--jerusalem-talmud-nedarim-11.1.6",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
     "id": "p-jerusalem-talmud-nedarim-11.1.6--tosefta-bava-metzia-lieberman-11.33",
@@ -157,5 +219,69 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sheviit_(Lieberman).6.25",
     "reverseId": null,
     "snippetId": "Tosefta Sheviit (Lieberman) 6:25"
+  },
+  {
+    "id": "p-jerusalem-talmud-nedarim-11.1.7--nedarim-81a.6_7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "11:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Nedarim 11:1:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "81a",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Nedarim 81a:6-7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.81a.6-7",
+    "reverseId": "p-nedarim-81a.6_7--jerusalem-talmud-nedarim-11.1.7",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Nedarim 11:1:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nedarim.11.1.7.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-nedarim-11.1.8--nedarim-81b.8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "11:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Nedarim 11:1:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "81b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Nedarim 81b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.81b.8",
+    "reverseId": "p-nedarim-81b.8--jerusalem-talmud-nedarim-11.1.8",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Nedarim 11:1:8",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.11.1.8"
   }
 ]

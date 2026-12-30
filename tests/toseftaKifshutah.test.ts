@@ -142,7 +142,7 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
         for (const e of JSON.parse(files.get(p)!) as ParallelEntry[]) {
           const refs = [e.provenance === 'tosefta-kifshutah' ? e.provenanceRef : undefined, e.alsoAttestedBy?.find((x) => x.source === 'tosefta-kifshutah')?.ref].filter((r) => r != null);
           for (const ref of refs) {
-            expect(ref, e.id).toMatch(/^Tosefta Kifshutah on (Berakhot|Shabbat|Pesachim|Eruvin|Yoma|Sukkah|Beitzah|Rosh Hashanah|Taanit|Megillah|Moed Katan|Chagigah|Shekalim|Yevamot|Ketubot) \d+:\d+:\d+$/);
+            expect(ref, e.id).toMatch(/^Tosefta Kifshutah on (Berakhot|Shabbat|Pesachim|Eruvin|Yoma|Sukkah|Beitzah|Rosh Hashanah|Taanit|Megillah|Moed Katan|Chagigah|Shekalim|Yevamot|Ketubot|Nedarim) \d+:\d+:\d+$/);
             expect(reviewedRefs.has(ref!), e.id).toBe(true);
             (ref!.includes('on Berakhot ') ? credited : fromLive).push(e.id);
           }

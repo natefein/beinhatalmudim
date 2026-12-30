@@ -1,5 +1,48 @@
 [
   {
+    "id": "p-nedarim-76b.1--jerusalem-talmud-nedarim-10.7.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "76b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Nedarim 76b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "10:7",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nedarim 10:7:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.10.7.2",
+    "reverseId": "p-jerusalem-talmud-nedarim-10.7.2--nedarim-76b.1",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nedarim 6:6:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.6.6.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nedarim 10:7:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nedarim.10.7.2.1"
+      }
+    ]
+  },
+  {
     "id": "p-nedarim-76b.1--tosefta-nedarim-6.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -69,99 +112,6 @@
     "sefariaUrl": "https://www.sefaria.org/Sifrei_Bamidbar.126.1",
     "reverseId": null,
     "snippetId": "Sifrei Bamidbar 126:1"
-  },
-  {
-    "id": "p-nedarim-76b.1_9--jerusalem-talmud-nedarim-10.7.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Nedarim",
-      "sectionId": "76b",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nedarim 76b:1-9"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nedarim",
-      "sectionId": "10:7",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Nedarim 10:7:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.10.7.2",
-    "reverseId": "p-jerusalem-talmud-nedarim-10.7.2--nedarim-76b.1_9",
-    "snippetId": null
-  },
-  {
-    "id": "p-nedarim-76b.1_9--jerusalem-talmud-nedarim-10.8.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Nedarim",
-      "sectionId": "76b",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nedarim 76b:1-9"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nedarim",
-      "sectionId": "10:8",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Nedarim 10:8:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.10.8.2",
-    "reverseId": "p-jerusalem-talmud-nedarim-10.8.2--nedarim-76b.1_9",
-    "snippetId": null
-  },
-  {
-    "id": "p-nedarim-76b.1_9--jerusalem-talmud-nedarim-10.8.7",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Nedarim",
-      "sectionId": "76b",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nedarim 76b:1-9"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nedarim",
-      "sectionId": "10:8",
-      "startSegment": 7,
-      "endSegment": 7,
-      "canonicalRef": "Jerusalem Talmud Nedarim 10:8:7"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.10.8.7",
-    "reverseId": "p-jerusalem-talmud-nedarim-10.8.7--nedarim-76b.1_9",
-    "snippetId": null
   },
   {
     "id": "p-nedarim-76b.2_3--jerusalem-talmud-nedarim-10.8.1",
@@ -257,6 +207,51 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Nedarim.6.1",
     "reverseId": null,
-    "snippetId": "Tosefta Nedarim 6:1"
+    "snippetId": "Tosefta Nedarim 6:1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nedarim 6:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.6.1.1"
+      }
+    ]
+  },
+  {
+    "id": "p-nedarim-76b.4_6--jerusalem-talmud-nedarim-10.8.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "76b",
+      "startSegment": 4,
+      "endSegment": 6,
+      "canonicalRef": "Nedarim 76b:4-6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "10:8",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nedarim 10:8:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nedarim.10.8.2",
+    "reverseId": "p-jerusalem-talmud-nedarim-10.8.2--nedarim-76b.4_6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nedarim 6:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.6.1.1"
+      }
+    ]
   }
 ]

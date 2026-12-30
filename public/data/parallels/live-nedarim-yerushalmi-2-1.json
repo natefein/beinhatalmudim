@@ -200,7 +200,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.1.5.4"
   },
   {
-    "id": "p-jerusalem-talmud-nedarim-2.1.2--nedarim-14a.1_9",
+    "id": "p-jerusalem-talmud-nedarim-2.1.2--nedarim-14a.3_6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nedarim",
@@ -213,9 +213,9 @@
       "corpus": "bavli",
       "book": "Nedarim",
       "sectionId": "14a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nedarim 14a:1-9"
+      "startSegment": 3,
+      "endSegment": 6,
+      "canonicalRef": "Nedarim 14a:3-6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -226,12 +226,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nedarim.14a.1-9",
-    "reverseId": "p-nedarim-14a.1_9--jerusalem-talmud-nedarim-2.1.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.14a.3-6",
+    "reverseId": "p-nedarim-14a.3_6--jerusalem-talmud-nedarim-2.1.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nedarim 2:1:1:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nedarim.2.1.1.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-nedarim-2.1.2--nedarim-47a.1_4",
+    "id": "p-jerusalem-talmud-nedarim-2.1.2--nedarim-47a.4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nedarim",
@@ -244,9 +251,9 @@
       "corpus": "bavli",
       "book": "Nedarim",
       "sectionId": "47a",
-      "startSegment": 1,
+      "startSegment": 4,
       "endSegment": 4,
-      "canonicalRef": "Nedarim 47a:1-4"
+      "canonicalRef": "Nedarim 47a:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -257,9 +264,41 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nedarim.47a.1-4",
-    "reverseId": "p-nedarim-47a.1_4--jerusalem-talmud-nedarim-2.1.2",
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.47a.4",
+    "reverseId": "p-nedarim-47a.4--jerusalem-talmud-nedarim-2.1.2",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-nedarim-2.1.2--nedarim-81b.9",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "2:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nedarim 2:1:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "81b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Nedarim 81b:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.81b.9",
+    "reverseId": "p-nedarim-81b.9--jerusalem-talmud-nedarim-2.1.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Nedarim 4:6:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.4.6.1"
   },
   {
     "id": "p-jerusalem-talmud-nedarim-2.1.2--tosefta-nedarim-lieberman-4.6",
@@ -297,7 +336,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.4.6.1"
   },
   {
-    "id": "p-jerusalem-talmud-nedarim-2.1.3--nedarim-14a.1_9",
+    "id": "p-jerusalem-talmud-nedarim-2.1.3--nedarim-14a.7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nedarim",
@@ -310,9 +349,9 @@
       "corpus": "bavli",
       "book": "Nedarim",
       "sectionId": "14a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nedarim 14a:1-9"
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Nedarim 14a:7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -323,9 +362,48 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nedarim.14a.1-9",
-    "reverseId": "p-nedarim-14a.1_9--jerusalem-talmud-nedarim-2.1.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.14a.7",
+    "reverseId": "p-nedarim-14a.7--jerusalem-talmud-nedarim-2.1.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nedarim 1:3:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.1.3.6"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-nedarim-2.1.3--nedarim-15a.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nedarim",
+      "sectionId": "2:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Nedarim 2:1:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "15a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Nedarim 15a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.15a.7",
+    "reverseId": "p-nedarim-15a.7--jerusalem-talmud-nedarim-2.1.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Nedarim 1:5:4",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nedarim.1.5.4"
   },
   {
     "id": "p-jerusalem-talmud-nedarim-2.1.3--tosefta-nedarim-lieberman-4.6",
@@ -360,7 +438,7 @@
     "snippetId": "Tosefta Nedarim (Lieberman) 4:6"
   },
   {
-    "id": "p-jerusalem-talmud-nedarim-2.1.4--nedarim-15a.1_12",
+    "id": "p-jerusalem-talmud-nedarim-2.1.4--nedarim-15a.3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nedarim",
@@ -373,9 +451,9 @@
       "corpus": "bavli",
       "book": "Nedarim",
       "sectionId": "15a",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Nedarim 15a:1-12"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Nedarim 15a:3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -386,8 +464,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nedarim.15a.1-12",
-    "reverseId": "p-nedarim-15a.1_12--jerusalem-talmud-nedarim-2.1.4",
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.15a.3",
+    "reverseId": "p-nedarim-15a.3--jerusalem-talmud-nedarim-2.1.4",
     "snippetId": null
   }
 ]
