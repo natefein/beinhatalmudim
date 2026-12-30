@@ -6,7 +6,7 @@
 
 import { type ReactNode, useState } from 'react';
 
-import { glyphFor } from '../app/categories';
+import { LEGEND_GLYPHS } from '../app/categories';
 import { formatNumber, useI18n } from '../app/i18n';
 import { COMMENTARY_ROWS, indexProgress } from '../app/indexProgress';
 import { SHAS_CATALOG, TOTAL_SHAS_TRACTATES, type SederId } from '../app/shasCatalog';
@@ -143,7 +143,12 @@ export function UpdatesPage({ coverage, loading, onOpenTractate, onOpenPage, onS
             {CATEGORY_ORDER.map(({ key, field }) => (
               <li key={key} className="flex items-center justify-between gap-3 py-2 text-sm">
                 <span className="inline-flex items-center gap-2.5 text-ink">
-                  <CategoryBadge category={key} glyph={glyphFor(key)} size={20} />
+                  {/* As wide as two badges in every row, so the names line up, as on /about. */}
+                  <span className="flex w-11 shrink-0 justify-center gap-1" data-legend={key}>
+                    {LEGEND_GLYPHS[key].map((glyph) => (
+                      <CategoryBadge key={glyph} category={key} glyph={glyph} size={20} />
+                    ))}
+                  </span>
                   {t.updatesCategoryName[key]}
                 </span>
                 <span className="font-medium text-ink-soft tabular-nums">{byCategory ? fmt(byCategory[field]) : dash}</span>

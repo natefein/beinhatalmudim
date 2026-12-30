@@ -106,8 +106,8 @@ describe('About page', () => {
     expect(screen.queryByRole('dialog')).toBeNull();
   });
 
-  it.each(['en', 'he'] as const)('shows every letter of each category in its legend, with both Talmuds side by side (%s)', (lang) => {
-    open('/about', lang);
+  it.each([['/about', 'en'], ['/about', 'he'], ['/updates', 'en'], ['/updates', 'he']] as const)('shows every letter of each category in its legend, with both Talmuds side by side (%s, %s)', (page, lang) => {
+    open(page, lang);
     const cells = [...document.querySelectorAll('[data-legend]')];
     expect(cells.map((c) => [c.getAttribute('data-legend'), [...c.querySelectorAll('svg text')].map((x) => x.textContent)])).toEqual([
       ['shared-mishnah', ['מ']],
