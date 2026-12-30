@@ -360,7 +360,7 @@ const en: Messages = {
   updatesSectionCommentariesNote: 'These tractates have been checked against all three commentaries. The numbers are the parallels credited to each.',
   updatesColGuggenheimer: 'Guggenheimer',
   updatesColMareh: 'Mareh HaPanim',
-  updatesNextCommentaries: 'Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Shekalim',
+  updatesNextCommentaries: 'Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on the tractates after Seder Moed',
   updatesNextYe: (active, total) => `Expanding Yefeh Einayim beyond Berakhot and Shabbat (${active}/${total} → full Shas)`,
   updatesYeInProgress: (pages) => `in progress · ${amudRangeLabel(pages, 'en')}`,
   updatesNextMidrash: 'Deeper Midrash Halakhah and Aggadah parallel mining',
@@ -683,7 +683,7 @@ const he: Messages = {
   updatesSectionCommentariesNote: 'מסכתות אלה נבדקו מול שלושת הפירושים. המספרים הם המקבילות המיוחסות לכל פירוש.',
   updatesColGuggenheimer: 'גוגנהיימר',
   updatesColMareh: 'מראה הפנים',
-  updatesNextCommentaries: 'גוגנהיימר, מראה הפנים ותוספתא כפשוטה על מסכת שקלים',
+  updatesNextCommentaries: 'גוגנהיימר, מראה הפנים ותוספתא כפשוטה על המסכתות שאחרי סדר מועד',
   updatesNextYe: (active, total) => `הרחבת יפה עיניים מעבר למסכתות ברכות ושבת (${active}/${total} ← כל הש״ס)`,
   updatesYeInProgress: (pages) => `בתהליך · ${amudRangeLabel(pages, 'he')}`,
   updatesNextMidrash: 'כריית מקבילות מעמיקה יותר במדרשי ההלכה והאגדה',
@@ -859,7 +859,7 @@ const he: Messages = {
   sefaria: 'ספריא (Sefaria)',
   sefariaBadgeAlt: 'מופעל באמצעות ספריא',
   independentProject:
-    'בין התלמודים הוא מיזם עצמאי המופעל באמצעות נתוני ספריא וממשקיה. הוא אינו נבנה על ידי ספריא, אינו מאושר על ידה ואינו משויך אליה.',
+    'בין התלמודים הוא מיזם עצמאי המופעל באמצעות נתוני ספריא וממשקיה. הוא לא נבנה על ידי ספריא, אינו מאושר על ידה ואינו משויך אליה.',
   linksModifiedNotice:
     'נתוני הקישורים של ספריא ברישיון ייחוס פתוח עברו התאמות בקטלוג זה (ניפוי כפילויות, נרמול, שילוב מסורת הש״ס ותוספתא כפשוטה, והרחבת טווחים בזמן הבנייה).',
   sefariaUsagePolicy: 'הנחיות השימוש בשם ובסמליל של ספריא',

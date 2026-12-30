@@ -450,7 +450,7 @@ describe('Chagigah after his notes (D-107)', () => {
   });
 });
 
-describe('parallels that no source names (D-099 – D-102, D-105 – D-107)', () => {
+describe('parallels that no source names (D-099 – D-102, D-105 – D-108)', () => {
   const files = readTextComparisonPairs(RAW);
   const PAIRS = [
     ['Sukkah 1:12:3', 'Sukkah 13b:3', 'D-099'],
@@ -537,10 +537,66 @@ describe('parallels that no source names (D-099 – D-102, D-105 – D-107)', ()
     ['Eruvin 9:1:3', 'Eruvin 89a:14-16', 'D-107'],
     ['Pesachim 5:8:3', 'Pesachim 65b:1', 'D-107'],
     ['Pesachim 5:8:3', 'Zevachim 35a:2-6', 'D-107'],
+    ['Shekalim 1:1:10', 'Nedarim 63a:8', 'D-108'],
+    ['Shekalim 1:1:13', 'Moed Katan 6a:10-12', 'D-108'],
+    ['Shekalim 1:4:4', 'Chullin 5a:10', 'D-108'],
+    ['Shekalim 1:4:4', 'Eruvin 69b:5', 'D-108'],
+    ['Shekalim 2:4:2', 'Menachot 108a:11-14', 'D-108'],
+    ['Shekalim 2:4:3', 'Zevachim 8b:5', 'D-108'],
+    ['Shekalim 2:4:3', 'Zevachim 9a:3-4', 'D-108'],
+    ['Shekalim 2:4:3', 'Zevachim 9a:16-18', 'D-108'],
+    ['Shekalim 2:4:4', 'Pesachim 60b:3-9', 'D-108'],
+    ['Shekalim 2:5:7', 'Makkot 10a:23', 'D-108'],
+    ['Shekalim 2:5:7', 'Shabbat 30a:9', 'D-108'],
+    ['Shekalim 3:1:4', 'Bekhorot 58a:19', 'D-108'],
+    ['Shekalim 3:2:3', 'Pesachim 108b:2-6', 'D-108'],
+    ['Shekalim 3:2:5', 'Pesachim 108b:5-7', 'D-108'],
+    ['Shekalim 3:2:6', 'Nedarim 49b:10', 'D-108'],
+    ['Shekalim 3:2:6', 'Berakhot 55a:6', 'D-108'],
+    ['Shekalim 3:2:9', 'Menachot 103b:19-22', 'D-108'],
+    ['Shekalim 3:2:9', 'Menachot 104a:1-3', 'D-108'],
+    ['Shekalim 3:3:5', 'Avodah Zarah 20b:10', 'D-108'],
+    ['Shekalim 4:1:2', 'Eruvin 41a:8', 'D-108'],
+    ['Shekalim 4:2:2', 'Yoma 42a:1-2', 'D-108'],
+    ['Shekalim 4:2:7', 'Menachot 90b:3', 'D-108'],
+    ['Shekalim 4:3:1', 'Keritot 6a:20', 'D-108'],
+    ['Shekalim 4:3:1', 'Meilah 14b:1-2', 'D-108'],
+    ['Shekalim 5:1:2', 'Yoma 38a:6', 'D-108'],
+    ['Shekalim 5:1:2', 'Yoma 38b:3', 'D-108'],
+    ['Shekalim 5:1:7', 'Chullin 7b:1-2', 'D-108'],
+    ['Shekalim 5:1:10', 'Menachot 64b:10-11', 'D-108'],
+    ['Shekalim 5:1:12', 'Bava Kamma 50a:22-23', 'D-108'],
+    ['Shekalim 5:1:12', 'Yevamot 121b:8', 'D-108'],
+    ['Shekalim 5:1:13', 'Bava Kamma 50a:20-21', 'D-108'],
+    ['Shekalim 5:1:13', 'Yevamot 121b:6-7', 'D-108'],
+    ['Shekalim 5:1:14', 'Yoma 20b:7-8', 'D-108'],
+    ['Shekalim 5:1:21', 'Yoma 38a:13-15', 'D-108'],
+    ['Shekalim 5:4:7', 'Taanit 21a:9-10', 'D-108'],
+    ['Shekalim 5:4:8', 'Chagigah 5b:17-18', 'D-108'],
+    ['Shekalim 6:1:7', 'Horayot 11b:7', 'D-108'],
+    ['Shekalim 6:1:7', 'Keritot 5a:29', 'D-108'],
+    ['Shekalim 6:1:8', 'Keritot 5b:3-4', 'D-108'],
+    ['Shekalim 6:1:9', 'Horayot 11b:10-14', 'D-108'],
+    ['Shekalim 6:1:9', 'Keritot 5b:4-10', 'D-108'],
+    ['Shekalim 6:1:10', 'Keritot 5b:11-15', 'D-108'],
+    ['Shekalim 6:1:12', 'Bava Batra 14a:12-13', 'D-108'],
+    ['Shekalim 6:1:15', 'Bava Batra 14a:14', 'D-108'],
+    ['Shekalim 6:2:6', 'Sanhedrin 100a:11-12', 'D-108'],
+    ['Shekalim 6:3:3', 'Menachot 98b:4-6', 'D-108'],
+    ['Shekalim 7:2:6', 'Chullin 95a:1-3', 'D-108'],
+    ['Shekalim 7:2:7', 'Chullin 95b:1', 'D-108'],
+    ['Shekalim 7:2:10', 'Bava Metzia 24b:9-10', 'D-108'],
+    ['Shekalim 7:2:10', 'Bava Metzia 24a:5', 'D-108'],
+    ['Shekalim 7:2:11', 'Bava Metzia 24a:5', 'D-108'],
+    ['Shekalim 7:3:4', 'Menachot 50b:9-12', 'D-108'],
+    ['Shekalim 7:3:4', 'Menachot 8a:8', 'D-108'],
+    ['Shekalim 8:1:3', 'Menachot 103b:19-22', 'D-108'],
+    ['Shekalim 8:1:3', 'Menachot 104a:1-3', 'D-108'],
+    ['Shekalim 8:1:5', 'Pesachim 19b:6-8', 'D-108'],
   ] as const;
 
   it('holds only the pairs that were approved by name, with references and no prose', () => {
-    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/chagigah-pairs.json', 'text-comparison/eruvin-pairs.json', 'text-comparison/megillah-pairs.json', 'text-comparison/moed-katan-pairs.json', 'text-comparison/pesachim-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json', 'text-comparison/yoma-pairs.json']);
+    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/chagigah-pairs.json', 'text-comparison/eruvin-pairs.json', 'text-comparison/megillah-pairs.json', 'text-comparison/moed-katan-pairs.json', 'text-comparison/pesachim-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/shekalim-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json', 'text-comparison/yoma-pairs.json']);
     for (const { pairs } of files) {
       const own = PAIRS.filter(([y]) => y.toLowerCase().replace(' ', '-').startsWith(pairs.tractate));
       expect(pairs.added).toHaveLength(own.length);
@@ -559,7 +615,10 @@ describe('parallels that no source names (D-099 – D-102, D-105 – D-107)', ()
       for (const e of found) expect([e.provenance, e.provenanceRef, e.provenanceUrl, e.alsoAttestedBy, e.note, e.linkTypes], e.id).toEqual(['text-comparison', undefined, undefined, undefined, null, []]);
     }
     expect(every.filter((e) => e.provenance === 'text-comparison')).toHaveLength(2 * PAIRS.length);
-    expect(result.entries.filter((e) => e.provenance === 'text-comparison').map((e) => [e.id, e.snippetId])).toEqual([['p-b-28a.9_12--jerusalem-talmud-taanit-4.1.16', 'Jerusalem Talmud Taanit 4:1:16']]);
+    expect(result.entries.filter((e) => e.provenance === 'text-comparison').map((e) => [e.id, e.snippetId])).toEqual([
+      ['p-b-28a.9_12--jerusalem-talmud-taanit-4.1.16', 'Jerusalem Talmud Taanit 4:1:16'],
+      ['p-b-55a.6--jerusalem-talmud-shekalim-3.2.6', 'Jerusalem Talmud Shekalim 3:2:6'],
+    ]);
   });
 
   it('names it in both languages, with no link to a comment', () => {

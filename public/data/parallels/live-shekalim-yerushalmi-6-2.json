@@ -1,6 +1,6 @@
 [
   {
-    "id": "p-jerusalem-talmud-shekalim-6.2.1--yoma-38a.1_16",
+    "id": "p-jerusalem-talmud-shekalim-6.2.1--yoma-38a.4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -13,9 +13,9 @@
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "38a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Yoma 38a:1-16"
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Yoma 38a:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -26,12 +26,44 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.38a.1-16",
-    "reverseId": "p-yoma-38a.1_16--jerusalem-talmud-shekalim-6.2.1",
+    "sefariaUrl": "https://www.sefaria.org/Yoma.38a.4",
+    "reverseId": "p-yoma-38a.4--jerusalem-talmud-shekalim-6.2.1",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-shekalim-6.2.3--yoma-77b.1_17",
+    "id": "p-jerusalem-talmud-shekalim-6.2.2--yoma-19a.5_6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "6:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shekalim 6:2:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "19a",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Yoma 19a:5-6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.19a.5-6",
+    "reverseId": "p-yoma-19a.5_6--jerusalem-talmud-shekalim-6.2.2",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shekalim 6:2:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.6.2.2.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-6.2.3--yoma-77b.12_17",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -44,9 +76,9 @@
       "corpus": "bavli",
       "book": "Yoma",
       "sectionId": "77b",
-      "startSegment": 1,
+      "startSegment": 12,
       "endSegment": 17,
-      "canonicalRef": "Yoma 77b:1-17"
+      "canonicalRef": "Yoma 77b:12-17"
     },
     "category": "direct-talmud",
     "sources": [
@@ -57,9 +89,41 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yoma.77b.1-17",
-    "reverseId": "p-yoma-77b.1_17--jerusalem-talmud-shekalim-6.2.3",
+    "sefariaUrl": "https://www.sefaria.org/Yoma.77b.12-17",
+    "reverseId": "p-yoma-77b.12_17--jerusalem-talmud-shekalim-6.2.3",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-6.2.3--yoma-78a.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "6:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shekalim 6:2:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "78a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Yoma 78a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.78a.1",
+    "reverseId": "p-yoma-78a.1--jerusalem-talmud-shekalim-6.2.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Shekalim 6:2:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.6.2.3"
   },
   {
     "id": "p-jerusalem-talmud-shekalim-6.2.3--tosefta-sukkah-3.3",
@@ -156,38 +220,7 @@
     "snippetId": "Bereshit Rabbah 5"
   },
   {
-    "id": "p-jerusalem-talmud-shekalim-6.2.6--menachot-95a.1_18",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shekalim",
-      "sectionId": "6:2",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Shekalim 6:2:6"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Menachot",
-      "sectionId": "95a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Menachot 95a:1-18"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Menachot.95a.1-18",
-    "reverseId": "p-menachot-95a.1_18--jerusalem-talmud-shekalim-6.2.6",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-shekalim-6.2.6--menachot-98a.1_22",
+    "id": "p-jerusalem-talmud-shekalim-6.2.6--menachot-98a.13_14",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -200,9 +233,9 @@
       "corpus": "bavli",
       "book": "Menachot",
       "sectionId": "98a",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Menachot 98a:1-22"
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Menachot 98a:13-14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -213,12 +246,49 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Menachot.98a.1-22",
-    "reverseId": "p-menachot-98a.1_22--jerusalem-talmud-shekalim-6.2.6",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Menachot.98a.13-14",
+    "reverseId": "p-menachot-98a.13_14--jerusalem-talmud-shekalim-6.2.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shekalim 6:2:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.6.2.6.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-shekalim-6.2.6--taanit-5a.1_14",
+    "id": "p-jerusalem-talmud-shekalim-6.2.6--sanhedrin-100a.11_12",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "6:2",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Shekalim 6:2:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "100a",
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Sanhedrin 100a:11-12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.100a.11-12",
+    "reverseId": "p-sanhedrin-100a.11_12--jerusalem-talmud-shekalim-6.2.6",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-6.2.6--taanit-5a.4_6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -231,9 +301,9 @@
       "corpus": "bavli",
       "book": "Taanit",
       "sectionId": "5a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Taanit 5a:1-14"
+      "startSegment": 4,
+      "endSegment": 6,
+      "canonicalRef": "Taanit 5a:4-6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -244,12 +314,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Taanit.5a.1-14",
-    "reverseId": "p-taanit-5a.1_14--jerusalem-talmud-shekalim-6.2.6",
+    "sefariaUrl": "https://www.sefaria.org/Taanit.5a.4-6",
+    "reverseId": "p-taanit-5a.4_6--jerusalem-talmud-shekalim-6.2.6",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-shekalim-6.2.7--taanit-29a.1_18",
+    "id": "p-jerusalem-talmud-shekalim-6.2.7--taanit-29a.16_17",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -262,9 +332,9 @@
       "corpus": "bavli",
       "book": "Taanit",
       "sectionId": "29a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Taanit 29a:1-18"
+      "startSegment": 16,
+      "endSegment": 17,
+      "canonicalRef": "Taanit 29a:16-17"
     },
     "category": "direct-talmud",
     "sources": [
@@ -275,8 +345,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Taanit.29a.1-18",
-    "reverseId": "p-taanit-29a.1_18--jerusalem-talmud-shekalim-6.2.7",
+    "sefariaUrl": "https://www.sefaria.org/Taanit.29a.16-17",
+    "reverseId": "p-taanit-29a.16_17--jerusalem-talmud-shekalim-6.2.7",
     "snippetId": null
   },
   {

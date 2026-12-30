@@ -1,6 +1,6 @@
 [
   {
-    "id": "p-jerusalem-talmud-shekalim-2.1.1--bekhorot-21a.1_5",
+    "id": "p-jerusalem-talmud-shekalim-2.1.1--bekhorot-51a.5",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -12,10 +12,10 @@
     "targetRef": {
       "corpus": "bavli",
       "book": "Bekhorot",
-      "sectionId": "21a",
-      "startSegment": 1,
+      "sectionId": "51a",
+      "startSegment": 5,
       "endSegment": 5,
-      "canonicalRef": "Bekhorot 21a:1-5"
+      "canonicalRef": "Bekhorot 51a:5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -26,12 +26,122 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Bekhorot.21a.1-5",
-    "reverseId": "p-bekhorot-21a.1_5--jerusalem-talmud-shekalim-2.1.1",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.51a.5",
+    "reverseId": "p-bekhorot-51a.5--jerusalem-talmud-shekalim-2.1.1",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shekalim 2:1:1:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.2.1.1.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-shekalim-2.1.3--ketubot-108a.1_6",
+    "id": "p-jerusalem-talmud-shekalim-2.1.1--yoma-65a.11_12",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "2:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shekalim 2:1:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yoma",
+      "sectionId": "65a",
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Yoma 65a:11-12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yoma.65a.11-12",
+    "reverseId": "p-yoma-65a.11_12--jerusalem-talmud-shekalim-2.1.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shekalim 1:9:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.1.9.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-2.1.2--bekhorot-51a.4_5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "2:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shekalim 2:1:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bekhorot",
+      "sectionId": "51a",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Bekhorot 51a:4-5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bekhorot.51a.4-5",
+    "reverseId": "p-bekhorot-51a.4_5--jerusalem-talmud-shekalim-2.1.2",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shekalim 2:1:1:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.2.1.1.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-2.1.3--bava-metzia-58a.4",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "2:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shekalim 2:1:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "58a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Bava Metzia 58a:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.58a.4",
+    "reverseId": "p-bava-metzia-58a.4--jerusalem-talmud-shekalim-2.1.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Shekalim 2:1:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.2.1.3",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shekalim 2:1:3:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.2.1.3.2"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-2.1.3--ketubot-108a.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -44,9 +154,9 @@
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "108a",
-      "startSegment": 1,
-      "endSegment": 6,
-      "canonicalRef": "Ketubot 108a:1-6"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Ketubot 108a:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -57,8 +167,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Ketubot.108a.1-6",
-    "reverseId": "p-ketubot-108a.1_6--jerusalem-talmud-shekalim-2.1.3",
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.108a.2",
+    "reverseId": "p-ketubot-108a.2--jerusalem-talmud-shekalim-2.1.3",
     "snippetId": null
   },
   {
@@ -101,7 +211,39 @@
     ]
   },
   {
-    "id": "p-jerusalem-talmud-shekalim-2.1.5--chullin-139a.1_21",
+    "id": "p-jerusalem-talmud-shekalim-2.1.4--bava-metzia-58a.5_7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "2:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shekalim 2:1:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "58a",
+      "startSegment": 5,
+      "endSegment": 7,
+      "canonicalRef": "Bava Metzia 58a:5-7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.58a.5-7",
+    "reverseId": "p-bava-metzia-58a.5_7--jerusalem-talmud-shekalim-2.1.4",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shekalim 2:1:3:2",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.2.1.3.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-2.1.5--chullin-139a.11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -114,9 +256,9 @@
       "corpus": "bavli",
       "book": "Chullin",
       "sectionId": "139a",
-      "startSegment": 1,
-      "endSegment": 21,
-      "canonicalRef": "Chullin 139a:1-21"
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Chullin 139a:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -127,8 +269,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Chullin.139a.1-21",
-    "reverseId": "p-chullin-139a.1_21--jerusalem-talmud-shekalim-2.1.5",
+    "sefariaUrl": "https://www.sefaria.org/Chullin.139a.11",
+    "reverseId": "p-chullin-139a.11--jerusalem-talmud-shekalim-2.1.5",
     "snippetId": null
   },
   {

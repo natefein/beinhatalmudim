@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-menachot-108a.1_22--jerusalem-talmud-shekalim-1.4.10",
+    "id": "p-menachot-108a.6--jerusalem-talmud-shekalim-1.4.10",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Menachot",
       "sectionId": "108a",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Menachot 108a:1-22"
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Menachot 108a:6"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,8 +27,47 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.1.4.10",
-    "reverseId": "p-jerusalem-talmud-shekalim-1.4.10--menachot-108a.1_22",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-shekalim-1.4.10--menachot-108a.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shekalim 1:8:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.1.8.7"
+      }
+    ]
+  },
+  {
+    "id": "p-menachot-108a.7--jerusalem-talmud-shekalim-6.4.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "108a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Menachot 108a:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "6:4",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Shekalim 6:4:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.6.4.7",
+    "reverseId": "p-jerusalem-talmud-shekalim-6.4.7--menachot-108a.7",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shekalim 6:4:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.6.4.7.1"
   },
   {
     "id": "p-menachot-108a.7--menachot-104a.7",
@@ -99,6 +138,67 @@
         "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Eruvin.6.8.6.1"
       }
     ]
+  },
+  {
+    "id": "p-menachot-108a.11_14--jerusalem-talmud-shekalim-2.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "108a",
+      "startSegment": 11,
+      "endSegment": 14,
+      "canonicalRef": "Menachot 108a:11-14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "2:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shekalim 2:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.2.4.2",
+    "reverseId": "p-jerusalem-talmud-shekalim-2.4.2--menachot-108a.11_14",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-menachot-108a.15--jerusalem-talmud-shekalim-2.4.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Menachot",
+      "sectionId": "108a",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Menachot 108a:15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "2:4",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shekalim 2:4:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.2.4.1",
+    "reverseId": "p-jerusalem-talmud-shekalim-2.4.1--menachot-108a.15",
+    "snippetId": null
   },
   {
     "id": "p-menachot-108a.15--tosefta-shekalim-3.6",

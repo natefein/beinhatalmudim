@@ -244,7 +244,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
     expect(result.counts['provenance.tosefta-kifshutah.tosefta']).toBe(32);
     expect(result.counts['provenance.tosefta-kifshutah.direct-talmud']).toBe(2 + 12 + 10 + 1); // 6 pairs inside Berakhot, 10 from the Yerushalmi to other tractates (D-084, D-085) and 47b:5 to Yerushalmi Pesachim (D-092)
     expect(result.counts['provenance.mareh-hapanim.direct-talmud']).toBe(30 + 27 + 2); // 15 pairs inside Berakhot, 27 from the Yerushalmi to other tractates (D-085, D-086), 28b:17-22 to Yerushalmi Taanit (D-102) and 15a:25 to Yerushalmi Megillah (D-105)
-    expect(result.counts['provenance.guggenheimer.direct-talmud']).toBe(16 + 158 + 6); // 8 pairs inside Berakhot (D-081), 158 from the Yerushalmi to other tractates (D-083, D-084), 10b:6-8 to Yerushalmi Pesachim (D-094), 1 to Yerushalmi Beitzah (D-100), 2 to Yerushalmi Rosh Hashanah (D-101) and 2 to Yerushalmi Taanit (D-102). Ten that Sefaria has are its own since D-102
+    expect(result.counts['provenance.guggenheimer.direct-talmud']).toBe(16 + 158 + 7); // 8 pairs inside Berakhot (D-081), 158 from the Yerushalmi to other tractates (D-083, D-084), 10b:6-8 to Yerushalmi Pesachim (D-094), 1 to Yerushalmi Beitzah (D-100), 2 to Yerushalmi Rosh Hashanah (D-101) 2 to Yerushalmi Taanit (D-102) and 51b:22 to Yerushalmi Shekalim (D-108). Ten that Sefaria has are its own since D-102
   });
 
   it('shows every Mesoret HaShas, Yefeh Einayim, Tosefta Kifshutah, Mareh HaPanim and Guggenheimer entry in the reader (D-027, D-032), with the switch-off still working', async () => {
@@ -263,7 +263,7 @@ describe('provenance and visibility (D-026, D-027)', () => {
         expect(hidden.filter((e) => e.provenance)).toEqual([]);
       }
     }
-    expect(curated).toBe(190 - 4 + 204 + 34 + 22 + 57 + 16 + 158 + 9 + 1); // 2 to Yerushalmi Pesachim (D-092, D-094), 1 to Yerushalmi Beitzah (D-100), 2 to Yerushalmi Rosh Hashanah (D-101) 3 to Yerushalmi Taanit (D-102) and 1 to Yerushalmi Megillah (D-105). The last 1 is a text comparison, 28a:9-12 (D-102). Tosefta Kifshutah: 34 + 22 (D-084, D-085). Mareh HaPanim: 57 (D-085, D-086). Guggenheimer: 16 (D-081) + 158 (D-083, D-084). Yefeh Einayim: 180 Berakhot + 24 Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
+    expect(curated).toBe(190 - 4 + 204 + 34 + 22 + 57 + 16 + 158 + 10 + 2); // 2 to Yerushalmi Pesachim (D-092, D-094), 1 to Yerushalmi Beitzah (D-100), 2 to Yerushalmi Rosh Hashanah (D-101) 3 to Yerushalmi Taanit (D-102) 1 to Yerushalmi Megillah (D-105) and 1 to Yerushalmi Shekalim (D-108). The last 2 are text comparisons, 28a:9-12 (D-102) and 55a:6 (D-108). Tosefta Kifshutah: 34 + 22 (D-084, D-085). Mareh HaPanim: 57 (D-085, D-086). Guggenheimer: 16 (D-081) + 158 (D-083, D-084). Yefeh Einayim: 180 Berakhot + 24 Berakhot (either Talmud) -> Shabbat (D-049, D-051, D-052, D-054, D-061, D-065, D-071, D-073, D-076)
     const yer = await service.getParallelsCovering('yerushalmi', '2:8', 6, 7);
     expect(yer.some((e) => e.provenance === 'yefeh-einayim')).toBe(true);
   });

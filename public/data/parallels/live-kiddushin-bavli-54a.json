@@ -1,67 +1,5 @@
 [
   {
-    "id": "p-kiddushin-54a.1_8--jerusalem-talmud-shekalim-2.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Kiddushin",
-      "sectionId": "54a",
-      "startSegment": 1,
-      "endSegment": 8,
-      "canonicalRef": "Kiddushin 54a:1-8"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shekalim",
-      "sectionId": "2:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Shekalim 2:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.2.2.2",
-    "reverseId": "p-jerusalem-talmud-shekalim-2.2.2--kiddushin-54a.1_8",
-    "snippetId": null
-  },
-  {
-    "id": "p-kiddushin-54a.1_8--jerusalem-talmud-shekalim-4.2.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Kiddushin",
-      "sectionId": "54a",
-      "startSegment": 1,
-      "endSegment": 8,
-      "canonicalRef": "Kiddushin 54a:1-8"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Shekalim",
-      "sectionId": "4:2",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Shekalim 4:2:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.4.2.3",
-    "reverseId": "p-jerusalem-talmud-shekalim-4.2.3--kiddushin-54a.1_8",
-    "snippetId": null
-  },
-  {
     "id": "p-kiddushin-54a.2_5--b-25b.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -92,6 +30,114 @@
     "sefariaUrl": "https://www.sefaria.org/Berakhot.25b.8",
     "reverseId": "p-b-25b.8--kiddushin-54a.2_5",
     "snippetId": null
+  },
+  {
+    "id": "p-kiddushin-54a.4--jerusalem-talmud-shekalim-2.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "54a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Kiddushin 54a:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "2:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shekalim 2:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.2.2.2",
+    "reverseId": "p-jerusalem-talmud-shekalim-2.2.2--kiddushin-54a.4",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shekalim 2:5:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.2.5.5"
+      }
+    ]
+  },
+  {
+    "id": "p-kiddushin-54a.4--jerusalem-talmud-shekalim-3.3.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "54a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Kiddushin 54a:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "3:3",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shekalim 3:3:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.3.3.4",
+    "reverseId": "p-jerusalem-talmud-shekalim-3.3.4--kiddushin-54a.4",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shekalim 2:5:5",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.2.5.5"
+  },
+  {
+    "id": "p-kiddushin-54a.4--jerusalem-talmud-shekalim-4.2.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "54a",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Kiddushin 54a:4"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "4:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shekalim 4:2:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.4.2.3",
+    "reverseId": "p-jerusalem-talmud-shekalim-4.2.3--kiddushin-54a.4",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shekalim 2:5:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.2.5.5"
+      }
+    ]
   },
   {
     "id": "p-kiddushin-54a.7_8--nedarim-11a.4_6",

@@ -1,6 +1,130 @@
 [
   {
-    "id": "p-jerusalem-talmud-shekalim-4.3.3--keritot-6a.1_24",
+    "id": "p-jerusalem-talmud-shekalim-4.3.1--keritot-6a.20",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "4:3",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shekalim 4:3:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "6a",
+      "startSegment": 20,
+      "endSegment": 20,
+      "canonicalRef": "Keritot 6a:20"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.6a.20",
+    "reverseId": "p-keritot-6a.20--jerusalem-talmud-shekalim-4.3.1",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-4.3.1--meilah-14b.1_2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "4:3",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shekalim 4:3:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "14b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Meilah 14b:1-2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Meilah.14b.1-2",
+    "reverseId": "p-meilah-14b.1_2--jerusalem-talmud-shekalim-4.3.1",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-4.3.1--rosh-hashanah-7a.19_20",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "4:3",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Shekalim 4:3:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Rosh Hashanah",
+      "sectionId": "7a",
+      "startSegment": 19,
+      "endSegment": 20,
+      "canonicalRef": "Rosh Hashanah 7a:19-20"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Rosh_Hashanah.7a.19-20",
+    "reverseId": "p-rosh-hashanah-7a.19_20--jerusalem-talmud-shekalim-4.3.1",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shekalim 2:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.2.7.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-4.3.2--meilah-14a.11_13",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "4:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Shekalim 4:3:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Meilah",
+      "sectionId": "14a",
+      "startSegment": 11,
+      "endSegment": 13,
+      "canonicalRef": "Meilah 14a:11-13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Meilah.14a.11-13",
+    "reverseId": "p-meilah-14a.11_13--jerusalem-talmud-shekalim-4.3.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Shekalim 4:3:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.4.3.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-4.3.3--keritot-6a.17_20",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -13,9 +137,9 @@
       "corpus": "bavli",
       "book": "Keritot",
       "sectionId": "6a",
-      "startSegment": 1,
-      "endSegment": 24,
-      "canonicalRef": "Keritot 6a:1-24"
+      "startSegment": 17,
+      "endSegment": 20,
+      "canonicalRef": "Keritot 6a:17-20"
     },
     "category": "direct-talmud",
     "sources": [
@@ -26,8 +150,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Keritot.6a.1-24",
-    "reverseId": "p-keritot-6a.1_24--jerusalem-talmud-shekalim-4.3.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Keritot.6a.17-20",
+    "reverseId": "p-keritot-6a.17_20--jerusalem-talmud-shekalim-4.3.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shekalim 2:8:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.2.8.4"
+      }
+    ]
   }
 ]

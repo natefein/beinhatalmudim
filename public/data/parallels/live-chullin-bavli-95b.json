@@ -1,5 +1,35 @@
 [
   {
+    "id": "p-chullin-95b.1--jerusalem-talmud-shekalim-7.2.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "95b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Chullin 95b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "7:2",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Shekalim 7:2:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.2.7",
+    "reverseId": "p-jerusalem-talmud-shekalim-7.2.7--chullin-95b.1",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
     "id": "p-chullin-95b.11--jerusalem-talmud-shabbat-6.9.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -92,5 +122,37 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.6.9.5",
     "reverseId": "p-jerusalem-talmud-shabbat-6.9.5--chullin-95b.13_14",
     "snippetId": null
+  },
+  {
+    "id": "p-chullin-95b.15--jerusalem-talmud-shekalim-7.2.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "95b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Chullin 95b:15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "7:2",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Shekalim 7:2:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.2.5",
+    "reverseId": "p-jerusalem-talmud-shekalim-7.2.5--chullin-95b.15",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shekalim 3:10:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.3.10.1"
   }
 ]

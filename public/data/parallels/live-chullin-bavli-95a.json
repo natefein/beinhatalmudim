@@ -1,34 +1,65 @@
 [
   {
-    "id": "p-chullin-95a.1_12--jerusalem-talmud-shekalim-7.2.5",
+    "id": "p-chullin-95a.1_3--jerusalem-talmud-shekalim-7.2.6",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Chullin",
       "sectionId": "95a",
       "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Chullin 95a:1-12"
+      "endSegment": 3,
+      "canonicalRef": "Chullin 95a:1-3"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
       "sectionId": "7:2",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Shekalim 7:2:5"
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Shekalim 7:2:6"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.2.5",
-    "reverseId": "p-jerusalem-talmud-shekalim-7.2.5--chullin-95a.1_12",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.2.6",
+    "reverseId": "p-jerusalem-talmud-shekalim-7.2.6--chullin-95a.1_3",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-chullin-95a.5_6--jerusalem-talmud-shekalim-7.2.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "95a",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Chullin 95a:5-6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "7:2",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Shekalim 7:2:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.2.6",
+    "reverseId": "p-jerusalem-talmud-shekalim-7.2.6--chullin-95a.5_6",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shekalim 7:2:4:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.7.2.4.1"
   },
   {
     "id": "p-chullin-95a.6--jerusalem-talmud-avodah-zarah-2.8.10",
@@ -60,6 +91,76 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Avodah_Zarah.2.8.10",
     "reverseId": "p-jerusalem-talmud-avodah-zarah-2.8.10--chullin-95a.6",
     "snippetId": null
+  },
+  {
+    "id": "p-chullin-95a.6--jerusalem-talmud-shekalim-7.2.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "95a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Chullin 95a:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "7:2",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Shekalim 7:2:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.2.7",
+    "reverseId": "p-jerusalem-talmud-shekalim-7.2.7--chullin-95a.6",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shekalim 7:2:4:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.7.2.4.1"
+  },
+  {
+    "id": "p-chullin-95a.7--jerusalem-talmud-shekalim-7.2.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "95a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Chullin 95a:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "7:2",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Shekalim 7:2:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.2.5",
+    "reverseId": "p-jerusalem-talmud-shekalim-7.2.5--chullin-95a.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Shekalim 7:2:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.7.2.4.1"
+      }
+    ]
   },
   {
     "id": "p-chullin-95a.7--ketubot-15a.7",
@@ -220,5 +321,37 @@
     "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.4.3",
     "reverseId": null,
     "snippetId": "Vayikra Rabbah 4:3"
+  },
+  {
+    "id": "p-chullin-95a.10--jerusalem-talmud-shekalim-7.2.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "95a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Chullin 95a:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "7:2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Shekalim 7:2:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.7.2.4",
+    "reverseId": "p-jerusalem-talmud-shekalim-7.2.4--chullin-95a.10",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Shekalim 7:2:4:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Shekalim.7.2.4.1"
   }
 ]

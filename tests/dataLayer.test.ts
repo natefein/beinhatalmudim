@@ -249,14 +249,15 @@ describe('refRange helpers', () => {
     // + 45 pages whose first parallels are Mesorat HaShas links of one line (D-103).
     // + 8 snippets of Yerushalmi Megillah for Bavli Berakhot (D-105).
     // + 6 snippets of Yerushalmi Moed Katan for Bavli Berakhot, and the list of Ketubot 4a (D-106).
-    expect(builtFiles().size).toBe(8752);
+    // + 3 snippets of Yerushalmi Shekalim for Bavli Berakhot 51b, 55a and 60a (D-108).
+    expect(builtFiles().size).toBe(8755);
   });
 });
 
 describe('CoverageReport (public/data/coverage.json, D-033)', () => {
-  it('names on /updates each tractate whose four commentary lists are in raw/, and no other (D-098)', () => {
+  it('names on /updates each tractate whose commentary lists are in raw/, and no other (D-098); Shekalim has no Bavli, so it has no list of its own Bavli (D-108)', () => {
     const raw = resolve(__dirname, '..', 'raw');
-    const lists = (id: string) => [`guggenheimer/${id}-pairs.json`, `guggenheimer/jt-${id}-other-tractates.json`, `mareh-hapanim/${id}-pairs.json`, `tosefta-kifshutah/${id}-pairs.json`];
+    const lists = (id: TractateId) => [...(hasTalmud(id, 'bavli') ? [`guggenheimer/${id}-pairs.json`] : []), `guggenheimer/jt-${id}-other-tractates.json`, `mareh-hapanim/${id}-pairs.json`, `tosefta-kifshutah/${id}-pairs.json`];
     expect([...COMMENTARY_TRACTATES].sort()).toEqual(TRACTATES.filter((id) => lists(id).every((f) => existsSync(resolve(raw, f)))).sort());
   });
 
@@ -391,7 +392,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:bava-batra--tosefta:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
     expect(edgeById.get('tosefta:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
     // Lieberman wrote no volume on the tractates below. The only Tosefta Kifshutah credits there come from comments of his
-    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098), Sukkah (D-099), Beitzah (D-100), Rosh Hashanah (D-101), Taanit (D-102), Megillah (D-105), Moed Katan (D-106) and Chagigah (D-107) that were read by hand, so they are listed one by one.
+    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098), Sukkah (D-099), Beitzah (D-100), Rosh Hashanah (D-101), Taanit (D-102), Megillah (D-105), Moed Katan (D-106), Chagigah (D-107) and Shekalim (D-108) that were read by hand, so they are listed one by one.
     const TK_FROM_BERAKHOT: Record<string, number> = {
       'bavli:avodah-zarah--yerushalmi:avodah-zarah': 1,
       'bavli:avodah-zarah--yerushalmi:berakhot': 1,
@@ -420,6 +421,17 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:menachot--yerushalmi:beitzah': 1, // D-100
       'bavli:bekhorot--yerushalmi:rosh-hashanah': 1, // D-101
       'bavli:menachot--yerushalmi:rosh-hashanah': 1, // D-101
+      'bavli:arakhin--yerushalmi:shekalim': 1, // D-108
+      'bavli:bava-batra--yerushalmi:shekalim': 1, // D-108
+      'bavli:bava-metzia--yerushalmi:shekalim': 3, // D-108
+      'bavli:bekhorot--yerushalmi:shekalim': 1, // D-108
+      'bavli:chullin--yerushalmi:shekalim': 1, // D-108
+      'bavli:horayot--yerushalmi:shekalim': 2, // D-108
+      'bavli:keritot--yerushalmi:shekalim': 4, // D-108
+      'bavli:menachot--yerushalmi:shekalim': 2, // D-108
+      'bavli:sanhedrin--yerushalmi:shekalim': 1, // D-108
+      'bavli:temurah--yerushalmi:shekalim': 3, // D-108
+      'bavli:zevachim--yerushalmi:shekalim': 2, // D-108
       'bavli:sanhedrin--yerushalmi:chagigah': 1, // D-107
       'bavli:avodah-zarah--yerushalmi:moed-katan': 1, // D-106
       'bavli:arakhin--yerushalmi:megillah': 3, // D-105

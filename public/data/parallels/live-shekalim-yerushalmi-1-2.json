@@ -1,6 +1,6 @@
 [
   {
-    "id": "p-jerusalem-talmud-shekalim-1.2.2--gittin-36b.1_14",
+    "id": "p-jerusalem-talmud-shekalim-1.2.2--moed-katan-6b.3_4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -11,11 +11,43 @@
     },
     "targetRef": {
       "corpus": "bavli",
+      "book": "Moed Katan",
+      "sectionId": "6b",
+      "startSegment": 3,
+      "endSegment": 4,
+      "canonicalRef": "Moed Katan 6b:3-4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Moed_Katan.6b.3-4",
+    "reverseId": "p-moed-katan-6b.3_4--jerusalem-talmud-shekalim-1.2.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Shekalim 1:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.1.3.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-1.2.3--gittin-36b.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "1:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shekalim 1:2:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
       "book": "Gittin",
       "sectionId": "36b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Gittin 36b:1-14"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Gittin 36b:3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -26,12 +58,51 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Gittin.36b.1-14",
-    "reverseId": "p-gittin-36b.1_14--jerusalem-talmud-shekalim-1.2.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Gittin.36b.3",
+    "reverseId": "p-gittin-36b.3--jerusalem-talmud-shekalim-1.2.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shekalim 1:3:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.1.3.2"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-shekalim-1.2.3--yevamot-89b.1_14",
+    "id": "p-jerusalem-talmud-shekalim-1.2.3--sanhedrin-12a.10_11",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "1:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Shekalim 1:2:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "12a",
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Sanhedrin 12a:10-11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.12a.10-11",
+    "reverseId": "p-sanhedrin-12a.10_11--jerusalem-talmud-shekalim-1.2.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Shekalim 1:2:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Shekalim.1.2.3"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-1.2.3--yevamot-89b.11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -44,9 +115,9 @@
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "89b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Yevamot 89b:1-14"
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Yevamot 89b:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -57,9 +128,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yevamot.89b.1-14",
-    "reverseId": "p-yevamot-89b.1_14--jerusalem-talmud-shekalim-1.2.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.89b.11",
+    "reverseId": "p-yevamot-89b.11--jerusalem-talmud-shekalim-1.2.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shekalim 1:3:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.1.3.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shekalim-1.2.3--tosefta-sanhedrin-2.5",
@@ -123,7 +201,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Shekalim_(Lieberman).1.3",
     "reverseId": null,
-    "snippetId": "Tosefta Shekalim (Lieberman) 1:3"
+    "snippetId": "Tosefta Shekalim (Lieberman) 1:3",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Shekalim 1:3:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Shekalim.1.3.2"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-shekalim-1.2.3--tosefta-sheviit-lieberman-4.16",

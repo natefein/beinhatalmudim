@@ -1,6 +1,6 @@
 [
   {
-    "id": "p-jerusalem-talmud-shekalim-5.4.5--beitzah-16a.1_18",
+    "id": "p-jerusalem-talmud-shekalim-5.4.5--beitzah-16a.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Shekalim",
@@ -14,8 +14,8 @@
       "book": "Beitzah",
       "sectionId": "16a",
       "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Beitzah 16a:1-18"
+      "endSegment": 1,
+      "canonicalRef": "Beitzah 16a:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -26,9 +26,69 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.16a.1-18",
-    "reverseId": "p-beitzah-16a.1_18--jerusalem-talmud-shekalim-5.4.5",
+    "sefariaUrl": "https://www.sefaria.org/Beitzah.16a.1",
+    "reverseId": "p-beitzah-16a.1--jerusalem-talmud-shekalim-5.4.5",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-5.4.7--taanit-21a.9_10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "5:4",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Shekalim 5:4:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Taanit",
+      "sectionId": "21a",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Taanit 21a:9-10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Taanit.21a.9-10",
+    "reverseId": "p-taanit-21a.9_10--jerusalem-talmud-shekalim-5.4.7",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-jerusalem-talmud-shekalim-5.4.8--chagigah-5b.17_18",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Shekalim",
+      "sectionId": "5:4",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Shekalim 5:4:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chagigah",
+      "sectionId": "5b",
+      "startSegment": 17,
+      "endSegment": 18,
+      "canonicalRef": "Chagigah 5b:17-18"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.5b.17-18",
+    "reverseId": "p-chagigah-5b.17_18--jerusalem-talmud-shekalim-5.4.8",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
     "id": "p-jerusalem-talmud-shekalim-5.4.11--tosefta-terumot-lieberman-4.12",

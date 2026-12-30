@@ -69,6 +69,7 @@ export const AUDIT_ONLY_TEXTS = [
   'yerushalmi-moed-katan-halakhot.json',
   'bavli-chagigah-amudim.json',
   'yerushalmi-chagigah-halakhot.json',
+  'yerushalmi-shekalim-halakhot.json',
 ];
 
 type AuditProvenance = 'baseline' | 'mesorat-hashas' | 'tosefta-kifshutah' | 'yefeh-einayim' | 'mareh-hapanim' | 'guggenheimer' | 'text-comparison';

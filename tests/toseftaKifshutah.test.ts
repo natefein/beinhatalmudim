@@ -125,7 +125,7 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
     }
   });
 
-  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry TK credit only from a reviewed comment on Berakhot, Shabbat, Pesachim, Eruvin, Yoma, Sukkah, Beitzah, Rosh Hashanah, Taanit, Megillah, Moed Katan or Chagigah (D-042, D-043, D-084, D-085, D-091, D-092, D-097 – D-102, D-105 – D-107)', () => {
+  it('keeps the Lieberman boundary at 33: post-Lieberman Nezikin, Kodashim & Niddah carry TK credit only from a reviewed comment on Berakhot, Shabbat, Pesachim, Eruvin, Yoma, Sukkah, Beitzah, Rosh Hashanah, Taanit, Megillah, Moed Katan, Chagigah or Shekalim (D-042, D-043, D-084, D-085, D-091, D-092, D-097 – D-102, D-105 – D-108)', () => {
     const credited: string[] = [];
     const fromLive: string[] = [];
     const postLieberman = [
@@ -142,7 +142,7 @@ describe('Tosefta Kifshutah parallels — all 33 Lieberman tractates (D-032, D-0
         for (const e of JSON.parse(files.get(p)!) as ParallelEntry[]) {
           const refs = [e.provenance === 'tosefta-kifshutah' ? e.provenanceRef : undefined, e.alsoAttestedBy?.find((x) => x.source === 'tosefta-kifshutah')?.ref].filter((r) => r != null);
           for (const ref of refs) {
-            expect(ref, e.id).toMatch(/^Tosefta Kifshutah on (Berakhot|Shabbat|Pesachim|Eruvin|Yoma|Sukkah|Beitzah|Rosh Hashanah|Taanit|Megillah|Moed Katan|Chagigah) \d+:\d+:\d+$/);
+            expect(ref, e.id).toMatch(/^Tosefta Kifshutah on (Berakhot|Shabbat|Pesachim|Eruvin|Yoma|Sukkah|Beitzah|Rosh Hashanah|Taanit|Megillah|Moed Katan|Chagigah|Shekalim) \d+:\d+:\d+$/);
             expect(reviewedRefs.has(ref!), e.id).toBe(true);
             (ref!.includes('on Berakhot ') ? credited : fromLive).push(e.id);
           }
