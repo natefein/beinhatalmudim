@@ -35,14 +35,46 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.12.12.6"
   },
   {
-    "id": "p-yevamot-105a.1_22--jerusalem-talmud-yevamot-12.3.2",
+    "id": "p-yevamot-105a.1_2--jerusalem-talmud-yevamot-12.3.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "105a",
       "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Yevamot 105a:1-22"
+      "endSegment": 2,
+      "canonicalRef": "Yevamot 105a:1-2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "12:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 12:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.12.3.2",
+    "reverseId": "p-jerusalem-talmud-yevamot-12.3.2--yevamot-105a.1_2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yevamot 12:12:5",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.12.12.5"
+  },
+  {
+    "id": "p-yevamot-105a.8--jerusalem-talmud-yevamot-12.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "105a",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Yevamot 105a:8"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -62,49 +94,18 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.12.3.2",
-    "reverseId": "p-jerusalem-talmud-yevamot-12.3.2--yevamot-105a.1_22",
+    "reverseId": "p-jerusalem-talmud-yevamot-12.3.2--yevamot-105a.8",
     "snippetId": null
   },
   {
-    "id": "p-yevamot-105a.1_22--jerusalem-talmud-yevamot-12.6.5",
+    "id": "p-yevamot-105a.9_12--jerusalem-talmud-yevamot-12.6.6",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "105a",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Yevamot 105a:1-22"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "12:6",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Yevamot 12:6:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.12.6.5",
-    "reverseId": "p-jerusalem-talmud-yevamot-12.6.5--yevamot-105a.1_22",
-    "snippetId": null
-  },
-  {
-    "id": "p-yevamot-105a.1_22--jerusalem-talmud-yevamot-12.6.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "105a",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Yevamot 105a:1-22"
+      "startSegment": 9,
+      "endSegment": 12,
+      "canonicalRef": "Yevamot 105a:9-12"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -124,7 +125,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.12.6.6",
-    "reverseId": "p-jerusalem-talmud-yevamot-12.6.6--yevamot-105a.1_22",
+    "reverseId": "p-jerusalem-talmud-yevamot-12.6.6--yevamot-105a.9_12",
     "snippetId": null
   },
   {
@@ -222,6 +223,37 @@
     "reverseId": "p-yevamot-49b.11--yevamot-105a.17_18",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-105a.19--jerusalem-talmud-yevamot-12.6.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "105a",
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Yevamot 105a:19"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "12:6",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Yevamot 12:6:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.12.6.5",
+    "reverseId": "p-jerusalem-talmud-yevamot-12.6.5--yevamot-105a.19",
+    "snippetId": null
   },
   {
     "id": "p-yevamot-105a.20--sifra-metzora-parashat-zavim-section-1-10",

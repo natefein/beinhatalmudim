@@ -40,68 +40,6 @@
     ]
   },
   {
-    "id": "p-yevamot-103a.1_17--jerusalem-talmud-yevamot-12.1.1",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "103a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Yevamot 103a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "12:1",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Jerusalem Talmud Yevamot 12:1:1"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.12.1.1",
-    "reverseId": "p-jerusalem-talmud-yevamot-12.1.1--yevamot-103a.1_17",
-    "snippetId": null
-  },
-  {
-    "id": "p-yevamot-103a.1_17--jerusalem-talmud-yevamot-12.1.17",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "103a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Yevamot 103a:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "12:1",
-      "startSegment": 17,
-      "endSegment": 17,
-      "canonicalRef": "Jerusalem Talmud Yevamot 12:1:17"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.12.1.17",
-    "reverseId": "p-jerusalem-talmud-yevamot-12.1.17--yevamot-103a.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-yevamot-103a.8--tosefta-yevamot-lieberman-12.10",
     "sourceRef": {
       "corpus": "bavli",
@@ -167,5 +105,36 @@
     "reverseId": "p-arakhin-19b.11_12--yevamot-103a.12_13",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-103a.12_14--jerusalem-talmud-yevamot-12.1.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "103a",
+      "startSegment": 12,
+      "endSegment": 14,
+      "canonicalRef": "Yevamot 103a:12-14"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "12:1",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Jerusalem Talmud Yevamot 12:1:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.12.1.17",
+    "reverseId": "p-jerusalem-talmud-yevamot-12.1.17--yevamot-103a.12_14",
+    "snippetId": null
   }
 ]

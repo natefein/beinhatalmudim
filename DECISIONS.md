@@ -2432,7 +2432,7 @@ Use this file to record finalized product choices, architectural trade-offs, and
 
 #### D-110: Seder Nashim, Starting with *Yevamot*
 
-- **Date:** 2026-12-30 (first part: the fetch and the audit gate; *Yevamot* itself follows)
+- **Date:** 2026-12-30 (first part: the fetch and the audit gate; second part: all of *Yevamot*)
 - **Extends:** D-061, D-078, D-081, D-089, D-099, D-104, D-106, D-108.
 - **Corrects:** D-106, which said that 36 older pairs need a fetch before the audit can measure them.
 - **Decision:**
@@ -2442,6 +2442,22 @@ Use this file to record finalized product choices, architectural trade-offs, and
   - **A reviewed pair without a text fails the gate** (`auditGateViolations`, `unmeasured`), so this cannot happen in silence again.
   - **Result:** 231 of the 245 pairs pass. The other 14 were read again in both texts, and each is named by its commentary and answers the same question. **Twelve new verified counterparts, 239 in all:** Ketubot 7a:1 ↔ JT Berakhot 2:6:3, and Shabbat 54b:20 ↔ JT Ketubot 13:1:2, 108a:7 ↔ Tanchuma, Lech Lecha 18:3, 114a:1 ↔ Tanchuma, Bereshit 2:2 and Shir HaShirim Rabbah 5:16:4, 115a:5 ↔ Soferim 5:14, 116a:1 ↔ Sifrei Bamidbar 84:1, 138b:9 ↔ Lekach Tov, Exodus 12:26:1, 13a:10 ↔ Sifra, Acharei Mot 13:15, 65b:4 ↔ Sifra, Shemini 9:3, 87a:9 ↔ Mekhilta, Bachodesh 3:7 and 98b:1 ↔ Bamidbar Rabbah 6:4. **Two alignment rows:** 31b:9-10 ↔ Tanchuma, Noach 1:2 and 87b:1 ↔ Seder Olam Rabbah 5:1.
   - **JT Shekalim 3:2:6 ↔ Nedarim 49b:9-10** (user), in place of 49b:10, so that the matron, the wine and the closing verse are on the lines. The two alignment rows of 49b:10 are gone, so there are 107 rows, as before.
-- **Totals:** unchanged: **59,884** parallels in **8,755** data files; Tosefta links 11,764.
+- **Totals after the first part:** unchanged: **59,884** parallels in **8,755** data files; Tosefta links 11,764.
 - **Tests:** `tests/auditGate.test.ts` holds the new rows, and that a pair without a text fails. **756/756** pass, in small groups; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
 - **Reason:** A gate that skips a pair says nothing about it, and looks the same as a gate that passed it.
+- **Second part, all of *Yevamot*:**
+  - **One pass, as in D-098 – D-102 and D-105 – D-108,** with two Guggenheimer lists, one inside the tractate and one to the others. Inside *Yevamot*: 263 Sefaria links on exact lines, 33 dropped, 38 new pairs, 23 references rejected. To other tractates: 147, 24, 48 and 8. No whole-page link is left from JT Yevamot to another Bavli tractate (461 before). He gets no second-witness mark.
+  - **Nine links moved to another page,** because Sefaria names the wrong side of the leaf or another leaf: 1:1:20 to Yevamot 10b:9-12, 4:4:3 to Sanhedrin 28b:11, 4:11:8 to Gittin 4a:5, 6:4:3 to Yevamot 59a:10-12, 7:3:5 to Beitzah 3b:7, 8:1:5 to Zevachim 82b:11-13, 8:3:11 to Kiddushin 71a:7, 10:1:7 to Yevamot 90b:13 and 12:6:2 to Yevamot 101b:7.
+  - **Where a note prints a wrong page,** the pair is on the page that has the matter: 10:5:4 ↔ Kiddushin 67b:8 (prints 88b), 12:4:2 ↔ Nedarim 73a:3 (93a), 15:3:9 ↔ Bava Metzia 39a:1 (29a) and 16:3:4 ↔ Yevamot 120a:16 (120b).
+  - **All 57 drops confirmed by the user,** each with its reason in the lists. The closest were 4:11:2 ↔ Ketubot 60a, 8:1:12 ↔ Shevuot 27b, 12:3:2 ↔ Bava Batra 2b, 13:1:12 ↔ Gittin 33a and 4:2:3 ↔ Chullin 20a. The last was the only link of Chullin 20a, so that page has no list now.
+  - **72 new pairs from the commentaries:** 25 credited to *Mareh HaPanim* (all 231 comments read) and 47 to *Tosefta Kifshutah* (the 284 comments that name both Talmuds). Second source: 145 marks on pairs (67 and 78) and 37 on existing Tosefta links. No new Tosefta link (D-052).
+  - **Six new links with Bavli *Berakhot*:** 10b:22 and 10b:24 ↔ 2:4:3, 33a:4 ↔ 16:3:6, 47b:16-17 ↔ 11:6:2, and 63b:24 and 64a:1 ↔ 4:12:3.
+  - **16 parallels that no source names,** as `text-comparison`, in `raw/text-comparison/yevamot-pairs.json`, all approved by the user: 1:2:7 ↔ Niddah 52b:5, 2:6:5 ↔ 23a:11 and Kiddushin 68b:3, 7:1:4 ↔ 66b:5, 7:6:2 ↔ 68b:13, 8:2:12 ↔ 60b:14-15, 8:3:2 ↔ 76b:16 and 77a:4, 8:3:5 ↔ 78b:2-3, 9:5:3 ↔ 87a:12, 10:2:2 and 10:6:7 ↔ 95b:7-9, 10:6:4 ↔ 94b:9, 10:7:6 ↔ Kiddushin 16b:2, 15:3:3 ↔ 117a:2-3 and 16:3:2 ↔ 120a:10-11.
+  - **The weaker links in section B of the review stay,** as the user decided. They are listed in `TASKS.md`.
+  - **Two older Shabbat links (user).** 31b:9-10 is now linked to Tanchuma, Noach 1:1-2, so that the mishnah at its head is in the link; the pair passes the audit by itself, and its alignment row is gone. 98b:1 ↔ Bamidbar Rabbah 6:4 stays.
+  - **Seven *Yefeh Einayim* rows on Shabbat** point at the narrowed links to JT Yevamot (`existingId` in the approved batches). No citation changed.
+  - **The gate:** 44 new verified counterparts, 283 in all, and 122 alignment rows (107 before).
+  - **`/updates` and `/about`.** *Yevamot* is in "Commentaries read in full", and "Coming next" names "the rest of Seder Nashim". `/about` says 14 tractates from the same list.
+- **Totals:** **60,063** parallels (59,884 + 179; 990 entries are gone and 1,169 are new, most of them links that moved from a whole page to exact lines) in **8,758** data files. Guggenheimer 954 entries, *Tosefta Kifshutah* 2,522, *Mareh HaPanim* 677, *Yefeh Einayim* 968, *Mesoret HaShas* 12,178, text comparison 312; Tosefta links 11,764. `alsoAttestedBy` on **6,320** entries. Connections: 182 books, 4,368 edges, 39,585 connections (16,782 within a masechet).
+- **Tests:** `tests/liveYevamotCommentaries.test.ts` checks both commentary lists as built, `tests/jtCrossPairs.test.ts` and `tests/liveReviewedPairs.test.ts` hold the Guggenheimer lists to the rules of the earlier tractates, and the second also checks all 156 `text-comparison` pairs. **779/779** pass, in small groups; typecheck and build are clean; `npm run audit:quality` reports 0 structural and symmetry issues and 0 gate violations, with 10 low / 4 misaligned pinned as before.
+- **Reason, second part:** A link should open on the lines that have the matter, and name the one who gave it.

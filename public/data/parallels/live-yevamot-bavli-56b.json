@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-yevamot-56b.1_18--jerusalem-talmud-yevamot-10.6.5",
+    "id": "p-yevamot-56b.7--jerusalem-talmud-yevamot-10.6.5",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "56b",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Yevamot 56b:1-18"
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Yevamot 56b:7"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,38 +27,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.10.6.5",
-    "reverseId": "p-jerusalem-talmud-yevamot-10.6.5--yevamot-56b.1_18",
-    "snippetId": null
-  },
-  {
-    "id": "p-yevamot-56b.1_18--jerusalem-talmud-yevamot-6.3.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "56b",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Yevamot 56b:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "6:3",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Yevamot 6:3:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.6.3.2",
-    "reverseId": "p-jerusalem-talmud-yevamot-6.3.2--yevamot-56b.1_18",
+    "reverseId": "p-jerusalem-talmud-yevamot-10.6.5--yevamot-56b.7",
     "snippetId": null
   },
   {
@@ -188,5 +157,48 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.6.3.1",
     "reverseId": "p-jerusalem-talmud-yevamot-6.3.1--yevamot-56b.13_14",
     "snippetId": null
+  },
+  {
+    "id": "p-yevamot-56b.15_16--jerusalem-talmud-yevamot-6.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "56b",
+      "startSegment": 15,
+      "endSegment": 16,
+      "canonicalRef": "Yevamot 56b:15-16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "6:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 6:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.6.3.2",
+    "reverseId": "p-jerusalem-talmud-yevamot-6.3.2--yevamot-56b.15_16",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 10:2:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.10.2.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yevamot 6:3:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yevamot.6.3.2.1"
+      }
+    ]
   }
 ]

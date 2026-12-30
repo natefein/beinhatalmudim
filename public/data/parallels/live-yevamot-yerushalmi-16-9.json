@@ -64,7 +64,39 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-16.9.2--yevamot-122b.1_12",
+    "id": "p-jerusalem-talmud-yevamot-16.9.2--kiddushin-73b.10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "16:9",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 16:9:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "73b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Kiddushin 73b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.73b.10",
+    "reverseId": "p-kiddushin-73b.10--jerusalem-talmud-yevamot-16.9.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yevamot 16:9:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.16.9.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-yevamot-16.9.2--yevamot-122b.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -78,8 +110,8 @@
       "book": "Yevamot",
       "sectionId": "122b",
       "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Yevamot 122b:1-12"
+      "endSegment": 1,
+      "canonicalRef": "Yevamot 122b:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -90,40 +122,21 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yevamot.122b.1-12",
-    "reverseId": "p-yevamot-122b.1_12--jerusalem-talmud-yevamot-16.9.2",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-yevamot-16.9.2--yevamot-73b.1_16",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "16:9",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Yevamot 16:9:2"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "73b",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Yevamot 73b:1-16"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yevamot.73b.1-16",
-    "reverseId": "p-yevamot-73b.1_16--jerusalem-talmud-yevamot-16.9.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.122b.1",
+    "reverseId": "p-yevamot-122b.1--jerusalem-talmud-yevamot-16.9.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 14:10:8",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.14.10.8"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yevamot 16:9:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yevamot.16.9.2.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-yevamot-16.9.2--tosefta-bava-batra-lieberman-7.2",

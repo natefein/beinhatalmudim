@@ -250,7 +250,8 @@ describe('refRange helpers', () => {
     // + 8 snippets of Yerushalmi Megillah for Bavli Berakhot (D-105).
     // + 6 snippets of Yerushalmi Moed Katan for Bavli Berakhot, and the list of Ketubot 4a (D-106).
     // + 3 snippets of Yerushalmi Shekalim for Bavli Berakhot 51b, 55a and 60a (D-108).
-    expect(builtFiles().size).toBe(8755);
+    // + 4 snippets of Yerushalmi Yevamot for Bavli Berakhot 10b, 33a, 47b, 63b and 64a, and - 1 section whose only link was dropped (Chullin 20a; D-110).
+    expect(builtFiles().size).toBe(8758);
   });
 });
 
@@ -392,7 +393,7 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
     expect(edgeById.get('bavli:bava-batra--tosefta:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(40);
     expect(edgeById.get('tosefta:bava-batra--yerushalmi:bava-batra')!.byProvenance.toseftaKifshutah).toBeGreaterThan(10);
     // Lieberman wrote no volume on the tractates below. The only Tosefta Kifshutah credits there come from comments of his
-    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098), Sukkah (D-099), Beitzah (D-100), Rosh Hashanah (D-101), Taanit (D-102), Megillah (D-105), Moed Katan (D-106), Chagigah (D-107) and Shekalim (D-108) that were read by hand, so they are listed one by one.
+    // on Berakhot (D-084), Shabbat (D-091), Pesachim (D-092), Eruvin (D-097), Yoma (D-098), Sukkah (D-099), Beitzah (D-100), Rosh Hashanah (D-101), Taanit (D-102), Megillah (D-105), Moed Katan (D-106), Chagigah (D-107), Shekalim (D-108) and Yevamot (D-110) that were read by hand, so they are listed one by one.
     const TK_FROM_BERAKHOT: Record<string, number> = {
       'bavli:avodah-zarah--yerushalmi:avodah-zarah': 1,
       'bavli:avodah-zarah--yerushalmi:berakhot': 1,
@@ -421,6 +422,9 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:menachot--yerushalmi:beitzah': 1, // D-100
       'bavli:bekhorot--yerushalmi:rosh-hashanah': 1, // D-101
       'bavli:menachot--yerushalmi:rosh-hashanah': 1, // D-101
+      'bavli:bekhorot--yerushalmi:yevamot': 1, // D-110
+      'bavli:chullin--yerushalmi:yevamot': 2, // D-110
+      'bavli:makkot--yerushalmi:yevamot': 1, // D-110
       'bavli:arakhin--yerushalmi:shekalim': 1, // D-108
       'bavli:bava-batra--yerushalmi:shekalim': 1, // D-108
       'bavli:bava-metzia--yerushalmi:shekalim': 3, // D-108

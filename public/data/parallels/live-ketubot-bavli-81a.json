@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-ketubot-81a.1--jerusalem-talmud-yevamot-4.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "81a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Ketubot 81a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "4:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Yevamot 4:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.4.3.3",
+    "reverseId": "p-jerusalem-talmud-yevamot-4.3.3--ketubot-81a.1",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-81a.1_12--jerusalem-talmud-ketubot-9.7.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -28,37 +59,6 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.9.7.2",
     "reverseId": "p-jerusalem-talmud-ketubot-9.7.2--ketubot-81a.1_12",
-    "snippetId": null
-  },
-  {
-    "id": "p-ketubot-81a.1_12--jerusalem-talmud-yevamot-4.3.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "81a",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Ketubot 81a:1-12"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "4:3",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Yevamot 4:3:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.4.3.3",
-    "reverseId": "p-jerusalem-talmud-yevamot-4.3.3--ketubot-81a.1_12",
     "snippetId": null
   },
   {

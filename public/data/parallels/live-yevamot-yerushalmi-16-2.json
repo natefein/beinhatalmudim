@@ -64,6 +64,38 @@
     "snippetId": "Midrash Tanchuma, Miketz 4:2"
   },
   {
+    "id": "p-jerusalem-talmud-yevamot-16.2.2--yevamot-119b.13",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "16:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 16:2:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "119b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Yevamot 119b:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.119b.13",
+    "reverseId": "p-yevamot-119b.13--jerusalem-talmud-yevamot-16.2.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yevamot 14:3:8",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.14.3.8"
+  },
+  {
     "id": "p-jerusalem-talmud-yevamot-16.2.2--tosefta-yevamot-lieberman-14.3",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -93,10 +125,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yevamot_(Lieberman).14.3",
     "reverseId": null,
-    "snippetId": "Tosefta Yevamot (Lieberman) 14:3"
+    "snippetId": "Tosefta Yevamot (Lieberman) 14:3",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 14:3:8",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.14.3.8"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-16.2.3--yevamot-120a.1_17",
+    "id": "p-jerusalem-talmud-yevamot-16.2.3--yevamot-120a.5_7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -109,9 +148,9 @@
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "120a",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Yevamot 120a:1-17"
+      "startSegment": 5,
+      "endSegment": 7,
+      "canonicalRef": "Yevamot 120a:5-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -122,9 +161,21 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yevamot.120a.1-17",
-    "reverseId": "p-yevamot-120a.1_17--jerusalem-talmud-yevamot-16.2.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.120a.5-7",
+    "reverseId": "p-yevamot-120a.5_7--jerusalem-talmud-yevamot-16.2.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 14:3:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.14.3.7"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yevamot 16:2:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yevamot.16.2.3.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-yevamot-16.2.3--tosefta-yevamot-lieberman-14.3",

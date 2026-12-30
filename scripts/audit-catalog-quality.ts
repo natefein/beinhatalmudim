@@ -72,6 +72,8 @@ export const AUDIT_ONLY_TEXTS = [
   'bavli-chagigah-amudim.json',
   'yerushalmi-chagigah-halakhot.json',
   'yerushalmi-shekalim-halakhot.json',
+  'bavli-yevamot-amudim.json',
+  'yerushalmi-yevamot-halakhot.json',
   'yerushalmi-other-halakhot.json',
 ];
 

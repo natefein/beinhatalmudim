@@ -332,7 +332,7 @@ describe('UpdatesPage at /updates (D-033)', () => {
     // Coming next: exactly four roadmap bullets, no search, no completed checkboxes
     const nextSec = screen.getByRole('region', { name: 'Coming next' });
     expect(within(nextSec).getAllByRole('listitem')).toHaveLength(4);
-    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on Seder Nashim');
+    expect(nextSec.textContent).toContain('Guggenheimer, Mareh HaPanim and Tosefta Kifshutah on the rest of Seder Nashim');
     expect(nextSec.textContent).toContain('Expanding Yefeh Einayim beyond Berakhot and Shabbat (2/48 → full Shas)');
     expect(nextSec.textContent).toContain('Deeper Midrash Halakhah and Aggadah parallel mining');
     expect(nextSec.textContent).toContain('Masoret HaTosefta, Gilyon HaShas');
@@ -435,13 +435,14 @@ describe('UpdatesPage at /updates (D-033)', () => {
       ['Megillah', ...counts('megillah')],
       ['Moed Katan', ...counts('moed-katan')],
       ['Chagigah', ...counts('chagigah')],
+      ['Yevamot', ...counts('yevamot')],
     ]);
     fireEvent.click(screen.getByRole('button', { name: 'ממשק בעברית' }));
     const he = rows('פירושים שנקראו במלואם');
-    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'שקלים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית', 'מגילה', 'מועד קטן', 'חגיגה']);
+    expect(he.map((r) => r[0])).toEqual(['מסכת', 'ברכות', 'שבת', 'עירובין', 'פסחים', 'שקלים', 'יומא', 'סוכה', 'ביצה', 'ראש השנה', 'תענית', 'מגילה', 'מועד קטן', 'חגיגה', 'יבמות']);
     expect(he[0]!.slice(1)).toEqual(['גוגנהיימר', 'מראה הפנים', 'תוספתא כפשוטה']);
-    expect(he[5]!.slice(1)).toEqual(counts('shekalim'));
-    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על סדר נשים');
+    expect(he[14]!.slice(1)).toEqual(counts('yevamot'));
+    expect(screen.getByRole('main').textContent).toContain('מראה הפנים ותוספתא כפשוטה על שאר סדר נשים');
   });
 
   it('switches /updates to pure Hebrew (RTL) with zero Latin letters in main content', async () => {
@@ -2690,11 +2691,11 @@ describe('Whole-section parallels in the margin rail, and a source on every para
         { status: 200, headers: { 'content-type': 'application/json' } },
       );
     const fetchFn = vi.fn(async (url: string) => {
-      if (url.includes('Kiddushin%2063b')) {
-        return page('Kiddushin 63b', Array.from({ length: 15 }, (_, i) => `שורה ${i + 1}`), Array.from({ length: 15 }, (_, i) => `Line ${i + 1}`));
+      if (url.includes('Kiddushin%2058a')) {
+        return page('Kiddushin 58a', Array.from({ length: 16 }, (_, i) => `שורה ${i + 1}`), Array.from({ length: 16 }, (_, i) => `Line ${i + 1}`));
       }
-      if (url.includes('Jerusalem%20Talmud%20Yevamot%202%3A11')) {
-        return page('Jerusalem Talmud Yevamot 2:11', ['א', 'רבי אליעזר', 'ג'], ['a', 'Rebbi Eliezer', 'c'], 'Guggenheimer');
+      if (url.includes('Jerusalem%20Talmud%20Sheviit%208%3A7')) {
+        return page('Jerusalem Talmud Sheviit 8:7', ['א', 'ב', 'רבי שמעון'], ['a', 'b', 'Rebbi Simeon'], 'Guggenheimer');
       }
       return new Response('Not found', { status: 404 });
     });
@@ -2713,11 +2714,11 @@ describe('Whole-section parallels in the margin rail, and a source on every para
   };
 
   it.each([
-    ['en', 'Kiddushin 63b', /Yerushalmi for the whole amud$/, 'Kiddushin 63b (whole amud)', '· Source: Sefaria link index (related passage)'],
-    ['he', 'קידושין דף ס״ג ע״ב', /לכל העמוד$/, 'קידושין ס״ג ע״ב (כל העמוד)', '· מקור: מפתח הקישורים של ספריא (קטע קשור)'],
-  ] as const)('Kiddushin 63b (%s): the whole-amud Yerushalmi Yevamot 2:11:2 parallel sits in the right rail, never on top', async (lang, title, aria, cite, source) => {
+    ['en', 'Kiddushin 58a', /Yerushalmi for the whole amud$/, 'Kiddushin 58a (whole amud)', '· Source: Sefaria link index (related passage)'],
+    ['he', 'קידושין דף נ״ח ע״א', /לכל העמוד$/, 'קידושין נ״ח ע״א (כל העמוד)', '· מקור: מפתח הקישורים של ספריא (קטע קשור)'],
+  ] as const)('Kiddushin 58a (%s): the whole-amud Yerushalmi Sheviit 8:7:3 parallel sits in the right rail, never on top', async (lang, title, aria, cite, source) => {
     if (lang === 'he') window.localStorage.setItem(STORAGE_KEYS.uiLang, '"he"');
-    renderLive('/bavli/kiddushin/63b');
+    renderLive('/bavli/kiddushin/58a');
     await screen.findByRole('heading', { name: title });
     const badge = await waitFor(() => {
       const b = primary().querySelector<HTMLButtonElement>('button[data-whole="true"][data-category="direct-talmud"]');
@@ -2726,17 +2727,17 @@ describe('Whole-section parallels in the margin rail, and a source on every para
     });
     expect(badge.closest('[data-testid="margin-rail"]')).toBeTruthy();
     expect(badge.getAttribute('aria-label')).toMatch(aria);
-    expect(badge.dataset.span).toBe('Kiddushin 63b:1-15');
-    expect(primary().querySelector('[data-bracket="Kiddushin 63b:1-15"]')).toBeNull();
+    expect(badge.dataset.span).toBe('Kiddushin 58a:1-16');
+    expect(primary().querySelector('[data-bracket="Kiddushin 58a:1-16"]')).toBeNull();
     // Nothing above the text: the header holds the title only, no parallel buttons or pills
     const sectionHeader = primary().querySelector('header')!;
     expect(sectionHeader.querySelectorAll('button[data-category], [data-whole]')).toHaveLength(0);
     expect(sectionHeader.textContent).not.toMatch(/Whole-section|מקבילה לכל הקטע/);
-    // The ordinary line-4 Shared Mishnah badge is still in the rail
-    expect(primary().querySelector('button[data-category="shared-mishnah"][data-span="Kiddushin 63b:4"]')).toBeTruthy();
+    // The ordinary line-13 Shared Mishnah badge is still in the rail
+    expect(primary().querySelector('button[data-category="shared-mishnah"][data-span="Kiddushin 58a:13"]')).toBeTruthy();
 
     fireEvent.click(badge);
-    await waitFor(() => expect(path()).toBe('/bavli/kiddushin/63b?span=1-15&parallel=p-kiddushin-63b.1_15--jerusalem-talmud-yevamot-2.11.2&cat=direct-talmud'));
+    await waitFor(() => expect(path()).toBe('/bavli/kiddushin/58a?span=1-16&parallel=p-kiddushin-58a.1_16--jerusalem-talmud-sheviit-8.7.3&cat=direct-talmud'));
     await waitFor(() => expect(header()!.textContent).toContain(cite));
     expect(await sourceText()).toBe(source);
   });

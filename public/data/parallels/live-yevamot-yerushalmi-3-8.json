@@ -64,7 +64,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-3.8.2--yevamot-30a.1_14",
+    "id": "p-jerusalem-talmud-yevamot-3.8.2--yevamot-30a.12",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -77,9 +77,9 @@
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "30a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Yevamot 30a:1-14"
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Yevamot 30a:12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -90,8 +90,47 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yevamot.30a.1-14",
-    "reverseId": "p-yevamot-30a.1_14--jerusalem-talmud-yevamot-3.8.2",
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.30a.12",
+    "reverseId": "p-yevamot-30a.12--jerusalem-talmud-yevamot-3.8.2",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-yevamot-3.8.2--yevamot-30b.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "3:8",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 3:8:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "30b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Yevamot 30b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.30b.2",
+    "reverseId": "p-yevamot-30b.2--jerusalem-talmud-yevamot-3.8.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yevamot 3:8:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.3.8.2",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yevamot 3:8:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yevamot.3.8.2.1"
+      }
+    ]
   }
 ]

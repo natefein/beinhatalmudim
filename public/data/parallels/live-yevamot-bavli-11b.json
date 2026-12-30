@@ -32,14 +32,14 @@
     "snippetId": "Bamidbar Rabbah 9:30"
   },
   {
-    "id": "p-yevamot-11b.1_21--jerusalem-talmud-yevamot-10.6.5",
+    "id": "p-yevamot-11b.2--jerusalem-talmud-yevamot-10.6.5",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "11b",
-      "startSegment": 1,
-      "endSegment": 21,
-      "canonicalRef": "Yevamot 11b:1-21"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Yevamot 11b:2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -59,8 +59,40 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.10.6.5",
-    "reverseId": "p-jerusalem-talmud-yevamot-10.6.5--yevamot-11b.1_21",
+    "reverseId": "p-jerusalem-talmud-yevamot-10.6.5--yevamot-11b.2",
     "snippetId": null
+  },
+  {
+    "id": "p-yevamot-11b.7--jerusalem-talmud-yevamot-10.1.12",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "11b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Yevamot 11b:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "10:1",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Jerusalem Talmud Yevamot 10:1:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.10.1.12",
+    "reverseId": "p-jerusalem-talmud-yevamot-10.1.12--yevamot-11b.7",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yevamot 10:1:12",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.10.1.12"
   },
   {
     "id": "p-yevamot-11b.8--jerusalem-talmud-yevamot-4.13.2",
@@ -91,7 +123,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.4.13.2",
     "reverseId": "p-jerusalem-talmud-yevamot-4.13.2--yevamot-11b.8",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 6:5:7",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.6.5.7"
+      }
+    ]
   },
   {
     "id": "p-yevamot-11b.9--shabbat-63a.14_15",

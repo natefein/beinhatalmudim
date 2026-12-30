@@ -64,7 +64,39 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-4.8.3--yevamot-40b.1_32",
+    "id": "p-jerusalem-talmud-yevamot-4.8.2--yevamot-17b.10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "4:8",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 4:8:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "17b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Yevamot 17b:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.17b.10",
+    "reverseId": "p-yevamot-17b.10--jerusalem-talmud-yevamot-4.8.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yevamot 6:3:3",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.6.3.3"
+  },
+  {
+    "id": "p-jerusalem-talmud-yevamot-4.8.3--yevamot-40b.2_6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -77,9 +109,9 @@
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "40b",
-      "startSegment": 1,
-      "endSegment": 32,
-      "canonicalRef": "Yevamot 40b:1-32"
+      "startSegment": 2,
+      "endSegment": 6,
+      "canonicalRef": "Yevamot 40b:2-6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -90,8 +122,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yevamot.40b.1-32",
-    "reverseId": "p-yevamot-40b.1_32--jerusalem-talmud-yevamot-4.8.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.40b.2-6",
+    "reverseId": "p-yevamot-40b.2_6--jerusalem-talmud-yevamot-4.8.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 6:4:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.6.4.3"
+      }
+    ]
   }
 ]

@@ -62,37 +62,6 @@
     "snippetId": null
   },
   {
-    "id": "p-sanhedrin-31b.1_21--jerusalem-talmud-yevamot-12.6.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Sanhedrin",
-      "sectionId": "31b",
-      "startSegment": 1,
-      "endSegment": 21,
-      "canonicalRef": "Sanhedrin 31b:1-21"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "12:6",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Yevamot 12:6:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.12.6.3",
-    "reverseId": "p-jerusalem-talmud-yevamot-12.6.3--sanhedrin-31b.1_21",
-    "snippetId": null
-  },
-  {
     "id": "p-sanhedrin-31b.3--tosefta-bava-metzia-1.7",
     "sourceRef": {
       "corpus": "bavli",
@@ -154,5 +123,43 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.3.2.2",
     "reverseId": "p-jerusalem-talmud-sanhedrin-3.2.2--sanhedrin-31b.8",
     "snippetId": null
+  },
+  {
+    "id": "p-sanhedrin-31b.13--jerusalem-talmud-yevamot-12.6.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "31b",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Sanhedrin 31b:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "12:6",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Yevamot 12:6:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.12.6.3",
+    "reverseId": "p-jerusalem-talmud-yevamot-12.6.3--sanhedrin-31b.13",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yevamot 12:6:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yevamot.12.6.3.1"
+      }
+    ]
   }
 ]

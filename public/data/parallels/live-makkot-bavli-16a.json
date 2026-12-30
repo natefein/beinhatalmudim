@@ -32,6 +32,37 @@
     "snippetId": "Pesikta Rabbati 22:1"
   },
   {
+    "id": "p-makkot-16a.1_2--jerusalem-talmud-yevamot-10.8.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Makkot",
+      "sectionId": "16a",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Makkot 16a:1-2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "10:8",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Yevamot 10:8:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.10.8.4",
+    "reverseId": "p-jerusalem-talmud-yevamot-10.8.4--makkot-16a.1_2",
+    "snippetId": null
+  },
+  {
     "id": "p-makkot-16a.1_18--jerusalem-talmud-nazir-8.1.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -125,68 +156,6 @@
     "snippetId": null
   },
   {
-    "id": "p-makkot-16a.1_18--jerusalem-talmud-yevamot-10.8.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Makkot",
-      "sectionId": "16a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Makkot 16a:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "10:8",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Yevamot 10:8:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.10.8.4",
-    "reverseId": "p-jerusalem-talmud-yevamot-10.8.4--makkot-16a.1_18",
-    "snippetId": null
-  },
-  {
-    "id": "p-makkot-16a.1_18--jerusalem-talmud-yevamot-11.7.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Makkot",
-      "sectionId": "16a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Makkot 16a:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "11:7",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Yevamot 11:7:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.11.7.6",
-    "reverseId": "p-jerusalem-talmud-yevamot-11.7.6--makkot-16a.1_18",
-    "snippetId": null
-  },
-  {
     "id": "p-makkot-16a.5--chullin-82b.15_16",
     "sourceRef": {
       "corpus": "bavli",
@@ -218,6 +187,44 @@
     "reverseId": "p-chullin-82b.15_16--makkot-16a.5",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-makkot-16a.5--jerusalem-talmud-yevamot-11.7.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Makkot",
+      "sectionId": "16a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Makkot 16a:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "11:7",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Yevamot 11:7:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.11.7.6",
+    "reverseId": "p-jerusalem-talmud-yevamot-11.7.6--makkot-16a.5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 12:7:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.12.7.3"
+      }
+    ]
   },
   {
     "id": "p-makkot-16a.5--tosefta-yevamot-12.5",

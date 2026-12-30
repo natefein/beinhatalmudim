@@ -32,6 +32,38 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-yevamot-10.7.2--yevamot-96a.13_14",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "10:7",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 10:7:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "96a",
+      "startSegment": 13,
+      "endSegment": 14,
+      "canonicalRef": "Yevamot 96a:13-14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.96a.13-14",
+    "reverseId": "p-yevamot-96a.13_14--jerusalem-talmud-yevamot-10.7.2",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yevamot 11:10:5",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.11.10.5"
+  },
+  {
     "id": "p-jerusalem-talmud-yevamot-10.7.2--tosefta-yevamot-lieberman-11.10",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -61,10 +93,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yevamot_(Lieberman).11.10",
     "reverseId": null,
-    "snippetId": "Tosefta Yevamot (Lieberman) 11:10"
+    "snippetId": "Tosefta Yevamot (Lieberman) 11:10",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 11:10:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.11.10.5"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-10.7.3--kiddushin-17b.1_19",
+    "id": "p-jerusalem-talmud-yevamot-10.7.3--kiddushin-17b.6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -77,9 +116,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "17b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Kiddushin 17b:1-19"
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Kiddushin 17b:6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -90,12 +129,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.17b.1-19",
-    "reverseId": "p-kiddushin-17b.1_19--jerusalem-talmud-yevamot-10.7.3",
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.17b.6",
+    "reverseId": "p-kiddushin-17b.6--jerusalem-talmud-yevamot-10.7.3",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-10.7.5--kiddushin-19a.1_15",
+    "id": "p-jerusalem-talmud-yevamot-10.7.5--kiddushin-19a.3_7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -108,9 +147,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "19a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Kiddushin 19a:1-15"
+      "startSegment": 3,
+      "endSegment": 7,
+      "canonicalRef": "Kiddushin 19a:3-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -121,43 +160,42 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.19a.1-15",
-    "reverseId": "p-kiddushin-19a.1_15--jerusalem-talmud-yevamot-10.7.5",
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.19a.3-7",
+    "reverseId": "p-kiddushin-19a.3_7--jerusalem-talmud-yevamot-10.7.5",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-10.7.5--yevamot-19a.1_20",
+    "id": "p-jerusalem-talmud-yevamot-10.7.6--kiddushin-16b.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
       "sectionId": "10:7",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Yevamot 10:7:5"
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Yevamot 10:7:6"
     },
     "targetRef": {
       "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "19a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Yevamot 19a:1-20"
+      "book": "Kiddushin",
+      "sectionId": "16b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Kiddushin 16b:2"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yevamot.19a.1-20",
-    "reverseId": "p-yevamot-19a.1_20--jerusalem-talmud-yevamot-10.7.5",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.16b.2",
+    "reverseId": "p-kiddushin-16b.2--jerusalem-talmud-yevamot-10.7.6",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-10.7.6--niddah-46a.1_24",
+    "id": "p-jerusalem-talmud-yevamot-10.7.6--niddah-46a.11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -170,40 +208,9 @@
       "corpus": "bavli",
       "book": "Niddah",
       "sectionId": "46a",
-      "startSegment": 1,
-      "endSegment": 24,
-      "canonicalRef": "Niddah 46a:1-24"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Niddah.46a.1-24",
-    "reverseId": "p-niddah-46a.1_24--jerusalem-talmud-yevamot-10.7.6",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-yevamot-10.7.6--yevamot-17a.11_12",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "10:7",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Yevamot 10:7:6"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "17a",
       "startSegment": 11,
-      "endSegment": 12,
-      "canonicalRef": "Yevamot 17a:11-12"
+      "endSegment": 11,
+      "canonicalRef": "Niddah 46a:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -214,8 +221,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yevamot.17a.11-12",
-    "reverseId": "p-yevamot-17a.11_12--jerusalem-talmud-yevamot-10.7.6",
+    "sefariaUrl": "https://www.sefaria.org/Niddah.46a.11",
+    "reverseId": "p-niddah-46a.11--jerusalem-talmud-yevamot-10.7.6",
     "snippetId": null
   },
   {
@@ -251,7 +258,7 @@
     "snippetId": "Tosefta Niddah 6:1-12"
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-10.7.8--sanhedrin-69b.1_20",
+    "id": "p-jerusalem-talmud-yevamot-10.7.8--sanhedrin-69b.12_20",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -264,9 +271,9 @@
       "corpus": "bavli",
       "book": "Sanhedrin",
       "sectionId": "69b",
-      "startSegment": 1,
+      "startSegment": 12,
       "endSegment": 20,
-      "canonicalRef": "Sanhedrin 69b:1-20"
+      "canonicalRef": "Sanhedrin 69b:12-20"
     },
     "category": "direct-talmud",
     "sources": [
@@ -277,8 +284,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.69b.1-20",
-    "reverseId": "p-sanhedrin-69b.1_20--jerusalem-talmud-yevamot-10.7.8",
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.69b.12-20",
+    "reverseId": "p-sanhedrin-69b.12_20--jerusalem-talmud-yevamot-10.7.8",
     "snippetId": null
   },
   {

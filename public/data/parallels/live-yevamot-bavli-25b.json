@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-yevamot-25b.1_14--jerusalem-talmud-yevamot-2.11.4",
+    "id": "p-yevamot-25b.5--jerusalem-talmud-yevamot-2.11.4",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "25b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Yevamot 25b:1-14"
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Yevamot 25b:5"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,8 +27,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.2.11.4",
-    "reverseId": "p-jerusalem-talmud-yevamot-2.11.4--yevamot-25b.1_14",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-yevamot-2.11.4--yevamot-25b.5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 4:5:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.4.5.4"
+      }
+    ]
   },
   {
     "id": "p-yevamot-25b.5--tosefta-yevamot-4.4",
@@ -132,6 +139,38 @@
     "reverseId": "p-bekhorot-31a.8_9--yevamot-25b.9_10",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-25b.11_12--jerusalem-talmud-yevamot-2.12.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "25b",
+      "startSegment": 11,
+      "endSegment": 12,
+      "canonicalRef": "Yevamot 25b:11-12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "2:12",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 2:12:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.2.12.2",
+    "reverseId": "p-jerusalem-talmud-yevamot-2.12.2--yevamot-25b.11_12",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Yevamot 2:12:2:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yevamot.2.12.2.1"
   },
   {
     "id": "p-yevamot-25b.12--tosefta-yevamot-4.6",

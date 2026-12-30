@@ -1,44 +1,13 @@
 [
   {
-    "id": "p-yevamot-112a.1_14--jerusalem-talmud-yevamot-13.14.2",
+    "id": "p-yevamot-112a.2_4--jerusalem-talmud-yevamot-13.14.3",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "112a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Yevamot 112a:1-14"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "13:14",
       "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Yevamot 13:14:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.13.14.2",
-    "reverseId": "p-jerusalem-talmud-yevamot-13.14.2--yevamot-112a.1_14",
-    "snippetId": null
-  },
-  {
-    "id": "p-yevamot-112a.1_14--jerusalem-talmud-yevamot-13.14.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "112a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Yevamot 112a:1-14"
+      "endSegment": 4,
+      "canonicalRef": "Yevamot 112a:2-4"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -58,13 +27,61 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.13.14.3",
-    "reverseId": "p-jerusalem-talmud-yevamot-13.14.3--yevamot-112a.1_14",
+    "reverseId": "p-jerusalem-talmud-yevamot-13.14.3--yevamot-112a.2_4",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Yevamot 13:7:10",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.13.7.10"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yevamot 13:14:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yevamot.13.14.3.1"
+      }
+    ]
+  },
+  {
+    "id": "p-yevamot-112a.3--jerusalem-talmud-yevamot-13.14.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "112a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Yevamot 112a:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "13:14",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 13:14:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.13.14.2",
+    "reverseId": "p-jerusalem-talmud-yevamot-13.14.2--yevamot-112a.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 13:7:10",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.13.7.10"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yevamot 13:14:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yevamot.13.14.2.1"
       }
     ]
   },

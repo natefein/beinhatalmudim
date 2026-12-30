@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-11.5.3--yevamot-99b.1_14",
+    "id": "p-jerusalem-talmud-yevamot-11.5.3--yevamot-99b.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "99b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Yevamot 99b:1-14"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Yevamot 99b:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,9 +58,41 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yevamot.99b.1-14",
-    "reverseId": "p-yevamot-99b.1_14--jerusalem-talmud-yevamot-11.5.3",
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.99b.2",
+    "reverseId": "p-yevamot-99b.2--jerusalem-talmud-yevamot-11.5.3",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-yevamot-11.5.3--yevamot-99b.7_8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "11:5",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Yevamot 11:5:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "99b",
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Yevamot 99b:7-8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.99b.7-8",
+    "reverseId": "p-yevamot-99b.7_8--jerusalem-talmud-yevamot-11.5.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Yevamot 12:6:4",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.12.6.4"
   },
   {
     "id": "p-jerusalem-talmud-yevamot-11.5.3--tosefta-peah-lieberman-4.4",
@@ -95,7 +127,7 @@
     "snippetId": "Tosefta Peah (Lieberman) 4:4"
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-11.5.5--sanhedrin-41a.1_28",
+    "id": "p-jerusalem-talmud-yevamot-11.5.5--sanhedrin-41a.14",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -108,9 +140,9 @@
       "corpus": "bavli",
       "book": "Sanhedrin",
       "sectionId": "41a",
-      "startSegment": 1,
-      "endSegment": 28,
-      "canonicalRef": "Sanhedrin 41a:1-28"
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Sanhedrin 41a:14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -121,8 +153,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.41a.1-28",
-    "reverseId": "p-sanhedrin-41a.1_28--jerusalem-talmud-yevamot-11.5.5",
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.41a.14",
+    "reverseId": "p-sanhedrin-41a.14--jerusalem-talmud-yevamot-11.5.5",
     "snippetId": null
   }
 ]

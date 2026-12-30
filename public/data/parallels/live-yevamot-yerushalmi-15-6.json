@@ -67,7 +67,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.14.1.5"
   },
   {
-    "id": "p-jerusalem-talmud-yevamot-15.6.2--sotah-31b.1_20",
+    "id": "p-jerusalem-talmud-yevamot-15.6.2--sotah-31b.19",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
@@ -80,9 +80,9 @@
       "corpus": "bavli",
       "book": "Sotah",
       "sectionId": "31b",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Sotah 31b:1-20"
+      "startSegment": 19,
+      "endSegment": 19,
+      "canonicalRef": "Sotah 31b:19"
     },
     "category": "direct-talmud",
     "sources": [
@@ -93,9 +93,112 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sotah.31b.1-20",
-    "reverseId": "p-sotah-31b.1_20--jerusalem-talmud-yevamot-15.6.2",
+    "sefariaUrl": "https://www.sefaria.org/Sotah.31b.19",
+    "reverseId": "p-sotah-31b.19--jerusalem-talmud-yevamot-15.6.2",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-yevamot-15.6.2--sotah-47b.9",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "15:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 15:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "47b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Sotah 47b:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.47b.9",
+    "reverseId": "p-sotah-47b.9--jerusalem-talmud-yevamot-15.6.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yevamot 15:6:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.15.6.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-yevamot-15.6.2--yevamot-117b.8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "15:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 15:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "117b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Yevamot 117b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.117b.8",
+    "reverseId": "p-yevamot-117b.8--jerusalem-talmud-yevamot-15.6.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yevamot 15:6:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.15.6.2",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 14:1:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.14.1.6"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-yevamot-15.6.2--yevamot-88b.12",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "15:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 15:6:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "88b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Yevamot 88b:12"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.88b.12",
+    "reverseId": "p-yevamot-88b.12--jerusalem-talmud-yevamot-15.6.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yevamot 15:6:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.15.6.2"
   },
   {
     "id": "p-jerusalem-talmud-yevamot-15.6.2--tosefta-yevamot-lieberman-14.1",
@@ -127,6 +230,13 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Yevamot_(Lieberman).14.1",
     "reverseId": null,
-    "snippetId": "Tosefta Yevamot (Lieberman) 14:1"
+    "snippetId": "Tosefta Yevamot (Lieberman) 14:1",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 14:1:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.14.1.6"
+      }
+    ]
   }
 ]

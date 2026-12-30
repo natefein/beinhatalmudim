@@ -16,7 +16,7 @@ const COMMENTS = 328;
 /** Links from Shabbat (both Talmuds) to the Tosefta: the same number as before D-090. */
 const TOSEFTA_LINKS = 981;
 /** Yefeh Einayim on Shabbat (both Talmuds): his own entries, and those with his mark as well. The same as before D-090. */
-const YEFEH_EINAYIM = { own: 646, all: 1_271 };
+const YEFEH_EINAYIM = { own: 646, all: 1_270 }; // 1,271 until D-110: his mark on 136b:5 <> Yevamot 8:1:15 had a second, one-way copy on the whole page 137a
 const RAW = resolve(__dirname, '..', 'raw');
 const JT = 'Jerusalem Talmud Shabbat';
 const { source, lists } = readLiveMhpReviewed(RAW).find((f) => f.lists.tractate === 'shabbat')!;

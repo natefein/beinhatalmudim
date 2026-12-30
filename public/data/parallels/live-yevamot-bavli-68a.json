@@ -31,73 +31,36 @@
     "snippetId": null
   },
   {
-    "id": "p-yevamot-68a.1_13--jerusalem-talmud-yevamot-15.3.8",
+    "id": "p-yevamot-68a.2--jerusalem-talmud-yevamot-7.4.3",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "68a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Yevamot 68a:1-13"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Yevamot 68a:2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "15:3",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Yevamot 15:3:8"
+      "sectionId": "7:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Yevamot 7:4:3"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.15.3.8",
-    "reverseId": "p-jerusalem-talmud-yevamot-15.3.8--yevamot-68a.1_13",
-    "snippetId": null
-  },
-  {
-    "id": "p-yevamot-68a.1_13--jerusalem-talmud-yevamot-7.5.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "68a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Yevamot 68a:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "7:5",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Yevamot 7:5:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.7.5.5",
-    "reverseId": "p-jerusalem-talmud-yevamot-7.5.5--yevamot-68a.1_13",
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.7.4.3",
+    "reverseId": "p-jerusalem-talmud-yevamot-7.4.3--yevamot-68a.2",
     "snippetId": null,
-    "alsoAttestedBy": [
-      {
-        "source": "tosefta-kifshutah",
-        "ref": "Tosefta Kifshutah on Yevamot 8:1:1",
-        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.8.1.1"
-      }
-    ]
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Yevamot 7:4:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yevamot.7.4.3.1"
   },
   {
     "id": "p-yevamot-68a.4--jerusalem-talmud-yevamot-5.6.2",
@@ -298,5 +261,43 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Yevamot 8:1:1",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.8.1.1"
+  },
+  {
+    "id": "p-yevamot-68a.8_9--jerusalem-talmud-yevamot-7.5.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "68a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Yevamot 68a:8-9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "7:5",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Yevamot 7:5:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.7.5.5",
+    "reverseId": "p-jerusalem-talmud-yevamot-7.5.5--yevamot-68a.8_9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 8:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.8.1.1"
+      }
+    ]
   }
 ]

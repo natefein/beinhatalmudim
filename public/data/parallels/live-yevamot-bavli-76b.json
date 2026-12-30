@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-yevamot-76b.1_17--jerusalem-talmud-yevamot-8.2.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "76b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Yevamot 76b:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "8:2",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Yevamot 8:2:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.8.2.4",
-    "reverseId": "p-jerusalem-talmud-yevamot-8.2.4--yevamot-76b.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-yevamot-76b.2_3--sotah-9a.9",
     "sourceRef": {
       "corpus": "bavli",
@@ -61,6 +30,38 @@
     "reverseId": "p-sotah-9a.9--yevamot-76b.2_3",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-yevamot-76b.3--jerusalem-talmud-yevamot-8.2.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "76b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Yevamot 76b:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "8:2",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Yevamot 8:2:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.8.2.6",
+    "reverseId": "p-jerusalem-talmud-yevamot-8.2.6--yevamot-76b.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Yevamot 8:2:6",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.8.2.6"
   },
   {
     "id": "p-yevamot-76b.3--tosefta-kiddushin-5.6",
@@ -221,5 +222,35 @@
     "sefariaUrl": "https://www.sefaria.org/Vayikra_Rabbah.26.9",
     "reverseId": null,
     "snippetId": "Vayikra Rabbah 26:9"
+  },
+  {
+    "id": "p-yevamot-76b.16--jerusalem-talmud-yevamot-8.3.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "76b",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Yevamot 76b:16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "8:3",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 8:3:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.8.3.2",
+    "reverseId": "p-jerusalem-talmud-yevamot-8.3.2--yevamot-76b.16",
+    "snippetId": null,
+    "provenance": "text-comparison"
   }
 ]

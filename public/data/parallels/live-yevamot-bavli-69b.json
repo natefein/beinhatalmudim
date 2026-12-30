@@ -159,68 +159,6 @@
     "snippetId": null
   },
   {
-    "id": "p-yevamot-69b.1_16--jerusalem-talmud-yevamot-7.4.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "69b",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Yevamot 69b:1-16"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "7:4",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Yevamot 7:4:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.7.4.2",
-    "reverseId": "p-jerusalem-talmud-yevamot-7.4.2--yevamot-69b.1_16",
-    "snippetId": null
-  },
-  {
-    "id": "p-yevamot-69b.1_16--jerusalem-talmud-yevamot-7.5.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Yevamot",
-      "sectionId": "69b",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Yevamot 69b:1-16"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Yevamot",
-      "sectionId": "7:5",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Yevamot 7:5:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.7.5.4",
-    "reverseId": "p-jerusalem-talmud-yevamot-7.5.4--yevamot-69b.1_16",
-    "snippetId": null
-  },
-  {
     "id": "p-yevamot-69b.2--sifra-emor-chapter-5-4",
     "sourceRef": {
       "corpus": "bavli",
@@ -279,6 +217,37 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Emor,_Chapter_5.5",
     "reverseId": null,
     "snippetId": "Sifra, Emor, Chapter 5 5"
+  },
+  {
+    "id": "p-yevamot-69b.3--jerusalem-talmud-yevamot-7.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "69b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Yevamot 69b:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "7:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Yevamot 7:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.7.4.2",
+    "reverseId": "p-jerusalem-talmud-yevamot-7.4.2--yevamot-69b.3",
+    "snippetId": null
   },
   {
     "id": "p-yevamot-69b.3--sifra-emor-section-5-10",
@@ -441,6 +410,49 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Yevamot 6:7:5",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.6.7.5"
+  },
+  {
+    "id": "p-yevamot-69b.9--jerusalem-talmud-yevamot-7.5.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "69b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Yevamot 69b:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Yevamot",
+      "sectionId": "7:5",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Yevamot 7:5:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Yevamot.7.5.4",
+    "reverseId": "p-jerusalem-talmud-yevamot-7.5.4--yevamot-69b.9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Yevamot 6:7:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Yevamot.6.7.5"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Yevamot 7:5:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Yevamot.7.5.4.1"
+      }
+    ]
   },
   {
     "id": "p-yevamot-69b.9_10--tosefta-yevamot-6.8",
