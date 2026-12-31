@@ -38,6 +38,7 @@ const TRACTATES = [
   { decision: 'D-113', book: 'Nazir', bookHe: 'נזיר', pairs: byTractate('nazir'), counts: { reanchored: 46, dropped: 29, added: 18, berakhot: 2, rejected: 29 } },
   { decision: 'D-114', book: 'Sotah', bookHe: 'סוטה', pairs: byTractate('sotah'), counts: { reanchored: 106, dropped: 62, added: 40, berakhot: 4, rejected: 42 } },
   { decision: 'D-115', book: 'Gittin', bookHe: 'גיטין', pairs: byTractate('gittin'), counts: { reanchored: 55, dropped: 16, added: 20, berakhot: 0, rejected: 45 } },
+  { decision: 'D-116', book: 'Kiddushin', bookHe: 'קידושין', pairs: byTractate('kiddushin'), counts: { reanchored: 121, dropped: 29, added: 10, berakhot: 3, rejected: 40 } },
 ];
 const pesachim = byTractate('pesachim');
 const eruvin = byTractate('eruvin');

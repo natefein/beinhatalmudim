@@ -34,6 +34,36 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Kiddushin.2.3.1"
   },
   {
+    "id": "p-jerusalem-talmud-kiddushin-2.1.1--kiddushin-47a.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "2:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 2:1:1"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "47a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Kiddushin 47a:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.47a.2",
+    "reverseId": "p-kiddushin-47a.2--jerusalem-talmud-kiddushin-2.1.1",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
     "id": "p-jerusalem-talmud-kiddushin-2.1.1--kiddushin-41a.3",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -130,7 +160,14 @@
     "snippetId": "Tosefta Kiddushin (Lieberman) 2:3",
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Kiddushin 2:3:1",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Kiddushin.2.3.1"
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Kiddushin.2.3.1",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 2:1:1:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.2.1.1.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-kiddushin-2.1.2--kiddushin-41a.1_12",
@@ -164,7 +201,71 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.2--nedarim-36a.1_13",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.2--kiddushin-41b.5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "2:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 2:1:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "41b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Kiddushin 41b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.41b.5",
+    "reverseId": "p-kiddushin-41b.5--jerusalem-talmud-kiddushin-2.1.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Kiddushin 2:1:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.2.1.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-kiddushin-2.1.2--kiddushin-42a.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "2:1",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 2:1:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "42a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Kiddushin 42a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.42a.1",
+    "reverseId": "p-kiddushin-42a.1--jerusalem-talmud-kiddushin-2.1.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Kiddushin 2:1:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.2.1.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-kiddushin-2.1.2--nedarim-36a.10_11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -177,9 +278,9 @@
       "corpus": "bavli",
       "book": "Nedarim",
       "sectionId": "36a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Nedarim 36a:1-13"
+      "startSegment": 10,
+      "endSegment": 11,
+      "canonicalRef": "Nedarim 36a:10-11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -190,8 +291,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nedarim.36a.1-13",
-    "reverseId": "p-nedarim-36a.1_13--jerusalem-talmud-kiddushin-2.1.2",
+    "sefariaUrl": "https://www.sefaria.org/Nedarim.36a.10-11",
+    "reverseId": "p-nedarim-36a.10_11--jerusalem-talmud-kiddushin-2.1.2",
     "snippetId": null
   },
   {
@@ -227,7 +328,7 @@
     "snippetId": "Tosefta Taanit (Lieberman) 3:2"
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.3--kiddushin-43a.1_18",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.3--kiddushin-43a.16",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -240,9 +341,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "43a",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Kiddushin 43a:1-18"
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Kiddushin 43a:16"
     },
     "category": "direct-talmud",
     "sources": [
@@ -253,14 +354,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.43a.1-18",
-    "reverseId": "p-kiddushin-43a.1_18--jerusalem-talmud-kiddushin-2.1.3",
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.43a.16",
+    "reverseId": "p-kiddushin-43a.16--jerusalem-talmud-kiddushin-2.1.3",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Kiddushin 4:1:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Kiddushin.4.1.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 2:1:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.2.1.3.1"
       }
     ]
   },
@@ -300,7 +406,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Kiddushin.4.1.1"
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.4--menachot-93b.1_20",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.4--menachot-93b.4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -313,9 +419,9 @@
       "corpus": "bavli",
       "book": "Menachot",
       "sectionId": "93b",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Menachot 93b:1-20"
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Menachot 93b:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -326,12 +432,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Menachot.93b.1-20",
-    "reverseId": "p-menachot-93b.1_20--jerusalem-talmud-kiddushin-2.1.4",
+    "sefariaUrl": "https://www.sefaria.org/Menachot.93b.4",
+    "reverseId": "p-menachot-93b.4--jerusalem-talmud-kiddushin-2.1.4",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.4--nazir-12b.1_10",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.4--nazir-12b.3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -344,9 +450,9 @@
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "12b",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Nazir 12b:1-10"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Nazir 12b:3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -357,43 +463,42 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.12b.1-10",
-    "reverseId": "p-nazir-12b.1_10--jerusalem-talmud-kiddushin-2.1.4",
+    "sefariaUrl": "https://www.sefaria.org/Nazir.12b.3",
+    "reverseId": "p-nazir-12b.3--jerusalem-talmud-kiddushin-2.1.4",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.4--temurah-2a.1_11",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.5--kiddushin-44b.5",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
       "sectionId": "2:1",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Kiddushin 2:1:4"
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 2:1:5"
     },
     "targetRef": {
       "corpus": "bavli",
-      "book": "Temurah",
-      "sectionId": "2a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Temurah 2a:1-11"
+      "book": "Kiddushin",
+      "sectionId": "44b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Kiddushin 44b:5"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Temurah.2a.1-11",
-    "reverseId": "p-temurah-2a.1_11--jerusalem-talmud-kiddushin-2.1.4",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.44b.5",
+    "reverseId": "p-kiddushin-44b.5--jerusalem-talmud-kiddushin-2.1.5",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.6--kiddushin-46a.1_11",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.6--kiddushin-46a.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -406,9 +511,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "46a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Kiddushin 46a:1-11"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Kiddushin 46a:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -419,9 +524,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.46a.1-11",
-    "reverseId": "p-kiddushin-46a.1_11--jerusalem-talmud-kiddushin-2.1.6",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.46a.2",
+    "reverseId": "p-kiddushin-46a.2--jerusalem-talmud-kiddushin-2.1.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 2:1:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.2.1.6.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-kiddushin-2.1.6--tosefta-niddah-6.1_12",
@@ -456,7 +568,7 @@
     "snippetId": "Tosefta Niddah 6:1-12"
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.8--kiddushin-45b.1_11",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.8--kiddushin-45b.7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -469,9 +581,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "45b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Kiddushin 45b:1-11"
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Kiddushin 45b:7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -482,9 +594,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.45b.1-11",
-    "reverseId": "p-kiddushin-45b.1_11--jerusalem-talmud-kiddushin-2.1.8",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.45b.7",
+    "reverseId": "p-kiddushin-45b.7--jerusalem-talmud-kiddushin-2.1.8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 2:1:8:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.2.1.8.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-kiddushin-2.1.10--kiddushin-19a.11",
@@ -553,6 +672,75 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Kiddushin 3:1:3",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Kiddushin.3.1.3"
+  },
+  {
+    "id": "p-jerusalem-talmud-kiddushin-2.1.10--kiddushin-47a.14",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "2:1",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 2:1:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "47a",
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Kiddushin 47a:14"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.47a.14",
+    "reverseId": "p-kiddushin-47a.14--jerusalem-talmud-kiddushin-2.1.10",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-jerusalem-talmud-kiddushin-2.1.10--kiddushin-59a.9",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "2:1",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 2:1:10"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "59a",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Kiddushin 59a:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.59a.9",
+    "reverseId": "p-kiddushin-59a.9--jerusalem-talmud-kiddushin-2.1.10",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Kiddushin 2:1:10",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.2.1.10",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 2:1:10:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.2.1.10.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-kiddushin-2.1.10--kiddushin-78a.1_22",
@@ -664,7 +852,7 @@
     ]
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.11--kiddushin-47a.1_14",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.11--kiddushin-47a.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -677,9 +865,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "47a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Kiddushin 47a:1-14"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Kiddushin 47a:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -690,12 +878,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.47a.1-14",
-    "reverseId": "p-kiddushin-47a.1_14--jerusalem-talmud-kiddushin-2.1.11",
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.47a.2",
+    "reverseId": "p-kiddushin-47a.2--jerusalem-talmud-kiddushin-2.1.11",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.12--kiddushin-8b.1_15",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.12--kiddushin-8b.14",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -708,9 +896,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "8b",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Kiddushin 8b:1-15"
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Kiddushin 8b:14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -721,14 +909,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.8b.1-15",
-    "reverseId": "p-kiddushin-8b.1_15--jerusalem-talmud-kiddushin-2.1.12",
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.8b.14",
+    "reverseId": "p-kiddushin-8b.14--jerusalem-talmud-kiddushin-2.1.12",
     "snippetId": null,
     "alsoAttestedBy": [
       {
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Kiddushin 2:8:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Kiddushin.2.8.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 2:1:12:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.2.1.12.1"
       }
     ]
   },
@@ -766,6 +959,38 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Kiddushin 2:8:1",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Kiddushin.2.8.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-kiddushin-2.1.13--avodah-zarah-63b.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "2:1",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 2:1:13"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Avodah Zarah",
+      "sectionId": "63b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Avodah Zarah 63b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Avodah_Zarah.63b.2",
+    "reverseId": "p-avodah-zarah-63b.2--jerusalem-talmud-kiddushin-2.1.13",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Kiddushin 2:1:13:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.2.1.13.1"
   },
   {
     "id": "p-jerusalem-talmud-kiddushin-2.1.13--tosefta-demai-lieberman-5.14",
@@ -832,7 +1057,7 @@
     "snippetId": "Tosefta Kiddushin (Lieberman) 2:8"
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.17--kiddushin-13a.1_16",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.17--kiddushin-13a.5",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -845,9 +1070,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "13a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Kiddushin 13a:1-16"
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Kiddushin 13a:5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -858,9 +1083,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.13a.1-16",
-    "reverseId": "p-kiddushin-13a.1_16--jerusalem-talmud-kiddushin-2.1.17",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.13a.5",
+    "reverseId": "p-kiddushin-13a.5--jerusalem-talmud-kiddushin-2.1.17",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 2:1:17:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.2.1.17.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-kiddushin-2.1.17--tosefta-kiddushin-lieberman-4.2",
@@ -892,10 +1124,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Kiddushin_(Lieberman).4.2",
     "reverseId": null,
-    "snippetId": "Tosefta Kiddushin (Lieberman) 4:2"
+    "snippetId": "Tosefta Kiddushin (Lieberman) 4:2",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Kiddushin 4:2:3",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Kiddushin.4.2.3"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.18--kiddushin-12b.1_13",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.18--kiddushin-12b.12",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -908,9 +1147,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "12b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Kiddushin 12b:1-13"
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Kiddushin 12b:12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -921,12 +1160,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.12b.1-13",
-    "reverseId": "p-kiddushin-12b.1_13--jerusalem-talmud-kiddushin-2.1.18",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.12b.12",
+    "reverseId": "p-kiddushin-12b.12--jerusalem-talmud-kiddushin-2.1.18",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 2:1:18:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.2.1.18.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.18--kiddushin-13a.1_16",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.18--kiddushin-13a.6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -939,9 +1185,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "13a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Kiddushin 13a:1-16"
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Kiddushin 13a:6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -952,12 +1198,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.13a.1-16",
-    "reverseId": "p-kiddushin-13a.1_16--jerusalem-talmud-kiddushin-2.1.18",
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.13a.6",
+    "reverseId": "p-kiddushin-13a.6--jerusalem-talmud-kiddushin-2.1.18",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.18--kiddushin-47a.1_14",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.18--kiddushin-47a.13",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -970,9 +1216,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "47a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Kiddushin 47a:1-14"
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Kiddushin 47a:13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -983,12 +1229,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.47a.1-14",
-    "reverseId": "p-kiddushin-47a.1_14--jerusalem-talmud-kiddushin-2.1.18",
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.47a.13",
+    "reverseId": "p-kiddushin-47a.13--jerusalem-talmud-kiddushin-2.1.18",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-kiddushin-2.1.18--kiddushin-8a.1_23",
+    "id": "p-jerusalem-talmud-kiddushin-2.1.18--kiddushin-8a.16",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Kiddushin",
@@ -1001,9 +1247,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "8a",
-      "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Kiddushin 8a:1-23"
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Kiddushin 8a:16"
     },
     "category": "direct-talmud",
     "sources": [
@@ -1014,8 +1260,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.8a.1-23",
-    "reverseId": "p-kiddushin-8a.1_23--jerusalem-talmud-kiddushin-2.1.18",
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.8a.16",
+    "reverseId": "p-kiddushin-8a.16--jerusalem-talmud-kiddushin-2.1.18",
     "snippetId": null
   },
   {

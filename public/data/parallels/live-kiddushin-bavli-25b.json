@@ -32,37 +32,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-kiddushin-25b.1_6--jerusalem-talmud-kiddushin-1.4.9",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Kiddushin",
-      "sectionId": "25b",
-      "startSegment": 1,
-      "endSegment": 6,
-      "canonicalRef": "Kiddushin 25b:1-6"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Kiddushin",
-      "sectionId": "1:4",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Jerusalem Talmud Kiddushin 1:4:9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.4.9",
-    "reverseId": "p-jerusalem-talmud-kiddushin-1.4.9--kiddushin-25b.1_6",
-    "snippetId": null
-  },
-  {
     "id": "p-kiddushin-25b.2--tosefta-yevamot-10.4",
     "sourceRef": {
       "corpus": "bavli",
@@ -123,6 +92,44 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Emor,_Chapter_7.9",
     "reverseId": null,
     "snippetId": "Sifra, Emor, Chapter 7 9"
+  },
+  {
+    "id": "p-kiddushin-25b.3--jerusalem-talmud-kiddushin-1.4.9",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "25b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Kiddushin 25b:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "1:4",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 1:4:9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.4.9",
+    "reverseId": "p-jerusalem-talmud-kiddushin-1.4.9--kiddushin-25b.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 1:4:9:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.1.4.9.1"
+      }
+    ]
   },
   {
     "id": "p-kiddushin-25b.3--jerusalem-talmud-kiddushin-1.4.1",

@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-kiddushin-19a.1_15--jerusalem-talmud-kiddushin-1.2.17",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Kiddushin",
-      "sectionId": "19a",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Kiddushin 19a:1-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Kiddushin",
-      "sectionId": "1:2",
-      "startSegment": 17,
-      "endSegment": 17,
-      "canonicalRef": "Jerusalem Talmud Kiddushin 1:2:17"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.2.17",
-    "reverseId": "p-jerusalem-talmud-kiddushin-1.2.17--kiddushin-19a.1_15",
-    "snippetId": null
-  },
-  {
     "id": "p-kiddushin-19a.3_7--jerusalem-talmud-yevamot-10.7.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -153,7 +122,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.2.14",
     "reverseId": "p-jerusalem-talmud-kiddushin-1.2.14--kiddushin-19a.8",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 1:2:14:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.1.2.14.1"
+      }
+    ]
   },
   {
     "id": "p-kiddushin-19a.9_11--jerusalem-talmud-ketubot-4.4.4",
@@ -186,6 +162,44 @@
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 4:4:4",
     "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.4.4.4"
+  },
+  {
+    "id": "p-kiddushin-19a.11--jerusalem-talmud-kiddushin-1.2.17",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "19a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Kiddushin 19a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "1:2",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 1:2:17"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.2.17",
+    "reverseId": "p-jerusalem-talmud-kiddushin-1.2.17--kiddushin-19a.11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 1:2:17:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.1.2.17.1"
+      }
+    ]
   },
   {
     "id": "p-kiddushin-19a.11--jerusalem-talmud-kiddushin-2.1.10",

@@ -63,37 +63,6 @@
     "snippetId": null
   },
   {
-    "id": "p-kiddushin-37a.1_16--jerusalem-talmud-kiddushin-1.8.6",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Kiddushin",
-      "sectionId": "37a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Kiddushin 37a:1-16"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Kiddushin",
-      "sectionId": "1:8",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Kiddushin 1:8:6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.8.6",
-    "reverseId": "p-jerusalem-talmud-kiddushin-1.8.6--kiddushin-37a.1_16",
-    "snippetId": null
-  },
-  {
     "id": "p-kiddushin-37a.1_16--jerusalem-talmud-orlah-1.2.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -215,7 +184,52 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.8.2",
     "reverseId": "p-jerusalem-talmud-kiddushin-1.8.2--kiddushin-37a.5",
-    "snippetId": null
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 1:8:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.1.8.2.1"
+      }
+    ]
+  },
+  {
+    "id": "p-kiddushin-37a.10--jerusalem-talmud-kiddushin-1.8.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "37a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Kiddushin 37a:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "1:8",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 1:8:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.1.8.6",
+    "reverseId": "p-jerusalem-talmud-kiddushin-1.8.6--kiddushin-37a.10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 1:8:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.1.8.6.1"
+      }
+    ]
   },
   {
     "id": "p-kiddushin-37a.13--jerusalem-talmud-sotah-9.1.4",

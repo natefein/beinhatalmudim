@@ -84,6 +84,8 @@ export const AUDIT_ONLY_TEXTS = [
   'yerushalmi-sotah-halakhot.json',
   'bavli-gittin-amudim.json',
   'yerushalmi-gittin-halakhot.json',
+  'bavli-kiddushin-amudim.json',
+  'yerushalmi-kiddushin-halakhot.json',
   'yerushalmi-other-halakhot.json',
 ];
 

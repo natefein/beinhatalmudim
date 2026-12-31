@@ -32,37 +32,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-kiddushin-60b.1_22--jerusalem-talmud-kiddushin-3.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Kiddushin",
-      "sectionId": "60b",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Kiddushin 60b:1-22"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Kiddushin",
-      "sectionId": "3:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Kiddushin 3:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.3.2.2",
-    "reverseId": "p-jerusalem-talmud-kiddushin-3.2.2--kiddushin-60b.1_22",
-    "snippetId": null
-  },
-  {
     "id": "p-kiddushin-60b.2_3--chullin-69b.16",
     "sourceRef": {
       "corpus": "bavli",
@@ -199,6 +168,44 @@
         "source": "mareh-hapanim",
         "ref": "Mareh HaPanim on Jerusalem Talmud Gittin 7:5:2:1",
         "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Gittin.7.5.2.1"
+      }
+    ]
+  },
+  {
+    "id": "p-kiddushin-60b.5--jerusalem-talmud-kiddushin-3.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Kiddushin",
+      "sectionId": "60b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Kiddushin 60b:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Kiddushin",
+      "sectionId": "3:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Kiddushin 3:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Kiddushin.3.2.2",
+    "reverseId": "p-jerusalem-talmud-kiddushin-3.2.2--kiddushin-60b.5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Kiddushin 3:2:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Kiddushin.3.2.2.1"
       }
     ]
   },
