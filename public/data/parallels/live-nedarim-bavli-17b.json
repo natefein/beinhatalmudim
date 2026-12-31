@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-nedarim-17b.1_8--jerusalem-talmud-nazir-3.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Nedarim",
-      "sectionId": "17b",
-      "startSegment": 1,
-      "endSegment": 8,
-      "canonicalRef": "Nedarim 17b:1-8"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "3:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Nazir 3:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.3.2.2",
-    "reverseId": "p-jerusalem-talmud-nazir-3.2.2--nedarim-17b.1_8",
-    "snippetId": null
-  },
-  {
     "id": "p-nedarim-17b.4_5--shevuot-28b.12",
     "sourceRef": {
       "corpus": "bavli",
@@ -93,5 +62,48 @@
     "reverseId": "p-yoma-73b.18--nedarim-17b.5_6",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-nedarim-17b.7--jerusalem-talmud-nazir-3.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "17b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Nedarim 17b:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "3:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nazir 3:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.3.2.2",
+    "reverseId": "p-jerusalem-talmud-nazir-3.2.2--nedarim-17b.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nazir 2:15:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.2.15.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 3:2:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.3.2.2.1"
+      }
+    ]
   }
 ]

@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-jerusalem-talmud-nazir-4.2.1--nazir-22b.1_9",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "4:2",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Jerusalem Talmud Nazir 4:2:1"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Nazir",
-      "sectionId": "22b",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nazir 22b:1-9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.22b.1-9",
-    "reverseId": "p-nazir-22b.1_9--jerusalem-talmud-nazir-4.2.1",
-    "snippetId": null
-  },
-  {
     "id": "p-jerusalem-talmud-nazir-4.2.1--nazir-20b.3_4",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -63,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-nazir-4.2.2--nazir-22b.1_9",
+    "id": "p-jerusalem-talmud-nazir-4.2.2--nazir-22b.8_9",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -76,9 +45,9 @@
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "22b",
-      "startSegment": 1,
+      "startSegment": 8,
       "endSegment": 9,
-      "canonicalRef": "Nazir 22b:1-9"
+      "canonicalRef": "Nazir 22b:8-9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,8 +58,20 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.22b.1-9",
-    "reverseId": "p-nazir-22b.1_9--jerusalem-talmud-nazir-4.2.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Nazir.22b.8-9",
+    "reverseId": "p-nazir-22b.8_9--jerusalem-talmud-nazir-4.2.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nazir 3:4:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.3.4.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 4:2:1:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.4.2.1.1"
+      }
+    ]
   }
 ]

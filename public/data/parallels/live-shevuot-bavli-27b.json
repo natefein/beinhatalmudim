@@ -30,37 +30,6 @@
     "snippetId": "Sifra, Kedoshim, Chapter 10 5"
   },
   {
-    "id": "p-shevuot-27b.1_19--jerusalem-talmud-nazir-3.2.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Shevuot",
-      "sectionId": "27b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Shevuot 27b:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "3:2",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Nazir 3:2:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.3.2.2",
-    "reverseId": "p-jerusalem-talmud-nazir-3.2.2--shevuot-27b.1_19",
-    "snippetId": null
-  },
-  {
     "id": "p-shevuot-27b.7_8--shevuot-21a.12",
     "sourceRef": {
       "corpus": "bavli",
@@ -251,5 +220,43 @@
     "reverseId": "p-nedarim-18a.8_9--shevuot-27b.14_16",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-shevuot-27b.16--jerusalem-talmud-nazir-3.2.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Shevuot",
+      "sectionId": "27b",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Shevuot 27b:16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "3:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nazir 3:2:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.3.2.2",
+    "reverseId": "p-jerusalem-talmud-nazir-3.2.2--shevuot-27b.16",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nazir 2:15:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.2.15.1"
+      }
+    ]
   }
 ]

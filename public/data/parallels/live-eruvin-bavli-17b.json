@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-eruvin-17b.1--jerusalem-talmud-nazir-7.1.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "17b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Eruvin 17b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "7:1",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Nazir 7:1:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.1.5",
+    "reverseId": "p-jerusalem-talmud-nazir-7.1.5--eruvin-17b.1",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Nazir 7:1:5",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.1.5"
+  },
+  {
     "id": "p-eruvin-17b.1_20--jerusalem-talmud-demai-3.1.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -62,37 +94,6 @@
     "snippetId": null
   },
   {
-    "id": "p-eruvin-17b.1_20--jerusalem-talmud-nazir-7.1.21",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Eruvin",
-      "sectionId": "17b",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Eruvin 17b:1-20"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "7:1",
-      "startSegment": 21,
-      "endSegment": 21,
-      "canonicalRef": "Jerusalem Talmud Nazir 7:1:21"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.1.21",
-    "reverseId": "p-jerusalem-talmud-nazir-7.1.21--eruvin-17b.1_20",
-    "snippetId": null
-  },
-  {
     "id": "p-eruvin-17b.2_3--bava-kamma-81b.16_17",
     "sourceRef": {
       "corpus": "bavli",
@@ -123,6 +124,37 @@
     "reverseId": "p-bava-kamma-81b.16_17--eruvin-17b.2_3",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-eruvin-17b.2_3--jerusalem-talmud-nazir-7.1.21",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "17b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Eruvin 17b:2-3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "7:1",
+      "startSegment": 21,
+      "endSegment": 21,
+      "canonicalRef": "Jerusalem Talmud Nazir 7:1:21"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.1.21",
+    "reverseId": "p-jerusalem-talmud-nazir-7.1.21--eruvin-17b.2_3",
+    "snippetId": null
   },
   {
     "id": "p-eruvin-17b.5--tosefta-berakhot-5.14",

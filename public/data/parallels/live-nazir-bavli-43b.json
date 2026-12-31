@@ -1,34 +1,35 @@
 [
   {
-    "id": "p-nazir-43b.1_8--jerusalem-talmud-nazir-7.1.4",
+    "id": "p-nazir-43b.3--jerusalem-talmud-nazir-7.1.5",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "43b",
-      "startSegment": 1,
-      "endSegment": 8,
-      "canonicalRef": "Nazir 43b:1-8"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Nazir 43b:3"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
       "sectionId": "7:1",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Nazir 7:1:4"
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Nazir 7:1:5"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.1.4",
-    "reverseId": "p-jerusalem-talmud-nazir-7.1.4--nazir-43b.1_8",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.1.5",
+    "reverseId": "p-jerusalem-talmud-nazir-7.1.5--nazir-43b.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Nazir 7:1:5",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.1.5"
   },
   {
     "id": "p-nazir-43b.4--sifra-emor-section-1-13",
@@ -59,5 +60,43 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Emor,_Section_1.13",
     "reverseId": null,
     "snippetId": "Sifra, Emor, Section 1 13"
+  },
+  {
+    "id": "p-nazir-43b.4_6--jerusalem-talmud-nazir-7.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "43b",
+      "startSegment": 4,
+      "endSegment": 6,
+      "canonicalRef": "Nazir 43b:4-6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "7:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Nazir 7:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.1.4",
+    "reverseId": "p-jerusalem-talmud-nazir-7.1.4--nazir-43b.4_6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 7:1:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.7.1.4.1"
+      }
+    ]
   }
 ]

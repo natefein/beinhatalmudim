@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-nazir-51a.1--jerusalem-talmud-nazir-7.2.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "51a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Nazir 51a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "7:2",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Nazir 7:2:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.2.7",
+    "reverseId": "p-jerusalem-talmud-nazir-7.2.7--nazir-51a.1",
+    "snippetId": null
+  },
+  {
     "id": "p-nazir-51a.1--tosefta-oholot-2.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,36 +61,5 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Oholot.2.3",
     "reverseId": null,
     "snippetId": "Tosefta Oholot 2:3"
-  },
-  {
-    "id": "p-nazir-51a.1_12--jerusalem-talmud-nazir-7.2.7",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Nazir",
-      "sectionId": "51a",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Nazir 51a:1-12"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "7:2",
-      "startSegment": 7,
-      "endSegment": 7,
-      "canonicalRef": "Jerusalem Talmud Nazir 7:2:7"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.2.7",
-    "reverseId": "p-jerusalem-talmud-nazir-7.2.7--nazir-51a.1_12",
-    "snippetId": null
   }
 ]

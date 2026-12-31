@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-keritot-27b.1_24--jerusalem-talmud-nazir-4.4.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Keritot",
-      "sectionId": "27b",
-      "startSegment": 1,
-      "endSegment": 24,
-      "canonicalRef": "Keritot 27b:1-24"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "4:4",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Nazir 4:4:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.4.4.8",
-    "reverseId": "p-jerusalem-talmud-nazir-4.4.8--keritot-27b.1_24",
-    "snippetId": null
-  },
-  {
     "id": "p-keritot-27b.2_3--nazir-27b.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -123,6 +92,44 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Nazir.3.9",
     "reverseId": null,
     "snippetId": "Tosefta Nazir 3:9"
+  },
+  {
+    "id": "p-keritot-27b.3_5--jerusalem-talmud-nazir-4.4.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "27b",
+      "startSegment": 3,
+      "endSegment": 5,
+      "canonicalRef": "Keritot 27b:3-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "4:4",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Nazir 4:4:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.4.4.8",
+    "reverseId": "p-jerusalem-talmud-nazir-4.4.8--keritot-27b.3_5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nazir 3:17:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.3.17.2"
+      }
+    ]
   },
   {
     "id": "p-keritot-27b.12_13--sifra-vayikra-dibbura-dechovah-section-10-9_10",

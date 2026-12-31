@@ -253,7 +253,8 @@ describe('refRange helpers', () => {
     // + 4 snippets of Yerushalmi Yevamot for Bavli Berakhot 10b, 33a, 47b, 63b and 64a, and - 1 section whose only link was dropped (Chullin 20a; D-110).
     // + 2 snippets of Yerushalmi Ketubot for Bavli Berakhot 47b and 63a, and the list of Ketubot 30b (D-111).
     // + 5 snippets of Yerushalmi Nedarim for Bavli Berakhot, - 3 empty sections after dropping whole-page links (Eruvin 62b, Nedarim 2a, Nedarim 67b) (D-112).
-    expect(builtFiles().size).toBe(8763);
+    // + 4 snippets of Yerushalmi Nazir for Bavli Berakhot (D-113).
+    expect(builtFiles().size).toBe(8767);
   });
 });
 
@@ -433,6 +434,12 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:shevuot--yerushalmi:nedarim': 4, // D-112
       'bavli:chullin--yerushalmi:nedarim': 1, // D-112
       'bavli:meilah--yerushalmi:nedarim': 1, // D-112
+      'bavli:sanhedrin--yerushalmi:nazir': 1, // D-113
+      'bavli:menachot--yerushalmi:nazir': 2, // D-113
+      'bavli:shevuot--yerushalmi:nazir': 1, // D-113
+      'bavli:keritot--yerushalmi:nazir': 2, // D-113
+      'bavli:niddah--yerushalmi:nazir': 3, // D-113
+      'bavli:zevachim--yerushalmi:nazir': 2, // D-113
       'bavli:arakhin--yerushalmi:shekalim': 1, // D-108
       'bavli:bava-batra--yerushalmi:shekalim': 1, // D-108
       'bavli:bava-metzia--yerushalmi:shekalim': 3, // D-108

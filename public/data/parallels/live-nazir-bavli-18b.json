@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-nazir-18b.1_10--jerusalem-talmud-nazir-6.6.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Nazir",
-      "sectionId": "18b",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Nazir 18b:1-10"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "6:6",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Nazir 6:6:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.6.6.2",
-    "reverseId": "p-jerusalem-talmud-nazir-6.6.2--nazir-18b.1_10",
-    "snippetId": null
-  },
-  {
     "id": "p-nazir-18b.5--tosefta-nazir-lieberman-4.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -64,6 +33,49 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Nazir 4:8:2",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.4.8.2"
+  },
+  {
+    "id": "p-nazir-18b.5_6--jerusalem-talmud-nazir-6.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "18b",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Nazir 18b:5-6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "6:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nazir 6:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.6.6.2",
+    "reverseId": "p-jerusalem-talmud-nazir-6.6.2--nazir-18b.5_6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nazir 4:8:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.4.8.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 6:6:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.6.6.2.1"
+      }
+    ]
   },
   {
     "id": "p-nazir-18b.5_6--tosefta-keritot-1.7",

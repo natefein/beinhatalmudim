@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-nazir-7.3.2--nazir-53b.1_11",
+    "id": "p-jerusalem-talmud-nazir-7.3.2--nazir-53b.2_3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "53b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Nazir 53b:1-11"
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Nazir 53b:2-3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,12 +58,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.53b.1-11",
-    "reverseId": "p-nazir-53b.1_11--jerusalem-talmud-nazir-7.3.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Nazir.53b.2-3",
+    "reverseId": "p-nazir-53b.2_3--jerusalem-talmud-nazir-7.3.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 7:3:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.7.3.2.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-nazir-7.3.2--nazir-54a.1_10",
+    "id": "p-jerusalem-talmud-nazir-7.3.2--nazir-54a.1_3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -77,8 +84,8 @@
       "book": "Nazir",
       "sectionId": "54a",
       "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Nazir 54a:1-10"
+      "endSegment": 3,
+      "canonicalRef": "Nazir 54a:1-3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,8 +96,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.54a.1-10",
-    "reverseId": "p-nazir-54a.1_10--jerusalem-talmud-nazir-7.3.2",
+    "sefariaUrl": "https://www.sefaria.org/Nazir.54a.1-3",
+    "reverseId": "p-nazir-54a.1_3--jerusalem-talmud-nazir-7.3.2",
     "snippetId": null
   },
   {
@@ -195,37 +202,6 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.5.1.2"
   },
   {
-    "id": "p-jerusalem-talmud-nazir-7.3.4--nazir-53a.1_9",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "7:3",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Nazir 7:3:4"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Nazir",
-      "sectionId": "53a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nazir 53a:1-9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.53a.1-9",
-    "reverseId": "p-nazir-53a.1_9--jerusalem-talmud-nazir-7.3.4",
-    "snippetId": null
-  },
-  {
     "id": "p-jerusalem-talmud-nazir-7.3.4--tosefta-oholot-9.1_6",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -258,7 +234,39 @@
     "snippetId": "Tosefta Oholot 9:1-6"
   },
   {
-    "id": "p-jerusalem-talmud-nazir-7.3.5--shabbat-92b.1_12",
+    "id": "p-jerusalem-talmud-nazir-7.3.5--bava-metzia-60a.6",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "7:3",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Nazir 7:3:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "60a",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Bava Metzia 60a:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.60a.6",
+    "reverseId": "p-bava-metzia-60a.6--jerusalem-talmud-nazir-7.3.5",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Nazir 7:3:5",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.7.3.5"
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-7.3.5--shabbat-92b.9",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -271,9 +279,9 @@
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "92b",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Shabbat 92b:1-12"
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Shabbat 92b:9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -284,39 +292,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.92b.1-12",
-    "reverseId": "p-shabbat-92b.1_12--jerusalem-talmud-nazir-7.3.5",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-nazir-7.3.6--pesachim-67b.1_13",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "7:3",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Nazir 7:3:6"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Pesachim",
-      "sectionId": "67b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Pesachim 67b:1-13"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.67b.1-13",
-    "reverseId": "p-pesachim-67b.1_13--jerusalem-talmud-nazir-7.3.6",
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.92b.9",
+    "reverseId": "p-shabbat-92b.9--jerusalem-talmud-nazir-7.3.5",
     "snippetId": null
   }
 ]

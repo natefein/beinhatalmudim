@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-jerusalem-talmud-nazir-6.2.1--nazir-39a.1_9",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "6:2",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Jerusalem Talmud Nazir 6:2:1"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Nazir",
-      "sectionId": "39a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Nazir 39a:1-9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.39a.1-9",
-    "reverseId": "p-nazir-39a.1_9--jerusalem-talmud-nazir-6.2.1",
-    "snippetId": null
-  },
-  {
     "id": "p-jerusalem-talmud-nazir-6.2.1--nazir-34a.10",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -61,6 +30,36 @@
     "sefariaUrl": "https://www.sefaria.org/Nazir.34a.10",
     "reverseId": "p-nazir-34a.10--jerusalem-talmud-nazir-6.2.1",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-6.2.2--nazir-38b.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "6:2",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nazir 6:2:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "38b",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Nazir 38b:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.38b.2",
+    "reverseId": "p-nazir-38b.2--jerusalem-talmud-nazir-6.2.2",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
     "id": "p-jerusalem-talmud-nazir-6.2.2--sifrei-bamidbar-23.1",
@@ -125,7 +124,70 @@
     "snippetId": "Sifrei Bamidbar 24"
   },
   {
-    "id": "p-jerusalem-talmud-nazir-6.2.4--nazir-34b.1_13",
+    "id": "p-jerusalem-talmud-nazir-6.2.3--b-36b.8",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "6:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Nazir 6:2:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Berakhot",
+      "sectionId": "36b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Berakhot 36b:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Berakhot.36b.8",
+    "reverseId": "p-b-36b.8--jerusalem-talmud-nazir-6.2.3",
+    "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-6.2.3--nazir-38b.5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "6:2",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Nazir 6:2:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "38b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Nazir 38b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.38b.5",
+    "reverseId": "p-nazir-38b.5--jerusalem-talmud-nazir-6.2.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Nazir 4:2:3",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.4.2.3"
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-6.2.4--nazir-34b.5_7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -138,9 +200,9 @@
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "34b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Nazir 34b:1-13"
+      "startSegment": 5,
+      "endSegment": 7,
+      "canonicalRef": "Nazir 34b:5-7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -151,9 +213,41 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.34b.1-13",
-    "reverseId": "p-nazir-34b.1_13--jerusalem-talmud-nazir-6.2.4",
+    "sefariaUrl": "https://www.sefaria.org/Nazir.34b.5-7",
+    "reverseId": "p-nazir-34b.5_7--jerusalem-talmud-nazir-6.2.4",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-6.2.4--nazir-35a.1_3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "6:2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Nazir 6:2:4"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "35a",
+      "startSegment": 1,
+      "endSegment": 3,
+      "canonicalRef": "Nazir 35a:1-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.35a.1-3",
+    "reverseId": "p-nazir-35a.1_3--jerusalem-talmud-nazir-6.2.4",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Nazir 6:2:4",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.6.2.4"
   },
   {
     "id": "p-jerusalem-talmud-nazir-6.2.4--sifra-baraita-derabbi-yishmael-7",

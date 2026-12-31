@@ -94,68 +94,6 @@
     "snippetId": null
   },
   {
-    "id": "p-zevachim-76a.1_11--jerusalem-talmud-nazir-8.2.8",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Zevachim",
-      "sectionId": "76a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Zevachim 76a:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "8:2",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Nazir 8:2:8"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.8.2.8",
-    "reverseId": "p-jerusalem-talmud-nazir-8.2.8--zevachim-76a.1_11",
-    "snippetId": null
-  },
-  {
-    "id": "p-zevachim-76a.1_11--jerusalem-talmud-nazir-8.2.9",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Zevachim",
-      "sectionId": "76a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Zevachim 76a:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "8:2",
-      "startSegment": 9,
-      "endSegment": 9,
-      "canonicalRef": "Jerusalem Talmud Nazir 8:2:9"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.8.2.9",
-    "reverseId": "p-jerusalem-talmud-nazir-8.2.9--zevachim-76a.1_11",
-    "snippetId": null
-  },
-  {
     "id": "p-zevachim-76a.1_11--jerusalem-talmud-sheviit-8.7.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -217,6 +155,45 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Nazir.6.1",
     "reverseId": null,
     "snippetId": "Tosefta Nazir 6:1"
+  },
+  {
+    "id": "p-zevachim-76a.11--jerusalem-talmud-nazir-8.2.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Zevachim",
+      "sectionId": "76a",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Zevachim 76a:11"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "8:2",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Nazir 8:2:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.8.2.4",
+    "reverseId": "p-jerusalem-talmud-nazir-8.2.4--zevachim-76a.11",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Nazir 8:2:4",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.8.2.4",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nazir 6:1:19",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.6.1.19"
+      }
+    ]
   },
   {
     "id": "p-zevachim-76a.11--menachot-105a.22",

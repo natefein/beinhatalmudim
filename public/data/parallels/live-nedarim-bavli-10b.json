@@ -62,14 +62,14 @@
     "snippetId": "Sifra, Vayikra Dibbura DeNedavah, Section 2 4"
   },
   {
-    "id": "p-nedarim-10b.1_13--jerusalem-talmud-nazir-1.1.7",
+    "id": "p-nedarim-10b.3--jerusalem-talmud-nazir-1.1.7",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Nedarim",
       "sectionId": "10b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Nedarim 10b:1-13"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Nedarim 10b:3"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -89,8 +89,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.1.1.7",
-    "reverseId": "p-jerusalem-talmud-nazir-1.1.7--nedarim-10b.1_13",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-nazir-1.1.7--nedarim-10b.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nazir 1:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.1.1.1"
+      }
+    ]
   },
   {
     "id": "p-nedarim-10b.3--tosefta-nazir-1.1",
@@ -123,6 +130,38 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Nazir.1.1",
     "reverseId": null,
     "snippetId": "Tosefta Nazir 1:1"
+  },
+  {
+    "id": "p-nedarim-10b.4_5--jerusalem-talmud-nazir-1.1.6",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nedarim",
+      "sectionId": "10b",
+      "startSegment": 4,
+      "endSegment": 5,
+      "canonicalRef": "Nedarim 10b:4-5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "1:1",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Nazir 1:1:6"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.1.1.6",
+    "reverseId": "p-jerusalem-talmud-nazir-1.1.6--nedarim-10b.4_5",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Nazir 1:1:6:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.1.1.6.1"
   },
   {
     "id": "p-nedarim-10b.7--sifrei-zuta-midrashah-shel-lod-place-of-compilation-of-sifrei-zuta-and-its-final-redactor-61",

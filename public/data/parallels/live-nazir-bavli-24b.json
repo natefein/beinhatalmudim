@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-nazir-24b.1_11--jerusalem-talmud-nazir-4.4.2",
+    "id": "p-nazir-24b.2--jerusalem-talmud-nazir-4.4.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "24b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Nazir 24b:1-11"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Nazir 24b:2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,39 +27,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.4.4.2",
-    "reverseId": "p-jerusalem-talmud-nazir-4.4.2--nazir-24b.1_11",
-    "snippetId": null
-  },
-  {
-    "id": "p-nazir-24b.1_11--jerusalem-talmud-nazir-4.4.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Nazir",
-      "sectionId": "24b",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Nazir 24b:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "4:4",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Nazir 4:4:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.4.4.5",
-    "reverseId": "p-jerusalem-talmud-nazir-4.4.5--nazir-24b.1_11",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-nazir-4.4.2--nazir-24b.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 4:4:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.4.4.2.1"
+      }
+    ]
   },
   {
     "id": "p-nazir-24b.3--jerusalem-talmud-ketubot-11.1.2",
@@ -91,6 +67,44 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.11.1.2",
     "reverseId": "p-jerusalem-talmud-ketubot-11.1.2--nazir-24b.3",
     "snippetId": null
+  },
+  {
+    "id": "p-nazir-24b.3--jerusalem-talmud-nazir-4.4.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "24b",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Nazir 24b:3"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "4:4",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Nazir 4:4:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.4.4.5",
+    "reverseId": "p-jerusalem-talmud-nazir-4.4.5--nazir-24b.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 4:4:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.4.4.5.1"
+      }
+    ]
   },
   {
     "id": "p-nazir-24b.4--bamidbar-rabbah-10.7",

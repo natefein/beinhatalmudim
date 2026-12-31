@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-nazir-9.3.2--nazir-65a.1_11",
+    "id": "p-jerusalem-talmud-nazir-9.3.2--nazir-65a.2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "65a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Nazir 65a:1-11"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Nazir 65a:2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,12 +58,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.65a.1-11",
-    "reverseId": "p-nazir-65a.1_11--jerusalem-talmud-nazir-9.3.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Nazir.65a.2",
+    "reverseId": "p-nazir-65a.2--jerusalem-talmud-nazir-9.3.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 9:3:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.9.3.2.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-nazir-9.3.4--nazir-65a.1_11",
+    "id": "p-jerusalem-talmud-nazir-9.3.4--nazir-65a.7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -76,9 +83,9 @@
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "65a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Nazir 65a:1-11"
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Nazir 65a:7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -89,12 +96,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.65a.1-11",
-    "reverseId": "p-nazir-65a.1_11--jerusalem-talmud-nazir-9.3.4",
+    "sefariaUrl": "https://www.sefaria.org/Nazir.65a.7",
+    "reverseId": "p-nazir-65a.7--jerusalem-talmud-nazir-9.3.4",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-nazir-9.3.5--sanhedrin-47b.1_19",
+    "id": "p-jerusalem-talmud-nazir-9.3.5--sanhedrin-47b.11_14",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -107,9 +114,9 @@
       "corpus": "bavli",
       "book": "Sanhedrin",
       "sectionId": "47b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Sanhedrin 47b:1-19"
+      "startSegment": 11,
+      "endSegment": 14,
+      "canonicalRef": "Sanhedrin 47b:11-14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -120,9 +127,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.47b.1-19",
-    "reverseId": "p-sanhedrin-47b.1_19--jerusalem-talmud-nazir-9.3.5",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.47b.11-14",
+    "reverseId": "p-sanhedrin-47b.11_14--jerusalem-talmud-nazir-9.3.5",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 9:3:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.9.3.5.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-nazir-9.3.5--tosefta-oholot-16.5",
@@ -187,5 +201,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Bava_Batra_(Lieberman).1.11",
     "reverseId": null,
     "snippetId": "Tosefta Bava Batra (Lieberman) 1:11"
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-9.3.7--bava-batra-102a.3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "9:3",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Nazir 9:3:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "102a",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bava Batra 102a:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Batra.102a.3",
+    "reverseId": "p-bava-batra-102a.3--jerusalem-talmud-nazir-9.3.7",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Nazir 9:3:7:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.9.3.7.1"
   }
 ]

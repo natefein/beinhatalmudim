@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-jerusalem-talmud-nazir-3.5.1--nazir-16b.1_7",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "3:5",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Jerusalem Talmud Nazir 3:5:1"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Nazir",
-      "sectionId": "16b",
-      "startSegment": 1,
-      "endSegment": 7,
-      "canonicalRef": "Nazir 16b:1-7"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.16b.1-7",
-    "reverseId": "p-nazir-16b.1_7--jerusalem-talmud-nazir-3.5.1",
-    "snippetId": null
-  },
-  {
     "id": "p-jerusalem-talmud-nazir-3.5.1--nazir-16b.3_4",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -98,7 +67,46 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.2.14.1"
   },
   {
-    "id": "p-jerusalem-talmud-nazir-3.5.3--nazir-43a.1_11",
+    "id": "p-jerusalem-talmud-nazir-3.5.3--nazir-42b.2_3",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "3:5",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Nazir 3:5:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "42b",
+      "startSegment": 2,
+      "endSegment": 3,
+      "canonicalRef": "Nazir 42b:2-3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.42b.2-3",
+    "reverseId": "p-nazir-42b.2_3--jerusalem-talmud-nazir-3.5.3",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Nazir 3:5:3",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.3.5.3",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 3:5:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.3.5.3.1"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-3.5.3--nazir-43a.5",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -111,9 +119,9 @@
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "43a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Nazir 43a:1-11"
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Nazir 43a:5"
     },
     "category": "direct-talmud",
     "sources": [
@@ -124,12 +132,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.43a.1-11",
-    "reverseId": "p-nazir-43a.1_11--jerusalem-talmud-nazir-3.5.3",
+    "sefariaUrl": "https://www.sefaria.org/Nazir.43a.5",
+    "reverseId": "p-nazir-43a.5--jerusalem-talmud-nazir-3.5.3",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-nazir-3.5.3--shevuot-17a.1_9",
+    "id": "p-jerusalem-talmud-nazir-3.5.3--shevuot-17a.4",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -142,9 +150,9 @@
       "corpus": "bavli",
       "book": "Shevuot",
       "sectionId": "17a",
-      "startSegment": 1,
-      "endSegment": 9,
-      "canonicalRef": "Shevuot 17a:1-9"
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Shevuot 17a:4"
     },
     "category": "direct-talmud",
     "sources": [
@@ -155,12 +163,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shevuot.17a.1-9",
-    "reverseId": "p-shevuot-17a.1_9--jerusalem-talmud-nazir-3.5.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Shevuot.17a.4",
+    "reverseId": "p-shevuot-17a.4--jerusalem-talmud-nazir-3.5.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 3:5:3:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.3.5.3.2"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-nazir-3.5.5--nazir-19a.1_10",
+    "id": "p-jerusalem-talmud-nazir-3.5.5--nazir-19a.7",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -173,9 +188,9 @@
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "19a",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Nazir 19a:1-10"
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Nazir 19a:7"
     },
     "category": "direct-talmud",
     "sources": [
@@ -186,9 +201,41 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.19a.1-10",
-    "reverseId": "p-nazir-19a.1_10--jerusalem-talmud-nazir-3.5.5",
+    "sefariaUrl": "https://www.sefaria.org/Nazir.19a.7",
+    "reverseId": "p-nazir-19a.7--jerusalem-talmud-nazir-3.5.5",
     "snippetId": null
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-3.5.6--nazir-19a.10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "3:5",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Nazir 3:5:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "19a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Nazir 19a:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.19a.10",
+    "reverseId": "p-nazir-19a.10--jerusalem-talmud-nazir-3.5.6",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Nazir 3:5:6:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.3.5.6.1"
   },
   {
     "id": "p-jerusalem-talmud-nazir-3.5.7--tosefta-nazir-lieberman-2.13",

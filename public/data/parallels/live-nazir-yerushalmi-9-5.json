@@ -95,7 +95,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-nazir-9.5.2--ketubot-33b.1_14",
+    "id": "p-jerusalem-talmud-nazir-9.5.2--ketubot-33b.3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -108,9 +108,9 @@
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "33b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Ketubot 33b:1-14"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Ketubot 33b:3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -121,39 +121,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Ketubot.33b.1-14",
-    "reverseId": "p-ketubot-33b.1_14--jerusalem-talmud-nazir-9.5.2",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-nazir-9.5.2--sanhedrin-78a.1_19",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "9:5",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Nazir 9:5:2"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Sanhedrin",
-      "sectionId": "78a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Sanhedrin 78a:1-19"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.78a.1-19",
-    "reverseId": "p-sanhedrin-78a.1_19--jerusalem-talmud-nazir-9.5.2",
+    "sefariaUrl": "https://www.sefaria.org/Ketubot.33b.3",
+    "reverseId": "p-ketubot-33b.3--jerusalem-talmud-nazir-9.5.2",
     "snippetId": null
   },
   {
@@ -188,6 +157,84 @@
     "snippetId": null
   },
   {
+    "id": "p-jerusalem-talmud-nazir-9.5.2--sanhedrin-78b.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "9:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nazir 9:5:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "78b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sanhedrin 78b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.78b.1",
+    "reverseId": "p-sanhedrin-78b.1--jerusalem-talmud-nazir-9.5.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Nazir 9:5:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.9.5.2",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 9:5:2:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.9.5.2.2"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-9.5.2--sanhedrin-78b.11",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "9:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Nazir 9:5:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "78b",
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Sanhedrin 78b:11"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.78b.11",
+    "reverseId": "p-sanhedrin-78b.11--jerusalem-talmud-nazir-9.5.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Nazir 9:5:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.9.5.2",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 9:5:2:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.9.5.2.2"
+      }
+    ]
+  },
+  {
     "id": "p-jerusalem-talmud-nazir-9.5.2--tosefta-bava-kamma-lieberman-9.7",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -218,5 +265,37 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Bava_Kamma_(Lieberman).9.7",
     "reverseId": null,
     "snippetId": "Tosefta Bava Kamma (Lieberman) 9:7"
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-9.5.3--sanhedrin-79a.10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "9:5",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Nazir 9:5:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "79a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Sanhedrin 79a:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sanhedrin.79a.10",
+    "reverseId": "p-sanhedrin-79a.10--jerusalem-talmud-nazir-9.5.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Nazir 9:5:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.9.5.3.1"
   }
 ]

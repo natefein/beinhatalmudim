@@ -1,5 +1,43 @@
 [
   {
+    "id": "p-nazir-21b.1--jerusalem-talmud-nazir-4.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "21b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Nazir 21b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "4:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Nazir 4:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.4.1.4",
+    "reverseId": "p-jerusalem-talmud-nazir-4.1.4--nazir-21b.1",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nazir 3:3:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.3.3.1"
+      }
+    ]
+  },
+  {
     "id": "p-nazir-21b.1--tosefta-nazir-3.3",
     "sourceRef": {
       "corpus": "bavli",
@@ -37,37 +75,6 @@
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.3.3.1"
       }
     ]
-  },
-  {
-    "id": "p-nazir-21b.1_12--jerusalem-talmud-nazir-4.1.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Nazir",
-      "sectionId": "21b",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Nazir 21b:1-12"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "4:1",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Nazir 4:1:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Nazir.4.1.4",
-    "reverseId": "p-jerusalem-talmud-nazir-4.1.4--nazir-21b.1_12",
-    "snippetId": null
   },
   {
     "id": "p-nazir-21b.4--tosefta-nazir-3.5",

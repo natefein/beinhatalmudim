@@ -176,7 +176,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.6.1.28"
   },
   {
-    "id": "p-jerusalem-talmud-nazir-8.1.2--keritot-12a.1_13",
+    "id": "p-jerusalem-talmud-nazir-8.1.2--keritot-12a.5_8",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -189,9 +189,9 @@
       "corpus": "bavli",
       "book": "Keritot",
       "sectionId": "12a",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Keritot 12a:1-13"
+      "startSegment": 5,
+      "endSegment": 8,
+      "canonicalRef": "Keritot 12a:5-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -202,12 +202,83 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Keritot.12a.1-13",
-    "reverseId": "p-keritot-12a.1_13--jerusalem-talmud-nazir-8.1.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Keritot.12a.5-8",
+    "reverseId": "p-keritot-12a.5_8--jerusalem-talmud-nazir-8.1.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 8:1:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.8.1.3.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-nazir-8.1.3--keritot-9a.1_31",
+    "id": "p-jerusalem-talmud-nazir-8.1.3--keritot-12b.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "8:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Nazir 8:1:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "12b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Keritot 12b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.12b.1",
+    "reverseId": "p-keritot-12b.1--jerusalem-talmud-nazir-8.1.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Nazir 8:1:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.8.1.3.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-8.1.3--keritot-12b.5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "8:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Nazir 8:1:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Keritot",
+      "sectionId": "12b",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Keritot 12b:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Keritot.12b.5",
+    "reverseId": "p-keritot-12b.5--jerusalem-talmud-nazir-8.1.3",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Nazir 8:1:3:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.8.1.3.1"
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-8.1.3--keritot-9a.19_23",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -220,9 +291,9 @@
       "corpus": "bavli",
       "book": "Keritot",
       "sectionId": "9a",
-      "startSegment": 1,
-      "endSegment": 31,
-      "canonicalRef": "Keritot 9a:1-31"
+      "startSegment": 19,
+      "endSegment": 23,
+      "canonicalRef": "Keritot 9a:19-23"
     },
     "category": "direct-talmud",
     "sources": [
@@ -233,9 +304,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Keritot.9a.1-31",
-    "reverseId": "p-keritot-9a.1_31--jerusalem-talmud-nazir-8.1.3",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Keritot.9a.19-23",
+    "reverseId": "p-keritot-9a.19_23--jerusalem-talmud-nazir-8.1.3",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nazir 4:4:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.4.4.5"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-nazir-8.1.3--sifrei-bamidbar-28",
@@ -303,38 +381,7 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.2.14.6"
   },
   {
-    "id": "p-jerusalem-talmud-nazir-8.1.6--beitzah-4b.1_13",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Nazir",
-      "sectionId": "8:1",
-      "startSegment": 6,
-      "endSegment": 6,
-      "canonicalRef": "Jerusalem Talmud Nazir 8:1:6"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Beitzah",
-      "sectionId": "4b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Beitzah 4b:1-13"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Beitzah.4b.1-13",
-    "reverseId": "p-beitzah-4b.1_13--jerusalem-talmud-nazir-8.1.6",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-nazir-8.1.6--makkot-16a.1_18",
+    "id": "p-jerusalem-talmud-nazir-8.1.6--makkot-16a.1_3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -348,8 +395,8 @@
       "book": "Makkot",
       "sectionId": "16a",
       "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Makkot 16a:1-18"
+      "endSegment": 3,
+      "canonicalRef": "Makkot 16a:1-3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -360,9 +407,78 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Makkot.16a.1-18",
-    "reverseId": "p-makkot-16a.1_18--jerusalem-talmud-nazir-8.1.6",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Makkot.16a.1-3",
+    "reverseId": "p-makkot-16a.1_3--jerusalem-talmud-nazir-8.1.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 8:1:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.8.1.6.1"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-8.1.7--nazir-14b.9_10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "8:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Nazir 8:1:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "14b",
+      "startSegment": 9,
+      "endSegment": 10,
+      "canonicalRef": "Nazir 14b:9-10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.14b.9-10",
+    "reverseId": "p-nazir-14b.9_10--jerusalem-talmud-nazir-8.1.7",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-8.1.7--nazir-15a.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "8:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Nazir 8:1:7"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "15a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Nazir 15a:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.15a.1",
+    "reverseId": "p-nazir-15a.1--jerusalem-talmud-nazir-8.1.7",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Nazir 2:14:6",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.2.14.6"
   },
   {
     "id": "p-jerusalem-talmud-nazir-8.1.7--sifrei-bamidbar-25.1",
@@ -397,7 +513,39 @@
     "snippetId": "Sifrei Bamidbar 25:1"
   },
   {
-    "id": "p-jerusalem-talmud-nazir-8.1.10--yevamot-71b.1_19",
+    "id": "p-jerusalem-talmud-nazir-8.1.8--nazir-59b.6_7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "8:1",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Nazir 8:1:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "59b",
+      "startSegment": 6,
+      "endSegment": 7,
+      "canonicalRef": "Nazir 59b:6-7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.59b.6-7",
+    "reverseId": "p-nazir-59b.6_7--jerusalem-talmud-nazir-8.1.8",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Nazir 6:1:28",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.6.1.28"
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-8.1.10--yevamot-71b.10_13",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -410,9 +558,9 @@
       "corpus": "bavli",
       "book": "Yevamot",
       "sectionId": "71b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Yevamot 71b:1-19"
+      "startSegment": 10,
+      "endSegment": 13,
+      "canonicalRef": "Yevamot 71b:10-13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -423,8 +571,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Yevamot.71b.1-19",
-    "reverseId": "p-yevamot-71b.1_19--jerusalem-talmud-nazir-8.1.10",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.71b.10-13",
+    "reverseId": "p-yevamot-71b.10_13--jerusalem-talmud-nazir-8.1.10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Nazir 8:1:10:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Nazir.8.1.10.1"
+      }
+    ]
   }
 ]

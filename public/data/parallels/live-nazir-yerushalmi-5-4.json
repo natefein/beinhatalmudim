@@ -99,38 +99,71 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.3.18.1"
   },
   {
-    "id": "p-jerusalem-talmud-nazir-5.4.2--nazir-32b.1_10",
+    "id": "p-jerusalem-talmud-nazir-5.4.3--chagigah-10a.10",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
       "sectionId": "5:4",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Nazir 5:4:2"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Nazir 5:4:3"
     },
     "targetRef": {
       "corpus": "bavli",
-      "book": "Nazir",
-      "sectionId": "32b",
-      "startSegment": 1,
+      "book": "Chagigah",
+      "sectionId": "10a",
+      "startSegment": 10,
       "endSegment": 10,
-      "canonicalRef": "Nazir 32b:1-10"
+      "canonicalRef": "Chagigah 10a:10"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.32b.1-10",
-    "reverseId": "p-nazir-32b.1_10--jerusalem-talmud-nazir-5.4.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Chagigah.10a.10",
+    "reverseId": "p-chagigah-10a.10--jerusalem-talmud-nazir-5.4.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Nazir 3:18:8",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.3.18.8"
   },
   {
-    "id": "p-jerusalem-talmud-nazir-5.4.3--nazir-34a.1_10",
+    "id": "p-jerusalem-talmud-nazir-5.4.3--eruvin-82a.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "5:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Nazir 5:4:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Eruvin",
+      "sectionId": "82a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Eruvin 82a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Eruvin.82a.7",
+    "reverseId": "p-eruvin-82a.7--jerusalem-talmud-nazir-5.4.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Nazir 3:18:8",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.3.18.8"
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-5.4.3--nazir-34a.1",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -144,8 +177,8 @@
       "book": "Nazir",
       "sectionId": "34a",
       "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Nazir 34a:1-10"
+      "endSegment": 1,
+      "canonicalRef": "Nazir 34a:1"
     },
     "category": "direct-talmud",
     "sources": [
@@ -156,8 +189,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.34a.1-10",
-    "reverseId": "p-nazir-34a.1_10--jerusalem-talmud-nazir-5.4.3",
+    "sefariaUrl": "https://www.sefaria.org/Nazir.34a.1",
+    "reverseId": "p-nazir-34a.1--jerusalem-talmud-nazir-5.4.3",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -166,6 +199,38 @@
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.3.18.8"
       }
     ]
+  },
+  {
+    "id": "p-jerusalem-talmud-nazir-5.4.3--nazir-62a.10",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Nazir",
+      "sectionId": "5:4",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Nazir 5:4:3"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Nazir",
+      "sectionId": "62a",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Nazir 62a:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Nazir.62a.10",
+    "reverseId": "p-nazir-62a.10--jerusalem-talmud-nazir-5.4.3",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Nazir 3:18:8",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.3.18.8"
   },
   {
     "id": "p-jerusalem-talmud-nazir-5.4.3--tosefta-nazir-lieberman-2.8",
@@ -200,7 +265,7 @@
     "snippetId": "Tosefta Nazir (Lieberman) 2:8"
   },
   {
-    "id": "p-jerusalem-talmud-nazir-5.4.6--nazir-34a.1_10",
+    "id": "p-jerusalem-talmud-nazir-5.4.6--nazir-34a.6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Nazir",
@@ -213,9 +278,9 @@
       "corpus": "bavli",
       "book": "Nazir",
       "sectionId": "34a",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Nazir 34a:1-10"
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Nazir 34a:6"
     },
     "category": "direct-talmud",
     "sources": [
@@ -226,8 +291,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Nazir.34a.1-10",
-    "reverseId": "p-nazir-34a.1_10--jerusalem-talmud-nazir-5.4.6",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Nazir.34a.6",
+    "reverseId": "p-nazir-34a.6--jerusalem-talmud-nazir-5.4.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Nazir 3:18:12",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Nazir.3.18.12"
+      }
+    ]
   }
 ]

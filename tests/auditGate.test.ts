@@ -114,6 +114,20 @@ const ALIGNED_D112 = [
   'p-jerusalem-talmud-nedarim-1.4.2--nedarim-13a.15',
   'p-jerusalem-talmud-nedarim-8.5.2--nedarim-62b.8',
 ];
+/** D-113: Nazir; the better neighbour is a mishnah or an adjacent baraita already linked. */
+const ALIGNED_D113 = [
+  'p-nazir-15a.3_5--jerusalem-talmud-nazir-2.10.2',
+  'p-jerusalem-talmud-nazir-2.10.2--nazir-15a.3_5',
+  'p-nazir-20a.2_3--jerusalem-talmud-nazir-3.6.2',
+  'p-jerusalem-talmud-nazir-3.6.2--nazir-20a.2_3',
+  'p-nazir-22b.8_9--jerusalem-talmud-nazir-4.2.2',
+  'p-jerusalem-talmud-nazir-4.2.2--nazir-22b.8_9',
+  'p-nazir-45b.5_6--jerusalem-talmud-nazir-6.8.3',
+  'p-jerusalem-talmud-nazir-6.8.3--nazir-45b.5_6',
+  'p-nazir-46b.12--jerusalem-talmud-nazir-6.10.2',
+  'p-nazir-57b.2_4--jerusalem-talmud-nazir-8.2.13',
+  'p-jerusalem-talmud-nazir-8.2.13--nazir-57b.2_4',
+];
 /** D-108: Shekalim. */
 const ALIGNED_D108 = ['p-chullin-95a.6--jerusalem-talmud-shekalim-7.2.7', 'p-jerusalem-talmud-shekalim-7.2.7--chullin-95a.6'];
 /** D-107: Chagigah; the better neighbour is the mishnah that both sides explain. */
@@ -287,17 +301,17 @@ describe('Yefeh Einayim comments behind a narrowed link (D-081)', () => {
 describe('Commentary audit gate (D-061, D-081)', () => {
   const gate = readAuditGate(RAW);
 
-  it('passes on the published catalog with 10 low / 4 misaligned pinned and 332 verified counterparts', () => {
+  it('passes on the published catalog with 10 low / 4 misaligned pinned and 334 verified counterparts', () => {
     const audit = runCatalogAudit({ report: false });
     expect(audit.violations).toEqual([]);
     expect(gate.pinned.lowOverlap).toHaveLength(10);
     expect(gate.pinned.misaligned).toHaveLength(4);
-    expect(gate.verifiedCounterparts).toHaveLength(332);
+    expect(gate.verifiedCounterparts).toHaveLength(334);
     expect(gate.verifiedCounterparts[0]!.id).toBe(LEND);
-    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085'), 'D-086', 'D-086', ...Array<string>(9).fill('D-087'), ...Array<string>(10).fill('D-088'), ...Array<string>(14).fill('D-089'), ...Array<string>(4).fill('D-090'), ...Array<string>(4).fill('D-091'), ...Array<string>(9).fill('D-092'), ...Array<string>(6).fill('D-093'), ...Array<string>(8).fill('D-094'), ...Array<string>(9).fill('D-095'), ...Array<string>(5).fill('D-096'), ...Array<string>(10).fill('D-097'), ...Array<string>(19).fill('D-098'), ...Array<string>(14).fill('D-099'), ...Array<string>(18).fill('D-100'), ...Array<string>(9).fill('D-101'), ...Array<string>(7).fill('D-102'), ...Array<string>(8).fill('D-105'), ...Array<string>(10).fill('D-106'), ...Array<string>(9).fill('D-107'), ...Array<string>(8).fill('D-108'), ...Array<string>(56).fill('D-110'), ...Array<string>(42).fill('D-111'), ...Array<string>(7).fill('D-112')]);
+    expect(gate.verifiedCounterparts.slice(1).map((v) => v.decision)).toEqual([...Array<string>(19).fill('D-081'), ...Array<string>(9).fill('D-083'), 'D-084', 'D-084', ...Array<string>(4).fill('D-085'), 'D-086', 'D-086', ...Array<string>(9).fill('D-087'), ...Array<string>(10).fill('D-088'), ...Array<string>(14).fill('D-089'), ...Array<string>(4).fill('D-090'), ...Array<string>(4).fill('D-091'), ...Array<string>(9).fill('D-092'), ...Array<string>(6).fill('D-093'), ...Array<string>(8).fill('D-094'), ...Array<string>(9).fill('D-095'), ...Array<string>(5).fill('D-096'), ...Array<string>(10).fill('D-097'), ...Array<string>(19).fill('D-098'), ...Array<string>(14).fill('D-099'), ...Array<string>(18).fill('D-100'), ...Array<string>(9).fill('D-101'), ...Array<string>(7).fill('D-102'), ...Array<string>(8).fill('D-105'), ...Array<string>(10).fill('D-106'), ...Array<string>(9).fill('D-107'), ...Array<string>(8).fill('D-108'), ...Array<string>(56).fill('D-110'), ...Array<string>(42).fill('D-111'), ...Array<string>(7).fill('D-112'), ...Array<string>(2).fill('D-113')]);
     // Everything flagged is pinned, except the two directions of each verified counterpart and the verified alignments.
-    expect(audit.misaligned.sort()).toEqual([...gate.pinned.misaligned, ALIGNED, ALIGNED_SHABBAT, ...ALIGNED_D089.flat(), ...ALIGNED_D091, ...ALIGNED_D092.flat(), ...ALIGNED_D093, ...ALIGNED_D095.flat(), ...ALIGNED_D097.flat(), ...ALIGNED_D098.flat(), ...ALIGNED_D099.flat(), ...ALIGNED_D100.flat(), ...ALIGNED_D101.flat(), ...ALIGNED_D102.flat(), ...ALIGNED_D105, ...ALIGNED_D106, ...ALIGNED_D107, ...ALIGNED_D108, ...ALIGNED_D110, ...ALIGNED_D111, ...ALIGNED_D112].sort());
-    expect(gate.verifiedAlignments!.map((v) => v.id).sort()).toEqual([ALIGNED, ALIGNED_SHABBAT, ...ALIGNED_D089.flat(), ...ALIGNED_D091, ...ALIGNED_D092.flat(), ...ALIGNED_D093, ...ALIGNED_D095.flat(), ...ALIGNED_D097.flat(), ...ALIGNED_D098.flat(), ...ALIGNED_D099.flat(), ...ALIGNED_D100.flat(), ...ALIGNED_D101.flat(), ...ALIGNED_D102.flat(), ...ALIGNED_D105, ...ALIGNED_D106, ...ALIGNED_D107, ...ALIGNED_D108, ...ALIGNED_D110, ...ALIGNED_D111, ...ALIGNED_D112].sort());
+    expect(audit.misaligned.sort()).toEqual([...gate.pinned.misaligned, ALIGNED, ALIGNED_SHABBAT, ...ALIGNED_D089.flat(), ...ALIGNED_D091, ...ALIGNED_D092.flat(), ...ALIGNED_D093, ...ALIGNED_D095.flat(), ...ALIGNED_D097.flat(), ...ALIGNED_D098.flat(), ...ALIGNED_D099.flat(), ...ALIGNED_D100.flat(), ...ALIGNED_D101.flat(), ...ALIGNED_D102.flat(), ...ALIGNED_D105, ...ALIGNED_D106, ...ALIGNED_D107, ...ALIGNED_D108, ...ALIGNED_D110, ...ALIGNED_D111, ...ALIGNED_D112, ...ALIGNED_D113].sort());
+    expect(gate.verifiedAlignments!.map((v) => v.id).sort()).toEqual([ALIGNED, ALIGNED_SHABBAT, ...ALIGNED_D089.flat(), ...ALIGNED_D091, ...ALIGNED_D092.flat(), ...ALIGNED_D093, ...ALIGNED_D095.flat(), ...ALIGNED_D097.flat(), ...ALIGNED_D098.flat(), ...ALIGNED_D099.flat(), ...ALIGNED_D100.flat(), ...ALIGNED_D101.flat(), ...ALIGNED_D102.flat(), ...ALIGNED_D105, ...ALIGNED_D106, ...ALIGNED_D107, ...ALIGNED_D108, ...ALIGNED_D110, ...ALIGNED_D111, ...ALIGNED_D112, ...ALIGNED_D113].sort());
     // Only six pairs carry both flags (D-089, D-098 – D-100). In each, the better neighbour is linked to the same line.
     const counterparts = new Set(gate.verifiedCounterparts.map((v) => v.id));
     expect(gate.verifiedAlignments!.map((v) => v.id).filter((id) => counterparts.has(id)).sort()).toEqual([ALIGNED_D089[0]![0], ALIGNED_D089[1]![0], ALIGNED_D098[1]![0], ALIGNED_D098[2]![0], ALIGNED_D099[1]![0], ALIGNED_D100[1]![0]].sort());
