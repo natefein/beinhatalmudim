@@ -32,6 +32,7 @@ const TRACTATES = [
   { id: 'nedarim', book: 'Nedarim', counts: { reanchored: 101, dropped: 34, added: 23, attested: 0, rejected: 21 } },
   { id: 'nazir', book: 'Nazir', counts: { reanchored: 76, dropped: 22, added: 15, attested: 3, rejected: 20 } },
   { id: 'sotah', book: 'Sotah', counts: { reanchored: 133, dropped: 14, added: 22, attested: 1, rejected: 19 } },
+  { id: 'gittin', book: 'Gittin', counts: { reanchored: 138, dropped: 32, added: 34, attested: 1, rejected: 28 } },
 ].map((t) => ({ ...t, ...FILES.find((f) => f.pairs.tractate === t.id)! }));
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
@@ -60,7 +61,7 @@ const both = (bavli: string, yerushalmi: string) => {
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
 it('has one reviewed file for each tractate', () => {
-  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['beitzah-pairs.json', 'chagigah-pairs.json', 'eruvin-pairs.json', 'ketubot-pairs.json', 'megillah-pairs.json', 'moed-katan-pairs.json', 'nazir-pairs.json', 'nedarim-pairs.json', 'pesachim-pairs.json', 'rosh-hashanah-pairs.json', 'shabbat-pairs.json', 'sotah-pairs.json', 'sukkah-pairs.json', 'taanit-pairs.json', 'yevamot-pairs.json', 'yoma-pairs.json']);
+  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['beitzah-pairs.json', 'chagigah-pairs.json', 'eruvin-pairs.json', 'gittin-pairs.json', 'ketubot-pairs.json', 'megillah-pairs.json', 'moed-katan-pairs.json', 'nazir-pairs.json', 'nedarim-pairs.json', 'pesachim-pairs.json', 'rosh-hashanah-pairs.json', 'shabbat-pairs.json', 'sotah-pairs.json', 'sukkah-pairs.json', 'taanit-pairs.json', 'yevamot-pairs.json', 'yoma-pairs.json']);
 });
 
 describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095, D-098 – D-102, D-105 – D-107)', ({ book, counts, pairs }) => {
@@ -723,10 +724,17 @@ describe('parallels that no source names (D-099 – D-102, D-105 – D-108, D-11
     ['Sotah 7:7:3', 'Sotah 41b:6', 'D-114'],
     ['Sotah 8:5:2', 'Sotah 43a:5', 'D-114'],
     ['Sotah 9:7:2', 'Sotah 32a:2', 'D-114'],
+    ['Gittin 4:7:3', 'Gittin 46a:4', 'D-115'],
+    ['Gittin 4:8:2', 'Gittin 46a:4', 'D-115'],
+    ['Gittin 1:3:3', 'Gittin 29b:2', 'D-115'],
+    ['Gittin 4:4:7', 'Gittin 41a:4', 'D-115'],
+    ['Gittin 1:1:2', 'Gittin 4a:13', 'D-115'],
+    ['Gittin 4:4:4', 'Gittin 38a:12', 'D-115'],
+    ['Gittin 1:1:7', 'Gittin 17a:5', 'D-115'],
   ] as const;
 
   it('holds only the pairs that were approved by name, with references and no prose', () => {
-    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/chagigah-pairs.json', 'text-comparison/eruvin-pairs.json', 'text-comparison/ketubot-pairs.json', 'text-comparison/megillah-pairs.json', 'text-comparison/moed-katan-pairs.json', 'text-comparison/nazir-pairs.json', 'text-comparison/nedarim-pairs.json', 'text-comparison/pesachim-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/shekalim-pairs.json', 'text-comparison/sotah-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json', 'text-comparison/yevamot-pairs.json', 'text-comparison/yoma-pairs.json']);
+    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/chagigah-pairs.json', 'text-comparison/eruvin-pairs.json', 'text-comparison/gittin-pairs.json', 'text-comparison/ketubot-pairs.json', 'text-comparison/megillah-pairs.json', 'text-comparison/moed-katan-pairs.json', 'text-comparison/nazir-pairs.json', 'text-comparison/nedarim-pairs.json', 'text-comparison/pesachim-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/shekalim-pairs.json', 'text-comparison/sotah-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json', 'text-comparison/yevamot-pairs.json', 'text-comparison/yoma-pairs.json']);
     for (const { pairs } of files) {
       const own = PAIRS.filter(([y]) => y.toLowerCase().replace(' ', '-').startsWith(pairs.tractate));
       expect(pairs.added).toHaveLength(own.length);

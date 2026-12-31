@@ -1,67 +1,5 @@
 [
   {
-    "id": "p-gittin-46b.1_18--jerusalem-talmud-gittin-4.8.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Gittin",
-      "sectionId": "46b",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Gittin 46b:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Gittin",
-      "sectionId": "4:8",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Gittin 4:8:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.4.8.3",
-    "reverseId": "p-jerusalem-talmud-gittin-4.8.3--gittin-46b.1_18",
-    "snippetId": null
-  },
-  {
-    "id": "p-gittin-46b.1_18--jerusalem-talmud-gittin-4.9.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Gittin",
-      "sectionId": "46b",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Gittin 46b:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Gittin",
-      "sectionId": "4:9",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Gittin 4:9:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.4.9.2",
-    "reverseId": "p-jerusalem-talmud-gittin-4.9.2--gittin-46b.1_18",
-    "snippetId": null
-  },
-  {
     "id": "p-gittin-46b.3--tosefta-gittin-lieberman-3.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -193,6 +131,49 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-gittin-46b.10--jerusalem-talmud-gittin-4.8.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "46b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Gittin 46b:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "4:8",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Gittin 4:8:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.4.8.3",
+    "reverseId": "p-jerusalem-talmud-gittin-4.8.3--gittin-46b.10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Gittin 3:5:11",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Gittin.3.5.11"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Gittin 4:8:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Gittin.4.8.3.1"
+      }
+    ]
+  },
+  {
     "id": "p-gittin-46b.10--tosefta-gittin-lieberman-3.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -257,6 +238,37 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.4.9.1",
     "reverseId": "p-jerusalem-talmud-gittin-4.9.1--gittin-46b.14",
+    "snippetId": null
+  },
+  {
+    "id": "p-gittin-46b.15--jerusalem-talmud-gittin-4.9.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "46b",
+      "startSegment": 15,
+      "endSegment": 15,
+      "canonicalRef": "Gittin 46b:15"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "4:9",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Gittin 4:9:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.4.9.2",
+    "reverseId": "p-jerusalem-talmud-gittin-4.9.2--gittin-46b.15",
     "snippetId": null
   }
 ]

@@ -1,44 +1,13 @@
 [
   {
-    "id": "p-gittin-89a.1_20--jerusalem-talmud-gittin-1.1.7",
+    "id": "p-gittin-89a.11--jerusalem-talmud-gittin-9.10.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Gittin",
       "sectionId": "89a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Gittin 89a:1-20"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Gittin",
-      "sectionId": "1:1",
-      "startSegment": 7,
-      "endSegment": 7,
-      "canonicalRef": "Jerusalem Talmud Gittin 1:1:7"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.1.1.7",
-    "reverseId": "p-jerusalem-talmud-gittin-1.1.7--gittin-89a.1_20",
-    "snippetId": null
-  },
-  {
-    "id": "p-gittin-89a.1_20--jerusalem-talmud-gittin-9.10.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Gittin",
-      "sectionId": "89a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Gittin 89a:1-20"
+      "startSegment": 11,
+      "endSegment": 11,
+      "canonicalRef": "Gittin 89a:11"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -58,8 +27,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.9.10.2",
-    "reverseId": "p-jerusalem-talmud-gittin-9.10.2--gittin-89a.1_20",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-gittin-9.10.2--gittin-89a.11",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Gittin 9:10:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Gittin.9.10.2.1"
+      }
+    ]
   },
   {
     "id": "p-gittin-89a.13_14--jerusalem-talmud-sotah-6.1.4",
@@ -92,5 +68,36 @@
     "provenance": "mareh-hapanim",
     "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Sotah 6:1:4:1",
     "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sotah.6.1.4.1"
+  },
+  {
+    "id": "p-gittin-89a.16--jerusalem-talmud-gittin-1.1.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "89a",
+      "startSegment": 16,
+      "endSegment": 16,
+      "canonicalRef": "Gittin 89a:16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "1:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Gittin 1:1:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.1.1.7",
+    "reverseId": "p-jerusalem-talmud-gittin-1.1.7--gittin-89a.16",
+    "snippetId": null
   }
 ]

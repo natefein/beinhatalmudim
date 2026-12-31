@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-gittin-23a.1_22--jerusalem-talmud-gittin-2.5.2",
+    "id": "p-gittin-23a.1--jerusalem-talmud-gittin-2.5.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Gittin",
       "sectionId": "23a",
       "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Gittin 23a:1-22"
+      "endSegment": 1,
+      "canonicalRef": "Gittin 23a:1"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,38 +27,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.2.5.2",
-    "reverseId": "p-jerusalem-talmud-gittin-2.5.2--gittin-22b.1_7",
-    "snippetId": null
-  },
-  {
-    "id": "p-gittin-23a.1_22--jerusalem-talmud-gittin-2.6.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Gittin",
-      "sectionId": "23a",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Gittin 23a:1-22"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Gittin",
-      "sectionId": "2:6",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Gittin 2:6:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.2.6.2",
-    "reverseId": "p-jerusalem-talmud-gittin-2.6.2--gittin-23a.1_22",
+    "reverseId": "p-jerusalem-talmud-gittin-2.5.2--gittin-23a.1",
     "snippetId": null
   },
   {
@@ -348,5 +317,36 @@
     "reverseId": "p-chullin-96a.2--gittin-23a.17",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-gittin-23a.22--jerusalem-talmud-gittin-2.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "23a",
+      "startSegment": 22,
+      "endSegment": 22,
+      "canonicalRef": "Gittin 23a:22"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "2:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Gittin 2:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.2.6.2",
+    "reverseId": "p-jerusalem-talmud-gittin-2.6.2--gittin-23a.22",
+    "snippetId": null
   }
 ]

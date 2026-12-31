@@ -63,35 +63,36 @@
     "snippetId": null
   },
   {
-    "id": "p-gittin-13a.1_11--jerusalem-talmud-gittin-1.5.8",
+    "id": "p-gittin-13a.2--jerusalem-talmud-gittin-1.5.2",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Gittin",
       "sectionId": "13a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Gittin 13a:1-11"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Gittin 13a:2"
     },
     "targetRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Gittin",
       "sectionId": "1:5",
-      "startSegment": 8,
-      "endSegment": 8,
-      "canonicalRef": "Jerusalem Talmud Gittin 1:5:8"
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Gittin 1:5:2"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.1.5.8",
-    "reverseId": "p-jerusalem-talmud-gittin-1.5.8--gittin-13a.1_11",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.1.5.2",
+    "reverseId": "p-jerusalem-talmud-gittin-1.5.2--gittin-13a.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Gittin 1:5:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.1.5.2"
   },
   {
     "id": "p-gittin-13a.5--jerusalem-talmud-gittin-1.5.1",
@@ -163,5 +164,36 @@
         "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.11.1.5.1"
       }
     ]
+  },
+  {
+    "id": "p-gittin-13a.7_9--jerusalem-talmud-gittin-1.5.8",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "13a",
+      "startSegment": 7,
+      "endSegment": 9,
+      "canonicalRef": "Gittin 13a:7-9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "1:5",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Gittin 1:5:8"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.1.5.8",
+    "reverseId": "p-jerusalem-talmud-gittin-1.5.8--gittin-13a.7_9",
+    "snippetId": null
   }
 ]

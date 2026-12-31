@@ -124,37 +124,6 @@
     "snippetId": null
   },
   {
-    "id": "p-bava-metzia-101a.1_24--jerusalem-talmud-gittin-5.6.5",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Metzia",
-      "sectionId": "101a",
-      "startSegment": 1,
-      "endSegment": 24,
-      "canonicalRef": "Bava Metzia 101a:1-24"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Gittin",
-      "sectionId": "5:6",
-      "startSegment": 5,
-      "endSegment": 5,
-      "canonicalRef": "Jerusalem Talmud Gittin 5:6:5"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.5.6.5",
-    "reverseId": "p-jerusalem-talmud-gittin-5.6.5--bava-metzia-101a.1_24",
-    "snippetId": null
-  },
-  {
     "id": "p-bava-metzia-101a.17--tosefta-ketubot-8.8",
     "sourceRef": {
       "corpus": "bavli",
@@ -249,6 +218,44 @@
     "reverseId": "p-bava-batra-13b.2--bava-metzia-101a.21_22",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bava-metzia-101a.21_22--jerusalem-talmud-gittin-5.6.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "101a",
+      "startSegment": 21,
+      "endSegment": 22,
+      "canonicalRef": "Bava Metzia 101a:21-22"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "5:6",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Gittin 5:6:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.5.6.5",
+    "reverseId": "p-jerusalem-talmud-gittin-5.6.5--bava-metzia-101a.21_22",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Gittin 5:6:5:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Gittin.5.6.5.1"
+      }
+    ]
   },
   {
     "id": "p-bava-metzia-101a.21_22--tosefta-bava-kamma-10.3",

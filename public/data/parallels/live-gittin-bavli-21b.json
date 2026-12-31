@@ -1,67 +1,5 @@
 [
   {
-    "id": "p-gittin-21b.1_17--jerusalem-talmud-gittin-2.4.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Gittin",
-      "sectionId": "21b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Gittin 21b:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Gittin",
-      "sectionId": "2:4",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Gittin 2:4:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.2.4.2",
-    "reverseId": "p-jerusalem-talmud-gittin-2.4.2--gittin-21b.1_17",
-    "snippetId": null
-  },
-  {
-    "id": "p-gittin-21b.1_17--jerusalem-talmud-gittin-2.5.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Gittin",
-      "sectionId": "21b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Gittin 21b:1-17"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Gittin",
-      "sectionId": "2:5",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Gittin 2:5:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.2.5.2",
-    "reverseId": "p-jerusalem-talmud-gittin-2.5.2--gittin-21b.1_17",
-    "snippetId": null
-  },
-  {
     "id": "p-gittin-21b.1_17--jerusalem-talmud-kiddushin-1.1.18",
     "sourceRef": {
       "corpus": "bavli",
@@ -177,6 +115,7 @@
       "direct-talmud"
     ],
     "linkTypes": [
+      "",
       "tosefta kifshutah"
     ],
     "note": null,
@@ -184,9 +123,18 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.2.3.8",
     "reverseId": "p-jerusalem-talmud-gittin-2.3.8--gittin-21b.3",
     "snippetId": null,
-    "provenance": "tosefta-kifshutah",
-    "provenanceRef": "Tosefta Kifshutah on Gittin 2:4:2",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Gittin.2.4.2"
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Gittin 2:4:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Gittin.2.4.2"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Gittin 2:3:8:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Gittin.2.3.8.1"
+      }
+    ]
   },
   {
     "id": "p-gittin-21b.3--tosefta-gittin-2.6",
@@ -450,6 +398,37 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.2.4.1",
     "reverseId": "p-jerusalem-talmud-gittin-2.4.1--gittin-21b.10_11",
+    "snippetId": null
+  },
+  {
+    "id": "p-gittin-21b.14_16--jerusalem-talmud-gittin-2.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "21b",
+      "startSegment": 14,
+      "endSegment": 16,
+      "canonicalRef": "Gittin 21b:14-16"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "2:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Gittin 2:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.2.4.2",
+    "reverseId": "p-jerusalem-talmud-gittin-2.4.2--gittin-21b.14_16",
     "snippetId": null
   }
 ]

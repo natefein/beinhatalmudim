@@ -191,7 +191,7 @@ describe('Yefeh Einayim approved batches (D-026)', () => {
     // (37a:15, 48b:2, 48b:7), so those merge as well: 25 of these 30 Yerushalmi pairs stay curated.
     // The D-081 batch adds 32 pairs: 18 stay curated in both directions, and 14 mark a pair that Sefaria already links.
     expect(ye).toHaveLength(94 + 50 + 4 + 11 + 3 + 3 + 3 + 36);
-    expect(result.counts['entries.mergedAcrossProvenance']).toBe(5 + 6 + 28);
+    expect(result.counts['entries.mergedAcrossProvenance']).toBe(5 + 6 + 28 + 2); // +2 from D-114 Sotah corroboration on Berakhot 50a:12 / 8b:7
     const moved = new Map(readReviewedPairs(RAW).reanchored.map((r) => [`${r.from}|${r.yerushalmi}`, r.to]));
     for (const a of approvedEntries) {
       const source = moved.get(`${a.sourceRef.canonicalRef}|${a.targetRef.sefariaRef}`) ?? a.sourceRef.canonicalRef;

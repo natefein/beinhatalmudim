@@ -443,6 +443,8 @@ describe('ConnectionsGraph (public/data/connections.json, D-037)', () => {
       'bavli:zevachim--yerushalmi:nazir': 2, // D-113
       'bavli:sanhedrin--yerushalmi:sotah': 2, // D-114
       'bavli:chullin--yerushalmi:sotah': 1, // D-114
+      'bavli:avodah-zarah--yerushalmi:gittin': 2, // D-115
+      'bavli:chullin--yerushalmi:gittin': 1, // D-115
       'bavli:arakhin--yerushalmi:shekalim': 1, // D-108
       'bavli:bava-batra--yerushalmi:shekalim': 1, // D-108
       'bavli:bava-metzia--yerushalmi:shekalim': 3, // D-108

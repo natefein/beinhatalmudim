@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-gittin-29a.1_19--jerusalem-talmud-gittin-3.5.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Gittin",
-      "sectionId": "29a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Gittin 29a:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Gittin",
-      "sectionId": "3:5",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Gittin 3:5:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.3.5.2",
-    "reverseId": "p-jerusalem-talmud-gittin-3.5.2--gittin-29a.1_19",
-    "snippetId": null
-  },
-  {
     "id": "p-gittin-29a.8--jerusalem-talmud-gittin-3.5.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -237,6 +206,76 @@
     "reverseId": "p-gittin-66a.17--gittin-29a.13",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-gittin-29a.13--jerusalem-talmud-gittin-3.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "29a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Gittin 29a:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "3:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Gittin 3:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.3.5.2",
+    "reverseId": "p-jerusalem-talmud-gittin-3.5.2--gittin-29a.13",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Gittin 1:1:6",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Gittin.1.1.6"
+      }
+    ]
+  },
+  {
+    "id": "p-gittin-29a.13--jerusalem-talmud-gittin-6.7.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Gittin",
+      "sectionId": "29a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Gittin 29a:13"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Gittin",
+      "sectionId": "6:7",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Gittin 6:7:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.6.7.2",
+    "reverseId": "p-jerusalem-talmud-gittin-6.7.2--gittin-29a.13",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Gittin 6:7:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Gittin.6.7.2"
   },
   {
     "id": "p-gittin-29a.13--tosefta-gittin-4.5",
