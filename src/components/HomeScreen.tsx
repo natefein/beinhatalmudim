@@ -1,12 +1,11 @@
 // Dedicated Home Screen at `/` (D-031, redesigned in D-044):
 // a dark ink band (the shared SiteHeader, then the headline and a one-row passage picker) over a working preview of the
-// reader (HomePreviewCard: four passages, each beside its parallel, D-082), famous-passage shortcuts,
-// and the shared SiteFooter. No Reader TopBar chrome and zero network requests on `/`.
+// reader (HomePreviewCard: Berakhot 21b:2 beside Yerushalmi Berakhot 3:2:4), and the shared SiteFooter.
+// No Reader TopBar chrome and zero network requests on `/`.
 
 import { useState } from 'react';
 
-import { HOME_FAMOUS_PASSAGES } from '../app/homePreview';
-import { type UiLang, sectionPickerLabel, talmudRefLabel, useI18n } from '../app/i18n';
+import { type UiLang, sectionPickerLabel, useI18n } from '../app/i18n';
 import {
   ACTIVE_TRACTATE,
   type TractateId,
@@ -19,7 +18,7 @@ import {
 import type { Talmud } from '../core/types';
 import { HomePreviewCard } from './HomePreviewCard';
 import { SiteFooter } from './SiteFooter';
-import { type OpenPage, SiteHeader, inApp } from './SiteHeader';
+import { type OpenPage, SiteHeader } from './SiteHeader';
 
 interface HomeScreenProps {
   onOpenSection: (talmud: Talmud, tractate: TractateId, sectionId: string) => void;
@@ -175,33 +174,9 @@ export function HomeScreen({ onOpenSection, onOpenReaderPath, onOpenPage, onSetU
           </section>
         </div>
 
-        {/* The reader preview overlaps the band, then famous-passage shortcuts */}
+        {/* The reader preview overlaps the band */}
         <div className="mx-auto -mt-[170px] flex w-full max-w-[1200px] flex-col gap-10 px-5 pb-16 sm:px-10">
           <HomePreviewCard onOpenReaderPath={onOpenReaderPath} />
-
-          <section aria-labelledby="home-start" dir={dir} className="flex flex-col gap-3.5">
-            <h2 id="home-start" className="m-0 text-[13px] font-semibold uppercase tracking-[0.12em] text-muted">
-              {t.homeStartTitle}
-            </h2>
-            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-3">
-              {HOME_FAMOUS_PASSAGES.map((p) => {
-                const path = `/bavli/${p.tractate}/${p.sectionId}`;
-                return (
-                  <a
-                    key={path}
-                    href={path}
-                    onClick={inApp(() => onOpenSection('bavli', p.tractate, p.sectionId))}
-                    className="flex flex-col gap-1.5 rounded-[10px] border border-rule bg-white p-[18px] no-underline transition-colors hover:border-ink-soft/40"
-                  >
-                    <span className="text-[15px] font-semibold text-ink">{talmudRefLabel('bavli', p.sectionId, null, lang, p.tractate)}</span>
-                    <span dir={lang === 'he' ? 'rtl' : undefined} className={`text-sm leading-snug text-ink-soft ${lang === 'he' ? 'font-hebrew text-base' : ''}`}>
-                      {p.blurb[lang]}
-                    </span>
-                  </a>
-                );
-              })}
-            </div>
-          </section>
         </div>
       </main>
 

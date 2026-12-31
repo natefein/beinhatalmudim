@@ -54,7 +54,6 @@ export interface Messages {
   homePreviewShowParallel: (name: string) => string;
   homePreviewOnAmud: string;
   homePreviewSource: string;
-  homeStartTitle: string;
   // connections explorer (D-037)
   connectionsTitle: string;
   connectionsSubtitle: string;
@@ -296,7 +295,6 @@ const en: Messages = {
   homePreviewShowParallel: (name) => `Show the ${name} parallel`,
   homePreviewOnAmud: 'On this amud',
   homePreviewSource: 'Source',
-  homeStartTitle: 'Start with a famous passage',
   connectionsTitle: 'Connections Across the Rabbinic Corpus',
   connectionsSubtitle:
     'Macro book-level map of deduplicated parallel connections across Talmud Bavli, Talmud Yerushalmi, Tosefta, and Midrash—including within-tractate links and self-parallels.',
@@ -619,7 +617,6 @@ const he: Messages = {
   homePreviewShowParallel: (name) => `הצגת המקבילה מן ה${name}`,
   homePreviewOnAmud: 'בעמוד זה',
   homePreviewSource: 'מקור',
-  homeStartTitle: 'התחילו בסוגיה מפורסמת',
   connectionsTitle: 'מפת הקשרים בין ספרי חז״ל',
   connectionsSubtitle:
     'מבט־על ברמת הספר של הקשרים הממופים (ללא ספירה כפולה) בין תלמוד בבלי, תלמוד ירושלמי, תוספתא ומדרש — כולל קשרים בתוך המסכת ומקבילות פנימיות.',

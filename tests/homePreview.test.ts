@@ -1,8 +1,5 @@
-// The Home preview (D-044, D-045, D-082) shows nothing the reader cannot back up: its parallels are the built entries, its counts
+// The Home preview (D-044, D-045, D-082) shows nothing the reader cannot back up: its parallel is the built entry, its counts
 // and links come from the built files, and every excerpt is word for word in the edition it is taken from.
-
-import { readFileSync } from 'node:fs';
-import { join, resolve } from 'node:path';
 
 import { describe, expect, it } from 'vitest';
 
@@ -11,10 +8,8 @@ import { HOME_PREVIEWS, type PreviewPassage, previewReaderPath } from '../src/ap
 import { citationLabel, entrySources, talmudRefLabel } from '../src/app/i18n';
 import { diffHebrewLines } from '../src/core/hebrewDiff';
 import type { ParallelEntry } from '../src/core/types';
-import { cleanHebrewText, cleanText } from '../src/lib/sanitizeSefariaText';
 import { builtFiles } from './helpers/inMemoryData';
 
-const RAW = resolve(__dirname, '..', 'raw');
 const DAVIDSON_HE = 'William Davidson Edition - Vocalized Aramaic';
 const DAVIDSON_EN = 'William Davidson Edition - English';
 const GUGGENHEIMER_HE = 'The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015';
@@ -45,60 +40,23 @@ interface Source {
 const fromBuilt = (path: string, lines: number[]): Source => {
   const file = built(path) as { editions: { he: { versionTitle: string }; en: { versionTitle: string } }; segments: { index: number; he: string; en: string }[] };
   const text = (k: 'he' | 'en') => plain(file.segments.filter((s) => lines.includes(s.index)).map((s) => s[k]).join(' '));
-  // "hearts5 towards": a footnote number that Tosefta Online leaves in the running text
-  return { he: text('he'), en: text('en').replace(/([a-z])\d+(?= )/g, '$1'), editions: [file.editions.he.versionTitle, file.editions.en.versionTitle] };
-};
-/** A line of a live tractate: the reader loads it from Sefaria, so it is checked against the saved API texts. */
-const english = JSON.parse(readFileSync(join(RAW, 'home-preview', 'english.json'), 'utf8')) as {
-  segments: Record<string, { versionTitle: string; license: string; text: string }>;
-};
-const fromCache = (file: string, line: number, ref: string): Source => {
-  const { versions } = JSON.parse(readFileSync(join(RAW, 'tk-cache', file), 'utf8')) as { versions: { language: string; versionTitle: string; text: string[] }[] };
-  const he = versions.find((v) => v.language === 'he')!;
-  const en = english.segments[ref]!;
-  return { he: plain(cleanHebrewText(he.text[line - 1])), en: plain(cleanText(en.text)), editions: [he.versionTitle, en.versionTitle] };
+  return { he: text('he'), en: text('en'), editions: [file.editions.he.versionTitle, file.editions.en.versionTitle] };
 };
 
 const SOURCES: Record<string, { lines: Record<string, Source>; views: Record<string, Source> }> = {
-  'shabbat-39a': {
-    lines: { main: fromCache('shabbat/talmud-texts/bavli-39a.json', 5, 'Shabbat 39a:5') },
-    views: { yerushalmi: fromCache('shabbat/talmud-texts/yerushalmi-3-3.json', 6, 'Jerusalem Talmud Shabbat 3:3:6') },
-  },
-  'berakhot-33b': {
-    lines: { main: fromBuilt('bavli/33b.json', [21, 22]) },
-    views: { yerushalmi: fromBuilt('yerushalmi/9-1.json', [6]) },
-  },
-  'shabbat-149b': {
-    lines: { main: fromCache('shabbat/talmud-texts/bavli-149b.json', 2, 'Shabbat 149b:2') },
-    views: { yerushalmi: fromCache('bava-metzia/talmud-texts/yerushalmi-5-5.json', 8, 'Jerusalem Talmud Bava Metzia 5:5:8') },
-  },
-  'berakhot-30a': {
-    lines: { baraita: fromBuilt('bavli/30a.json', [9]), mishnah: fromBuilt('bavli/30a.json', [17]) },
-    views: {
-      yerushalmi: fromBuilt('yerushalmi/4-5.json', [4, 5]),
-      tosefta: fromBuilt('snippets/Tosefta_Berakhot_3.16.json', [16]),
-      midrash: fromBuilt('snippets/Shir_HaShirim_Rabbah_4.4.8.json', [8]),
-      mishnah: fromBuilt('yerushalmi/4-6.json', [1]),
-    },
+  'berakhot-21b': {
+    lines: { main: fromBuilt('bavli/21b.json', [2]) },
+    views: { yerushalmi: fromBuilt('yerushalmi/3-2.json', [4]) },
   },
 };
 
 describe('Home preview data (D-045, D-082)', () => {
-  it('holds the four passages, in order, with their real lines and parallel ids', () => {
+  it('holds Berakhot 21b:2 beside Yerushalmi Berakhot 3:2:4 with its real reader link', () => {
     expect(HOME_PREVIEWS.map((p) => [talmudRefLabel('bavli', p.sectionId, null, 'en', p.tractate), p.topic.en, p.topic.he])).toEqual([
-      ['Shabbat 39a', 'Heat from the sun', 'תולדות החמה'],
-      ['Berakhot 33b', 'Praises in prayer', 'שבחים בתפילה'],
-      ['Shabbat 149b', 'Interest within a household', 'ריבית בבני הבית'],
-      ['Berakhot 30a', 'Direction of prayer', 'כיוון התפילה'],
+      ['Berakhot 21b', 'Entering a synagogue', 'הנכנס לבית הכנסת'],
     ]);
     expect(HOME_PREVIEWS.flatMap((p) => p.views.map((v) => previewReaderPath(p, p.lines[v.line]!.span, v.entry.id, v.entry.category)))).toEqual([
-      '/bavli/shabbat/39a?span=5&parallel=p-shabbat-39a.5--jerusalem-talmud-shabbat-3.3.6&cat=direct-talmud',
-      '/bavli/berakhot/33b?span=21-22&parallel=p-b-33b.21_22--y-9.1.6&cat=direct-talmud',
-      '/bavli/shabbat/149b?span=2&parallel=p-shabbat-149b.2--jerusalem-talmud-bava-metzia-5.5.8&cat=direct-talmud',
-      '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--y-4.5.4_5&cat=direct-talmud',
-      '/bavli/berakhot/30a?span=9&parallel=p-b-30a.8_9--tosefta-berakhot-3.16&cat=tosefta',
-      '/bavli/berakhot/30a?span=9&parallel=p-b-30a.9--shir-hashirim-rabbah-4.4.8&cat=midrash',
-      '/bavli/berakhot/30a?span=17&parallel=p-b-30a.17--y-4.6.1&cat=shared-mishnah',
+      '/bavli/berakhot/21b?span=2&parallel=p-b-21b.2--y-3.2.4&cat=direct-talmud',
     ]);
   });
 
@@ -117,18 +75,12 @@ describe('Home preview data (D-045, D-082)', () => {
   it('shows the source line of the built entry, in English and in Hebrew', () => {
     const lines = (lang: 'en' | 'he') => HOME_PREVIEWS.flatMap((p) => p.views.map((v) => entrySources(v.entry, lang).map((s) => s.shortLabel).join(' · ')));
     expect(lines('en')).toEqual([
-      'Sefaria link index · Tosefta Kifshutah 2:22 · Yefeh Einayim · Mareh HaPanim 3:3',
-      'Sefaria link index (Mesorat HaShas link) · Yefeh Einayim · Mareh HaPanim 9:1',
-      'Yefeh Einayim',
-      'Yefeh Einayim · Mareh HaPanim 4:5',
-      'Sefaria link index (Mesorat HaShas link) · Tosefta Kifshutah 3:16',
-      'Sefaria link index (Mesorat HaShas link)',
-      'Shared Mishnah mapping',
+      'Sefaria link index (related passage) · Yefeh Einayim · Mareh HaPanim 3:2',
     ]);
     for (const s of lines('he')) expect(s).toMatch(/^[^A-Za-z]+$/);
   });
 
-  it('counts every parallel on each amud, and links each other category to a real one', () => {
+  it('counts every parallel on the amud, and links each other category to a real one', () => {
     for (const p of HOME_PREVIEWS) {
       const entries = entriesOf(p);
       const counts: Record<string, number> = {};
@@ -166,26 +118,20 @@ describe('Home preview data (D-045, D-082)', () => {
         if (v.entry.targetRef.corpus === 'yerushalmi') expect(src.views[v.id]!.editions).toEqual([GUGGENHEIMER_HE, GUGGENHEIMER_EN]);
       }
     }
-    // The licences recorded with the saved English
-    for (const s of Object.values(english.segments)) expect(s.license).toBe(s.versionTitle === DAVIDSON_EN ? 'CC-BY-NC' : 'CC-BY');
   });
 
   it('is highlighted exactly where the reader highlights the full pair behind the link', () => {
-    const low: string[] = [];
     for (const p of HOME_PREVIEWS) {
       for (const v of p.views) {
-        // What the reader compares on opening the link: the whole lines of `span` with the whole target passage
         const full = diffHebrewLines([SOURCES[p.id]!.lines[v.line]!.he], [SOURCES[p.id]!.views[v.id]!.he]);
         expect(v.lowOverlap, `${p.id} ${v.id}: overlap ${full.overlap}`).toBe(full.lowOverlap);
-        if (v.lowOverlap) low.push(`${p.id} ${v.id}`);
-        // A highlighted card needs real marks: its excerpts must clear the same threshold
-        else expect(diffHebrewLines([p.lines[v.line]!.he], [v.he]).lowOverlap, `${p.id} ${v.id} excerpt`).toBe(false);
+        expect(v.lowOverlap).toBe(false);
+        expect(diffHebrewLines([p.lines[v.line]!.he], [v.he]).lowOverlap, `${p.id} ${v.id} excerpt`).toBe(false);
       }
     }
-    expect(low).toEqual(['berakhot-33b yerushalmi', 'shabbat-149b yerushalmi']);
   });
 
-  it('keeps every Hebrew-interface string Latin-free, and names passages by topic or citation only', () => {
+  it('keeps every Hebrew-interface string Latin-free, and names the passage by topic or citation only', () => {
     for (const p of HOME_PREVIEWS) {
       const he = [p.topic.he, talmudRefLabel('bavli', p.sectionId, null, 'he', p.tractate), ...p.views.flatMap((v) => [v.pill?.he ?? '', citationLabel(v.entry, 'he')])];
       for (const s of he) expect(s).not.toMatch(/[A-Za-z]/);

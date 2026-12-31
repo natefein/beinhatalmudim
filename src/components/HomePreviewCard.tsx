@@ -1,15 +1,17 @@
-// Home Screen preview of the reader (D-044, D-045, D-082): four passages, each beside its parallel, with working
-// Bilingual / Hebrew / Diff toggles and the parallel's own source line. Citations, sources, links and Diff marks come from the
-// same functions as the reader. Static data from src/app/homePreview.ts (zero network on `/`), and no commentary (D-081).
+// Home Screen preview of the reader (D-044, D-045, D-082): Bavli Berakhot 21b:2 beside Yerushalmi Berakhot 3:2:4,
+// with working Bilingual / Hebrew / Diff toggles and the parallel's own provenance badges. Citations, sources, links and
+// Diff marks come from the same functions as the reader. Static data from src/app/homePreview.ts (zero network on `/`),
+// and no commentary (D-081).
 
 import { type KeyboardEvent, type MouseEvent, useId, useMemo, useRef, useState } from 'react';
 
 import { glyphFor } from '../app/categories';
 import { HOME_PREVIEWS, type PreviewRailRow, type PreviewViewId, previewReaderPath } from '../app/homePreview';
-import { citationLabel, entrySources, talmudRefLabel, useI18n } from '../app/i18n';
+import { citationLabel, talmudRefLabel, useI18n } from '../app/i18n';
 import { diffHebrewLines } from '../core/hebrewDiff';
 import type { ParallelCategory } from '../core/types';
 import { CategoryBadge } from './CategoryBadge';
+import { ProvenanceCredits } from './ProvenanceBadges';
 import { SafeDiffHtml, SafeHtml } from './SafeHtml';
 
 const CATEGORY_COLOR: Record<ParallelCategory, { color: string; tint: string }> = {
@@ -103,29 +105,35 @@ export function HomePreviewCard({ onOpenReaderPath }: { onOpenReaderPath: (path:
       dir="ltr"
       className="m-0 overflow-hidden rounded-2xl border border-rule bg-white shadow-[0_30px_70px_rgba(0,0,0,0.18)]"
     >
-      <div role="tablist" aria-label={t.homePreviewPassages} dir={dir} onKeyDown={onTabKey} className="grid grid-cols-2 gap-px border-b border-rule bg-rule lg:grid-cols-4">
-        {HOME_PREVIEWS.map((p, i) => (
-          <button
-            key={p.id}
-            ref={(el) => {
-              tabRefs.current[i] = el;
-            }}
-            type="button"
-            role="tab"
-            id={`${uid}-tab-${i}`}
-            aria-selected={i === index}
-            aria-controls={`${uid}-panel`}
-            tabIndex={i === index ? 0 : -1}
-            onClick={() => select(i)}
-            className="flex min-h-14 flex-col items-start justify-center gap-0.5 border-t-[3px] border-transparent bg-chrome px-4 py-2 text-start transition-colors hover:bg-white focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ink aria-selected:border-ink aria-selected:bg-white sm:px-5"
-          >
-            <span className="text-sm font-semibold text-ink">{amud(p)}</span>
-            <span className="text-[13px] leading-snug text-ink-soft">{p.topic[lang]}</span>
-          </button>
-        ))}
-      </div>
+      {HOME_PREVIEWS.length > 1 && (
+        <div role="tablist" aria-label={t.homePreviewPassages} dir={dir} onKeyDown={onTabKey} className="grid grid-cols-2 gap-px border-b border-rule bg-rule lg:grid-cols-4">
+          {HOME_PREVIEWS.map((p, i) => (
+            <button
+              key={p.id}
+              ref={(el) => {
+                tabRefs.current[i] = el;
+              }}
+              type="button"
+              role="tab"
+              id={`${uid}-tab-${i}`}
+              aria-selected={i === index}
+              aria-controls={`${uid}-panel`}
+              tabIndex={i === index ? 0 : -1}
+              onClick={() => select(i)}
+              className="flex min-h-14 flex-col items-start justify-center gap-0.5 border-t-[3px] border-transparent bg-chrome px-4 py-2 text-start transition-colors hover:bg-white focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ink aria-selected:border-ink aria-selected:bg-white sm:px-5"
+            >
+              <span className="text-sm font-semibold text-ink">{amud(p)}</span>
+              <span className="text-[13px] leading-snug text-ink-soft">{p.topic[lang]}</span>
+            </button>
+          ))}
+        </div>
+      )}
 
-      <div role="tabpanel" id={`${uid}-panel`} aria-labelledby={`${uid}-tab-${index}`}>
+      <div
+        {...(HOME_PREVIEWS.length > 1
+          ? { role: 'tabpanel', id: `${uid}-panel`, 'aria-labelledby': `${uid}-tab-${index}` }
+          : {})}
+      >
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-rule px-5 py-2.5 text-[13px] text-ink-soft">
           <span dir={dir} className="font-semibold text-ink">
             {amud(passage)} <span className="font-medium text-muted">· {t.homePreviewLines(line.span[0], line.span[1])}</span>
@@ -212,12 +220,10 @@ export function HomePreviewCard({ onOpenReaderPath }: { onOpenReaderPath: (path:
               <Hebrew text={view.he} unique={marks?.companion ?? null} />
             </div>
             {bilingual && <SafeHtml as="p" dir="ltr" lang="en" className="en-text m-0" html={view.en} />}
-            <p data-preview-source dir={dir} className="m-0 text-xs text-ink-soft">
-              <span className="font-semibold">{t.homePreviewSource}:</span>{' '}
-              {entrySources(view.entry, lang)
-                .map((s) => s.shortLabel)
-                .join(' · ')}
-            </p>
+            <div data-preview-source dir={dir} className="flex flex-wrap items-center gap-1.5 text-xs text-ink-soft">
+              <span className="font-semibold">{t.homePreviewSource}:</span>
+              <ProvenanceCredits entry={view.entry} placement="card" />
+            </div>
             <a
               {...inReader(previewReaderPath(passage, line.span, view.entry.id, view.entry.category))}
               aria-label={`${t.connectionsOpenReader}: ${amud(passage)}`}
