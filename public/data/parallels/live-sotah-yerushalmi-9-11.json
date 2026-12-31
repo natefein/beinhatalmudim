@@ -130,7 +130,46 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah_(Lieberman).13.10",
     "reverseId": null,
-    "snippetId": "Tosefta Sotah (Lieberman) 13:10"
+    "snippetId": "Tosefta Sotah (Lieberman) 13:10",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sotah 13:10:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sotah.13.10.5"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-sotah-9.11.5--sotah-48a.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "9:11",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Sotah 9:11:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "48a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Sotah 48a:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.48a.7",
+    "reverseId": "p-sotah-48a.7--jerusalem-talmud-sotah-9.11.5",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Sotah 13:9:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sotah.13.9.1"
   },
   {
     "id": "p-jerusalem-talmud-sotah-9.11.5--tosefta-sotah-lieberman-13.9",
@@ -162,7 +201,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah_(Lieberman).13.9",
     "reverseId": null,
-    "snippetId": "Tosefta Sotah (Lieberman) 13:9"
+    "snippetId": "Tosefta Sotah (Lieberman) 13:9",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sotah 13:9:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sotah.13.9.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-sotah-9.11.5--tosefta-sotah-lieberman-3.9",
@@ -227,6 +273,38 @@
     "sefariaUrl": "https://www.sefaria.org/Esther_Rabbah.10.1",
     "reverseId": null,
     "snippetId": "Esther Rabbah 10:1"
+  },
+  {
+    "id": "p-jerusalem-talmud-sotah-9.11.6--sotah-48a.8_9",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "9:11",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Jerusalem Talmud Sotah 9:11:6"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "48a",
+      "startSegment": 8,
+      "endSegment": 9,
+      "canonicalRef": "Sotah 48a:8-9"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.48a.8-9",
+    "reverseId": "p-sotah-48a.8_9--jerusalem-talmud-sotah-9.11.6",
+    "snippetId": null,
+    "provenance": "tosefta-kifshutah",
+    "provenanceRef": "Tosefta Kifshutah on Sotah 13:10:1",
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sotah.13.10.1"
   },
   {
     "id": "p-jerusalem-talmud-sotah-9.11.6_7--tosefta-sotah-lieberman-13.10",

@@ -101,7 +101,39 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sotah.8.9.2"
   },
   {
-    "id": "p-jerusalem-talmud-sotah-7.4.2--sotah-37a.1_11",
+    "id": "p-jerusalem-talmud-sotah-7.4.2--chullin-24b.7",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "7:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Sotah 7:4:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Chullin",
+      "sectionId": "24b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Chullin 24b:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Chullin.24b.7",
+    "reverseId": "p-chullin-24b.7--jerusalem-talmud-sotah-7.4.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Sotah 7:4:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.7.4.2"
+  },
+  {
+    "id": "p-jerusalem-talmud-sotah-7.4.2--sotah-37a.7_8",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sotah",
@@ -114,9 +146,9 @@
       "corpus": "bavli",
       "book": "Sotah",
       "sectionId": "37a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Sotah 37a:1-11"
+      "startSegment": 7,
+      "endSegment": 8,
+      "canonicalRef": "Sotah 37a:7-8"
     },
     "category": "direct-talmud",
     "sources": [
@@ -127,9 +159,48 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sotah.37a.1-11",
-    "reverseId": "p-sotah-37a.1_11--jerusalem-talmud-sotah-7.4.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Sotah.37a.7-8",
+    "reverseId": "p-sotah-37a.7_8--jerusalem-talmud-sotah-7.4.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sotah 8:9:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sotah.8.9.4"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-sotah-7.4.2--yevamot-86b.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "7:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Sotah 7:4:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Yevamot",
+      "sectionId": "86b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Yevamot 86b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Yevamot.86b.1",
+    "reverseId": "p-yevamot-86b.1--jerusalem-talmud-sotah-7.4.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Sotah 7:4:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.7.4.2"
   },
   {
     "id": "p-jerusalem-talmud-sotah-7.4.2--tosefta-sotah-lieberman-8.8",
@@ -193,10 +264,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah_(Lieberman).8.9",
     "reverseId": null,
-    "snippetId": "Tosefta Sotah (Lieberman) 8:9"
+    "snippetId": "Tosefta Sotah (Lieberman) 8:9",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sotah 8:9:4",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sotah.8.9.4"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-sotah-7.4.3--sotah-37b.1_13",
+    "id": "p-jerusalem-talmud-sotah-7.4.3--sotah-37b.10_12",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sotah",
@@ -209,9 +287,9 @@
       "corpus": "bavli",
       "book": "Sotah",
       "sectionId": "37b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Sotah 37b:1-13"
+      "startSegment": 10,
+      "endSegment": 12,
+      "canonicalRef": "Sotah 37b:10-12"
     },
     "category": "direct-talmud",
     "sources": [
@@ -222,43 +300,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sotah.37b.1-13",
-    "reverseId": "p-sotah-37b.1_13--jerusalem-talmud-sotah-7.4.3",
+    "sefariaUrl": "https://www.sefaria.org/Sotah.37b.10-12",
+    "reverseId": "p-sotah-37b.10_12--jerusalem-talmud-sotah-7.4.3",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-sotah-7.4.4--sotah-27b.1_15",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sotah",
-      "sectionId": "7:4",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Sotah 7:4:4"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Sotah",
-      "sectionId": "27b",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Sotah 27b:1-15"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sotah.27b.1-15",
-    "reverseId": "p-sotah-27b.1_15--jerusalem-talmud-sotah-7.4.4",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-sotah-7.4.4--sotah-37a.1_11",
+    "id": "p-jerusalem-talmud-sotah-7.4.4--sotah-37a.11",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sotah",
@@ -271,9 +318,9 @@
       "corpus": "bavli",
       "book": "Sotah",
       "sectionId": "37a",
-      "startSegment": 1,
+      "startSegment": 11,
       "endSegment": 11,
-      "canonicalRef": "Sotah 37a:1-11"
+      "canonicalRef": "Sotah 37a:11"
     },
     "category": "direct-talmud",
     "sources": [
@@ -284,8 +331,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sotah.37a.1-11",
-    "reverseId": "p-sotah-37a.1_11--jerusalem-talmud-sotah-7.4.4",
+    "sefariaUrl": "https://www.sefaria.org/Sotah.37a.11",
+    "reverseId": "p-sotah-37a.11--jerusalem-talmud-sotah-7.4.4",
     "snippetId": null,
     "alsoAttestedBy": [
       {
@@ -296,7 +343,7 @@
     ]
   },
   {
-    "id": "p-jerusalem-talmud-sotah-7.4.4--sotah-48a.1_22",
+    "id": "p-jerusalem-talmud-sotah-7.4.4--sotah-37b.5_6",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sotah",
@@ -308,23 +355,22 @@
     "targetRef": {
       "corpus": "bavli",
       "book": "Sotah",
-      "sectionId": "48a",
-      "startSegment": 1,
-      "endSegment": 22,
-      "canonicalRef": "Sotah 48a:1-22"
+      "sectionId": "37b",
+      "startSegment": 5,
+      "endSegment": 6,
+      "canonicalRef": "Sotah 37b:5-6"
     },
     "category": "direct-talmud",
     "sources": [
       "direct-talmud"
     ],
-    "linkTypes": [
-      ""
-    ],
+    "linkTypes": [],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sotah.48a.1-22",
-    "reverseId": "p-sotah-48a.1_22--jerusalem-talmud-sotah-7.4.4",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Sotah.37b.5-6",
+    "reverseId": "p-sotah-37b.5_6--jerusalem-talmud-sotah-7.4.4",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
     "id": "p-jerusalem-talmud-sotah-7.4.4--tosefta-sotah-lieberman-8.10_11",
@@ -362,11 +408,16 @@
         "source": "tosefta-kifshutah",
         "ref": "Tosefta Kifshutah on Sotah 8:10:1",
         "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sotah.8.10.1"
+      },
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sotah 7:4:4:2",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sotah.7.4.4.2"
       }
     ]
   },
   {
-    "id": "p-jerusalem-talmud-sotah-7.4.7--pesachim-53b.1_14",
+    "id": "p-jerusalem-talmud-sotah-7.4.7--pesachim-53b.9",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sotah",
@@ -379,9 +430,9 @@
       "corpus": "bavli",
       "book": "Pesachim",
       "sectionId": "53b",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Pesachim 53b:1-14"
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Pesachim 53b:9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -392,8 +443,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Pesachim.53b.1-14",
-    "reverseId": "p-pesachim-53b.1_14--jerusalem-talmud-sotah-7.4.7",
+    "sefariaUrl": "https://www.sefaria.org/Pesachim.53b.9",
+    "reverseId": "p-pesachim-53b.9--jerusalem-talmud-sotah-7.4.7",
     "snippetId": null
   },
   {
@@ -459,6 +510,38 @@
     "snippetId": "Vayikra Rabbah 25:1"
   },
   {
+    "id": "p-jerusalem-talmud-sotah-7.4.8--sotah-36a.2",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "7:4",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Jerusalem Talmud Sotah 7:4:8"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "36a",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Sotah 36a:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Sotah.36a.2",
+    "reverseId": "p-sotah-36a.2--jerusalem-talmud-sotah-7.4.8",
+    "snippetId": null,
+    "provenance": "mareh-hapanim",
+    "provenanceRef": "Mareh HaPanim on Jerusalem Talmud Sotah 7:4:8:1",
+    "provenanceUrl": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sotah.7.4.8.1"
+  },
+  {
     "id": "p-jerusalem-talmud-sotah-7.4.8--tosefta-sotah-lieberman-8.9",
     "sourceRef": {
       "corpus": "yerushalmi",
@@ -488,10 +571,17 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah_(Lieberman).8.9",
     "reverseId": null,
-    "snippetId": "Tosefta Sotah (Lieberman) 8:9"
+    "snippetId": "Tosefta Sotah (Lieberman) 8:9",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Sotah 8:9:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Sotah.8.9.2"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-sotah-7.4.9--sotah-36a.1_14",
+    "id": "p-jerusalem-talmud-sotah-7.4.9--sotah-36a.11_13",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sotah",
@@ -504,9 +594,9 @@
       "corpus": "bavli",
       "book": "Sotah",
       "sectionId": "36a",
-      "startSegment": 1,
-      "endSegment": 14,
-      "canonicalRef": "Sotah 36a:1-14"
+      "startSegment": 11,
+      "endSegment": 13,
+      "canonicalRef": "Sotah 36a:11-13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -517,12 +607,19 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sotah.36a.1-14",
-    "reverseId": "p-sotah-36a.1_14--jerusalem-talmud-sotah-7.4.9",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Sotah.36a.11-13",
+    "reverseId": "p-sotah-36a.11_13--jerusalem-talmud-sotah-7.4.9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sotah 7:4:9:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sotah.7.4.9.1"
+      }
+    ]
   },
   {
-    "id": "p-jerusalem-talmud-sotah-7.4.9--sotah-36b.1_23",
+    "id": "p-jerusalem-talmud-sotah-7.4.9--sotah-36b.1_2",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Sotah",
@@ -536,8 +633,8 @@
       "book": "Sotah",
       "sectionId": "36b",
       "startSegment": 1,
-      "endSegment": 23,
-      "canonicalRef": "Sotah 36b:1-23"
+      "endSegment": 2,
+      "canonicalRef": "Sotah 36b:1-2"
     },
     "category": "direct-talmud",
     "sources": [
@@ -548,8 +645,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Sotah.36b.1-23",
-    "reverseId": "p-sotah-36b.1_23--jerusalem-talmud-sotah-7.4.9",
+    "sefariaUrl": "https://www.sefaria.org/Sotah.36b.1-2",
+    "reverseId": "p-sotah-36b.1_2--jerusalem-talmud-sotah-7.4.9",
     "snippetId": null
   },
   {

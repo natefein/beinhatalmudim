@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-rosh-hashanah-3a.1--jerusalem-talmud-sotah-1.10.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Rosh Hashanah",
+      "sectionId": "3a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Rosh Hashanah 3a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "1:10",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Sotah 1:10:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      "related passage"
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.1.10.4",
+    "reverseId": "p-jerusalem-talmud-sotah-1.10.4--rosh-hashanah-3a.1",
+    "snippetId": null
+  },
+  {
     "id": "p-rosh-hashanah-3a.1--seder-olam-rabbah-9.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -156,37 +187,6 @@
     "sefariaUrl": "https://www.sefaria.org/Shir_HaShirim_Rabbah.4.5.2",
     "reverseId": null,
     "snippetId": "Shir HaShirim Rabbah 4:5:2"
-  },
-  {
-    "id": "p-rosh-hashanah-3a.1_16--jerusalem-talmud-sotah-1.10.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Rosh Hashanah",
-      "sectionId": "3a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Rosh Hashanah 3a:1-16"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sotah",
-      "sectionId": "1:10",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Sotah 1:10:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      "related passage"
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.1.10.4",
-    "reverseId": "p-jerusalem-talmud-sotah-1.10.4--rosh-hashanah-3a.1_16",
-    "snippetId": null
   },
   {
     "id": "p-rosh-hashanah-3a.8_10--jerusalem-talmud-rosh-hashanah-1.1.2",

@@ -1,5 +1,36 @@
 [
   {
+    "id": "p-ketubot-60b.1_2--jerusalem-talmud-sotah-4.3.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Ketubot",
+      "sectionId": "60b",
+      "startSegment": 1,
+      "endSegment": 2,
+      "canonicalRef": "Ketubot 60b:1-2"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "4:3",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Sotah 4:3:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.4.3.3",
+    "reverseId": "p-jerusalem-talmud-sotah-4.3.3--ketubot-60b.1_2",
+    "snippetId": null
+  },
+  {
     "id": "p-ketubot-60b.1_2--tosefta-niddah-2.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -63,45 +94,14 @@
     "snippetId": null
   },
   {
-    "id": "p-ketubot-60b.1_15--jerusalem-talmud-sotah-4.3.3",
+    "id": "p-ketubot-60b.3--jerusalem-talmud-sotah-4.3.4",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Ketubot",
       "sectionId": "60b",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Ketubot 60b:1-15"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sotah",
-      "sectionId": "4:3",
       "startSegment": 3,
       "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Sotah 4:3:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.4.3.3",
-    "reverseId": "p-jerusalem-talmud-sotah-4.3.3--ketubot-60b.1_15",
-    "snippetId": null
-  },
-  {
-    "id": "p-ketubot-60b.1_15--jerusalem-talmud-sotah-4.3.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Ketubot",
-      "sectionId": "60b",
-      "startSegment": 1,
-      "endSegment": 15,
-      "canonicalRef": "Ketubot 60b:1-15"
+      "canonicalRef": "Ketubot 60b:3"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -121,7 +121,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.4.3.4",
-    "reverseId": "p-jerusalem-talmud-sotah-4.3.4--ketubot-60b.1_15",
+    "reverseId": "p-jerusalem-talmud-sotah-4.3.4--ketubot-60b.3",
     "snippetId": null
   },
   {

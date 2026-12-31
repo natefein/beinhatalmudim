@@ -1,5 +1,37 @@
 [
   {
+    "id": "p-sotah-31a.1--jerusalem-talmud-sotah-5.4.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "31a",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Sotah 31a:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "5:4",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Sotah 5:4:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.5.4.2",
+    "reverseId": "p-jerusalem-talmud-sotah-5.4.2--sotah-31a.1",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Sotah 5:4:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.5.4.2"
+  },
+  {
     "id": "p-sotah-31a.1--tosefta-sotah-6.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -30,37 +62,6 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Sotah.6.2",
     "reverseId": null,
     "snippetId": "Tosefta Sotah 6:2"
-  },
-  {
-    "id": "p-sotah-31a.1_20--jerusalem-talmud-sotah-5.4.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Sotah",
-      "sectionId": "31a",
-      "startSegment": 1,
-      "endSegment": 20,
-      "canonicalRef": "Sotah 31a:1-20"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sotah",
-      "sectionId": "5:4",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Sotah 5:4:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.5.4.2",
-    "reverseId": "p-jerusalem-talmud-sotah-5.4.2--sotah-30b.1_17",
-    "snippetId": null
   },
   {
     "id": "p-sotah-31a.6--tosefta-sotah-6.1",

@@ -62,37 +62,6 @@
     "snippetId": null
   },
   {
-    "id": "p-sanhedrin-30b.1_26--jerusalem-talmud-sotah-1.1.10",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Sanhedrin",
-      "sectionId": "30b",
-      "startSegment": 1,
-      "endSegment": 26,
-      "canonicalRef": "Sanhedrin 30b:1-26"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Sotah",
-      "sectionId": "1:1",
-      "startSegment": 10,
-      "endSegment": 10,
-      "canonicalRef": "Jerusalem Talmud Sotah 1:1:10"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.1.1.10",
-    "reverseId": "p-jerusalem-talmud-sotah-1.1.10--sanhedrin-30b.1_26",
-    "snippetId": null
-  },
-  {
     "id": "p-sanhedrin-30b.9_10--jerusalem-talmud-ketubot-2.4.6",
     "sourceRef": {
       "corpus": "bavli",
@@ -123,6 +92,44 @@
     "provenance": "guggenheimer",
     "provenanceRef": "Guggenheimer on Jerusalem Talmud Ketubot 2:4:6",
     "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Ketubot.2.4.6"
+  },
+  {
+    "id": "p-sanhedrin-30b.10--jerusalem-talmud-sotah-1.1.10",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "30b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Sanhedrin 30b:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "1:1",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Jerusalem Talmud Sotah 1:1:10"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.1.1.10",
+    "reverseId": "p-jerusalem-talmud-sotah-1.1.10--sanhedrin-30b.10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sotah 1:1:10:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sotah.1.1.10.1"
+      }
+    ]
   },
   {
     "id": "p-sanhedrin-30b.12_13--bava-batra-56b.5_6",

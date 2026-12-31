@@ -36,6 +36,7 @@ const TRACTATES = [
   { decision: 'D-111', book: 'Ketubot', bookHe: 'כתובות', pairs: byTractate('ketubot'), counts: { reanchored: 81, dropped: 30, added: 45, berakhot: 0, rejected: 27 } },
   { decision: 'D-112', book: 'Nedarim', bookHe: 'נדרים', pairs: byTractate('nedarim'), counts: { reanchored: 56, dropped: 18, added: 9, berakhot: 7, rejected: 29 } },
   { decision: 'D-113', book: 'Nazir', bookHe: 'נזיר', pairs: byTractate('nazir'), counts: { reanchored: 46, dropped: 29, added: 18, berakhot: 2, rejected: 29 } },
+  { decision: 'D-114', book: 'Sotah', bookHe: 'סוטה', pairs: byTractate('sotah'), counts: { reanchored: 106, dropped: 62, added: 40, berakhot: 4, rejected: 42 } },
 ];
 const pesachim = byTractate('pesachim');
 const eruvin = byTractate('eruvin');
@@ -80,8 +81,8 @@ const both = (bavli: string, yerushalmi: string) => {
 };
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
-/** Bavli Berakhot lines whose link another commentary confirms (D-091, D-092, D-102, D-105, D-112, D-113). */
-const CONFIRMED: Record<string, string[]> = { 'Berakhot 31b:15': ['tosefta-kifshutah'], 'Berakhot 9a:23-24': ['mareh-hapanim', 'tosefta-kifshutah'], 'Berakhot 29a:22-24|Jerusalem Talmud Taanit 1:1:7': ['mareh-hapanim'], 'Berakhot 21a:3-6|Jerusalem Talmud Megillah 4:1:11': ['mareh-hapanim'], 'Berakhot 47a:10-11|Jerusalem Talmud Megillah 1:9:20': ['tosefta-kifshutah'], 'Berakhot 14a:7-10|Jerusalem Talmud Nedarim 8:1:6': ['mareh-hapanim'], 'Berakhot 48a:5-7|Jerusalem Talmud Nazir 5:3:4': ['mareh-hapanim'] };
+/** Bavli Berakhot lines whose link another commentary confirms (D-091, D-092, D-102, D-105, D-112, D-113, D-114). */
+const CONFIRMED: Record<string, string[]> = { 'Berakhot 31b:15': ['tosefta-kifshutah'], 'Berakhot 9a:23-24': ['mareh-hapanim', 'tosefta-kifshutah'], 'Berakhot 29a:22-24|Jerusalem Talmud Taanit 1:1:7': ['mareh-hapanim'], 'Berakhot 21a:3-6|Jerusalem Talmud Megillah 4:1:11': ['mareh-hapanim'], 'Berakhot 47a:10-11|Jerusalem Talmud Megillah 1:9:20': ['tosefta-kifshutah'], 'Berakhot 14a:7-10|Jerusalem Talmud Nedarim 8:1:6': ['mareh-hapanim'], 'Berakhot 48a:5-7|Jerusalem Talmud Nazir 5:3:4': ['mareh-hapanim'], 'Berakhot 50a:12|Jerusalem Talmud Sotah 5:4:2': ['tosefta-kifshutah'] };
 
 describe.each(TRACTATES)('Yerushalmi $book and other Bavli tractates ($decision)', ({ book, bookHe, pairs, counts }) => {
   it('settles each reference once, with a code and a reason for every one that is not linked', () => {

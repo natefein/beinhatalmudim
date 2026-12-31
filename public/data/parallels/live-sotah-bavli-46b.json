@@ -1,13 +1,52 @@
 [
   {
-    "id": "p-sotah-46b.1_24--jerusalem-talmud-sotah-9.6.2",
+    "id": "p-sotah-46b.1--jerusalem-talmud-sotah-9.5.7",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Sotah",
       "sectionId": "46b",
       "startSegment": 1,
-      "endSegment": 24,
-      "canonicalRef": "Sotah 46b:1-24"
+      "endSegment": 1,
+      "canonicalRef": "Sotah 46b:1"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Sotah",
+      "sectionId": "9:5",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Sotah 9:5:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.9.5.7",
+    "reverseId": "p-jerusalem-talmud-sotah-9.5.7--sotah-46b.1",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Sotah 9:5:7",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.9.5.7",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Sotah 9:5:7:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Sotah.9.5.7.1"
+      }
+    ]
+  },
+  {
+    "id": "p-sotah-46b.9--jerusalem-talmud-sotah-9.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sotah",
+      "sectionId": "46b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Sotah 46b:9"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,7 +66,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sotah.9.6.2",
-    "reverseId": "p-jerusalem-talmud-sotah-9.6.2--sotah-46b.1_24",
+    "reverseId": "p-jerusalem-talmud-sotah-9.6.2--sotah-46b.9",
     "snippetId": null
   },
   {
