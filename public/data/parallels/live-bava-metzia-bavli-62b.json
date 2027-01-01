@@ -1,44 +1,13 @@
 [
   {
-    "id": "p-bava-metzia-62b.1_12--jerusalem-talmud-bava-metzia-5.1.7",
+    "id": "p-bava-metzia-62b.7--jerusalem-talmud-bava-metzia-5.6.4",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Bava Metzia",
       "sectionId": "62b",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Bava Metzia 62b:1-12"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Metzia",
-      "sectionId": "5:1",
       "startSegment": 7,
       "endSegment": 7,
-      "canonicalRef": "Jerusalem Talmud Bava Metzia 5:1:7"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.1.7",
-    "reverseId": "p-jerusalem-talmud-bava-metzia-5.1.7--bava-metzia-62b.1_12",
-    "snippetId": null
-  },
-  {
-    "id": "p-bava-metzia-62b.1_12--jerusalem-talmud-bava-metzia-5.6.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Metzia",
-      "sectionId": "62b",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Bava Metzia 62b:1-12"
+      "canonicalRef": "Bava Metzia 62b:7"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -58,8 +27,15 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.6.4",
-    "reverseId": "p-jerusalem-talmud-bava-metzia-5.6.4--bava-metzia-62b.1_12",
-    "snippetId": null
+    "reverseId": "p-jerusalem-talmud-bava-metzia-5.6.4--bava-metzia-62b.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Metzia 5:6:4:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Metzia.5.6.4.1"
+      }
+    ]
   },
   {
     "id": "p-bava-metzia-62b.7--tosefta-bava-metzia-lieberman-4.23",
@@ -95,6 +71,44 @@
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Bava Metzia 4:23:1",
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Metzia.4.23.1"
+  },
+  {
+    "id": "p-bava-metzia-62b.9--jerusalem-talmud-bava-metzia-5.1.7",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "62b",
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Bava Metzia 62b:9"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "5:1",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 5:1:7"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.5.1.7",
+    "reverseId": "p-jerusalem-talmud-bava-metzia-5.1.7--bava-metzia-62b.9",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Metzia 5:1:7:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Metzia.5.1.7.1"
+      }
+    ]
   },
   {
     "id": "p-bava-metzia-62b.9--tosefta-bava-metzia-lieberman-4.3",

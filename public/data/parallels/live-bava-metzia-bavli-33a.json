@@ -1,13 +1,13 @@
 [
   {
-    "id": "p-bava-metzia-33a.1_19--jerusalem-talmud-bava-metzia-2.10.3",
+    "id": "p-bava-metzia-33a.1--jerusalem-talmud-bava-metzia-2.10.3",
     "sourceRef": {
       "corpus": "bavli",
       "book": "Bava Metzia",
       "sectionId": "33a",
       "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Bava Metzia 33a:1-19"
+      "endSegment": 1,
+      "canonicalRef": "Bava Metzia 33a:1"
     },
     "targetRef": {
       "corpus": "yerushalmi",
@@ -27,38 +27,7 @@
     "note": null,
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.2.10.3",
-    "reverseId": "p-jerusalem-talmud-bava-metzia-2.10.3--bava-metzia-33a.1_19",
-    "snippetId": null
-  },
-  {
-    "id": "p-bava-metzia-33a.1_19--jerusalem-talmud-bava-metzia-2.11.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Metzia",
-      "sectionId": "33a",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Bava Metzia 33a:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Metzia",
-      "sectionId": "2:11",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Bava Metzia 2:11:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.2.11.2",
-    "reverseId": "p-jerusalem-talmud-bava-metzia-2.11.2--bava-metzia-33a.1_19",
+    "reverseId": "p-jerusalem-talmud-bava-metzia-2.10.3--bava-metzia-33a.1",
     "snippetId": null
   },
   {
@@ -91,6 +60,36 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Horayot.3.4.9",
     "reverseId": "p-jerusalem-talmud-horayot-3.4.9--bava-metzia-33a.1_19",
     "snippetId": null
+  },
+  {
+    "id": "p-bava-metzia-33a.5--jerusalem-talmud-bava-metzia-2.10.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "33a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Bava Metzia 33a:5"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "2:10",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 2:10:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.2.10.4",
+    "reverseId": "p-jerusalem-talmud-bava-metzia-2.10.4--bava-metzia-33a.5",
+    "snippetId": null,
+    "provenance": "text-comparison"
   },
   {
     "id": "p-bava-metzia-33a.5--tosefta-bava-metzia-lieberman-2.25",
@@ -189,7 +188,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Bava_Metzia.2.13",
     "reverseId": null,
-    "snippetId": "Tosefta Bava Metzia 2:13"
+    "snippetId": "Tosefta Bava Metzia 2:13",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Bava Metzia 2:13:2",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Metzia.2.13.2"
+      }
+    ]
   },
   {
     "id": "p-bava-metzia-33a.7_9--jerusalem-talmud-bava-metzia-2.11.1",
@@ -254,6 +260,44 @@
     "reverseId": "p-bava-metzia-30a.17--bava-metzia-33a.10",
     "snippetId": null,
     "provenance": "mesorat-hashas"
+  },
+  {
+    "id": "p-bava-metzia-33a.12--jerusalem-talmud-bava-metzia-2.11.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "33a",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Bava Metzia 33a:12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "2:11",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 2:11:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.2.11.2",
+    "reverseId": "p-jerusalem-talmud-bava-metzia-2.11.2--bava-metzia-33a.12",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Metzia 2:11:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Metzia.2.11.2.1"
+      }
+    ]
   },
   {
     "id": "p-bava-metzia-33a.12--tosefta-bava-metzia-2.13",

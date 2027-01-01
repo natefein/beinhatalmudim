@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-bava-metzia-10.6.2--bava-metzia-119a.1_6",
+    "id": "p-jerusalem-talmud-bava-metzia-10.6.2--bava-metzia-119a.3",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Bava Metzia",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Bava Metzia",
       "sectionId": "119a",
-      "startSegment": 1,
-      "endSegment": 6,
-      "canonicalRef": "Bava Metzia 119a:1-6"
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Bava Metzia 119a:3"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,70 +58,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.119a.1-6",
-    "reverseId": "p-bava-metzia-119a.1_6--jerusalem-talmud-bava-metzia-10.6.2",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-bava-metzia-10.6.2--shabbat-39b.1_6",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Metzia",
-      "sectionId": "10:6",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Bava Metzia 10:6:2"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "39b",
-      "startSegment": 1,
-      "endSegment": 6,
-      "canonicalRef": "Shabbat 39b:1-6"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.39b.1-6",
-    "reverseId": "p-shabbat-39b.1_6--jerusalem-talmud-bava-metzia-10.6.2",
-    "snippetId": null
-  },
-  {
-    "id": "p-jerusalem-talmud-bava-metzia-10.6.2--shabbat-7b.1_10",
-    "sourceRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Metzia",
-      "sectionId": "10:6",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Bava Metzia 10:6:2"
-    },
-    "targetRef": {
-      "corpus": "bavli",
-      "book": "Shabbat",
-      "sectionId": "7b",
-      "startSegment": 1,
-      "endSegment": 10,
-      "canonicalRef": "Shabbat 7b:1-10"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.7b.1-10",
-    "reverseId": "p-shabbat-7b.1_10--jerusalem-talmud-bava-metzia-10.6.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.119a.3",
+    "reverseId": "p-bava-metzia-119a.3--jerusalem-talmud-bava-metzia-10.6.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Metzia 10:6:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Metzia.10.6.2.1"
+      }
+    ]
   }
 ]

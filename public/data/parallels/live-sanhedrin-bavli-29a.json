@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-sanhedrin-29a.1_37--jerusalem-talmud-bava-metzia-3.5.1",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Sanhedrin",
-      "sectionId": "29a",
-      "startSegment": 1,
-      "endSegment": 37,
-      "canonicalRef": "Sanhedrin 29a:1-37"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Metzia",
-      "sectionId": "3:5",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Jerusalem Talmud Bava Metzia 3:5:1"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.3.5.1",
-    "reverseId": "p-jerusalem-talmud-bava-metzia-3.5.1--sanhedrin-29a.1_37",
-    "snippetId": null
-  },
-  {
     "id": "p-sanhedrin-29a.1_37--jerusalem-talmud-sanhedrin-3.7.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -438,5 +407,43 @@
     "sefariaUrl": "https://www.sefaria.org/Sifra,_Kedoshim,_Chapter_4.6-7",
     "reverseId": null,
     "snippetId": "Sifra, Kedoshim, Chapter 4 6-7"
+  },
+  {
+    "id": "p-sanhedrin-29a.32--jerusalem-talmud-bava-metzia-3.5.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "29a",
+      "startSegment": 32,
+      "endSegment": 32,
+      "canonicalRef": "Sanhedrin 29a:32"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "3:5",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 3:5:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.3.5.1",
+    "reverseId": "p-jerusalem-talmud-bava-metzia-3.5.1--sanhedrin-29a.32",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Metzia 3:5:1:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Metzia.3.5.1.1"
+      }
+    ]
   }
 ]

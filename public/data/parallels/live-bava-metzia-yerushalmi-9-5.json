@@ -32,7 +32,7 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-bava-metzia-9.5.2--bava-metzia-105b.1_16",
+    "id": "p-jerusalem-talmud-bava-metzia-9.5.2--bava-metzia-105b.14_15",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Bava Metzia",
@@ -45,9 +45,9 @@
       "corpus": "bavli",
       "book": "Bava Metzia",
       "sectionId": "105b",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Bava Metzia 105b:1-16"
+      "startSegment": 14,
+      "endSegment": 15,
+      "canonicalRef": "Bava Metzia 105b:14-15"
     },
     "category": "direct-talmud",
     "sources": [
@@ -58,8 +58,47 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.105b.1-16",
-    "reverseId": "p-bava-metzia-105b.1_16--jerusalem-talmud-bava-metzia-9.5.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.105b.14-15",
+    "reverseId": "p-bava-metzia-105b.14_15--jerusalem-talmud-bava-metzia-9.5.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Metzia 9:5:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Metzia.9.5.2.1"
+      }
+    ]
+  },
+  {
+    "id": "p-jerusalem-talmud-bava-metzia-9.5.2--bava-metzia-106a.13",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "9:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 9:5:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "106a",
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Bava Metzia 106a:13"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.106a.13",
+    "reverseId": "p-bava-metzia-106a.13--jerusalem-talmud-bava-metzia-9.5.2",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Bava Metzia 9:5:2",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.9.5.2"
   }
 ]

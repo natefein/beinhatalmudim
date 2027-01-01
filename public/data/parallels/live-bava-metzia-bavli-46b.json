@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-bava-metzia-46b.1_13--jerusalem-talmud-bava-metzia-4.1.1",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Metzia",
-      "sectionId": "46b",
-      "startSegment": 1,
-      "endSegment": 13,
-      "canonicalRef": "Bava Metzia 46b:1-13"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Metzia",
-      "sectionId": "4:1",
-      "startSegment": 1,
-      "endSegment": 1,
-      "canonicalRef": "Jerusalem Talmud Bava Metzia 4:1:1"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.4.1.1",
-    "reverseId": "p-jerusalem-talmud-bava-metzia-4.1.1--bava-metzia-46b.1_13",
-    "snippetId": null
-  },
-  {
     "id": "p-bava-metzia-46b.6--chullin-83a.14",
     "sourceRef": {
       "corpus": "bavli",
@@ -95,6 +64,38 @@
     "provenance": "mesorat-hashas"
   },
   {
+    "id": "p-bava-metzia-46b.6--jerusalem-talmud-bava-metzia-4.2.5",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "46b",
+      "startSegment": 6,
+      "endSegment": 6,
+      "canonicalRef": "Bava Metzia 46b:6"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "4:2",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 4:2:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.4.2.5",
+    "reverseId": "p-jerusalem-talmud-bava-metzia-4.2.5--bava-metzia-46b.6",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Bava Metzia 4:2:5",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.4.2.5"
+  },
+  {
     "id": "p-bava-metzia-46b.6--jerusalem-talmud-eruvin-7.10.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -124,5 +125,43 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Eruvin.7.10.2",
     "reverseId": "p-jerusalem-talmud-eruvin-7.10.2--bava-metzia-46b.6",
     "snippetId": null
+  },
+  {
+    "id": "p-bava-metzia-46b.10--jerusalem-talmud-bava-metzia-4.1.1",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "46b",
+      "startSegment": 10,
+      "endSegment": 10,
+      "canonicalRef": "Bava Metzia 46b:10"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "4:1",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 4:1:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Metzia.4.1.1",
+    "reverseId": "p-jerusalem-talmud-bava-metzia-4.1.1--bava-metzia-46b.10",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Metzia 4:1:1:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Metzia.4.1.1.1"
+      }
+    ]
   }
 ]

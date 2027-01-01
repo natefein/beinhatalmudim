@@ -64,7 +64,37 @@
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-bava-metzia-7.7.2--kiddushin-19b.1_17",
+    "id": "p-jerusalem-talmud-bava-metzia-7.7.2--bava-metzia-94a.5",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Metzia",
+      "sectionId": "7:7",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Bava Metzia 7:7:2"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Bava Metzia",
+      "sectionId": "94a",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Bava Metzia 94a:5"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.94a.5",
+    "reverseId": "p-bava-metzia-94a.5--jerusalem-talmud-bava-metzia-7.7.2",
+    "snippetId": null,
+    "provenance": "text-comparison"
+  },
+  {
+    "id": "p-jerusalem-talmud-bava-metzia-7.7.2--kiddushin-19b.13",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Bava Metzia",
@@ -77,9 +107,9 @@
       "corpus": "bavli",
       "book": "Kiddushin",
       "sectionId": "19b",
-      "startSegment": 1,
-      "endSegment": 17,
-      "canonicalRef": "Kiddushin 19b:1-17"
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Kiddushin 19b:13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -90,9 +120,16 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Kiddushin.19b.1-17",
-    "reverseId": "p-kiddushin-19b.1_17--jerusalem-talmud-bava-metzia-7.7.2",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Kiddushin.19b.13",
+    "reverseId": "p-kiddushin-19b.13--jerusalem-talmud-bava-metzia-7.7.2",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Metzia 7:7:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Metzia.7.7.2.1"
+      }
+    ]
   },
   {
     "id": "p-jerusalem-talmud-bava-metzia-7.7.2--tosefta-kiddushin-lieberman-3.7",
@@ -159,7 +196,7 @@
     "snippetId": "Tosefta Kiddushin (Lieberman) 3:8"
   },
   {
-    "id": "p-jerusalem-talmud-bava-metzia-7.7.3--bava-metzia-94a.1_16",
+    "id": "p-jerusalem-talmud-bava-metzia-7.7.3--bava-metzia-94a.13",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Bava Metzia",
@@ -172,9 +209,9 @@
       "corpus": "bavli",
       "book": "Bava Metzia",
       "sectionId": "94a",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Bava Metzia 94a:1-16"
+      "startSegment": 13,
+      "endSegment": 13,
+      "canonicalRef": "Bava Metzia 94a:13"
     },
     "category": "direct-talmud",
     "sources": [
@@ -185,12 +222,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.94a.1-16",
-    "reverseId": "p-bava-metzia-94a.1_16--jerusalem-talmud-bava-metzia-7.7.3",
+    "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.94a.13",
+    "reverseId": "p-bava-metzia-94a.13--jerusalem-talmud-bava-metzia-7.7.3",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-bava-metzia-7.7.3--gittin-76a.1_20",
+    "id": "p-jerusalem-talmud-bava-metzia-7.7.3--gittin-76a.20",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Bava Metzia",
@@ -203,9 +240,9 @@
       "corpus": "bavli",
       "book": "Gittin",
       "sectionId": "76a",
-      "startSegment": 1,
+      "startSegment": 20,
       "endSegment": 20,
-      "canonicalRef": "Gittin 76a:1-20"
+      "canonicalRef": "Gittin 76a:20"
     },
     "category": "direct-talmud",
     "sources": [
@@ -216,12 +253,12 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Gittin.76a.1-20",
-    "reverseId": "p-gittin-76a.1_20--jerusalem-talmud-bava-metzia-7.7.3",
+    "sefariaUrl": "https://www.sefaria.org/Gittin.76a.20",
+    "reverseId": "p-gittin-76a.20--jerusalem-talmud-bava-metzia-7.7.3",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-bava-metzia-7.7.3--gittin-84a.1_21",
+    "id": "p-jerusalem-talmud-bava-metzia-7.7.3--gittin-84a.14",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Bava Metzia",
@@ -234,9 +271,9 @@
       "corpus": "bavli",
       "book": "Gittin",
       "sectionId": "84a",
-      "startSegment": 1,
-      "endSegment": 21,
-      "canonicalRef": "Gittin 84a:1-21"
+      "startSegment": 14,
+      "endSegment": 14,
+      "canonicalRef": "Gittin 84a:14"
     },
     "category": "direct-talmud",
     "sources": [
@@ -247,8 +284,8 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Gittin.84a.1-21",
-    "reverseId": "p-gittin-84a.1_21--jerusalem-talmud-bava-metzia-7.7.3",
+    "sefariaUrl": "https://www.sefaria.org/Gittin.84a.14",
+    "reverseId": "p-gittin-84a.14--jerusalem-talmud-bava-metzia-7.7.3",
     "snippetId": null
   },
   {
