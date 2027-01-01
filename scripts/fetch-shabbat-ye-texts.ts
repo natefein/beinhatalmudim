@@ -3,7 +3,7 @@
 //
 //   npx tsx scripts/fetch-shabbat-ye-texts.ts [--offline] [--refetch-errors] [--only <group>[,<group>…]]
 //   groups: bavli, targets, snippets, berakhot, mareh-hapanim, shabbat-commentary, shabbat-cross, pesachim, pesachim-cross,
-//           eruvin-yoma-sukkah, beitzah-rosh-hashanah-taanit, kodashim-mesorat, megillah-moed-katan-chagigah-shekalim, seder-nashim
+//           eruvin-yoma-sukkah, beitzah-rosh-hashanah-taanit, kodashim-mesorat, megillah-moed-katan-chagigah-shekalim, seder-nashim, bava-kamma
 //
 // What it caches (each request once; cached files are skipped, so a re-run makes zero network calls):
 //   1. bavli    — William Davidson Hebrew + English for every Bavli Shabbat amud (2a–157b), so no future Shabbat
@@ -92,7 +92,7 @@ interface SefariaBody {
   versions?: { language?: string; versionTitle?: string; text?: unknown }[];
 }
 interface Job {
-  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross' | 'eruvin-yoma-sukkah' | 'beitzah-rosh-hashanah-taanit' | 'kodashim-mesorat' | 'megillah-moed-katan-chagigah-shekalim' | 'seder-nashim';
+  group: 'bavli' | 'targets' | 'snippets' | 'berakhot' | 'mareh-hapanim' | 'shabbat-commentary' | 'shabbat-cross' | 'pesachim' | 'pesachim-cross' | 'eruvin-yoma-sukkah' | 'beitzah-rosh-hashanah-taanit' | 'kodashim-mesorat' | 'megillah-moed-katan-chagigah-shekalim' | 'seder-nashim' | 'bava-kamma';
   label: string;
   /** Absolute cache path without ".json". */
   base: string;
@@ -862,12 +862,18 @@ const NASHIM: CommentaryTractate[] = [
   { book: 'Kiddushin', chapters: 4, missingChapters: [2, 3, 4], amudim: 'uncached' },
 ];
 
+/** Bava Kamma (D-117, first tractate of Seder Nezikin). Chapters 3 and 7 are already in raw/ye-sources/targets/. */
+const BAVA_KAMMA: CommentaryTractate[] = [
+  { book: 'Bava Kamma', chapters: 10, missingChapters: [1, 2, 4, 5, 6, 8, 9, 10], amudim: 'uncached' },
+];
+
 /** The batches that fetch the notes on a few tractates, and then the pages that the notes cite. */
 const COMMENTARY_BATCHES: { group: Job['group']; tractates: CommentaryTractate[]; pages: string[]; linked?: boolean }[] = [
   { group: 'eruvin-yoma-sukkah', tractates: EYS, pages: [...EYS_LINKED, ...EYS_NEXT] },
   { group: 'beitzah-rosh-hashanah-taanit', tractates: BRT, pages: [...BRT_LINKED, ...BRT_NEXT, ...BRT_WAITING] },
   { group: 'megillah-moed-katan-chagigah-shekalim', tractates: MMCS, pages: ['Bava Batra 14a'], linked: true },
   { group: 'seder-nashim', tractates: NASHIM, pages: KODASHIM_WAITING, linked: true },
+  { group: 'bava-kamma', tractates: BAVA_KAMMA, pages: [], linked: true },
 ];
 
 const guggenheimerChapter = (group: Job['group'], tractate: string, ch: number): Job => {

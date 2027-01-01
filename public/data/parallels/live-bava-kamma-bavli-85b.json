@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-bava-kamma-85b.1_16--jerusalem-talmud-bava-kamma-8.1.3",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Kamma",
-      "sectionId": "85b",
-      "startSegment": 1,
-      "endSegment": 16,
-      "canonicalRef": "Bava Kamma 85b:1-16"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Kamma",
-      "sectionId": "8:1",
-      "startSegment": 3,
-      "endSegment": 3,
-      "canonicalRef": "Jerusalem Talmud Bava Kamma 8:1:3"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.8.1.3",
-    "reverseId": "p-jerusalem-talmud-bava-kamma-8.1.3--bava-kamma-85b.1_16",
-    "snippetId": null
-  },
-  {
     "id": "p-bava-kamma-85b.8_11--tosefta-bava-kamma-9.1",
     "sourceRef": {
       "corpus": "bavli",
@@ -101,6 +70,51 @@
     "snippetId": null,
     "provenance": "tosefta-kifshutah",
     "provenanceRef": "Tosefta Kifshutah on Bava Kamma 9:2:3",
-    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Kamma.9.2.3"
+    "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Kamma.9.2.3",
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Kamma 8:3:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Kamma.8.3.2.1"
+      }
+    ]
+  },
+  {
+    "id": "p-bava-kamma-85b.12--jerusalem-talmud-bava-kamma-8.1.3",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "85b",
+      "startSegment": 12,
+      "endSegment": 12,
+      "canonicalRef": "Bava Kamma 85b:12"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Kamma",
+      "sectionId": "8:1",
+      "startSegment": 3,
+      "endSegment": 3,
+      "canonicalRef": "Jerusalem Talmud Bava Kamma 8:1:3"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.8.1.3",
+    "reverseId": "p-jerusalem-talmud-bava-kamma-8.1.3--bava-kamma-85b.12",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Kamma 8:1:3:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Kamma.8.1.3.1"
+      }
+    ]
   }
 ]

@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-sanhedrin-32b.1_18--jerusalem-talmud-bava-kamma-3.5.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Sanhedrin",
-      "sectionId": "32b",
-      "startSegment": 1,
-      "endSegment": 18,
-      "canonicalRef": "Sanhedrin 32b:1-18"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Kamma",
-      "sectionId": "3:5",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Bava Kamma 3:5:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.3.5.2",
-    "reverseId": "p-jerusalem-talmud-bava-kamma-3.5.2--sanhedrin-32b.1_18",
-    "snippetId": null
-  },
-  {
     "id": "p-sanhedrin-32b.1_18--jerusalem-talmud-demai-3.1.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -91,6 +60,44 @@
     "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.10.2.20",
     "reverseId": "p-jerusalem-talmud-sanhedrin-10.2.20--sanhedrin-30a.1_33",
     "snippetId": null
+  },
+  {
+    "id": "p-sanhedrin-32b.7--jerusalem-talmud-bava-kamma-3.5.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Sanhedrin",
+      "sectionId": "32b",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Sanhedrin 32b:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Kamma",
+      "sectionId": "3:5",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Bava Kamma 3:5:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.3.5.2",
+    "reverseId": "p-jerusalem-talmud-bava-kamma-3.5.2--sanhedrin-32b.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Bava Kamma 2:10:5",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Kamma.2.10.5"
+      }
+    ]
   },
   {
     "id": "p-sanhedrin-32b.8--sifrei-devarim-144.14",

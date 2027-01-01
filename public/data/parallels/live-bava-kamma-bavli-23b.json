@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-bava-kamma-23b.1_19--jerusalem-talmud-bava-kamma-2.6.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Kamma",
-      "sectionId": "23b",
-      "startSegment": 1,
-      "endSegment": 19,
-      "canonicalRef": "Bava Kamma 23b:1-19"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Kamma",
-      "sectionId": "2:6",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Bava Kamma 2:6:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.2.6.2",
-    "reverseId": "p-jerusalem-talmud-bava-kamma-2.6.2--bava-kamma-23b.1_19",
-    "snippetId": null
-  },
-  {
     "id": "p-bava-kamma-23b.9--sanhedrin-78a.16_17",
     "sourceRef": {
       "corpus": "bavli",
@@ -124,7 +93,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Bava_Kamma.5.7",
     "reverseId": null,
-    "snippetId": "Tosefta Bava Kamma 5:7"
+    "snippetId": "Tosefta Bava Kamma 5:7",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Bava Kamma 5:7:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Kamma.5.7.1"
+      }
+    ]
   },
   {
     "id": "p-bava-kamma-23b.16--jerusalem-talmud-bava-kamma-2.6.1",
@@ -189,5 +165,43 @@
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Bava_Kamma.2.2",
     "reverseId": null,
     "snippetId": "Tosefta Bava Kamma 2:2"
+  },
+  {
+    "id": "p-bava-kamma-23b.17--jerusalem-talmud-bava-kamma-2.6.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "23b",
+      "startSegment": 17,
+      "endSegment": 17,
+      "canonicalRef": "Bava Kamma 23b:17"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Kamma",
+      "sectionId": "2:6",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Bava Kamma 2:6:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.2.6.2",
+    "reverseId": "p-jerusalem-talmud-bava-kamma-2.6.2--bava-kamma-23b.17",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Kamma 2:6:2:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Kamma.2.6.2.1"
+      }
+    ]
   }
 ]

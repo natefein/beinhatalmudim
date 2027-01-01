@@ -34,6 +34,7 @@ const TRACTATES = [
   { id: 'sotah', book: 'Sotah', counts: { reanchored: 133, dropped: 14, added: 22, attested: 1, rejected: 19 } },
   { id: 'gittin', book: 'Gittin', counts: { reanchored: 138, dropped: 32, added: 34, attested: 1, rejected: 28 } },
   { id: 'kiddushin', book: 'Kiddushin', counts: { reanchored: 111, dropped: 10, added: 8, attested: 0, rejected: 10 } },
+  { id: 'bava-kamma', book: 'Bava Kamma', counts: { reanchored: 121, dropped: 15, added: 21, attested: 0, rejected: 23 } },
 ].map((t) => ({ ...t, ...FILES.find((f) => f.pairs.tractate === t.id)! }));
 let result: BuildResult;
 let byId: Map<string, ParallelEntry>;
@@ -62,7 +63,7 @@ const both = (bavli: string, yerushalmi: string) => {
 const marks = (e: ParallelEntry) => (e.alsoAttestedBy ?? []).map((a) => a.source);
 
 it('has one reviewed file for each tractate', () => {
-  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['beitzah-pairs.json', 'chagigah-pairs.json', 'eruvin-pairs.json', 'gittin-pairs.json', 'ketubot-pairs.json', 'kiddushin-pairs.json', 'megillah-pairs.json', 'moed-katan-pairs.json', 'nazir-pairs.json', 'nedarim-pairs.json', 'pesachim-pairs.json', 'rosh-hashanah-pairs.json', 'shabbat-pairs.json', 'sotah-pairs.json', 'sukkah-pairs.json', 'taanit-pairs.json', 'yevamot-pairs.json', 'yoma-pairs.json']);
+  expect(FILES.map((f) => f.file.replace(/^.*[\\/]/, '')).sort()).toEqual(['bava-kamma-pairs.json', 'beitzah-pairs.json', 'chagigah-pairs.json', 'eruvin-pairs.json', 'gittin-pairs.json', 'ketubot-pairs.json', 'kiddushin-pairs.json', 'megillah-pairs.json', 'moed-katan-pairs.json', 'nazir-pairs.json', 'nedarim-pairs.json', 'pesachim-pairs.json', 'rosh-hashanah-pairs.json', 'shabbat-pairs.json', 'sotah-pairs.json', 'sukkah-pairs.json', 'taanit-pairs.json', 'yevamot-pairs.json', 'yoma-pairs.json']);
 });
 
 describe.each(TRACTATES)('Guggenheimer inside $book (D-087, D-093, D-095, D-098 – D-102, D-105 – D-107)', ({ book, counts, pairs }) => {
@@ -739,10 +740,17 @@ describe('parallels that no source names (D-099 – D-102, D-105 – D-108, D-11
     ['Kiddushin 1:7:14', 'Kiddushin 39b:7', 'D-116'],
     ['Kiddushin 1:1:26', 'Kiddushin 12a:9', 'D-116'],
     ['Kiddushin 2:1:1', 'Kiddushin 47a:2', 'D-116'],
+    ['Bava Kamma 7:1:1', 'Bava Kamma 62b:7', 'D-117'],
+    ['Bava Kamma 3:9:1', 'Bava Kamma 34a:14', 'D-117'],
+    ['Bava Kamma 2:3:1', 'Bava Kamma 19b:12', 'D-117'],
+    ['Bava Kamma 6:2:1', 'Bava Kamma 55b:5', 'D-117'],
+    ['Bava Kamma 9:3:1', 'Bava Kamma 96b:12', 'D-117'],
+    ['Bava Kamma 5:7:1', 'Bava Kamma 52a:6', 'D-117'],
+    ['Bava Kamma 3:6:1', 'Bava Kamma 32a:2', 'D-117'],
   ] as const;
 
   it('holds only the pairs that were approved by name, with references and no prose', () => {
-    expect(files.map((f) => f.file)).toEqual(['text-comparison/beitzah-pairs.json', 'text-comparison/chagigah-pairs.json', 'text-comparison/eruvin-pairs.json', 'text-comparison/gittin-pairs.json', 'text-comparison/ketubot-pairs.json', 'text-comparison/kiddushin-pairs.json', 'text-comparison/megillah-pairs.json', 'text-comparison/moed-katan-pairs.json', 'text-comparison/nazir-pairs.json', 'text-comparison/nedarim-pairs.json', 'text-comparison/pesachim-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/shekalim-pairs.json', 'text-comparison/sotah-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json', 'text-comparison/yevamot-pairs.json', 'text-comparison/yoma-pairs.json']);
+    expect(files.map((f) => f.file)).toEqual(['text-comparison/bava-kamma-pairs.json', 'text-comparison/beitzah-pairs.json', 'text-comparison/chagigah-pairs.json', 'text-comparison/eruvin-pairs.json', 'text-comparison/gittin-pairs.json', 'text-comparison/ketubot-pairs.json', 'text-comparison/kiddushin-pairs.json', 'text-comparison/megillah-pairs.json', 'text-comparison/moed-katan-pairs.json', 'text-comparison/nazir-pairs.json', 'text-comparison/nedarim-pairs.json', 'text-comparison/pesachim-pairs.json', 'text-comparison/rosh-hashanah-pairs.json', 'text-comparison/shekalim-pairs.json', 'text-comparison/sotah-pairs.json', 'text-comparison/sukkah-pairs.json', 'text-comparison/taanit-pairs.json', 'text-comparison/yevamot-pairs.json', 'text-comparison/yoma-pairs.json']);
     for (const { pairs } of files) {
       const own = PAIRS.filter(([y]) => y.toLowerCase().replace(' ', '-').startsWith(pairs.tractate));
       expect(pairs.added).toHaveLength(own.length);

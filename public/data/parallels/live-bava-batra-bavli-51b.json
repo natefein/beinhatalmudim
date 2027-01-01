@@ -1,36 +1,5 @@
 [
   {
-    "id": "p-bava-batra-51b.1_8--jerusalem-talmud-bava-kamma-9.7.2",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Batra",
-      "sectionId": "51b",
-      "startSegment": 1,
-      "endSegment": 8,
-      "canonicalRef": "Bava Batra 51b:1-8"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Kamma",
-      "sectionId": "9:7",
-      "startSegment": 2,
-      "endSegment": 2,
-      "canonicalRef": "Jerusalem Talmud Bava Kamma 9:7:2"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.9.7.2",
-    "reverseId": "p-jerusalem-talmud-bava-kamma-9.7.2--bava-batra-51b.1_8",
-    "snippetId": null
-  },
-  {
     "id": "p-bava-batra-51b.4_6--jerusalem-talmud-ketubot-9.1.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -65,6 +34,44 @@
         "source": "mareh-hapanim",
         "ref": "Mareh HaPanim on Jerusalem Talmud Ketubot 9:1:5:2",
         "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Ketubot.9.1.5.2"
+      }
+    ]
+  },
+  {
+    "id": "p-bava-batra-51b.8--jerusalem-talmud-bava-kamma-9.7.2",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Batra",
+      "sectionId": "51b",
+      "startSegment": 8,
+      "endSegment": 8,
+      "canonicalRef": "Bava Batra 51b:8"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Kamma",
+      "sectionId": "9:7",
+      "startSegment": 2,
+      "endSegment": 2,
+      "canonicalRef": "Jerusalem Talmud Bava Kamma 9:7:2"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.9.7.2",
+    "reverseId": "p-jerusalem-talmud-bava-kamma-9.7.2--bava-batra-51b.8",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Bava Kamma 11:1:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Kamma.11.1.1"
       }
     ]
   },

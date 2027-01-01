@@ -32,37 +32,6 @@
     "provenance": "mesorat-hashas"
   },
   {
-    "id": "p-bava-kamma-65a.1_11--jerusalem-talmud-bava-kamma-9.1.4",
-    "sourceRef": {
-      "corpus": "bavli",
-      "book": "Bava Kamma",
-      "sectionId": "65a",
-      "startSegment": 1,
-      "endSegment": 11,
-      "canonicalRef": "Bava Kamma 65a:1-11"
-    },
-    "targetRef": {
-      "corpus": "yerushalmi",
-      "book": "Jerusalem Talmud Bava Kamma",
-      "sectionId": "9:1",
-      "startSegment": 4,
-      "endSegment": 4,
-      "canonicalRef": "Jerusalem Talmud Bava Kamma 9:1:4"
-    },
-    "category": "direct-talmud",
-    "sources": [
-      "direct-talmud"
-    ],
-    "linkTypes": [
-      ""
-    ],
-    "note": null,
-    "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.9.1.4",
-    "reverseId": "p-jerusalem-talmud-bava-kamma-9.1.4--bava-kamma-65a.1_11",
-    "snippetId": null
-  },
-  {
     "id": "p-bava-kamma-65a.1_11--jerusalem-talmud-shevuot-8.3.2",
     "sourceRef": {
       "corpus": "bavli",
@@ -129,6 +98,44 @@
     "provenanceUrl": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Kamma.7.17.5"
   },
   {
+    "id": "p-bava-kamma-65a.7--jerusalem-talmud-bava-kamma-9.1.4",
+    "sourceRef": {
+      "corpus": "bavli",
+      "book": "Bava Kamma",
+      "sectionId": "65a",
+      "startSegment": 7,
+      "endSegment": 7,
+      "canonicalRef": "Bava Kamma 65a:7"
+    },
+    "targetRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Kamma",
+      "sectionId": "9:1",
+      "startSegment": 4,
+      "endSegment": 4,
+      "canonicalRef": "Jerusalem Talmud Bava Kamma 9:1:4"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [
+      ""
+    ],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.9.1.4",
+    "reverseId": "p-jerusalem-talmud-bava-kamma-9.1.4--bava-kamma-65a.7",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Bava Kamma 5:4:8",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Kamma.5.4.8"
+      }
+    ]
+  },
+  {
     "id": "p-bava-kamma-65a.7_8--tosefta-bava-kamma-7.5",
     "sourceRef": {
       "corpus": "bavli",
@@ -158,7 +165,14 @@
     "sourceAnchor": null,
     "sefariaUrl": "https://www.sefaria.org/Tosefta_Bava_Kamma.7.5",
     "reverseId": null,
-    "snippetId": "Tosefta Bava Kamma 7:5"
+    "snippetId": "Tosefta Bava Kamma 7:5",
+    "alsoAttestedBy": [
+      {
+        "source": "tosefta-kifshutah",
+        "ref": "Tosefta Kifshutah on Bava Kamma 7:5:1",
+        "url": "https://www.sefaria.org/Tosefta_Kifshutah_on_Bava_Kamma.7.5.1"
+      }
+    ]
   },
   {
     "id": "p-bava-kamma-65a.11--tosefta-bava-kamma-8.2",

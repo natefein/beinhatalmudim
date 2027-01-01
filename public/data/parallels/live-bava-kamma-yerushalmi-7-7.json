@@ -99,7 +99,7 @@
     "snippetId": "Kohelet Rabbah 1:13"
   },
   {
-    "id": "p-jerusalem-talmud-bava-kamma-7.7.5--shabbat-63a.1_28",
+    "id": "p-jerusalem-talmud-bava-kamma-7.7.5--shabbat-63a.28",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Bava Kamma",
@@ -112,9 +112,9 @@
       "corpus": "bavli",
       "book": "Shabbat",
       "sectionId": "63a",
-      "startSegment": 1,
+      "startSegment": 28,
       "endSegment": 28,
-      "canonicalRef": "Shabbat 63a:1-28"
+      "canonicalRef": "Shabbat 63a:28"
     },
     "category": "direct-talmud",
     "sources": [
@@ -125,12 +125,44 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Shabbat.63a.1-28",
-    "reverseId": "p-shabbat-63a.1_28--jerusalem-talmud-bava-kamma-7.7.5",
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.63a.28",
+    "reverseId": "p-shabbat-63a.28--jerusalem-talmud-bava-kamma-7.7.5",
     "snippetId": null
   },
   {
-    "id": "p-jerusalem-talmud-bava-kamma-7.7.6--bava-kamma-83a.1_12",
+    "id": "p-jerusalem-talmud-bava-kamma-7.7.5--shabbat-63b.1",
+    "sourceRef": {
+      "corpus": "yerushalmi",
+      "book": "Jerusalem Talmud Bava Kamma",
+      "sectionId": "7:7",
+      "startSegment": 5,
+      "endSegment": 5,
+      "canonicalRef": "Jerusalem Talmud Bava Kamma 7:7:5"
+    },
+    "targetRef": {
+      "corpus": "bavli",
+      "book": "Shabbat",
+      "sectionId": "63b",
+      "startSegment": 1,
+      "endSegment": 1,
+      "canonicalRef": "Shabbat 63b:1"
+    },
+    "category": "direct-talmud",
+    "sources": [
+      "direct-talmud"
+    ],
+    "linkTypes": [],
+    "note": null,
+    "sourceAnchor": null,
+    "sefariaUrl": "https://www.sefaria.org/Shabbat.63b.1",
+    "reverseId": "p-shabbat-63b.1--jerusalem-talmud-bava-kamma-7.7.5",
+    "snippetId": null,
+    "provenance": "guggenheimer",
+    "provenanceRef": "Guggenheimer on Jerusalem Talmud Bava Kamma 7:7:5",
+    "provenanceUrl": "https://www.sefaria.org/Jerusalem_Talmud_Bava_Kamma.7.7.5"
+  },
+  {
+    "id": "p-jerusalem-talmud-bava-kamma-7.7.6--bava-kamma-83a.9",
     "sourceRef": {
       "corpus": "yerushalmi",
       "book": "Jerusalem Talmud Bava Kamma",
@@ -143,9 +175,9 @@
       "corpus": "bavli",
       "book": "Bava Kamma",
       "sectionId": "83a",
-      "startSegment": 1,
-      "endSegment": 12,
-      "canonicalRef": "Bava Kamma 83a:1-12"
+      "startSegment": 9,
+      "endSegment": 9,
+      "canonicalRef": "Bava Kamma 83a:9"
     },
     "category": "direct-talmud",
     "sources": [
@@ -156,8 +188,15 @@
     ],
     "note": null,
     "sourceAnchor": null,
-    "sefariaUrl": "https://www.sefaria.org/Bava_Kamma.83a.1-12",
-    "reverseId": "p-bava-kamma-83a.1_12--jerusalem-talmud-bava-kamma-7.7.6",
-    "snippetId": null
+    "sefariaUrl": "https://www.sefaria.org/Bava_Kamma.83a.9",
+    "reverseId": "p-bava-kamma-83a.9--jerusalem-talmud-bava-kamma-7.7.6",
+    "snippetId": null,
+    "alsoAttestedBy": [
+      {
+        "source": "mareh-hapanim",
+        "ref": "Mareh HaPanim on Jerusalem Talmud Bava Kamma 7:7:6:1",
+        "url": "https://www.sefaria.org/Mareh_HaPanim_on_Jerusalem_Talmud_Bava_Kamma.7.7.6.1"
+      }
+    ]
   }
 ]
